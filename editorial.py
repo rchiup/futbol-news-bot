@@ -903,9 +903,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
 
     # Final result is materially different from pre-match fan coverage.
     for item in queue:
-        if item.get("id") == "manual-libertadores-champion-20261128" and item.get("status") == "duplicate" and item.get("duplicate_of") == "same_story_as:833fa80977cc146489f4" and not any(item.get(k) for k in ("instagram_media_id","buffer_youtube_status","zernio_youtube_status","buffer_tiktok_status","zernio_tiktok_status")):
-            item.update(status="draft", source_url="https://as.com/futbol/internacional/un-palmeiras-historico-f202611-n/", headline="¡PALMEIRAS CAMPEÓN DE AMÉRICA! 1-0 a Estudiantes", caption="Palmeiras venció 1-0 a Estudiantes en Montevideo con gol de Ramón Sosa y conquistó su cuarta Copa Libertadores.", llm_provider="manual_verified", manual_requested=True, score=1000)
+        if item.get("id") == "manual-libertadores-champion-20261128" and (item.get("status") == "duplicate" and item.get("duplicate_of") == "same_story_as:833fa80977cc146489f4" or item.get("status") == "awaiting_ai" and item.get("quality_hold") == "unverified_numeric_score") and not any(item.get(k) for k in ("instagram_media_id","buffer_youtube_status","zernio_youtube_status","buffer_tiktok_status","zernio_tiktok_status")):
+            item.update(status="draft", source_url="https://as.com/futbol/internacional/un-palmeiras-historico-f202611-n/", headline="¡PALMEIRAS CAMPEÓN DE AMÉRICA!", caption="Palmeiras venció a Estudiantes en Montevideo con gol de Ramón Sosa y conquistó su cuarta Copa Libertadores.", llm_provider="manual_verified", manual_requested=True, score=1000)
             item.pop("duplicate_of",None)
+            item.pop("quality_hold",None)
             save_queue(queue)
 
     # Show several locally generated draft/awaiting-AI cards as workflow artifacts.
