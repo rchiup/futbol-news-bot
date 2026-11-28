@@ -922,8 +922,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
         if messi and "youtube" in due_platforms and messi.get("buffer_youtube_id")=="6b0b25a964285fb3372c894b" and messi.get("buffer_youtube_status")=="error" and not messi.get("buffer_youtube_url") and not messi.get("zernio_youtube_status") and publish_cooldowns.available("zernio"):
             import zernio_publish
             caption = "¡PAPELÓN DE MESSI! Dos derrotas, cero goles. Columbus Crew elimina al vigente campeón en primera ronda. ¿Qué falló en Inter Miami?\n\n" + messi.get("photo_credit_full","") + "\n#Messi #MLS #Shorts"
-            messi["youtube_attempt_at"] = iso(reference)
-            zernio_publish.submit(messi,"youtube",messi["reel_video_url"],caption,persist=lambda:save_queue(queue))
+            outcome = zernio_publish.submit(messi,"youtube",messi["reel_video_url"],caption,persist=lambda:save_queue(queue))
+            if outcome != "not_submitted":
+                messi["youtube_attempt_at"] = iso(reference)
+            print("[MESSI RECOVERY] Zernio outcome: "+outcome)
             save_queue(queue)
             due_platforms = [p for p in due_platforms if p!="youtube"]
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
