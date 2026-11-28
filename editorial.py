@@ -901,6 +901,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
         item["status"] = "draft"
         generated += 1
 
+    # Final result is materially different from pre-match fan coverage.
+    for item in queue:
+        if item.get("id") == "manual-libertadores-champion-20261128" and item.get("status") == "duplicate" and item.get("duplicate_of") == "same_story_as:833fa80977cc146489f4" and not any(item.get(k) for k in ("instagram_media_id","buffer_youtube_status","zernio_youtube_status","buffer_tiktok_status","zernio_tiktok_status")):
+            item.update(status="draft", source_url="https://as.com/futbol/internacional/un-palmeiras-historico-f202611-n/", headline="¡PALMEIRAS CAMPEÓN DE AMÉRICA! 1-0 a Estudiantes", caption="Palmeiras venció 1-0 a Estudiantes en Montevideo con gol de Ramón Sosa y conquistó su cuarta Copa Libertadores.", llm_provider="manual_verified", manual_requested=True, score=1000)
+            item.pop("duplicate_of",None)
+            save_queue(queue)
+
     # Show several locally generated draft/awaiting-AI cards as workflow artifacts.
     PREVIEWS.mkdir(parents=True, exist_ok=True)
     for old in PREVIEWS.glob("*.jpg"):
@@ -1010,6 +1017,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 item["status"] = "needs_review"
                 continue
             repeated = '' if item.get('match_result') else duplicate_reason(item, already_posted, reference)
+            if item.get("id")=="manual-libertadores-champion-20261128" and repeated=="same_story_as:833fa80977cc146489f4":
+                repeated=""
             if repeated:
                 duplicates_suppressed += 1
                 item["status"] = "duplicate"
