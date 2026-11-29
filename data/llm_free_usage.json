@@ -11,17 +11,21 @@
       "blocked_until_utc": 1795910722
     },
     "gemini": {
-      "attempts": 6,
-      "success": 5,
-      "failures": 1,
+      "attempts": 10,
+      "success": 7,
+      "failures": 3,
       "latencies_ms": [
         1089,
         1031,
         2651,
         1098,
-        876
+        876,
+        1046,
+        1939
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -31,17 +35,21 @@
       "last_error": "invalid_output"
     },
     "openrouter": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
+      "attempts": 3,
+      "success": 1,
+      "failures": 2,
+      "latencies_ms": [
+        14613
+      ],
+      "quality": [
+        100
+      ],
       "last_error": "invalid_output"
     },
     "cloudflare": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "last_error": "invalid_output"
@@ -56,12 +64,12 @@
       "blocked_until_utc": 1795911390
     },
     "zai": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "last_error": "invalid_output"
+      "last_error": "timeout"
     }
   },
   "last_success": "gemini"
