@@ -2,21 +2,23 @@
   "date_utc": "2026-11-29",
   "providers": {
     "groq": {
-      "attempts": 3,
-      "success": 1,
-      "failures": 2,
+      "attempts": 5,
+      "success": 2,
+      "failures": 3,
       "latencies_ms": [
-        2522
+        2522,
+        1911
       ],
       "quality": [
+        100,
         100
       ],
       "last_error": "http_429",
-      "blocked_until_utc": 1795911820
+      "blocked_until_utc": 1795912426
     },
     "gemini": {
-      "attempts": 19,
-      "success": 13,
+      "attempts": 20,
+      "success": 14,
       "failures": 6,
       "latencies_ms": [
         1089,
@@ -31,9 +33,11 @@
         4344,
         919,
         4962,
-        6922
+        6922,
+        1259
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -51,42 +55,54 @@
       "last_error": "invalid_output"
     },
     "openrouter": {
-      "attempts": 6,
-      "success": 1,
-      "failures": 5,
+      "attempts": 12,
+      "success": 5,
+      "failures": 7,
       "latencies_ms": [
-        14613
+        14613,
+        1902,
+        31712,
+        28012,
+        39491
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100,
+        85
+      ],
+      "last_error": "invalid_output"
+    },
+    "cloudflare": {
+      "attempts": 7,
+      "success": 1,
+      "failures": 6,
+      "latencies_ms": [
+        2879
       ],
       "quality": [
         100
       ],
       "last_error": "invalid_output"
     },
-    "cloudflare": {
-      "attempts": 5,
-      "success": 0,
-      "failures": 5,
-      "latencies_ms": [],
-      "quality": [],
-      "last_error": "invalid_output"
-    },
     "nvidia": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "last_error": "http_410",
-      "blocked_until_utc": 1795911390
+      "blocked_until_utc": 1795912546
     },
     "zai": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [],
       "quality": [],
       "last_error": "invalid_output"
     }
   },
-  "last_success": "gemini"
+  "last_success": "openrouter"
 }
