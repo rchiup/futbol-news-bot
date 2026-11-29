@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-11-29T01:36:23.454207+00:00",
+  "checked_at_utc": "2026-11-29T01:41:05.401567+00:00",
   "local_hour": 22,
   "statuses": {
-    "published": 285,
-    "draft": 12,
+    "published": 286,
+    "draft": 11,
     "awaiting_ai": 37,
     "needs_review": 212,
     "publish_error": 27,
     "duplicate": 78
   },
   "fresh_candidates": 137,
-  "queued_new": 4,
-  "ai_generated": 4,
+  "queued_new": 0,
+  "ai_generated": 2,
   "preview_images": 5,
-  "published": 0,
+  "published": 1,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
   "total_queue": 922,
@@ -35,7 +35,7 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-11-29",
-    "last_success": "openrouter",
+    "last_success": "cloudflare",
     "providers": {
       "groq": {
         "attempts": 15,
@@ -62,25 +62,25 @@
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 32,
-        "success": 1,
-        "failures": 31,
-        "avg_latency_ms": 2879,
+        "attempts": 35,
+        "success": 3,
+        "failures": 32,
+        "avg_latency_ms": 4693,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "nvidia": {
-        "attempts": 6,
+        "attempts": 7,
         "success": 0,
-        "failures": 6,
+        "failures": 7,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "http_410"
       },
       "zai": {
-        "attempts": 31,
+        "attempts": 32,
         "success": 0,
-        "failures": 31,
+        "failures": 32,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "timeout"
