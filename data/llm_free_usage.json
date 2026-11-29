@@ -2,17 +2,19 @@
   "date_utc": "2026-11-29",
   "providers": {
     "groq": {
-      "attempts": 16,
-      "success": 5,
-      "failures": 11,
+      "attempts": 18,
+      "success": 6,
+      "failures": 12,
       "latencies_ms": [
         2522,
         1911,
         3349,
         1491,
-        2815
+        2815,
+        3344
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -20,7 +22,7 @@
         100
       ],
       "last_error": "http_429",
-      "blocked_until_utc": 1795918026
+      "blocked_until_utc": 1795918555
     },
     "gemini": {
       "attempts": 20,
@@ -89,9 +91,9 @@
       "last_error": "invalid_output"
     },
     "cloudflare": {
-      "attempts": 56,
+      "attempts": 58,
       "success": 4,
-      "failures": 52,
+      "failures": 54,
       "latencies_ms": [
         2879,
         7293,
@@ -124,5 +126,5 @@
       "last_error": "invalid_output"
     }
   },
-  "last_success": "cloudflare"
+  "last_success": "groq"
 }
