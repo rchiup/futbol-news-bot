@@ -1,23 +1,23 @@
 {
-  "checked_at_utc": "2026-11-30T01:48:57.127429+00:00",
-  "local_hour": 22,
+  "checked_at_utc": "2026-11-30T02:00:41.650615+00:00",
+  "local_hour": 23,
   "statuses": {
-    "published": 344,
+    "published": 345,
     "draft": 16,
-    "awaiting_ai": 66,
+    "awaiting_ai": 64,
     "needs_review": 225,
     "publish_error": 28,
     "duplicate": 87
   },
-  "fresh_candidates": 153,
-  "queued_new": 0,
-  "ai_generated": 0,
+  "fresh_candidates": 185,
+  "queued_new": 1,
+  "ai_generated": 1,
   "preview_images": 5,
-  "published": 0,
+  "published": 1,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
-  "total_queue": 1056,
-  "per_run_cap": 3,
+  "total_queue": 1057,
+  "per_run_cap": 2,
   "morning_day_cap": 72,
   "auto_publish_enabled": true,
   "ai_image_provider_configured": true,
@@ -35,15 +35,15 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-11-30",
-    "last_success": "openrouter",
+    "last_success": "cloudflare",
     "providers": {
       "groq": {
-        "attempts": 19,
+        "attempts": 21,
         "success": 5,
-        "failures": 14,
+        "failures": 16,
         "avg_latency_ms": 2412,
         "avg_readability": 100.0,
-        "last_error": "http_429"
+        "last_error": "invalid_output"
       },
       "gemini": {
         "attempts": 20,
@@ -62,10 +62,10 @@
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 30,
-        "success": 3,
-        "failures": 27,
-        "avg_latency_ms": 3208,
+        "attempts": 33,
+        "success": 4,
+        "failures": 29,
+        "avg_latency_ms": 4117,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
@@ -78,12 +78,12 @@
         "last_error": "http_410"
       },
       "zai": {
-        "attempts": 27,
+        "attempts": 29,
         "success": 0,
-        "failures": 27,
+        "failures": 29,
         "avg_latency_ms": null,
         "avg_readability": null,
-        "last_error": "timeout"
+        "last_error": "invalid_output"
       }
     }
   }
