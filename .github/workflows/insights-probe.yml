@@ -4,6 +4,8 @@ on:
     paths:
       - 'trigger/insights-now.txt'
   workflow_dispatch:
+  schedule:
+    - cron: '37 12,22 * * *'
 permissions:
   contents: write
 concurrency:
