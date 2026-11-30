@@ -68,7 +68,10 @@ jobs:
             exit 1
           fi
       - name: Curate and generate Instagram image previews
-        run: python editorial.py
+        run: |
+          mkdir -p output/logs
+          set -o pipefail
+          python -u editorial.py 2>&1 | tee output/logs/editorial.log
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
@@ -122,6 +125,44 @@ jobs:
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
           META_AUTH_MODE: 'facebook'
           META_GRAPH_VERSION: 'v27.0'
+      - name: Publish operational summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, collections
+          from pathlib import Path
+          print("## Delivery dashboard")
+          p = Path("data/queue.json")
+          if p.exists():
+              rows = json.loads(p.read_text())
+              print("| Platform | Confirmed | Failed | Pending/uncertain |")
+              print("|---|---:|---:|---:|")
+              print(f"| Instagram | {sum(bool(r.get('instagram_media_id')) for r in rows)} | {sum(r.get('status')=='publish_error' for r in rows)} | — |")
+              for platform in ("tiktok", "youtube"):
+                  states = collections.Counter(r.get("zernio_"+platform+"_status") or r.get("buffer_"+platform+"_status") or "none" for r in rows)
+                  print(f"| {platform} | {states['published']+states['sent']} | {states['error']+states['failed']} | {sum(states[k] for k in ('pending','sending','submitting','check_required'))} |")
+              print("\n### Queue states")
+              for k,v in collections.Counter(r.get("status","unknown") for r in rows).most_common():
+                  print(f"- {k}: {v}")
+              print("\n### Error classes")
+              for platform in ("tiktok","youtube"):
+                  errors=collections.Counter()
+                  for r in rows:
+                      for provider in ("zernio","buffer"):
+                          if r.get(provider+"_"+platform+"_status") in ("error","failed"):
+                              # Only stable known codes; no raw provider response or secrets.
+                              code=str(r.get(provider+"_"+platform+"_error","unknown"))
+                              errors[code if code in ("daily_limit","monthly_limit","rate_limit","quota","unknown") else "other"]+=1
+                  print(f"- {platform}: {dict(errors)}")
+          PY
+      - name: Upload editorial execution log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-log-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/logs/editorial.log
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Upload preview images
         if: always()
         uses: actions/upload-artifact@v4
