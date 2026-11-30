@@ -54,7 +54,11 @@ class InstagramInsightsTests(unittest.TestCase):
         self.assertEqual(result["account"]["followers_count"], 33)
         self.assertEqual(result["media_insights"]["shares"]["value"], 17)
         self.assertNotIn("test-secret", str(result))
-        self.assertEqual(len(fake.calls), 15)
+        self.assertEqual(len(fake.calls), 20)
+        self.assertEqual(len(result['recent_posts']), 1)
+        self.assertEqual(result['recent_posts'][0]['views'], 17)
+        self.assertEqual(result['recent_posts'][0]['shares_status'], 'available')
+        self.assertNotIn('id', result['recent_posts'][0])
         self.assertEqual(result['basic_media_counters']['like_count'], 4)
 
     def test_permission_denial_is_redacted(self):
