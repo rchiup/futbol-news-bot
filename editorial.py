@@ -960,15 +960,18 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     candidate["video_hook_variant"]=platform_strategy.variant(candidate)
                     video=reels.render(candidate,portrait if candidate.get("photo_used") and portrait.exists() else cover,ROOT/"output"/"reels"/(candidate["id"]+".mp4"),BRAND)
                     candidate["reel_video_url"]=upload_public_video(video,candidate["id"]+"-cross")
-                candidate["crosspost_attempt_at"]=iso(reference)
-                for platform in destinations:
-                    candidate[platform+"_attempt_at"]=iso(reference)
                 save_queue(queue)
                 caption=clean_public_caption(strip_filler(candidate["caption"]))
                 credit=photo_attribution(candidate.get("portrait_info")) if candidate.get("photo_used") else ""
                 if credit:
                     caption+="\n\n"+credit
                 buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=destinations)
+                for platform in destinations:
+                    if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio")):
+                        candidate[platform+"_attempt_at"]=iso(reference)
+                        candidate["crosspost_attempt_at"]=iso(reference)
+                    else:
+                        print("[CROSSPOST] No submission accepted for "+platform+"; provider cooldown applies")
                 due_platforms=[p for p in due_platforms if p not in destinations]
                 print("[CROSSPOST] Delivery outcome "+candidate["id"]+" "+str({k:v for k,v in candidate.items() if k.endswith("_status") and k.startswith(("buffer_","zernio_"))}))
                 save_queue(queue)
