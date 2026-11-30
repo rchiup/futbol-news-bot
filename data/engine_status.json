@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-11-30T00:22:13.698568+00:00",
+  "checked_at_utc": "2026-11-30T00:33:23.291538+00:00",
   "local_hour": 21,
   "statuses": {
-    "published": 341,
-    "draft": 15,
+    "published": 342,
+    "draft": 14,
     "awaiting_ai": 74,
     "needs_review": 221,
-    "publish_error": 27,
+    "publish_error": 28,
     "duplicate": 84
   },
-  "fresh_candidates": 158,
-  "queued_new": 0,
+  "fresh_candidates": 154,
+  "queued_new": 1,
   "ai_generated": 1,
   "preview_images": 5,
   "published": 1,
-  "duplicates_suppressed": 1,
+  "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
-  "total_queue": 1052,
+  "total_queue": 1053,
   "per_run_cap": 3,
   "morning_day_cap": 72,
   "auto_publish_enabled": true,
@@ -35,55 +35,55 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-11-30",
-    "last_success": "gemini",
+    "last_success": "groq",
     "providers": {
       "groq": {
-        "attempts": 5,
-        "success": 2,
-        "failures": 3,
-        "avg_latency_ms": 2396,
+        "attempts": 7,
+        "success": 3,
+        "failures": 4,
+        "avg_latency_ms": 2460,
         "avg_readability": 100.0,
         "last_error": "http_429"
       },
       "gemini": {
-        "attempts": 19,
+        "attempts": 20,
         "success": 10,
-        "failures": 9,
+        "failures": 10,
         "avg_latency_ms": 1667,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "openrouter": {
-        "attempts": 9,
+        "attempts": 11,
         "success": 1,
-        "failures": 8,
+        "failures": 10,
         "avg_latency_ms": 12889,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 8,
+        "attempts": 10,
         "success": 0,
-        "failures": 8,
+        "failures": 10,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "invalid_output"
       },
       "nvidia": {
-        "attempts": 2,
+        "attempts": 3,
         "success": 0,
-        "failures": 2,
+        "failures": 3,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "http_410"
       },
       "zai": {
-        "attempts": 8,
+        "attempts": 10,
         "success": 0,
-        "failures": 8,
+        "failures": 10,
         "avg_latency_ms": null,
         "avg_readability": null,
-        "last_error": "timeout"
+        "last_error": "invalid_output"
       }
     }
   }

@@ -2,24 +2,26 @@
   "date_utc": "2026-11-30",
   "providers": {
     "groq": {
-      "attempts": 5,
-      "success": 2,
-      "failures": 3,
+      "attempts": 7,
+      "success": 3,
+      "failures": 4,
       "latencies_ms": [
         2994,
-        1797
+        1797,
+        2588
       ],
       "quality": [
+        100,
         100,
         100
       ],
       "last_error": "http_429",
-      "blocked_until_utc": 1795998703
+      "blocked_until_utc": 1795999052
     },
     "gemini": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 10,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         1071,
         878,
@@ -47,9 +49,9 @@
       "last_error": "invalid_output"
     },
     "openrouter": {
-      "attempts": 9,
+      "attempts": 11,
       "success": 1,
-      "failures": 8,
+      "failures": 10,
       "latencies_ms": [
         12889
       ],
@@ -59,30 +61,30 @@
       "last_error": "invalid_output"
     },
     "cloudflare": {
-      "attempts": 8,
+      "attempts": 10,
       "success": 0,
-      "failures": 8,
+      "failures": 10,
       "latencies_ms": [],
       "quality": [],
       "last_error": "invalid_output"
     },
     "nvidia": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 0,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [],
       "quality": [],
       "last_error": "http_410",
-      "blocked_until_utc": 1795998930
+      "blocked_until_utc": 1795999912
     },
     "zai": {
-      "attempts": 8,
+      "attempts": 10,
       "success": 0,
-      "failures": 8,
+      "failures": 10,
       "latencies_ms": [],
       "quality": [],
-      "last_error": "timeout"
+      "last_error": "invalid_output"
     }
   },
-  "last_success": "gemini"
+  "last_success": "groq"
 }
