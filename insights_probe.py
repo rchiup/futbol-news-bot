@@ -141,6 +141,31 @@ def probe(session=requests):
                     report["basic_media_counters"][fieldset] = {
                         k: v for k, v in response.items() if k != "data"
                     }
+    # Bounded recent-post sample; missing metrics remain null.
+    report["recent_posts"] = []
+    recent = safe_get(session, root, f"{ig}/media", token, {
+        "fields": "id,media_type,media_product_type,timestamp,permalink,like_count,comments_count",
+        "limit": 20,
+    })
+    if recent.get("ok"):
+        for row in recent["data"].get("data", [])[:20]:
+            if not row.get("id"):
+                continue
+            entry = {k: row.get(k) for k in ("media_type","media_product_type","timestamp","permalink","like_count","comments_count")}
+            for metric in ("views", "reach", "shares", "saved"):
+                result = extract_metric(safe_get(session, root, f"{row['id']}/insights", token, {"metric": metric}), metric)
+                entry[metric] = result.get("value")
+                entry[metric+"_status"] = result.get("status")
+                if result.get("http") == 429:
+                    report["recent_posts"].append(entry)
+                    report["recent_sample_status"] = "rate_limited"
+                    break
+            else:
+                report["recent_posts"].append(entry)
+                continue
+            break
+    else:
+        report["recent_sample_status"] = recent.get("status")
     accepted = [
         name for name, obj in {**report["account_insights"], **report["media_insights"]}.items()
         if obj.get("ok")
