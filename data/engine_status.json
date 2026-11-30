@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-11-30T01:24:34.576343+00:00",
+  "checked_at_utc": "2026-11-30T01:33:53.565633+00:00",
   "local_hour": 22,
   "statuses": {
-    "published": 343,
-    "draft": 16,
+    "published": 344,
+    "draft": 15,
     "awaiting_ai": 67,
     "needs_review": 225,
     "publish_error": 28,
     "duplicate": 87
   },
   "fresh_candidates": 152,
-  "queued_new": 1,
+  "queued_new": 0,
   "ai_generated": 1,
   "preview_images": 5,
-  "published": 0,
+  "published": 1,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
   "total_queue": 1056,
@@ -38,12 +38,12 @@
     "last_success": "openrouter",
     "providers": {
       "groq": {
-        "attempts": 15,
+        "attempts": 16,
         "success": 5,
-        "failures": 10,
+        "failures": 11,
         "avg_latency_ms": 2412,
         "avg_readability": 100.0,
-        "last_error": "invalid_output"
+        "last_error": "http_429"
       },
       "gemini": {
         "attempts": 20,
@@ -54,33 +54,33 @@
         "last_error": "invalid_output"
       },
       "openrouter": {
-        "attempts": 30,
-        "success": 8,
-        "failures": 22,
-        "avg_latency_ms": 91376,
+        "attempts": 33,
+        "success": 9,
+        "failures": 24,
+        "avg_latency_ms": 84189,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 22,
+        "attempts": 24,
         "success": 3,
-        "failures": 19,
+        "failures": 21,
         "avg_latency_ms": 3208,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "nvidia": {
-        "attempts": 5,
+        "attempts": 6,
         "success": 0,
-        "failures": 5,
+        "failures": 6,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "http_410"
       },
       "zai": {
-        "attempts": 19,
+        "attempts": 21,
         "success": 0,
-        "failures": 19,
+        "failures": 21,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "invalid_output"
