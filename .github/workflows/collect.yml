@@ -84,9 +84,9 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
           CLOUDFLARE_FREE_TIER_CONFIRMED: ${{ vars.CLOUDFLARE_FREE_TIER_CONFIRMED || 'true' }}
-          NVIDIA_FREE_TIER_CONFIRMED: ${{ vars.NVIDIA_FREE_TIER_CONFIRMED || 'true' }}
-          ZAI_FREE_TIER_CONFIRMED: ${{ vars.ZAI_FREE_TIER_CONFIRMED || 'true' }}
-          FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,openrouter,cloudflare,cerebras,nvidia,zai' }}
+          NVIDIA_FREE_TIER_CONFIRMED: 'false'
+          ZAI_FREE_TIER_CONFIRMED: 'false'
+          FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,cloudflare,openrouter,cerebras' }}
           ENABLE_REMBG: 'true'
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           BUFFER_YOUTUBE_CHANNEL_ID: "6b062ce18541f09ecb948793"
