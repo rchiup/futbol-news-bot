@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-11-29T23:57:27.916800+00:00",
+  "checked_at_utc": "2026-11-29T23:59:55.957837+00:00",
   "local_hour": 20,
   "statuses": {
-    "published": 338,
-    "draft": 12,
-    "awaiting_ai": 82,
-    "needs_review": 218,
+    "published": 339,
+    "draft": 15,
+    "awaiting_ai": 77,
+    "needs_review": 219,
     "publish_error": 27,
     "duplicate": 82
   },
   "fresh_candidates": 163,
-  "queued_new": 1,
-  "ai_generated": 0,
+  "queued_new": 0,
+  "ai_generated": 5,
   "preview_images": 5,
-  "published": 0,
+  "published": 1,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
   "total_queue": 1048,
@@ -34,56 +34,56 @@
     "zai"
   ],
   "free_llm_metrics": {
-    "date_utc": "2026-11-29",
-    "last_success": "groq",
+    "date_utc": "2026-11-30",
+    "last_success": "gemini",
     "providers": {
       "groq": {
-        "attempts": 230,
-        "success": 65,
-        "failures": 165,
-        "avg_latency_ms": 2454,
-        "avg_readability": 97.5,
+        "attempts": 2,
+        "success": 1,
+        "failures": 1,
+        "avg_latency_ms": 2994,
+        "avg_readability": 100.0,
         "last_error": "http_429"
       },
       "gemini": {
-        "attempts": 20,
-        "success": 14,
-        "failures": 6,
-        "avg_latency_ms": 2410,
+        "attempts": 5,
+        "success": 4,
+        "failures": 1,
+        "avg_latency_ms": 968,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "openrouter": {
-        "attempts": 40,
-        "success": 9,
-        "failures": 31,
-        "avg_latency_ms": 30833,
-        "avg_readability": 96.7,
+        "attempts": 1,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 60,
-        "success": 4,
-        "failures": 56,
-        "avg_latency_ms": 4042,
-        "avg_readability": 100.0,
+        "attempts": 1,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
         "last_error": "invalid_output"
       },
       "nvidia": {
-        "attempts": 40,
+        "attempts": 1,
         "success": 0,
-        "failures": 40,
+        "failures": 1,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "http_410"
       },
       "zai": {
-        "attempts": 40,
+        "attempts": 1,
         "success": 0,
-        "failures": 40,
+        "failures": 1,
         "avg_latency_ms": null,
         "avg_readability": null,
-        "last_error": "invalid_output"
+        "last_error": "timeout"
       }
     }
   }
