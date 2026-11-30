@@ -298,5 +298,118 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-11-30T03:49:16.841794+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "invalid_output"
+      }
+    ],
+    "source_title": "Arruabarrena, feliz por el pase a semis: \"Estamos bien y vamos a estar bien para la final\"",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-11-30",
+      "last_success": "groq",
+      "providers": {
+        "groq": {
+          "attempts": 38,
+          "success": 9,
+          "failures": 29,
+          "avg_latency_ms": 2350,
+          "avg_readability": 100.0,
+          "last_error": "http_429"
+        },
+        "gemini": {
+          "attempts": 20,
+          "success": 10,
+          "failures": 10,
+          "avg_latency_ms": 1667,
+          "avg_readability": 100.0,
+          "last_error": "invalid_output"
+        },
+        "openrouter": {
+          "attempts": 40,
+          "success": 10,
+          "failures": 30,
+          "avg_latency_ms": 86534,
+          "avg_readability": 100.0,
+          "last_error": "invalid_output"
+        },
+        "cloudflare": {
+          "attempts": 60,
+          "success": 7,
+          "failures": 53,
+          "avg_latency_ms": 4019,
+          "avg_readability": 100.0,
+          "last_error": "invalid_output"
+        },
+        "nvidia": {
+          "attempts": 14,
+          "success": 0,
+          "failures": 14,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "last_error": "http_410"
+        },
+        "zai": {
+          "attempts": 40,
+          "success": 0,
+          "failures": 40,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "last_error": "invalid_output"
+        }
+      }
+    }
   }
 ]
