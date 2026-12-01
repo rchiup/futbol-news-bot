@@ -1,0 +1,204 @@
+"""Read-only growth analytics: Instagram media insights at 1/6/24/72 h.
+
+Joins each published post with its editorial features (format, sport, hook
+variant, photo vs typographic, posting hour, Chile relevance, tag) and
+derives evidence for the content strategy. Missing metrics stay ``None``;
+they are never reported as zero. No conclusions below MIN_SAMPLE posts.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import statistics
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+from insights_probe import safe_get
+
+ROOT = Path(__file__).resolve().parent
+METRICS = ROOT / "data" / "metrics.json"
+REPORT = ROOT / "data" / "growth_report.json"
+CHECKPOINTS_H = (1, 6, 24, 72)
+MEDIA_FIELDS = ("views", "reach", "shares", "saved", "likes", "comments", "follows")
+MAX_CALLS_PER_RUN = int(os.getenv("METRICS_MAX_CALLS", "40"))
+MIN_SAMPLE = 20
+TZ = ZoneInfo("America/Santiago")
+CHILE = re.compile(r"\b(?:chile|chilen\w*|la roja|colo[- ]colo|universidad de chile|la u\b|católica|alexis|vidal|"
+                   r"jarry|tabilo|gar[ií]n|barrios|bravo|medel|brereton|osorio|assadi)\b", re.I)
+
+
+def _dt(raw):
+    try:
+        d = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (TypeError, ValueError):
+        return None
+
+
+def load(path=METRICS):
+    try:
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        data = {}
+    data.setdefault("followers", [])
+    data.setdefault("media", {})
+    return data
+
+
+def save(data, path=METRICS):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
+def due_checkpoints(posted_at, captured, now):
+    age_h = (now - posted_at).total_seconds() / 3600
+    return [c for c in CHECKPOINTS_H if age_h >= c and f"{c}h" not in captured]
+
+
+def parse_media_insights(reply):
+    out = {k: None for k in MEDIA_FIELDS}
+    if not reply.get("ok"):
+        return out, reply.get("status", "denied")
+    for row in reply["data"].get("data", []) if isinstance(reply["data"].get("data"), list) else []:
+        name = row.get("name")
+        if name not in out:
+            continue
+        total = row.get("total_value")
+        if isinstance(total, dict) and isinstance(total.get("value"), (int, float)):
+            out[name] = total["value"]
+        elif isinstance(row.get("values"), list) and row["values"] and isinstance(row["values"][-1].get("value"), (int, float)):
+            out[name] = row["values"][-1]["value"]
+    return out, "ok"
+
+
+def collect(queue, session=requests, now=None, env=None, path=METRICS):
+    env = os.environ if env is None else env
+    now = now or datetime.now(timezone.utc)
+    token, ig = env.get("IG_ACCESS_TOKEN", "").strip(), env.get("IG_USER_ID", "").strip()
+    data = load(path)
+    if not token or not ig:
+        data["last_run"] = {"at": now.isoformat(), "status": "missing_secrets"}
+        save(data, path)
+        return data
+    root = f"https://graph.facebook.com/{env.get('META_GRAPH_VERSION', 'v27.0')}"
+    calls = 0
+    last = _dt(data["followers"][-1]["at"]) if data["followers"] else None
+    if not last or now - last >= timedelta(hours=1):
+        profile = safe_get(session, root, ig, token, {"fields": "username,followers_count,media_count"})
+        calls += 1
+        if profile.get("ok") and str(profile["data"].get("username", "")).lower() == "chaofelicevich":
+            data["followers"].append({"at": now.isoformat(), "instagram": profile["data"].get("followers_count")})
+            data["followers"] = data["followers"][-24 * 120:]
+    posted = sorted((r for r in queue if r.get("instagram_media_id") and _dt(r.get("posted_at"))),
+                    key=lambda r: r["posted_at"])
+    newest_first = list(reversed(posted))
+    for row in newest_first:
+        if calls >= MAX_CALLS_PER_RUN:
+            break
+        when = _dt(row["posted_at"])
+        if now - when > timedelta(hours=96):
+            continue
+        existing = data["media"].get(str(row["instagram_media_id"]), {"story_id": row.get("id"), "checkpoints": {}})
+        todo = due_checkpoints(when, existing["checkpoints"], now)
+        if not todo:
+            continue
+        entry = data["media"].setdefault(str(row["instagram_media_id"]), existing)
+        reply = safe_get(session, root, f"{row['instagram_media_id']}/insights", token,
+                         {"metric": ",".join(MEDIA_FIELDS)})
+        calls += 1
+        values, status = parse_media_insights(reply)
+        age = round((now - when).total_seconds() / 3600, 2)
+        # Only the latest due checkpoint gets the reading; earlier ones that
+        # were not observed in time are marked missed, never back-filled.
+        for c in todo[:-1]:
+            entry["checkpoints"][f"{c}h"] = {"at": now.isoformat(), "age_h": age, "status": "missed"}
+        entry["checkpoints"][f"{todo[-1]}h"] = {"at": now.isoformat(), "age_h": age, "status": status, **values}
+    data["last_run"] = {"at": now.isoformat(), "status": "ok", "api_calls": calls}
+    save(data, path)
+    return data
+
+
+# ------------------------------------------------------------- analysis ----
+
+def features(row):
+    text = " ".join(str(row.get(k) or "") for k in ("headline", "title", "caption"))
+    when = _dt(row.get("posted_at"))
+    return {
+        "format": row.get("publish_format") or "image",
+        "sport": (row.get("sport") or "FUTBOL").upper(),
+        "hook": row.get("video_hook_variant") or ("headline_hook" if row.get("publish_format") == "reel" else "n/a"),
+        "visual": "photo" if row.get("photo_used") else ("scorecard" if row.get("match_result") else "typographic"),
+        "hour_block": f"{(when.astimezone(TZ).hour // 3) * 3:02d}h" if when else "?",
+        "chile": "chile" if CHILE.search(text) else "internacional",
+    }
+
+
+def best_snapshot(entry, prefer="24h"):
+    cps = entry.get("checkpoints", {})
+    for key in (prefer, "72h", "6h", "1h"):
+        snap = cps.get(key)
+        if snap and snap.get("status") == "ok" and snap.get("views") is not None:
+            return snap
+    return None
+
+
+def report(queue, metrics, now=None):
+    now = now or datetime.now(timezone.utc)
+    by_story = {r.get("id"): r for r in queue}
+    rows = []
+    for media_id, entry in metrics.get("media", {}).items():
+        story = by_story.get(entry.get("story_id"))
+        snap = best_snapshot(entry)
+        if not story or not snap:
+            continue
+        rows.append({"media_id": media_id, "story_id": story.get("id"), "headline": story.get("headline") or story.get("title"),
+                     **features(story), **{k: snap.get(k) for k in MEDIA_FIELDS}})
+    groups = {}
+    for dim in ("format", "sport", "hook", "visual", "hour_block", "chile"):
+        buckets = {}
+        for r in rows:
+            buckets.setdefault(r[dim], []).append(r)
+        groups[dim] = {
+            k: {"n": len(v),
+                "views_median": statistics.median([x["views"] for x in v if x["views"] is not None]) if any(x["views"] is not None for x in v) else None,
+                "reach_median": statistics.median([x["reach"] for x in v if x["reach"] is not None]) if any(x["reach"] is not None for x in v) else None,
+                "shares_total": sum(x["shares"] or 0 for x in v),
+                "saved_total": sum(x["saved"] or 0 for x in v),
+                "follows_total": sum(x["follows"] or 0 for x in v),
+                "conclusive": len(v) >= MIN_SAMPLE}
+            for k, v in buckets.items()}
+    out = {"generated_at": now.isoformat(), "posts_with_metrics": len(rows), "min_sample": MIN_SAMPLE,
+           "groups": groups,
+           "top": sorted(rows, key=lambda r: r["views"] or 0, reverse=True)[:10],
+           "bottom": sorted(rows, key=lambda r: r["views"] or 0)[:10],
+           "suggested_reel_share": suggest_reel_share(groups.get("format", {}))}
+    return out
+
+
+def suggest_reel_share(fmt, current=0.8):
+    """Move the Reel share in 5-point steps only with >= MIN_SAMPLE posts per arm."""
+    reel, image = fmt.get("reel"), fmt.get("image")
+    if not reel or not image or not (reel["conclusive"] and image["conclusive"]):
+        return None
+    if not reel["reach_median"] or not image["reach_median"]:
+        return None
+    ratio = reel["reach_median"] / image["reach_median"]
+    if ratio > 1.15:
+        return round(min(0.9, current + 0.05), 2)
+    if ratio < 0.85:
+        return round(max(0.5, current - 0.05), 2)
+    return current
+
+
+if __name__ == "__main__":
+    queue = json.loads((ROOT / "data" / "queue.json").read_text(encoding="utf-8"))
+    data = collect(queue)
+    REPORT.write_text(json.dumps(report(queue, data), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(data.get("last_run")))

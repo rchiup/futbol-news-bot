@@ -34,6 +34,7 @@ import scorecards
 import tennis_scorecards
 import reels
 import format_mix
+import obs
 import platform_strategy
 import delivery_scheduler
 import publish_cooldowns
@@ -897,11 +898,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 # Models answered but the copy failed editorial checks twice:
                 # hold this story, keep drafting the others.
                 print(f"[AI] Editorial rejection item={item['id']}: {str(exc)[:160]}")
+                obs.event("generate", "blocked", story_id=item["id"], block_reason="llm_copy_failed_validation", next_action="needs_review")
                 item["status"] = "needs_review"
                 item["review_reason"] = "llm_copy_failed_validation"
                 continue
             except (requests.RequestException, ValueError, KeyError, IndexError) as exc:
                 print(f"[AI] WARNING item={item['id']}: {str(exc)[:160]}")
+                obs.event("generate", "error", story_id=item["id"], error_code=str(exc)[:120], next_action="retry_next_run")
                 # Every provider is cooling down or failing: stop this run
                 # instead of hammering free quotas (circuit breakers persist).
                 if "Free LLMs unavailable" in str(exc) or ai_attempts >= 3:
@@ -917,6 +920,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             continue
         item["ai_generated_at"] = iso(reference)
         item["status"] = "draft"
+        obs.event("generate", "ok", story_id=item["id"], provider=item.get("llm_provider"))
         generated += 1
 
     # Final result is materially different from pre-match fan coverage.
@@ -1039,6 +1043,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 item["quality_hold"] = problem
                 item["status"] = "needs_review"
                 print("[QUALITY] Instagram held: "+item["id"]+" "+problem)
+                obs.event("verify", "blocked", story_id=item["id"], platform="instagram", block_reason=problem, next_action="needs_review")
                 continue
             if missing_promised_media(item):
                 item["status"] = "needs_review"
@@ -1139,6 +1144,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 video_path = None
                 chosen_format, format_reason = format_mix.choose(item, queue, reference, len(reels.narration(item)))
                 item["format_reason"] = format_reason
+                obs.event("classify", chosen_format, story_id=item["id"], platform="instagram", block_reason=format_reason)
                 if chosen_format == "wait":
                     continue  # video-priority story waits for the next Reel slot
                 if chosen_format == "reel":
@@ -1148,6 +1154,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     except Exception as render_exc:
                         # Rendering failure is safe to fall back from: no Meta call occurred.
                         print(f"[REELS] Render unavailable: {type(render_exc).__name__}; publishing image")
+                        obs.event("render", "error", story_id=item["id"], error_code=f"{type(render_exc).__name__}: {render_exc}"[:120], next_action="publish_image")
                 if not video_path and photo_required_missing:
                     continue
                 if not video_path and (remaining_meta_slots <= 0 or (not item.get("match_result") and (editorial_cap_reached or remaining_meta_slots <= (8 if os.getenv("ENABLE_REELS", "").lower() == "true" else 0) or not format_due(queue, reference, "image", 10)))):
@@ -1186,6 +1193,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 item["status"] = "published"
                 item["posted_at"] = iso(reference)
                 item["instagram_media_id"] = media_id
+                obs.event("publish", "published", story_id=item["id"], platform="instagram", provider="meta",
+                          format=item.get("publish_format"))
                 already_posted.append(item)
                 remaining_meta_slots -= 1
                 published_count += 1
@@ -1201,6 +1210,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 diagnostic = f"http_{code}" if isinstance(code, int) else type(exc).__name__
                 item["error"] = diagnostic
                 print(f"[META] ERROR item={item['id']}: {diagnostic}")
+                obs.event("publish", "error", story_id=item["id"], platform="instagram", provider="meta",
+                          error_code=diagnostic, next_action="verify_before_retry")
     save_queue(queue)
     stats = {"fresh_candidates": len(fresh), "queued_new": added, "ai_generated": generated,
              "preview_images": rendered, "published": published_count,

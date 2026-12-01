@@ -41,6 +41,16 @@ def _when(raw):
 
 def target_share(env=None) -> float:
     env = os.environ if env is None else env
+    if env.get("ADAPTIVE_MIX", "").lower() == "true":
+        # Evidence-based share from growth_metrics (None until >=20 posts per arm).
+        try:
+            import json
+            from pathlib import Path
+            report = json.loads((Path(__file__).resolve().parent / "data" / "growth_report.json").read_text(encoding="utf-8"))
+            if isinstance(report.get("suggested_reel_share"), (int, float)):
+                return max(0.5, min(0.9, float(report["suggested_reel_share"])))
+        except (OSError, ValueError):
+            pass
     try:
         return max(0.0, min(1.0, float(env.get("REEL_TARGET_SHARE", "0.8"))))
     except ValueError:

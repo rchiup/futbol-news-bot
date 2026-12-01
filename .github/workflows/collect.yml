@@ -141,6 +141,19 @@ jobs:
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
           META_AUTH_MODE: 'facebook'
           META_GRAPH_VERSION: 'v27.0'
+      - name: Collect read-only Instagram growth metrics (1/6/24/72 h)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python growth_metrics.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: 'v27.0'
+      - name: Evaluate de-duplicated alerts
+        if: always()
+        continue-on-error: true
+        run: python alerts.py
       - name: Publish operational summary
         if: always()
         # Confirmed = Instagram media id or platform URL; a provider ack is not success.
@@ -150,7 +163,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: editorial-log-${{ github.run_id }}-${{ github.run_attempt }}
-          path: output/logs/editorial.log
+          path: |
+            output/logs/editorial.log
+            output/logs/events.jsonl
           if-no-files-found: ignore
           retention-days: 14
       - name: Upload preview images
@@ -176,6 +191,9 @@ jobs:
           git add data/news.json data/queue.json data/engine_status.json data/health_v2.json
           if [ -f data/photo_bank.json ]; then git add data/photo_bank.json; fi
           if [ -f data/llm_free_usage.json ]; then git add data/llm_free_usage.json; fi
+          for file in data/metrics.json data/growth_report.json data/alerts.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football headlines and editorial queue"
             git stash push -u --keep-index -m "Temporary editorial outputs" || true
