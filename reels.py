@@ -40,7 +40,9 @@ def narration(item):
     return chunks
 
 def eligible(item):
-    return not item.get("match_result") and bool(item.get("photo_used")) and len(narration(item))>=2
+    # A verified photo is preferred, but a no-photo story still gets a
+    # native vertical typographic Reel instead of being forced to static.
+    return not item.get("match_result") and len(narration(item))>=2
 
 def frame(cover, chunk, item, index, count, destination, brand):
     accent=(205,255,75)

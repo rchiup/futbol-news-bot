@@ -33,6 +33,7 @@ import free_llm
 import scorecards
 import tennis_scorecards
 import reels
+import format_mix
 import platform_strategy
 import delivery_scheduler
 import publish_cooldowns
@@ -755,6 +756,14 @@ def format_due(queue, reference, kind, minutes):
     return True
 
 
+def reel_slot_open(queue, reference) -> bool:
+    if os.getenv("ENABLE_REELS", "").lower() != "true":
+        return False
+    last = format_mix.last_reel_at(queue)
+    gap = int(os.getenv("REEL_MIN_GAP_MINUTES", "8"))
+    return last is None or reference - last >= timedelta(minutes=gap)
+
+
 def run(reference: datetime | None = None, session=None) -> dict:
     reference = reference or now_utc()
     queue = load_queue()
@@ -1019,7 +1028,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if published_count >= allowed_this_run:
                 break
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
-            if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30)):
+            if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
                 break
             if str(item.get("id", "")).startswith("reel-launch-"):
                 continue  # Old one-off launch items are never republished.
@@ -1109,7 +1118,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     print(f"[PHOTO] Using original typographic cover: {item['id']}")
                 if (os.getenv("REQUIRE_SUBJECT_PHOTO", "").lower() == "true"
                         and not item.get("portrait_used") and not item.get("match_result")
-                        and not (os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30))):
+                        and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference))):
                     print(f"[PHOTO] Waiting for a verified subject portrait: {item['id']}")
                     continue
                 photo_required_missing = REQUIRE_PHOTO and not item.get("match_result") and not item.get("photo_used")
@@ -1128,7 +1137,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 crosspost_base_caption = caption
                 caption = append_promotion(platform_strategy.instagram_caption(item, caption), item)
                 video_path = None
-                if not item.get("match_result") and os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30) and (reels.eligible(item) or (photo_required_missing and len(reels.narration(item)) >= 2)):
+                chosen_format, format_reason = format_mix.choose(item, queue, reference, len(reels.narration(item)))
+                item["format_reason"] = format_reason
+                if chosen_format == "wait":
+                    continue  # video-priority story waits for the next Reel slot
+                if chosen_format == "reel":
                     try:
                         item["video_style"] = "instagram"
                         video_path = reels.render(item, path if not item.get("photo_used") else ROOT / "output" / "portraits" / (item["id"] + ".jpg"), ROOT / "output" / "reels" / (item["id"] + ".mp4"), BRAND)

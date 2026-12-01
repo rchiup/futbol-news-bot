@@ -95,6 +95,8 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID }}
           ENABLE_REELS: ${{ vars.ENABLE_REELS || 'true' }}
+          REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.8' }}
+          REEL_MIN_GAP_MINUTES: ${{ vars.REEL_MIN_GAP_MINUTES || '8' }}
           PIPER_MODEL: /home/runner/.cache/chao-piper/es_MX-ald-medium.onnx
           BRAND_NAME: ${{ vars.BRAND_NAME || 'CHAO FELICEVICH' }}
           # Raw RSS sentence + '(Medio)' reads like a bot; README already declared it off.
