@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-01T00:11:12.664659+00:00",
+  "checked_at_utc": "2026-12-01T00:20:11.085216+00:00",
   "local_hour": 21,
   "statuses": {
-    "published": 384,
+    "published": 385,
     "draft": 13,
     "awaiting_ai": 71,
     "needs_review": 240,
@@ -10,13 +10,13 @@
     "duplicate": 94
   },
   "fresh_candidates": 150,
-  "queued_new": 0,
-  "ai_generated": 2,
+  "queued_new": 1,
+  "ai_generated": 3,
   "preview_images": 5,
-  "published": 0,
+  "published": 1,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
-  "total_queue": 1159,
+  "total_queue": 1160,
   "per_run_cap": 3,
   "morning_day_cap": 72,
   "auto_publish_enabled": true,
@@ -36,10 +36,10 @@
     "last_success": "cloudflare",
     "providers": {
       "groq": {
-        "attempts": 4,
-        "success": 1,
-        "failures": 3,
-        "avg_latency_ms": 1996,
+        "attempts": 6,
+        "success": 2,
+        "failures": 4,
+        "avg_latency_ms": 1698,
         "avg_readability": 100.0,
         "last_error": "http_429"
       },
@@ -52,17 +52,17 @@
         "last_error": "invalid_output"
       },
       "cloudflare": {
-        "attempts": 5,
-        "success": 2,
-        "failures": 3,
-        "avg_latency_ms": 4918,
+        "attempts": 9,
+        "success": 4,
+        "failures": 5,
+        "avg_latency_ms": 4167,
         "avg_readability": 100.0,
         "last_error": "invalid_output"
       },
       "openrouter": {
-        "attempts": 3,
+        "attempts": 5,
         "success": 0,
-        "failures": 3,
+        "failures": 5,
         "avg_latency_ms": null,
         "avg_readability": null,
         "last_error": "invalid_output"
