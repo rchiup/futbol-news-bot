@@ -66,8 +66,10 @@ jobs:
               curl --fail --location --retry 2 --max-time 90 "$base/$file" -o "$file.tmp" && mv "$file.tmp" "$file" || exit 1
             fi
           done
-      - name: Run automated tests and save a health report
+      - name: Run fast safety tests and save a health report (full suite runs in CI)
         run: python diagnose_v2.py
+        env:
+          DIAGNOSE_FAST: '1'
       - name: Archive raw headlines (non-blocking, maximum 90s)
         run: timeout 90s python bot.py || echo "RSS archive unavailable; editorial engine continues"
       - name: Validate Meta account ID (never print secrets)
