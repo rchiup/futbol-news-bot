@@ -560,7 +560,7 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
     output = free_llm.generate(
         messages, session=session or requests,
         validator=lambda raw: validate_llm_copy(raw, item),
-        usage_path=ROOT / "data" / "llm_free_usage.json",
+        usage_path=QUEUE.parent / "llm_free_usage.json",
     )
     if output is None:
         return None
@@ -1191,7 +1191,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
              "ai_art_enabled": os.getenv("ENABLE_AI_ART", "").lower() == "true",
              "ai_image_provider_order": __import__("ai_art").enabled_providers(),
              "free_llm_providers": free_llm.providers(),
-             "free_llm_metrics": free_llm.summary(ROOT / "data" / "llm_free_usage.json")}
+             "free_llm_metrics": free_llm.summary(QUEUE.parent / "llm_free_usage.json")}
     print("[SUMMARY] " + json.dumps(stats))
     telemetry = {
         "checked_at_utc": iso(reference),
@@ -1200,7 +1200,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                      for status in ("published", "draft", "awaiting_ai", "needs_review", "publish_error", "duplicate")},
         **stats,
     }
-    (ROOT / "data" / "engine_status.json").write_text(
+    # Telemetry lives next to the queue so tests with a temporary queue never
+    # overwrite production heartbeat files (regression: 2026-12-01).
+    (QUEUE.parent / "engine_status.json").write_text(
         json.dumps(telemetry, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )

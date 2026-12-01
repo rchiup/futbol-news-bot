@@ -320,7 +320,7 @@ class EditorialTests(unittest.TestCase):
                 return MockAIResponse()
 
         client = MockAI()
-        with tempfile.TemporaryDirectory() as temp,              patch.object(editorial, "ROOT", Path(temp)),              patch.dict(os.environ, {"GROQ_API_KEY": "testing-groq-secret",
+        with tempfile.TemporaryDirectory() as temp,              patch.object(editorial, "ROOT", Path(temp)),              patch.object(editorial, "QUEUE", Path(temp) / "data" / "queue.json"),              patch.dict(os.environ, {"GROQ_API_KEY": "testing-groq-secret",
                                      "GEMINI_API_KEY": "", "CEREBRAS_API_KEY": "",
                                      "OPENROUTER_API_KEY": "",
                                      "OPENAI_API_KEY": "testing-openai-secret"}):
