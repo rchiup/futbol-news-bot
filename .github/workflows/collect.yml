@@ -42,11 +42,22 @@ jobs:
         with:
           path: ~/.cache/chao-piper
           key: piper-es-MX-ald-medium-v1
+      - name: Cache offline Latin-Spanish Kokoro voice
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/chao-kokoro
+          key: kokoro-v1.0-int8
       - name: Install free local Reel rendering tools
         continue-on-error: true
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-          pip install 'piper-tts>=1.3,<2' 'edge-tts>=7.2,<8'
+          pip install 'piper-tts>=1.3,<2' 'edge-tts>=7.2,<8' 'kokoro-onnx>=0.4,<1' 'soundfile>=0.12,<1'
+          mkdir -p ~/.cache/chao-kokoro
+          for file in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
+            if [ ! -s ~/.cache/chao-kokoro/$file ]; then
+              curl --fail --location --retry 2 --max-time 180 "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$file" -o ~/.cache/chao-kokoro/$file.tmp && mv ~/.cache/chao-kokoro/$file.tmp ~/.cache/chao-kokoro/$file || true
+            fi
+          done
           mkdir -p ~/.cache/chao-piper
           cd ~/.cache/chao-piper
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/ald/medium
@@ -55,8 +66,10 @@ jobs:
               curl --fail --location --retry 2 --max-time 90 "$base/$file" -o "$file.tmp" && mv "$file.tmp" "$file" || exit 1
             fi
           done
-      - name: Run automated tests and save a health report
+      - name: Run fast safety tests and save a health report (full suite runs in CI)
         run: python diagnose_v2.py
+        env:
+          DIAGNOSE_FAST: '1'
       - name: Archive raw headlines (non-blocking, maximum 90s)
         run: timeout 90s python bot.py || echo "RSS archive unavailable; editorial engine continues"
       - name: Validate Meta account ID (never print secrets)
@@ -95,9 +108,14 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID }}
           ENABLE_REELS: ${{ vars.ENABLE_REELS || 'true' }}
+          REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.8' }}
+          REEL_MIN_GAP_MINUTES: ${{ vars.REEL_MIN_GAP_MINUTES || '8' }}
           PIPER_MODEL: /home/runner/.cache/chao-piper/es_MX-ald-medium.onnx
+          KOKORO_DIR: /home/runner/.cache/chao-kokoro
+          REEL_TTS_ORDER: ${{ vars.REEL_TTS_ORDER || 'edge,kokoro,piper' }}
           BRAND_NAME: ${{ vars.BRAND_NAME || 'CHAO FELICEVICH' }}
-          ENABLE_SOURCE_BRIEF: 'true' # conservative Spanish source-attributed fallback when free AI is unavailable
+          # Raw RSS sentence + '(Medio)' reads like a bot; README already declared it off.
+          ENABLE_SOURCE_BRIEF: ${{ vars.ENABLE_SOURCE_BRIEF || 'false' }}
           MAX_DRAFTS_PER_DAY: '180'
           MAX_DRAFTS_PER_RUN: '8'
           MORNING_POSTS_PER_RUN: ${{ vars.MORNING_POSTS_PER_RUN || '3' }}
@@ -127,42 +145,31 @@ jobs:
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
           META_AUTH_MODE: 'facebook'
           META_GRAPH_VERSION: 'v27.0'
+      - name: Collect read-only Instagram growth metrics (1/6/24/72 h)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python growth_metrics.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: 'v27.0'
+      - name: Evaluate de-duplicated alerts
+        if: always()
+        continue-on-error: true
+        run: python alerts.py
       - name: Publish operational summary
         if: always()
-        run: |
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json, collections
-          from pathlib import Path
-          print("## Delivery dashboard")
-          p = Path("data/queue.json")
-          if p.exists():
-              rows = json.loads(p.read_text())
-              print("| Platform | Confirmed | Failed | Pending/uncertain |")
-              print("|---|---:|---:|---:|")
-              print(f"| Instagram | {sum(bool(r.get('instagram_media_id')) for r in rows)} | {sum(r.get('status')=='publish_error' for r in rows)} | — |")
-              for platform in ("tiktok", "youtube"):
-                  states = collections.Counter(r.get("direct_"+platform+"_status") or r.get("zernio_"+platform+"_status") or r.get("buffer_"+platform+"_status") or "none" for r in rows)
-                  print(f"| {platform} | {states['published']+states['sent']} | {states['error']+states['failed']} | {sum(states[k] for k in ('pending','sending','submitting','check_required','processing','private'))} |")
-              print("\n### Queue states")
-              for k,v in collections.Counter(r.get("status","unknown") for r in rows).most_common():
-                  print(f"- {k}: {v}")
-              print("\n### Error classes")
-              for platform in ("tiktok","youtube"):
-                  errors=collections.Counter()
-                  for r in rows:
-                      for provider in ("zernio","buffer"):
-                          if r.get(provider+"_"+platform+"_status") in ("error","failed"):
-                              # Only stable known codes; no raw provider response or secrets.
-                              code=str(r.get(provider+"_"+platform+"_error","unknown"))
-                              errors[code if code in ("daily_limit","monthly_limit","rate_limit","quota","unknown") else "other"]+=1
-                  print(f"- {platform}: {dict(errors)}")
-          PY
+        # Confirmed = Instagram media id or platform URL; a provider ack is not success.
+        run: python delivery_state.py >> "$GITHUB_STEP_SUMMARY"
       - name: Upload editorial execution log
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: editorial-log-${{ github.run_id }}-${{ github.run_attempt }}
-          path: output/logs/editorial.log
+          path: |
+            output/logs/editorial.log
+            output/logs/events.jsonl
           if-no-files-found: ignore
           retention-days: 14
       - name: Upload preview images
@@ -188,6 +195,9 @@ jobs:
           git add data/news.json data/queue.json data/engine_status.json data/health_v2.json
           if [ -f data/photo_bank.json ]; then git add data/photo_bank.json; fi
           if [ -f data/llm_free_usage.json ]; then git add data/llm_free_usage.json; fi
+          for file in data/metrics.json data/growth_report.json data/alerts.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football headlines and editorial queue"
             git stash push -u --keep-index -m "Temporary editorial outputs" || true

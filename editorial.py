@@ -33,6 +33,8 @@ import free_llm
 import scorecards
 import tennis_scorecards
 import reels
+import format_mix
+import obs
 import platform_strategy
 import delivery_scheduler
 import publish_cooldowns
@@ -417,7 +419,9 @@ def ai_messages(item: dict) -> list[dict]:
         "sport": item.get("sport", "FUTBOL"),
         "original_title": item["title"],
         "rss_summary": item.get("description", ""),
-        "article_context": item.get("article_context", ""),
+        # Trimmed for free-tier token-per-minute limits (Groq 429s); the full
+        # context is still used by the deterministic fact checks.
+        "article_context": str(item.get("article_context", ""))[:2400],
         "source": item.get("source", ""),
         "published_at_utc": item.get("published_at", ""),
     }
@@ -560,7 +564,7 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
     output = free_llm.generate(
         messages, session=session or requests,
         validator=lambda raw: validate_llm_copy(raw, item),
-        usage_path=ROOT / "data" / "llm_free_usage.json",
+        usage_path=QUEUE.parent / "llm_free_usage.json",
     )
     if output is None:
         return None
@@ -753,6 +757,14 @@ def format_due(queue, reference, kind, minutes):
     return True
 
 
+def reel_slot_open(queue, reference) -> bool:
+    if os.getenv("ENABLE_REELS", "").lower() != "true":
+        return False
+    last = format_mix.last_reel_at(queue)
+    gap = int(os.getenv("REEL_MIN_GAP_MINUTES", "8"))
+    return last is None or reference - last >= timedelta(minutes=gap)
+
+
 def run(reference: datetime | None = None, session=None) -> dict:
     reference = reference or now_utc()
     queue = load_queue()
@@ -882,11 +894,20 @@ def run(reference: datetime | None = None, session=None) -> dict:
             ai_attempts += 1
             try:
                 result = draft_with_ai(item, session=session)
+            except free_llm.ContentRejected as exc:
+                # Models answered but the copy failed editorial checks twice:
+                # hold this story, keep drafting the others.
+                print(f"[AI] Editorial rejection item={item['id']}: {str(exc)[:160]}")
+                obs.event("generate", "blocked", story_id=item["id"], block_reason="llm_copy_failed_validation", next_action="needs_review")
+                item["status"] = "needs_review"
+                item["review_reason"] = "llm_copy_failed_validation"
+                continue
             except (requests.RequestException, ValueError, KeyError, IndexError) as exc:
                 print(f"[AI] WARNING item={item['id']}: {str(exc)[:160]}")
-                # Try another story after a validation failure, but avoid
-                # repeatedly calling every provider during an outage.
-                if ai_attempts >= 3:
+                obs.event("generate", "error", story_id=item["id"], error_code=str(exc)[:120], next_action="retry_next_run")
+                # Every provider is cooling down or failing: stop this run
+                # instead of hammering free quotas (circuit breakers persist).
+                if "Free LLMs unavailable" in str(exc) or ai_attempts >= 3:
                     ai_unavailable = True
         if result is None and os.getenv("ENABLE_SOURCE_BRIEF", "false").lower() == "true":
             result = draft_without_ai(item)
@@ -899,6 +920,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             continue
         item["ai_generated_at"] = iso(reference)
         item["status"] = "draft"
+        obs.event("generate", "ok", story_id=item["id"], provider=item.get("llm_provider"))
         generated += 1
 
     # Final result is materially different from pre-match fan coverage.
@@ -1010,7 +1032,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if published_count >= allowed_this_run:
                 break
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
-            if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30)):
+            if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
                 break
             if str(item.get("id", "")).startswith("reel-launch-"):
                 continue  # Old one-off launch items are never republished.
@@ -1021,6 +1043,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 item["quality_hold"] = problem
                 item["status"] = "needs_review"
                 print("[QUALITY] Instagram held: "+item["id"]+" "+problem)
+                obs.event("verify", "blocked", story_id=item["id"], platform="instagram", block_reason=problem, next_action="needs_review")
                 continue
             if missing_promised_media(item):
                 item["status"] = "needs_review"
@@ -1100,7 +1123,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     print(f"[PHOTO] Using original typographic cover: {item['id']}")
                 if (os.getenv("REQUIRE_SUBJECT_PHOTO", "").lower() == "true"
                         and not item.get("portrait_used") and not item.get("match_result")
-                        and not (os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30))):
+                        and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference))):
                     print(f"[PHOTO] Waiting for a verified subject portrait: {item['id']}")
                     continue
                 photo_required_missing = REQUIRE_PHOTO and not item.get("match_result") and not item.get("photo_used")
@@ -1119,13 +1142,19 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 crosspost_base_caption = caption
                 caption = append_promotion(platform_strategy.instagram_caption(item, caption), item)
                 video_path = None
-                if not item.get("match_result") and os.getenv("ENABLE_REELS", "").lower() == "true" and format_due(queue, reference, "reel", 30) and (reels.eligible(item) or (photo_required_missing and len(reels.narration(item)) >= 2)):
+                chosen_format, format_reason = format_mix.choose(item, queue, reference, len(reels.narration(item)))
+                item["format_reason"] = format_reason
+                obs.event("classify", chosen_format, story_id=item["id"], platform="instagram", block_reason=format_reason)
+                if chosen_format == "wait":
+                    continue  # video-priority story waits for the next Reel slot
+                if chosen_format == "reel":
                     try:
                         item["video_style"] = "instagram"
                         video_path = reels.render(item, path if not item.get("photo_used") else ROOT / "output" / "portraits" / (item["id"] + ".jpg"), ROOT / "output" / "reels" / (item["id"] + ".mp4"), BRAND)
                     except Exception as render_exc:
                         # Rendering failure is safe to fall back from: no Meta call occurred.
                         print(f"[REELS] Render unavailable: {type(render_exc).__name__}; publishing image")
+                        obs.event("render", "error", story_id=item["id"], error_code=f"{type(render_exc).__name__}: {render_exc}"[:120], next_action="publish_image")
                 if not video_path and photo_required_missing:
                     continue
                 if not video_path and (remaining_meta_slots <= 0 or (not item.get("match_result") and (editorial_cap_reached or remaining_meta_slots <= (8 if os.getenv("ENABLE_REELS", "").lower() == "true" else 0) or not format_due(queue, reference, "image", 10)))):
@@ -1164,6 +1193,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 item["status"] = "published"
                 item["posted_at"] = iso(reference)
                 item["instagram_media_id"] = media_id
+                obs.event("publish", "published", story_id=item["id"], platform="instagram", provider="meta",
+                          format=item.get("publish_format"))
                 already_posted.append(item)
                 remaining_meta_slots -= 1
                 published_count += 1
@@ -1179,6 +1210,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 diagnostic = f"http_{code}" if isinstance(code, int) else type(exc).__name__
                 item["error"] = diagnostic
                 print(f"[META] ERROR item={item['id']}: {diagnostic}")
+                obs.event("publish", "error", story_id=item["id"], platform="instagram", provider="meta",
+                          error_code=diagnostic, next_action="verify_before_retry")
     save_queue(queue)
     stats = {"fresh_candidates": len(fresh), "queued_new": added, "ai_generated": generated,
              "preview_images": rendered, "published": published_count,
@@ -1191,7 +1224,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
              "ai_art_enabled": os.getenv("ENABLE_AI_ART", "").lower() == "true",
              "ai_image_provider_order": __import__("ai_art").enabled_providers(),
              "free_llm_providers": free_llm.providers(),
-             "free_llm_metrics": free_llm.summary(ROOT / "data" / "llm_free_usage.json")}
+             "free_llm_metrics": free_llm.summary(QUEUE.parent / "llm_free_usage.json")}
     print("[SUMMARY] " + json.dumps(stats))
     telemetry = {
         "checked_at_utc": iso(reference),
@@ -1200,7 +1233,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                      for status in ("published", "draft", "awaiting_ai", "needs_review", "publish_error", "duplicate")},
         **stats,
     }
-    (ROOT / "data" / "engine_status.json").write_text(
+    # Telemetry lives next to the queue so tests with a temporary queue never
+    # overwrite production heartbeat files (regression: 2026-12-01).
+    (QUEUE.parent / "engine_status.json").write_text(
         json.dumps(telemetry, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )

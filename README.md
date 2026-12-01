@@ -17,6 +17,23 @@ By default, preview cards use the **original RSS headline** and status
 awaiting_ai. When a configured FREE LLM provider (Groq / Gemini / Cerebras / OpenRouter Free) is available, cards use Spanish headlines and
 short captions grounded ONLY in the RSS title and summary.
 
+## Transformación v6 — estabilidad, reels y crecimiento (01/12/2026)
+
+Diagnóstico con datos reales de `data/queue.json` (1.207 noticias, 411 posts en IG):
+
+| Problema (causa raíz) | Cambio |
+|---|---|
+| Groq falló 111/134 veces (429) y OpenRouter 40/40, pero seguían primeros en una rotación fija; los rechazos editoriales contaban como caídas y una sola noticia mala gastaba la cuota de todos | `free_llm.py` v2: salud persistente, circuit breaker con backoff exponencial (2→4→8 min… tope 6 h), ranking por disponibilidad, proveedores muertos al final, `ContentRejected` corta tras 2 rechazos, caché 24 h, prompt recortado |
+| Solo 14% de los posts eran Reels: candado de 1 reel cada 30 min y exigencia de foto | `format_mix.py`: meta 80/20 en 24 h móviles (`REEL_TARGET_SHARE`), estáticos solo para marcadores/tablas, temas prioritarios esperan el próximo cupo de Reel, gap mínimo `REEL_MIN_GAP_MINUTES` |
+| Subtítulos desincronizados (reparto proporcional por palabras), video casi estático, nombre del medio impreso en cada Reel | `reels.py` v3: TTS por frase (sincronía exacta), fondo con movimiento y texto fijo, gancho primero, palabras clave destacadas, zona segura multiplataforma, voz Kokoro offline con acento latino (es-419) como respaldo, QA de pausas/clipping/códec/plataformas |
+| El resumen contaba "sent" de Buffer como publicado | `delivery_state.py`: ciclo de vida por plataforma; publicado solo con id o URL de la plataforma |
+| Los tests sobrescribían `data/engine_status.json` (heartbeat falso) | Telemetría junto a `QUEUE`; test de regresión que compara hashes |
+| Sin métricas, alertas ni trazabilidad | `growth_metrics.py` (1/6/24/72 h, sin inventar ceros), `alerts.py` (sin spam), `obs.py` (eventos JSONL), `dashboard.py` + workflow de Pages |
+
+Variables nuevas (Settings → Variables): `REEL_TARGET_SHARE`, `REEL_MIN_GAP_MINUTES`, `REEL_TTS_ORDER`, `ADAPTIVE_MIX` (usa la proporción sugerida por las métricas cuando hay ≥20 posts por grupo), `ENABLE_SOURCE_BRIEF` (ahora `false` por defecto).
+
+Para ver el dashboard: Settings → Pages → Source: **GitHub Actions**, y correr *Dashboard (GitHub Pages)*. Es de solo lectura y no usa secretos.
+
 ## Calidad editorial (25/11/2026)
 
 - **Menos y mejor:** tope de 30 posts en 24 h (`MAX_POSTS_PER_DAY`), máximo 3 por medio cada 6 h y puntaje mínimo 24 (`MIN_PUBLISH_SCORE`) para que solo pasen noticias frescas de equipos/figuras relevantes.

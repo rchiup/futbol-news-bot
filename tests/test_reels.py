@@ -38,17 +38,67 @@ class ReelTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"),"FFmpeg not installed")
     def test_real_mp4_encoding(self):
         import wave, math, struct
-        item={"headline":"Resultado confirmado","caption":"El equipo ganó el partido por dos goles a uno. El delantero marcó el gol decisivo en la segunda parte.","photo_used":True}
-        def fake_voice(text,path):
-            self.assertEqual(text,item['caption'])
+        item={"id":"t1","headline":"Resultado confirmado","caption":"El equipo ganó el partido por dos goles a uno. El delantero marcó el gol decisivo en la segunda parte.","photo_used":True,"source":"Medio Secreto"}
+        spoken=[]
+        def fake_tts(text,path):
+            spoken.append(text)
+            seconds=0.4*len(text.split())
             with wave.open(str(path),"wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050)
-                w.writeframes(b"".join(struct.pack("<h",int(9000*math.sin(2*math.pi*440*i/22050))) for i in range(132300)))
+                w.writeframes(b"".join(struct.pack("<h",int(9000*math.sin(2*math.pi*440*i/22050))) for i in range(int(22050*seconds))))
         with tempfile.TemporaryDirectory() as tmp:
             cover=Path(tmp)/"cover.jpg"
             Image.new("RGB",(1080,1350),"navy").save(cover)
-            with patch.object(reels,"voice",side_effect=fake_voice):
+            with patch.dict(reels.ENGINES,{"fake":fake_tts}), patch.dict(os.environ,{"REEL_TTS_ORDER":"fake"}):
                 output=reels.render(item,cover,Path(tmp)/"reel.mp4","CHAO FELICEVICH")
             self.assertGreater(output.stat().st_size,1000)
-            self.assertEqual(item["reel_quality"]["version"],2)
-            self.assertGreater(item["reel_quality"]["mean_db"],-40)
+        q=item["reel_quality"]
+        self.assertEqual(q["version"],3)
+        self.assertGreater(q["mean_db"],-40)
+        self.assertEqual(" ".join(spoken)," ".join(reels.narration(item)))  # one TTS call per caption beat
+        self.assertEqual(len(q["caption_bounds_s"]),len(reels.narration(item))+1)
+        self.assertAlmostEqual(q["caption_bounds_s"][-1],q["duration"],delta=0.25)  # captions end with the voice
+        self.assertTrue(all(q["platforms"].values()))
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"),"FFmpeg not installed")
+    def test_long_pause_is_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)/"gap.mp4"
+            reels.command(["ffmpeg","-y","-v","error","-f","lavfi","-i","testsrc2=s=1080x1920:r=30:d=6",
+                           "-f","lavfi","-i","sine=f=300:d=2","-f","lavfi","-i","anullsrc=r=44100:cl=mono:d=2.5",
+                           "-f","lavfi","-i","sine=f=300:d=1.5","-filter_complex","[1][2][3]concat=n=3:v=0:a=1[a]",
+                           "-map","0:v","-map","[a]","-c:v","libx264","-pix_fmt","yuv420p","-c:a","aac","-shortest",str(out)])
+            with self.assertRaisesRegex(ValueError,"long pause"):
+                reels.validate_video(out)
+
+    def test_wrong_geometry_is_not_platform_compatible(self):
+        info={"streams":[{"codec_type":"video","codec_name":"h264","pix_fmt":"yuv420p","width":1080,"height":1350},
+                         {"codec_type":"audio","codec_name":"aac"}],"format":{"duration":"15"}}
+        self.assertFalse(any(reels.platform_compatibility(info).values()))
+        info["streams"][0]["height"]=1920
+        self.assertTrue(all(reels.platform_compatibility(info).values()))
+        info["format"]["duration"]="75"
+        self.assertFalse(reels.platform_compatibility(info)["youtube_shorts"])
+
+    def test_keywords_highlighted(self):
+        self.assertEqual(reels.highlights("El Barcelona ganó 3-1 al Madrid"),[False,True,False,True,False,True])
+        self.assertTrue(reels.highlights("Alexis Sánchez vuelve")[0])
+
+    def test_source_name_never_drawn(self):
+        item={"id":"x","headline":"Un titular","caption":"Una frase. Otra frase.","source":"Medio Secreto"}
+        import inspect
+        self.assertNotIn('item.get("source"',inspect.getsource(reels.text_layer))
+        layer=reels.text_layer("Una frase.",item,1,2,"CHAO FELICEVICH")
+        self.assertEqual(layer.size,(1080,1920))
+
+    def test_text_stays_inside_platform_safe_zone(self):
+        item={"id":"x","headline":"h","caption":"c"}
+        for i,chunk in enumerate(["Polémica en el Monumental por un penal","Arturo Vidal respondió con dureza a las críticas recibidas"]):
+            layer=reels.text_layer(chunk,item,i,2,"CHAO FELICEVICH")
+            box=layer.getchannel("A").getbbox()
+            self.assertGreaterEqual(box[1],reels.SAFE_TOP-2)
+            self.assertLessEqual(box[2],reels.SAFE_RIGHT+8)
+            self.assertLessEqual(box[3],1920-260)
+
+if __name__ == "__main__":
+    unittest.main()

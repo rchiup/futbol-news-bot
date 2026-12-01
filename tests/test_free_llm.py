@@ -121,8 +121,9 @@ class FreeLLMTests(unittest.TestCase):
             _, provider = free_llm.generate(MESSAGES, session=RoutingSession(),
                                             env=env, usage_path=self.usage)
             self.assertEqual(provider, "openrouter")
+            other = [MESSAGES[0], {"role": "user", "content": "Otra noticia distinta."}]
             with self.assertRaisesRegex(ValueError, "Free LLMs unavailable"):
-                free_llm.generate(MESSAGES, session=RoutingSession(),
+                free_llm.generate(other, session=RoutingSession(),
                                   env=env, usage_path=self.usage)
         self.assertEqual(free_llm.summary(self.usage)["providers"]["openrouter"]["attempts"], 1)
 
@@ -144,6 +145,65 @@ class FreeLLMTests(unittest.TestCase):
         on_disk = self.usage.read_text(encoding="utf-8")
         for key in ("groq-test", "gemini-test", "router-test", "cerebras-test"):
             self.assertNotIn(key, on_disk)
+
+
+    # --- Router v2 regressions (2026-12-01: Groq 111/134 failures, OpenRouter 0/40) ---
+
+    def test_repeated_429_opens_circuit_with_exponential_backoff(self):
+        stats = {"health": {}}
+        first = free_llm.record_outcome(stats, "groq", "err", now=0, code=429, retry_after="2")
+        self.assertEqual(first["open_until_utc"], 120)
+        second = free_llm.record_outcome(stats, "groq", "err", now=0, code=429)
+        self.assertEqual(second["open_until_utc"], 240)
+        for _ in range(10):
+            last = free_llm.record_outcome(stats, "groq", "err", now=0, code=429)
+        self.assertEqual(last["open_until_utc"], free_llm.MAX_COOLDOWN)
+        free_llm.record_outcome(stats, "groq", "ok", now=0)
+        self.assertEqual(stats["health"]["groq"]["open_until_utc"], 0)
+
+    def test_open_circuit_is_skipped_without_spending_quota(self):
+        session = RoutingSession(bad={"api.groq.com"})
+        free_llm.generate(MESSAGES, session=session, env=self.env, usage_path=self.usage)
+        session2 = RoutingSession()
+        other = [MESSAGES[0], {"role": "user", "content": "Otra noticia."}]
+        _, provider = free_llm.generate(other, session=session2, env=self.env, usage_path=self.usage)
+        self.assertEqual(provider, "gemini")
+        self.assertFalse(any("api.groq.com" in c[0] for c in session2.calls))
+
+    def test_content_rejection_does_not_trip_breaker_and_stops_after_two(self):
+        def reject(_):
+            raise ValueError("Telegraphic headline")
+        session = RoutingSession()
+        with self.assertRaises(free_llm.ContentRejected):
+            free_llm.generate(MESSAGES, session=session, env=self.env,
+                              usage_path=self.usage, validator=reject)
+        self.assertEqual(len(session.calls), 2)  # not all four providers
+        stats = free_llm.state(self.usage)
+        self.assertEqual(stats["health"]["groq"]["consecutive_errors"], 0)
+        self.assertEqual(stats["health"]["groq"]["open_until_utc"], 0)
+        self.assertEqual(free_llm.summary(self.usage)["providers"]["groq"]["rejections"], 1)
+
+    def test_systematically_failing_provider_is_demoted(self):
+        stats = {"health": {"openrouter": {"recent": ["err"] * 15, "consecutive_errors": 0, "open_until_utc": 0},
+                            "groq": {"recent": ["ok", "err"] * 5, "consecutive_errors": 0, "open_until_utc": 0}}}
+        order = free_llm.ranked(["openrouter", "gemini", "groq"], stats, now=0)
+        self.assertEqual(order[-1], "openrouter")
+        self.assertEqual(order[0], "gemini")  # equal availability -> configured order
+        self.assertTrue(free_llm.is_dead(stats, "openrouter"))
+
+    def test_health_survives_daily_quota_reset(self):
+        self.usage.write_text(json.dumps({"date_utc": "2000-01-01", "providers": {"groq": {"attempts": 999}},
+                                          "health": {"groq": {"recent": ["err"], "consecutive_errors": 1, "open_until_utc": 5}}}))
+        stats = free_llm.state(self.usage)
+        self.assertEqual(stats["providers"], {})
+        self.assertEqual(stats["health"]["groq"]["consecutive_errors"], 1)
+
+    def test_cached_answer_is_reused_after_interrupted_run(self):
+        free_llm.generate(MESSAGES, session=RoutingSession(), env=self.env, usage_path=self.usage)
+        session = RoutingSession()
+        out, provider = free_llm.generate(MESSAGES, session=session, env=self.env, usage_path=self.usage)
+        self.assertEqual(out["headline"], GOOD["headline"])
+        self.assertEqual(session.calls, [])
 
 
 if __name__ == "__main__":

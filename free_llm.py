@@ -53,8 +53,24 @@ def state(path=USAGE):
         result = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         result = {}
-    if not isinstance(result, dict) or result.get("date_utc") != today:
-        return {"date_utc": today, "providers": {}, "last_success": None}
+    if not isinstance(result, dict):
+        result = {}
+    health = result.get("health") if isinstance(result.get("health"), dict) else {}
+    cache = result.get("cache") if isinstance(result.get("cache"), dict) else {}
+    if result.get("date_utc") != today:
+        # Daily quota counters reset; circuit-breaker health and cache persist.
+        return {"date_utc": today, "providers": {}, "last_success": None,
+                "health": health, "cache": cache}
+    result["health"] = health
+    result.setdefault("cache", cache)
+    # One-time migration: seed breaker history from today's counters so a
+    # provider already failing 40/40 is demoted immediately.
+    for name, values in result.get("providers", {}).items():
+        if name not in health and isinstance(values, dict):
+            ok = min(HEALTH_WINDOW, int(values.get("success", 0)))
+            err = min(HEALTH_WINDOW - ok, int(values.get("failures", 0)))
+            health[name] = {"recent": ["err"] * err + ["ok"] * ok,
+                            "consecutive_errors": 0, "open_until_utc": 0}
     return result
 
 
@@ -64,6 +80,103 @@ def save(data, path=USAGE):
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     tmp.replace(path)
+
+
+class ContentRejected(ValueError):
+    """The provider answered, but the copy failed editorial validation.
+
+    This is a property of the story/output, not a provider outage, so it
+    must not trip the provider circuit breaker.
+    """
+
+
+HEALTH_WINDOW = 40
+DEAD_AFTER = 12          # recent provider errors with zero successes -> demoted
+BREAKER_THRESHOLD = 3    # consecutive provider errors before the circuit opens
+MAX_COOLDOWN = 6 * 3600
+CACHE_TTL = 24 * 3600
+CACHE_MAX = 200
+MAX_REJECTIONS_PER_STORY = 2
+
+
+def _health(stats, name):
+    h = stats.setdefault("health", {}).setdefault(name, {})
+    h.setdefault("recent", [])
+    h.setdefault("consecutive_errors", 0)
+    h.setdefault("open_until_utc", 0)
+    return h
+
+
+def record_outcome(stats, name, outcome, now=None, code=None, retry_after=None):
+    """outcome: ok | err | rej. Opens the breaker with exponential backoff."""
+    now = time.time() if now is None else now
+    h = _health(stats, name)
+    h["recent"] = (h["recent"] + [outcome])[-HEALTH_WINDOW:]
+    if outcome == "ok":
+        h["consecutive_errors"] = 0
+        h["open_until_utc"] = 0
+        return h
+    if outcome == "rej":
+        return h
+    h["consecutive_errors"] += 1
+    n = h["consecutive_errors"]
+    cooldown = 0
+    if code in (401, 403):
+        cooldown = 86400
+    elif code == 429:
+        hinted = int(retry_after) if str(retry_after or "").strip().isdigit() else 0
+        cooldown = max(hinted, 120 * 2 ** (n - 1))
+    elif n >= BREAKER_THRESHOLD:
+        cooldown = 300 * 2 ** (n - BREAKER_THRESHOLD)
+    if cooldown:
+        h["open_until_utc"] = int(now + min(MAX_COOLDOWN, cooldown))
+    return h
+
+
+def health_score(stats, name):
+    """Laplace-smoothed availability; content rejections are neutral."""
+    recent = _health(stats, name)["recent"]
+    ok = recent.count("ok")
+    err = recent.count("err")
+    return (ok + 1) / (ok + err + 2)
+
+
+def is_dead(stats, name):
+    recent = _health(stats, name)["recent"]
+    tail = recent[-DEAD_AFTER:]
+    return len(tail) >= DEAD_AFTER and "ok" not in tail and tail.count("err") >= DEAD_AFTER - 2
+
+
+def ranked(options, stats, now=None):
+    """Healthy providers first (by availability), dead ones last, open breakers out."""
+    now = time.time() if now is None else now
+    usable = [n for n in options if _health(stats, n)["open_until_utc"] <= now]
+    live = [n for n in usable if not is_dead(stats, n)]
+    dead = [n for n in usable if is_dead(stats, n)]
+    order = {n: i for i, n in enumerate(options)}
+    live.sort(key=lambda n: (-round(health_score(stats, n), 1), order[n]))
+    return live + dead
+
+
+def cache_key(messages):
+    import hashlib
+    return hashlib.sha256(json.dumps(messages, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:24]
+
+
+def cache_get(stats, key, now=None):
+    now = time.time() if now is None else now
+    hit = stats.get("cache", {}).get(key)
+    if isinstance(hit, dict) and now - hit.get("at", 0) < CACHE_TTL and isinstance(hit.get("data"), dict):
+        return hit["provider"], hit["data"]
+    return None
+
+
+def cache_put(stats, key, provider, data, now=None):
+    now = time.time() if now is None else now
+    cache = stats.setdefault("cache", {})
+    cache[key] = {"at": int(now), "provider": provider, "data": data}
+    for old in sorted(cache, key=lambda k: cache[k].get("at", 0))[:-CACHE_MAX]:
+        cache.pop(old, None)
 
 
 def unfence(raw):
@@ -148,40 +261,46 @@ def one(name, messages, session=requests, env=None, validator=None,
     values = stats["providers"].setdefault(
         name, {"attempts": 0, "success": 0, "failures": 0,
                "latencies_ms": [], "quality": []})
+    values.setdefault("rejections", 0)
     if values["attempts"] >= CAPS[name]:
         raise ValueError("Local free-tier daily limit")
-    if values.get("blocked_until_utc", 0) > time.time():
+    if max(values.get("blocked_until_utc", 0), _health(stats, name)["open_until_utc"]) > time.time():
         raise ValueError("Provider temporarily unavailable; respecting retry cooldown")
     values["attempts"] += 1
     save(stats, path)  # Failed requests also consume a provider quota.
     start = time.monotonic()
     try:
         data = ask_one(name, messages, session=session, env=env)
-        if validator:
-            data = validator(data)
-        values["success"] += 1
-        values["latencies_ms"] = (values["latencies_ms"] +
-                                 [int((time.monotonic()-start)*1000)])[-30:]
-        values["quality"] = (values["quality"] + [score_text(data)])[-30:]
-        stats["last_success"] = name
-        return data
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
         values["failures"] += 1
         values["last_error"] = safe_error(exc)  # Never leak prompts/tokens.
-        if isinstance(exc, requests.HTTPError):
-            response = getattr(exc, "response", None)
-            code = getattr(response, "status_code", None)
-            if code in (401, 403, 410, 429, 503):
-                # Do not burn the remaining daily quota retrying unusable keys.
-                # The state is persisted across runs when the workflow commits it.
-                cooldown = 86400 if code in (401, 403) else (900 if code in (410, 503) else 3600)
-                retry = getattr(response, "headers", {}).get("Retry-After", "")
-                if code == 429 and str(retry).strip().isdigit():
-                    cooldown = max(60, min(86400, int(retry)))
-                values["blocked_until_utc"] = int(time.time()) + cooldown
-        raise
-    finally:
+        response = getattr(exc, "response", None)
+        code = getattr(response, "status_code", None)
+        retry = (getattr(response, "headers", None) or {}).get("Retry-After", "")
+        h = record_outcome(stats, name, "err", code=code, retry_after=retry)
+        values["blocked_until_utc"] = h["open_until_utc"]
         save(stats, path)
+        raise
+    latency = int((time.monotonic() - start) * 1000)
+    raw = data
+    if validator:
+        try:
+            data = validator(data)
+        except (ValueError, KeyError, IndexError, TypeError) as exc:
+            # The provider worked; the copy did not pass editorial checks.
+            values["rejections"] += 1
+            values["last_error"] = "content_rejected"
+            record_outcome(stats, name, "rej")
+            save(stats, path)
+            raise ContentRejected(str(exc)[:120]) from exc
+    values["success"] += 1
+    values["latencies_ms"] = (values["latencies_ms"] + [latency])[-30:]
+    values["quality"] = (values["quality"] + [score_text(data)])[-30:]
+    stats["last_success"] = name
+    record_outcome(stats, name, "ok")
+    cache_put(stats, cache_key(messages), name, raw)
+    save(stats, path)
+    return data
 
 
 def generate(messages, session=requests, env=None, validator=None,
@@ -189,13 +308,34 @@ def generate(messages, session=requests, env=None, validator=None,
     options = providers(env)
     if not options:
         return None
+    path = Path(usage_path) if usage_path else USAGE
+    stats = state(path)
+    hit = cache_get(stats, cache_key(messages))
+    if hit:
+        provider, raw = hit
+        try:
+            # Reuse a paid-for (quota) answer after an interrupted run.
+            return (validator(dict(raw)) if validator else dict(raw)), provider
+        except (ValueError, KeyError, IndexError, TypeError):
+            pass
     errors = []
-    for name in options:
+    rejections = 0
+    for name in ranked(options, stats):
         try:
             return one(name, messages, session=session, env=env,
                        validator=validator, usage_path=usage_path), name
+        except ContentRejected as exc:
+            errors.append(name + ":content_rejected")
+            rejections += 1
+            if rejections >= MAX_REJECTIONS_PER_STORY:
+                # Two independent models failed the same editorial checks:
+                # the story is the problem, stop burning free quota.
+                raise ContentRejected("Story rejected by editorial validation: " + ", ".join(errors)) from exc
         except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
             errors.append(name + ":" + safe_error(exc))
+    skipped = [n for n in options if n not in ranked(options, state(path))]
+    if skipped:
+        errors.append("cooling_down:" + "+".join(skipped))
     # Never use a paid service as rescue.
     raise ValueError("Free LLMs unavailable: " + ", ".join(errors))
 
@@ -213,6 +353,14 @@ def summary(usage_path=None):
             "failures": values.get("failures", 0),
             "avg_latency_ms": round(sum(times)/len(times)) if times else None,
             "avg_readability": round(sum(qualities)/len(qualities), 1) if qualities else None,
+            "rejections": values.get("rejections", 0),
             "last_error": values.get("last_error"),
         }
+    now = time.time()
+    for name, h in data.get("health", {}).items():
+        entry = out["providers"].setdefault(name, {"attempts": 0, "success": 0, "failures": 0})
+        recent = h.get("recent", [])
+        entry["recent_availability"] = round(health_score(data, name), 2) if recent else None
+        entry["circuit_open"] = h.get("open_until_utc", 0) > now
+        entry["demoted"] = is_dead(data, name)
     return out
