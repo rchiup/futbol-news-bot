@@ -88,8 +88,6 @@ jobs:
           ZAI_FREE_TIER_CONFIRMED: 'false'
           FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,cloudflare,openrouter,cerebras' }}
           ENABLE_REMBG: 'true'
-          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
-          YOUTUBE_DIRECT_ENABLED: "true"
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           BUFFER_YOUTUBE_CHANNEL_ID: "6b062ce18541f09ecb948793"
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -132,34 +130,8 @@ jobs:
           META_GRAPH_VERSION: 'v27.0'
       - name: Publish operational summary
         if: always()
-        run: |
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json, collections
-          from pathlib import Path
-          print("## Delivery dashboard")
-          p = Path("data/queue.json")
-          if p.exists():
-              rows = json.loads(p.read_text())
-              print("| Platform | Confirmed | Failed | Pending/uncertain |")
-              print("|---|---:|---:|---:|")
-              print(f"| Instagram | {sum(bool(r.get('instagram_media_id')) for r in rows)} | {sum(r.get('status')=='publish_error' for r in rows)} | — |")
-              for platform in ("tiktok", "youtube"):
-                  states = collections.Counter(r.get("direct_"+platform+"_status") or r.get("zernio_"+platform+"_status") or r.get("buffer_"+platform+"_status") or "none" for r in rows)
-                  print(f"| {platform} | {states['published']+states['sent']} | {states['error']+states['failed']} | {sum(states[k] for k in ('pending','sending','submitting','check_required','processing','private'))} |")
-              print("\n### Queue states")
-              for k,v in collections.Counter(r.get("status","unknown") for r in rows).most_common():
-                  print(f"- {k}: {v}")
-              print("\n### Error classes")
-              for platform in ("tiktok","youtube"):
-                  errors=collections.Counter()
-                  for r in rows:
-                      for provider in ("zernio","buffer"):
-                          if r.get(provider+"_"+platform+"_status") in ("error","failed"):
-                              # Only stable known codes; no raw provider response or secrets.
-                              code=str(r.get(provider+"_"+platform+"_error","unknown"))
-                              errors[code if code in ("daily_limit","monthly_limit","rate_limit","quota","unknown") else "other"]+=1
-                  print(f"- {platform}: {dict(errors)}")
-          PY
+        # Confirmed = Instagram media id or platform URL; a provider ack is not success.
+        run: python delivery_state.py >> "$GITHUB_STEP_SUMMARY"
       - name: Upload editorial execution log
         if: always()
         uses: actions/upload-artifact@v4
