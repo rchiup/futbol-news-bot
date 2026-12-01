@@ -2,7 +2,7 @@
   "date_utc": "2026-12-01",
   "providers": {
     "groq": {
-      "attempts": 196,
+      "attempts": 197,
       "success": 40,
       "failures": 142,
       "latencies_ms": [
@@ -69,9 +69,9 @@
         100,
         100
       ],
-      "last_error": "http_429",
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796163498,
-      "rejections": 14
+      "rejections": 15
     },
     "gemini": {
       "attempts": 20,
@@ -169,7 +169,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "ok",
@@ -205,7 +204,8 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1796163498
