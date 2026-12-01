@@ -2,11 +2,10 @@
   "date_utc": "2026-12-01",
   "providers": {
     "groq": {
-      "attempts": 162,
-      "success": 31,
-      "failures": 126,
+      "attempts": 164,
+      "success": 32,
+      "failures": 127,
       "latencies_ms": [
-        1400,
         1951,
         1487,
         1786,
@@ -35,12 +34,12 @@
         2755,
         3214,
         2816,
-        1950
+        1950,
+        1889
       ],
       "quality": [
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -60,6 +59,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -69,8 +69,8 @@
         100,
         100
       ],
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796147467,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796148894,
       "rejections": 5
     },
     "gemini": {
@@ -167,8 +167,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -205,10 +203,12 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796147467
+      "open_until_utc": 1796148894
     },
     "gemini": {
       "recent": [
@@ -329,5 +329,30 @@
       "open_until_utc": 0
     }
   },
-  "cache": {}
+  "cache": {
+    "3c5ecd99962802147be570bb": {
+      "at": 1796148267,
+      "provider": "groq",
+      "data": {
+        "headline": "Hernán Mastrángelo dirigirá la semifinal River vs Independiente",
+        "caption": "El árbitro Hernán Mastrángelo será el juez principal del clásico de semifinal del Clausura entre River y Independiente este domingo a las 19 en el Monumental. El árbitro ha dirigido 17 partidos oficiales del CARP con un 64,71% de efectividad y en los últimos siete encuentros River ganó seis y empató uno, lo que tranquiliza al equipo de Leonardo Ponzio.",
+        "visual_subject": "Hernán Mastrángelo",
+        "personas": [
+          "Hernán Mastrángelo",
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River Plate",
+          "Independiente"
+        ],
+        "competicion": [
+          "Clausura",
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    }
+  }
 }
