@@ -88,6 +88,8 @@ jobs:
           ZAI_FREE_TIER_CONFIRMED: 'false'
           FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,cloudflare,openrouter,cerebras' }}
           ENABLE_REMBG: 'true'
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_DIRECT_ENABLED: "true"
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           BUFFER_YOUTUBE_CHANNEL_ID: "6b062ce18541f09ecb948793"
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -139,8 +141,8 @@ jobs:
               print("|---|---:|---:|---:|")
               print(f"| Instagram | {sum(bool(r.get('instagram_media_id')) for r in rows)} | {sum(r.get('status')=='publish_error' for r in rows)} | — |")
               for platform in ("tiktok", "youtube"):
-                  states = collections.Counter(r.get("zernio_"+platform+"_status") or r.get("buffer_"+platform+"_status") or "none" for r in rows)
-                  print(f"| {platform} | {states['published']+states['sent']} | {states['error']+states['failed']} | {sum(states[k] for k in ('pending','sending','submitting','check_required'))} |")
+                  states = collections.Counter(r.get("direct_"+platform+"_status") or r.get("zernio_"+platform+"_status") or r.get("buffer_"+platform+"_status") or "none" for r in rows)
+                  print(f"| {platform} | {states['published']+states['sent']} | {states['error']+states['failed']} | {sum(states[k] for k in ('pending','sending','submitting','check_required','processing','private'))} |")
               print("\n### Queue states")
               for k,v in collections.Counter(r.get("status","unknown") for r in rows).most_common():
                   print(f"- {k}: {v}")
