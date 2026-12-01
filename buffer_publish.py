@@ -167,12 +167,16 @@ def buffer_youtube(item, video_url, caption, session=requests, persist=None):
 def crosspost(item, video_url, caption, session=requests, persist=None, platforms=("tiktok","youtube")):
     # Keep each platform and provider independent; never retry an ambiguous POST.
     import zernio_publish
+    import youtube_direct
     from platform_strategy import crosspost_caption
     for platform, fallback in (("tiktok", buffer_tiktok), ("youtube", buffer_youtube)):
-        if platform not in platforms or item.get("buffer_"+platform+"_status") or item.get("zernio_"+platform+"_status"):
+        if platform not in platforms or any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio","direct")):
             continue
         try:
             tailored = crosspost_caption(item, caption, platform)
+            if platform == "youtube" and youtube_direct.configured() and os.getenv("YOUTUBE_DIRECT_ENABLED","").lower()=="true":
+                youtube_direct.submit(item, video_url, tailored, session, persist)
+                continue
             outcome = zernio_publish.submit(item, platform, video_url, tailored, session, persist) if cooldown.available("zernio") else "not_submitted"
             if outcome == "not_submitted" or (outcome == "submitted" and item.get("zernio_"+platform+"_status") in {"failed","error","rejected"} and not item.get("zernio_"+platform+"_url") and item.get("zernio_"+platform+"_error") == "provider_failure"):
                 fallback(item, video_url, tailored, session, persist)
