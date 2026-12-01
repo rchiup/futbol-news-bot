@@ -417,7 +417,9 @@ def ai_messages(item: dict) -> list[dict]:
         "sport": item.get("sport", "FUTBOL"),
         "original_title": item["title"],
         "rss_summary": item.get("description", ""),
-        "article_context": item.get("article_context", ""),
+        # Trimmed for free-tier token-per-minute limits (Groq 429s); the full
+        # context is still used by the deterministic fact checks.
+        "article_context": str(item.get("article_context", ""))[:2400],
         "source": item.get("source", ""),
         "published_at_utc": item.get("published_at", ""),
     }
@@ -882,11 +884,18 @@ def run(reference: datetime | None = None, session=None) -> dict:
             ai_attempts += 1
             try:
                 result = draft_with_ai(item, session=session)
+            except free_llm.ContentRejected as exc:
+                # Models answered but the copy failed editorial checks twice:
+                # hold this story, keep drafting the others.
+                print(f"[AI] Editorial rejection item={item['id']}: {str(exc)[:160]}")
+                item["status"] = "needs_review"
+                item["review_reason"] = "llm_copy_failed_validation"
+                continue
             except (requests.RequestException, ValueError, KeyError, IndexError) as exc:
                 print(f"[AI] WARNING item={item['id']}: {str(exc)[:160]}")
-                # Try another story after a validation failure, but avoid
-                # repeatedly calling every provider during an outage.
-                if ai_attempts >= 3:
+                # Every provider is cooling down or failing: stop this run
+                # instead of hammering free quotas (circuit breakers persist).
+                if "Free LLMs unavailable" in str(exc) or ai_attempts >= 3:
                     ai_unavailable = True
         if result is None and os.getenv("ENABLE_SOURCE_BRIEF", "false").lower() == "true":
             result = draft_without_ai(item)

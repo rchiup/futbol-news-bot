@@ -97,7 +97,8 @@ jobs:
           ENABLE_REELS: ${{ vars.ENABLE_REELS || 'true' }}
           PIPER_MODEL: /home/runner/.cache/chao-piper/es_MX-ald-medium.onnx
           BRAND_NAME: ${{ vars.BRAND_NAME || 'CHAO FELICEVICH' }}
-          ENABLE_SOURCE_BRIEF: 'true' # conservative Spanish source-attributed fallback when free AI is unavailable
+          # Raw RSS sentence + '(Medio)' reads like a bot; README already declared it off.
+          ENABLE_SOURCE_BRIEF: ${{ vars.ENABLE_SOURCE_BRIEF || 'false' }}
           MAX_DRAFTS_PER_DAY: '180'
           MAX_DRAFTS_PER_RUN: '8'
           MORNING_POSTS_PER_RUN: ${{ vars.MORNING_POSTS_PER_RUN || '3' }}
