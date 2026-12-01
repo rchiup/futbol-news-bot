@@ -1,11 +1,11 @@
 {
-  "checked_at_utc": "2026-12-01T00:01:26.747005+00:00",
+  "checked_at_utc": "2026-12-01T00:04:32.551072+00:00",
   "local_hour": 21,
   "statuses": {
     "published": 384,
-    "draft": 9,
-    "awaiting_ai": 81,
-    "needs_review": 234,
+    "draft": 13,
+    "awaiting_ai": 73,
+    "needs_review": 238,
     "publish_error": 28,
     "duplicate": 94
   },
@@ -13,8 +13,8 @@
   "queued_new": 0,
   "ai_generated": 8,
   "preview_images": 5,
-  "published": 1,
-  "duplicates_suppressed": 3,
+  "published": 0,
+  "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
   "total_queue": 1159,
   "per_run_cap": 3,
@@ -36,18 +36,18 @@
     "last_success": "gemini",
     "providers": {
       "groq": {
-        "attempts": 1,
-        "success": 0,
-        "failures": 1,
-        "avg_latency_ms": null,
-        "avg_readability": null,
+        "attempts": 3,
+        "success": 1,
+        "failures": 2,
+        "avg_latency_ms": 1996,
+        "avg_readability": 100.0,
         "last_error": "http_429"
       },
       "gemini": {
-        "attempts": 8,
-        "success": 8,
+        "attempts": 15,
+        "success": 15,
         "failures": 0,
-        "avg_latency_ms": 1672,
+        "avg_latency_ms": 1338,
         "avg_readability": 100.0,
         "last_error": null
       }
