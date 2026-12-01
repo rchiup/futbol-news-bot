@@ -2,11 +2,10 @@
   "date_utc": "2026-12-01",
   "providers": {
     "groq": {
-      "attempts": 172,
-      "success": 35,
-      "failures": 131,
+      "attempts": 174,
+      "success": 36,
+      "failures": 132,
       "latencies_ms": [
-        3284,
         1611,
         2517,
         1619,
@@ -35,11 +34,11 @@
         1889,
         2054,
         3341,
-        2306
+        2306,
+        1458
       ],
       "quality": [
         100,
-        100,
         85,
         100,
         100,
@@ -67,10 +66,11 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "last_error": "http_429",
-      "blocked_until_utc": 1796151894,
+      "blocked_until_utc": 1796152535,
       "rejections": 6
     },
     "gemini": {
@@ -188,8 +188,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -205,10 +203,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796151894
+      "consecutive_errors": 1,
+      "open_until_utc": 1796152535
     },
     "gemini": {
       "recent": [
@@ -460,6 +460,25 @@
           "Prague",
           "Mönchengladbach"
         ]
+      }
+    },
+    "f9f3f969859b9c46bb8a4deb": {
+      "at": 1796152000,
+      "provider": "groq",
+      "data": {
+        "headline": "Martín Palermo se medirá a Boca en la final de la Copa Argentina",
+        "caption": "El exdelantero y ahora técnico del Titán, Martín Palermo, dirigirá a su equipo contra Boca Juniors en la final de la Copa Argentina. Para lograrlo, deberá romper la racha que lleva como DT frente al Xeneize, que nunca ha ganado desde el banquillo.",
+        "visual_subject": "Martín Palermo",
+        "personas": [
+          "Martín Palermo"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
       }
     }
   }
