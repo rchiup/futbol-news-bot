@@ -1,96 +1,288 @@
-"""Reusable vertical video renderer: local TTS, Pillow captions, FFmpeg H.264."""
-from pathlib import Path
-import os
+"""Vertical sports Reels v3: per-beat TTS, layered motion, synced captions, QA.
+
+Design decisions (2026-12-01):
+- Captions are synced by construction: every caption beat is synthesised
+  separately and its real audio duration becomes the scene length. The old
+  renderer spoke one long clip and split it proportionally by word count,
+  which drifted on long names and numbers.
+- Background and text are separate layers. Only the photo/background moves
+  (zoom in/out, pans, varied per scene), captions stay rock-steady and
+  pop in, so the video never looks like a static slide or a zoomed screenshot.
+- Scene 1 is the hook: no logo intro, category tag + largest type.
+- Key words (names, numbers, scores) are highlighted in the accent colour.
+- Everything sits inside the safe zone shared by Reels, TikTok and Shorts
+  (top 220 px, bottom 420 px, right 150 px are covered by platform UI).
+- The source outlet name is never printed on the video (public-facing rule).
+- TTS chain is free/local-first: Edge neural (es-MX) -> Kokoro (offline,
+  es-419 phonemes) -> Piper (offline). Order via REEL_TTS_ORDER.
+- FFmpeg only; Remotion/Motion Canvas would add Node + headless Chrome to
+  every run for effects FFmpeg already covers at this cadence.
+"""
+from __future__ import annotations
+
 import asyncio
+import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 import tempfile
-from PIL import Image, ImageDraw, ImageOps, ImageFilter
-from graphics import font, _wrap
-from platform_strategy import video_script, headline
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+from graphics import font as fallback_font
+from platform_strategy import debate_question, video_script
+
+W, H = 1080, 1920
+FPS = 30
+SAFE_LEFT, SAFE_RIGHT, SAFE_TOP, SAFE_BOTTOM = 72, W - 150, 220, H - 420
+ACCENT = (205, 255, 75)
+INK = (8, 13, 22)
+ASSETS = Path(__file__).resolve().parent / "assets" / "fonts"
+HANDLE = os.getenv("BRAND_HANDLE", "@chaofelicevich")
+QUALITY_VERSION = 3
+
+
+# ---------------------------------------------------------------- text ----
+
+def display_font(size: int):
+    try:
+        return ImageFont.truetype(str(ASSETS / "Anton-Regular.ttf"), size)
+    except OSError:
+        return fallback_font(size)
+
+
+def ui_font(size: int, weight: str = "ExtraBold"):
+    try:
+        f = ImageFont.truetype(str(ASSETS / "Montserrat[wght].ttf"), size)
+        try:
+            f.set_variation_by_name(weight)
+        except (OSError, ValueError, AttributeError):
+            pass
+        return f
+    except OSError:
+        return fallback_font(size)
+
+
+WEAK_END = {"el", "la", "los", "las", "de", "del", "al", "a", "y", "e", "o", "que", "en", "con", "por",
+            "para", "tras", "su", "sus", "un", "una", "ya", "aunque", "pero", "ante", "sin", "se", "lo", "le", "mientras"}
+
+
+def split_beats(sentence: str, max_words: int = 7) -> list[str]:
+    """Caption beats of <=7 words that end on a natural phrase boundary."""
+    tokens = sentence.split()
+    beats = []
+    while len(tokens) > max_words:
+        cut = None
+        # 1) a comma/semicolon inside the window, 2) a non-weak last word.
+        for i in range(min(max_words, len(tokens) - 2), 2, -1):
+            if tokens[i - 1].endswith((",", ";", ":")):
+                cut = i
+                break
+        if cut is None:
+            for i in range(min(max_words, len(tokens) - 2), 2, -1):
+                if tokens[i - 1].lower().strip(",.;:") not in WEAK_END:
+                    cut = i
+                    break
+        cut = cut or max_words
+        beats.append(" ".join(tokens[:cut]))
+        tokens = tokens[cut:]
+    if tokens:
+        if beats and len(tokens) <= 2 and len(beats[-1].split()) + len(tokens) <= max_words + 2:
+            beats[-1] += " " + " ".join(tokens)  # no orphan "su postura." beat
+        else:
+            beats.append(" ".join(tokens))
+    return beats
+
 
 def narration(item):
-    # Use the already validated Spanish caption, never generate additional facts.
-    raw = video_script(item) if item.get("video_style") == "tiktok" else str(item.get("caption") or item.get("headline") or "")
+    """Spoken/caption beats from already validated copy only (no new facts).
+
+    Every platform now uses the hook-first script: the validated headline
+    opens when it adds information (A/B variant), then the caption facts.
+    """
+    raw = video_script(item) if item.get("caption") else str(item.get("headline") or "")
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
-    sentences = re.split(r"(?<=[.!?])\s+", text)
-    selected=[]
-    for sentence in sentences:
-        if not sentence.strip(): continue
-        if len((" ".join(selected+[sentence])).split()) > 68:
+    selected = []
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if not sentence.strip():
+            continue
+        if len((" ".join(selected + [sentence])).split()) > 64:
             break
         selected.append(sentence)
     if not selected:
-        selected=[str(item.get("headline") or "").strip()]
-    # Short caption chunks; narration is synthesized continuously.
-    words=" ".join(selected).split()
-    # Prefer complete sentence boundaries, preserving every spoken word.
-    chunks=[]
-    for sentence in re.split(r"(?<=[.!?])\s+", " ".join(words)):
-        tokens=sentence.split()
-        while len(tokens)>8:
-            size=6 if len(tokens)>10 else len(tokens)//2
-            chunks.append(" ".join(tokens[:size]))
-            tokens=tokens[size:]
-        if tokens:
-            chunks.append(" ".join(tokens))
-    return chunks
+        selected = [str(item.get("headline") or "").strip()]
+    chunks = []
+    for sentence in selected:
+        chunks.extend(split_beats(sentence))
+    return [c for c in chunks if c]
+
 
 def eligible(item):
     # A verified photo is preferred, but a no-photo story still gets a
     # native vertical typographic Reel instead of being forced to static.
-    return not item.get("match_result") and len(narration(item))>=2
+    return not item.get("match_result") and len(narration(item)) >= 2
+
+
+KEY_WORD = re.compile(r"^(?:\d[\d.,:-]*|[A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñü'-]{2,})[.,;:!?]?$")
+
+
+def highlights(chunk: str) -> list[bool]:
+    """Highlight numbers/scores and proper names (not the sentence opener)."""
+    words = chunk.split()
+    marks = []
+    for i, word in enumerate(words):
+        is_key = bool(KEY_WORD.match(word))
+        if i == 0 and not word[0].isdigit():
+            is_key = is_key and len(words) > 1 and bool(KEY_WORD.match(words[1]))
+        marks.append(is_key)
+    return marks
+
+
+def layout_words(draw, words, fnt, limit):
+    lines, current = [], []
+    for word in words:
+        trial = " ".join(w for w, _ in current + [(word, False)])
+        if current and draw.textlength(trial, font=fnt) > limit:
+            lines.append(current)
+            current = []
+        current.append((word, False))
+    if current:
+        lines.append(current)
+    return lines
+
+
+def tag_for(item) -> str:
+    text = " ".join(str(item.get(k) or "") for k in ("headline", "title", "caption")).lower()
+    for pattern, label in ((r"\b(?:var|penal|polémic|expuls|árbitr)", "POLÉMICA"),
+                           (r"\b(?:fichaje|traspaso|ficha|renueva|contrato)", "MERCADO"),
+                           (r"\b(?:lesi[oó]n|lesionad|baja)", "LESIÓN"),
+                           (r"\b(?:campe[oó]n|t[ií]tulo|corona)", "CAMPEÓN"),
+                           (r"\b(?:la roja|chilen|colo[- ]colo|universidad de chile|alexis|vidal)", "CHILE")):
+        if re.search(pattern, text):
+            return label
+    return "ÚLTIMA HORA"
+
+
+# -------------------------------------------------------------- layers ----
+
+def background(cover, item) -> Image.Image:
+    """Full-bleed photo (oversized for camera moves) or original typographic art."""
+    bw, bh = int(W * 1.25), int(H * 1.25)
+    if item.get("photo_used") and not item.get("match_result") and cover and Path(cover).exists():
+        with Image.open(cover) as src:
+            im = ImageOps.fit(ImageOps.exif_transpose(src).convert("RGB"), (bw, bh), centering=(.5, .3))
+    else:
+        im = Image.new("RGB", (bw, bh), (10, 18, 30))
+        d = ImageDraw.Draw(im)
+        seed = int(hashlib.sha256(str(item.get("id", "")).encode()).hexdigest()[:6], 16)
+        for x in range(-bh, bw + bh, 120):
+            d.polygon([(x, 0), (x + 46, 0), (x + 46 + bh * .55, bh), (x + bh * .55, bh)], fill=(14, 26, 40))
+        sport = str(item.get("sport") or "DEPORTES").upper()
+        big = display_font(420)
+        for row in range(4):
+            d.text((-60 - (seed % 200) + row * 90, 260 + row * 520), sport, font=big, fill=(18, 32, 48))
+        if item.get("match_result") and cover and Path(cover).exists():
+            with Image.open(cover) as src:
+                panel = ImageOps.contain(src.convert("RGB"), (int(bw * .8), int(bh * .45)))
+                im.paste(panel, ((bw - panel.width) // 2, int(bh * .2)))
+    shade = Image.new("RGBA", (bw, bh))
+    sd = ImageDraw.Draw(shade)
+    for y in range(bh):
+        top = 200 * max(0.0, 1 - y / (bh * .22))
+        bottom = 250 * max(0.0, (y - bh * .38) / (bh * .5))
+        sd.line((0, y, bw, y), fill=(5, 9, 16, int(min(245, max(top, bottom)))))
+    return Image.alpha_composite(im.convert("RGBA"), shade).convert("RGB")
+
+
+def text_layer(chunk, item, index, count, brand) -> Image.Image:
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    hook = index == 0
+    # Brand bug: small, top-left, never an intro card.
+    d.rounded_rectangle((SAFE_LEFT, SAFE_TOP, SAFE_LEFT + 58, SAFE_TOP + 58), radius=12, fill=ACCENT)
+    d.text((SAFE_LEFT + 29, SAFE_TOP + 30), "CF", font=ui_font(28), fill=INK, anchor="mm")
+    d.text((SAFE_LEFT + 76, SAFE_TOP + 6), brand, font=ui_font(30), fill="white")
+    d.text((SAFE_LEFT + 76, SAFE_TOP + 40), str(item.get("sport") or "DEPORTES").upper(), font=ui_font(22, "Bold"), fill=ACCENT)
+
+    shown = re.sub(r"[,;:]$", "", chunk.strip())  # a dangling comma reads like a typo on screen
+    words = shown.upper().split()
+    marks = highlights(shown)
+    limit = SAFE_RIGHT - SAFE_LEFT
+    size = 150 if hook else 118
+    while size > 64:
+        fnt = display_font(size)
+        lines = layout_words(d, words, fnt, limit)
+        if len(lines) <= (3 if hook else 3):
+            break
+        size -= 4
+    fnt = display_font(size)
+    lines = layout_words(d, words, fnt, limit)
+    line_h = int(size * 1.08)
+    block_h = line_h * len(lines)
+    y = int((SAFE_BOTTOM + 760) / 2 - block_h / 2) if not hook else 820
+    if hook:
+        tag = tag_for(item)
+        tw = d.textlength(tag, font=ui_font(34))
+        d.rounded_rectangle((SAFE_LEFT, y - 92, SAFE_LEFT + tw + 44, y - 30), radius=8, fill=ACCENT)
+        d.text((SAFE_LEFT + 22, y - 61), tag, font=ui_font(34), fill=INK, anchor="lm")
+    k = 0
+    for line in lines:
+        x = SAFE_LEFT
+        for word, _ in line:
+            colour = ACCENT if marks[k] else "white"
+            d.text((x, y), word, font=fnt, fill=colour, stroke_width=4, stroke_fill=INK)
+            x += d.textlength(word + " ", font=fnt)
+            k += 1
+        y += line_h
+    # Progress bar instead of a countdown: rewards watching to the end.
+    bar_y = SAFE_BOTTOM - 20
+    d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_RIGHT, bar_y + 8), radius=4, fill=(255, 255, 255, 70))
+    d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_LEFT + (SAFE_RIGHT - SAFE_LEFT) * (index + 1) / count, bar_y + 8), radius=4, fill=ACCENT)
+    if index == count - 1:
+        question = debate_question(item)
+        cta = question or "Síguenos para más"
+        d.text((SAFE_LEFT, bar_y + 34), cta.upper() if not question else cta, font=ui_font(36), fill="white")
+        d.text((SAFE_LEFT, bar_y + 86), HANDLE, font=ui_font(28, "SemiBold"), fill=ACCENT)
+    return layer
+
 
 def frame(cover, chunk, item, index, count, destination, brand):
-    accent=(205,255,75)
-    im=Image.new("RGB",(1080,1920),(9,15,24))
-    has_photo=bool(item.get("photo_used") and not item.get("match_result"))
-    if has_photo:
-        with Image.open(cover) as src:
-            im=ImageOps.fit(ImageOps.exif_transpose(src).convert("RGB"),(1080,1920),centering=(.5,.28))
-    overlay=Image.new("RGBA",im.size)
-    d=ImageDraw.Draw(overlay)
-    for y in range(1920):
-        alpha=int(min(245,max(0,185*(1-y/380),245*(y-650)/850)))
-        d.line((0,y,1080,y),fill=(5,10,18,alpha))
-    im=Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB")
-    d=ImageDraw.Draw(im)
-    if not has_photo:
-        # Native vertical composition: never embed a square headline card.
-        for x in range(-1000,1800,110):
-            d.line((x,340,x+700,1040),fill=(20,32,44),width=2)
-        d.text((70,360),str(item.get("sport","DEPORTES")).upper(),font=font(100),fill=(38,53,65))
-        if item.get("match_result"):
-            with Image.open(cover) as src:
-                panel=ImageOps.contain(src.convert("RGB"),(860,630))
-                im.paste(panel,((940-panel.width)//2,350))
-        else:
-            d.rectangle((72,650,220,662),fill=accent)
-            d.text((72,700),"EN DESARROLLO" if index else "ACTUALIDAD",font=font(44),fill=accent)
-    d.rounded_rectangle((65,215,129,279),radius=14,fill=accent)
-    d.text((97,247),"CF",font=font(32),fill=(9,15,24),anchor="mm")
-    d.text((150,219),brand,font=font(35),fill="white")
-    d.text((150,263),str(item.get("sport","DEPORTES")).upper(),font=font(25),fill=accent)
-    size=84
-    while size>44:
-        lines=_wrap(d,chunk.upper().split(),font(size),790)
-        if len(lines)<=3: break
-        size-=2
-    lines=_wrap(d,chunk.upper().split(),font(size),790)
-    y=1120-len(lines)*(size+10)//2
-    for i,line in enumerate(lines):
-        d.text((72,y),line,font=font(size),fill=accent if i==0 else "white",stroke_width=2,stroke_fill=(5,10,18))
-        y+=size+10
-    d.rectangle((72,1350,870,1355),fill=(55,68,77))
-    d.rectangle((72,1350,72+798*(index+1)/count,1355),fill=accent)
-    d.text((72,1380),str(item.get("source","")).upper()[:50],font=font(24),fill=(180,195,205))
-    im.save(destination)
+    """Composite still of one scene (used for previews and tests)."""
+    bg = background(cover, item)
+    off = ((bg.width - W) // 2, (bg.height - H) // 2)
+    still = bg.crop((off[0], off[1], off[0] + W, off[1] + H)).convert("RGBA")
+    still.alpha_composite(text_layer(chunk, item, index, count, brand))
+    still.convert("RGB").save(destination)
 
-def command(args,timeout=90,input_text=None):
-    return subprocess.run(args,input=input_text,text=True,check=True,capture_output=True,timeout=timeout).stdout
+
+MOTIONS = ("zoom_in", "pan_right", "zoom_out", "pan_left", "push_up")
+
+
+def motion_filter(mode: str, frames: int) -> str:
+    """zoompan expression on the 1.25x background; ends inside bounds."""
+    n = max(1, frames)
+    if mode == "zoom_in":
+        z, x, y = f"1+0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"
+    elif mode == "zoom_out":
+        z, x, y = f"1.12-0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"
+    elif mode == "pan_right":
+        z, x, y = "1.06", f"(iw-iw/zoom)*on/{n}", "ih/2-ih/zoom/2"
+    elif mode == "pan_left":
+        z, x, y = "1.06", f"(iw-iw/zoom)*(1-on/{n})", "ih/2-ih/zoom/2"
+    else:
+        z, x, y = "1.08", "iw/2-iw/zoom/2", f"(ih-ih/zoom)*(1-on/{n})"
+    return f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}"
+
+
+# ----------------------------------------------------------------- tts ----
+
+def command(args, timeout=90, input_text=None):
+    return subprocess.run(args, input=input_text, text=True, check=True, capture_output=True, timeout=timeout).stdout
+
 
 def spoken_text(text):
     """Latin American pronunciation overrides; never modify displayed captions."""
@@ -98,100 +290,210 @@ def spoken_text(text):
     return re.sub(r"\b(?:PSV|VAR|FIFA|UEFA|FC)\b", lambda m: names[m.group(0)], text)
 
 
-def voice(text,destination):
-    """Prefer neural Latin American narration; local Piper is the fallback."""
-    text = spoken_text(text)
-    async def neural():
-        import edge_tts
-        audio = destination.with_suffix(".mp3")
-        offsets = []
-        speech = edge_tts.Communicate(text, os.getenv("REEL_VOICE", "es-MX-JorgeNeural"), rate="+20%", boundary="WordBoundary")
-        with audio.open("wb") as f:
-            async for event in speech.stream():
-                if event["type"] == "audio":
-                    f.write(event["data"])
-                elif event["type"] == "WordBoundary":
-                    offsets.append(event["offset"] / 10_000_000)
-        return audio, offsets
-    try:
-        audio, offsets = asyncio.run(asyncio.wait_for(neural(), timeout=45))
-        command(["ffmpeg","-y","-v","error","-i",str(audio),"-af","silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB:stop_silence=0.18",str(destination)])
-        return []  # Silence compression changes word offsets; use proportional scene timing.
-    except Exception as exc:
-        print(f"[REEL] Neural voice unavailable ({type(exc).__name__}); using local voice")
-    model=os.getenv("PIPER_MODEL","")
+def _edge(text, destination):
+    import edge_tts
+
+    async def run():
+        mp3 = destination.with_suffix(".mp3")
+        await edge_tts.Communicate(text, os.getenv("REEL_VOICE", "es-MX-JorgeNeural"), rate="+18%").save(str(mp3))
+        return mp3
+    mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
+    command(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(destination)])
+
+
+def _kokoro(text, destination):
+    from kokoro_onnx import Kokoro
+    import soundfile
+    model_dir = Path(os.getenv("KOKORO_DIR", str(Path.home() / ".cache" / "chao-kokoro")))
+    engine = getattr(_kokoro, "engine", None)
+    if engine is None:
+        engine = Kokoro(str(model_dir / "kokoro-v1.0.int8.onnx"), str(model_dir / "voices-v1.0.bin"))
+        _kokoro.engine = engine
+    samples, rate = engine.create(text, voice=os.getenv("KOKORO_VOICE", "em_alex"),
+                                  speed=float(os.getenv("KOKORO_SPEED", "1.12")), lang="es-419")
+    soundfile.write(str(destination), samples, rate)
+
+
+def _piper(text, destination):
+    model = os.getenv("PIPER_MODEL", "")
     if not model or not Path(model).is_file() or not shutil.which("piper"):
         raise RuntimeError("Local Spanish voice unavailable")
-    command(["piper","--model",model,"--output_file",str(destination)],input_text=text)
-    accelerated=destination.with_name("faster.wav")
-    command(["ffmpeg","-y","-v","error","-i",str(destination),"-af","atempo=1.18,silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB:stop_silence=0.18",str(accelerated)])
-    accelerated.replace(destination)
-    return []
+    command(["piper", "--model", model, "--output_file", str(destination)], input_text=text)
+    fast = destination.with_name(destination.stem + "-fast.wav")
+    command(["ffmpeg", "-y", "-v", "error", "-i", str(destination), "-af", "atempo=1.15", str(fast)])
+    fast.replace(destination)
 
-def validate_video(path):
-    """Reject missing, silent or truncated audio and static video before upload."""
-    probe=json.loads(command(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)]))
-    streams=probe.get("streams",[])
-    video=next((x for x in streams if x.get("codec_type")=="video"),{})
-    audio=next((x for x in streams if x.get("codec_type")=="audio"),{})
-    duration=float(probe["format"]["duration"])
-    if (video.get("width"),video.get("height"))!=(1080,1920) or audio.get("codec_name")!="aac":
-        raise ValueError("Reel missing vertical video or AAC narration")
-    if float(audio.get("duration") or 0)<duration-0.6 or not 3<=duration<=90:
-        raise ValueError("Reel audio is truncated")
-    result=subprocess.run(["ffmpeg","-hide_banner","-i",str(path),"-vn","-af","volumedetect","-f","null","-"],capture_output=True,text=True,check=True,timeout=90)
-    match=re.search(r"mean_volume:\s*(-?\d+(?:\.\d+)?) dB",result.stderr)
-    if not match or float(match.group(1)) < -40:
-        raise ValueError("Reel narration is silent")
-    # Scene subtitles must visibly change. Compare decoded frames in the
-    # caption band, not just file size or the existence of an audio track.
-    with tempfile.TemporaryDirectory() as tmp:
-        for i,t in enumerate((duration*0.15,duration*0.55,duration*0.85)):
-            command(["ffmpeg","-y","-v","error","-ss",str(t),"-i",str(path),"-frames:v","1","-vf","crop=900:400:35:980,scale=225:100",str(Path(tmp)/f"{i}.png")])
-        from PIL import ImageChops, ImageStat
-        with Image.open(Path(tmp)/"0.png") as a, Image.open(Path(tmp)/"1.png") as b, Image.open(Path(tmp)/"2.png") as c:
-            if max(sum(ImageStat.Stat(ImageChops.difference(a.convert("RGB"),x.convert("RGB"))).mean)/3 for x in (b,c))<2:
-                raise ValueError("Reel caption scenes do not change")
-    return {"version":2,"duration":round(duration,2),"mean_db":float(match.group(1))}
 
-def render(item,cover,destination,brand):
+ENGINES = {"edge": _edge, "kokoro": _kokoro, "piper": _piper}
+
+
+def tts_order():
+    return [e for e in os.getenv("REEL_TTS_ORDER", "edge,kokoro,piper").split(",") if e.strip() in ENGINES]
+
+
+def tighten(src: Path, dst: Path):
+    """Trim leading/trailing silence of one beat, keep a natural 70 ms tail."""
+    command(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af",
+             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,"
+             "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.07,areverse,"
+             "aresample=44100", "-ac", "1", str(dst)])
+
+
+def duration_of(path: Path) -> float:
+    return float(command(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "default=noprint_wrappers=1:nokey=1", str(path)]).strip())
+
+
+def voice(text, destination):
+    """Synthesize one beat with the first working engine (same engine per Reel)."""
+    errors = []
+    preferred = getattr(voice, "engine", None)
+    for name in ([preferred] if preferred else []) + [n for n in tts_order() if n != preferred]:
+        try:
+            ENGINES[name](spoken_text(text), Path(destination))
+            voice.engine = name
+            return name
+        except Exception as exc:  # noqa: BLE001 - any engine failure falls through
+            errors.append(f"{name}:{type(exc).__name__}")
+    raise RuntimeError("No TTS engine available: " + ", ".join(errors))
+
+
+def synth_beats(chunks, root: Path):
+    """Per-beat audio => exact caption timing. One engine for the whole Reel."""
+    voice.engine = None
+    paths, durations = [], []
+    for i, chunk in enumerate(chunks):
+        raw = root / f"beat{i}-raw.wav"
+        out = root / f"beat{i}.wav"
+        voice(chunk, raw)
+        if not raw.exists():
+            raise RuntimeError("TTS produced no audio")
+        tighten(raw, out)
+        paths.append(out)
+        durations.append(max(0.45, duration_of(out)))
+    return paths, durations, getattr(voice, "engine", None)
+
+
+# -------------------------------------------------------------- render ----
+
+def render(item, cover, destination, brand):
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
         raise RuntimeError("FFmpeg unavailable")
-    chunks=narration(item)
-    if len(chunks)<2: raise ValueError("Insufficient narration")
-    destination=Path(destination).resolve()
-    destination.parent.mkdir(parents=True,exist_ok=True)
+    chunks = narration(item)
+    if len(chunks) < 2:
+        raise ValueError("Insufficient narration")
+    destination = Path(destination).resolve()
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    seed = int(hashlib.sha256(str(item.get("id", "")).encode()).hexdigest()[:4], 16)
     with tempfile.TemporaryDirectory() as temp:
-        root=Path(temp)
-        clips=[]
-        wav=root/"narration.wav"
-        offsets=voice(" ".join(chunks),wav) or []
-        duration=float(command(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(wav)]).strip())
-        if not 3<=duration<=90: raise ValueError("Unexpected voice duration")
-        word_counts=[len(chunk.split()) for chunk in chunks]
-        total=sum(word_counts)
-        boundaries=[0.0]
-        consumed=0
-        for count in word_counts[:-1]:
-            consumed+=count
-            boundaries.append(offsets[consumed] if len(offsets)==total else duration*consumed/total)
-        boundaries.append(duration)
-        if any(b<=a for a,b in zip(boundaries,boundaries[1:])):
-            boundaries=[duration*sum(word_counts[:i])/total for i in range(len(chunks)+1)]
-        frame_bounds=[round(t*30) for t in boundaries]
-        for i,chunk in enumerate(chunks):
-            png=root/f"{i}.png"; mp4=root/f"{i}.mp4"
-            frame(cover,chunk,item,i,len(chunks),png,brand)
-            frames=max(1,frame_bounds[i+1]-frame_bounds[i])
-            vf=f"scale=2160:3840,zoompan=z='min(1+0.00025*on,1.035)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={frames}:s=1080x1920:fps=30,format=yuv420p"
-            command(["ffmpeg","-y","-v","error","-i",str(png),"-vf",vf,"-frames:v",str(frames),"-an","-c:v","libx264","-preset","veryfast","-crf","24","-threads","2",str(mp4)])
+        root = Path(temp)
+        beats, durations, engine = synth_beats(chunks, root)
+        total = sum(durations)
+        if not 3 <= total <= 90:
+            raise ValueError("Unexpected voice duration")
+        bg_path = root / "bg.png"
+        background(cover, item).save(bg_path)
+        clips = []
+        for i, (chunk, seconds) in enumerate(zip(chunks, durations)):
+            fg = root / f"fg{i}.png"
+            text_layer(chunk, item, i, len(chunks), brand).save(fg)
+            frames = max(1, round(seconds * FPS))
+            mode = MOTIONS[(seed + i) % len(MOTIONS)] if i else "zoom_in"
+            mp4 = root / f"s{i}.mp4"
+            graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"
+                     f"[1:v]format=rgba,fade=in:st=0:d=0.12:alpha=1[fg];"
+                     f"[bg][fg]overlay=x=0:y='max(0,36-t*360)':format=auto,format=yuv420p[v]")
+            command(["ffmpeg", "-y", "-v", "error", "-i", str(bg_path), "-loop", "1", "-i", str(fg),
+                     "-filter_complex", graph, "-map", "[v]", "-frames:v", str(frames), "-r", str(FPS),
+                     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-threads", "2", str(mp4)],
+                    timeout=180)
             clips.append(mp4)
-        manifest=root/"clips.txt"
-        manifest.write_text("".join(f"file '{p.name}'\n" for p in clips))
-        command(["ffmpeg","-y","-v","error","-f","concat","-safe","0","-i",str(manifest),"-i",str(wav),"-map","0:v:0","-map","1:a:0","-c:v","copy","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-c:a","aac","-ar","44100","-ac","2","-b:a","128k","-movflags","+faststart",str(destination)])
-    duration=float(command(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(destination)]).strip())
-    if not 3<=duration<=90 or destination.stat().st_size>95_000_000:
+        (root / "clips.txt").write_text("".join(f"file '{p.name}'\n" for p in clips))
+        (root / "beats.txt").write_text("".join(f"file '{p.name}'\n" for p in beats))
+        command(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(root / "beats.txt"),
+                 "-c:a", "pcm_s16le", str(root / "voice.wav")])
+        command(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(root / "clips.txt"),
+                 "-i", str(root / "voice.wav"), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
+                 "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "160k",
+                 "-shortest", "-movflags", "+faststart", str(destination)], timeout=180)
+    duration = duration_of(destination)
+    if not 3 <= duration <= 90 or destination.stat().st_size > 95_000_000:
         destination.unlink(missing_ok=True)
         raise ValueError("Video outside publishing constraints")
-    item["reel_quality"] = validate_video(destination)
+    quality = validate_video(destination)
+    quality.update({"tts_engine": engine, "scenes": len(chunks),
+                    "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
+    item["reel_quality"] = quality
     return destination
+
+
+# ------------------------------------------------------------------ QA ----
+
+PLATFORM_RULES = {
+    # Conservative common denominators of the official upload specs.
+    "instagram": {"max_s": 90, "min_s": 3},
+    "tiktok": {"max_s": 600, "min_s": 3},
+    "youtube_shorts": {"max_s": 60, "min_s": 3},
+}
+
+
+def probe(path):
+    return json.loads(command(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)]))
+
+
+def audio_levels(path):
+    result = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-vn", "-af",
+                             "volumedetect,silencedetect=n=-42dB:d=0.7", "-f", "null", "-"],
+                            capture_output=True, text=True, check=True, timeout=90)
+    mean = re.search(r"mean_volume:\s*(-?\d+(?:\.\d+)?) dB", result.stderr)
+    peak = re.search(r"max_volume:\s*(-?\d+(?:\.\d+)?) dB", result.stderr)
+    silences = [float(x) for x in re.findall(r"silence_duration:\s*(\d+(?:\.\d+)?)", result.stderr)]
+    return (float(mean.group(1)) if mean else None, float(peak.group(1)) if peak else None, silences)
+
+
+def platform_compatibility(info: dict) -> dict:
+    video = next((s for s in info.get("streams", []) if s.get("codec_type") == "video"), {})
+    audio = next((s for s in info.get("streams", []) if s.get("codec_type") == "audio"), {})
+    duration = float(info.get("format", {}).get("duration") or 0)
+    base = (video.get("codec_name") == "h264" and video.get("pix_fmt") == "yuv420p"
+            and (video.get("width"), video.get("height")) == (W, H)
+            and audio.get("codec_name") == "aac")
+    return {name: bool(base and rule["min_s"] <= duration <= rule["max_s"])
+            for name, rule in PLATFORM_RULES.items()}
+
+
+def validate_video(path):
+    """Reject wrong geometry, missing/silent/clipped/gappy audio and static video."""
+    info = probe(path)
+    streams = info.get("streams", [])
+    video = next((x for x in streams if x.get("codec_type") == "video"), {})
+    audio = next((x for x in streams if x.get("codec_type") == "audio"), {})
+    duration = float(info["format"]["duration"])
+    if (video.get("width"), video.get("height")) != (W, H) or audio.get("codec_name") != "aac":
+        raise ValueError("Reel missing vertical video or AAC narration")
+    if video.get("codec_name") != "h264" or video.get("pix_fmt") != "yuv420p":
+        raise ValueError("Reel must be H.264 yuv420p")
+    if float(audio.get("duration") or 0) < duration - 0.6 or not 3 <= duration <= 90:
+        raise ValueError("Reel audio is truncated")
+    mean, peak, silences = audio_levels(path)
+    if mean is None or mean < -40:
+        raise ValueError("Reel narration is silent")
+    if peak is not None and peak > -0.1:
+        raise ValueError("Reel audio clips")
+    if silences and max(silences) > 1.2:
+        raise ValueError("Reel has a long pause in narration")
+    # The picture must visibly change across the video (captions + motion).
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, t in enumerate((duration * 0.15, duration * 0.55, duration * 0.85)):
+            command(["ffmpeg", "-y", "-v", "error", "-ss", str(t), "-i", str(path), "-frames:v", "1",
+                     "-vf", "scale=270:480", str(Path(tmp) / f"{i}.png")])
+        from PIL import ImageChops, ImageStat
+        with Image.open(Path(tmp) / "0.png") as a, Image.open(Path(tmp) / "1.png") as b, Image.open(Path(tmp) / "2.png") as c:
+            if max(sum(ImageStat.Stat(ImageChops.difference(a.convert("RGB"), x.convert("RGB"))).mean) / 3 for x in (b, c)) < 2:
+                raise ValueError("Reel scenes do not change")
+    compat = platform_compatibility(info)
+    if not compat["instagram"]:
+        raise ValueError("Reel fails Instagram upload spec")
+    return {"version": QUALITY_VERSION, "duration": round(duration, 2), "mean_db": mean, "peak_db": peak,
+            "longest_pause_s": round(max(silences), 2) if silences else 0.0,
+            "in_target_12_25s": 12 <= duration <= 25, "platforms": compat}

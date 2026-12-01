@@ -24,7 +24,8 @@ def debate_question(item):
         return "¿Te parece correcta la decisión?"
     if re.search(r"\b(?:fichaje|traspaso|renovaci[oó]n)\b",text,re.I):
         return "¿Harías este movimiento en tu equipo?"
-    if re.search(r"\b(?:derrota|empate)\b",text,re.I):
+    # Match questions only when the result IS the story, not a passing mention.
+    if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó])\b",headline(item),re.I):
         return "¿Qué cambiarías para el próximo partido?"
     return ""
 

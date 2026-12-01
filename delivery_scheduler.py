@@ -35,4 +35,4 @@ def due(queue,platform,reference,minutes=15):
             return False
     return True
 def safe_existing_video(item):
-    return bool(item.get("reel_video_url") and (item.get("reel_quality") or {}).get("version")==2)
+    return bool(item.get("reel_video_url") and int((item.get("reel_quality") or {}).get("version") or 0)>=2)

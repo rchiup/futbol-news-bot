@@ -42,11 +42,22 @@ jobs:
         with:
           path: ~/.cache/chao-piper
           key: piper-es-MX-ald-medium-v1
+      - name: Cache offline Latin-Spanish Kokoro voice
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/chao-kokoro
+          key: kokoro-v1.0-int8
       - name: Install free local Reel rendering tools
         continue-on-error: true
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-          pip install 'piper-tts>=1.3,<2' 'edge-tts>=7.2,<8'
+          pip install 'piper-tts>=1.3,<2' 'edge-tts>=7.2,<8' 'kokoro-onnx>=0.4,<1' 'soundfile>=0.12,<1'
+          mkdir -p ~/.cache/chao-kokoro
+          for file in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
+            if [ ! -s ~/.cache/chao-kokoro/$file ]; then
+              curl --fail --location --retry 2 --max-time 180 "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$file" -o ~/.cache/chao-kokoro/$file.tmp && mv ~/.cache/chao-kokoro/$file.tmp ~/.cache/chao-kokoro/$file || true
+            fi
+          done
           mkdir -p ~/.cache/chao-piper
           cd ~/.cache/chao-piper
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/ald/medium
@@ -96,6 +107,8 @@ jobs:
           REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.8' }}
           REEL_MIN_GAP_MINUTES: ${{ vars.REEL_MIN_GAP_MINUTES || '8' }}
           PIPER_MODEL: /home/runner/.cache/chao-piper/es_MX-ald-medium.onnx
+          KOKORO_DIR: /home/runner/.cache/chao-kokoro
+          REEL_TTS_ORDER: ${{ vars.REEL_TTS_ORDER || 'edge,kokoro,piper' }}
           BRAND_NAME: ${{ vars.BRAND_NAME || 'CHAO FELICEVICH' }}
           # Raw RSS sentence + '(Medio)' reads like a bot; README already declared it off.
           ENABLE_SOURCE_BRIEF: ${{ vars.ENABLE_SOURCE_BRIEF || 'false' }}
