@@ -2,12 +2,10 @@
   "date_utc": "2026-12-01",
   "providers": {
     "groq": {
-      "attempts": 201,
-      "success": 40,
-      "failures": 144,
+      "attempts": 204,
+      "success": 42,
+      "failures": 145,
       "latencies_ms": [
-        1794,
-        3169,
         1354,
         4398,
         2811,
@@ -35,23 +33,11 @@
         2312,
         2539,
         2066,
-        2140
+        2140,
+        2215,
+        2184
       ],
       "quality": [
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
         100,
         100,
         100,
@@ -67,10 +53,24 @@
         100,
         100,
         100,
-        100
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85
       ],
       "last_error": "http_429",
-      "blocked_until_utc": 1796167210,
+      "blocked_until_utc": 1796168012,
       "rejections": 17
     },
     "gemini": {
@@ -166,9 +166,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
-        "err",
         "ok",
         "err",
         "ok",
@@ -205,10 +202,13 @@
         "err",
         "rej",
         "rej",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796167210
+      "consecutive_errors": 1,
+      "open_until_utc": 1796168012
     },
     "gemini": {
       "recent": [
@@ -583,6 +583,63 @@
         ],
         "ciudad": [
           "Buenos Aires"
+        ]
+      }
+    },
+    "faefe121ca16af4109788771": {
+      "at": 1796167889,
+      "provider": "groq",
+      "data": {
+        "headline": "Bayern Munich sigue interesado en el extremo inglés Rio Ngumoha",
+        "caption": "Bayern Munich mantiene su interés en el extremo inglés Rio Ngumoha, quien había acordado un contrato de cinco años el verano pasado pero sin acuerdo final con Liverpool. El club alemán busca cerrar la operación en enero mientras otros equipos, como Manchester United, también lo observan.",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Rio Ngumoha"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Liverpool",
+          "Manchester United",
+          "Getafe",
+          "Espanyol",
+          "Fulham",
+          "Bournemouth",
+          "Hertha Berlin",
+          "Arsenal",
+          "RB Leipzig",
+          "Paris St-Germain",
+          "Barcelona",
+          "Boca Juniors",
+          "Santos",
+          "Al-Hilal",
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "f5106312fbb1279e24f67c92": {
+      "at": 1796167891,
+      "provider": "groq",
+      "data": {
+        "headline": "Argentina se clasifica al Mundial de básquet 2027 en Qatar",
+        "caption": "La Albiceleste de básquet aseguró su puesto en el Mundial tras vencer a Bahamas y Canadá en la fase de clasificación. El torneo se disputará del 27 de agosto al 12 de septiembre en Doha, con todos los partidos en una única ciudad. La clasificación anticipada permite al equipo enfocarse en los últimos encuentros contra Puerto Rico y Bahamas para definir su posición final.",
+        "visual_subject": "",
+        "personas": [
+          "Facundo Campazzo",
+          "Pablo Prigioni"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de básquet 2027",
+          "Eliminatorias FIBA",
+          "Juegos Olímpicos de París 2024"
+        ],
+        "ciudad": [
+          "Doha"
         ]
       }
     }
