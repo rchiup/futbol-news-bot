@@ -10,6 +10,24 @@ API = "https://www.googleapis.com"
 def configured():
     return bool(os.getenv("YOUTUBE_TOKEN_JSON", "").strip())
 
+def log_error(stage, exc):
+    response = getattr(exc, "response", None)
+    status = getattr(response, "status_code", None)
+    reasons = []
+    if response is not None:
+        try:
+            error = response.json().get("error", {})
+            if isinstance(error, str):
+                reasons = [error]
+            elif isinstance(error, dict):
+                reasons = [x.get("reason", "") for x in error.get("errors", []) if isinstance(x, dict)]
+                reasons += [error.get("status", "")]
+        except (ValueError, TypeError, AttributeError):
+            pass
+    # Only short machine-readable identifiers, never URLs, tokens or raw bodies.
+    safe = [x for x in reasons if isinstance(x, str) and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,63}", x)]
+    print("[YOUTUBE DIRECT] stage="+stage+" http="+str(status)+" reasons="+",".join(safe)+" exception="+type(exc).__name__)
+
 def access_token(session):
     c = json.loads(os.environ["YOUTUBE_TOKEN_JSON"])
     r = session.post("https://oauth2.googleapis.com/token", data={
@@ -26,6 +44,7 @@ def submit(item, url, caption, session=requests, persist=None):
     parsed = urlparse(url)
     if parsed.scheme != "https" or parsed.hostname != "res.cloudinary.com":
         return "not_submitted"
+    stage = "oauth_refresh"
     try:
         token = access_token(session)
         headers = {"Authorization": "Bearer " + token}
@@ -33,6 +52,7 @@ def submit(item, url, caption, session=requests, persist=None):
         # Require explicit owner confirmation of the authorized channel in workflow settings.
         if os.getenv("YOUTUBE_DIRECT_ENABLED", "").lower() != "true":
             return "not_submitted"
+        stage = "video_download"
         video = session.get(url, timeout=60, stream=True)
         video.raise_for_status()
         data = bytearray()
@@ -45,6 +65,7 @@ def submit(item, url, caption, session=requests, persist=None):
         title = (str(item.get("headline") or "Noticias deportivas")[:91]+" #Shorts")[:100]
         metadata = {"snippet":{"title":title,"description":caption[:4900],"categoryId":"17"},
                     "status":{"privacyStatus":"public","selfDeclaredMadeForKids":False}}
+        stage = "upload_init"
         start = session.post(API+"/upload/youtube/v3/videos",
             params={"uploadType":"resumable","part":"snippet,status"},
             headers={**headers,"X-Upload-Content-Type":"video/mp4","X-Upload-Content-Length":str(len(data))},
@@ -56,7 +77,7 @@ def submit(item, url, caption, session=requests, persist=None):
         if parsed_location.scheme!="https" or parsed_location.hostname not in ("www.googleapis.com","youtube.googleapis.com"):
             raise ValueError("invalid upload endpoint")
     except Exception as exc:
-        print("[YOUTUBE DIRECT] preflight failed: "+type(exc).__name__)
+        log_error(stage, exc)
         return "not_submitted"
     item["direct_youtube_status"]="submitting"
     if persist:
@@ -78,7 +99,7 @@ def submit(item, url, caption, session=requests, persist=None):
         print("[YOUTUBE DIRECT] upload accepted; processing "+identifier)
     except Exception as exc:
         item["direct_youtube_status"]="check_required"
-        print("[YOUTUBE DIRECT] upload uncertain: "+type(exc).__name__)
+        log_error("upload_transfer", exc)
     if persist:
         persist()
     return "submitted"
@@ -102,4 +123,4 @@ def refresh(item, session=requests):
         elif status.get("uploadStatus") in ("failed","rejected","deleted"):
             item["direct_youtube_status"]="failed"
     except Exception as exc:
-        print("[YOUTUBE DIRECT] verification unavailable: "+type(exc).__name__)
+        log_error("verification", exc)
