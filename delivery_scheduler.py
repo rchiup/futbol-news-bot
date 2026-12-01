@@ -10,11 +10,11 @@ def timestamp(value):
         return None
 def pending_platform(item,platform):
     # Unknown or accepted submissions must not be automatically duplicated.
-    return not any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio"))
+    return not any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio","direct"))
 def due(queue,platform,reference,minutes=15):
     for item in queue:
         stamp=item.get(platform+"_attempt_at")
-        if not stamp and any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio")):
+        if not stamp and any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio","direct")):
             stamp=item.get("crosspost_attempt_at")
         when=timestamp(stamp)
         if when and reference-timedelta(minutes=minutes)<when<=reference:
@@ -24,14 +24,14 @@ def due(queue,platform,reference,minutes=15):
     attempts=[]
     for item in queue:
         stamp=item.get(platform+"_attempt_at")
-        if not stamp and any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio")):
+        if not stamp and any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio","direct")):
             stamp=item.get("crosspost_attempt_at")
         when=timestamp(stamp)
         if when and when<=reference:
             attempts.append((when,item))
     if attempts:
         when,last=max(attempts,key=lambda pair:pair[0])
-        if any(last.get(p+"_"+platform+"_error")=="daily_limit" for p in ("buffer","zernio")) and reference-when<timedelta(hours=1):
+        if any(last.get(p+"_"+platform+"_error")=="daily_limit" for p in ("buffer","zernio","direct")) and reference-when<timedelta(hours=1):
             return False
     return True
 def safe_existing_video(item):
