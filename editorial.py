@@ -924,10 +924,15 @@ def run(reference: datetime | None = None, session=None) -> dict:
     # Independent clocks, verified account limits and shared video rendering.
     if session is None and os.getenv("ENABLE_PUBLISH","").lower()=="true" and os.getenv("AUTO_APPROVE","").lower()=="true" and os.getenv("ENABLE_REELS","").lower()=="true":
         from publisher import upload_public_video
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference,15) and (publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        import youtube_direct
+        direct_enabled = youtube_direct.configured() and os.getenv("YOUTUBE_DIRECT_ENABLED","").lower()=="true"
+        for previous in [x for x in queue if x.get("direct_youtube_status") in ("processing","check_required")][:5]:
+            youtube_direct.refresh(previous)
+        save_queue(queue)
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference,15) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         # Explicitly requested recovery: Buffer rejected this post before sending.
         messi = next((x for x in queue if x.get("id")=="manual-messi-mls-20261127"), None)
-        if messi and "youtube" in due_platforms and messi.get("buffer_youtube_id")=="6b0b25a964285fb3372c894b" and messi.get("buffer_youtube_status")=="error" and not messi.get("buffer_youtube_url") and not messi.get("zernio_youtube_status") and publish_cooldowns.available("zernio"):
+        if not direct_enabled and messi and "youtube" in due_platforms and messi.get("buffer_youtube_id")=="6b0b25a964285fb3372c894b" and messi.get("buffer_youtube_status")=="error" and not messi.get("buffer_youtube_url") and not messi.get("zernio_youtube_status") and publish_cooldowns.available("zernio"):
             import zernio_publish
             caption = "¡PAPELÓN DE MESSI! Dos derrotas, cero goles. Columbus Crew elimina al vigente campeón en primera ronda. ¿Qué falló en Inter Miami?\n\n" + messi.get("photo_credit_full","") + "\n#Messi #MLS #Shorts"
             outcome = zernio_publish.submit(messi,"youtube",messi["reel_video_url"],caption,persist=lambda:save_queue(queue))
@@ -938,7 +943,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             due_platforms = [p for p in due_platforms if p!="youtube"]
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
         for candidate in sorted(queue,key=lambda x:(x.get("id")=="manual-messi-mls-20261127",bool(x.get("manual_requested")),bool(x.get("match_result")),novelty_priority(x,reference)),reverse=True):
-            if not due_platforms or not (publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer")):
+            if not due_platforms:
                 break
             destinations=[p for p in due_platforms if delivery_scheduler.pending_platform(candidate,p)]
             if not destinations or candidate.get("status") not in {"draft","published","crossposted_only"}:
@@ -967,13 +972,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     caption+="\n\n"+credit
                 buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=destinations)
                 for platform in destinations:
-                    if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio")):
+                    if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio","direct")):
                         candidate[platform+"_attempt_at"]=iso(reference)
                         candidate["crosspost_attempt_at"]=iso(reference)
                     else:
                         print("[CROSSPOST] No submission accepted for "+platform+"; provider cooldown applies")
                 due_platforms=[p for p in due_platforms if p not in destinations]
-                print("[CROSSPOST] Delivery outcome "+candidate["id"]+" "+str({k:v for k,v in candidate.items() if k.endswith("_status") and k.startswith(("buffer_","zernio_"))}))
+                print("[CROSSPOST] Delivery outcome "+candidate["id"]+" "+str({k:v for k,v in candidate.items() if k.endswith("_status") and k.startswith(("buffer_","zernio_","direct_"))}))
                 save_queue(queue)
             except Exception as exc:
                 print("[CROSSPOST] Video unavailable: "+type(exc).__name__)
