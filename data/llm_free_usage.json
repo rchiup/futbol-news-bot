@@ -2,12 +2,10 @@
   "date_utc": "2026-12-01",
   "providers": {
     "groq": {
-      "attempts": 188,
-      "success": 38,
+      "attempts": 191,
+      "success": 40,
       "failures": 139,
       "latencies_ms": [
-        1619,
-        2180,
         1794,
         3169,
         1354,
@@ -35,11 +33,11 @@
         2306,
         1458,
         2312,
-        2539
+        2539,
+        2066,
+        2140
       ],
       "quality": [
-        100,
-        100,
         85,
         100,
         100,
@@ -65,13 +63,15 @@
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100
       ],
-      "last_error": "http_429",
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796158532,
-      "rejections": 11
+      "rejections": 12
     },
     "gemini": {
       "attempts": 20,
@@ -171,9 +171,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -205,10 +202,13 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1796158532
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -530,6 +530,59 @@
           "Qatar",
           "Quito",
           "Guayaquil"
+        ]
+      }
+    },
+    "73aab69a1d8aaa2238d14d12": {
+      "at": 1796159988,
+      "provider": "groq",
+      "data": {
+        "headline": "Conmebol adelanta Preolímpico 2027 y Argentina podría contar con europeos",
+        "caption": "Conmebol modificó el calendario del Preolímpico 2027, que se jugará del 5 al 27 de junio en Ecuador. Al coincidir con el receso de las ligas europeas, la Albiceleste podría convocar a jóvenes como Claudio Echeverri y Gianluca Prestianni que militan en el Viejo Continente, siempre que sus clubes lo autoricen.",
+        "visual_subject": "",
+        "personas": [
+          "Claudio Echeverri",
+          "Gianluca Prestianni",
+          "Javier Mascherano"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Preolímpico 2027",
+          "Juegos Olímpicos de Los Ángeles 2028"
+        ],
+        "ciudad": [
+          "Ecuador",
+          "Los Ángeles",
+          "Venezuela"
+        ]
+      }
+    },
+    "491aacdab7d7d0530738bb8c": {
+      "at": 1796159990,
+      "provider": "groq",
+      "data": {
+        "headline": "Juan Miguel Arrayago se consolida y apunta a semifinal contra River",
+        "caption": "El juvenil de 18 años, Juan Miguel Arrayago, acumula 14 partidos y un gol con Independiente y se prepara para la semifinal frente a River en el Monumental. Destaca su rápida adaptación al plantel y su sueño de vestir la Selección Argentina. Integrará la defensa junto a Sebastián Valdéz tras debutar como titular contra Lanús.",
+        "visual_subject": "Juan Miguel Arrayago",
+        "personas": [
+          "Juan Miguel Arrayago",
+          "Sebastián Valdéz",
+          "Carlos Matheu",
+          "Juan Manuel Fedorco",
+          "Nicolás Freire",
+          "Jadson Viera"
+        ],
+        "clubes": [
+          "Independiente",
+          "River Plate",
+          "Lanús"
+        ],
+        "competicion": [
+          "Clausura",
+          "semifinal"
+        ],
+        "ciudad": [
+          "Buenos Aires"
         ]
       }
     }
