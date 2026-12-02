@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 153,
-      "success": 42,
-      "failures": 62,
+      "attempts": 155,
+      "success": 43,
+      "failures": 63,
       "latencies_ms": [
-        1318,
         1708,
         1978,
         1159,
@@ -141,7 +140,8 @@
         3799,
         2298,
         2868,
-        2048
+        2048,
+        2614
       ],
       "quality": [
         100,
@@ -157,7 +157,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -165,6 +164,7 @@
         100,
         100,
         100,
+        85,
         85,
         85,
         85,
@@ -177,7 +177,7 @@
       ],
       "rejections": 49,
       "last_error": "http_429",
-      "blocked_until_utc": 1796243059
+      "blocked_until_utc": 1796243790
     },
     "openrouter": {
       "attempts": 40,
@@ -244,8 +244,6 @@
         "rej",
         "err",
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -278,11 +276,13 @@
         "ok",
         "err",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796243059
+      "open_until_utc": 1796243790
     },
     "gemini": {
       "recent": [
@@ -3526,6 +3526,27 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "39a3d5c76552cd9677b8c9b6": {
+      "at": 1796243139,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y Platense disputarán la Copa Argentina en Santiago del Estero",
+        "caption": "Boca Juniors, conocido como el Xeneize, se medirá este miércoles contra Platense en la final de la Copa Argentina. El partido se jugará en el Estadio Único de Santiago del Estero, sede designada por la AFA para la definición del torneo. La victoria otorgará el trofeo al ganador y clasificará al campeón a la Copa Libertadores, lo que intensifica la presión sobre ambos conjuntos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Santiago del Estero"
+        ]
       }
     }
   }
