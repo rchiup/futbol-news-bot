@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 110,
-      "success": 30,
-      "failures": 41,
+      "attempts": 112,
+      "success": 31,
+      "failures": 42,
       "latencies_ms": [
-        2910,
         2241,
         1913,
         2248,
@@ -141,11 +140,11 @@
         2023,
         3908,
         2518,
-        2008
+        2008,
+        1704
       ],
       "quality": [
         100,
-        100,
         85,
         100,
         100,
@@ -172,12 +171,13 @@
         100,
         85,
         85,
+        100,
         100,
         100
       ],
       "rejections": 39,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796219774
+      "last_error": "http_429",
+      "blocked_until_utc": 1796222699
     },
     "openrouter": {
       "attempts": 40,
@@ -240,8 +240,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "ok",
         "ok",
@@ -279,10 +277,12 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796222699
     },
     "gemini": {
       "recent": [
@@ -3216,6 +3216,29 @@
         "clubes": [],
         "competicion": [
           "World Cup play-off"
+        ],
+        "ciudad": []
+      }
+    },
+    "959eca4793e3fad86bebc43e": {
+      "at": 1796221854,
+      "provider": "groq",
+      "data": {
+        "headline": "Atlético Mineiro necesita ganar a Bahía para buscar Libertadores",
+        "caption": "Atlético Mineiro, tras caer ante Boca en la final de la Sudamericana, debe vencer a Bahía en la última fecha del Brasileirão. El conjunto lleva una racha de 10 partidos sin triunfos y depende también de resultados ajenos para clasificar a la Libertadores.",
+        "visual_subject": "Eduardo Domínguez",
+        "personas": [
+          "Eduardo Domínguez"
+        ],
+        "clubes": [
+          "Atlético Mineiro",
+          "Boca",
+          "Bahía"
+        ],
+        "competicion": [
+          "Sudamericana",
+          "Brasileirão",
+          "Libertadores"
         ],
         "ciudad": []
       }
