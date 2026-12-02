@@ -9,6 +9,10 @@ import collections
 import html
 import json
 import statistics
+import sys
+from urllib.parse import urlsplit
+from portraits import reusable_rights
+from quality_gate import photo_safe
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -52,6 +56,40 @@ def discard_reason(row):
     if row.get("status") == "expired":
         return "perdió vigencia"
     return row.get("status", "?")
+
+
+def board_rows(queue, now):
+    fields = ("id", "title", "headline", "caption", "description", "source", "source_url", "sport",
+              "status", "published_at", "editor_ready_at", "editor_audience_score")
+    rows = []
+    for row in queue:
+        stamp = _dt(row.get("published_at"))
+        if (row.get("status") not in {"draft", "awaiting_ai", "published", "crossposted_only", "publish_error"}
+                or not row.get("id") or not stamp or not now - timedelta(hours=12) < stamp <= now):
+            continue
+        card = {key: row[key] for key in fields if row.get(key) is not None}
+        if card.get("caption"):
+            card.pop("description", None)
+        card["editor_decisions"] = {p: {"action": d["action"], "issue": d.get("issue", 0)}
+                                    for p, d in (row.get("editor_decisions") or {}).items()
+                                    if p in delivery_state.PLATFORMS and d.get("action") in ("approve", "reject")}
+        card["delivery"] = {p: delivery_state.platform_state(row, p) for p in delivery_state.PLATFORMS}
+        if row.get("posted_at") and row.get("status") == "published" and not row.get("instagram_media_id"):
+            card["delivery"]["instagram"] = "verify_pending"
+        card["links"] = {p: url for p in ("youtube", "tiktok") if card["delivery"][p] == "published"
+                         and (url := delivery_state.public_url(row, p)) and url.startswith("https://")}
+        photo = row.get("portrait_info")
+        if reusable_rights(photo) and photo_safe(photo, row) and urlsplit(photo["image_url"]).hostname in {
+                "upload.wikimedia.org", "live.staticflickr.com"}:
+            card["photo"] = {k: photo.get(k) for k in ("image_url", "file_page", "license", "photographer")}
+        rows.append(card)
+    return rows
+
+
+def write_board(path, root=ROOT, now=None):
+    queue = json.loads((root / "data" / "queue.json").read_text(encoding="utf-8"))
+    cards = board_rows(queue, now or datetime.now(timezone.utc))
+    path.write_text(json.dumps(cards, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def build(root=ROOT, now=None):
@@ -148,7 +186,12 @@ def build(root=ROOT, now=None):
         f"<tr><td>{e(r.get('status'))}</td><td>{e((r.get('headline') or r.get('title') or '')[:90])}</td><td>{e(r.get('score', ''))}</td></tr>"
         for r in sorted((r for r in queue if r.get("status") in ("draft", "awaiting_ai")), key=lambda r: r.get("queued_at", ""), reverse=True)[:15])
 
-    perf = ""
+    shorts = metrics.get("youtube") or {}
+    observations = list((shorts.get("media") or {}).values())
+    views = [x["views"] for x in observations if x.get("views") is not None]
+    perf = (f"<p>Shorts con lectura: {len(views)} · Mediana de visualizaciones: "
+            f"{na(statistics.median(views) if views else None)} · Última lectura: {e(shorts.get('observed_at') or 'sin datos')}</p>")
+
     groups = growth.get("groups") or {}
     if growth.get("posts_with_metrics"):
         for dim, label in (("format", "Formato"), ("visual", "Visual"), ("hour_block", "Horario (Chile)"), ("chile", "Ángulo"), ("sport", "Deporte")):
@@ -158,7 +201,7 @@ def build(root=ROOT, now=None):
                            for k, v in sorted(groups.get(dim, {}).items()))
             perf += f"<h3>{label}</h3><table><tr><th></th><th>n</th><th>Views med.</th><th>Alcance med.</th><th>Compartidos</th><th>Guardados</th><th>Follows</th><th>Concluyente</th></tr>{rows}</table>"
     else:
-        perf = '<p class="na">Todavía no hay métricas por publicación. El recolector toma lecturas a 1, 6, 24 y 72 h; las comparaciones aparecen con al menos 20 posts por grupo.</p>'
+        perf += '<p class="na">Todavía no hay métricas por publicación. El recolector toma lecturas a 1, 6, 24 y 72 h; las comparaciones aparecen con al menos 20 posts por grupo.</p>'
 
     next_run = beat + timedelta(minutes=15) if beat else None
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -181,11 +224,12 @@ svg{{width:100%;max-width:720px;height:auto}}.b-reel{{fill:var(--acc)}}.b-img{{f
 .legend span{{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 6px 0 14px}}
 
 .editor-top{{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}}.editor-top h2{{font-size:22px;color:var(--ink);letter-spacing:-.02em;text-transform:none;margin:0}}.editor-top p{{color:var(--mute);margin:6px 0 14px}}.editor-auth{{display:flex;gap:8px;flex-wrap:wrap;align-items:center}}.editor-auth input{{background:#080d16;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:10px;max-width:260px}}.editor-btn{{cursor:pointer;border:1px solid var(--line);border-radius:9px;background:#192638;color:var(--ink);padding:9px 13px;font:600 13px system-ui}}.editor-btn:hover{{filter:brightness(1.2)}}.editor-btn:disabled{{opacity:.45;cursor:not-allowed}}.editor-btn.primary{{background:var(--acc);color:#101700;border-color:var(--acc)}}.editor-btn.reject{{color:#ff9d9d}}.editor-tabs{{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}}.editor-tabs button.active{{border-color:var(--acc);color:var(--acc)}}.editor-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}}.news-card{{background:linear-gradient(145deg,#152132,#101824);border:1px solid #27364a;border-radius:14px;padding:17px;display:flex;flex-direction:column;gap:12px}}.news-card h3{{font-size:18px;line-height:1.25;margin:0}}.news-card .meta{{display:flex;justify-content:space-between;gap:8px;font-size:11px;letter-spacing:.06em;color:#a9b9cc;text-transform:uppercase}}.news-card .summary{{font-size:14px;line-height:1.5;color:#bdcad9;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}.news-scores{{display:grid;grid-template-columns:1fr 1fr;gap:14px}}.news-score{{font-size:12px;color:#a9b9cc}}.news-score strong{{display:block;font-size:25px;color:var(--ink);line-height:1.4}}.score-track{{height:5px;background:#29374a;border-radius:10px;overflow:hidden}}.score-track i{{display:block;height:100%;background:var(--acc);border-radius:10px}}.score-track.hot i{{background:#ff9f55}}.news-actions{{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}}.news-state{{font-size:12px;color:var(--mute)}}.editor-feedback{{font-size:13px;color:var(--acc);min-height:20px}}.editor-note{{font-size:12px;color:var(--mute)}}
+.news-card img{{width:100%;height:160px;object-fit:cover;object-position:50% 30%;border-radius:8px}}.news-card .graphic-preview{{border-left:4px solid var(--acc);padding:18px;background:#0a1420;color:white}}.news-card small{{white-space:nowrap}}
 </style></head><body>
 <header><h1>CHAO <b>FELICEVICH</b> · sala de control</h1>
 <div class="na">Generado {now.astimezone(TZ).strftime('%d/%m/%Y %H:%M')} (Chile) · última ejecución {e(beat.astimezone(TZ).strftime('%H:%M') if beat else 'sin datos')} · próxima estimada {e(next_run.astimezone(TZ).strftime('%H:%M') if next_run else 'sin datos')}</div></header>
 <main>
-<section><div class="editor-top"><div><h2>Mesa editorial</h2><p>Elige las historias que merecen salir. Automático después de 60 minutos si cumplen los filtros.</p></div><div class="editor-auth"><input id="editor-token" type="password" autocomplete="off" placeholder="Token GitHub · acceso privado"><button class="editor-btn" id="editor-connect">Conectar</button><button class="editor-btn" id="editor-disconnect">Salir</button></div></div><div class="editor-note">Conexión recordada en este navegador hasta que pulses Salir. Usa un token exclusivo de este repositorio con Issues: Read and write. No lo uses en equipos compartidos. Los porcentajes son estimaciones editoriales, no tasas reales ni predicciones calibradas.</div><div id="editor-feedback" class="editor-feedback" role="status"></div><div id="editor-tabs" class="editor-tabs"></div><p class="na" id="editor-refresh">Cargando cola en vivo…</p><div id="editor-board" class="editor-grid"></div></section>
+<section><div class="editor-top"><div><h2>Mesa editorial</h2><p>Elige las historias que merecen salir. Automático después de 60 minutos si cumplen los filtros.</p></div><div class="editor-auth"><input id="editor-token" type="password" autocomplete="off" placeholder="Token GitHub · acceso privado"><button class="editor-btn" id="editor-connect">Conectar</button><button class="editor-btn" id="editor-disconnect">Salir</button></div></div><div class="editor-note">Conexión recordada en este navegador hasta que pulses Salir. Usa un token exclusivo de este repositorio con Issues: Read and write. No lo uses en equipos compartidos. Escala editorial de 0 a 100 para comparar historias.</div><div id="editor-feedback" class="editor-feedback" role="status"></div><div id="editor-tabs" class="editor-tabs"></div><p class="na" id="editor-refresh">Cargando cola en vivo…</p><div id="editor-board" class="editor-grid"></div></section>
 <section><h2>Resumen ejecutivo</h2><div class="kpis">{kpis}</div></section>
 <section class="half"><h2>Publicaciones confirmadas por día (Instagram)</h2>{chart}
 <div class="legend na"><span style="background:var(--acc)"></span>Reels<span style="background:#4f6a8f"></span>Imágenes</div></section>
@@ -205,33 +249,39 @@ const channels=['youtube','instagram','tiktok'], names={{youtube:'YouTube Shorts
 let token='', selected='youtube', rows=[], optimistic=new Map(), busy=false, view='pending';
 function el(tag,text,parent,cls){{const x=document.createElement(tag);if(text)x.textContent=text;if(cls)x.className=cls;parent.appendChild(x);return x;}}
 function headers(t){{return {{Authorization:'Bearer '+t,Accept:'application/vnd.github+json','Content-Type':'application/json'}};}}
-function submitted(row,p){{return p==='instagram'?Boolean(row.instagram_media_id||row.posted_at&&row.status==='published'||row.status==='publish_error'):['direct','buffer','zernio'].some(k=>row[k+'_'+p+'_status']||row[k+'_'+p+'_id']||row[k+'_'+p+'_url']);}}
+function submitted(row,p){{return !['not_attempted','queued','ready'].includes(row.delivery[p]);}}
+const stateNames={{published:'Publicada',accepted:'Aceptada por el proveedor',sending:'En envío',processing:'En procesamiento',verify_pending:'Pendiente de verificación',rejected:'Error de entrega',quota_exhausted:'Cuota agotada'}};
 function decisionFor(row,p){{const remote=(row.editor_decisions||{{}})[p], local=optimistic.get(row.id+':'+p);return local&&(!remote||local.issue>remote.issue)?local:remote;}}
 function pendingFor(row,p){{return !submitted(row,p)&&!decisionFor(row,p);}}
 function visibleFor(row,p){{return view==='pending'?pendingFor(row,p):view==='decided'?Boolean(decisionFor(row,p))&&!submitted(row,p):submitted(row,p);}}
 function applyIssues(issues){{for(const item of issues){{if(item.pull_request||item.user?.login?.toLowerCase()!=='rchiup')continue;const match=String(item.title||'').match(/^EDITOR (approve|reject) (instagram|youtube|tiktok|all) ([A-Za-z0-9_-]+)$/);if(!match)continue;const [,action,p,id]=match;for(const c of p==='all'?channels:[p]){{const key=id+':'+c,previous=optimistic.get(key);if(!previous||item.number>previous.issue)optimistic.set(key,{{action,issue:item.number}});}}}}}}
-async function syncIssues(){{for(let page=1;page<=10;page++){{const response=await fetch(api+'/issues?state=all&creator=rchiup&sort=created&direction=desc&per_page=100&page='+page,{{headers:token?headers(token):{{Accept:'application/vnd.github+json'}},cache:'no-store'}});if(!response.ok)throw Error('Issues HTTP '+response.status);const data=await response.json();applyIssues(data);if(data.length<100)break;}}}}
+async function syncIssues(){{for(let page=1;page<=10;page++){{const response=await fetch(api+'/issues?state=all&creator=rchiup&since='+encodeURIComponent(new Date(Date.now()-3*86400000).toISOString())+'&sort=created&direction=desc&per_page=100&page='+page,{{headers:token?headers(token):{{Accept:'application/vnd.github+json'}},cache:'no-store'}});if(!response.ok)throw Error('Issues HTTP '+response.status);const data=await response.json();applyIssues(data);if(data.length<100)break;}}}}
 function plain(s){{return String(s||'').replace(/https?:\\/\\/\\S+/g,'').replace(/\\s+/g,' ').trim();}}
 function summary(row){{const text=plain(row.caption||row.description||row.headline||row.title);const pieces=text.match(/[^.!?]+[.!?]+(?:\\s|$)|[^.!?]+$/g)||[text];return pieces.slice(0,2).join(' ').trim().slice(0,280);}}
 function scores(row){{const t=plain((row.title||'')+' '+(row.headline||'')).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();const hot=/\\b(var|penal\\w*|arbitr\\w*|polem\\w*|controvers\\w*|acus\\w*|escandal\\w*|robo|sancion\\w*|expuls\\w*|despid\\w*|destit\\w*|sacked|referee|critica\\w*|denuncia\\w*)\\b/.test(t);const rivalry=/\\b(clasico|derby|rival\\w*|fichaje|traspaso|transfer|elimin\\w*|descens\\w*|relegat\\w*)\\b/.test(t);const a=Number(row.editor_audience_score??0);return [Math.min(98,Math.max(5,Math.round(15+a*.9+(hot?10:0)+(rivalry?5:0)))),Math.min(98,12+(hot?55:0)+(rivalry?23:0)+(hot&&rivalry?8:0))];}}
-function metric(parent,label,n,hot){{const a=el('div','',parent,'news-score');el('span',label,a);el('strong',n+'%',a);const track=el('div','',a,'score-track'+(hot?' hot':''));el('i','',track).style.width=n+'%';}}
+function metric(parent,label,n,hot){{const a=el('div','',parent,'news-score');el('span',label,a);el('strong',n+' / 100',a);const track=el('div','',a,'score-track'+(hot?' hot':''));el('i','',track).style.width=n+'%';}}
 function button(parent,row,p,action,label){{const b=el('button',label,parent,'editor-btn '+(action==='approve'?'primary':'reject'));b.disabled=!token||busy;b.onclick=()=>decide(row,p,action);}}
 async function decide(row,p,action){{if(!token||busy)return;busy=true;draw();feedback.textContent='Guardando decisión…';try{{const r=await fetch(api+'/issues',{{method:'POST',headers:headers(token),body:JSON.stringify({{title:'EDITOR '+action+' '+p+' '+row.id,body:'Decisión desde mesa editorial.'}})}});if(!r.ok)throw Error('HTTP '+r.status);const result=await r.json();if(!result.number)throw Error('Respuesta inválida');for(const c of p==='all'?channels:[p])optimistic.set(row.id+':'+c,{{action,issue:result.number}});feedback.textContent=(action==='approve'?'✓ Aprobada':'✓ Rechazada')+' · '+(p==='all'?'todos los canales':names[p])+' · guardada #'+result.number+'; aplicada en la próxima ejecución.';}}catch(e){{feedback.textContent='No se guardó la decisión: '+e.message;}}finally{{busy=false;draw();}}}}
-function draw(){{tabs.replaceChildren();board.replaceChildren();const now=Date.now();for(const p of channels){{const count=rows.filter(r=>pendingFor(r,p)).length;const b=el('button',names[p]+' · '+count,tabs,'editor-btn'+(p===selected?' active':''));b.onclick=()=>{{selected=p;draw();}};}}for(const [v,label] of [['pending','Por decidir'],['decided','Decididas'],['sent','Enviadas / publicadas']]){{const b=el('button',label+' · '+rows.filter(r=>v==='pending'?pendingFor(r,selected):v==='decided'?Boolean(decisionFor(r,selected))&&!submitted(r,selected):submitted(r,selected)).length,tabs,'editor-btn'+(v===view?' active':''));b.onclick=()=>{{view=v;draw();}};}}const pending=rows.filter(r=>visibleFor(r,selected)).sort((a,b)=>scores(b)[0]-scores(a)[0]||Date.parse(b.published_at)-Date.parse(a.published_at));if(!pending.length)el('p','No hay noticias en esta vista.',board,'editor-note');for(const row of pending){{const card=el('article','',board,'news-card');const meta=el('div','',card,'meta');el('span',row.sport||'DEPORTES',meta);el('span',row.source||'',meta);el('h3',row.headline||row.title||row.id,card);el('p',summary(row),card,'summary');const m=el('div','',card,'news-scores');const [eng,pol]=scores(row);metric(m,'Potencial engagement',eng,false);metric(m,'Polemícidad',pol,true);const decision=decisionFor(row,selected);const ready=Date.parse(row.editor_ready_at), mins=Math.max(0,Math.ceil((ready+3600000-now)/60000));el('div',submitted(row,selected)?(selected==='instagram'?(row.instagram_media_id?'Publicada en Instagram':'Enviada / requiere revisión'):['direct','zernio','buffer'].map(k=>row[k+'_'+selected+'_status']).filter(Boolean).join(' · ')||'Enviada / requiere revisión'):decision?(decision.action==='approve'?'Aprobada · esperando cupo':'Rechazada'):(Number.isFinite(ready)?(mins?'Automático en '+mins+' min si cumple filtros':'Elegible para automático'):'Preparando borrador'),card,'news-state');if(!submitted(row,selected)){{const actions=el('div','',card,'news-actions');button(actions,row,selected,'approve','Aprobar');button(actions,row,selected,'reject','Rechazar');button(actions,row,'all','approve','Todas ✓');button(actions,row,'all','reject','Todas ✕');}}else{{for(const k of ['direct','zernio','buffer']){{const url=row[k+'_'+selected+'_url'];if(typeof url==='string'&&url.startsWith('https://')){{const a=el('a','Ver publicación',card);a.href=url;a.target='_blank';a.rel='noopener noreferrer';break;}}}}}}}}}}
+function draw(){{tabs.replaceChildren();board.replaceChildren();const now=Date.now();for(const p of channels){{const count=rows.filter(r=>pendingFor(r,p)).length;const b=el('button',names[p]+' · '+count,tabs,'editor-btn'+(p===selected?' active':''));b.onclick=()=>{{selected=p;draw();}};}}for(const [v,label] of [['pending','Por decidir'],['decided','Decididas'],['sent','Enviadas / publicadas']]){{const b=el('button',label+' · '+rows.filter(r=>v==='pending'?pendingFor(r,selected):v==='decided'?Boolean(decisionFor(r,selected))&&!submitted(r,selected):submitted(r,selected)).length,tabs,'editor-btn'+(v===view?' active':''));b.onclick=()=>{{view=v;draw();}};}}const pending=rows.filter(r=>visibleFor(r,selected)).sort((a,b)=>scores(b)[0]-scores(a)[0]||Date.parse(b.published_at)-Date.parse(a.published_at));if(!pending.length)el('p','No hay noticias en esta vista.',board,'editor-note');for(const row of pending){{const card=el('article','',board,'news-card');const meta=el('div','',card,'meta');el('span',row.sport||'DEPORTES',meta);el('span',row.source||'',meta);if(row.photo){{const img=el('img','',card);img.alt=row.photo.photographer?'Foto de archivo':'Imagen de archivo';img.loading='lazy';img.referrerPolicy='no-referrer';img.src=row.photo.image_url;const credit=el('a',[row.photo.photographer,row.photo.license].filter(Boolean).join(' · '),card,'news-state');credit.href=row.photo.file_page;credit.rel='noopener noreferrer';credit.target='_blank';}}el('h3',row.headline||row.title||row.id,card,row.photo?'':'graphic-preview');if(/^https?:\\/\\//.test(row.source_url||'')){{const a=el('a','Leer en '+(row.source||'la fuente'),card);a.href=row.source_url;a.rel='noopener noreferrer';a.target='_blank';}}el('small','Hace '+Math.max(0,Math.floor((now-Date.parse(row.published_at))/60000))+' min',meta);el('p',summary(row),card,'summary');const m=el('div','',card,'news-scores');const [eng,pol]=scores(row);metric(m,'Potencial engagement',eng,false);metric(m,'Nivel de polémica',pol,true);const decision=decisionFor(row,selected);const ready=Date.parse(row.editor_ready_at), mins=Math.max(0,Math.ceil((ready+3600000-now)/60000));el('div',submitted(row,selected)?(stateNames[row.delivery[selected]]||'Por verificar'):decision?(decision.action==='approve'?'Aprobada · esperando cupo':'Rechazada'):(Number.isFinite(ready)?(mins?'Automático en '+mins+' min si cumple filtros':'Elegible para automático'):'Preparando borrador'),card,'news-state');if(!submitted(row,selected)){{const actions=el('div','',card,'news-actions');button(actions,row,selected,'approve','Aprobar');button(actions,row,selected,'reject','Rechazar');button(actions,row,'all','approve','Todas ✓');button(actions,row,'all','reject','Todas ✕');}}else{{const url=row.links?.[selected];if(url?.startsWith('https://')){{const a=el('a','Ver publicación',card);a.href=url;a.target='_blank';a.rel='noopener noreferrer';}}}}}}}}
+
 const storageKey='chao-editor-token-v1';
 function savedToken(){{try{{return localStorage.getItem(storageKey)||'';}}catch(e){{return '';}}}}
 function forgetToken(){{try{{localStorage.removeItem(storageKey);}}catch(e){{}}}}
 async function connect(t){{if(!t)return;feedback.textContent='Verificando acceso…';try{{const r=await fetch('https://api.github.com/user',{{headers:headers(t)}});if(!r.ok)throw Error('HTTP '+r.status);const user=await r.json();if(user.login.toLowerCase()!=='rchiup')throw Error('Cuenta no autorizada');const q=await fetch(api+'/issues?per_page=1',{{headers:headers(t)}});if(!q.ok)throw Error('Sin acceso a Issues');token=t;await syncIssues();let remembered=true;try{{localStorage.setItem(storageKey,t);}}catch(e){{remembered=false;}}feedback.textContent='Conectado como rchiup · '+(remembered?'acceso recordado en este navegador.':'el navegador no permite recordar el acceso.');}}catch(e){{token='';if(/HTTP (401|403)|Cuenta no autorizada|Sin acceso a Issues/.test(e.message))forgetToken();feedback.textContent='No conectado: '+e.message;}}draw();}}
 document.getElementById('editor-connect').onclick=()=>{{const t=field.value.trim();field.value='';return connect(t);}};
 document.getElementById('editor-disconnect').onclick=()=>{{token='';forgetToken();field.value='';feedback.textContent='Sesión cerrada; acceso eliminado de este navegador.';draw();}};
-async function refresh(){{try{{const r=await fetch('https://raw.githubusercontent.com/'+repo+'/main/data/queue.json?t='+Date.now(),{{cache:'no-store'}});if(!r.ok)throw Error('HTTP '+r.status);const data=await r.json();if(!Array.isArray(data))throw Error('Cola inválida');const now=Date.now();rows=data.filter(x=>['draft','awaiting_ai','published','crossposted_only'].includes(x.status)&&Date.parse(x.published_at)>now-12*3600000&&Date.parse(x.published_at)<=now&&x.id);await syncIssues();draw();info.textContent='Cola actualizada '+new Date().toLocaleTimeString('es-CL');}}catch(e){{draw();info.textContent='No se pudo sincronizar la cola o las decisiones; se conserva la última lectura.';}}}}
+async function refresh(){{try{{let r=await fetch('https://raw.githubusercontent.com/'+repo+'/main/data/editor_board.json',{{cache:'no-cache'}});if(!r.ok)r=await fetch('editor_board.json',{{cache:'no-cache'}});if(!r.ok)throw Error('HTTP '+r.status);const data=await r.json();if(!Array.isArray(data))throw Error('Cola inválida');const now=Date.now();rows=data.filter(x=>['draft','awaiting_ai','published','crossposted_only','publish_error'].includes(x.status)&&Date.parse(x.published_at)>now-12*3600000&&Date.parse(x.published_at)<=now&&x.id);draw();await syncIssues();draw();info.textContent='Cola actualizada '+new Date().toLocaleTimeString('es-CL');}}catch(e){{draw();info.textContent='No se pudo sincronizar la cola o las decisiones; se conserva la última lectura.';}}}}
 (async()=>{{const t=savedToken();if(t)await connect(t);await refresh();}})();setInterval(refresh,60000);
 }})();
 </script></body></html>"""
 
 
 if __name__ == "__main__":
+    if "--queue-only" in sys.argv:
+        write_board(ROOT / "data" / "editor_board.json")
+        sys.exit(0)
     out = ROOT / "site" / "index.html"
     out.parent.mkdir(exist_ok=True)
+    write_board(out.parent / "editor_board.json")
     out.write_text(build(), encoding="utf-8")
     print(f"Dashboard written: {out}")

@@ -31,7 +31,7 @@ def entities(item, output=None):
 
 def load_bank():
     try:
-        data=json.loads(BANK.read_text())
+        data=json.loads(BANK.read_text(encoding="utf-8"))
         return data if isinstance(data,dict) else {}
     except (OSError,ValueError):
         return {}
@@ -39,7 +39,7 @@ def load_bank():
 def save_bank(bank):
     BANK.parent.mkdir(parents=True,exist_ok=True)
     tmp=BANK.with_suffix(".tmp")
-    tmp.write_text(json.dumps(bank,ensure_ascii=False,indent=2)+"\n")
+    tmp.write_text(json.dumps(bank,ensure_ascii=False,indent=2)+"\n", encoding="utf-8")
     tmp.replace(BANK)
 
 def claims_for(qid, session):
@@ -53,7 +53,17 @@ def resolve(name, kind, session):
     rows=[r for r in found.get("search",[]) if normalize(r.get("label",""))==normalize(name) and any(w in r.get("description","").lower() for w in (SPORT_WORDS if kind=="person" else ("football club","soccer club","football team","basketball team")))]
     return rows[0]["id"] if len(rows)==1 and re.fullmatch(r"Q\d+",rows[0].get("id","")) else None
 
-def find_entity_photo(name, kind, session=requests):
+def visual_rank(photo, context=()):
+    width, height = photo.get("width", 0), photo.get("height", 0)
+    if not width or not height:
+        return (0, 0, 0)
+    filename = photo.get("commons_filename", "")
+    match = sum(mentioned(term, filename) for term in context)
+    # Effective usable pixels after a 4:5 crop, then how much of the photo survives.
+    return (match, min(1350, height, int(width / .8)), min(width / height / .8, height / width * .8))
+
+
+def find_entity_photo(name, kind, session=requests, context=()):
     qid=resolve(name,kind,session)
     if not qid:
         return None
@@ -79,7 +89,7 @@ def find_entity_photo(name, kind, session=requests):
             candidates.append(photo)
     if not candidates:
         return None
-    photo=max(candidates,key=lambda p:min(p.get("width",0),p.get("height",0)))
+    photo=max(candidates,key=lambda p:visual_rank(p, context))
     photo.update(entity_kind=kind,entity_qid=qid,photo_provider="Wikidata photo bank",verified_at=datetime.now(timezone.utc).isoformat())
     return photo
 
@@ -96,7 +106,7 @@ def choose_photo(item, network=False, session=requests):
         for kind,names in (("person",groups["personas"]),("club",groups["clubes"])):
             for name in names[:2]:
                 try:
-                    photo=find_entity_photo(name,kind,session)
+                    photo=find_entity_photo(name,kind,session,groups["clubes"] + groups["competicion"])
                     if photo:
                         bank[kind+":"+normalize(name)]=photo
                         save_bank(bank)

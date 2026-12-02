@@ -11,6 +11,9 @@ import json
 import os
 import re
 import statistics
+from urllib.parse import parse_qs, urlsplit
+import delivery_state
+import youtube_direct
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -127,11 +130,56 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
 
 # ------------------------------------------------------------- analysis ----
 
+def collect_shorts(queue, data, now, session=requests):
+    """One read-only batch every six hours, using the existing YouTube authorization."""
+    if not youtube_direct.configured():
+        return
+    recent = data.setdefault("youtube", {})
+    checked = _dt(recent.get("checked_at"))
+    if checked and now - checked < timedelta(hours=6):
+        return
+    ids = {}
+    for row in reversed(queue):
+        if delivery_state.platform_state(row, "youtube") != "published":
+            continue
+        url = urlsplit(delivery_state.public_url(row, "youtube") or "")
+        if url.hostname not in ("youtu.be", "youtube.com", "www.youtube.com", "m.youtube.com"):
+            continue
+        video_id = (parse_qs(url.query).get("v") or [url.path.rsplit("/", 1)[-1]])[0]
+        if re.fullmatch(r"[\w-]{11}", video_id):
+            ids[video_id] = row["id"]
+        if len(ids) >= 50:
+            break
+    if not ids:
+        return
+    recent["checked_at"] = now.isoformat()
+    try:
+        token = youtube_direct.access_token(session)
+        response = session.get(youtube_direct.API + "/youtube/v3/videos",
+                               params={"part": "statistics", "id": ",".join(ids)},
+                               headers={"Authorization": "Bearer " + token}, timeout=15)
+        response.raise_for_status()
+        entries = {}
+        for video in response.json()["items"]:
+            if video.get("id") not in ids:
+                continue
+            stats = video.get("statistics") or {}
+            entries[video["id"]] = {"story_id": ids[video["id"]], **{
+                field: int(stats[key]) if str(stats.get(key, "")).isdigit() else None
+                for field, key in (("views", "viewCount"), ("likes", "likeCount"), ("comments", "commentCount"))}}
+        recent.update(status="ok", observed_at=now.isoformat(), media=entries)
+    except (requests.RequestException, ValueError, KeyError, TypeError):
+        recent["status"] = "unavailable"
+
+
 def features(row):
     text = " ".join(str(row.get(k) or "") for k in ("headline", "title", "caption"))
     when = _dt(row.get("posted_at"))
     return {
         "format": row.get("publish_format") or "image",
+        "subject": row.get("visual_subject") or "sin identificar",
+        "category": row.get("category") or "sin categoría",
+        "duration": str(int((row.get("reel_quality") or {}).get("duration") or 0) // 10 * 10) + "s" if row.get("reel_quality") else "sin datos",
         "sport": (row.get("sport") or "FUTBOL").upper(),
         "hook": row.get("video_hook_variant") or ("headline_hook" if row.get("publish_format") == "reel" else "n/a"),
         "visual": "photo" if row.get("photo_used") else ("scorecard" if row.get("match_result") else "typographic"),
@@ -161,7 +209,7 @@ def report(queue, metrics, now=None):
         rows.append({"media_id": media_id, "story_id": story.get("id"), "headline": story.get("headline") or story.get("title"),
                      **features(story), **{k: snap.get(k) for k in MEDIA_FIELDS}})
     groups = {}
-    for dim in ("format", "sport", "hook", "visual", "hour_block", "chile"):
+    for dim in ("format", "sport", "hook", "visual", "hour_block", "chile", "subject", "category", "duration"):
         buckets = {}
         for r in rows:
             buckets.setdefault(r[dim], []).append(r)
@@ -200,5 +248,7 @@ def suggest_reel_share(fmt, current=0.8):
 if __name__ == "__main__":
     queue = json.loads((ROOT / "data" / "queue.json").read_text(encoding="utf-8"))
     data = collect(queue)
+    collect_shorts(queue, data, datetime.now(timezone.utc))
+    save(data)
     REPORT.write_text(json.dumps(report(queue, data), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(data.get("last_run")))

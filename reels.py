@@ -106,18 +106,10 @@ def narration(item):
     raw = video_script(item) if item.get("caption") else str(item.get("headline") or "")
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
-    selected = []
-    for sentence in re.split(r"(?<=[.!?])\s+", text):
-        if not sentence.strip():
-            continue
-        if len((" ".join(selected + [sentence])).split()) > 64:
-            break
-        selected.append(sentence)
-    if not selected:
-        selected = [str(item.get("headline") or "").strip()]
     chunks = []
-    for sentence in selected:
-        chunks.extend(split_beats(sentence))
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if sentence.strip():
+            chunks.extend(split_beats(sentence))
     return [c for c in chunks if c]
 
 
@@ -394,10 +386,14 @@ def render(item, cover, destination, brand):
         bg_path = root / "bg.png"
         background(cover, item).save(bg_path)
         clips = []
+        elapsed = 0.0
+        rendered_frames = 0
         for i, (chunk, seconds) in enumerate(zip(chunks, durations)):
             fg = root / f"fg{i}.png"
             text_layer(chunk, item, i, len(chunks), brand).save(fg)
-            frames = max(1, round(seconds * FPS))
+            elapsed += seconds
+            frames = max(1, round(elapsed * FPS) - rendered_frames)
+            rendered_frames += frames
             mode = MOTIONS[(seed + i) % len(MOTIONS)] if i else "zoom_in"
             mp4 = root / f"s{i}.mp4"
             graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"

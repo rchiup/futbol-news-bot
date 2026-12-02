@@ -2,6 +2,7 @@ name: Dashboard (GitHub Pages)
 # Read-only static page built from committed data; no secrets are used.
 on:
   push:
+    branches: [main]
     paths:
       - 'dashboard.py'
       - '.github/workflows/dashboard.yml'

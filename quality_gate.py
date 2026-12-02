@@ -78,6 +78,11 @@ def photo_safe(info, item):
     if subject=="luis enrique" and info.get("photo_provider")!="Curated Commons":
         return False
     story=norm(" ".join(str(item.get(k) or "") for k in ("title","description")))
+    if info.get("photo_provider") == "Curated Commons":
+        from curated_portraits import pick_curated
+        chosen = pick_curated(info.get("subject", ""), item.get("title", ""), item.get("description", ""))
+        if not chosen or chosen.get("commons_filename") != info.get("commons_filename"):
+            return False
     if info.get("photo_provider")!="Curated Commons" and (not subject or (" "+subject+" ") not in (" "+story+" ")):
         return False
     # Historical photos cannot illustrate a current story unless the source
@@ -85,6 +90,65 @@ def photo_safe(info, item):
     if any(1900<=int(y)<1980 and y not in story.split() for y in re.findall(r"\b(?:19\d{2})\b",filename)):
         return False
     return True
+
+
+DOPING = re.compile(r"\b(?:anti[ -]?)?(?:doping|dopaje|dopant\w*)\b|\b(?:positive test|tested positive)\b")
+MONONYMS = re.compile(r"\b(?:jorginho|neymar|casemiro|rodri|endrick|vinicius)\b")
+
+
+def lead_person(item):
+    """Prefer a grounded lead from the original title, then reported people in the lead."""
+    title = norm(item.get("title", ""))
+    source = title + " " + norm(item.get("description", ""))
+    entities = item.get("visual_entities") or {}
+    candidates = list(entities.get("personas") or [])
+    if item.get("visual_subject"):
+        candidates.insert(0, item["visual_subject"])
+    candidates.extend(MONONYMS.findall(source))
+    found = [norm(n) for n in candidates if isinstance(n, str) and norm(n)
+             and f" {norm(n)} " in f" {source} "]
+    in_title = [n for n in found if f" {n} " in f" {title} "]
+    if in_title:
+        return min(in_title, key=lambda n: ((" " + title + " ").index(" " + n + " "), -len(n)))
+    if found and (DOPING.search(source) or item.get("visual_subject") and norm(item["visual_subject"]) == found[0]):
+        return found[0]
+    return ""
+
+
+def names_person(text, name):
+    return bool(name and (" " + name + " " in " " + norm(text) + " "
+                or (len(name.split()) > 1 and " " + name.split()[-1] + " " in " " + norm(text) + " ")))
+
+
+def copy_error(item):
+    if item.get("match_result"):
+        return ""
+    raw = " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))
+    source = norm(raw)
+    caption = str(item.get("caption") or "")
+    lead = lead_person(item)
+    if DOPING.search(source) and not lead:
+        return "disciplinary_identity_unverified"
+    if lead and not names_person(re.split(r"(?<=[.!?])\s+", caption, 1)[0], lead):
+        return "caption_omits_protagonist"
+    for field in ("headline", "caption"):
+        text = str(item.get(field) or "")
+        for quote in re.findall(r'["“«]([^"”»]{8,})["”»]', text):
+            if norm(quote) not in source:
+                return "unverified_direct_quote"
+        for sentence in re.split(r"[.!?]", text):
+            claim = norm(sentence)
+            allegation = r"\b(?:acus\w*|investig\w*|alleg\w*|probe|charged|sospech\w*)\b"
+            verdict = r"\b(?:se dopo|cometio dopaje|es culpable|fue sancionado|fue suspendido)\b"
+            if re.search(allegation, source) and re.search(verdict, claim) and not re.search(
+                    r"\b(?:fue suspendido|fue sancionado|received a ban|has been banned|was suspended)\b", source):
+                return "allegation_as_verdict"
+            if re.search(r"\b(?:molestias|discomfort|knock|precaucion|precaution)\b", source):
+                for marker, evidence in (("fractura", r"fractur|broken"), ("rotura", r"rotura|tear|ruptur"),
+                                         ("se pierde la temporada", r"resto de la temporada|out for the season")):
+                    if marker in claim and not re.search(evidence, source):
+                        return "unsupported_injury_severity"
+    return ""
 
 
 def identity_error(item):

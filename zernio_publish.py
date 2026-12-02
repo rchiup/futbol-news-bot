@@ -75,7 +75,7 @@ def refresh(item, platform, session=requests):
     field = "zernio_"+platform
     identifier = item.get(field+"_id")
     key = os.getenv("ZERNIO_API_KEY", "").strip()
-    if not key or not cooldown.available("zernio") or not identifier or item.get(field+"_status") not in ("uploading","pending","publishing","processing","accepted","scheduled","sending","check_required"):
+    if not key or not cooldown.available("zernio") or not identifier or item.get(field+"_status") in ("failed","error","rejected","cancelled") or (item.get(field+"_status") in ("published","sent") and item.get(field+"_url")):
         return
     try:
         response = session.get(BASE+"/posts/"+str(identifier), headers={"Authorization":"Bearer "+key}, timeout=20)
