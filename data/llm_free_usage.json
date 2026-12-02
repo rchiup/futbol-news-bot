@@ -108,8 +108,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 98,
-      "success": 27,
+      "attempts": 101,
+      "success": 29,
       "failures": 40,
       "latencies_ms": [
         2910,
@@ -138,7 +138,9 @@
         1573,
         1326,
         1419,
-        2023
+        2023,
+        3908,
+        2518
       ],
       "quality": [
         100,
@@ -167,10 +169,12 @@
         100,
         100,
         100,
-        85
+        85,
+        85,
+        100
       ],
-      "rejections": 31,
-      "last_error": "http_429",
+      "rejections": 32,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796211845
     },
     "openrouter": {
@@ -236,9 +240,6 @@
       "recent": [
         "rej",
         "err",
-        "err",
-        "rej",
-        "err",
         "rej",
         "err",
         "rej",
@@ -273,10 +274,13 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796211845
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -3150,6 +3154,51 @@
         ],
         "competicion": [
           "Eurocopa 2028"
+        ],
+        "ciudad": []
+      }
+    },
+    "b48904ae8c83204f026475db": {
+      "at": 1796216988,
+      "provider": "groq",
+      "data": {
+        "headline": "Panel de la Premier League respalda tarjeta roja a Leny Yoro",
+        "caption": "El Panel de Incidentes Clave de la Premier League confirmó que el árbitro Sam Barrott acertó al expulsar a Leny Yoro del Manchester United contra Liverpool. El defensor fue sancionado por impedir una clara oportunidad de gol a Alexander Isak en el minuto 8 del 4-0 que sufrió United en Anfield. La decisión contrasta con la reciente anulación del castigo por la comisión reguladora de la FA.",
+        "visual_subject": "Leny Yoro",
+        "personas": [
+          "Leny Yoro",
+          "Sam Barrott",
+          "Alexander Isak",
+          "Senne Lammens",
+          "Howard Webb",
+          "Mauricio Pochettino",
+          "John Brooks"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "4e9f4d2baa057e7b7c8f13b4": {
+      "at": 1796216991,
+      "provider": "groq",
+      "data": {
+        "headline": "EE. UU. pierde 1-0 ante Jamaica y queda fuera del Mundial",
+        "caption": "Estados Unidos cayó 1-0 frente a Jamaica en semifinales del Campeonato Concacaf W. El gol de Jamaica, el primero que marcaba contra EE. UU., selló la eliminación del equipo de Emma Hayes, que había asegurado su pase al Mundial 2027 con una victoria 8-0 sobre El Salvador.",
+        "visual_subject": "Emma Hayes",
+        "personas": [
+          "Emma Hayes"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Concacaf W Championship"
         ],
         "ciudad": []
       }
