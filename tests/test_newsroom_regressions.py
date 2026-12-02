@@ -109,3 +109,14 @@ class NewsroomRegressionTests(unittest.TestCase):
         record = data["youtube"]["media"]["12345678901"]
         self.assertEqual(record["views"], 93)
         self.assertIsNone(record["likes"])
+
+    def test_approved_delivery_overrides_score_only_for_selected_platform(self):
+        row = {"score": 10, "editor_decisions": {"tiktok": {"action": "approve", "issue": 1}}}
+        with patch.dict("os.environ", {"EDITOR_APPROVAL_ENABLED": "true"}):
+            self.assertTrue(editorial.sufficient_delivery_score(row, ("tiktok",)))
+            self.assertFalse(editorial.sufficient_delivery_score(row, ("instagram",)))
+            self.assertFalse(editorial.sufficient_delivery_score(row, ("youtube",)))
+
+    def test_known_south_american_figures_are_relevant(self):
+        for title in ("Carlos Tevez analiza el futuro de Boca", "Barros Schelotto abandona Vélez"):
+            self.assertGreaterEqual(editorial.audience_priority({"title": title}), 25)
