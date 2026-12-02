@@ -2,43 +2,58 @@
   "date_utc": "2026-12-02",
   "providers": {
     "gemini": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 16,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         849,
         1113,
         927,
         960,
-        1010
+        1010,
+        1165,
+        1022,
+        912,
+        722
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 3,
+      "attempts": 5,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 3,
+      "rejections": 5,
       "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 3,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 2,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796172311
     }
   },
   "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "rej",
         "err",
         "ok",
         "err",
@@ -75,10 +90,13 @@
         "ok",
         "err",
         "ok",
+        "err",
+        "rej",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796169703
+      "consecutive_errors": 2,
+      "open_until_utc": 1796172311
     },
     "gemini": {
       "recent": [
@@ -107,6 +125,14 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
         "ok",
         "ok",
         "ok"
@@ -140,8 +166,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -153,6 +177,8 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -726,6 +752,121 @@
         "ciudad": [
           "Luque"
         ]
+      }
+    },
+    "cb0ead2eb4e8cfe4b8bb3716": {
+      "at": 1796171769,
+      "provider": "gemini",
+      "data": {
+        "headline": "Teo Gutiérrez confirma figuras de River para su partido despedida",
+        "caption": "Teófilo Gutiérrez anunció que referentes del River multicampeón de 2014 y 2015 estarán presentes en su despedida el 19 de diciembre en Barranquilla. El evento, denominado El último baile del Rey de Copas, enfrentará a un equipo de exjugadores del Millonario contra otro de Junior. El delantero jugará un tiempo con cada camiseta.",
+        "visual_subject": "Teófilo Gutiérrez",
+        "personas": [
+          "Teófilo Gutiérrez",
+          "Marcelo Gallardo",
+          "Fernando Cavenaghi",
+          "Ariel Ortega",
+          "Leonardo Pisculichi",
+          "Rodrigo Mora",
+          "Mario Yepes",
+          "Radamel Falcao",
+          "Juan Fernando Quintero",
+          "Éder Álvarez Balanta",
+          "Ramón Díaz"
+        ],
+        "clubes": [
+          "River Plate",
+          "Junior de Barranquilla",
+          "Racing Club"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Sudamericana",
+          "Recopa Sudamericana"
+        ],
+        "ciudad": [
+          "Barranquilla"
+        ]
+      }
+    },
+    "3e743c7f2b2da109f94dc3ac": {
+      "at": 1796171787,
+      "provider": "gemini",
+      "data": {
+        "headline": "Agustín Giay apunta a la Recopa ante Boca pese a rumores europeos",
+        "caption": "El lateral de Palmeiras manifestó su deseo de enfrentar a Boca en la Recopa Sudamericana tras ganar la Libertadores. Pese a su intención, el argentino figura en el radar del Manchester United para reforzar su defensa. Giay tiene contrato vigente con el club brasileño hasta 2031.",
+        "visual_subject": "Agustín Giay",
+        "personas": [
+          "Agustín Giay",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "Boca Juniors",
+          "San Lorenzo",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Recopa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "99b6374b670372c77c2d4e2b": {
+      "at": 1796171788,
+      "provider": "gemini",
+      "data": {
+        "headline": "Aleksandr Pavlovic lidera la goleada del Bayern Munich ante Hertha Berlin",
+        "caption": "El Bayern Munich superó 6-1 al Hertha Berlin en la DFB Pokal con un triplete de Aleksandr Pavlovic. El equipo de Vincent Kompany cortó una racha de tres partidos sin ganar y avanzó a los cuartos de final del torneo.",
+        "visual_subject": "Aleksandr Pavlovic",
+        "personas": [
+          "Aleksandr Pavlovic",
+          "Michael Olise",
+          "Joshua Kimmich",
+          "Kevin Sessa",
+          "Dayot Upamecano",
+          "Vincent Kompany",
+          "Niklas Kolbe",
+          "Marius Gersbeck",
+          "Alexander Rossing-Lelesiit",
+          "Luis Díaz",
+          "Sebastian Gronning",
+          "Tom Bischof",
+          "Harry Kane"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Hertha Berlin",
+          "Cologne",
+          "Hamburg",
+          "Lille"
+        ],
+        "competicion": [
+          "DFB Pokal",
+          "Bundesliga",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "560e8f9a8b2fea223aa3be85": {
+      "at": 1796171789,
+      "provider": "gemini",
+      "data": {
+        "headline": "Fallece a los 93 años Michael Caine, reconocido hincha del Chelsea",
+        "caption": "El histórico actor británico murió en su domicilio. Caine fue un reconocido seguidor de los Blues y llevó su pasión por el fútbol a la pantalla grande al compartir elenco con figuras como Pelé y Osvaldo Ardiles.",
+        "visual_subject": "Michael Caine",
+        "personas": [
+          "Michael Caine",
+          "Pelé",
+          "Osvaldo Ardiles"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
