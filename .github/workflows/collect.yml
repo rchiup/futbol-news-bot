@@ -12,6 +12,7 @@ on:
     - cron: "11,26,41,56 * * * *"
 permissions:
   contents: write
+  issues: read
 concurrency:
   group: football-news-engine
   cancel-in-progress: false
@@ -100,6 +101,8 @@ jobs:
           NVIDIA_FREE_TIER_CONFIRMED: 'false'
           ZAI_FREE_TIER_CONFIRMED: 'false'
           FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,cloudflare,openrouter,cerebras' }}
+          EDITOR_APPROVAL_ENABLED: 'true'
+          EDITOR_GITHUB_TOKEN: ${{ github.token }}
           ENABLE_REMBG: 'true'
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_DIRECT_ENABLED: "true"
