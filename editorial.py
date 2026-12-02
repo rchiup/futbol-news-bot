@@ -155,9 +155,9 @@ def audience_priority(item):
     t = " ".join(str(item.get(k) or "") for k in ("title", "headline"))
     t = "".join(c for c in unicodedata.normalize("NFKD", t.lower()) if not unicodedata.combining(c))
     local = bool(re.search(r"\b(?:colo[ -]colo|universidad de chile|universidad catolica|la roja|seleccion chilena|alexis sanchez|arturo vidal|pellegrini|felicevich|garin|jarry|tabilo|barrios vera)\b", t))
-    star = bool(re.search(r"\b(?:messi|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|djokovic|alcaraz|sinner|verstappen|hamilton|lebron|curry|real madrid|barcelona|manchester united|manchester city|liverpool|arsenal|boca juniors|river plate|psg)\b", t))
+    star = bool(re.search(r"\b(?:messi|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|djokovic|alcaraz|sinner|verstappen|hamilton|lebron|curry|real madrid|barcelona|manchester united|manchester city|liverpool|arsenal|boca juniors|river plate|psg|boca|river plate|barros schelotto|carlos tevez|kimmich|jorginho|flamengo|palmeiras|bayern munich|chelsea|atletico madrid|inter milan|racing club|fernando alonso|oscar piastri|lando norris|ben brereton|darío osorio|dario osorio|marcelino nunez|erick pulgar|claudio bravo|gary medel)\b", t))
     event = bool(re.search(r"\b(?:libertadores|champions league|copa america|mundial|world cup|grand slam|wimbledon|roland garros|us open|australian open|premier league)\b", t))
-    impact = bool(re.search(r"\b(?:fichaje|traspaso|transfer|sancion|suspend\w*|despid\w*|destit\w*|sacked|pol[eé]mica|controvers\w*|arbitr\w*|referee|lesion\w*|injur\w*|campeon\w*|champion\w*|elimin\w*|descens\w*|relegat\w*|record|final|clasific\w*|qualif\w*)\b", t))
+    impact = bool(re.search(r"\b(?:fichaje|traspaso|transfer|sancion\w*|suspension|dopaje|doping|antidoping|renov\w*|rescind\w*|desped\w*|abandona|suspend\w*|despid\w*|destit\w*|sacked|pol[eé]mica|controvers\w*|arbitr\w*|referee|lesion\w*|injur\w*|campeon\w*|champion\w*|elimin\w*|descens\w*|relegat\w*|record|final|clasific\w*|qualif\w*)\b", t))
     if item.get("manual_requested"):
         return 100
     conflict = bool(re.search(r"\b(?:polem\w*|controvers\w*|escandal\w*|critica\w*|criticiz\w*|denunc\w*|acus\w*|arbitr\w*|referee|var|expuls\w*|sancion\w*|despid\w*|destit\w*|sacked|boicot\w*|rechaz\w*|enfrentamiento|disput\w*)\b", t))
@@ -172,6 +172,11 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
 
 def audience_order(item, reference):
     return (editor_approval.approved(item), audience_priority(item), novelty_priority(item, reference))
+
+
+def sufficient_delivery_score(item, platforms):
+    """Owner approval overrides relevance, never factual or safety checks."""
+    return item.get("score", 0) >= MIN_PUBLISH_SCORE or editor_approval.approved(item, platforms)
 
 
 def load_queue() -> list[dict]:
@@ -736,7 +741,7 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
 
     if lookup:
         approved = pick_curated(subject, title, summary) if sport == "FUTBOL" else None
-        if not approved:
+        if not approved or not usable_photo(approved, item):
             approved = choose_photo(item, network=network_lookup)
         if approved and usable_photo(approved, item):
             if (item.get("portrait_info") or {}).get("image_url") != approved.get("image_url"):
@@ -961,7 +966,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
     for item in sorted(fresh, key=lambda x: audience_order(x, reference), reverse=True):
         if added >= capacity:
             break
-        if not audience_allowed(item) and not editor_approval.enabled():
+        if not audience_allowed(item) and (not editor_approval.enabled() or item.get("score", 0) < MIN_PUBLISH_SCORE):
             continue
         date = parse_iso(item["published_at"])
         if not date or not 0 <= (reference-date).total_seconds() <= MAX_POST_AGE_HOURS*3600:
@@ -1105,7 +1110,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             date=parse_iso(candidate.get("published_at",""))
             if not date or not 0 <= (reference-date).total_seconds() <= MAX_POST_AGE_HOURS*3600:
                 continue
-            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider")!="manual_verified") or candidate.get("score",0)<MIN_PUBLISH_SCORE or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
+            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider")!="manual_verified") or not sufficient_delivery_score(candidate, destinations) or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
                 continue
             if score_error(candidate,queue) or copy_error(candidate) or identity_error(candidate) or certainty_error(candidate) or not sports_topic(candidate):
                 continue
@@ -1210,7 +1215,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 continue
             # Auto-feed only grounded, high-quality RSS stories, not empty-summary snippets.
             if not item.get("match_result") and (len(item.get("description", "").strip()) < 30
-                                                 or item.get("score", 0) < MIN_PUBLISH_SCORE
+                                                 or not sufficient_delivery_score(item, ("instagram",))
                                                  or is_low_interest(item)):
                 item["status"] = "needs_review"
                 continue
