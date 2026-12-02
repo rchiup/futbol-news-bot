@@ -149,6 +149,26 @@ def score_for(title: str, published_at: datetime, reference: datetime, sport: st
     return max(0, points)
 
 
+# Audience relevance is separate from factual accuracy and freshness.
+def audience_priority(item):
+    import unicodedata
+    t = " ".join(str(item.get(k) or "") for k in ("title", "headline"))
+    t = "".join(c for c in unicodedata.normalize("NFKD", t.lower()) if not unicodedata.combining(c))
+    local = bool(re.search(r"\b(?:colo[ -]colo|universidad de chile|universidad catolica|la roja|seleccion chilena|alexis sanchez|arturo vidal|pellegrini|felicevich|garin|jarry|tabilo|barrios vera)\b", t))
+    star = bool(re.search(r"\b(?:messi|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|djokovic|alcaraz|sinner|verstappen|hamilton|lebron|curry|real madrid|barcelona|manchester united|manchester city|liverpool|arsenal|boca juniors|river plate|psg)\b", t))
+    event = bool(re.search(r"\b(?:libertadores|champions league|copa america|mundial|world cup|grand slam|wimbledon|roland garros|us open|australian open|premier league)\b", t))
+    impact = bool(re.search(r"\b(?:fichaje|traspaso|transfer|sancion|suspend\w*|despid\w*|destit\w*|sacked|pol[eé]mica|controvers\w*|arbitr\w*|referee|lesion\w*|injur\w*|campeon\w*|champion\w*|elimin\w*|descens\w*|relegat\w*|record|final|clasific\w*|qualif\w*)\b", t))
+    if item.get("manual_requested"):
+        return 100
+    return 35*local + 25*star + 20*event + 20*impact
+
+def audience_allowed(item):
+    return audience_priority(item) >= 25
+
+def audience_order(item, reference):
+    return (audience_priority(item), novelty_priority(item, reference))
+
+
 def load_queue() -> list[dict]:
     try:
         value = json.loads(QUEUE.read_text(encoding="utf-8"))
@@ -855,9 +875,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
         if held.get("status") == "needs_review" and not held.get("editorial_rechecked") and date and 0 <= (reference-date).total_seconds() <= MAX_POST_AGE_HOURS*3600 and not news_missing_critical_details(held) and not low_value_match_preview(held) and not missing_promised_media(held) and sports_topic(held):
             held["editorial_rechecked"] = True
             held["status"] = "awaiting_ai"
-    for item in sorted(fresh, key=lambda x: novelty_priority(x, reference), reverse=True):
+    for item in sorted(fresh, key=lambda x: audience_order(x, reference), reverse=True):
         if added >= capacity:
             break
+        if not audience_allowed(item):
+            continue
         if missing_promised_media(item) or item["score"] < 10 or is_duplicate(item, queue):
             continue
         if len(item.get("description", "").strip()) < 30:
@@ -874,10 +896,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
     generated = 0
     ai_attempts = 0
     ai_unavailable = False
-    for item in sorted(queue, key=lambda row: novelty_priority(row, reference), reverse=True):
+    for item in sorted(queue, key=lambda row: audience_order(row, reference), reverse=True):
         if generated >= budget:
             break
         published = parse_iso(item.get("published_at", ""))
+        if not audience_allowed(item):
+            continue
         if item["status"] != "awaiting_ai" or published is None:
             continue
         if (len(item.get("description", "").strip()) < 30 or
@@ -964,9 +988,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
             save_queue(queue)
             due_platforms = [p for p in due_platforms if p!="youtube"]
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
-        for candidate in sorted(queue,key=lambda x:(x.get("id")=="manual-messi-mls-20261127",bool(x.get("manual_requested")),bool(x.get("match_result")),novelty_priority(x,reference)),reverse=True):
+        for candidate in sorted(queue,key=lambda x:audience_order(x,reference),reverse=True):
             if not due_platforms:
                 break
+            if not audience_allowed(candidate):
+                continue
             destinations=[p for p in due_platforms if delivery_scheduler.pending_platform(candidate,p)]
             if not destinations or candidate.get("status") not in {"draft","published","crossposted_only"}:
                 continue
@@ -1028,9 +1054,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
         # Novelty and recency outrank a saved portrait; never publish the
         # same protagonist again just because their news came via another feed.
         already_posted = [x for x in queue if x.get("status") == "published"]
-        for item in sorted(queue, key=lambda x: (x.get('id')=='manual-messi-mls-20261127', bool(x.get('manual_requested')), bool(x.get('match_result')), novelty_priority(x, reference)), reverse=True):
+        for item in sorted(queue, key=lambda x: audience_order(x, reference), reverse=True):
             if published_count >= allowed_this_run:
                 break
+            if not audience_allowed(item):
+                continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
                 break
