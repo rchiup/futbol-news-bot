@@ -959,6 +959,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
 
     if editor_approval.enabled():
         for row in queue:
+            row["editor_audience_score"] = audience_priority(row)
             if row.get("status") in ("draft","published","crossposted_only") and not row.get("editor_ready_at"):
                 row["editor_ready_at"] = iso(reference)
         save_queue(queue)
