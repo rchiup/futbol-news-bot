@@ -108,23 +108,27 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 4,
+      "attempts": 30,
+      "success": 6,
       "failures": 10,
       "latencies_ms": [
         2910,
         2241,
         1913,
-        2248
+        2248,
+        2439,
+        1838
       ],
       "quality": [
         100,
         100,
         85,
+        100,
+        100,
         100
       ],
-      "rejections": 13,
-      "last_error": "http_429",
+      "rejections": 14,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796184688
     },
     "openrouter": {
@@ -184,13 +188,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "err",
         "rej",
         "rej",
         "err",
@@ -227,10 +228,13 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796184688
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -2543,6 +2547,63 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "5f002df40f0edc0483a566ab": {
+      "at": 1796184877,
+      "provider": "groq",
+      "data": {
+        "headline": "Arteta niega favoritismo arbitral tras empatar 2-2 con City",
+        "caption": "Arteta rechazó que los árbitros favorecieran al Arsenal tras el empate 2-2 contra el Manchester City. El técnico señaló que los datos de la temporada muestran más decisiones desfavorables para los Gunners y usó la rueda de prensa antes del viaje a Brentford para aclararlo.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Viktor Gyökeres",
+          "Josko Gvardiol",
+          "Elliot Anderson",
+          "Enzo Maresca",
+          "Jurriën Timber",
+          "Gabriel Magalhães",
+          "Gianluigi Donnarumma",
+          "Jérémy Doku",
+          "Bruno Guimarães",
+          "Max Dowman",
+          "Marc Guéhi",
+          "Kai Havertz",
+          "Ian Maatsen",
+          "Alexander Isak",
+          "Darren England"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Brentford",
+          "Hull",
+          "Aston Villa",
+          "Sunderland",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "f0f3187be7fffe798771e610": {
+      "at": 1796184879,
+      "provider": "groq",
+      "data": {
+        "headline": "Jamaica derrota a Estados Unidos 1-0 y avanza a final",
+        "caption": "Jamaica superó 1-0 a la selección de EE.UU. en el Campeonato Concacaf Femenino en Mansfield, Texas. Con la victoria, la escarlata sufre su primera derrota histórica y la jamaicana avanza a la final del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Concacaf W Championship"
+        ],
+        "ciudad": [
+          "Mansfield"
+        ]
       }
     }
   }
