@@ -37,6 +37,7 @@ import format_mix
 import obs
 import platform_strategy
 import delivery_scheduler
+import editor_approval
 import publish_cooldowns
 from quality_gate import score_error, photo_safe, identity_error, sports_topic, certainty_error
 import buffer_publish
@@ -163,10 +164,10 @@ def audience_priority(item):
     return 35*local + 25*star + 25*event + 20*impact
 
 def audience_allowed(item):
-    return audience_priority(item) >= 25
+    return audience_priority(item) >= 25 or editor_approval.approved(item)
 
 def audience_order(item, reference):
-    return (audience_priority(item), novelty_priority(item, reference))
+    return (editor_approval.approved(item), audience_priority(item), novelty_priority(item, reference))
 
 
 def load_queue() -> list[dict]:
@@ -428,7 +429,7 @@ def ai_messages(item: dict) -> list[dict]:
         "Frase 2-3: contexto útil y concreto que no esté en el titular (qué se juega, próximo partido, antecedente). "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
-        "Busca el conflicto real: decisiones arbitrales discutidas, errores decisivos, rivalidades, fichajes y declaraciones fuertes. Titula con tensión y consecuencias concretas, sin exagerar ni inventar polémicas. Distingue opinión editorial de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
+        "Busca el conflicto real: decisiones arbitrales discutidas, errores decisivos, rivalidades, fichajes y declaraciones fuertes. Abre con la decisión o conflicto que encendería la conversación: quién se equivocó, quién queda en problemas, qué está en juego. Titula con tensión y consecuencias concretas, con lenguaje deportivo chileno directo, sin exagerar ni inventar polémicas; no uses preguntas vacías ni acuses sin evidencia. Distingue opinión editorial de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
         "visual_subject: SOLO nombre y apellido de la persona protagonista mencionada textualmente en el titular o resumen ORIGINAL, o cadena vacía. "
@@ -788,6 +789,7 @@ def reel_slot_open(queue, reference) -> bool:
 def run(reference: datetime | None = None, session=None) -> dict:
     reference = reference or now_utc()
     queue = load_queue()
+    approval_synced = editor_approval.sync(queue, reference)
     if session is None:
         # Explicitly requested, source-checked editorial submissions, idempotent by ID.
         try:
@@ -878,7 +880,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
     for item in sorted(fresh, key=lambda x: audience_order(x, reference), reverse=True):
         if added >= capacity:
             break
-        if not audience_allowed(item):
+        if not audience_allowed(item) and not editor_approval.enabled():
             continue
         if missing_promised_media(item) or item["score"] < 10 or is_duplicate(item, queue):
             continue
@@ -955,6 +957,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
             item.pop("quality_hold",None)
             save_queue(queue)
 
+    if editor_approval.enabled():
+        for row in queue:
+            if row.get("status") in ("draft","published","crossposted_only") and not row.get("editor_ready_at"):
+                row["editor_ready_at"] = iso(reference)
+        save_queue(queue)
+
     # Show several locally generated draft/awaiting-AI cards as workflow artifacts.
     PREVIEWS.mkdir(parents=True, exist_ok=True)
     for old in PREVIEWS.glob("*.jpg"):
@@ -978,7 +986,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference,15) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         # Explicitly requested recovery: Buffer rejected this post before sending.
         messi = next((x for x in queue if x.get("id")=="manual-messi-mls-20261127"), None)
-        if not direct_enabled and messi and "youtube" in due_platforms and messi.get("buffer_youtube_id")=="6b0b25a964285fb3372c894b" and messi.get("buffer_youtube_status")=="error" and not messi.get("buffer_youtube_url") and not messi.get("zernio_youtube_status") and publish_cooldowns.available("zernio"):
+        if not direct_enabled and messi and editor_approval.allowed(messi,"youtube",reference,approval_synced) and "youtube" in due_platforms and messi.get("buffer_youtube_id")=="6b0b25a964285fb3372c894b" and messi.get("buffer_youtube_status")=="error" and not messi.get("buffer_youtube_url") and not messi.get("zernio_youtube_status") and publish_cooldowns.available("zernio"):
             import zernio_publish
             caption = "¡PAPELÓN DE MESSI! Dos derrotas, cero goles. Columbus Crew elimina al vigente campeón en primera ronda. ¿Qué falló en Inter Miami?\n\n" + messi.get("photo_credit_full","") + "\n#Messi #MLS #Shorts"
             outcome = zernio_publish.submit(messi,"youtube",messi["reel_video_url"],caption,persist=lambda:save_queue(queue))
@@ -988,12 +996,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
             save_queue(queue)
             due_platforms = [p for p in due_platforms if p!="youtube"]
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
-        for candidate in sorted(queue,key=lambda x:audience_order(x,reference),reverse=True):
+        for candidate in sorted(queue,key=lambda x:(editor_approval.approved(x,due_platforms),audience_order(x,reference)),reverse=True):
             if not due_platforms:
                 break
             if not audience_allowed(candidate):
                 continue
-            destinations=[p for p in due_platforms if delivery_scheduler.pending_platform(candidate,p)]
+            destinations=[p for p in due_platforms if delivery_scheduler.pending_platform(candidate,p) and editor_approval.allowed(candidate,p,reference,approval_synced) and (audience_priority(candidate)>=25 or editor_approval.approved(candidate,(p,)))]
             if not destinations or candidate.get("status") not in {"draft","published","crossposted_only"}:
                 continue
             date=parse_iso(candidate.get("published_at",""))
@@ -1054,10 +1062,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
         # Novelty and recency outrank a saved portrait; never publish the
         # same protagonist again just because their news came via another feed.
         already_posted = [x for x in queue if x.get("status") == "published"]
-        for item in sorted(queue, key=lambda x: audience_order(x, reference), reverse=True):
+        for item in sorted(queue, key=lambda x: (editor_approval.approved(x,("instagram",)), audience_order(x, reference)), reverse=True):
             if published_count >= allowed_this_run:
                 break
-            if not audience_allowed(item):
+            if not editor_approval.allowed(item,"instagram",reference,approval_synced) or (audience_priority(item)<25 and not editor_approval.approved(item,("instagram",))):
                 continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
