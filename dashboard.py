@@ -183,6 +183,7 @@ svg{{width:100%;max-width:720px;height:auto}}.b-reel{{fill:var(--acc)}}.b-img{{f
 <header><h1>CHAO <b>FELICEVICH</b> · sala de control</h1>
 <div class="na">Generado {now.astimezone(TZ).strftime('%d/%m/%Y %H:%M')} (Chile) · última ejecución {e(beat.astimezone(TZ).strftime('%H:%M') if beat else 'sin datos')} · próxima estimada {e(next_run.astimezone(TZ).strftime('%H:%M') if next_run else 'sin datos')}</div></header>
 <main>
+<section><h2>Mesa editorial · decisiones por canal</h2><p>Aprueba para priorizar, rechaza para bloquear. Sin decisión, las noticias relevantes quedan habilitadas después de 60 minutos desde que están listas. Los límites y controles de calidad siguen vigentes.</p><p class="na" id="editor-refresh">Cargando cola en vivo…</p><div id="editor-board"></div></section>
 <section><h2>Resumen ejecutivo</h2><div class="kpis">{kpis}</div></section>
 <section class="half"><h2>Publicaciones confirmadas por día (Instagram)</h2>{chart}
 <div class="legend na"><span style="background:var(--acc)"></span>Reels<span style="background:#4f6a8f"></span>Imágenes</div></section>
@@ -195,7 +196,25 @@ svg{{width:100%;max-width:720px;height:auto}}.b-reel{{fill:var(--acc)}}.b-img{{f
 <h3>Pendientes más recientes</h3><table><tr><th>Estado</th><th>Titular</th><th>Score</th></tr>{pending_rows}</table></section>
 <section class="half"><h2>Motivos de descarte</h2><table><tr><th>Motivo</th><th>Noticias</th></tr>{reason_rows}</table></section>
 <section><h2>Últimas publicaciones</h2><table><tr><th>Hora</th><th>Formato</th><th>Titular</th><th>Deporte</th><th>Enlaces</th></tr>{recent_rows}</table></section>
-</main></body></html>"""
+</main><script>
+(function(){{
+const repo='rchiup/futbol-news-bot', board=document.getElementById('editor-board'), info=document.getElementById('editor-refresh');
+const channels=['instagram','youtube','tiktok'];
+function element(tag,text,parent){{const x=document.createElement(tag);x.textContent=text;parent.appendChild(x);return x;}}
+function submitted(row,p){{return p==='instagram'?Boolean(row.instagram_media_id||row.status==='published'||row.status==='publish_error'):['direct','buffer','zernio'].some(k=>row[k+'_'+p+'_status']);}}
+function command(parent,row,p,action,label){{const a=element('a',label,parent);const params=new URLSearchParams({{title:'EDITOR '+action+' '+p+' '+row.id,body:'Decisión editorial para '+p+'. Confirma con Submit new issue.'}});a.href='https://github.com/'+repo+'/issues/new?'+params;a.target='_blank';a.rel='noopener';a.style.cssText='display:inline-block;margin:5px 9px 0 0;padding:5px 9px;border:1px solid currentColor;border-radius:6px;text-decoration:none';if(action==='reject')a.style.color='#ff8282';}}
+async function refresh(){{
+try{{
+const r=await fetch('https://raw.githubusercontent.com/'+repo+'/main/data/queue.json?t='+Date.now(),{{cache:'no-store'}});if(!r.ok)throw Error('HTTP '+r.status);const rows=await r.json();if(!Array.isArray(rows))throw Error('Cola inválida');
+const now=Date.now();const candidates=rows.filter(x=>['draft','awaiting_ai','published','crossposted_only'].includes(x.status)&&Date.parse(x.published_at)>now-12*3600000&&Date.parse(x.published_at)<=now&&x.id).sort((a,b)=>(b.editor_audience_score||0)-(a.editor_audience_score||0)||(b.score||0)-(a.score||0));
+board.replaceChildren();
+for(const p of channels){{const section=element('div','',board);element('h3',p.toUpperCase(),section);const pending=candidates.filter(x=>!submitted(x,p));element('p',pending.length+' noticias disponibles',section);for(const row of pending){{const card=element('div','',section);card.style.cssText='border-bottom:1px solid #1d2a3b;padding:10px 0;';element('strong',row.headline||row.title||row.id,card);const decision=(row.editor_decisions||{{}})[p];const ready=Date.parse(row.editor_ready_at);const mins=Math.max(0,Math.ceil((ready+3600000-now)/60000));let state=decision?decision.action==='approve'?'Aprobada · esperando cupo':'Rechazada':Number.isFinite(ready)?mins?'Automática en '+mins+' min si cumple prioridad':'Elegible para publicación automática':'Preparando borrador';element('div',state+' · score editorial '+(row.editor_audience_score??'—'),card);command(card,row,p,'approve','Aprobar');command(card,row,p,'reject','Rechazar');command(card,row,'all','approve','Aprobar todas');command(card,row,'all','reject','Rechazar todas');}}}}
+info.textContent='Actualizado '+new Date().toLocaleTimeString('es-CL')+' · confirma cada decisión en GitHub. Solo se aceptan decisiones de rchiup.';
+}}catch(err){{info.textContent='No se pudo actualizar la cola. Reintenta en 60 segundos.';}}
+}}
+refresh();setInterval(refresh,60000);
+}})();
+</script></body></html>"""
 
 
 if __name__ == "__main__":
