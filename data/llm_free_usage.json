@@ -108,9 +108,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 66,
-      "success": 11,
-      "failures": 25,
+      "attempts": 70,
+      "success": 14,
+      "failures": 26,
       "latencies_ms": [
         2910,
         2241,
@@ -122,7 +122,10 @@
         2473,
         2161,
         2474,
-        1977
+        1977,
+        1959,
+        1318,
+        1708
       ],
       "quality": [
         100,
@@ -135,11 +138,14 @@
         100,
         85,
         100,
+        100,
+        100,
+        100,
         100
       ],
       "rejections": 30,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796200222
+      "last_error": "http_429",
+      "blocked_until_utc": 1796201256
     },
     "openrouter": {
       "attempts": 40,
@@ -203,10 +209,6 @@
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "ok",
-        "rej",
-        "err",
         "rej",
         "err",
         "rej",
@@ -241,10 +243,14 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796200222
+      "consecutive_errors": 1,
+      "open_until_utc": 1796201256
     },
     "gemini": {
       "recent": [
@@ -2757,6 +2763,63 @@
         "ciudad": [
           "Manchester",
           "Leeds"
+        ]
+      }
+    },
+    "482e2c6adc2b2254340970a3": {
+      "at": 1796200618,
+      "provider": "groq",
+      "data": {
+        "headline": "El legado de Dylan Tombides impulsa al Mundial U17",
+        "caption": "Casi todos los jugadores del Mundial Sub‑17 han recibido información sobre Dylan Tombides y la herencia que su familia mantiene desde su fallecimiento. El homenaje busca inspirar a los jóvenes y resaltar la fortaleza que representa ser revisado en el campo.",
+        "visual_subject": "Dylan Tombides",
+        "personas": [
+          "Dylan Tombides"
+        ],
+        "clubes": [],
+        "competicion": [
+          "U17 World Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "70405df392a01857e33b7ec7": {
+      "at": 1796200620,
+      "provider": "groq",
+      "data": {
+        "headline": "Bayern Munich negocia la llegada de Rio Ngumoha",
+        "caption": "Bayern Munich está trabajando en la incorporación del extremo de Liverpool, Rio Ngumoha, según reportes. El club alemán busca reforzar su ataque de cara a la próxima temporada, mientras el Liverpool evalúa sus opciones.",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Rio Ngumoha"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "eecc1f2fa6562d0204924875": {
+      "at": 1796200621,
+      "provider": "groq",
+      "data": {
+        "headline": "Manchester United en la zona de descenso tras dos derrotas 4-0",
+        "caption": "Manchester United ha sufrido dos derrotas por 4-0 y se ubica en el 19.º puesto de la Premier League con solo una victoria en 12 partidos. La presión se intensifica tras el despido del director deportivo Jason Wilcox y las crecientes exigencias a la directora ejecutiva Omar Berrada.",
+        "visual_subject": "Jason Wilcox",
+        "personas": [
+          "Jason Wilcox",
+          "Omar Berrada"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
