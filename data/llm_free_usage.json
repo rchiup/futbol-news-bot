@@ -108,9 +108,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
-      "success": 7,
-      "failures": 17,
+      "attempts": 52,
+      "success": 8,
+      "failures": 18,
       "latencies_ms": [
         2910,
         2241,
@@ -118,7 +118,8 @@
         2248,
         2439,
         1838,
-        2025
+        2025,
+        2473
       ],
       "quality": [
         100,
@@ -127,11 +128,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 26,
       "last_error": "http_429",
-      "blocked_until_utc": 1796192541
+      "blocked_until_utc": 1796193703
     },
     "openrouter": {
       "attempts": 40,
@@ -194,8 +196,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "err",
         "ok",
         "err",
@@ -233,10 +233,12 @@
         "err",
         "rej",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796192541
+      "consecutive_errors": 1,
+      "open_until_utc": 1796193703
     },
     "gemini": {
       "recent": [
@@ -2629,6 +2631,27 @@
           "NBA"
         ],
         "ciudad": ""
+      }
+    },
+    "283cdf1a31c88a8f98e1b2f5": {
+      "at": 1796192913,
+      "provider": "groq",
+      "data": {
+        "headline": "EE.UU. pierde 1-0 ante Jamaica y cae en el ranking",
+        "caption": "Estados Unidos cayó 1-0 ante Jamaica en la semifinal del Campeonato Concacaf W, la primera victoria de las Reggae Girlz sobre las americanas. El revés hizo que EE.UU. descendiera al cuarto puesto del ranking FIFA, justo antes del sorteo del Mundial 2027 el 11 de diciembre.",
+        "visual_subject": "",
+        "personas": [
+          "Emma Hayes",
+          "Sophia Wilson"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Concacaf W Championship",
+          "FIFA Women's World Cup"
+        ],
+        "ciudad": [
+          "Mansfield"
+        ]
       }
     }
   }
