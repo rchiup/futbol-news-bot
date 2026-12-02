@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 159,
-      "success": 44,
-      "failures": 65,
+      "attempts": 161,
+      "success": 45,
+      "failures": 66,
       "latencies_ms": [
-        1978,
         1159,
         1735,
         1643,
@@ -141,7 +140,8 @@
         2868,
         2048,
         2614,
-        3033
+        3033,
+        2262
       ],
       "quality": [
         100,
@@ -155,7 +155,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -173,11 +172,12 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 50,
       "last_error": "http_429",
-      "blocked_until_utc": 1796245306
+      "blocked_until_utc": 1796246882
     },
     "openrouter": {
       "attempts": 40,
@@ -241,8 +241,6 @@
     "groq": {
       "recent": [
         "rej",
-        "err",
-        "rej",
         "ok",
         "err",
         "ok",
@@ -279,10 +277,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796245306
+      "consecutive_errors": 1,
+      "open_until_utc": 1796246882
     },
     "gemini": {
       "recent": [
@@ -3569,6 +3569,29 @@
           "Copa Argentina"
         ],
         "ciudad": []
+      }
+    },
+    "9fb487d027e83894dc1b34ef": {
+      "at": 1796245385,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Guler lidera la victoria 4-0 de Real Madrid",
+        "caption": "Guler, del Real Madrid, fue la figura al orquestar los cuatro goles del segundo tiempo que sellaron la victoria 4-0 sobre la Real Sociedad. El conjunto blanco, tras la sorpresiva derrota ante el Alavés el sábado, reaccionó con contundencia en San Sebastián el miércoles, recuperando la posición en la tabla. El dominio de Guler en la segunda mitad dejó en evidencia la diferencia de nivel y reavivó la confianza del equipo antes de los próximos compromisos.",
+        "visual_subject": "Guler",
+        "personas": [
+          "Guler"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Real Sociedad"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "San Sebastián"
+        ]
       }
     }
   }
