@@ -108,9 +108,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 9,
-      "failures": 19,
+      "attempts": 56,
+      "success": 10,
+      "failures": 20,
       "latencies_ms": [
         2910,
         2241,
@@ -120,7 +120,8 @@
         1838,
         2025,
         2473,
-        2161
+        2161,
+        2474
       ],
       "quality": [
         100,
@@ -131,11 +132,12 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 26,
       "last_error": "http_429",
-      "blocked_until_utc": 1796194391
+      "blocked_until_utc": 1796195184
     },
     "openrouter": {
       "attempts": 40,
@@ -198,8 +200,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "err",
         "err",
@@ -233,6 +233,8 @@
         "err",
         "rej",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -240,7 +242,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796194391
+      "open_until_utc": 1796195184
     },
     "gemini": {
       "recent": [
@@ -2686,6 +2688,45 @@
         "ciudad": [
           "London",
           "Hull"
+        ]
+      }
+    },
+    "7b63a36a174352e23fbc4989": {
+      "at": 1796194501,
+      "provider": "groq",
+      "data": {
+        "headline": "Emmanuel Emegha anota tres goles y se perfila titular del Chelsea",
+        "caption": "Emegha ha anotado tres goles en 134 minutos, sumándose a un selecto grupo de jugadores del Chelsea que lograron esa hazaña en sus primeras tres apariciones en Premier League. Su protagonismo llega mientras el equipo está 11.º, tras tres derrotas consecutivas, y Joao Pedro sigue lesionado de muslo para el próximo duelo contra Crystal Palace.",
+        "visual_subject": "Emmanuel Emegha",
+        "personas": [
+          "Emmanuel Emegha",
+          "Joao Pedro",
+          "Xabi Alonso",
+          "Morgan Rogers",
+          "Pedro Neto",
+          "Danny Welbeck",
+          "Diego Costa",
+          "Adrian Mutu",
+          "Hernan Crespo"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Nottingham Forest",
+          "Leeds United",
+          "Strasbourg",
+          "Crystal Palace",
+          "Bromley",
+          "Crawley Town"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup",
+          "Ligue 1"
+        ],
+        "ciudad": [
+          "Nottingham",
+          "Leeds",
+          "Strasbourg"
         ]
       }
     }
