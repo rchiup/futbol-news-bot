@@ -37,16 +37,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 49,
-      "success": 32,
+      "attempts": 57,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        2983,
-        2640,
-        2583,
-        2530,
-        3127,
-        2102,
         2826,
         3055,
         3898,
@@ -70,7 +64,13 @@
         1977,
         2786,
         2308,
-        3014
+        3014,
+        2149,
+        3818,
+        2067,
+        2345,
+        3355,
+        3159
       ],
       "quality": [
         100,
@@ -104,17 +104,21 @@
         100,
         100
       ],
-      "rejections": 17,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 0,
+      "attempts": 9,
+      "success": 1,
       "failures": 3,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 4,
-      "last_error": "http_429",
+      "latencies_ms": [
+        2910
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 5,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796174279
     },
     "openrouter": {
@@ -141,8 +145,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -180,10 +182,12 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1796174279
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -234,14 +238,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -272,6 +268,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -1832,6 +1836,186 @@
           "Córdoba",
           "La Plata",
           "Santa Fe"
+        ]
+      }
+    },
+    "bde0ec1727e988844526a3e5": {
+      "at": 1796174899,
+      "provider": "groq",
+      "data": {
+        "headline": "Estudiantes despide a Fernando Muslera tras final de la Libertadores",
+        "caption": "Fernando Muslera confirmó que su último partido como profesional fue la derrota 1-0 ante Palmeiras en la final de la Copa Libertadores. Estudiantes le rindió un emotivo homenaje, recordando sus 65 partidos, 22 vallas invictas y los tres títulos que conquistó con el club.",
+        "visual_subject": "Fernando Muslera",
+        "personas": [
+          "Fernando Muslera"
+        ],
+        "clubes": [
+          "Estudiantes",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Torneo Clausura",
+          "Trofeo de Campeones",
+          "Supercopa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "6976d7dfa6a077a1c657f8b2": {
+      "at": 1796174901,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Pochettino busca frenar mala racha de Manchester United",
+        "caption": "Mauricio Pochettino busca mejorar en todos los aspectos del juego. El equipo busca su primer punto en la Premier League después de sendas derrotas 4-0 ante Liverpool y Brentford. Pochettino espera hacer fichajes en enero.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Brentford",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "968eb6d0d17d2652c0867843": {
+      "at": 1796174905,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Pablo Dóvalo dirigirá Colón-Tristán Suárez",
+        "caption": "Pablo Dóvalo será el árbitro de la semifinal entre Colón y Tristán Suárez. Ambos equipos tienen un historial negativo con el arbitraje de Dóvalo, quien ha dirigido 14 partidos de Colón con solo 2 victorias y 15 partidos de Tristán Suárez con 4 victorias.",
+        "visual_subject": "Pablo Dóvalo",
+        "personas": [
+          "Pablo Dóvalo"
+        ],
+        "clubes": [
+          "Colón",
+          "Tristán Suárez",
+          "Rosario Central",
+          "Barracas Central",
+          "River",
+          "Lanús",
+          "Atlanta",
+          "Chacarita",
+          "Maipú",
+          "Temperley",
+          "Chaco For Ever",
+          "San Telmo",
+          "Acassuso",
+          "Independiente"
+        ],
+        "competicion": [
+          "Primera Nacional",
+          "Liga Profesional",
+          "Torneo Clausura",
+          "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "a41c33f2872cbf9add77b766": {
+      "at": 1796174907,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Colapinto busca mejorar en Abu Dhabi",
+        "caption": "Franco Colapinto busca mostrar una mejor performance en el GP de Abu Dhabi. La última carrera de la temporada se disputará en el circuito de Yas Marina.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto"
+        ],
+        "clubes": [],
+        "competicion": [
+          "GP de Abu Dhabi",
+          "F1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
+      }
+    },
+    "8ea476b6056428a13c1d471f": {
+      "at": 1796174910,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Andy Roddick critica formato de la Copa Davis",
+        "caption": "Andy Roddick aseguró que la Copa Davis ya no es la misma. El ex número 1 del mundo criticó el formato actual del torneo, que considera completamente diferente al original. Italia ganó su cuarto título consecutivo en Bolonia.",
+        "visual_subject": "Andy Roddick",
+        "personas": [
+          "Andy Roddick"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Copa Davis"
+        ],
+        "ciudad": [
+          "Bolonia"
+        ]
+      }
+    },
+    "99e83a3b4e03ac28e6587f1e": {
+      "at": 1796174913,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Nico Paz se compara con Pelé y Zidane",
+        "caption": "El argentino Nico Paz es comparado con grandes leyendas del fútbol como Pelé y Zidane por su forma de jugar. Su sombrerito ante el Torino recordó a una acción de Zidane. Paz es una de las piezas centrales del Como de Cesc Fábregas en la Serie A y la Champions League.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz",
+          "Zinedine Zidane",
+          "Pelé",
+          "Lionel Messi",
+          "Cesc Fábregas",
+          "Diego Maradona",
+          "Ronaldinho",
+          "Alfredo Di Stéfano"
+        ],
+        "clubes": [
+          "Como",
+          "Torino",
+          "Juventus"
+        ],
+        "competicion": [
+          "Serie A",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b0b773db7a27eff97e871728": {
+      "at": 1796174920,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Travis Binnion es el nuevo entrenador de Blackpool",
+        "caption": "El ex entrenador de Manchester United reemplaza a Ian Evatt, quien fue despedido el mes pasado. Blackpool se encuentra en el puesto 20 de la League One, a un punto de la zona de descenso. Binnion debutará como entrenador en el partido de la FA Cup contra Salisbury el domingo.",
+        "visual_subject": "Travis Binnion",
+        "personas": [
+          "Travis Binnion",
+          "Ian Evatt",
+          "Michael Carrick",
+          "Kobbie Mainoo",
+          "Alejandro Garnacho",
+          "Darren Fletcher"
+        ],
+        "clubes": [
+          "Blackpool",
+          "Manchester United",
+          "Sheffield United",
+          "Luton",
+          "Nottingham Forest"
+        ],
+        "competicion": [
+          "League One",
+          "FA Cup"
+        ],
+        "ciudad": [
+          "Blackpool",
+          "Manchester"
         ]
       }
     }
