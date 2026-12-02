@@ -37,7 +37,7 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 57,
+      "attempts": 58,
       "success": 38,
       "failures": 0,
       "latencies_ms": [
@@ -104,13 +104,13 @@
         100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 1,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         2910
       ],
@@ -118,13 +118,13 @@
         100
       ],
       "rejections": 5,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796174279
+      "last_error": "http_429",
+      "blocked_until_utc": 1796175725
     },
     "openrouter": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 4,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         17202,
         59131,
@@ -138,14 +138,14 @@
         100
       ],
       "rejections": 5,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -184,10 +184,11 @@
         "rej",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796175725
     },
     "gemini": {
       "recent": [
@@ -237,7 +238,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -276,7 +276,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,7 +314,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -322,9 +322,10 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
