@@ -37,8 +37,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 25,
-      "success": 16,
+      "attempts": 33,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         2264,
@@ -56,7 +56,11 @@
         5451,
         3597,
         3121,
-        2833
+        2833,
+        3230,
+        3436,
+        8017,
+        3600
       ],
       "quality": [
         100,
@@ -74,32 +78,40 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 9,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
       "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 3,
-      "last_error": "http_429",
+      "rejections": 4,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796173089
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        17202
+        17202,
+        59131,
+        104165
       ],
       "quality": [
+        100,
+        100,
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     }
   },
@@ -108,7 +120,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
         "rej",
         "rej",
         "err",
@@ -146,7 +157,8 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1796173089
@@ -199,14 +211,6 @@
     },
     "cloudflare": {
       "recent": [
-        "err",
-        "err",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -236,6 +240,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
         "ok",
         "ok",
         "ok"
@@ -280,11 +292,11 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -1366,6 +1378,152 @@
         ],
         "ciudad": [
           "Santiago del Estero"
+        ]
+      }
+    },
+    "82ed8c88bd1057bb6f82953e": {
+      "at": 1796172957,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Belloso marca postura y Central jugará con Boca el domingo",
+        "caption": "El presidente de Rosario Central, Gonzalo Belloso, se mostró inflexible con el pedido de Boca de cambiar la fecha del duelo de semifinales. El partido se jugará el domingo a las 22 horas en el Gigante de Arroyito. La dirigencia de Central realizó el acto de asunción de autoridades para la continuidad de Raza Canalla.",
+        "visual_subject": "Gonzalo Belloso",
+        "personas": [
+          "Gonzalo Belloso",
+          "Carolina Cristinziano"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Rosario",
+          "Santiago del Estero"
+        ]
+      }
+    },
+    "7bbd905ffd8f05050e1a2111": {
+      "at": 1796173020,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Arsenal y City igualan en duelo caliente con VAR decisivo",
+        "caption": "Arsenal y Manchester City empataron en un partido tenso en el Emirates donde el VAR fue protagonista. Manchester United, por su parte, goleó 4-0 en su último encuentro. David Squires ilustra la jornada con su viñeta sobre la polémica arbitral y el contundente triunfo red devil.",
+        "visual_subject": "David Squires",
+        "personas": [
+          "David Squires"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1ab0c47d2278797617bf4768": {
+      "at": 1796173128,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Renee Slegers deja el Arsenal tras mal inicio, 12 puntos del liderato",
+        "caption": "Renee Slegers despide al Arsenal, 12 puntos detrás de Chelsea en la WSL. Sólo 3 victorias en 11 partidos; Emirates Stadium sin ganar esta temporada",
+        "visual_subject": "Renee Slegers",
+        "personas": [
+          "Renee Slegers",
+          "Clare Wheatley",
+          "Jodie Taylor",
+          "Richard Garlick",
+          "Nick Cushing",
+          "Adrian Gonzalez",
+          "Marc Skinner",
+          "Georgia Stanway",
+          "Ona Batlle",
+          "Alessia Russo"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Chelsea",
+          "Crystal Palace",
+          "Lyon",
+          "West Ham",
+          "Manchester City"
+        ],
+        "competicion": "Women's Super League",
+        "ciudad": "Borehamwood"
+      }
+    },
+    "4424ec97162f744e185b6b59": {
+      "at": 1796173138,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Manchester City cuestiona cinco incidentes en empate con Arsenal",
+        "caption": "Manchester City envió una carta a Pro Ref para pedir explicaciones sobre cinco incidentes en el partido contra Arsenal que terminó 2-2. El club cuestiona decisiones arbitrales, como un posible penal por handball de Viktor Gyokeres. La carta también menciona otros incidentes, como una posible falta de Jurrien Timber y Bruno Guimaraes sobre Jeremy Doku.",
+        "visual_subject": "Enzo Maresca",
+        "personas": [
+          "Enzo Maresca",
+          "Viktor Gyokeres",
+          "Jeremy Doku",
+          "Jurrien Timber",
+          "Bruno Guimaraes"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "541429c51772bcd20daea855": {
+      "at": 1796173146,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Arsenal y Manchester City cuestionan decisiones arbitrales",
+        "caption": "La implementación del VAR ha generado expectativas irreales de perfección. Los equipos buscan mejores decisiones arbitrales. La discusión sobre los errores arbitrales es un tema común en el fútbol.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ab75a88e10c0d5b6cb4cd523": {
+      "at": 1796173150,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Palmeiras puede ser campeón tres veces",
+        "caption": "Palmeiras tiene la chance de sumar tres títulos oficiales en 16 días. El equipo de Abel Ferreira debutará en la Copa Intercontinental frente a Toluca el 9 de diciembre. Si avanza, se medirá ante Mamelodi Sundowns y luego podría enfrentar al París Saint Germain.",
+        "visual_subject": "Abel Ferreira",
+        "personas": [
+          "Abel Ferreira",
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "Estudiantes",
+          "Toluca",
+          "París Saint Germain",
+          "Mamelodi Sundowns",
+          "Flamengo"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Intercontinental",
+          "Champions League",
+          "Concacaf"
+        ],
+        "ciudad": [
+          "Doha",
+          "Rayán"
         ]
       }
     }
