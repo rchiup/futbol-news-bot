@@ -1,168 +1,38 @@
 {
-  "date_utc": "2026-12-01",
+  "date_utc": "2026-12-02",
   "providers": {
-    "groq": {
-      "attempts": 208,
-      "success": 44,
-      "failures": 147,
-      "latencies_ms": [
-        2811,
-        1366,
-        1832,
-        2289,
-        3903,
-        2426,
-        2259,
-        2083,
-        2628,
-        1694,
-        2281,
-        2046,
-        4528,
-        2755,
-        3214,
-        2816,
-        1950,
-        1889,
-        2054,
-        3341,
-        2306,
-        1458,
-        2312,
-        2539,
-        2066,
-        2140,
-        2215,
-        2184,
-        1789,
-        2877
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        100
-      ],
-      "last_error": "http_429",
-      "blocked_until_utc": 1796169703,
-      "rejections": 17
-    },
     "gemini": {
-      "attempts": 20,
-      "success": 19,
-      "failures": 1,
+      "attempts": 8,
+      "success": 5,
+      "failures": 0,
       "latencies_ms": [
-        1481,
-        1907,
-        1476,
-        1243,
-        1869,
-        2222,
-        1133,
-        2041,
-        984,
-        910,
-        1242,
-        719,
-        860,
-        1062,
-        922,
+        849,
         1113,
-        1150,
-        1089,
-        825
+        927,
+        960,
+        1010
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
         100
       ],
-      "last_error": "invalid_output"
+      "rejections": 3,
+      "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 60,
-      "success": 11,
-      "failures": 49,
-      "latencies_ms": [
-        7123,
-        2714,
-        3631,
-        3201,
-        2956,
-        4100,
-        3072,
-        3832,
-        2126,
-        5276,
-        4205
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "last_error": "invalid_output"
-    },
-    "openrouter": {
-      "attempts": 40,
+      "attempts": 3,
       "success": 0,
-      "failures": 40,
+      "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "last_error": "invalid_output"
+      "rejections": 3,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -231,6 +101,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -264,9 +142,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -277,7 +152,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -694,6 +572,159 @@
         ],
         "ciudad": [
           "Salta"
+        ]
+      }
+    },
+    "71af918a477feafb8b1da6d6": {
+      "at": 1796169677,
+      "provider": "gemini",
+      "data": {
+        "headline": "Brandon Thomas-Asante marca sus primeros goles en la Premier League",
+        "caption": "El delantero de Coventry City anotó un doblete en la victoria sobre Ipswich, marcando un hito en su carrera tras pasar por el fútbol de ascenso. El jugador de 27 años fue clave en el ascenso del equipo y ahora suma sus primeros tantos en la máxima categoría inglesa.",
+        "visual_subject": "Brandon Thomas-Asante",
+        "personas": [
+          "Brandon Thomas-Asante",
+          "Frank Lampard"
+        ],
+        "clubes": [
+          "Coventry City",
+          "Ipswich",
+          "MK Dons",
+          "Sutton",
+          "Fylde",
+          "Oxford City",
+          "Ebbsfleet United",
+          "Salford City",
+          "West Bromwich Albion"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship",
+          "National League",
+          "League Two",
+          "Mundial 2026"
+        ],
+        "ciudad": []
+      }
+    },
+    "a4d57394892d723e42e8cbdc": {
+      "at": 1796169678,
+      "provider": "gemini",
+      "data": {
+        "headline": "Facundo Tello dirigirá la semifinal entre Boca y Rosario Central",
+        "caption": "Facundo Tello fue designado como árbitro para el duelo de este domingo en el Gigante de Arroyito. El juez registra un historial de 23 victorias para Boca, aunque también fue el encargado de la polémica final ante Racing en 2022 donde el equipo terminó con siete expulsados.",
+        "visual_subject": "Facundo Tello",
+        "personas": [
+          "Facundo Tello",
+          "Rodrigo Battaglia",
+          "Ángel Di María",
+          "Miguel Ángel Russo",
+          "Ariel Holan",
+          "Sebastián Villa",
+          "Alan Varela",
+          "Fabra",
+          "Advíncula",
+          "Zambrano",
+          "Benedetto",
+          "Pulpo González",
+          "Hugo Ibarra",
+          "Fabrizio Llobet"
+        ],
+        "clubes": [
+          "Boca",
+          "Rosario Central",
+          "Atlético Rafaela",
+          "Lanús",
+          "Racing",
+          "Independiente Rivadavia",
+          "Barracas",
+          "Tigre"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Rosario",
+          "San Luis"
+        ]
+      }
+    },
+    "e2c4ce13184bd123e224e92a": {
+      "at": 1796169679,
+      "provider": "gemini",
+      "data": {
+        "headline": "Rosario Central duda con sus centrales para enfrentar a Boca",
+        "caption": "Ignacio Ovando y Gastón Ávila presentan molestias físicas tras el duelo ante Barracas Central y serán evaluados hasta último minuto. Jorge Almirón analiza como alternativas a Juan Giménez y Facundo Mallo para la semifinal. Por otro lado, Ángel Di María está confirmado como titular para el encuentro frente al Xeneize.",
+        "visual_subject": "Ignacio Ovando",
+        "personas": [
+          "Ignacio Ovando",
+          "Gastón Ávila",
+          "Jorge Almirón",
+          "Juan Giménez",
+          "Facundo Mallo",
+          "Ángel Di María"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "Boca",
+          "Barracas Central",
+          "Gimnasia de Mendoza"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "0c419b078af20017e0bcd427": {
+      "at": 1796169680,
+      "provider": "gemini",
+      "data": {
+        "headline": "Maxi Meza se consolida en Independiente antes de visitar a River",
+        "caption": "Tras su marginación en River, Maxi Meza se transformó en la pieza clave de Independiente. El volante correntino dejó atrás su paso por el club de Núñez y regresó al Rojo, donde ya es titular indiscutido y figura del equipo. Ahora, el jugador se prepara para enfrentar a su ex equipo en el Monumental.",
+        "visual_subject": "Maxi Meza",
+        "personas": [
+          "Maxi Meza",
+          "Marcelo Gallardo"
+        ],
+        "clubes": [
+          "Independiente",
+          "River Plate",
+          "Rayados de Monterrey"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    },
+    "68052bd9cfb0e10efc873986": {
+      "at": 1796169681,
+      "provider": "gemini",
+      "data": {
+        "headline": "Jorginho arriesga cuatro años de suspensión por doping en Flamengo",
+        "caption": "El volante de Flamengo dio positivo por un diurético en un control previo a la semifinal de la Copa Libertadores ante Estudiantes. El jugador solicitó una contraprueba que confirmó el resultado inicial y deberá declarar la próxima semana ante la Conmebol en Paraguay.",
+        "visual_subject": "Jorginho",
+        "personas": [
+          "Jorginho",
+          "Cacique Medina"
+        ],
+        "clubes": [
+          "Flamengo",
+          "Estudiantes",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Brasileirao"
+        ],
+        "ciudad": [
+          "Luque"
         ]
       }
     }
