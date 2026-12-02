@@ -1,6 +1,10 @@
 name: Dashboard (GitHub Pages)
 # Read-only static page built from committed data; no secrets are used.
 on:
+  push:
+    paths:
+      - 'dashboard.py'
+      - '.github/workflows/dashboard.yml'
   workflow_dispatch:
   schedule:
     - cron: "23 * * * *"
