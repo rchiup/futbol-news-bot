@@ -78,8 +78,8 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
           if ! [[ "$IG_USER_ID" =~ ^[0-9]{10,25}$ ]]; then
-            echo "::error::IG_USER_ID must be the numeric Instagram account ID, not an access token. Fix GitHub Actions Secrets."
-            exit 1
+            echo "::warning::IG_USER_ID must be the numeric Instagram account ID, not an access token. Fix GitHub Actions Secrets."
+            echo "META_ID_INVALID=true" >> "$GITHUB_ENV"
           fi
       - name: Curate and generate Instagram image previews
         run: |
@@ -154,6 +154,7 @@ jobs:
         timeout-minutes: 3
         run: python growth_metrics.py
         env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           META_GRAPH_VERSION: 'v27.0'
@@ -161,6 +162,8 @@ jobs:
         if: always()
         continue-on-error: true
         run: python alerts.py
+      - name: Build compact live editorial queue
+        run: python dashboard.py --queue-only
       - name: Publish operational summary
         if: always()
         # Confirmed = Instagram media id or platform URL; a provider ack is not success.
@@ -195,7 +198,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/queue.json data/engine_status.json data/health_v2.json
+          git add data/editor_board.json data/news.json data/queue.json data/engine_status.json data/health_v2.json
           if [ -f data/photo_bank.json ]; then git add data/photo_bank.json; fi
           if [ -f data/llm_free_usage.json ]; then git add data/llm_free_usage.json; fi
           for file in data/metrics.json data/growth_report.json data/alerts.json; do

@@ -112,7 +112,7 @@ class PortraitTests(unittest.TestCase):
         self.assertEqual(photo["commons_filename"], "Lionel Messi official portrait 2026.jpg")
         self.assertTrue(photo["share_alike"])
 
-    def test_static_wikimedia_429_uses_public_only_proxy(self):
+    def test_static_wikimedia_429_respects_rate_limit(self):
         class Wikimedia429:
             def __init__(self):
                 self.proxy_requested = False
@@ -138,12 +138,12 @@ class PortraitTests(unittest.TestCase):
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gianni_Infantino_-_55062516828.jpg",
         }
         with tempfile.TemporaryDirectory() as folder:
-            downloaded = download_portrait(info, Path(folder) / "out.jpg", session=client)
-            self.assertTrue(downloaded.exists())
-            self.assertTrue(client.proxy_requested)
-            self.assertEqual(client.assertion, info["image_url"])
+            with self.assertRaisesRegex(ValueError, "unavailable"):
+                download_portrait(info, Path(folder) / "out.jpg", session=client)
+            self.assertFalse(client.proxy_requested)
+            self.assertFalse((Path(folder) / "out.jpg").exists())
 
-    def test_official_thumbnail_rescues_original_rate_limit(self):
+    def test_official_thumbnail_rescues_missing_original(self):
         class ThumbnailFallback:
             def __init__(self):
                 self.thumbnail_called = False
@@ -151,7 +151,7 @@ class PortraitTests(unittest.TestCase):
             def get(self, url, **kwargs):
                 if url.startswith("https://upload.wikimedia.org/"):
                     response = FakeResponse()
-                    response.status_code = 429
+                    response.status_code = 404
                     return response
                 if url.startswith("https://thumb.wikimedia.org/"):
                     self.thumbnail_called = True

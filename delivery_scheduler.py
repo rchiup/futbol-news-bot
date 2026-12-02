@@ -1,5 +1,6 @@
 """Separate platform pacing and explicit delivery state."""
 from datetime import datetime, timedelta, timezone
+from delivery_state import PROVIDERS, provider_state
 PLATFORMS=("youtube","tiktok")
 TERMINAL_FAILURE={"error","failed","rejected","cancelled"}
 def timestamp(value):
@@ -10,7 +11,30 @@ def timestamp(value):
         return None
 def pending_platform(item,platform):
     # Unknown or accepted submissions must not be automatically duplicated.
-    return not any(item.get(p+"_"+platform+"_status") for p in ("buffer","zernio","direct"))
+    return not any(item.get(f"{p}_{platform}_{field}") for p in PROVIDERS
+                   for field in ("id", "status", "url"))
+
+
+def verification_due(queue, reference, available, limit=2):
+    """Rotate read-only checks across all submissions, including finals missing a URL."""
+    pending = []
+    for row in queue:
+        for platform in PLATFORMS:
+            for provider in PROVIDERS:
+                field = f"{provider}_{platform}"
+                if not row.get(field + "_id") or not available(provider):
+                    continue
+                state = provider_state(row, platform, provider)
+                if state in {"published", "quota_exhausted", "rejected"} or row.get(field + "_status") == "private":
+                    continue
+                checked = timestamp(row.get(field + "_checked_at") or row.get(platform + "_attempt_at")
+                                    or row.get("crosspost_attempt_at"))
+                if checked and reference - checked < timedelta(minutes=30):
+                    continue
+                pending.append((checked or datetime.min.replace(tzinfo=timezone.utc), row, provider, platform))
+    return [(row, provider, platform) for _, row, provider, platform
+            in sorted(pending, key=lambda entry: entry[0])[:limit]]
+
 def due(queue,platform,reference,minutes=15):
     for item in queue:
         stamp=item.get(platform+"_attempt_at")

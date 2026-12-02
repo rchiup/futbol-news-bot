@@ -166,7 +166,7 @@ def cache_key(messages):
 def cache_get(stats, key, now=None):
     now = time.time() if now is None else now
     hit = stats.get("cache", {}).get(key)
-    if isinstance(hit, dict) and now - hit.get("at", 0) < CACHE_TTL and isinstance(hit.get("data"), dict):
+    if isinstance(hit, dict) and hit.get("model") == MODELS.get(hit.get("provider")) and now - hit.get("at", 0) < CACHE_TTL and isinstance(hit.get("data"), dict):
         return hit["provider"], hit["data"]
     return None
 
@@ -174,7 +174,7 @@ def cache_get(stats, key, now=None):
 def cache_put(stats, key, provider, data, now=None):
     now = time.time() if now is None else now
     cache = stats.setdefault("cache", {})
-    cache[key] = {"at": int(now), "provider": provider, "data": data}
+    cache[key] = {"at": int(now), "provider": provider, "model": MODELS[provider], "data": data}
     for old in sorted(cache, key=lambda k: cache[k].get("at", 0))[:-CACHE_MAX]:
         cache.pop(old, None)
 
@@ -262,7 +262,11 @@ def one(name, messages, session=requests, env=None, validator=None,
         name, {"attempts": 0, "success": 0, "failures": 0,
                "latencies_ms": [], "quality": []})
     values.setdefault("rejections", 0)
-    if values["attempts"] >= CAPS[name]:
+    try:
+        cap = min(CAPS[name], max(0, int(env.get(name.upper() + "_DAILY_CAP", CAPS[name]))))
+    except ValueError:
+        cap = CAPS[name]
+    if values["attempts"] >= cap:
         raise ValueError("Local free-tier daily limit")
     if max(values.get("blocked_until_utc", 0), _health(stats, name)["open_until_utc"]) > time.time():
         raise ValueError("Provider temporarily unavailable; respecting retry cooldown")
@@ -311,7 +315,7 @@ def generate(messages, session=requests, env=None, validator=None,
     path = Path(usage_path) if usage_path else USAGE
     stats = state(path)
     hit = cache_get(stats, cache_key(messages))
-    if hit:
+    if hit and hit[0] in options:
         provider, raw = hit
         try:
             # Reuse a paid-for (quota) answer after an interrupted run.

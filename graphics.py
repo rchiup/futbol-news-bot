@@ -7,7 +7,7 @@ The fallback drawn from scratch is an original image safe to auto-publish.
 """
 from __future__ import annotations
 
-import math
+from functools import lru_cache
 import os
 import re
 from pathlib import Path
@@ -20,24 +20,28 @@ THEMES = {
     "FICHAJES": ("MERCADO", (180, 140, 255)),
     "PARTIDOS": ("PARTIDOS", (247, 206, 75)),
     "SELECCIONES": ("SELECCIONES", (53, 229, 166)),
-    "LESIONES": ("ACTUALIDAD", (255, 117, 105)),
-    "ACTUALIDAD": ("ÚLTIMA HORA", (88, 212, 234)),
+    "LESIONES": ("LESIÓN", (255, 117, 105)),
+    "ACTUALIDAD": ("ACTUALIDAD", (88, 212, 234)),
     "TENIS": ("TENIS", (187, 237, 100)),
     "GOLF": ("GOLF", (109, 208, 155)),
     "F1": ("FÓRMULA 1", (255, 100, 92)),
     "NBA": ("NBA", (255, 160, 100)),
 }
+ASSETS = Path(__file__).resolve().parent / "assets/fonts"
 FONTS_BOLD = (
+    str(ASSETS / "Anton-Regular.ttf"),
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "DejaVuSans-Bold.ttf",
 )
 FONTS_NORMAL = (
+    str(ASSETS / "Montserrat[wght].ttf"),
     "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     "DejaVuSans.ttf",
 )
 
 
+@lru_cache(maxsize=96)
 def font(size: int, bold: bool = True):
     for candidate in (FONTS_BOLD if bold else FONTS_NORMAL):
         try:
@@ -186,6 +190,16 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         raise ValueError("Generic reference photography is not a valid news cover")
     category = str(item.get("category", "ACTUALIDAD")).upper()
     ribbon, accent = THEMES.get(category, THEMES["ACTUALIDAD"])
+    story = str(item.get("headline") or item.get("title") or "").casefold()
+    for pattern, label, color in (
+            (r"\b(?:última hora|breaking news)\b", "ÚLTIMA HORA", (255, 102, 92)),
+            (r"\b(?:eliminad\w*|eliminación|queda fuera)\b", "ELIMINACIÓN", (255, 146, 93)),
+            (r"\b(?:cuestiona|critica|polémica|denuncia)\b", "POLÉMICA", (255, 164, 82)),
+            (r"\b(?:declara|afirma|explica)\b", "DECLARACIONES", (140, 207, 255)),
+            (r"\b(?:récord|estadísticas|ranking)\b", "EN CIFRAS", (183, 227, 115))):
+        if re.search(pattern, story):
+            ribbon, accent = label, color
+            break
     key = str(item.get("id") or "preview")[:36]
     output = Path(destination or Path("output/previews") / f"{key}.jpg")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -212,7 +226,8 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
             y += getattr(face,"size",70)+13
         d.rectangle((64,y+32,180,y+40),fill=accent)
         d.line((64,1190,1016,1190),fill=(65,83,98),width=2)
-        d.text((64,1223),"INFORMACIÓN DEPORTIVA",font=font(24,False),fill=(174,190,203))
+        if item.get("source"):
+            d.text((64,1223), str(item["source"])[:58], font=font(26,False),fill=(200,211,220))
         d.text((1016,1223),"CF",font=font(30),fill=accent,anchor="ra")
         canvas.save(output,"JPEG",quality=94,optimize=True)
         return output

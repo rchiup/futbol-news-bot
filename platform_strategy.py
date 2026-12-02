@@ -3,6 +3,7 @@ import hashlib
 import re
 from difflib import SequenceMatcher
 from growth import promotion
+from quality_gate import lead_person, names_person
 
 DEBATE = re.compile(r"\b(?:VAR|árbitr\w*|penal\w*|polémic\w*|expuls\w*|roja|sanci[oó]n|fichaje|traspaso|renovaci[oó]n|derrota|empate|rivalidad)\b", re.I)
 SENSITIVE = re.compile(r"\b(?:muerte|fallec\w*|lesi[oó]n|accidente|tragedia|agresi[oó]n|hospital\w*|cirug[ií]a|abus\w*)\b",re.I)
@@ -40,13 +41,11 @@ def video_script(item):
         return h
     first=fs[0]
     use_headline=variant(item)=="headline_hook" and 4<=len(h.split())<=15 and not SENSITIVE.search(h+" "+first) and SequenceMatcher(None,h.casefold(),first.casefold()).ratio()<.65
-    script=([h.rstrip(".!?")+"."] if use_headline else [])+fs
-    selected=[]
-    for part in script:
-        if len(" ".join(selected+[part]).split())>68:
-            break
-        selected.append(part)
-    return " ".join(selected) or first
+    lead = lead_person(item)
+    if lead and not names_person(first, lead) and names_person(h, lead):
+        use_headline = True
+    return " ".join(([h.rstrip(".!?") + "."] if use_headline else []) + fs)
+
 
 def instagram_caption(item, caption):
     # Add discussion only when the underlying story supports a real decision.

@@ -173,6 +173,20 @@ def photo_attribution(info: dict | None) -> str:
     return f"📷 Foto: {author} · {license_name} · {provider} (recorte y edición). {page} · {license_url}{extra}"
 
 
+def reusable_rights(info):
+    if not isinstance(info, dict):
+        return False
+    license_name = " ".join(str(info.get("license") or "").lower().replace("-", " ").split())
+    if license_name in ALLOWED_LICENSES | {"pdm"}:
+        return bool(info.get("file_page"))
+    if license_name not in ATTRIBUTION_LICENSES or not info.get("credit_required"):
+        return False
+    try:
+        return bool(photo_attribution(info))
+    except ValueError:
+        return False
+
+
 def photo_attribution_compact(info: dict | None) -> str:
     """Short public credit; full source/licence record remains attached to media.
 
@@ -191,12 +205,7 @@ def photo_attribution_compact(info: dict | None) -> str:
 
 
 def download_portrait(info: dict, destination: Path, session=requests) -> Path:
-    """Download licence-verified Commons photo with layered public CDN fallback.
-
-    Referer avoids a known Wikimedia third-party 429 policy. Thumbnail and
-    proxy paths are only built from Wikimedia Commons upload URLs; never
-    process private data or arbitrary external URLs.
-    """
+    """Download licensed Commons media; respect origin denials and rate limits."""
     url = str(info.get("image_url", ""))
     if not url.startswith("https://upload.wikimedia.org/wikipedia/commons/"):
         raise ValueError("Untrusted Commons upload host")
@@ -206,34 +215,12 @@ def download_portrait(info: dict, destination: Path, session=requests) -> Path:
     if len(bits) == 3 and bits[0] and bits[1] and bits[2]:
         thumb = ("https://thumb.wikimedia.org/wikipedia/commons/thumb/"
                  + "/".join(bits) + "/1920px-" + bits[2])
-    headers = {
-        "User-Agent": USER_AGENT,
-        "Referer": "https://commons.wikimedia.org/",
-        "Accept": "image/jpeg,image/png,image/webp,*/*;q=0.8",
-    }
-    response = None
-    # The original and preview CDNs are separate; the preview saves bandwidth.
-    for candidate in [url, thumb]:
-        if not candidate:
-            continue
-        try:
-            attempt = session.get(candidate, headers=headers, timeout=14)
-            status = getattr(attempt, "status_code", 200)
-            if status in (429, 502, 503, 504, 404):
-                continue
-            attempt.raise_for_status()
-            response = attempt
-            break
-        except requests.RequestException:
-            continue
-    if response is None:
-        response = session.get(
-            "https://wsrv.nl/",
-            params={"url": url, "w": 1100, "output": "jpg", "q": 85},
-            headers={"User-Agent": USER_AGENT},
-            timeout=20,
-        )
-        response.raise_for_status()
+    response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
+    if getattr(response, "status_code", 200) in (404, 502, 503, 504) and thumb:
+        response = session.get(thumb, headers={"User-Agent": USER_AGENT}, timeout=10)
+    if getattr(response, "status_code", 200) in (401, 403, 429):
+        raise ValueError("Commons photo temporarily unavailable or restricted")
+    response.raise_for_status()
     if len(response.content) > MAX_DOWNLOAD_BYTES:
         raise ValueError("Portrait is too large")
     with Image.open(io.BytesIO(response.content)) as source:

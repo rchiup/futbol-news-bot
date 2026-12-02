@@ -1,4 +1,5 @@
 """Direct YouTube upload; credentials are supplied only by Actions secrets."""
+from datetime import datetime, timezone
 import os
 import json
 import re
@@ -71,6 +72,14 @@ def submit(item, url, caption, session=requests, persist=None):
             headers={**headers,"X-Upload-Content-Type":"video/mp4","X-Upload-Content-Length":str(len(data))},
             json=metadata, timeout=30)
         cooldown.observe("youtube_direct",start)
+        if start.status_code == 403:
+            reasons = {e.get("reason") for e in start.json().get("error", {}).get("errors", [])}
+            if reasons & {"quotaExceeded", "dailyLimitExceeded", "uploadLimitExceeded"}:
+                item["youtube_attempt_at"] = datetime.now(timezone.utc).isoformat()
+                item["direct_youtube_error"] = "daily_limit"
+                if persist:
+                    persist()
+                return "deferred"
         start.raise_for_status()
         location = start.headers["Location"]
         parsed_location = urlparse(location)
@@ -106,7 +115,7 @@ def submit(item, url, caption, session=requests, persist=None):
 
 def refresh(item, session=requests):
     identifier=item.get("direct_youtube_id")
-    if not configured() or not identifier or item.get("direct_youtube_status") not in ("processing","check_required"):
+    if not configured() or not identifier or item.get("direct_youtube_status") in ("failed","rejected","private") or (item.get("direct_youtube_status")=="published" and item.get("direct_youtube_url")):
         return
     try:
         token=access_token(session)
@@ -114,11 +123,13 @@ def refresh(item, session=requests):
                       headers={"Authorization":"Bearer "+token},timeout=20)
         r.raise_for_status()
         rows=r.json().get("items",[])
-        if not rows:
+        if not rows or rows[0].get("id") != identifier:
             return
         status=rows[0].get("status",{})
         item["direct_youtube_privacy"]=status.get("privacyStatus","unknown")
         if status.get("uploadStatus")=="processed":
+            if status.get("privacyStatus") == "public":
+                item["direct_youtube_url"] = "https://www.youtube.com/watch?v=" + identifier
             item["direct_youtube_status"]="published" if status.get("privacyStatus")=="public" else "private"
         elif status.get("uploadStatus") in ("failed","rejected","deleted"):
             item["direct_youtube_status"]="failed"

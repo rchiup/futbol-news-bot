@@ -40,6 +40,9 @@ jobs:
               f.write('stale=' + str(stale).lower() + '\n')
           PY
   recover-publisher:
+    permissions:
+      contents: write
+      issues: read
     needs: watchdog
     if: needs.watchdog.outputs.stale == 'true'
     uses: ./.github/workflows/collect.yml

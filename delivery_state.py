@@ -34,7 +34,7 @@ _QUOTA = {"daily_limit", "monthly_limit", "rate_limit", "quota"}
 def provider_state(row: dict, platform: str, provider: str) -> str | None:
     status = str(row.get(f"{provider}_{platform}_status") or "").lower()
     if not status:
-        return None
+        return "verify_pending" if row.get(f"{provider}_{platform}_id") or row.get(f"{provider}_{platform}_url") else None
     url = row.get(f"{provider}_{platform}_url")
     error = str(row.get(f"{provider}_{platform}_error") or "").lower()
     if status in _FINAL_OK:
@@ -61,6 +61,8 @@ def platform_state(row: dict, platform: str) -> str:
     if platform == "instagram":
         if row.get("instagram_media_id"):
             return "published"
+        if row.get("instagram_delivery") in ("sending", "verify_pending"):
+            return row["instagram_delivery"]
         if row.get("status") == "publish_error":
             return "rejected"
         if row.get("status") == "draft":
