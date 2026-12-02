@@ -108,9 +108,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 79,
-      "success": 17,
-      "failures": 31,
+      "attempts": 82,
+      "success": 19,
+      "failures": 32,
       "latencies_ms": [
         2910,
         2241,
@@ -128,7 +128,9 @@
         1708,
         1978,
         1159,
-        1735
+        1735,
+        1643,
+        2777
       ],
       "quality": [
         100,
@@ -147,11 +149,13 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
       "rejections": 31,
       "last_error": "http_429",
-      "blocked_until_utc": 1796205199
+      "blocked_until_utc": 1796205719
     },
     "openrouter": {
       "attempts": 40,
@@ -214,9 +218,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -253,10 +254,13 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796205199
+      "consecutive_errors": 1,
+      "open_until_utc": 1796205719
     },
     "gemini": {
       "recent": [
@@ -2906,6 +2910,48 @@
         ],
         "ciudad": [
           "Qatar"
+        ]
+      }
+    },
+    "f14fdf885a7a1f504b0b8dca": {
+      "at": 1796205333,
+      "provider": "groq",
+      "data": {
+        "headline": "Sergio Marchione planeó comprar el equipo Sauber",
+        "caption": "Sergio Marchione quería adquirir Sauber a título personal. La idea surgió en 2018, cuando dejaba la dirección de Fiat Chrysler para dedicarse a Ferrari y buscaba casa en Módena.",
+        "visual_subject": "Sergio Marchione",
+        "personas": [
+          "Sergio Marchione"
+        ],
+        "clubes": [
+          "Sauber"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": [
+          "Módena"
+        ]
+      }
+    },
+    "beaeb9c876eb88a94976d0c9": {
+      "at": 1796205336,
+      "provider": "groq",
+      "data": {
+        "headline": "Danny Cowley denuncia dos jugadores heridos por cristales en Grimsby",
+        "caption": "Dos jugadores de Colchester resultaron cortados por cristales tras la rotura de una ventana en el vestuario, después de la derrota 2-1 ante Grimsby. Moses Sesay denunció abuso racial y Grimsby expulsó al aficionado identificado por los comentarios discriminatorios.",
+        "visual_subject": "Danny Cowley",
+        "personas": [
+          "Danny Cowley",
+          "Moses Sesay"
+        ],
+        "clubes": [
+          "Colchester",
+          "Grimsby"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Grimsby"
         ]
       }
     }
