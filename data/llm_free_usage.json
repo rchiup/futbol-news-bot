@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 151,
-      "success": 41,
-      "failures": 61,
+      "attempts": 153,
+      "success": 42,
+      "failures": 62,
       "latencies_ms": [
-        1959,
         1318,
         1708,
         1978,
@@ -141,7 +140,8 @@
         2597,
         3799,
         2298,
-        2868
+        2868,
+        2048
       ],
       "quality": [
         100,
@@ -158,7 +158,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -166,6 +165,7 @@
         100,
         100,
         100,
+        85,
         85,
         85,
         85,
@@ -176,8 +176,8 @@
         85
       ],
       "rejections": 49,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796241620
+      "last_error": "http_429",
+      "blocked_until_utc": 1796243059
     },
     "openrouter": {
       "attempts": 40,
@@ -246,8 +246,6 @@
         "rej",
         "err",
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -279,10 +277,12 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796241620
+      "open_until_utc": 1796243059
     },
     "gemini": {
       "recent": [
@@ -3504,6 +3504,28 @@
         "ciudad": [
           "London"
         ]
+      }
+    },
+    "907774cc216184f35258679c": {
+      "at": 1796242407,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Fernández titular, el Manchester City arriesga contra Leeds",
+        "caption": "Enzo Fernández será titular del Manchester City en el próximo duelo contra Leeds United. El técnico Enzo Maresca lo incluye en el once inicial mientras el equipo busca volver al triunfo en la Premier League tras cinco jornadas sin ganar. El partido se jugará este miércoles a las 16:30 y el City necesita tres puntos para escalar en la tabla. La decisión ha dividido a los hinchas, que cuestionan si el argentino está listo para liderar el mediocampo en un encuentro decisivo.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández",
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
