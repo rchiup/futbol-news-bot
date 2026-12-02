@@ -128,9 +128,9 @@
       "blocked_until_utc": 1796178209
     },
     "openrouter": {
-      "attempts": 16,
-      "success": 7,
-      "failures": 2,
+      "attempts": 21,
+      "success": 11,
+      "failures": 3,
       "latencies_ms": [
         17202,
         59131,
@@ -138,9 +138,17 @@
         32732,
         20410,
         32398,
-        250539
+        250539,
+        38182,
+        15568,
+        14435,
+        12478
       ],
       "quality": [
+        100,
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -150,11 +158,11 @@
         100
       ],
       "rejections": 7,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -315,11 +323,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -335,9 +338,14 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
@@ -2181,6 +2189,99 @@
         ],
         "clubes": [
           "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c7c5b2d66c5184874a594def": {
+      "at": 1796177703,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Boca y Platense ya están asegurados en la Libertadores 2027",
+        "caption": "Boca y Platense ya tienen su pase garantizado para la Copa Libertadores 2027, sin depender del resultado de la final de la Copa Argentina. El encuentro se disputa el miércoles 2 de diciembre a las 20 horas en el Estadio Único Madre de Ciudades de Santiago del Estero, y el campeón obtendrá una estrella y unos 300 mil dólares.",
+        "visual_subject": "",
+        "personas": [
+          "Leandro Rey Hilfer"
+        ],
+        "clubes": [
+          "Boca",
+          "Platense",
+          "Defensa y Justicia"
+        ],
+        "competicion": "Copa Argentina",
+        "ciudad": "Santiago del Estero"
+      }
+    },
+    "ec8a4c3fd2584ec7562d8723": {
+      "at": 1796177719,
+      "provider": "openrouter",
+      "data": {
+        "headline": "River e Independiente definirán un finalista del Clausura",
+        "caption": "River recibirá a Independiente y Rosario Central será local ante Boca en las semifinales del Torneo Clausura. Boca viene de ganar la tabla anual y la Sudamericana; el miércoles jugará la final de la Copa Argentina ante Platense.",
+        "visual_subject": "",
+        "personas": [
+          "Leonardo Ponzio",
+          "Jadson Viera",
+          "Arruabarrena",
+          "Enner Valencia"
+        ],
+        "clubes": [
+          "River",
+          "Independiente",
+          "Rosario Central",
+          "Boca",
+          "Instituto",
+          "Argentinos",
+          "Vélez",
+          "Barracas Central",
+          "Gimnasia",
+          "Platense"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Copa Argentina",
+          "Sudamericana"
+        ],
+        "ciudad": [
+          "Córdoba",
+          "Rosario"
+        ]
+      }
+    },
+    "0d76fc6dedfbf8c9ae240d63": {
+      "at": 1796177733,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Jason Wilcox abandona el cargo de director de fútbol del Manchester United",
+        "caption": "Jason Wilcox dejará su puesto como director de fútbol del Manchester United, según informó ESPN. Su salida ocurre mientras el club evalúa opciones para la dirección deportiva antes de la próxima campaña.",
+        "visual_subject": "Jason Wilcox",
+        "personas": [
+          "Jason Wilcox"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Manchester"
+        ]
+      }
+    },
+    "42dc1c2d4f7383447036ee22": {
+      "at": 1796177746,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Markus Krosche será el nuevo CEO de fútbol del AC Milan",
+        "caption": "Markus Krosche será el nuevo CEO de fútbol del AC Milan. El exdirector deportivo de Leipzig y Eintracht Frankfurt llega al club italiano para liderar esa área.",
+        "visual_subject": "Markus Krosche",
+        "personas": [
+          "Markus Krosche"
+        ],
+        "clubes": [
+          "AC Milan",
+          "Leipzig",
+          "Eintracht Frankfurt"
         ],
         "competicion": [],
         "ciudad": []
