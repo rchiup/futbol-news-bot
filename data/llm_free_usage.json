@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 161,
-      "success": 45,
-      "failures": 66,
+      "attempts": 163,
+      "success": 46,
+      "failures": 67,
       "latencies_ms": [
-        1159,
         1735,
         1643,
         2777,
@@ -141,7 +140,8 @@
         2048,
         2614,
         3033,
-        2262
+        2262,
+        3212
       ],
       "quality": [
         100,
@@ -154,7 +154,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -173,11 +172,12 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 50,
       "last_error": "http_429",
-      "blocked_until_utc": 1796246882
+      "blocked_until_utc": 1796247839
     },
     "openrouter": {
       "attempts": 40,
@@ -240,8 +240,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "err",
         "ok",
         "err",
@@ -277,12 +275,14 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796246882
+      "open_until_utc": 1796247839
     },
     "gemini": {
       "recent": [
@@ -3592,6 +3592,41 @@
         "ciudad": [
           "San Sebastián"
         ]
+      }
+    },
+    "5a519e27b4836c3da6f14004": {
+      "at": 1796246954,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool ofrece nuevo contrato a Alexis Mac Allister",
+        "caption": "Alexis Mac Allister, mediocampista de Liverpool, recibió una oferta de renovación de contrato, según informó RMC Sport a través de Teamtalk. El argentino, cuyo vínculo actual se extiende hasta el verano de 2028, tendría la posibilidad de firmar una extensión antes de que finalice la temporada. La propuesta ha generado debate entre los hinchas, que cuestionan si el jugador merece un nuevo acuerdo dadas sus actuaciones recientes. El club no ha confirmado aún la firma del nuevo contrato.",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Alexis Mac Allister",
+          "Endrick",
+          "David Raum",
+          "Virgil van Dijk",
+          "Lewis Hall",
+          "Destiny Udogie",
+          "Dejan Kulusevski",
+          "Robinio Vaz",
+          "Roberto de Zerbi"
+        ],
+        "clubes": [
+          "Liverpool",
+          "AC Milan",
+          "Real Madrid",
+          "Manchester United",
+          "RB Leipzig",
+          "Newcastle United",
+          "Tottenham",
+          "Juventus",
+          "Roma",
+          "Bayern"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
