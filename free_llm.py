@@ -160,7 +160,7 @@ def ranked(options, stats, now=None):
         used = stats.get("providers", {}).get(n, {}).get("attempts", 0)
         cap = max(1, CAPS[n])
         remaining = max(0, cap - used) / cap
-        return (-round(health_score(stats, n), 1), -remaining, -cap, order[n])
+        return (-round(health_score(stats, n), 1), remaining < 0.25, order[n])
     live.sort(key=priority)
     return live + dead
 
