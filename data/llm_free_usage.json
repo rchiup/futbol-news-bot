@@ -2,8 +2,8 @@
   "date_utc": "2026-12-02",
   "providers": {
     "gemini": {
-      "attempts": 16,
-      "success": 9,
+      "attempts": 20,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         849,
@@ -14,7 +14,10 @@
         1165,
         1022,
         912,
-        722
+        722,
+        4311,
+        1083,
+        3849
       ],
       "quality": [
         100,
@@ -25,18 +28,31 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 5,
-      "success": 0,
+      "attempts": 10,
+      "success": 4,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 5,
+      "latencies_ms": [
+        2264,
+        5864,
+        2983,
+        2640
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -50,7 +66,7 @@
       "blocked_until_utc": 1796172311
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -135,6 +151,10 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -161,11 +181,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -181,7 +196,12 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -867,6 +887,159 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "83383cf292e42625a753f247": {
+      "at": 1796172085,
+      "provider": "gemini",
+      "data": {
+        "headline": "Agustín Tapia y Arturo Coello ganan el Major de México",
+        "caption": "Agustín Tapia y Arturo Coello se quedaron con el título en el Major de México tras una sólida presentación. La dupla ya tiene la mira puesta en las Premier Padel Finals, que se jugarán en Barcelona entre el 10 y el 13 de diciembre.",
+        "visual_subject": "Agustín Tapia",
+        "personas": [
+          "Agustín Tapia",
+          "Arturo Coello"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Major de México",
+          "Premier Padel Finals"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
+      }
+    },
+    "a248720ccc1c69a1cd3b000b": {
+      "at": 1796172086,
+      "provider": "gemini",
+      "data": {
+        "headline": "Messi, Paredes y Enzo Fernández son candidatos al Olimpia de Plata",
+        "caption": "La comisión organizadora de los premios anunció a los tres futbolistas de la Selección Argentina como finalistas para el galardón de este año. El premio reconoce al mejor deportista de la temporada en el ámbito local e internacional.",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi",
+          "Leandro Paredes",
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Selección Argentina"
+        ],
+        "competicion": [
+          "Olimpia de Plata"
+        ],
+        "ciudad": []
+      }
+    },
+    "33c8c5f6e75715cb3f4df9db": {
+      "at": 1796172090,
+      "provider": "gemini",
+      "data": {
+        "headline": "Brandon Thomas-Asante lidera el triunfo de Coventry City ante Ipswich",
+        "caption": "Brandon Thomas-Asante anotó dos goles en la victoria de Coventry City sobre Ipswich Town. Frank Lampard destacó la importancia del delantero para sumar tres puntos clave en la lucha por evitar el descenso en la Championship.",
+        "visual_subject": "Brandon Thomas-Asante",
+        "personas": [
+          "Frank Lampard",
+          "Brandon Thomas-Asante"
+        ],
+        "clubes": [
+          "Coventry City",
+          "Ipswich Town"
+        ],
+        "competicion": [
+          "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "17fc412c7d1c1e613cd7e1e4": {
+      "at": 1796172092,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Martín Perelman valora experiencia con Griezmann",
+        "caption": "Martín Perelman destacó su experiencia como técnico interino de Orlando City. Dirigió al equipo durante todo el año y valoró trabajar con el delantero francés Antoine Griezmann. Perelman destacó que dirigir a jugadores como Griezmann lo ayuda a expresarse mejor como entrenador.",
+        "visual_subject": "Martín Perelman",
+        "personas": [
+          "Martín Perelman",
+          "Antoine Griezmann"
+        ],
+        "clubes": [
+          "Orlando City"
+        ],
+        "competicion": [
+          "Major League Soccer"
+        ],
+        "ciudad": [
+          "Orlando"
+        ]
+      }
+    },
+    "0079552100a833fcb50fae87": {
+      "at": 1796172098,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Lisandro y Lautaro Martínez en la tapa de Gente",
+        "caption": "Lisandro y Lautaro Martínez fueron parte de la tapa de la Revista Gente como representantes de la Selección Argentina. Aunque no asistieron presencialmente, participaron a la distancia. Lautaro Martínez pelea en lo alto de la Serie A con el Inter.",
+        "visual_subject": "Lisandro Martínez",
+        "personas": [
+          "Lisandro Martínez",
+          "Lautaro Martínez",
+          "Lionel Scaloni"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Inter"
+        ],
+        "competicion": [
+          "Serie A",
+          "Premier League",
+          "Copa Italia"
+        ],
+        "ciudad": []
+      }
+    },
+    "ac1f651f522f01511a811089": {
+      "at": 1796172101,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Matías Palacios reclama medio millón de dólares a San Lorenzo",
+        "caption": "El ex jugador de San Lorenzo reclama más de medio millón de dólares y podría inhibir al club. El conflicto se originó en una transferencia a Europa en 2021. San Lorenzo podría tener problemas para sumar refuerzos al plantel.",
+        "visual_subject": "Matías Palacios",
+        "personas": [
+          "Matías Palacios",
+          "Ignacio Piatti",
+          "Ruben Darío Insua"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Al-Ain",
+          "Basilea"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c156e329db5b74040bc68aad": {
+      "at": 1796172104,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Colapinto practica eFoiling en Abu Dhabi",
+        "caption": "El piloto argentino se divirtió en el mar antes del GP de Abu Dhabi. La disciplina acuática consiste en deslizarse sobre el agua con una tabla de surf eléctrica. Colapinto busca regresar a la zona de puntos en el Gran Premio de Abu Dhabi.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto",
+          "María Catarineu"
+        ],
+        "clubes": [
+          "Alpine"
+        ],
+        "competicion": [
+          "Fórmula 1",
+          "Gran Premio de Abu Dhabi"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
