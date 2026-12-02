@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 148,
-      "success": 40,
-      "failures": 60,
+      "attempts": 150,
+      "success": 41,
+      "failures": 61,
       "latencies_ms": [
-        1977,
         1959,
         1318,
         1708,
@@ -141,7 +140,8 @@
         2939,
         2597,
         3799,
-        2298
+        2298,
+        2868
       ],
       "quality": [
         100,
@@ -159,7 +159,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -167,6 +166,7 @@
         100,
         100,
         100,
+        85,
         85,
         85,
         85,
@@ -177,7 +177,7 @@
       ],
       "rejections": 48,
       "last_error": "http_429",
-      "blocked_until_utc": 1796240673
+      "blocked_until_utc": 1796241620
     },
     "openrouter": {
       "attempts": 40,
@@ -240,8 +240,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "err",
         "rej",
@@ -279,10 +277,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796240673
+      "consecutive_errors": 1,
+      "open_until_utc": 1796241620
     },
     "gemini": {
       "recent": [
@@ -3481,6 +3481,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "fe50a355de0a94b14fffc3ed": {
+      "at": 1796240917,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Dibu titular en Chelsea contra Crystal Palace",
+        "caption": "El arquero argentino Dibu será titular desde el arranque en el duelo de la fecha 13 de la Premier League entre Chelsea y Crystal Palace en Stamford Bridge. El técnico confía en su seguridad bajo los palos tras los últimos entrenamientos. Los seguidores de los Blues esperan que su presencia refuerce la defensa del equipo. El partido se transmite en vivo por Olé.",
+        "visual_subject": "Dibu",
+        "personas": [
+          "Dibu"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "London"
+        ]
       }
     }
   }
