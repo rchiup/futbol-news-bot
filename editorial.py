@@ -160,7 +160,7 @@ def audience_priority(item):
     impact = bool(re.search(r"\b(?:fichaje|traspaso|transfer|sancion|suspend\w*|despid\w*|destit\w*|sacked|pol[eé]mica|controvers\w*|arbitr\w*|referee|lesion\w*|injur\w*|campeon\w*|champion\w*|elimin\w*|descens\w*|relegat\w*|record|final|clasific\w*|qualif\w*)\b", t))
     if item.get("manual_requested"):
         return 100
-    return 35*local + 25*star + 20*event + 20*impact
+    return 35*local + 25*star + 25*event + 20*impact
 
 def audience_allowed(item):
     return audience_priority(item) >= 25
