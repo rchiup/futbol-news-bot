@@ -108,8 +108,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
-      "success": 6,
+      "attempts": 44,
+      "success": 7,
       "failures": 15,
       "latencies_ms": [
         2910,
@@ -117,7 +117,8 @@
         1913,
         2248,
         2439,
-        1838
+        1838,
+        2025
       ],
       "quality": [
         100,
@@ -125,10 +126,11 @@
         85,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 21,
-      "last_error": "http_429",
+      "rejections": 22,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796190831
     },
     "openrouter": {
@@ -195,8 +197,6 @@
         "err",
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "rej",
         "err",
@@ -231,10 +231,12 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796190831
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -2604,6 +2606,29 @@
         "ciudad": [
           "Mansfield"
         ]
+      }
+    },
+    "91bb2cfccac04c8ed0291fa5": {
+      "at": 1796190875,
+      "provider": "groq",
+      "data": {
+        "headline": "Darko Rajaković califica de inaceptable la pérdida de los Raptors",
+        "caption": "El entrenador Darko Rajaković tachó de inaceptable el arbitraje tras la derrota 119‑114 de los Raptors ante los Rockets. Señaló que Toronto lanzó 14 tiros libres mientras Houston tuvo 39, y que Scottie Barnes anotó 39 puntos con solo tres oportunidades de tiro libre.",
+        "visual_subject": "Darko Rajaković",
+        "personas": [
+          "Darko Rajaković",
+          "Scottie Barnes",
+          "Steven Adams"
+        ],
+        "clubes": [
+          "Toronto Raptors",
+          "Houston Rockets",
+          "San Antonio Spurs"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": ""
       }
     }
   }
