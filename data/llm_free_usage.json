@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 144,
-      "success": 39,
-      "failures": 58,
+      "attempts": 146,
+      "success": 40,
+      "failures": 59,
       "latencies_ms": [
-        2474,
         1977,
         1959,
         1318,
@@ -141,7 +140,8 @@
         3423,
         2939,
         2597,
-        3799
+        3799,
+        2298
       ],
       "quality": [
         100,
@@ -160,7 +160,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -168,6 +167,7 @@
         100,
         100,
         100,
+        85,
         85,
         85,
         85,
@@ -177,7 +177,7 @@
       ],
       "rejections": 47,
       "last_error": "http_429",
-      "blocked_until_utc": 1796239190
+      "blocked_until_utc": 1796239882
     },
     "openrouter": {
       "attempts": 40,
@@ -240,8 +240,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -277,12 +275,14 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796239190
+      "open_until_utc": 1796239882
     },
     "gemini": {
       "recent": [
@@ -3452,6 +3452,35 @@
         "ciudad": [
           "Hull"
         ]
+      }
+    },
+    "7964956ae2475e3d18abe3e7": {
+      "at": 1796239241,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "William Saliba debutará con Arsenal en la Premier League",
+        "caption": "William Saliba jugará su primer partido de la temporada con Arsenal frente a Brentford en la Premier League. El encuentro forma parte de una noche cargada de ocho partidos, entre los que destacan Liverpool contra Sunderland y Manchester City contra Leeds. La inclusión de Saliba, tras su recuperación, eleva las expectativas de la afición gunners. Los partidos se transmitirán en vivo con actualizaciones a partir de las 19:30 GMT.",
+        "visual_subject": "William Saliba",
+        "personas": [
+          "William Saliba"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Brentford",
+          "Liverpool",
+          "Sunderland",
+          "Manchester City",
+          "Leeds",
+          "Chelsea",
+          "Crystal Palace",
+          "Manchester United",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
