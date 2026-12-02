@@ -37,8 +37,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 14,
-      "success": 7,
+      "attempts": 19,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2264,
@@ -47,7 +47,10 @@
         2640,
         2583,
         2530,
-        3127
+        3127,
+        2102,
+        2826,
+        3055
       ],
       "quality": [
         100,
@@ -56,23 +59,26 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 7,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 5,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "http_429",
-      "blocked_until_utc": 1796172311
+      "blocked_until_utc": 1796173089
     },
     "openrouter": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -81,16 +87,15 @@
       "quality": [
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "err",
         "rej",
         "rej",
@@ -126,11 +131,13 @@
         "ok",
         "err",
         "rej",
+        "rej",
+        "err",
         "rej",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796172311
+      "consecutive_errors": 3,
+      "open_until_utc": 1796173089
     },
     "gemini": {
       "recent": [
@@ -190,11 +197,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -218,6 +220,11 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -264,8 +271,8 @@
         "err",
         "err",
         "err",
-        "err",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -1144,6 +1151,70 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "53c07ba207356be9b506a1bb": {
+      "at": 1796172452,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Carla Ward elogia a su equipo",
+        "caption": "La selección de Irlanda venció 1-0 a Polonia en el partido de ida. Katie McCabe anotó el gol desde el punto penal. El equipo de Carla Ward busca sellar su clasificación para el Mundial de Brasil",
+        "visual_subject": "Carla Ward",
+        "personas": [
+          "Carla Ward",
+          "Katie McCabe"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de Brasil"
+        ],
+        "ciudad": [
+          "Dublin",
+          "Gdansk"
+        ]
+      }
+    },
+    "686176d65877c8dc08a6fd59": {
+      "at": 1796172455,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Dougie Freedman negocia con Nottingham Forest",
+        "caption": "Dougie Freedman está en conversaciones con Nottingham Forest para convertirse en el nuevo director deportivo del club. Freedman trabajó con el entrenador Oliver Glasner en Crystal Palace y ahora busca regresar a Inglaterra. La decisión sobre su futuro se tomará en los próximos días.",
+        "visual_subject": "Dougie Freedman",
+        "personas": [
+          "Dougie Freedman",
+          "Oliver Glasner"
+        ],
+        "clubes": [
+          "Nottingham Forest",
+          "Al-Diriyah",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League",
+          "Saudi Pro League"
+        ],
+        "ciudad": []
+      }
+    },
+    "8244276c4378919845ed4a12": {
+      "at": 1796172463,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Agostina Hein bate récord sudamericano",
+        "caption": "Agostina Hein mejoró su propia marca continental en los 400 metros libre del Mundial de Pekín. Quedó cuarta en la prueba y Cecilia Dieleke también rompió un récord argentino en los 100 metros espalda.",
+        "visual_subject": "Agostina Hein",
+        "personas": [
+          "Agostina Hein",
+          "Cecilia Dieleke"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de Pekín"
+        ],
+        "ciudad": [
+          "Pekín"
+        ]
       }
     }
   }

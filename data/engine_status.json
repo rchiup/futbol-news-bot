@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-12-02T00:43:31.121489+00:00",
+  "checked_at_utc": "2026-12-02T00:46:27.694001+00:00",
   "local_hour": 21,
   "statuses": {
     "published": 429,
     "draft": 13,
-    "awaiting_ai": 79,
-    "needs_review": 255,
+    "awaiting_ai": 73,
+    "needs_review": 259,
     "publish_error": 29,
-    "duplicate": 103
+    "duplicate": 104
   },
-  "fresh_candidates": 172,
+  "fresh_candidates": 137,
   "queued_new": 0,
-  "ai_generated": 8,
+  "ai_generated": 6,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 1,
@@ -33,7 +33,7 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-12-02",
-    "last_success": "openrouter",
+    "last_success": "cloudflare",
     "providers": {
       "gemini": {
         "attempts": 20,
@@ -48,37 +48,37 @@
         "demoted": false
       },
       "cloudflare": {
-        "attempts": 14,
-        "success": 7,
+        "attempts": 19,
+        "success": 10,
         "failures": 0,
-        "avg_latency_ms": 3142,
+        "avg_latency_ms": 2997,
         "avg_readability": 100.0,
-        "rejections": 7,
+        "rejections": 9,
         "last_error": "content_rejected",
-        "recent_availability": 0.54,
+        "recent_availability": 0.67,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
-        "attempts": 3,
+        "attempts": 5,
         "success": 0,
-        "failures": 1,
+        "failures": 2,
         "avg_latency_ms": null,
         "avg_readability": null,
-        "rejections": 2,
+        "rejections": 3,
         "last_error": "http_429",
-        "recent_availability": 0.34,
+        "recent_availability": 0.32,
         "circuit_open": true,
         "demoted": false
       },
       "openrouter": {
-        "attempts": 1,
+        "attempts": 2,
         "success": 1,
         "failures": 0,
         "avg_latency_ms": 17202,
         "avg_readability": 100.0,
-        "rejections": 0,
-        "last_error": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
         "recent_availability": 0.05,
         "circuit_open": false,
         "demoted": false
