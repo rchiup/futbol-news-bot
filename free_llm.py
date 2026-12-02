@@ -154,7 +154,14 @@ def ranked(options, stats, now=None):
     live = [n for n in usable if not is_dead(stats, n)]
     dead = [n for n in usable if is_dead(stats, n)]
     order = {n: i for i, n in enumerate(options)}
-    live.sort(key=lambda n: (-round(health_score(stats, n), 1), order[n]))
+    # Prefer healthy providers with larger remaining budgets. Protect scarce
+    # daily quotas from being drained during the first hours of the day.
+    def priority(n):
+        used = stats.get("providers", {}).get(n, {}).get("attempts", 0)
+        cap = max(1, CAPS[n])
+        remaining = max(0, cap - used) / cap
+        return (-round(health_score(stats, n), 1), -remaining, -cap, order[n])
+    live.sort(key=priority)
     return live + dead
 
 
@@ -324,7 +331,15 @@ def generate(messages, session=requests, env=None, validator=None,
             pass
     errors = []
     rejections = 0
+    settings = os.environ if env is None else env
     for name in ranked(options, stats):
+        try:
+            cap = min(CAPS[name], max(0, int(settings.get(name.upper() + "_DAILY_CAP", CAPS[name]))))
+        except ValueError:
+            cap = CAPS[name]
+        if stats.get("providers", {}).get(name, {}).get("attempts", 0) >= cap:
+            errors.append(name + ":daily_cap")
+            continue
         try:
             return one(name, messages, session=session, env=env,
                        validator=validator, usage_path=usage_path), name
