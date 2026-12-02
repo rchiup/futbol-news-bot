@@ -1110,7 +1110,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
             date=parse_iso(candidate.get("published_at",""))
             if not date or not 0 <= (reference-date).total_seconds() <= MAX_POST_AGE_HOURS*3600:
                 continue
-            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider")!="manual_verified") or not sufficient_delivery_score(candidate, destinations) or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
+            destinations = [p for p in destinations if candidate.get("match_result") or sufficient_delivery_score(candidate, (p,))]
+            if not destinations:
+                continue
+            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider")!="manual_verified") or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
                 continue
             if score_error(candidate,queue) or copy_error(candidate) or identity_error(candidate) or certainty_error(candidate) or not sports_topic(candidate):
                 continue
