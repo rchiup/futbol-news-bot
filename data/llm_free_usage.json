@@ -37,22 +37,28 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 10,
-      "success": 4,
+      "attempts": 14,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2264,
         5864,
         2983,
-        2640
+        2640,
+        2583,
+        2530,
+        3127
       ],
       "quality": [
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -64,9 +70,21 @@
       "rejections": 2,
       "last_error": "http_429",
       "blocked_until_utc": 1796172311
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        17202
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -177,10 +195,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -201,7 +215,11 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -247,7 +265,7 @@
         "err",
         "err",
         "err",
-        "err"
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -1040,6 +1058,92 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "8f2ade47f098eb4bad60b934": {
+      "at": 1796172272,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Cristiano Jr recibiría millonario contrato de Al-Nassr",
+        "caption": "El club saudí ofrecería un contrato profesional al hijo de Cristiano Ronaldo, con un total de €900.000 al año. El joven de 16 años ya entrenó con el equipo mayor y busca debutar en Primera. Su último partido con el equipo juvenil terminó en empate 2-2, donde anotó un doblete.",
+        "visual_subject": "Cristiano Jr",
+        "personas": [
+          "Cristiano Jr",
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Al-Nassr",
+          "Al-Ittihad"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d734215c412de93b81306ae7": {
+      "at": 1796172275,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Thomas-Asante anota doblete para Coventry",
+        "caption": "Brandon Thomas-Asante marcó en cada tiempo para mantener la buena forma de Coventry en casa. El equipo ha ganado cuatro de sus últimos cinco partidos en casa y ahora se enfrentará a Manchester United el sábado. Ipswich sigue sin ganar después de siete partidos.",
+        "visual_subject": "Brandon Thomas-Asante",
+        "personas": [
+          "Brandon Thomas-Asante",
+          "Gary O’Neil",
+          "Frank Lampard"
+        ],
+        "clubes": [
+          "Coventry",
+          "Ipswich",
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "91c2051c594f2db84c5b4694": {
+      "at": 1796172278,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Lautaro Martínez avanza con Inter en Copa Italia",
+        "caption": "El Inter superó al Genoa por 1-0 y avanzó a cuartos de la Copa Italia. Lautaro Martínez fue titular y jugó hasta los 70 minutos. El equipo de Cristian Chivu sigue en carrera y disputará los cuartos de final el 3 de febrero de 2027.",
+        "visual_subject": "Lautaro Martínez",
+        "personas": [
+          "Lautaro Martínez",
+          "Benjamin Pavard",
+          "Cristian Chivu",
+          "Marcus Thuram"
+        ],
+        "clubes": [
+          "Inter",
+          "Genoa",
+          "Lazio",
+          "Roma",
+          "Frosinone"
+        ],
+        "competicion": [
+          "Copa Italia",
+          "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "3230821a655522d3933d3513": {
+      "at": 1796172300,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Mourinho del Real Madrid critica VAR y pide expulsión clara",
+        "caption": "Mourinho del Real Madrid criticó el VAR tras la expulsión de Bellingham contra el Alavés y exigió que solo se anulen errores claros y evidentes. El árbitro central revisó la jugada en el monitor y expulsó al mediocampista, mientras el técnico solicitó que esas decisiones solo se tomen cuando la falta sea indiscutible.",
+        "visual_subject": "Mourinho",
+        "personas": [
+          "Mourinho",
+          "Bellingham"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Alavés"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
