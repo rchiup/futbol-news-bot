@@ -161,7 +161,8 @@ def audience_priority(item):
     impact = bool(re.search(r"\b(?:fichaje|traspaso|transfer|sancion|suspend\w*|despid\w*|destit\w*|sacked|pol[eé]mica|controvers\w*|arbitr\w*|referee|lesion\w*|injur\w*|campeon\w*|champion\w*|elimin\w*|descens\w*|relegat\w*|record|final|clasific\w*|qualif\w*)\b", t))
     if item.get("manual_requested"):
         return 100
-    return 35*local + 25*star + 25*event + 20*impact
+    conflict = bool(re.search(r"\b(?:polem\w*|controvers\w*|escandal\w*|critica\w*|criticiz\w*|denunc\w*|acus\w*|arbitr\w*|referee|var|expuls\w*|sancion\w*|despid\w*|destit\w*|sacked|boicot\w*|rechaz\w*|enfrentamiento|disput\w*)\b", t))
+    return min(100, 35*local + 25*star + 25*event + 20*impact + (25 if conflict and (local or star or event) else 0))
 
 def audience_allowed(item):
     return audience_priority(item) >= 25 or editor_approval.approved(item)
@@ -419,7 +420,7 @@ def ai_messages(item: dict) -> list[dict]:
         "HECHOS: usa exclusivamente el titular, el resumen RSS y el contexto del artículo. No inventes resultados, cifras, "
         "citas, lesiones, fechas, clubes ni nombres. Si es rumor, dilo (según reportes, estaría negociando). "
         "Si la fuente dice molestias, no lo conviertas en lesión grave. Si no hay un hecho concreto, devuelve headline y caption vacíos.\n"
-        "Prioriza un primer dato concreto y sorprendente que un hincha compartiría por mensaje; nada de clickbait vacío. Ordena el contexto del hecho a su consecuencia. "
+        "Prioriza un hecho que divida opiniones entre hinchas: decisiones cuestionadas, contradicciones comprobables, declaraciones cruzadas, resultados humillantes cuando el marcador lo justifique, o consecuencias deportivas fuertes. Abre directamente con el conflicto y el protagonista, nunca con introducciones. "
         "Nunca traduzcas nombres propios de personas. Conserva exactamente Alexander Zverev, Arthur Fery y cualquier nombre de la fuente. En torneos por equipos distingue el resultado individual del resultado colectivo; si el jugador ganó, no digas que perdió. "
         "CERTEZA Y TIEMPO: conserva el grado de certeza de la fuente. A un paso de clasificar NO es clasificado. Podría ser titular NO es será titular. Un traspaso del verano pasado no es un fichaje actual; enfoca la noticia en el rendimiento actual. "
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
@@ -429,7 +430,7 @@ def ai_messages(item: dict) -> list[dict]:
         "Frase 2-3: contexto útil y concreto que no esté en el titular (qué se juega, próximo partido, antecedente). "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
-        "Busca el conflicto real: decisiones arbitrales discutidas, errores decisivos, rivalidades, fichajes y declaraciones fuertes. Abre con la decisión o conflicto que encendería la conversación: quién se equivocó, quién queda en problemas, qué está en juego. Titula con tensión y consecuencias concretas, con lenguaje deportivo chileno directo, sin exagerar ni inventar polémicas; no uses preguntas vacías ni acuses sin evidencia. Distingue opinión editorial de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
+        "ESTILO EDITORIAL DE ALTO IMPACTO: escribe para una comunidad de hinchas que discute fútbol, no para un boletín neutro. Si existe conflicto real, hazlo el centro del titular: identifica quién cuestiona a quién, cuál fue la decisión y qué pierde o gana cada lado. Usa verbos fuertes pero exactos (cuestiona, rechaza, exige, critica, apunta contra, queda fuera). No uses verbos como estalla, humilla, roba o traiciona salvo que el hecho o una cita atribuida realmente lo sustente. En el caption contrasta dos posturas documentadas si existen; si no, explica la consecuencia concreta que genera debate. No inventes una segunda postura ni atribuyas reacciones de hinchas inexistentes. Ejemplo hipotético de enfoque: si un entrenador critica públicamente un penal, titula con su crítica y el penal, no con un resumen del partido. No copies este ejemplo como noticia. Sin insultos, acusaciones sin evidencia ni citas inventadas. Distingue opinión de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
         "visual_subject: SOLO nombre y apellido de la persona protagonista mencionada textualmente en el titular o resumen ORIGINAL, o cadena vacía. "
