@@ -3,7 +3,8 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime, timezone
-from portraits import normalize, _get_json, _check_commons_file, WIKIDATA_API, COMMONS_API
+from quality_gate import photo_safe
+from portraits import normalize, _get_json, _check_commons_file, WIKIDATA_API, COMMONS_API, reusable_rights
 import requests
 
 BANK = Path(__file__).parent / "data/photo_bank.json"
@@ -100,14 +101,14 @@ def choose_photo(item, network=False, session=requests):
         for name in names[:3]:
             key=kind+":"+normalize(name)
             cached=bank.get(key)
-            if isinstance(cached,dict) and cached.get("image_url"):
+            if isinstance(cached,dict) and cached.get("image_url") and reusable_rights(cached) and photo_safe(cached,item):
                 return cached
     if network:
         for kind,names in (("person",groups["personas"]),("club",groups["clubes"])):
             for name in names[:2]:
                 try:
                     photo=find_entity_photo(name,kind,session,groups["clubes"] + groups["competicion"])
-                    if photo:
+                    if photo and reusable_rights(photo) and photo_safe(photo,item):
                         bank[kind+":"+normalize(name)]=photo
                         save_bank(bank)
                         return photo
