@@ -108,53 +108,57 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 13,
-      "success": 3,
-      "failures": 5,
+      "attempts": 15,
+      "success": 4,
+      "failures": 6,
       "latencies_ms": [
         2910,
         2241,
-        1913
+        1913,
+        2248
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "http_429",
-      "blocked_until_utc": 1796177418
+      "blocked_until_utc": 1796178209
     },
     "openrouter": {
-      "attempts": 13,
-      "success": 5,
+      "attempts": 16,
+      "success": 7,
       "failures": 2,
       "latencies_ms": [
         17202,
         59131,
         104165,
         32732,
-        20410
+        20410,
+        32398,
+        250539
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 6,
-      "last_error": "invalid_output",
+      "rejections": 7,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "rej",
         "rej",
@@ -190,11 +194,13 @@
         "rej",
         "err",
         "ok",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796177418
+      "open_until_utc": 1796178209
     },
     "gemini": {
       "recent": [
@@ -314,9 +320,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -329,9 +332,12 @@
         "err",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     }
   },
@@ -2106,6 +2112,75 @@
         ],
         "clubes": [
           "Celtic"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "9a6a78d0ae15e80491f31010": {
+      "at": 1796177189,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Getafe no cierra puertas a Garnacho, hay problemas",
+        "caption": "Ángel Torres, presidente del Getafe, reconoció que van a analizar la posibilidad de incorporar al argentino en enero. El extremo está en Aston Villa y enfrenta dificultades. En el Getafe se habla de abrir puertas al jugador, aunque hay reparos. Se espera verlo en todas las partes.",
+        "visual_subject": "Garnacho",
+        "personas": [
+          "Ángel Torres",
+          "Garnacho"
+        ],
+        "clubes": [
+          "Getafe",
+          "Aston Villa"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "84a3ce883b51ac22325f323c": {
+      "at": 1796177439,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Benni McCarthy deja a Kenia con siete meses de Copa de África",
+        "caption": "Kenia dejó de contar con Benni McCarthy siete meses antes de la Copa de África 2027, que coorganiza. La selección keniana sumó dos puntos en cuatro partidos de la fase final, pese a estar asegurada como coanfitriona.",
+        "visual_subject": "Benni McCarthy",
+        "personas": [
+          "Benni McCarthy"
+        ],
+        "clubes": [
+          "Ajax",
+          "Porto",
+          "Blackburn Rovers",
+          "West Ham United",
+          "Cape Town City",
+          "AmaZulu",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Africa Cup of Nations",
+          "2027 Africa Cup of Nations",
+          "2026 Fifa World Cup",
+          "2024 African Nations Championship"
+        ],
+        "ciudad": [
+          "Kenya",
+          "Tanzania",
+          "Uganda"
+        ]
+      }
+    },
+    "c86b53f8ead69d8b1f356753": {
+      "at": 1796177442,
+      "provider": "groq",
+      "data": {
+        "headline": "Mourinho pide justicia para Bellingham tras segunda amarilla",
+        "caption": "José Mourinho, director técnico del Real Madrid, ha exigido que se haga justicia por la expulsión de Jude Bellingham tras recibir su segunda amarilla. El club busca que la sanción sea revisada antes del próximo compromiso de liga.",
+        "visual_subject": "Mourinho",
+        "personas": [
+          "José Mourinho",
+          "Jude Bellingham"
+        ],
+        "clubes": [
+          "Real Madrid"
         ],
         "competicion": [],
         "ciudad": []
