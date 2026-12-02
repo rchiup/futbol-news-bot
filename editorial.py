@@ -426,8 +426,8 @@ def ai_messages(item: dict) -> list[dict]:
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
         "Incluye nombre y apellido o club. Nada telegráfico ('Pep rechaza selección italiana' está MAL; "
         "'Guardiola descarta dirigir a Italia, pero no cierra la puerta' está BIEN). Sin mayúsculas sostenidas, sin emojis, sin signos de exclamación.\n"
-        "CAPTION: 2 o 3 frases cortas, máximo 420 caracteres. Frase 1: el hecho con el dato más importante (quién, qué, resultado o cifra). "
-        "Frase 2-3: contexto útil y concreto que no esté en el titular (qué se juega, próximo partido, antecedente). "
+        "CAPTION: 3 a 5 frases informativas, idealmente 280 a 550 caracteres, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
+        "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
         "ESTILO EDITORIAL DE ALTO IMPACTO: escribe para una comunidad de hinchas que discute fútbol, no para un boletín neutro. Si existe conflicto real, hazlo el centro del titular: identifica quién cuestiona a quién, cuál fue la decisión y qué pierde o gana cada lado. Usa verbos fuertes pero exactos (cuestiona, rechaza, exige, critica, apunta contra, queda fuera). No uses verbos como estalla, humilla, roba o traiciona salvo que el hecho o una cita atribuida realmente lo sustente. En el caption contrasta dos posturas documentadas si existen; si no, explica la consecuencia concreta que genera debate. No inventes una segunda postura ni atribuyas reacciones de hinchas inexistentes. Ejemplo hipotético de enfoque: si un entrenador critica públicamente un penal, titula con su crítica y el penal, no con un resumen del partido. No copies este ejemplo como noticia. Sin insultos, acusaciones sin evidencia ni citas inventadas. Distingue opinión de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
@@ -443,7 +443,7 @@ def ai_messages(item: dict) -> list[dict]:
         "rss_summary": item.get("description", ""),
         # Trimmed for free-tier token-per-minute limits (Groq 429s); the full
         # context is still used by the deterministic fact checks.
-        "article_context": str(item.get("article_context", ""))[:2400],
+        "article_context": str(item.get("article_context", ""))[:4500],
         "source": item.get("source", ""),
         "published_at_utc": item.get("published_at", ""),
     }
@@ -518,8 +518,8 @@ def recent_from_source(queue: list[dict], source: str, reference: datetime, hour
 def validate_llm_copy(result: dict, item: dict) -> dict:
     """Reject unclear free-model output before it reaches the publishing queue."""
     headline = clean_html(str(result.get("headline", ""))).strip().rstrip(".")
-    caption = fit_caption(strip_filler(str(result.get("caption", ""))), max_len=480)
-    if not 25 <= len(headline) <= 80 or not 60 <= len(caption) <= 480:
+    caption = fit_caption(strip_filler(str(result.get("caption", ""))), max_len=650)
+    if not 25 <= len(headline) <= 80 or not 60 <= len(caption) <= 650:
         raise ValueError("Invalid headline/caption length")
     if len(headline.split()) < 5:
         raise ValueError("Telegraphic headline")
@@ -537,6 +537,18 @@ def validate_llm_copy(result: dict, item: dict) -> dict:
         raise ValueError("Untranslated English headline")
     if re.search(r"(?i)(?:fuente|source)\s*:", caption) or "http" in caption.lower():
         raise ValueError("Caption contains source links")
+    source_title = str(item.get("title", ""))
+    # Mononyms are often the only identifying name in a sports headline.
+    # Require an explicit identity in the caption for sensitive disciplinary stories.
+    if re.search(r"(?i)\b(?:dopaje|doping|antidoping|doping ban|positive test)\b", source_title + " " + str(item.get("description", ""))):
+        names = [str(n).strip() for n in (result.get("personas") or []) if isinstance(n, str) and str(n).strip()]
+        named = [n for n in names if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", source_title + " " + str(item.get("description", "")), re.I)]
+        mononyms = re.findall(r"\b(?:Jorginho|Neymar|Casemiro|Rodri|Endrick|Vinicius)\b", source_title, re.I)
+        named.extend(mononyms)
+        if not named or not any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", caption, re.I) for n in named):
+            raise ValueError("Disciplinary story omits named protagonist")
+        if len(caption) < 140:
+            raise ValueError("Disciplinary story lacks context")
     if detail_gap({**item, "headline": headline, "caption": caption}):
         raise ValueError("Caption omits promised names")
     subject = clean_html(str(result.get("visual_subject", "")))[:75]
@@ -580,7 +592,7 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
     """Try only configured FREE providers, record provider and avoid paid rescue."""
     if not free_llm.providers():
         return None
-    if detail_gap(item) or len(item.get("description", "")) < 180:
+    if not item.get("article_context") and (detail_gap(item) or len(item.get("description", "")) < 450 or re.search(r"(?i)\b(?:dopaje|doping|antidoping|sancion\w*|suspension|accus\w*|ban|banned)\b", str(item.get("title", "")))):
         enrich_article(item, session=session or requests)
     messages = ai_messages(item)
     output = free_llm.generate(
