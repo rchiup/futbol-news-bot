@@ -295,7 +295,7 @@ def _edge(text, destination):
 
     async def run():
         mp3 = destination.with_suffix(".mp3")
-        await edge_tts.Communicate(text, os.getenv("REEL_VOICE", "es-MX-JorgeNeural"), rate="+18%").save(str(mp3))
+        await edge_tts.Communicate(text, os.getenv("REEL_VOICE", "es-MX-JorgeNeural"), rate=os.getenv("REEL_VOICE_RATE", "+27%")).save(str(mp3))
         return mp3
     mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
     command(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(destination)])
@@ -310,7 +310,7 @@ def _kokoro(text, destination):
         engine = Kokoro(str(model_dir / "kokoro-v1.0.int8.onnx"), str(model_dir / "voices-v1.0.bin"))
         _kokoro.engine = engine
     samples, rate = engine.create(text, voice=os.getenv("KOKORO_VOICE", "em_alex"),
-                                  speed=float(os.getenv("KOKORO_SPEED", "1.12")), lang="es-419")
+                                  speed=float(os.getenv("KOKORO_SPEED", "1.20")), lang="es-419")
     soundfile.write(str(destination), samples, rate)
 
 
@@ -320,7 +320,7 @@ def _piper(text, destination):
         raise RuntimeError("Local Spanish voice unavailable")
     command(["piper", "--model", model, "--output_file", str(destination)], input_text=text)
     fast = destination.with_name(destination.stem + "-fast.wav")
-    command(["ffmpeg", "-y", "-v", "error", "-i", str(destination), "-af", "atempo=1.15", str(fast)])
+    command(["ffmpeg", "-y", "-v", "error", "-i", str(destination), "-af", "atempo=1.23", str(fast)])
     fast.replace(destination)
 
 
@@ -332,10 +332,10 @@ def tts_order():
 
 
 def tighten(src: Path, dst: Path):
-    """Trim leading/trailing silence of one beat, keep a natural 70 ms tail."""
+    """Trim leading/trailing silence of one beat, remove beat-edge silence aggressively."""
     command(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af",
-             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,"
-             "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.07,areverse,"
+             "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.02,"
+             "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.025,areverse,"
              "aresample=44100", "-ac", "1", str(dst)])
 
 
@@ -370,7 +370,7 @@ def synth_beats(chunks, root: Path):
             raise RuntimeError("TTS produced no audio")
         tighten(raw, out)
         paths.append(out)
-        durations.append(max(0.45, duration_of(out)))
+        durations.append(max(0.10, duration_of(out)))
     return paths, durations, getattr(voice, "engine", None)
 
 
@@ -401,7 +401,7 @@ def render(item, cover, destination, brand):
             mode = MOTIONS[(seed + i) % len(MOTIONS)] if i else "zoom_in"
             mp4 = root / f"s{i}.mp4"
             graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"
-                     f"[1:v]format=rgba,fade=in:st=0:d=0.12:alpha=1[fg];"
+                     f"[1:v]format=rgba,fade=in:st=0:d=0.06:alpha=1[fg];"
                      f"[bg][fg]overlay=x=0:y='max(0,36-t*360)':format=auto,format=yuv420p[v]")
             command(["ffmpeg", "-y", "-v", "error", "-i", str(bg_path), "-loop", "1", "-i", str(fg),
                      "-filter_complex", graph, "-map", "[v]", "-frames:v", str(frames), "-r", str(FPS),
