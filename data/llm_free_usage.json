@@ -108,11 +108,10 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 176,
-      "success": 49,
-      "failures": 74,
+      "attempts": 178,
+      "success": 50,
+      "failures": 75,
       "latencies_ms": [
-        1811,
         1415,
         1978,
         2094,
@@ -141,7 +140,8 @@
         3212,
         2050,
         2906,
-        2124
+        2124,
+        3353
       ],
       "quality": [
         100,
@@ -150,7 +150,6 @@
         100,
         100,
         100,
-        100,
         85,
         85,
         100,
@@ -173,11 +172,12 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 53,
       "last_error": "http_429",
-      "blocked_until_utc": 1796254969
+      "blocked_until_utc": 1796256011
     },
     "openrouter": {
       "attempts": 40,
@@ -240,8 +240,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "rej",
         "err",
@@ -275,6 +273,8 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -282,7 +282,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796254969
+      "open_until_utc": 1796256011
     },
     "gemini": {
       "recent": [
@@ -3716,6 +3716,27 @@
           "Guarantã",
           "San Pablo"
         ]
+      }
+    },
+    "a4b7e67b5ee69773e63bfaa2": {
+      "at": 1796255052,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Dango Ouattara empata a Arsenal con gol de 88' para Brentford",
+        "caption": "Dango Ouattara, delantero de Brentford, marcó el gol de 88' que empató contra Arsenal. Con ese tanto, Brentford rescata un punto y evita la derrota en el último minuto. El resultado deja al Arsenal sin sumar en tres partidos consecutivos de la Premier League, avivando el debate sobre su falta de contundencia.",
+        "visual_subject": "Dango Ouattara",
+        "personas": [
+          "Dango Ouattara"
+        ],
+        "clubes": [
+          "Brentford",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
