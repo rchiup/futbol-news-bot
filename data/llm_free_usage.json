@@ -108,47 +108,50 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 1,
-      "failures": 4,
+      "attempts": 13,
+      "success": 3,
+      "failures": 5,
       "latencies_ms": [
-        2910
+        2910,
+        2241,
+        1913
       ],
       "quality": [
-        100
+        100,
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "http_429",
-      "blocked_until_utc": 1796175725
+      "blocked_until_utc": 1796177418
     },
     "openrouter": {
-      "attempts": 11,
-      "success": 4,
-      "failures": 1,
+      "attempts": 13,
+      "success": 5,
+      "failures": 2,
       "latencies_ms": [
         17202,
         59131,
         104165,
-        32732
+        32732,
+        20410
       ],
       "quality": [
+        100,
         100,
         100,
         100,
         100
       ],
       "rejections": 6,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "ok",
         "err",
         "rej",
         "err",
@@ -185,10 +188,13 @@
         "err",
         "ok",
         "rej",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796175725
+      "open_until_utc": 1796177418
     },
     "gemini": {
       "recent": [
@@ -311,8 +317,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -323,7 +327,9 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -2027,6 +2033,73 @@
         "headline": "Ross Desmond critica a Brendan Rodgers",
         "caption": "Ross Desmond, hijo del principal accionista de Celtic, acusó a Brendan Rodgers de ser 'completamente deshonesto' sobre su salida del club. Rodgers se fue de Celtic para dirigir en Arabia Saudita. Los accionistas de Celtic también acusaron a la junta directiva de arrogancia.",
         "visual_subject": "Ross Desmond",
+        "personas": [
+          "Ross Desmond",
+          "Brendan Rodgers"
+        ],
+        "clubes": [
+          "Celtic"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "58da12f057e4f0f6f5a40a21": {
+      "at": 1796176893,
+      "provider": "groq",
+      "data": {
+        "headline": "Nicky Butt critica a Lisandro Martínez tras derrota 4-0",
+        "caption": "Nicky Butt, exdelantero del Manchester United, reprochó a Lisandro Martínez que abandonó el campo mirando a la afición tras la derrota 4-0 ante Brentford. El United, con solo una victoria en 12 jornadas, busca reaccionar este miércoles en St. James Park contra Newcastle.",
+        "visual_subject": "Nicky Butt",
+        "personas": [
+          "Nicky Butt",
+          "Lisandro Martínez"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brentford",
+          "Newcastle United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "London",
+          "Newcastle"
+        ]
+      }
+    },
+    "8da5583c7cd33ac0ca2aed45": {
+      "at": 1796176895,
+      "provider": "groq",
+      "data": {
+        "headline": "Mourinho defiende a Jude Bellingham tras expulsión en derrota 2-1 ante Alavés",
+        "caption": "Mourinho afirmó que Bellingham nunca le mentiría tras la roja que le dejó fuera en la derrota 2-1 de Real Madrid ante el Alavés. El inglés, con cinco goles y cuatro asistencias en 14 partidos, apelará la sanción y espera estar disponible para el próximo duelo contra la Real Sociedad.",
+        "visual_subject": "Jude Bellingham",
+        "personas": [
+          "Jude Bellingham",
+          "Jose Mourinho",
+          "Cesar Soto Grado"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Alavés",
+          "Real Sociedad"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": []
+      }
+    },
+    "16971da23d007f4a88e3e7ae": {
+      "at": 1796176916,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Ross Desmond sostiene que Brendan Rodgers sembró división en el Celtic",
+        "caption": "Ross Desmond afirma que Brendan Rodgers negociaba su salida hacia Arabia Saudita antes de renunciar como técnico del Celtic. Desmond sostiene que Rodgers sembró división entre la afición y la directiva para forzar su marcha el año pasado.",
+        "visual_subject": "Brendan Rodgers",
         "personas": [
           "Ross Desmond",
           "Brendan Rodgers"
