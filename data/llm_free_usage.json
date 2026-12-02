@@ -37,8 +37,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 33,
-      "success": 20,
+      "attempts": 41,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         2264,
@@ -60,7 +60,12 @@
         3230,
         3436,
         8017,
-        3600
+        3600,
+        2392,
+        2263,
+        1939,
+        2281,
+        2849
       ],
       "quality": [
         100,
@@ -82,36 +87,43 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 13,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 0,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [],
       "quality": [],
       "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796173089
+      "last_error": "http_429",
+      "blocked_until_utc": 1796174279
     },
     "openrouter": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 8,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         17202,
         59131,
-        104165
+        104165,
+        32732
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 4,
       "last_error": "content_rejected"
     }
   },
@@ -119,7 +131,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "err",
@@ -158,10 +169,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1796173089
+      "consecutive_errors": 4,
+      "open_until_utc": 1796174279
     },
     "gemini": {
       "recent": [
@@ -211,14 +223,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -250,7 +254,15 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -289,14 +301,14 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -1524,6 +1536,136 @@
         "ciudad": [
           "Doha",
           "Rayán"
+        ]
+      }
+    },
+    "14bdf6d6530e7861dcf3259c": {
+      "at": 1796173389,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Nikola Jokic no es un fracaso",
+        "caption": "Se habla de la efectividad de Nikola Jokic en la NBA. Kel'el Ware es un jugador a considerar para fantasy. Eric Karabell analiza lo que está sucediendo en la liga.",
+        "visual_subject": "Nikola Jokic",
+        "personas": [
+          "Nikola Jokic",
+          "Kel'el Ware",
+          "Eric Karabell"
+        ],
+        "clubes": [],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": []
+      }
+    },
+    "3e8f8df0c92baa1357d876ca": {
+      "at": 1796173392,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Hamilton pide cambios en circuito de Qatar",
+        "caption": "Lewis Hamilton solicitó modificaciones en el circuito de Qatar. La Fórmula 1 se disputó en un circuito con pocos adelantamientos después del récord en Las Vegas.",
+        "visual_subject": "Lewis Hamilton",
+        "personas": [
+          "Lewis Hamilton",
+          "Pierre Gasly"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Qatar",
+          "Las Vegas"
+        ]
+      }
+    },
+    "fd5476d22605aa666ea14f0c": {
+      "at": 1796173394,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Max Verstappen debutará en Daytona",
+        "caption": "Max Verstappen participará en las 24 Horas de Daytona en enero. El piloto de F1 ya ha visitado el Daytona International Speedway en un viaje de promoción de Red Bull.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "24 Horas de Daytona",
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Daytona",
+          "Las Vegas"
+        ]
+      }
+    },
+    "b15d5d8d063c0b45b694d10e": {
+      "at": 1796173396,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Tiger Woods se recupera para su regreso al golf",
+        "caption": "Tiger Woods afirmó que está en un buen momento mentalmente. Woods hará su regreso al golf competitivo en el Hero World Challenge en las Bahamas después de una ausencia de más de dos años. El golfista de 50 años había sido arrestado en marzo y se sometió a un programa de tratamiento intensivo.",
+        "visual_subject": "Tiger Woods",
+        "personas": [
+          "Tiger Woods"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Hero World Challenge",
+          "PGA Tour"
+        ],
+        "ciudad": [
+          "Bahamas"
+        ]
+      }
+    },
+    "c873e725711f3d4e0f2acb33": {
+      "at": 1796173436,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Nick Nurse defiende a Embiid y rechaza que evite a Jokic",
+        "caption": "El entrenador de los 76ers desestimó la narrativa de que su estrella elude duelos ante el serbio. Philadelphia visita a Denver este miércoles en un cruce entre los dos últimos MVP de la liga.",
+        "visual_subject": "Nick Nurse",
+        "personas": [
+          "Nick Nurse",
+          "Joel Embiid",
+          "Nikola Jokic"
+        ],
+        "clubes": [
+          "Philadelphia 76ers",
+          "Denver Nuggets"
+        ],
+        "competicion": "NBA",
+        "ciudad": [
+          "Denver",
+          "Filadelfia"
+        ]
+      }
+    },
+    "faff4d86c431a760afbcacea": {
+      "at": 1796173439,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Lucy Shuker se retira del tenis en silla de ruedas",
+        "caption": "La medallista paralímpica Lucy Shuker se siente cómoda con su decisión de retirarse del tenis en silla de ruedas después de 24 años. Shuker ganó 100 títulos de dobles y 39 de individuales a lo largo de su carrera. Fue portadora de la bandera de Gran Bretaña en los Juegos Paralímpicos de París 2024.",
+        "visual_subject": "Lucy Shuker",
+        "personas": [
+          "Lucy Shuker",
+          "Jordanne Whiley"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Juegos Paralímpicos",
+          "Wimbledon",
+          "Australian Open"
+        ],
+        "ciudad": [
+          "Londres",
+          "París",
+          "Tokio"
         ]
       }
     }
