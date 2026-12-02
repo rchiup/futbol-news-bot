@@ -108,9 +108,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 4,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         2910,
         2241,
@@ -125,11 +125,11 @@
       ],
       "rejections": 7,
       "last_error": "http_429",
-      "blocked_until_utc": 1796180147
+      "blocked_until_utc": 1796180718
     },
     "openrouter": {
-      "attempts": 30,
-      "success": 15,
+      "attempts": 38,
+      "success": 22,
       "failures": 3,
       "latencies_ms": [
         17202,
@@ -146,7 +146,14 @@
         43628,
         23469,
         21067,
-        48074
+        48074,
+        60087,
+        85965,
+        11849,
+        54535,
+        28602,
+        46612,
+        49996
       ],
       "quality": [
         100,
@@ -163,9 +170,16 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85,
+        100,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
@@ -174,7 +188,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "ok",
@@ -213,10 +226,11 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1796180147
+      "consecutive_errors": 3,
+      "open_until_utc": 1796180718
     },
     "gemini": {
       "recent": [
@@ -314,14 +328,6 @@
       "recent": [
         "err",
         "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -351,6 +357,14 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -2384,6 +2398,150 @@
           "Manchester United"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "927ecffc8f75ec97e44e8a38": {
+      "at": 1796179916,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Directores técnicos podrán desafiar decisiones arbitrales en la EFL Trophy",
+        "caption": "Directores técnicos podrán desafiar decisiones arbitrales en la EFL Trophy desde enero con el sistema FVS. El sistema se aplicará en los 15 partidos desde los octavos hasta la final en Wembley.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": "EFL Trophy",
+        "ciudad": ""
+      }
+    },
+    "ffc783b93ad297ca422c94b8": {
+      "at": 1796180002,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Manchester City insiste en su inocencia tras las 115 cargas",
+        "caption": "Manchester City enfrenta 115 cargas de la Premier League y sus jugadores no han dicho mucho. El club insiste en su inocencia y la apelación definirá el caso.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
+      }
+    },
+    "8b50eaf9067d245ae77f5f51": {
+      "at": 1796180014,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Manchester United suma ocho puntos en 12 fechas y está 19º",
+        "caption": "Manchester United cayó 4-0 ante Brentford y está 19º entre 20, con 26 fechas por jugar. Sus ocho puntos en 12 partidos lo sitúan 322º entre las 360 campañas de la Premier desde 2009; solo 23 equipos sumaban menos a esta altura. Pochettino pidió asumir la realidad: 'no puedes ganar solo con el escudo y con la historia'.",
+        "visual_subject": "",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brentford"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b76dd41c3132f851859ff795": {
+      "at": 1796180069,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Nicola Kozlova se pierde el playoff por lesión de cruzado",
+        "caption": "Nicola Kozlova, delantera de Glasgow City, se pierde el playoff por lesión de cruzado. Ukraine enfrenta a Inglaterra en Murcia por clasificar al primer Mundial femenino, sede cambiada por la guerra.",
+        "visual_subject": "Nicola Kozlova",
+        "personas": [
+          "Nicola Kozlova",
+          "Iya Andrushchak"
+        ],
+        "clubes": [
+          "Glasgow City",
+          "Vorksla Poltava"
+        ],
+        "competicion": [
+          "Clasificación al Mundial Femenino"
+        ],
+        "ciudad": [
+          "Murcia"
+        ]
+      }
+    },
+    "5d67122af734df11557adca4": {
+      "at": 1796180097,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Kyra Cooney-Cross vuelve a Geelong sin su madre por primera vez",
+        "caption": "Kyra Cooney-Cross volverá a su ciudad natal con la selección australiana el 11 de diciembre, en el segundo amistoso frente a Colombia. La volante del Arsenal jugará en Geelong por primera vez desde que su madre, Jessica, murió en julio, tras ser diagnosticada en enero con un raro y agresivo cáncer de vías biliares. Entre el público habrá decenas de familiares y amigos.",
+        "visual_subject": "Kyra Cooney-Cross",
+        "personas": [
+          "Kyra Cooney-Cross",
+          "Jessica"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Amistoso Australia vs. Colombia"
+        ],
+        "ciudad": [
+          "Geelong"
+        ]
+      }
+    },
+    "709689843a5a75bae7a2fc6c": {
+      "at": 1796180144,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Sirius conquista su primer título sueco tras remontada en la última fecha",
+        "caption": "El club de Uppsala selló su primer campeonato en 119 años al ganar en Västerås en la jornada final. Hammarby, que lideró gran parte del torneo, vio cómo se escapaba el título en el último suspiro. La celebración desató la euforia de jugadores y aficionados.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Sirius",
+          "Hammarby"
+        ],
+        "competicion": [
+          "Allsvenskan"
+        ],
+        "ciudad": [
+          "Uppsala",
+          "Västerås"
+        ]
+      }
+    },
+    "9271a718484c5c8c61902e5b": {
+      "at": 1796180194,
+      "provider": "openrouter",
+      "data": {
+        "headline": "Entrenadores de la EFL Trophy podrán pedir revisión del VAR desde enero",
+        "caption": "La EFL Trophy probará desde enero un sistema que permite a los entrenadores pedir revisión del VAR, como alternativa al sistema actual. La prueba llega tras más polémicas en la Premier League, donde los errores siguen concentrados en los partidos grandes. La Premier League tiene la tasa de intervención más baja de Europa.",
+        "visual_subject": "",
+        "personas": [
+          "Viktor Gyokeres",
+          "Charlie Austin",
+          "Roberto Rosetti",
+          "John Brooks"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Southampton"
+        ],
+        "competicion": [
+          "EFL Trophy",
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
