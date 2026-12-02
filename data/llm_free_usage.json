@@ -37,11 +37,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 58,
-      "success": 38,
+      "attempts": 60,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        2826,
         3055,
         3898,
         3038,
@@ -70,7 +69,8 @@
         2067,
         2345,
         3355,
-        3159
+        3159,
+        2444
       ],
       "quality": [
         100,
@@ -104,7 +104,7 @@
         100,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -122,7 +122,7 @@
       "blocked_until_utc": 1796175725
     },
     "openrouter": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 4,
       "failures": 1,
       "latencies_ms": [
@@ -137,8 +137,8 @@
         100,
         100
       ],
-      "rejections": 5,
-      "last_error": "invalid_output",
+      "rejections": 6,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -238,8 +238,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -277,7 +275,9 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,17 +313,17 @@
         "err",
         "err",
         "err",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
         "err",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "err"
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -2018,6 +2018,24 @@
           "Blackpool",
           "Manchester"
         ]
+      }
+    },
+    "e1f9ebb3dc40d5707bacda36": {
+      "at": 1796175865,
+      "provider": "cloudflare",
+      "data": {
+        "headline": "Ross Desmond critica a Brendan Rodgers",
+        "caption": "Ross Desmond, hijo del principal accionista de Celtic, acusó a Brendan Rodgers de ser 'completamente deshonesto' sobre su salida del club. Rodgers se fue de Celtic para dirigir en Arabia Saudita. Los accionistas de Celtic también acusaron a la junta directiva de arrogancia.",
+        "visual_subject": "Ross Desmond",
+        "personas": [
+          "Ross Desmond",
+          "Brendan Rodgers"
+        ],
+        "clubes": [
+          "Celtic"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
