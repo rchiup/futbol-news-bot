@@ -2,8 +2,8 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 21,
+      "attempts": 33,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         4153,
@@ -26,7 +26,9 @@
         5527,
         4103,
         3923,
-        3569
+        3569,
+        2944,
+        2489
       ],
       "quality": [
         85,
@@ -49,14 +51,16 @@
         85,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
-      "success": 7,
+      "attempts": 14,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         1092,
@@ -65,7 +69,8 @@
         1330,
         2127,
         907,
-        4683
+        4683,
+        910
       ],
       "quality": [
         100,
@@ -74,6 +79,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 5,
@@ -137,7 +143,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -170,6 +175,7 @@
         "rej",
         "ok",
         "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -179,9 +185,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -215,6 +218,9 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej",
         "ok"
       ],
@@ -4215,6 +4221,73 @@
         ],
         "competicion": [
           "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "6eb7fc076e484e21e5e649c2": {
+      "at": 1796263665,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Álvaro Montero rompe récord en Boca",
+        "caption": "Álvaro Montero, arquero de Boca, rompió un récord histórico al lograr ocho encuentros consecutivos sin recibir goles. Esto sucedió tras el triunfo por 3-0 ante Platense en la Copa Argentina. El equipo del Vasco Arruabarrena quedó en la historia gracias a esta marca. Álvaro Montero fue el gran responsable de este logro.",
+        "visual_subject": "Álvaro Montero",
+        "personas": [
+          "Álvaro Montero",
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "225591b2cf967b95c5604df6": {
+      "at": 1796263668,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca Juniors conquista la Copa Argentina tras golear a Platense",
+        "caption": "Boca Juniors se consagró campeón de la Copa Argentina al vencer 3-0 a Platense en la final disputada este miércoles. El equipo dirigido por Rodolfo Arruabarrena alcanzó su tercer título en pocas semanas, consolidando un cierre de temporada dominante. La prensa internacional destacó la contundencia del cuadro xeneize en el tramo decisivo del año, donde el conjunto logró imponerse con claridad en el marcador final para cerrar su ciclo de éxitos recientes.",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    },
+    "524fa9bb92b46e45924e6541": {
+      "at": 1796263671,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Velasco brilla en la final de la Copa Argentina",
+        "caption": "Velasco, delantero de Boca, marcó un golazo en la final de la Copa Argentina ante Platense. El jugador, que había generado dudas después de su paso por Alianza Lima, comienza a mostrar un rendimiento en alza. Su gol y una asistencia destacaron en el partido.",
+        "visual_subject": "Velasco",
+        "personas": [
+          "Velasco"
+        ],
+        "clubes": [
+          "Boca",
+          "Alianza Lima",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
         ],
         "ciudad": []
       }
