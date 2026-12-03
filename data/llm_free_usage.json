@@ -119,8 +119,8 @@
       "blocked_until_utc": 1796336982
     },
     "groq": {
-      "attempts": 45,
-      "success": 21,
+      "attempts": 46,
+      "success": 22,
       "failures": 2,
       "latencies_ms": [
         1936,
@@ -143,7 +143,8 @@
         2225,
         2731,
         2805,
-        3594
+        3594,
+        2493
       ],
       "quality": [
         100,
@@ -166,7 +167,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 22,
       "last_error": "content_rejected",
@@ -181,7 +183,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -215,6 +216,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -361,27 +363,6 @@
     }
   },
   "cache": {
-    "2219c0592171db3b0deead0f": {
-      "at": 1796153910,
-      "provider": "groq",
-      "data": {
-        "headline": "Neymar critica a Ancelotti y a la CBF por falta de diálogo",
-        "caption": "El delantero del Santos señaló que la escasa comunicación de Carlo Ancelotti y la CBF perjudicó su preparación para el Mundial 2026. Brasil cayó ante Noruega y Neymar admitió que la incertidumbre sobre su convocatoria influyó en sus decisiones con el club.",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar",
-          "Carlo Ancelotti",
-          "Rodrigo Caetano"
-        ],
-        "clubes": [
-          "Santos"
-        ],
-        "competicion": [
-          "Mundial 2026"
-        ],
-        "ciudad": []
-      }
-    },
     "a0f7ac53b75e5a6cc4851d52": {
       "at": 1796154480,
       "provider": "groq",
@@ -5065,6 +5046,27 @@
           "Vancouver",
           "Montréal"
         ]
+      }
+    },
+    "f89c471ca6dde3cc924d14fe": {
+      "at": 1796340941,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Campazzo regresa y Real Madrid vence al Barcelona en Euroliga",
+        "caption": "Campazzo, el base cordobés del Real Madrid, volvió a jugar tras superar su lesión y aportó al triunfo del equipo contra el Barcelona. El clásico de Euroliga se decidió a favor del conjunto madrileño, manteniendo su dominio en el duelo histórico. El regreso del argentino fue destacado en la jornada, donde también brillaron otros jugadores argentinos.",
+        "visual_subject": "Campazzo",
+        "personas": [
+          "Campazzo"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Euroliga"
+        ],
+        "ciudad": []
       }
     }
   }
