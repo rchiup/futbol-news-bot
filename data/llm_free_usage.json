@@ -2,7 +2,7 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 30,
       "failures": 0,
       "latencies_ms": [
@@ -69,13 +69,13 @@
         85,
         85
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 9,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         1092,
         14409,
@@ -100,16 +100,18 @@
       ],
       "rejections": 6,
       "last_error": "http_503",
-      "blocked_until_utc": 0
+      "blocked_until_utc": 1796310274
     },
     "openrouter": {
-      "attempts": 6,
-      "success": 1,
+      "attempts": 7,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        67712
+        67712,
+        91151
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 4,
@@ -126,7 +128,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -177,7 +179,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -214,11 +215,12 @@
         "ok",
         "ok",
         "rej",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1796310274
     },
     "cloudflare": {
       "recent": [
@@ -228,7 +230,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -260,6 +261,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -268,7 +270,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "err",
@@ -307,9 +308,10 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     }
   },
@@ -4537,6 +4539,28 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "c48532582738393cb0eeca4c": {
+      "at": 1796310065,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Piastri recupera optimismo tras buen final de 2026 con McLaren.",
+        "caption": "Oscar Piastri, piloto de McLaren, afronta el Gran Premio de Abu Dhabi, última carrera de la temporada 2026 de la F1, con un optimismo renovado. Después de un año complicado le costó adaptarse al comportamiento del monoplaza, y la segunda mitad le permitió comprender mejor las limitaciones del coche. El australiano declaró que \"estoy convencido\" de cara al cierre del campeonato. Su recuperación de ánimo coincide con un mejor rendimiento del equipo en los últimos Grandes Premios, lo que genera expectativas entre los hinchas sobre su futuro en McLaren.",
+        "visual_subject": "Oscar Piastri",
+        "personas": [
+          "Oscar Piastri"
+        ],
+        "clubes": [
+          "McLaren"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
