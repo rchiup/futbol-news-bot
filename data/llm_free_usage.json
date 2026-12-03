@@ -119,8 +119,8 @@
       "blocked_until_utc": 1796336982
     },
     "groq": {
-      "attempts": 31,
-      "success": 14,
+      "attempts": 34,
+      "success": 16,
       "failures": 2,
       "latencies_ms": [
         1936,
@@ -136,7 +136,9 @@
         2791,
         2472,
         2326,
-        2081
+        2081,
+        1956,
+        2371
       ],
       "quality": [
         100,
@@ -152,9 +154,11 @@
         85,
         85,
         85,
+        85,
+        70,
         85
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796324384
     }
@@ -163,9 +167,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "ok",
@@ -202,7 +203,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -5037,6 +5041,45 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "548ebd9b773782e29635a30f": {
+      "at": 1796332773,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Independiente y Boca se enfrentan en semifinal del Torneo Proyección de Reserva",
+        "caption": "Independiente, campeón de la tabla anual, recibe a Boca Juniors en la semifinal del Torneo Proyección de Reserva. El duelo, que se jugará en el estadio de Independiente, definirá quién avanza a la final del torneo de reservas. Ambos equipos llegan con plantillas jóvenes que buscan destacar, y la expectativa es alta entre los seguidores de ambas instituciones.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Independiente",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Torneo Proyección de Reserva"
+        ],
+        "ciudad": []
+      }
+    },
+    "a3b5ec6aae30758c92944449": {
+      "at": 1796332775,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Botafogo desciende a la B tras sanciones de la FIFA",
+        "caption": "Botafogo sufrió una goleada 4-0 ante Santos y confirmó su descenso a la segunda división. El club rubro‑negro arrastra graves deudas que han limitado su capacidad de fichar y pagar salarios. Además, la FIFA impuso sanciones que impidieron la inscripción de jugadores clave. La combinación de la crisis financiera y las sanciones ha generado críticas sobre la gestión del directivo y el futuro del Fogão.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Botafogo",
+          "Santos"
+        ],
+        "competicion": [
+          "Libertadores",
+          "Segunda División"
+        ],
+        "ciudad": []
       }
     }
   }
