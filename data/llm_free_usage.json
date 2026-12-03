@@ -119,26 +119,32 @@
       "blocked_until_utc": 1796324081
     },
     "groq": {
-      "attempts": 10,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "attempts": 15,
+      "success": 4,
+      "failures": 1,
+      "latencies_ms": [
+        1936,
+        2916,
+        3041,
+        2358
+      ],
+      "quality": [
+        100,
+        85,
+        85,
+        85
+      ],
       "rejections": 10,
-      "last_error": "content_rejected"
+      "last_error": "http_429",
+      "blocked_until_utc": 1796323993
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "err",
-        "rej",
-        "ok",
-        "err",
-        "ok",
-        "err",
         "ok",
         "err",
         "rej",
@@ -171,10 +177,15 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1796256011
+      "open_until_utc": 1796323993
     },
     "gemini": {
       "recent": [
@@ -4716,6 +4727,90 @@
           "Mundial Sub 17"
         ],
         "ciudad": []
+      }
+    },
+    "b86a9ac870a38ce1269fedad": {
+      "at": 1796323864,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Argentina vence a Croacia y busca semifinales del Mundial Sub‑17",
+        "caption": "Argentina, la Selección Sub‑17, venció a Croacia en los octavos de final del Mundial y avanza a los cuartos. El próximo rival será España o Irlanda, según el cuadro de la fase eliminatoria. El historial de la Albiceleste en esta categoría muestra una ventaja estadística que alimenta las expectativas de llegar a semifinales.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub 17"
+        ],
+        "ciudad": []
+      }
+    },
+    "6709fd1c9f34c1d58396f53d": {
+      "at": 1796323867,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Axel Werner enfrenta a Boca con Central en el Torneo Clausura",
+        "caption": "Axel Werner, arquero del Central, vuelve a medirse contra Boca Juniors tras haber debutado con los xeneizes en un superclásico. El guardameta rafaelino había festejado en el Monumental frente a River antes de ganar la pulseada a Jeremías Ledesma para quedarse con los tres palos del Canalla. Con esa titularidad, Werner busca eliminar a Boca y asegurar al Central un puesto en la final del Torneo Clausura, lo que genera debate entre hinchas de ambos equipos.",
+        "visual_subject": "Axel Werner",
+        "personas": [
+          "Axel Werner",
+          "Jeremías Ledesma"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate",
+          "Central Córdoba"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    },
+    "487064cfc49dec3860649c37": {
+      "at": 1796323870,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Verón asegura que Cacique Medina seguirá al mando en 2027",
+        "caption": "Verón, presidente de Estudiantes, afirmó que el técnico Cacique Medina permanecerá al frente del plantel en 2027. El comentario surgió tras la derrota del conjunto argentino en la final de la Libertadores en Montevideo contra Palmeiras, donde el equipo mostró más lucha que juego, según el propio Verón. Con esa garantía, el club mantendrá la misma dirección técnica de cara a la próxima campaña.",
+        "visual_subject": "Verón",
+        "personas": [
+          "Verón",
+          "Cacique Medina"
+        ],
+        "clubes": [
+          "Estudiantes",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": [
+          "Montevideo"
+        ]
+      }
+    },
+    "b5b9186e26f422681b78344f": {
+      "at": 1796323872,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "San Sebastián se retira de la candidatura al Mundial 2030",
+        "caption": "San Sebastián anunció que se retira de la postulación ibérica para el Mundial 2030, convirtiéndose en la tercera ciudad que renuncia. El estadio Anoeta quedó fuera del proyecto por exigencias económicas y dudas vecinales, lo que complica la logística de la candidatura. La decisión genera preocupación en Madrid, donde autoridades temen que la falta de sedes reduzca las posibilidades de España de albergar el torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2030"
+        ],
+        "ciudad": [
+          "San Sebastián",
+          "Madrid"
+        ]
       }
     }
   }
