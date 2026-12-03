@@ -2,7 +2,7 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
+      "attempts": 48,
       "success": 30,
       "failures": 0,
       "latencies_ms": [
@@ -69,13 +69,13 @@
         85,
         85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 9,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         1092,
         14409,
@@ -103,9 +103,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 1,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         67712
       ],
@@ -113,6 +113,16 @@
         85
       ],
       "rejections": 4,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
       "last_error": "content_rejected"
     }
   },
@@ -120,7 +130,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "err",
@@ -159,7 +168,8 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1796256011
@@ -168,7 +178,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -205,9 +214,10 @@
         "ok",
         "ok",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -219,7 +229,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -251,6 +260,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -258,7 +268,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -297,9 +306,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
