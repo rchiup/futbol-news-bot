@@ -2,8 +2,8 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 18,
+      "attempts": 28,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         4153,
@@ -23,7 +23,9 @@
         3078,
         3693,
         5564,
-        5527
+        5527,
+        4103,
+        3923
       ],
       "quality": [
         85,
@@ -43,28 +45,32 @@
         100,
         100,
         85,
-        85
+        85,
+        100,
+        100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 11,
-      "success": 5,
+      "attempts": 12,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         1092,
         14409,
         3492,
         1330,
-        2127
+        2127,
+        907
       ],
       "quality": [
         100,
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected",
@@ -129,7 +135,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -160,6 +165,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -168,9 +174,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -204,6 +207,9 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "ok",
         "rej"
@@ -4100,6 +4106,73 @@
         ],
         "ciudad": [
           "Brentford"
+        ]
+      }
+    },
+    "7039d1c4b135ad9aaa21a86a": {
+      "at": 1796261195,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca gana 3-0 y se corona campeón",
+        "caption": "El equipo de Vasco Arruabarrena se impuso 3-0 ante Platense en la final de la Copa Argentina. El partido se disputó en el estadio Madre de Ciudades de Santiago del Estero. Con este título, Boca se llevó el cheque correspondiente al campeón.",
+        "visual_subject": "Vasco Arruabarrena",
+        "personas": [
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Santiago del Estero"
+        ]
+      }
+    },
+    "7a43ed0070fed656488a64e1": {
+      "at": 1796261199,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca se consagra campeón de la Copa Argentina",
+        "caption": "El equipo de Vasco Arruabarrena derrotó a Platense y se coronó campeón de la Copa Argentina. Con este título, Boca suma una nueva estrella a su palmarés. La tabla histórica de títulos del fútbol argentino se actualiza con este nuevo logro de Boca.",
+        "visual_subject": "Vasco Arruabarrena",
+        "personas": [
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "e73c7608954cf47cf31450de": {
+      "at": 1796261202,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca Juniors alcanza 77 títulos oficiales tras ganar la Copa Argentina",
+        "caption": "Boca Juniors se consagró campeón de la Copa Argentina 2026 tras vencer a Platense en la final. Con este trofeo, el equipo dirigido por Rodolfo Arruabarrena suma su tercer título en la presente temporada. El club xeneize eleva así su palmarés histórico a 77 estrellas oficiales en el fútbol argentino.",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Buenos Aires"
         ]
       }
     }
