@@ -2,11 +2,10 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
-      "success": 30,
+      "attempts": 50,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        4153,
         4678,
         4160,
         2252,
@@ -35,10 +34,10 @@
         5064,
         2866,
         3495,
-        8432
+        8432,
+        3520
       ],
       "quality": [
-        85,
         85,
         85,
         100,
@@ -67,7 +66,8 @@
         85,
         60,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -128,7 +128,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -229,7 +229,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -263,7 +262,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -4561,6 +4561,24 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "cce2e4368ccf0090b006810a": {
+      "at": 1796310852,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca felicita a su primer rival en Copa Argentina",
+        "caption": "Boca dejó en el camino a su primer rival en la Copa Argentina y ahora lo felicita por su consagración. El Xeneize se coronó campeón y su primer rival en esta campaña se suma a los que lo felicitan. Tras la victoria de Boca, su primer rival en la competición se unió a los que celebran su título.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
       }
     }
   }
