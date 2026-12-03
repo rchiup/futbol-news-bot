@@ -1,242 +1,45 @@
 {
-  "date_utc": "2026-12-02",
+  "date_utc": "2026-12-03",
   "providers": {
-    "gemini": {
-      "attempts": 20,
-      "success": 12,
-      "failures": 0,
-      "latencies_ms": [
-        849,
-        1113,
-        927,
-        960,
-        1010,
-        1165,
-        1022,
-        912,
-        722,
-        4311,
-        1083,
-        3849
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 8,
-      "last_error": "content_rejected"
-    },
     "cloudflare": {
-      "attempts": 60,
-      "success": 39,
+      "attempts": 6,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
-        3055,
-        3898,
-        3038,
-        5451,
-        3597,
-        3121,
-        2833,
-        3230,
-        3436,
-        8017,
-        3600,
-        2392,
-        2263,
-        1939,
-        2281,
-        2849,
-        2705,
-        2442,
-        2401,
-        1977,
-        2786,
-        2308,
-        3014,
-        2149,
-        3818,
-        2067,
-        2345,
-        3355,
-        3159,
-        2444
+        4153,
+        4678,
+        4160,
+        2252
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
+        85,
+        85,
+        85,
         100
       ],
-      "rejections": 21,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
-    "groq": {
-      "attempts": 178,
-      "success": 50,
-      "failures": 75,
+    "gemini": {
+      "attempts": 6,
+      "success": 3,
+      "failures": 1,
       "latencies_ms": [
-        1415,
-        1978,
-        2094,
-        1573,
-        1326,
-        1419,
-        2023,
-        3908,
-        2518,
-        2008,
-        1704,
-        2332,
-        2164,
-        2283,
-        2726,
-        3423,
-        2939,
-        2597,
-        3799,
-        2298,
-        2868,
-        2048,
-        2614,
-        3033,
-        2262,
-        3212,
-        2050,
-        2906,
-        2124,
-        3353
+        1092,
+        14409,
+        3492
       ],
       "quality": [
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
         85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        100,
-        100
+        85
       ],
-      "rejections": 53,
-      "last_error": "http_429",
-      "blocked_until_utc": 1796256011
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 22,
-      "failures": 3,
-      "latencies_ms": [
-        17202,
-        59131,
-        104165,
-        32732,
-        20410,
-        32398,
-        250539,
-        38182,
-        15568,
-        14435,
-        12478,
-        43628,
-        23469,
-        21067,
-        48074,
-        60087,
-        85965,
-        11849,
-        54535,
-        28602,
-        46612,
-        49996
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100
-      ],
-      "rejections": 15,
-      "last_error": "content_rejected",
+      "rejections": 2,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -286,12 +89,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -325,20 +122,20 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -371,6 +168,12 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -3737,6 +3540,165 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "7b3ab80daf765693e76f8537": {
+      "at": 1796256603,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Sebastian Villa anota el gol del triunfo de Boca ante Platense",
+        "caption": "Sebastian Villa marcó el único tanto en la victoria de Boca Juniors sobre Platense en Santiago. El delantero colombiano definió con precisión tras quedar mano a mano frente al portero rival, asegurando la ventaja definitiva para el equipo xeneize. Con este resultado, el conjunto dirigido por Fernando Gago suma tres puntos clave en el cierre de la jornada.",
+        "visual_subject": "Sebastian Villa",
+        "personas": [
+          "Sebastian Villa",
+          "Fernando Gago"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Platense"
+        ],
+        "competicion": "Liga Profesional",
+        "ciudad": "Santiago"
+      }
+    },
+    "6fcbf6d11f3a10e6001dcf4f": {
+      "at": 1796256617,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal iguala ante Brentford y ve reducida su ventaja sobre City",
+        "caption": "Arsenal sumó su tercer partido consecutivo sin victorias en la Premier League tras empatar 1-1 frente a Brentford en el Gtech Community Stadium. El equipo dirigido por Mikel Arteta no pudo sostener la ventaja y permitió el gol de la igualdad anotado por Dango Ouattara a los 88 minutos. Con este resultado, el conjunto londinense pierde terreno en la parte alta de la tabla y permite que Manchester City recorte la diferencia en la lucha por el título.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Dango Ouattara"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Brentford",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "3add1d4416189581abba5fd1": {
+      "at": 1796256621,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Estêvão lidera la remontada agónica de Chelsea ante Crystal Palace",
+        "caption": "Estêvão marcó el gol definitivo en los descuentos para sellar el triunfo de Chelsea por 2-1 sobre Crystal Palace en Stamford Bridge. El equipo local logró dar vuelta el marcador en el tramo final del encuentro gracias a las anotaciones de Levi Colwill y el joven brasileño. Con este resultado, Chelsea suma tres puntos clave tras un partido donde estuvo gran parte del tiempo en desventaja frente a su rival.",
+        "visual_subject": "Estêvão",
+        "personas": [
+          "Estêvão",
+          "Levi Colwill"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Crystal Palace"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "d6068b79445df392739a2b8f": {
+      "at": 1796256626,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea vence a Crystal Palace con dos goles en tiempo extra",
+        "caption": "Chelsea anotó dos goles en el tiempo de descuento para asegurar una victoria dramática, justo cuando Crystal Palace estaba a punto de lograr su primera victoria en la Premier League bajo el nuevo entrenador Thomas Frank. El partido terminó 2-1 a favor de Chelsea, lo que pone fin a su racha de derrotas. La victoria de Chelsea fue posible gracias a los goles en el tiempo de descuento, lo que dejó a Crystal Palace con una amarga derrota.",
+        "visual_subject": "",
+        "personas": [
+          "Thomas Frank"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b143d0df59cd6e191ab1ff3e": {
+      "at": 1796256643,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barracas Central espera definición del torneo",
+        "caption": "Barracas Central espera que la definición del torneo consagre a Boca, River o Central para liberar un cupo y volver a meterse en el plano continental. El Guapo necesita que alguno de estos equipos gane para tener chances de entrar a la Sudamericana. La definición del torneo es crucial para las aspiraciones de Barracas Central. La situación actual del equipo es de espera y expectativa.",
+        "visual_subject": "Barracas Central",
+        "personas": [],
+        "clubes": [
+          "Barracas Central",
+          "Boca",
+          "River",
+          "Central"
+        ],
+        "competicion": [
+          "Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "9134465e879a9eb6ec086a43": {
+      "at": 1796256648,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid golea 4-0 a Real Sociedad",
+        "caption": "Arda Guler anotó y dio dos asistencias en la victoria 4-0 de Real Madrid sobre Real Sociedad. El equipo de José Mourinho se recuperó de su derrota en casa ante Alavés el sábado. Guler marcó con un tiro libre y también dio pases para los goles de Antonio Rüdiger y Vinícius Júnior. Eduardo Camavinga había abierto el marcador para los visitantes al principio de la segunda mitad.",
+        "visual_subject": "Arda Guler",
+        "personas": [
+          "Arda Guler",
+          "José Mourinho",
+          "Antonio Rüdiger",
+          "Vinícius Júnior",
+          "Eduardo Camavinga"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Real Sociedad",
+          "Alavés",
+          "Atlético Madrid",
+          "Barcelona"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Madrid"
+        ]
+      }
+    },
+    "75e0778a37e5198aba7d64bb": {
+      "at": 1796256650,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid golea a Real Sociedad",
+        "caption": "El Real Madrid se impuso por 4-0 en su visita a San Sebastián. Con este resultado, el Merengue se mantiene en la pelea por la punta de LaLiga, con el Barcelona como principal rival. La victoria permite al Real Madrid sumar tres puntos más en la tabla de clasificación.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Real Madrid",
+          "Real Sociedad",
+          "Barcelona"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "San Sebastián"
+        ]
       }
     }
   }
