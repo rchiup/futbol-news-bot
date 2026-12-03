@@ -2,8 +2,8 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
-      "success": 20,
+      "attempts": 30,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         4153,
@@ -25,7 +25,8 @@
         5564,
         5527,
         4103,
-        3923
+        3923,
+        3569
       ],
       "quality": [
         85,
@@ -47,14 +48,15 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 1,
       "latencies_ms": [
         1092,
@@ -62,7 +64,8 @@
         3492,
         1330,
         2127,
-        907
+        907,
+        4683
       ],
       "quality": [
         100,
@@ -70,14 +73,15 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -134,7 +138,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -166,6 +169,7 @@
         "ok",
         "rej",
         "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -174,8 +178,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -212,7 +214,9 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -4174,6 +4178,45 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "3575daa380e7f4175425fd67": {
+      "at": 1796263222,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester United profundiza su crisis tras una nueva derrota en liga",
+        "caption": "Manchester United sumó un nuevo tropiezo en la Premier League, acumulando resultados negativos que mantienen al equipo en una posición crítica. La derrota se suma a una racha de irregularidad que ha puesto bajo cuestionamiento el desempeño del plantel y la gestión deportiva. Mientras tanto, Liverpool logró rescatar una victoria agónica en los minutos finales de su respectivo encuentro, marcando un contraste directo con el presente del cuadro de Manchester.",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f75aec60fe32f7fea9706889": {
+      "at": 1796263225,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jorginho podría enfrentar suspensión de cuatro años",
+        "caption": "Jorginho, mediocampista de Flamengo, dio positivo en una prueba antidopaje realizada antes de las semifinales de la Copa Libertadores en octubre, según fuentes de ESPN. La prueba antidopaje se llevó a cabo en octubre y los resultados podrían tener consecuencias importantes para el jugador. No se han confirmado detalles sobre la sustancia detectada ni el estado actual del procedimiento.",
+        "visual_subject": "Jorginho",
+        "personas": [
+          "Jorginho"
+        ],
+        "clubes": [
+          "Flamengo"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
