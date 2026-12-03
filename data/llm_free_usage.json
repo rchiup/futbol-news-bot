@@ -2,8 +2,8 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 29,
+      "attempts": 47,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         4153,
@@ -34,7 +34,8 @@
         3699,
         5064,
         2866,
-        3495
+        3495,
+        8432
       ],
       "quality": [
         85,
@@ -65,15 +66,16 @@
         85,
         85,
         60,
+        85,
         85
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 9,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1092,
         14409,
@@ -97,11 +99,11 @@
         85
       ],
       "rejections": 6,
-      "last_error": "content_rejected",
+      "last_error": "http_503",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -110,7 +112,7 @@
       "quality": [
         85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     }
   },
@@ -167,7 +169,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -203,16 +204,15 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -247,6 +247,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok",
         "rej"
@@ -256,7 +258,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -293,6 +294,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -4499,6 +4501,32 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "f456a1cf845f852553bc683d": {
+      "at": 1796308348,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lamine Yamal se perderá un mes por lesión de isquiotibiales",
+        "caption": "Lamine Yamal, delantero del Barcelona, estará fuera de acción hasta al menos el nuevo año debido a una lesión en el isquiotibial. El jugador de 19 años se lesionó en la victoria 2-1 del Barcelona sobre el Atletico Madrid, abandonando el campo en el minuto 61 después de marcar el gol de la victoria 11 minutos antes. El club describió el problema con su isquiotibial derecho como 'leve' y se espera que regrese a los entrenamientos después del receso por la temporada festiva. Esta lesión lo dejará fuera del partido de la Champions League contra el Manchester City, así como de los partidos de La Liga contra Malaga y Real Sociedad.",
+        "visual_subject": "Lamine Yamal",
+        "personas": [
+          "Lamine Yamal"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Atletico Madrid",
+          "Manchester City",
+          "Malaga",
+          "Real Sociedad",
+          "Espanyol"
+        ],
+        "competicion": [
+          "La Liga",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
