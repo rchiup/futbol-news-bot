@@ -2,7 +2,7 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
+      "attempts": 25,
       "success": 18,
       "failures": 0,
       "latencies_ms": [
@@ -45,31 +45,33 @@
         85,
         85
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 10,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         1092,
         14409,
         3492,
-        1330
+        1330,
+        2127
       ],
       "quality": [
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -128,7 +130,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -158,7 +159,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -169,7 +171,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -204,7 +205,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -4061,6 +4063,44 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "2077e4b3f52e7e2b728a9ec6": {
+      "at": 1796258383,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal cede terreno tras empatar ante Brentford por falta de efectividad",
+        "caption": "Arsenal igualó 1-1 frente a Brentford, sumando su cuarto empate consecutivo en la Premier League. A pesar de generar un alto volumen de ocasiones, el equipo dirigido por Mikel Arteta careció de contundencia frente al arco rival. El gol de Dango Ouattara en el minuto 88 sentenció la repartición de puntos, dejando al conjunto londinense con una preocupante falta de eficacia ofensiva en la lucha por el título.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Dango Ouattara",
+          "Eberechi Eze",
+          "Sepp van den Berg",
+          "Ashley Williams",
+          "Mikel Merino",
+          "Caoimhin Kelleher",
+          "Gabriel",
+          "Bukayo Saka",
+          "Kai Havertz",
+          "Viktor Gyokeres"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Brentford",
+          "Everton",
+          "Coventry",
+          "Leeds",
+          "Nottingham Forest",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Brentford"
+        ]
       }
     }
   }
