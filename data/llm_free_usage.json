@@ -2,26 +2,40 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 14,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         4153,
         4678,
         4160,
-        2252
+        2252,
+        2807,
+        2553,
+        2704,
+        3702,
+        2530,
+        4975,
+        2885
       ],
       "quality": [
         85,
         85,
         85,
-        100
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 3,
       "failures": 1,
       "latencies_ms": [
@@ -34,8 +48,8 @@
         85,
         85
       ],
-      "rejections": 2,
-      "last_error": "invalid_output",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -102,7 +116,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -128,7 +141,8 @@
         "ok",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -136,14 +150,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -172,6 +178,14 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -3699,6 +3713,154 @@
         "ciudad": [
           "San Sebastián"
         ]
+      }
+    },
+    "c3c08619a11a7b6928d50feb": {
+      "at": 1796256783,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Julián y Giuliano Simeone serán titulares",
+        "caption": "Julián y Giuliano Simeone jugarán desde el inicio para Atlético Madrid en su partido contra Barcelona. Este encuentro es clave para la disputa de la punta del torneo español. La noticia fue confirmada por el medio Olé Argentina.",
+        "visual_subject": "Julián y Giuliano Simeone",
+        "personas": [
+          "Julián Simeone",
+          "Giuliano Simeone"
+        ],
+        "clubes": [
+          "Atlético Madrid",
+          "Barcelona"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "b480db8a14ddf41b284033e7": {
+      "at": 1796256786,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Newcastle recibe a Manchester United",
+        "caption": "Newcastle United se enfrenta a Manchester United en la Premier League. Pochettino busca su primera victoria con el equipo. Hoy se disputan ocho partidos en la competición, incluyendo el encuentro entre Brentford y Arsenal.",
+        "visual_subject": "Pochettino",
+        "personas": [
+          "Pochettino"
+        ],
+        "clubes": [
+          "Newcastle United",
+          "Manchester United",
+          "Brentford",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "4b0714a9ba03616f24086510": {
+      "at": 1796256789,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ange Postecoglou cuenta cómo vivió Cristiano Ronaldo entrenar con su hijo",
+        "caption": "Ange Postecoglou, director técnico del Al-Nassr, reveló que Cristiano Ronaldo vivió con emoción su primer entrenamiento junto a su hijo mayor. Según Postecoglou, Cristiano Ronaldo se comportó como cualquier otro padre en esa situación. El entrenador compartió sus sensaciones sobre el momento en que el jugador y su hijo compartieron la práctica.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Ange Postecoglou",
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Al-Nassr"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "37b14e2c35ddfbb94bd6409b": {
+      "at": 1796256793,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jonas Urbig sufre contusión craneal",
+        "caption": "Jonas Urbig, arquero titular del Bayern Munich, sufrió un fuerte golpe en la cabeza y encendió las alarmas. El equipo ya se encontraba preocupado por la salud de Musiala y el estado de su entrenador, Vincent Kompany. Además, Harry Kane se había sometido a una operación. Urbig había asumido el puesto de titular debido a la lesión de Neuer.",
+        "visual_subject": "Jonas Urbig",
+        "personas": [
+          "Jonas Urbig",
+          "Musiala",
+          "Vincent Kompany",
+          "Harry Kane",
+          "Neuer"
+        ],
+        "clubes": [
+          "Bayern Munich"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7a3b37c582a7608c328a797a": {
+      "at": 1796256795,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena busca tercer título con Boca",
+        "caption": "Arruabarrena expresó su deseo de ganar el tercer título con Boca para quedar en la historia del club. El equipo viene de consagrarse en la tabla anual y en la Sudamericana, y ahora busca sumar otra estrella ante Platense en Santiago del Estero. El técnico busca dejar su huella en el club.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Platense"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Santiago del Estero"
+        ]
+      }
+    },
+    "f758b1d8a6e94441b1fd7a70": {
+      "at": 1796256800,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Teo Gutiérrez elogia a hinchada de Boca",
+        "caption": "Teo Gutiérrez destacó a los fanáticos de Boca por su apoyo en la final de la Sudamericana ante Atlético Mineiro. El ex jugador de River expresó su admiración por la hinchada xeneize, calificándola de fenomenal. Esto sucedió en el contexto de la final de la Sudamericana, donde los hinchas de Boca mostraron su apoyo incondicional al equipo.",
+        "visual_subject": "Teo Gutiérrez",
+        "personas": [
+          "Teo Gutiérrez"
+        ],
+        "clubes": [
+          "Boca",
+          "River",
+          "Atlético Mineiro"
+        ],
+        "competicion": [
+          "Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "86c42996324203b0e3267930": {
+      "at": 1796256804,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United lucha por evitar el descenso",
+        "caption": "Manchester United se encuentra en el puesto 19 de la Premier League con solo 8 puntos en 12 partidos. Históricamente, 36 puntos han sido suficientes para evitar el descenso en 9 de las últimas 10 temporadas, aunque la temporada pasada se necesitaron 40 puntos. La temporada actual podría ser una de las más fáciles para evitar el descenso, con 30 puntos posiblemente suficientes para garantizar la permanencia.",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "West Ham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
