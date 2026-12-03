@@ -119,8 +119,8 @@
       "blocked_until_utc": 1796336982
     },
     "groq": {
-      "attempts": 38,
-      "success": 17,
+      "attempts": 39,
+      "success": 18,
       "failures": 2,
       "latencies_ms": [
         1936,
@@ -139,7 +139,8 @@
         2081,
         1956,
         2371,
-        1711
+        1711,
+        2225
       ],
       "quality": [
         100,
@@ -158,7 +159,8 @@
         85,
         70,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "content_rejected",
@@ -169,7 +171,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -208,6 +209,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -353,34 +355,6 @@
     }
   },
   "cache": {
-    "a08ce8cebbb8da5b53a31f20": {
-      "at": 1796148972,
-      "provider": "groq",
-      "data": {
-        "headline": "Lionel Scaloni asistirá al partido de leyendas del Deportivo",
-        "caption": "Lionel Scaloni confirmó que asistirá al partido de leyendas entre el Deportivo La Coruña y el Real Madrid el 8 de diciembre en Riazor. El encuentro celebra los 120 años del club gallego y reunirá a exjugadores como Juan Carlos Valerón, Manuel Pablo y otros veteranos.",
-        "visual_subject": "Lionel Scaloni",
-        "personas": [
-          "Lionel Scaloni",
-          "Jaime",
-          "Laure",
-          "Juan Carlos Valerón",
-          "Lopo",
-          "Manuel Pablo"
-        ],
-        "clubes": [
-          "Deportivo La Coruña",
-          "Real Madrid",
-          "Fabril"
-        ],
-        "competicion": [
-          "partido de leyendas"
-        ],
-        "ciudad": [
-          "La Coruña"
-        ]
-      }
-    },
     "775bb02a7bb3d9a30af2ceda": {
       "at": 1796149860,
       "provider": "groq",
@@ -5076,6 +5050,25 @@
         "ciudad": [
           "Manchester"
         ]
+      }
+    },
+    "8d5a09d6b4cdbac05ab9c1be": {
+      "at": 1796334844,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River cuestiona la titularidad de Acuña y Ortega en el lateral",
+        "caption": "River Plate dejó fuera de la alineación a Acuña en los cuartos y dio la titularidad del lateral a Ortega, tras haber empezado Acuña en los octavos. El cambio generó dudas entre la dirigencia y la afición sobre quién debe ocupar el puesto antes de la semifinal. Según el resumen de Olé Argentina, la decisión se basa en el rendimiento de ambos en los partidos previos y podría influir en la solidez defensiva del equipo.",
+        "visual_subject": "Acuña",
+        "personas": [
+          "Acuña",
+          "Ortega"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
