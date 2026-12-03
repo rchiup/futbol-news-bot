@@ -119,8 +119,8 @@
       "blocked_until_utc": 1796336982
     },
     "groq": {
-      "attempts": 37,
-      "success": 16,
+      "attempts": 38,
+      "success": 17,
       "failures": 2,
       "latencies_ms": [
         1936,
@@ -138,7 +138,8 @@
         2326,
         2081,
         1956,
-        2371
+        2371,
+        1711
       ],
       "quality": [
         100,
@@ -156,7 +157,8 @@
         85,
         85,
         70,
-        85
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "content_rejected",
@@ -167,7 +169,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -206,7 +207,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -351,30 +353,6 @@
     }
   },
   "cache": {
-    "3c5ecd99962802147be570bb": {
-      "at": 1796148267,
-      "provider": "groq",
-      "data": {
-        "headline": "Hernán Mastrángelo dirigirá la semifinal River vs Independiente",
-        "caption": "El árbitro Hernán Mastrángelo será el juez principal del clásico de semifinal del Clausura entre River y Independiente este domingo a las 19 en el Monumental. El árbitro ha dirigido 17 partidos oficiales del CARP con un 64,71% de efectividad y en los últimos siete encuentros River ganó seis y empató uno, lo que tranquiliza al equipo de Leonardo Ponzio.",
-        "visual_subject": "Hernán Mastrángelo",
-        "personas": [
-          "Hernán Mastrángelo",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River Plate",
-          "Independiente"
-        ],
-        "competicion": [
-          "Clausura",
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "a08ce8cebbb8da5b53a31f20": {
       "at": 1796148972,
       "provider": "groq",
@@ -5080,6 +5058,24 @@
           "Segunda División"
         ],
         "ciudad": []
+      }
+    },
+    "d1a4a22062e1223efa672576": {
+      "at": 1796334553,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United amenaza el descenso por quinta vez",
+        "caption": "Manchester United enfrenta la amenaza de descender a la segunda división por quinta vez en su historia. Según Olé Argentina, los Red Devils atraviesan una fuerte crisis deportiva que mantiene al club en la zona de descenso. La situación ha reavivado el debate entre hinchas y analistas sobre la gestión del equipo y la capacidad de revertir la caída.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
