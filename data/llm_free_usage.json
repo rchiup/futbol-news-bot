@@ -2,7 +2,7 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 24,
       "failures": 0,
       "latencies_ms": [
@@ -57,12 +57,12 @@
         100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 14,
-      "success": 8,
+      "attempts": 15,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         1092,
@@ -72,7 +72,8 @@
         2127,
         907,
         4683,
-        910
+        910,
+        1098
       ],
       "quality": [
         100,
@@ -82,6 +83,7 @@
         85,
         100,
         85,
+        85,
         85
       ],
       "rejections": 5,
@@ -89,7 +91,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -144,7 +146,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -178,6 +179,7 @@
         "ok",
         "ok",
         "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -185,7 +187,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -224,7 +225,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -4310,6 +4312,35 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4ce9685dd4dc7278d0d97e79": {
+      "at": 1796266069,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Internacional y Botafogo descienden a la Serie B del fútbol brasileño",
+        "caption": "Internacional perdió 3-2 ante Cruzeiro y Botafogo fue goleado 4-0 por Santos, sentenciando su descenso a la segunda división de Brasil. La jornada final de la temporada dejó a Gremio, Mirassol y Corinthians fuera de la zona de peligro. Ambos clubes históricos deberán disputar la Serie B durante el próximo año tras no lograr los resultados necesarios en la última fecha del campeonato.",
+        "visual_subject": "",
+        "personas": [
+          "Neymar"
+        ],
+        "clubes": [
+          "Internacional",
+          "Botafogo",
+          "Cruzeiro",
+          "Santos",
+          "Gremio",
+          "Mirassol",
+          "Corinthians"
+        ],
+        "competicion": [
+          "Serie A",
+          "Serie B"
+        ],
+        "ciudad": [
+          "Porto Alegre"
+        ]
       }
     }
   }
