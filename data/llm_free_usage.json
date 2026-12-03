@@ -2,12 +2,10 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 32,
+      "attempts": 55,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        4160,
-        2252,
         2807,
         2553,
         2704,
@@ -35,11 +33,11 @@
         3495,
         8432,
         3520,
-        15350
+        15350,
+        2544,
+        8123
       ],
       "quality": [
-        85,
-        100,
         100,
         100,
         100,
@@ -67,7 +65,9 @@
         85,
         85,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -224,8 +224,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -263,6 +261,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -4614,6 +4614,48 @@
           "Falkirk",
           "París"
         ]
+      }
+    },
+    "1c0b38ea4fcb2826d5eaeefc": {
+      "at": 1796315193,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Argentina avanza en Mundial Sub 17",
+        "caption": "El equipo de Diego Placente venció a Croacia y se clasificó para los cuartos de final de la Copa del Mundo. Ahora buscará avanzar entre los ocho mejores. La próxima fecha será crucial para el equipo argentino.",
+        "visual_subject": "Diego Placente",
+        "personas": [
+          "Diego Placente"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub 17",
+          "Copa del Mundo"
+        ],
+        "ciudad": []
+      }
+    },
+    "5a8db0076cdec85eb4c773d6": {
+      "at": 1796315201,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hull City revoluciona el fútbol",
+        "caption": "El exjugador Curtis Davies y el presentador James Allcott hablan con Rick y Lloyd sobre Hull City. Analizan el impacto del equipo en la Premier League. La discusión se centra en la posible influencia de Hull City en el fútbol inglés.",
+        "visual_subject": "",
+        "personas": [
+          "Curtis Davies",
+          "James Allcott",
+          "Rick",
+          "Lloyd"
+        ],
+        "clubes": [
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
