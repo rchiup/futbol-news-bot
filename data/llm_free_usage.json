@@ -2,8 +2,8 @@
   "date_utc": "2026-12-03",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 11,
+      "attempts": 20,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         4153,
@@ -16,7 +16,11 @@
         3702,
         2530,
         4975,
-        2885
+        2885,
+        3404,
+        2646,
+        3000,
+        3078
       ],
       "quality": [
         85,
@@ -29,26 +33,32 @@
         100,
         100,
         100,
-        85
+        85,
+        85,
+        100,
+        85,
+        100
       ],
-      "rejections": 3,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 9,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         1092,
         14409,
-        3492
+        3492,
+        1330
       ],
       "quality": [
         100,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
@@ -114,8 +124,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -142,19 +150,15 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -188,6 +192,12 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -3859,6 +3869,117 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "1bd7ab0d965334a347d21790": {
+      "at": 1796256911,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wolff frena a Antonelli por rivalidad",
+        "caption": "Toto Wolff, director de Mercedes, intervino para frenar los ataques de Andrea Kimi Antonelli a George Russell durante el Gran Premio de Qatar. La situación le recordó a Wolff la rivalidad entre Lewis Hamilton y Nico Rosberg. Russell y Antonelli dominaron la carrera, con Russell saliendo desde la pole y Antonelli desde la segunda posición. La intervención de Wolff busca evitar tensiones dentro del equipo.",
+        "visual_subject": "Toto Wolff",
+        "personas": [
+          "Toto Wolff",
+          "Andrea Kimi Antonelli",
+          "George Russell",
+          "Lewis Hamilton",
+          "Nico Rosberg"
+        ],
+        "clubes": [
+          "Mercedes"
+        ],
+        "competicion": [
+          "Fórmula 1",
+          "Gran Premio de Qatar"
+        ],
+        "ciudad": [
+          "Qatar"
+        ]
+      }
+    },
+    "23bf7ebcb1f56968f993673c": {
+      "at": 1796256918,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se juega el pase sin dos jugadores clave",
+        "caption": "El equipo juvenil de River visitará a Talleres este jueves sin dos jugadores importantes. La ausencia se debe a que fueron desafectados. El equipo recibirá el refuerzo de tres jugadores del plantel de Primera.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Talleres",
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8a1d04e8559261f2dd1ed836": {
+      "at": 1796256921,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jonas Urbig sufre contusión en el cráneo",
+        "caption": "Jonas Urbig, portero del Bayern Munich, sufrió una contusión en el cráneo durante la victoria de su equipo en la Copa de Alemania contra el Hertha Berlin, según informó el club el miércoles. El equipo ya había sufrido varias bajas recientemente. La lesión de Urbig se produjo en el partido que el Bayern Munich ganó, pero los detalles de la lesión son limitados. El club solo ha confirmado que sufrió una contusión en el cráneo.",
+        "visual_subject": "Jonas Urbig",
+        "personas": [
+          "Jonas Urbig"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Hertha Berlin"
+        ],
+        "competicion": [
+          "Copa de Alemania"
+        ],
+        "ciudad": []
+      }
+    },
+    "c23c7f4bb8c684db95f6c1df": {
+      "at": 1796256926,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Nicolás González recibe el alta médica y vuelve a citación en Juventus",
+        "caption": "Nicolás González está disponible para el duelo de Juventus ante Sassuolo por la Copa Italia. El delantero argentino superó la lesión sufrida el 22 de octubre que lo mantuvo fuera de las canchas durante un mes. Esta ausencia le impidió participar en los amistosos de la selección argentina y en ocho encuentros oficiales con el conjunto de Turín.",
+        "visual_subject": "Nicolás González",
+        "personas": [
+          "Nicolás González"
+        ],
+        "clubes": [
+          "Juventus",
+          "Sassuolo"
+        ],
+        "competicion": [
+          "Copa Italia"
+        ],
+        "ciudad": [
+          "Turín"
+        ]
+      }
+    },
+    "a726fe5e0d2df61990687d8f": {
+      "at": 1796256929,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fábregas enfrenta a Cremonese sin Paz y Perrone",
+        "caption": "El equipo de Fábregas inició el partido por los octavos de final de la Coppa Italia sin la presencia de Nico Paz y Perrone en el once inicial, aunque ambos argentinos estuvieron en el banco de suplentes. El encuentro es contra el Cremonese. La ausencia de estos jugadores puede ser un desafío para el equipo de Fábregas en este partido importante.",
+        "visual_subject": "Fábregas",
+        "personas": [
+          "Fábregas",
+          "Nico Paz",
+          "Perrone"
+        ],
+        "clubes": [
+          "Cremonese"
+        ],
+        "competicion": [
+          "Coppa Italia"
         ],
         "ciudad": []
       }
