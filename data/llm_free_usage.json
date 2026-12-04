@@ -73,15 +73,17 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 3,
+      "attempts": 23,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2868,
         2438,
-        2856
+        2856,
+        5070
       ],
       "quality": [
+        85,
         85,
         85,
         85
@@ -142,7 +144,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -177,6 +178,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -336,29 +338,6 @@
     }
   },
   "cache": {
-    "fd5476d22605aa666ea14f0c": {
-      "at": 1796173394,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Max Verstappen debutará en Daytona",
-        "caption": "Max Verstappen participará en las 24 Horas de Daytona en enero. El piloto de F1 ya ha visitado el Daytona International Speedway en un viaje de promoción de Red Bull.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "24 Horas de Daytona",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Daytona",
-          "Las Vegas"
-        ]
-      }
-    },
     "b15d5d8d063c0b45b694d10e": {
       "at": 1796173396,
       "provider": "cloudflare",
@@ -4907,6 +4886,25 @@
         "clubes": [
           "Chelsea",
           "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d830c7ec0b470833f54a97f4": {
+      "at": 1796423507,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona olvida a Julián Álvarez y vigila a Yassir Zabiri",
+        "caption": "Julián Álvarez, delantero, ha sido dejado de lado por el Barcelona, que según Olé Argentina ya lo ha olvidado. En contraste, el club catalán sigue de cerca a Yassir Zabiri, el marroquí que fue verdugo de la Selección Argentina en el Mundial Sub‑20 y que aspira a vestir la camiseta culé. La noticia subraya el cambio de enfoque del Barça en su búsqueda de refuerzos ofensivos.",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez",
+          "Yassir Zabiri"
+        ],
+        "clubes": [
+          "Barcelona"
         ],
         "competicion": [],
         "ciudad": []
