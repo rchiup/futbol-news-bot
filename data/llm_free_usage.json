@@ -2,20 +2,22 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 7,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3810,
         3398,
         5440,
-        3078
+        3078,
+        4065
       ],
       "quality": [
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -126,7 +128,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -165,6 +166,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -218,28 +220,6 @@
     }
   },
   "cache": {
-    "f5106312fbb1279e24f67c92": {
-      "at": 1796167891,
-      "provider": "groq",
-      "data": {
-        "headline": "Argentina se clasifica al Mundial de básquet 2027 en Qatar",
-        "caption": "La Albiceleste de básquet aseguró su puesto en el Mundial tras vencer a Bahamas y Canadá en la fase de clasificación. El torneo se disputará del 27 de agosto al 12 de septiembre en Doha, con todos los partidos en una única ciudad. La clasificación anticipada permite al equipo enfocarse en los últimos encuentros contra Puerto Rico y Bahamas para definir su posición final.",
-        "visual_subject": "",
-        "personas": [
-          "Facundo Campazzo",
-          "Pablo Prigioni"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de básquet 2027",
-          "Eliminatorias FIBA",
-          "Juegos Olímpicos de París 2024"
-        ],
-        "ciudad": [
-          "Doha"
-        ]
-      }
-    },
     "c75c376781f2ce410974e578": {
       "at": 1796168063,
       "provider": "groq",
@@ -4892,6 +4872,40 @@
           "Reserva"
         ],
         "ciudad": []
+      }
+    },
+    "e973db8457b77c392f885a52": {
+      "at": 1796370572,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Angel Diaz brilla en Wimborne",
+        "caption": "Angel Diaz, joven talento chileno, ha llegado al equipo Wimborne Town de la séptima división del fútbol inglés. Diaz, quien entrenó con la selección chilena, ha marcado dos goles y ayudado al equipo a alcanzar la segunda ronda de la FA Cup. Actualmente está en prueba con el Bournemouth de la Premier League. El entrenador de Wimborne, Tim Sills, cree que Diaz es un talento tremendo y que un club profesional lo fichará en enero.",
+        "visual_subject": "Angel Diaz",
+        "personas": [
+          "Angel Diaz",
+          "Alexis Sanchez",
+          "Tim Sills",
+          "Ricardo Gareca"
+        ],
+        "clubes": [
+          "Wimborne Town",
+          "Colo-Colo",
+          "Bournemouth",
+          "Barcelona",
+          "Arsenal",
+          "Manchester United",
+          "Flamengo"
+        ],
+        "competicion": [
+          "FA Cup",
+          "Primera Division",
+          "Southern League Premier Division South"
+        ],
+        "ciudad": [
+          "Santiago",
+          "Dorset"
+        ]
       }
     }
   }
