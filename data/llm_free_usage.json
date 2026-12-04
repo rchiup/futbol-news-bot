@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
-      "success": 17,
+      "attempts": 27,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -22,7 +22,8 @@
         2970,
         8535,
         2257,
-        4697
+        4697,
+        2948
       ],
       "quality": [
         85,
@@ -41,7 +42,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected"
@@ -200,7 +202,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -237,7 +238,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -304,27 +306,6 @@
     }
   },
   "cache": {
-    "a248720ccc1c69a1cd3b000b": {
-      "at": 1796172086,
-      "provider": "gemini",
-      "data": {
-        "headline": "Messi, Paredes y Enzo Fernández son candidatos al Olimpia de Plata",
-        "caption": "La comisión organizadora de los premios anunció a los tres futbolistas de la Selección Argentina como finalistas para el galardón de este año. El premio reconoce al mejor deportista de la temporada en el ámbito local e internacional.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi",
-          "Leandro Paredes",
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Selección Argentina"
-        ],
-        "competicion": [
-          "Olimpia de Plata"
-        ],
-        "ciudad": []
-      }
-    },
     "33c8c5f6e75715cb3f4df9db": {
       "at": 1796172090,
       "provider": "gemini",
@@ -4902,6 +4883,28 @@
         ],
         "competicion": [
           "NBA"
+        ],
+        "ciudad": []
+      }
+    },
+    "089bea0385d96941fb2c3dc1": {
+      "at": 1796389892,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Paredes y Di María se enfrentan en semifinal",
+        "caption": "Leandro Paredes y Ángel Di María, amigos fuera del campo, se enfrentarán el domingo en la semifinal entre Boca y Central por un lugar en la final del Torneo Clausura. Ambos jugadores tienen una larga historia de amistad que trasciende el partido. El domingo se medirán en el campo para llevar a su equipo a la final.",
+        "visual_subject": "Leandro Paredes",
+        "personas": [
+          "Leandro Paredes",
+          "Ángel Di María"
+        ],
+        "clubes": [
+          "Boca",
+          "Central"
+        ],
+        "competicion": [
+          "Torneo Clausura"
         ],
         "ciudad": []
       }
