@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
-      "success": 7,
+      "attempts": 30,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2868,
@@ -83,7 +83,8 @@
         5070,
         2129,
         3145,
-        2397
+        2397,
+        2261
       ],
       "quality": [
         85,
@@ -92,20 +93,23 @@
         85,
         100,
         85,
+        85,
         85
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3356,
-        3233
+        3233,
+        2023
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -143,13 +147,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -186,7 +188,9 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -197,7 +201,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -232,7 +235,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,49 +349,6 @@
     }
   },
   "cache": {
-    "8a1eaf4047cc91af5a7278d2": {
-      "at": 1796173862,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Liam Lawson se disculpa por choque con Arvid Lindblad",
-        "caption": "Liam Lawson se disculpó por el choque con su compañero de equipo Arvid Lindblad en el Gran Premio de Qatar. Lindblad quedó octavo y Lawson décimo en la carrera. El incidente ocurrió en la primera vuelta en la curva 1.",
-        "visual_subject": "Liam Lawson",
-        "personas": [
-          "Liam Lawson",
-          "Arvid Lindblad",
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Racing Bulls",
-          "Ferrari"
-        ],
-        "competicion": [
-          "Gran Premio de Qatar",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Losail",
-          "Qatar"
-        ]
-      }
-    },
-    "71c821e7897de97b319d1b56": {
-      "at": 1796173864,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Ferrari asegura segundo puesto en Mundial de Constructores",
-        "caption": "Ferrari se aseguró matemáticamente el segundo puesto en el Mundial de Constructores. El equipo logró este resultado a falta de una carrera para el final de la temporada, gracias a su capacidad para minimizar los efectos de las fluctuaciones en el rendimiento del monoplaza. La Scuderia no puede celebrar este logro como la consecución de su objetivo principal.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "Mundial de Constructores"
-        ],
-        "ciudad": []
-      }
-    },
     "187f8ea93093ea8513835b32": {
       "at": 1796173866,
       "provider": "cloudflare",
@@ -4908,6 +4869,45 @@
           "Copa Sudamericana"
         ],
         "ciudad": []
+      }
+    },
+    "88683c9dc79834c3b25f9f04": {
+      "at": 1796428059,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Adam Bareiro agradece a hinchas de Boca tras su regreso",
+        "caption": "Adam Bareiro, delantero del Boca, dirigió un emotivo mensaje a los hinchas tras su regreso al club. El paraguayo compartió imágenes de la consagración y agradeció el respaldo recibido durante su proceso de recuperación. En la final de la Copa Argentina, Bareiro anotó el gol que cerró el título, después de haber abierto el torneo con un doblete. El gesto refuerza su vínculo con la afición y subraya su aporte decisivo en la campaña del club.",
+        "visual_subject": "Adam Bareiro",
+        "personas": [
+          "Adam Bareiro"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "f101a342b212968f7997febb": {
+      "at": 1796428063,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Sven Ulreich asegura el triunfo de Bayern Munich ante Paderborn",
+        "caption": "Sven Ulreich fue la figura indiscutida en la victoria por 1-0 del Bayern Munich frente al Paderborn. El guardameta, que habitualmente ocupa el rol de tercer arquero en el equipo bávaro, intervino de manera decisiva para mantener su arco en cero durante los noventa minutos. Tras el encuentro, el futbolista dedicó el resultado a su hijo fallecido, señalando que sintió una compañía especial durante su actuación bajo los tres palos.",
+        "visual_subject": "Sven Ulreich",
+        "personas": [
+          "Sven Ulreich"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Paderborn"
+        ],
+        "competicion": "Bundesliga",
+        "ciudad": ""
       }
     }
   }
