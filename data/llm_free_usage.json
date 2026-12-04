@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 25,
+      "attempts": 39,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -30,7 +30,9 @@
         5513,
         3458,
         2658,
-        3113
+        3113,
+        3356,
+        3153
       ],
       "quality": [
         85,
@@ -55,6 +57,8 @@
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100
@@ -216,8 +220,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -255,6 +257,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -322,46 +326,6 @@
     }
   },
   "cache": {
-    "3230821a655522d3933d3513": {
-      "at": 1796172300,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Mourinho del Real Madrid critica VAR y pide expulsión clara",
-        "caption": "Mourinho del Real Madrid criticó el VAR tras la expulsión de Bellingham contra el Alavés y exigió que solo se anulen errores claros y evidentes. El árbitro central revisó la jugada en el monitor y expulsó al mediocampista, mientras el técnico solicitó que esas decisiones solo se tomen cuando la falta sea indiscutible.",
-        "visual_subject": "Mourinho",
-        "personas": [
-          "Mourinho",
-          "Bellingham"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Alavés"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "53c07ba207356be9b506a1bb": {
-      "at": 1796172452,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Carla Ward elogia a su equipo",
-        "caption": "La selección de Irlanda venció 1-0 a Polonia en el partido de ida. Katie McCabe anotó el gol desde el punto penal. El equipo de Carla Ward busca sellar su clasificación para el Mundial de Brasil",
-        "visual_subject": "Carla Ward",
-        "personas": [
-          "Carla Ward",
-          "Katie McCabe"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de Brasil"
-        ],
-        "ciudad": [
-          "Dublin",
-          "Gdansk"
-        ]
-      }
-    },
     "686176d65877c8dc08a6fd59": {
       "at": 1796172455,
       "provider": "cloudflare",
@@ -4925,6 +4889,48 @@
           "River"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "55348d93190a06473df8602f": {
+      "at": 1796400968,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca busca clasificación en Rosario Central",
+        "caption": "Boca, actual tricampeón, se enfrenta a Rosario Central en el Gigante de Arroyito por la semifinal del Torneo Clausura. El equipo busca clasificar a la final. La decisión de Rosario Central para este partido es clave para la definición del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Rosario Central"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "9e9eff0d574770a6bac36b68": {
+      "at": 1796400971,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cristian Medina enfrenta incertidumbre en Botafogo",
+        "caption": "Cristian Medina, volante de Botafogo, vive horas de incertidumbre tras el descenso de su equipo a la Segunda División en Brasil. Según Olé Argentina, su futuro en el club es incierto. Medina, surgido en Boca, tiene una cláusula de 15 millones, lo que podría influir en su decisión de quedarse o irse del Fogao.",
+        "visual_subject": "Cristian Medina",
+        "personas": [
+          "Cristian Medina"
+        ],
+        "clubes": [
+          "Botafogo",
+          "Boca"
+        ],
+        "competicion": [
+          "Segunda División"
+        ],
         "ciudad": []
       }
     }
