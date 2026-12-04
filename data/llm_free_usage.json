@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -84,17 +84,19 @@
         85,
         85
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3356
+        3356,
+        3233
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 0
@@ -130,11 +132,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -167,6 +168,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -181,7 +183,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -219,6 +220,7 @@
         "err",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -332,25 +334,6 @@
     }
   },
   "cache": {
-    "14bdf6d6530e7861dcf3259c": {
-      "at": 1796173389,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Nikola Jokic no es un fracaso",
-        "caption": "Se habla de la efectividad de Nikola Jokic en la NBA. Kel'el Ware es un jugador a considerar para fantasy. Eric Karabell analiza lo que está sucediendo en la liga.",
-        "visual_subject": "Nikola Jokic",
-        "personas": [
-          "Nikola Jokic",
-          "Kel'el Ware",
-          "Eric Karabell"
-        ],
-        "clubes": [],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "3e8f8df0c92baa1357d876ca": {
       "at": 1796173392,
       "provider": "cloudflare",
@@ -4908,6 +4891,24 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "ee9e98fa84a27bce5c1fe5e6": {
+      "at": 1796420041,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca Juniors oficializa el regreso de LG como nuevo patrocinador oficial",
+        "caption": "Boca Juniors anunció formalmente el retorno de la marca LG a su indumentaria deportiva. El club presentó el vínculo mediante un registro audiovisual que repasa la historia compartida entre ambas partes. La alianza comercial evoca el periodo en que la institución conquistó títulos bajo la gestión de Juan Román Riquelme hace quince años. El acuerdo busca fortalecer los ingresos del club de cara a los próximos desafíos deportivos.",
+        "visual_subject": "Juan Román Riquelme",
+        "personas": [
+          "Juan Román Riquelme"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": null,
+        "ciudad": "Buenos Aires"
       }
     }
   }
