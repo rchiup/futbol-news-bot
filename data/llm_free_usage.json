@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 9,
+      "attempts": 14,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -14,7 +14,8 @@
         5476,
         3230,
         8750,
-        2965
+        2965,
+        3305
       ],
       "quality": [
         85,
@@ -25,7 +26,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -136,7 +138,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -175,7 +176,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -228,35 +230,6 @@
     }
   },
   "cache": {
-    "e2c4ce13184bd123e224e92a": {
-      "at": 1796169679,
-      "provider": "gemini",
-      "data": {
-        "headline": "Rosario Central duda con sus centrales para enfrentar a Boca",
-        "caption": "Ignacio Ovando y Gastón Ávila presentan molestias físicas tras el duelo ante Barracas Central y serán evaluados hasta último minuto. Jorge Almirón analiza como alternativas a Juan Giménez y Facundo Mallo para la semifinal. Por otro lado, Ángel Di María está confirmado como titular para el encuentro frente al Xeneize.",
-        "visual_subject": "Ignacio Ovando",
-        "personas": [
-          "Ignacio Ovando",
-          "Gastón Ávila",
-          "Jorge Almirón",
-          "Juan Giménez",
-          "Facundo Mallo",
-          "Ángel Di María"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "Boca",
-          "Barracas Central",
-          "Gimnasia de Mendoza"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "0c419b078af20017e0bcd427": {
       "at": 1796169680,
       "provider": "gemini",
@@ -4875,6 +4848,28 @@
         "clubes": [],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "bfd05ec065f59b72d8744ca3": {
+      "at": 1796374728,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta y otros entrenadores destacados surgieron de un pequeño club",
+        "caption": "Mikel Arteta, junto a otros entrenadores como Alonso e Iraola, han alcanzado el éxito en la Premier League y otros torneos. Según ESPN, el origen de estos entrenadores en un pequeño club de la costa norte de España parece ser un factor común en su éxito. Esto ha llevado a que los clubes consideren la contratación de entrenadores de esta región como una garantía de éxito.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Alonso",
+          "Iraola"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier League",
+          "Champions League",
+          "World Cup"
         ],
         "ciudad": []
       }
