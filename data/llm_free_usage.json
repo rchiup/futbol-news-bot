@@ -2,14 +2,16 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3810,
-        3398
+        3398,
+        5440
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -113,7 +115,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -148,6 +149,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -204,35 +206,6 @@
     }
   },
   "cache": {
-    "491aacdab7d7d0530738bb8c": {
-      "at": 1796159990,
-      "provider": "groq",
-      "data": {
-        "headline": "Juan Miguel Arrayago se consolida y apunta a semifinal contra River",
-        "caption": "El juvenil de 18 años, Juan Miguel Arrayago, acumula 14 partidos y un gol con Independiente y se prepara para la semifinal frente a River en el Monumental. Destaca su rápida adaptación al plantel y su sueño de vestir la Selección Argentina. Integrará la defensa junto a Sebastián Valdéz tras debutar como titular contra Lanús.",
-        "visual_subject": "Juan Miguel Arrayago",
-        "personas": [
-          "Juan Miguel Arrayago",
-          "Sebastián Valdéz",
-          "Carlos Matheu",
-          "Juan Manuel Fedorco",
-          "Nicolás Freire",
-          "Jadson Viera"
-        ],
-        "clubes": [
-          "Independiente",
-          "River Plate",
-          "Lanús"
-        ],
-        "competicion": [
-          "Clausura",
-          "semifinal"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "faefe121ca16af4109788771": {
       "at": 1796167889,
       "provider": "groq",
@@ -4894,6 +4867,26 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "4c0159ee03e00c1cd86f4b2f": {
+      "at": 1796346344,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Inter y Botafogo descienden a la Serie B",
+        "caption": "Inter y Botafogo se suman a la lista de grandes clubes brasileños que han descendido a la Serie B en el Siglo XXI. Este año se convirtieron en los últimos en caer al infierno de la segunda división. Según Olé Argentina, este es un problema recurrente en el fútbol brasileño, a pesar de su éxito a nivel continental. La pregunta ahora es si podrán regresar a la élite.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Inter",
+          "Botafogo"
+        ],
+        "competicion": [
+          "Brasileirao",
+          "Serie B"
         ],
         "ciudad": []
       }
