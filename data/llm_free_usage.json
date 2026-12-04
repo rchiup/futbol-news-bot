@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 22,
-      "success": 15,
+      "attempts": 23,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -20,7 +20,8 @@
         3436,
         3710,
         2970,
-        8535
+        8535,
+        2257
       ],
       "quality": [
         85,
@@ -37,7 +38,8 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -194,7 +196,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -230,6 +231,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -300,25 +302,6 @@
     }
   },
   "cache": {
-    "560e8f9a8b2fea223aa3be85": {
-      "at": 1796171789,
-      "provider": "gemini",
-      "data": {
-        "headline": "Fallece a los 93 años Michael Caine, reconocido hincha del Chelsea",
-        "caption": "El histórico actor británico murió en su domicilio. Caine fue un reconocido seguidor de los Blues y llevó su pasión por el fútbol a la pantalla grande al compartir elenco con figuras como Pelé y Osvaldo Ardiles.",
-        "visual_subject": "Michael Caine",
-        "personas": [
-          "Michael Caine",
-          "Pelé",
-          "Osvaldo Ardiles"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "83383cf292e42625a753f247": {
       "at": 1796172085,
       "provider": "gemini",
@@ -4899,6 +4882,24 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "720422aac473ba21b3b55143": {
+      "at": 1796387741,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Federico Valverde renueva con Real Madrid hasta 2031",
+        "caption": "Federico Valverde, capitán y referente del Real Madrid, extendió su contrato con el conjunto español hasta junio de 2031. Esta renovación asegura el futuro del jugador en el equipo. Valverde es una de las figuras clave del plantel y su continuidad es un refuerzo importante para el equipo.",
+        "visual_subject": "Federico Valverde",
+        "personas": [
+          "Federico Valverde"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
