@@ -2,11 +2,10 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 36,
+      "attempts": 55,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        3230,
         8750,
         2965,
         3305,
@@ -35,12 +34,12 @@
         3369,
         2546,
         2893,
-        4621
+        4621,
+        2119
       ],
       "quality": [
         100,
         100,
-        100,
         85,
         85,
         85,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -226,7 +226,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -262,6 +261,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -332,25 +332,6 @@
     }
   },
   "cache": {
-    "7bbd905ffd8f05050e1a2111": {
-      "at": 1796173020,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Arsenal y City igualan en duelo caliente con VAR decisivo",
-        "caption": "Arsenal y Manchester City empataron en un partido tenso en el Emirates donde el VAR fue protagonista. Manchester United, por su parte, goleó 4-0 en su último encuentro. David Squires ilustra la jornada con su viñeta sobre la polémica arbitral y el contundente triunfo red devil.",
-        "visual_subject": "David Squires",
-        "personas": [
-          "David Squires"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1ab0c47d2278797617bf4768": {
       "at": 1796173128,
       "provider": "openrouter",
@@ -4932,6 +4913,26 @@
           "Londres",
           "Liverpool"
         ]
+      }
+    },
+    "8acec225fc3ab2a4dddb40c9": {
+      "at": 1796414448,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Avila elimina a Getafe",
+        "caption": "El Real Avila, un club de Cuarta División, eliminó al Getafe en la Copa del Rey. Ahora enfrentará al Real Madrid por primera vez en un partido oficial. La noticia generó una gran emoción en el vestuario del Real Avila.",
+        "visual_subject": "Real Avila",
+        "personas": [],
+        "clubes": [
+          "Real Avila",
+          "Getafe",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": []
       }
     }
   }
