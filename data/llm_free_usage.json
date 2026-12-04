@@ -2,12 +2,10 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 29,
+      "attempts": 48,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        3810,
-        3398,
         5440,
         3078,
         4065,
@@ -34,12 +32,13 @@
         3356,
         3153,
         13036,
-        2582
+        2582,
+        3274,
+        4050,
+        2956
       ],
       "quality": [
         85,
-        85,
-        85,
         100,
         85,
         85,
@@ -65,7 +64,10 @@
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -227,9 +229,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -263,7 +262,10 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -330,77 +332,6 @@
     }
   },
   "cache": {
-    "6694cd793fae192b826d8953": {
-      "at": 1796172652,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Stanway anota doblete en goleada de Inglaterra sobre Ucrania",
-        "caption": "Inglaterra goleó 4-0 a Ucrania con dos goles de Stanway. La selección inglesa está a 90 minutos de clasificar al Mundial de Brasil 2027. El partido de vuelta se jugará en Wembley el sábado.",
-        "visual_subject": "Stanway",
-        "personas": [
-          "Stanway",
-          "Sarina Wiegman"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de Brasil 2027"
-        ],
-        "ciudad": [
-          "Wembley"
-        ]
-      }
-    },
-    "a3f931d4031a94959080d41b": {
-      "at": 1796172655,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Ramón Sosa conquista la Libertadores con Palmeiras",
-        "caption": "El delantero paraguayo Ramón Sosa se convirtió en héroe al marcar el gol que le dio la cuarta Copa Libertadores a Palmeiras. Sosa recordó a su familia en conferencia de prensa y no pudo contener las lágrimas. Su familia no pudo viajar a Montevideo para ver el partido en vivo.",
-        "visual_subject": "Ramón Sosa",
-        "personas": [
-          "Ramón Sosa",
-          "Pipo Gorosito"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "Gimnasia",
-          "Talleres",
-          "Estudiantes",
-          "Lanús",
-          "Atlético Tembetary",
-          "River Plate de Asunción",
-          "Olimpia"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Montevideo",
-          "Asunción"
-        ]
-      }
-    },
-    "ffe6c7fe591d90aad5b7189d": {
-      "at": 1796172660,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Estrella del Sur clasifica al Reducido de la Primera C",
-        "caption": "El club de Alejandro Korn logró la clasificación por primera vez. Disputará la final del Reducido ante Berazategui. Estrella del Sur tiene solo dos temporadas en torneos de AFA.",
-        "visual_subject": "Alejandro Korn",
-        "personas": [
-          "Alejandro Korn"
-        ],
-        "clubes": [
-          "Estrella del Sur",
-          "Berazategui"
-        ],
-        "competicion": [
-          "Primera C",
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "c101ece04ce715bce107d31a": {
       "at": 1796172664,
       "provider": "cloudflare",
@@ -4940,6 +4871,62 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "012a74023f0cc895c9baf4e5": {
+      "at": 1796407274,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wilfried Nancy es el nuevo entrenador de LAFC",
+        "caption": "Wilfried Nancy ha sido nombrado como el nuevo entrenador de Los Angeles FC, según anunció el club el viernes. Nancy asume el cargo después de la salida del equipo en los playoffs de la MLS. El club busca mejorar su desempeño con la llegada del nuevo entrenador.",
+        "visual_subject": "Wilfried Nancy",
+        "personas": [
+          "Wilfried Nancy"
+        ],
+        "clubes": [
+          "Los Angeles FC"
+        ],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": [
+          "Los Angeles"
+        ]
+      }
+    },
+    "d392fedd7695580631a25d16": {
+      "at": 1796407278,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Embiid admite que lesiones han puesto a prueba su amor por el baloncesto",
+        "caption": "Joel Embiid, pivote de los 76ers, admitió que las temporadas plagadas de lesiones han puesto a prueba su amor por el baloncesto en los últimos años. Según Embiid, esto ha ocurrido en los últimos dos años. La declaración de Embiid refleja el desafío que ha enfrentado para mantener su pasión por el deporte debido a las constantes lesiones.",
+        "visual_subject": "Joel Embiid",
+        "personas": [
+          "Joel Embiid"
+        ],
+        "clubes": [
+          "76ers"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f7bb2cd3ab03721e10fea602": {
+      "at": 1796407281,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "NBA rinde homenaje a Hinkle Fieldhouse",
+        "caption": "La NBA ha diseñado la cancha para la final de la Copa 2026 en homenaje a Hinkle Fieldhouse, uno de los estadios más antiguos del país, que albergará el evento en la Universidad Butler. La decisión busca rendir tributo a la rica historia del lugar. La final de la Copa 2026 se llevará a cabo en este emblemático estadio.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "NBA Cup"
+        ],
+        "ciudad": []
       }
     }
   }
