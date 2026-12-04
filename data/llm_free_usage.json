@@ -1,181 +1,20 @@
 {
-  "date_utc": "2026-12-03",
+  "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 37,
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        3702,
-        2530,
-        4975,
-        2885,
-        3404,
-        2646,
-        3000,
-        3078,
-        3693,
-        5564,
-        5527,
-        4103,
-        3923,
-        3569,
-        2944,
-        2489,
-        3179,
-        2699,
-        3699,
-        5064,
-        2866,
-        3495,
-        8432,
-        3520,
-        15350,
-        2544,
-        8123,
-        2175,
-        3590,
-        4949
+        3810
       ],
       "quality": [
-        100,
-        100,
-        100,
-        85,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        60,
-        85,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 23,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 9,
-      "failures": 5,
-      "latencies_ms": [
-        1092,
-        14409,
-        3492,
-        1330,
-        2127,
-        907,
-        4683,
-        910,
-        1098
-      ],
-      "quality": [
-        100,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        85,
         85
       ],
-      "rejections": 6,
-      "last_error": "http_503",
-      "blocked_until_utc": 1796311954
-    },
-    "openrouter": {
-      "attempts": 14,
-      "success": 2,
-      "failures": 8,
-      "latencies_ms": [
-        67712,
-        91151
-      ],
-      "quality": [
-        85,
-        85
-      ],
-      "rejections": 4,
-      "last_error": "http_429",
-      "blocked_until_utc": 1796336982
-    },
-    "groq": {
-      "attempts": 46,
-      "success": 22,
-      "failures": 2,
-      "latencies_ms": [
-        1936,
-        2916,
-        3041,
-        2358,
-        2808,
-        1969,
-        2393,
-        2520,
-        2552,
-        2531,
-        2791,
-        2472,
-        2326,
-        2081,
-        1956,
-        2371,
-        1711,
-        2225,
-        2731,
-        2805,
-        3594,
-        2493
-      ],
-      "quality": [
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        70,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        100
-      ],
-      "rejections": 22,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796324384
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -271,7 +110,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -309,6 +147,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -363,37 +202,6 @@
     }
   },
   "cache": {
-    "a0f7ac53b75e5a6cc4851d52": {
-      "at": 1796154480,
-      "provider": "groq",
-      "data": {
-        "headline": "Marcelo Gallardo presencia la eliminación de Ecuador en el Mundial Sub‑17",
-        "caption": "Ecuador quedó eliminado tras empatar 1‑1 con Grecia y perder 4‑3 en penales en los octavos de final del Mundial Sub‑17. El ex River, Marcelo Gallardo, estuvo en la tribuna apoyando al equipo, aunque su presencia no cambió el resultado. Grecia avanzará a la siguiente ronda contra Senegal.",
-        "visual_subject": "Marcelo Gallardo",
-        "personas": [
-          "Marcelo Gallardo",
-          "Gonzalo Ferrea",
-          "Nikolaos Chaldezos",
-          "Carlos Medina",
-          "Sebastián Beccacece",
-          "Holger Quintero",
-          "Edwin Quintero"
-        ],
-        "clubes": [
-          "River",
-          "Arsenal de Inglaterra",
-          "Independiente del Valle"
-        ],
-        "competicion": [
-          "Mundial Sub‑17"
-        ],
-        "ciudad": [
-          "Qatar",
-          "Quito",
-          "Guayaquil"
-        ]
-      }
-    },
     "73aab69a1d8aaa2238d14d12": {
       "at": 1796159988,
       "provider": "groq",
@@ -5065,6 +4873,26 @@
         ],
         "competicion": [
           "Euroliga"
+        ],
+        "ciudad": []
+      }
+    },
+    "a3fab51bae3d16b561de287b": {
+      "at": 1796342644,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Dirigentes de Boca y Lanús exploran opción para Mundial de Clubes 2029",
+        "caption": "Según Olé Argentina, dirigentes de Boca y Lanús mantuvieron una charla informal sobre la posibilidad de que los campeones de la Copa Sudamericana se sumen al Mundial de Clubes 2029 si se amplían los cupos. Esta idea surge en un contexto de posible expansión del torneo. La noticia no confirma si esto sucederá, pero abre la puerta a una discusión sobre la participación de equipos sudamericanos en el Mundial de Clubes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Lanús"
+        ],
+        "competicion": [
+          "Mundial de Clubes",
+          "Copa Sudamericana"
         ],
         "ciudad": []
       }
