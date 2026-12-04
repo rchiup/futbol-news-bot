@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 12,
+      "attempts": 20,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -17,7 +17,8 @@
         2965,
         3305,
         3476,
-        3436
+        3436,
+        3710
       ],
       "quality": [
         85,
@@ -31,7 +32,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -143,7 +145,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -181,6 +182,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -234,41 +236,6 @@
     }
   },
   "cache": {
-    "cb0ead2eb4e8cfe4b8bb3716": {
-      "at": 1796171769,
-      "provider": "gemini",
-      "data": {
-        "headline": "Teo Gutiérrez confirma figuras de River para su partido despedida",
-        "caption": "Teófilo Gutiérrez anunció que referentes del River multicampeón de 2014 y 2015 estarán presentes en su despedida el 19 de diciembre en Barranquilla. El evento, denominado El último baile del Rey de Copas, enfrentará a un equipo de exjugadores del Millonario contra otro de Junior. El delantero jugará un tiempo con cada camiseta.",
-        "visual_subject": "Teófilo Gutiérrez",
-        "personas": [
-          "Teófilo Gutiérrez",
-          "Marcelo Gallardo",
-          "Fernando Cavenaghi",
-          "Ariel Ortega",
-          "Leonardo Pisculichi",
-          "Rodrigo Mora",
-          "Mario Yepes",
-          "Radamel Falcao",
-          "Juan Fernando Quintero",
-          "Éder Álvarez Balanta",
-          "Ramón Díaz"
-        ],
-        "clubes": [
-          "River Plate",
-          "Junior de Barranquilla",
-          "Racing Club"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Copa Sudamericana",
-          "Recopa Sudamericana"
-        ],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
     "3e743c7f2b2da109f94dc3ac": {
       "at": 1796171787,
       "provider": "gemini",
@@ -4867,6 +4834,27 @@
           "Torneo Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "222672237153034f623fbd20": {
+      "at": 1796380808,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen bate a Ferrari en FP1 de Abu Dhabi",
+        "caption": "Max Verstappen, con neumáticos medios, logró el mejor tiempo en la primera sesión de prácticas del Gran Premio de Abu Dhabi, con un registro de 1:26.381. Dejó a sus competidores, incluidos los pilotos de Ferrari, a más de dos décimas de segundo. Esta sesión marca el comienzo del fin de semana de carreras en Abu Dhabi.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1",
+          "Gran Premio de Abu Dhabi"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
