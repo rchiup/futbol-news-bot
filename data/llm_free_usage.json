@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 16,
+      "attempts": 24,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -21,7 +21,8 @@
         3710,
         2970,
         8535,
-        2257
+        2257,
+        4697
       ],
       "quality": [
         85,
@@ -39,7 +40,8 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -196,7 +198,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -231,6 +232,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -302,27 +304,6 @@
     }
   },
   "cache": {
-    "83383cf292e42625a753f247": {
-      "at": 1796172085,
-      "provider": "gemini",
-      "data": {
-        "headline": "Agustín Tapia y Arturo Coello ganan el Major de México",
-        "caption": "Agustín Tapia y Arturo Coello se quedaron con el título en el Major de México tras una sólida presentación. La dupla ya tiene la mira puesta en las Premier Padel Finals, que se jugarán en Barcelona entre el 10 y el 13 de diciembre.",
-        "visual_subject": "Agustín Tapia",
-        "personas": [
-          "Agustín Tapia",
-          "Arturo Coello"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Major de México",
-          "Premier Padel Finals"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "a248720ccc1c69a1cd3b000b": {
       "at": 1796172086,
       "provider": "gemini",
@@ -4899,6 +4880,29 @@
           "Real Madrid"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e365489577efb125918adfd9": {
+      "at": 1796387895,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tyrese Maxey lidera a los Sixers",
+        "caption": "Tyrese Maxey es considerado el líder de los Sixers por jugadores como LeBron James, Joel Embiid y Jaylen Brown. A pesar de tener jugadores con experiencia en campeonatos y premios MVP, el equipo parece deferir a Maxey. Esto sugiere que Maxey tiene un papel importante en el equipo y es respetado por sus compañeros. La opinión de estos jugadores destaca la influencia de Maxey en los Sixers.",
+        "visual_subject": "Tyrese Maxey",
+        "personas": [
+          "Tyrese Maxey",
+          "LeBron James",
+          "Joel Embiid",
+          "Jaylen Brown"
+        ],
+        "clubes": [
+          "Sixers"
+        ],
+        "competicion": [
+          "NBA"
+        ],
         "ciudad": []
       }
     }
