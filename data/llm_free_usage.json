@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 12,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -11,7 +11,10 @@
         5440,
         3078,
         4065,
-        5476
+        5476,
+        3230,
+        8750,
+        2965
       ],
       "quality": [
         85,
@@ -19,18 +22,21 @@
         85,
         100,
         85,
-        85
+        85,
+        100,
+        100,
+        100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     }
   },
@@ -39,7 +45,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -76,6 +81,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -130,10 +136,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -169,7 +171,11 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -222,107 +228,6 @@
     }
   },
   "cache": {
-    "7445dcfdc4b6452b06d8d720": {
-      "at": 1796169187,
-      "provider": "groq",
-      "data": {
-        "headline": "Claudio Gugnali convoca a 20 jóvenes de Segunda y Tercera al Mundialito",
-        "caption": "Claudio Gugnali anunció la nómina de 20 promesas nacidas en 2008 y 2009, todas de Segunda y Tercera, que disputarán el Mundialito América 2026 en Salta. El combinado debutará el 5 de diciembre contra Club Atlético Mitre y luego medirá fuerzas con San Lorenzo y Gimnasia y Tiro en la fase de grupos.",
-        "visual_subject": "Claudio Gugnali",
-        "personas": [
-          "Claudio Gugnali",
-          "Joaquín Freitas",
-          "Lionel Andrés Messi"
-        ],
-        "clubes": [
-          "Club Atlético Mitre",
-          "San Lorenzo",
-          "Gimnasia y Tiro",
-          "Acassuso"
-        ],
-        "competicion": [
-          "Mundialito América 2026"
-        ],
-        "ciudad": [
-          "Salta"
-        ]
-      }
-    },
-    "71af918a477feafb8b1da6d6": {
-      "at": 1796169677,
-      "provider": "gemini",
-      "data": {
-        "headline": "Brandon Thomas-Asante marca sus primeros goles en la Premier League",
-        "caption": "El delantero de Coventry City anotó un doblete en la victoria sobre Ipswich, marcando un hito en su carrera tras pasar por el fútbol de ascenso. El jugador de 27 años fue clave en el ascenso del equipo y ahora suma sus primeros tantos en la máxima categoría inglesa.",
-        "visual_subject": "Brandon Thomas-Asante",
-        "personas": [
-          "Brandon Thomas-Asante",
-          "Frank Lampard"
-        ],
-        "clubes": [
-          "Coventry City",
-          "Ipswich",
-          "MK Dons",
-          "Sutton",
-          "Fylde",
-          "Oxford City",
-          "Ebbsfleet United",
-          "Salford City",
-          "West Bromwich Albion"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship",
-          "National League",
-          "League Two",
-          "Mundial 2026"
-        ],
-        "ciudad": []
-      }
-    },
-    "a4d57394892d723e42e8cbdc": {
-      "at": 1796169678,
-      "provider": "gemini",
-      "data": {
-        "headline": "Facundo Tello dirigirá la semifinal entre Boca y Rosario Central",
-        "caption": "Facundo Tello fue designado como árbitro para el duelo de este domingo en el Gigante de Arroyito. El juez registra un historial de 23 victorias para Boca, aunque también fue el encargado de la polémica final ante Racing en 2022 donde el equipo terminó con siete expulsados.",
-        "visual_subject": "Facundo Tello",
-        "personas": [
-          "Facundo Tello",
-          "Rodrigo Battaglia",
-          "Ángel Di María",
-          "Miguel Ángel Russo",
-          "Ariel Holan",
-          "Sebastián Villa",
-          "Alan Varela",
-          "Fabra",
-          "Advíncula",
-          "Zambrano",
-          "Benedetto",
-          "Pulpo González",
-          "Hugo Ibarra",
-          "Fabrizio Llobet"
-        ],
-        "clubes": [
-          "Boca",
-          "Rosario Central",
-          "Atlético Rafaela",
-          "Lanús",
-          "Racing",
-          "Independiente Rivadavia",
-          "Barracas",
-          "Tigre"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Trofeo de Campeones"
-        ],
-        "ciudad": [
-          "Rosario",
-          "San Luis"
-        ]
-      }
-    },
     "e2c4ce13184bd123e224e92a": {
       "at": 1796169679,
       "provider": "gemini",
@@ -4914,6 +4819,64 @@
           "Santiago",
           "Dorset"
         ]
+      }
+    },
+    "33223fa454f34d5109591a96": {
+      "at": 1796374388,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nico Paz es pretendido por Manchester United, Manchester City y Arsenal",
+        "caption": "Nico Paz, mediocampista de Como, es seguido de cerca por Manchester United, Manchester City y Arsenal, quienes mantienen contacto regular con sus representantes. Según ESPN, los tres clubes de la Premier League están interesados en el jugador. La noticia surge en el marco de los rumores de transferencia en el fútbol europeo.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Manchester City",
+          "Arsenal",
+          "Como"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "00677ed31bdda0670e95a0c3": {
+      "at": 1796374397,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "ESPN prevé semifinales de conferencia de la MLS",
+        "caption": "Analistas de ESPN predicen quién avanzará a las finales de conferencia. La MLS pronto estará reducida a sus cuatro últimos equipos. Los expertos de ESPN dan sus pronósticos para las semifinales de conferencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": []
+      }
+    },
+    "74710a1dae78bd3264e0c97f": {
+      "at": 1796374400,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cesc Fàbregas ingresa al Salón de la Fama de la Premier League",
+        "caption": "Cesc Fàbregas ha sido incluido en el Salón de la Fama de la Premier League, según informa ESPN. Este reconocimiento se produce pocos días después de que también se hiciera con Solomon Campbell. Fàbregas es uno de los jugadores más destacados en la historia de la competición.",
+        "visual_subject": "Cesc Fàbregas",
+        "personas": [
+          "Cesc Fàbregas",
+          "Solomon Campbell"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
