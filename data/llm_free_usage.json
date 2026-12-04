@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 18,
+      "attempts": 29,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -23,7 +23,8 @@
         8535,
         2257,
         4697,
-        2948
+        2948,
+        2656
       ],
       "quality": [
         85,
@@ -43,13 +44,14 @@
         85,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -58,7 +60,7 @@
       "quality": [
         85
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -108,7 +110,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -146,6 +147,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -200,8 +202,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -238,6 +238,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -306,27 +308,6 @@
     }
   },
   "cache": {
-    "33c8c5f6e75715cb3f4df9db": {
-      "at": 1796172090,
-      "provider": "gemini",
-      "data": {
-        "headline": "Brandon Thomas-Asante lidera el triunfo de Coventry City ante Ipswich",
-        "caption": "Brandon Thomas-Asante anotó dos goles en la victoria de Coventry City sobre Ipswich Town. Frank Lampard destacó la importancia del delantero para sumar tres puntos clave en la lucha por evitar el descenso en la Championship.",
-        "visual_subject": "Brandon Thomas-Asante",
-        "personas": [
-          "Frank Lampard",
-          "Brandon Thomas-Asante"
-        ],
-        "clubes": [
-          "Coventry City",
-          "Ipswich Town"
-        ],
-        "competicion": [
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
     "17fc412c7d1c1e613cd7e1e4": {
       "at": 1796172092,
       "provider": "cloudflare",
@@ -4907,6 +4888,30 @@
           "Torneo Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "58841e8a5154536e72a7218c": {
+      "at": 1796390061,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid enfrenta a Avila en Copa del Rey",
+        "caption": "Real Madrid viajará a Real Avila, un equipo de cuarta división, en la Copa del Rey. Por otro lado, Barcelona se enfrentará a Real Zaragoza. El sorteo de la tercera ronda se llevó a cabo en Las Rozas, Madrid. La noticia ha sido dada a conocer por ESPN.",
+        "visual_subject": "Real Madrid",
+        "personas": [],
+        "clubes": [
+          "Real Madrid",
+          "Real Avila",
+          "Barcelona",
+          "Real Zaragoza"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": [
+          "Las Rozas",
+          "Madrid"
+        ]
       }
     }
   }
