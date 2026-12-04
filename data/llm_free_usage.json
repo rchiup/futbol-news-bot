@@ -2,12 +2,10 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 39,
+      "attempts": 59,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        3305,
-        3476,
         3436,
         3710,
         2970,
@@ -35,12 +33,12 @@
         4621,
         2119,
         3978,
-        3544
+        3544,
+        2661,
+        2792
       ],
       "quality": [
         85,
-        85,
-        85,
         100,
         85,
         85,
@@ -67,7 +65,9 @@
         85,
         100,
         85,
-        100
+        100,
+        100,
+        85
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -226,8 +226,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -259,6 +257,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -332,53 +332,6 @@
     }
   },
   "cache": {
-    "541429c51772bcd20daea855": {
-      "at": 1796173146,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Arsenal y Manchester City cuestionan decisiones arbitrales",
-        "caption": "La implementación del VAR ha generado expectativas irreales de perfección. Los equipos buscan mejores decisiones arbitrales. La discusión sobre los errores arbitrales es un tema común en el fútbol.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "ab75a88e10c0d5b6cb4cd523": {
-      "at": 1796173150,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Palmeiras puede ser campeón tres veces",
-        "caption": "Palmeiras tiene la chance de sumar tres títulos oficiales en 16 días. El equipo de Abel Ferreira debutará en la Copa Intercontinental frente a Toluca el 9 de diciembre. Si avanza, se medirá ante Mamelodi Sundowns y luego podría enfrentar al París Saint Germain.",
-        "visual_subject": "Abel Ferreira",
-        "personas": [
-          "Abel Ferreira",
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "Estudiantes",
-          "Toluca",
-          "París Saint Germain",
-          "Mamelodi Sundowns",
-          "Flamengo"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Copa Intercontinental",
-          "Champions League",
-          "Concacaf"
-        ],
-        "ciudad": [
-          "Doha",
-          "Rayán"
-        ]
-      }
-    },
     "14bdf6d6530e7861dcf3259c": {
       "at": 1796173389,
       "provider": "cloudflare",
@@ -4915,6 +4868,45 @@
         "competicion": [
           "Mundial Sub 17"
         ],
+        "ciudad": []
+      }
+    },
+    "1f046fa3494cdc6c2510fe85": {
+      "at": 1796417922,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Exjugador del Barcelona critica su paso por el club",
+        "caption": "Una figura del Palmeiras campeón de la Libertadores reveló que su breve paso por el Barcelona fue la peor época de su carrera. Contó que tuvo una mala relación con Xavi, quien solo le hablaba para decirle buenos días. El jugador expresó su insatisfacción con su experiencia en el club catalán.",
+        "visual_subject": "",
+        "personas": [
+          "Xavi"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "2a86fa74bfd6ba43564af7c1": {
+      "at": 1796417925,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Deco critica al Real Madrid",
+        "caption": "Deco, director deportivo, formuló una declaración sobre el Real Madrid, asegurando que cuando se llega al club, ya se tiene una cartilla hecha de lo que se debe decir. Esto generó un fuerte impacto en el mundo del fútbol. La declaración de Deco puede ser vista como una crítica hacia la política del club. El contexto de esta declaración no está claro, pero puede generar un debate sobre la libertad de expresión en el fútbol.",
+        "visual_subject": "Deco",
+        "personas": [
+          "Deco"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
