@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 11,
+      "attempts": 19,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -16,7 +16,8 @@
         8750,
         2965,
         3305,
-        3476
+        3476,
+        3436
       ],
       "quality": [
         85,
@@ -28,6 +29,7 @@
         100,
         100,
         100,
+        85,
         85,
         85
       ],
@@ -142,7 +144,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -179,7 +180,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -232,31 +234,6 @@
     }
   },
   "cache": {
-    "68052bd9cfb0e10efc873986": {
-      "at": 1796169681,
-      "provider": "gemini",
-      "data": {
-        "headline": "Jorginho arriesga cuatro años de suspensión por doping en Flamengo",
-        "caption": "El volante de Flamengo dio positivo por un diurético en un control previo a la semifinal de la Copa Libertadores ante Estudiantes. El jugador solicitó una contraprueba que confirmó el resultado inicial y deberá declarar la próxima semana ante la Conmebol en Paraguay.",
-        "visual_subject": "Jorginho",
-        "personas": [
-          "Jorginho",
-          "Cacique Medina"
-        ],
-        "clubes": [
-          "Flamengo",
-          "Estudiantes",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Brasileirao"
-        ],
-        "ciudad": [
-          "Luque"
-        ]
-      }
-    },
     "cb0ead2eb4e8cfe4b8bb3716": {
       "at": 1796171769,
       "provider": "gemini",
@@ -4869,6 +4846,27 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "837beeb16f9c736bcef0a68f": {
+      "at": 1796379960,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gastón Ávila duda para semi contra Boca",
+        "caption": "Gastón Ávila, máximo goleador de Rosario Central en el Torneo Clausura, sufrió una sobrecarga muscular en el partido ante Barracas en cuartos. Su participación en el duelo frente a Boca está en duda. Ávila es una figura clave para el Canalla y su ausencia podría ser un golpe para el equipo. La semi contra Boca es un partido importante y la recuperación de Ávila es crucial para el equipo.",
+        "visual_subject": "Gastón Ávila",
+        "personas": [
+          "Gastón Ávila"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
