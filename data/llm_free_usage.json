@@ -73,20 +73,22 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 4,
+      "attempts": 24,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2868,
         2438,
         2856,
-        5070
+        5070,
+        2129
       ],
       "quality": [
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -143,7 +145,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -178,6 +179,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -338,26 +340,6 @@
     }
   },
   "cache": {
-    "b15d5d8d063c0b45b694d10e": {
-      "at": 1796173396,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Tiger Woods se recupera para su regreso al golf",
-        "caption": "Tiger Woods afirmó que está en un buen momento mentalmente. Woods hará su regreso al golf competitivo en el Hero World Challenge en las Bahamas después de una ausencia de más de dos años. El golfista de 50 años había sido arrestado en marzo y se sometió a un programa de tratamiento intensivo.",
-        "visual_subject": "Tiger Woods",
-        "personas": [
-          "Tiger Woods"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Hero World Challenge",
-          "PGA Tour"
-        ],
-        "ciudad": [
-          "Bahamas"
-        ]
-      }
-    },
     "c873e725711f3d4e0f2acb33": {
       "at": 1796173436,
       "provider": "openrouter",
@@ -4907,6 +4889,24 @@
           "Barcelona"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "daac84b34d0fadc627a1197d": {
+      "at": 1796424451,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Neymar se siente más tranquilo tras la Copa del Mundo",
+        "caption": "Neymar, delantero de Brasil, afirmó que se siente mucho más tranquilo tras la Copa del Mundo. Según su declaración, la ansiedad de no ser convocado por la selección brasileña ya no lo persigue. El comentario surgió al concluir el torneo, donde el jugador ya no lleva la presión de la posible exclusión.",
+        "visual_subject": "Neymar",
+        "personas": [
+          "Neymar"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Copa del Mundo"
+        ],
         "ciudad": []
       }
     }
