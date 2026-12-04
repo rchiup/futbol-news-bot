@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 13,
+      "attempts": 21,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -18,7 +18,8 @@
         3305,
         3476,
         3436,
-        3710
+        3710,
+        2970
       ],
       "quality": [
         85,
@@ -33,26 +34,72 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 0,
+      "attempts": 8,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        2868
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 7,
       "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        3356
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1796392884
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 0
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -91,7 +138,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -100,7 +148,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -137,14 +184,14 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1796311954
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -182,6 +229,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -190,7 +238,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -223,6 +270,7 @@
         "rej",
         "err",
         "ok",
+        "err",
         "err",
         "err",
         "err",
@@ -231,35 +279,25 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1796336982
+      "consecutive_errors": 8,
+      "open_until_utc": 1796392884
+    },
+    "nvidia": {
+      "recent": [
+        "err"
+      ],
+      "consecutive_errors": 1,
+      "open_until_utc": 0
+    },
+    "zai": {
+      "recent": [
+        "err"
+      ],
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     }
   },
   "cache": {
-    "3e743c7f2b2da109f94dc3ac": {
-      "at": 1796171787,
-      "provider": "gemini",
-      "data": {
-        "headline": "Agustín Giay apunta a la Recopa ante Boca pese a rumores europeos",
-        "caption": "El lateral de Palmeiras manifestó su deseo de enfrentar a Boca en la Recopa Sudamericana tras ganar la Libertadores. Pese a su intención, el argentino figura en el radar del Manchester United para reforzar su defensa. Giay tiene contrato vigente con el club brasileño hasta 2031.",
-        "visual_subject": "Agustín Giay",
-        "personas": [
-          "Agustín Giay",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "Boca Juniors",
-          "San Lorenzo",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Recopa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "99b6374b670372c77c2d4e2b": {
       "at": 1796171788,
       "provider": "gemini",
@@ -4855,6 +4893,27 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "383ac0217a9a1782284c208e": {
+      "at": 1796383287,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "George Russell admite estar en el punto más bajo",
+        "caption": "George Russell se ha sincerado sobre su temporada 2026 en la Fórmula 1, describiéndola como decepcionante. Llegaba como favorito al título, pero perdió frente a su compañero de equipo Andrea Kimi Antonelli. Russell afirmó que \"la rueda siempre gira\" y que ahora se encuentra en el punto más bajo de su ciclo. La temporada ha sido difícil para el británico, quien esperaba que su equipo, Mercedes, dominara con el nuevo reglamento.",
+        "visual_subject": "George Russell",
+        "personas": [
+          "George Russell",
+          "Andrea Kimi Antonelli"
+        ],
+        "clubes": [
+          "Mercedes"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
       }
     }
   }
