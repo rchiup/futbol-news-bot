@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 10,
+      "attempts": 17,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -15,7 +15,8 @@
         3230,
         8750,
         2965,
-        3305
+        3305,
+        3476
       ],
       "quality": [
         85,
@@ -27,18 +28,19 @@
         100,
         100,
         100,
+        85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     }
   },
@@ -48,7 +50,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -81,6 +82,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -138,8 +140,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -175,6 +175,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok",
         "rej"
@@ -230,30 +232,6 @@
     }
   },
   "cache": {
-    "0c419b078af20017e0bcd427": {
-      "at": 1796169680,
-      "provider": "gemini",
-      "data": {
-        "headline": "Maxi Meza se consolida en Independiente antes de visitar a River",
-        "caption": "Tras su marginación en River, Maxi Meza se transformó en la pieza clave de Independiente. El volante correntino dejó atrás su paso por el club de Núñez y regresó al Rojo, donde ya es titular indiscutido y figura del equipo. Ahora, el jugador se prepara para enfrentar a su ex equipo en el Monumental.",
-        "visual_subject": "Maxi Meza",
-        "personas": [
-          "Maxi Meza",
-          "Marcelo Gallardo"
-        ],
-        "clubes": [
-          "Independiente",
-          "River Plate",
-          "Rayados de Monterrey"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "68052bd9cfb0e10efc873986": {
       "at": 1796169681,
       "provider": "gemini",
@@ -4872,6 +4850,25 @@
           "World Cup"
         ],
         "ciudad": []
+      }
+    },
+    "a667b1057a2ffbab6a4f1f83": {
+      "at": 1796376102,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal y Tottenham se enfrentan en su partido 200",
+        "caption": "El domingo, Tottenham Hotspur recibe a Arsenal en el partido número 200 entre ambos clubes. Aunque es el partido 200, no se considera el derbi de North London número 200. La razón se debe a que el término derbi de North London se refiere específicamente a los partidos disputados entre equipos del norte de Londres, y algunos de los partidos anteriores no cumplen con esta condición. Por lo tanto, el partido del domingo será el número 192 en la historia de los derbis de North London.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
