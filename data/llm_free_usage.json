@@ -73,22 +73,24 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
-      "success": 5,
+      "attempts": 25,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2868,
         2438,
         2856,
         5070,
-        2129
+        2129,
+        3145
       ],
       "quality": [
         85,
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -144,7 +146,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -179,6 +180,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -340,29 +342,6 @@
     }
   },
   "cache": {
-    "c873e725711f3d4e0f2acb33": {
-      "at": 1796173436,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Nick Nurse defiende a Embiid y rechaza que evite a Jokic",
-        "caption": "El entrenador de los 76ers desestimó la narrativa de que su estrella elude duelos ante el serbio. Philadelphia visita a Denver este miércoles en un cruce entre los dos últimos MVP de la liga.",
-        "visual_subject": "Nick Nurse",
-        "personas": [
-          "Nick Nurse",
-          "Joel Embiid",
-          "Nikola Jokic"
-        ],
-        "clubes": [
-          "Philadelphia 76ers",
-          "Denver Nuggets"
-        ],
-        "competicion": "NBA",
-        "ciudad": [
-          "Denver",
-          "Filadelfia"
-        ]
-      }
-    },
     "faff4d86c431a760afbcacea": {
       "at": 1796173439,
       "provider": "cloudflare",
@@ -4906,6 +4885,28 @@
         "clubes": [],
         "competicion": [
           "Copa del Mundo"
+        ],
+        "ciudad": []
+      }
+    },
+    "c1c27cba361d3cb866ea366c": {
+      "at": 1796425541,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mariano Herrón lleva a Boca Reserva a la final del Torneo Proyección",
+        "caption": "Mariano Herrón, director técnico de la Reserva de Boca, condujo al equipo a la final del Torneo Proyección tras una contundente goleada a Independiente. El conjunto superó a Independiente con un marcador abultado, asegurando su puesto en la instancia decisiva del torneo. Este éxito refuerza las expectativas de sumar una estrella más al plantel, según el propio Herrón. Además, varios jóvenes ya son considerados candidatos para incorporarse al primer equipo o para una posible cesión al Vasco en 2027.",
+        "visual_subject": "Mariano Herrón",
+        "personas": [
+          "Mariano Herrón"
+        ],
+        "clubes": [
+          "Boca",
+          "Independiente",
+          "Vasco"
+        ],
+        "competicion": [
+          "Torneo Proyección"
         ],
         "ciudad": []
       }
