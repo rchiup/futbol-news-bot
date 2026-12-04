@@ -2,18 +2,20 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 6,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3810,
         3398,
-        5440
+        5440,
+        3078
       ],
       "quality": [
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -125,7 +127,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -163,7 +164,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -216,41 +218,6 @@
     }
   },
   "cache": {
-    "faefe121ca16af4109788771": {
-      "at": 1796167889,
-      "provider": "groq",
-      "data": {
-        "headline": "Bayern Munich sigue interesado en el extremo inglés Rio Ngumoha",
-        "caption": "Bayern Munich mantiene su interés en el extremo inglés Rio Ngumoha, quien había acordado un contrato de cinco años el verano pasado pero sin acuerdo final con Liverpool. El club alemán busca cerrar la operación en enero mientras otros equipos, como Manchester United, también lo observan.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Liverpool",
-          "Manchester United",
-          "Getafe",
-          "Espanyol",
-          "Fulham",
-          "Bournemouth",
-          "Hertha Berlin",
-          "Arsenal",
-          "RB Leipzig",
-          "Paris St-Germain",
-          "Barcelona",
-          "Boca Juniors",
-          "Santos",
-          "Al-Hilal",
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "f5106312fbb1279e24f67c92": {
       "at": 1796167891,
       "provider": "groq",
@@ -4897,6 +4864,32 @@
         "competicion": [
           "Brasileirao",
           "Serie B"
+        ],
+        "ciudad": []
+      }
+    },
+    "6342724b7fba906db87621f7": {
+      "at": 1796348725,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Talleres golea a River 4-1",
+        "caption": "Talleres dio vuelta el partido que había comenzado perdiendo 1-0 con gol de Meloni, y luego Chiavassa, Gallard y Dávila anotaron para su equipo. Ortiz selló la goleada de penal. Con este resultado, Talleres jugará la final de Reserva ante Boca.",
+        "visual_subject": "",
+        "personas": [
+          "Ortiz",
+          "Chiavassa",
+          "Gallard",
+          "Dávila",
+          "Meloni"
+        ],
+        "clubes": [
+          "Talleres",
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Reserva"
         ],
         "ciudad": []
       }
