@@ -73,14 +73,16 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 2,
+      "attempts": 22,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2868,
-        2438
+        2438,
+        2856
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -132,7 +134,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -141,7 +143,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -175,7 +176,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,27 +336,6 @@
     }
   },
   "cache": {
-    "3e8f8df0c92baa1357d876ca": {
-      "at": 1796173392,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Hamilton pide cambios en circuito de Qatar",
-        "caption": "Lewis Hamilton solicitó modificaciones en el circuito de Qatar. La Fórmula 1 se disputó en un circuito con pocos adelantamientos después del récord en Las Vegas.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton",
-          "Pierre Gasly"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Qatar",
-          "Las Vegas"
-        ]
-      }
-    },
     "fd5476d22605aa666ea14f0c": {
       "at": 1796173394,
       "provider": "cloudflare",
@@ -4909,6 +4890,26 @@
         ],
         "competicion": null,
         "ciudad": "Buenos Aires"
+      }
+    },
+    "e6ed91e3c1ed51f78debebb6": {
+      "at": 1796421715,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Xabi Alonso respalda a Dibu Martínez tras críticas y 19 goles",
+        "caption": "Xabi Alonso, entrenador de Chelsea, confirmó que mantendrá en la alineación titular a Dibu Martínez pese a las críticas recibidas. El arquero, que ha concedido 19 goles en sus primeras nueve presentaciones con los Blues, fue señalado por la afición como responsable de los malos resultados. Alonso, sin embargo, aseguró que confía en Martínez y que el guardameta le salvará en el próximo enfrentamiento contra Liverpool. El debate se intensifica entre los seguidores, que exigen un cambio en la portería, y el cuerpo técnico, que defiende la continuidad del marplatense.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso",
+          "Dibu Martínez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
