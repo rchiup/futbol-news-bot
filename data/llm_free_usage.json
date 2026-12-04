@@ -2,8 +2,8 @@
   "date_utc": "2026-12-04",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 14,
+      "attempts": 22,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3810,
@@ -19,7 +19,8 @@
         3476,
         3436,
         3710,
-        2970
+        2970,
+        8535
       ],
       "quality": [
         85,
@@ -35,6 +36,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 7,
@@ -193,7 +195,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -229,6 +230,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -298,43 +300,6 @@
     }
   },
   "cache": {
-    "99b6374b670372c77c2d4e2b": {
-      "at": 1796171788,
-      "provider": "gemini",
-      "data": {
-        "headline": "Aleksandr Pavlovic lidera la goleada del Bayern Munich ante Hertha Berlin",
-        "caption": "El Bayern Munich superó 6-1 al Hertha Berlin en la DFB Pokal con un triplete de Aleksandr Pavlovic. El equipo de Vincent Kompany cortó una racha de tres partidos sin ganar y avanzó a los cuartos de final del torneo.",
-        "visual_subject": "Aleksandr Pavlovic",
-        "personas": [
-          "Aleksandr Pavlovic",
-          "Michael Olise",
-          "Joshua Kimmich",
-          "Kevin Sessa",
-          "Dayot Upamecano",
-          "Vincent Kompany",
-          "Niklas Kolbe",
-          "Marius Gersbeck",
-          "Alexander Rossing-Lelesiit",
-          "Luis Díaz",
-          "Sebastian Gronning",
-          "Tom Bischof",
-          "Harry Kane"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Hertha Berlin",
-          "Cologne",
-          "Hamburg",
-          "Lille"
-        ],
-        "competicion": [
-          "DFB Pokal",
-          "Bundesliga",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "560e8f9a8b2fea223aa3be85": {
       "at": 1796171789,
       "provider": "gemini",
@@ -4914,6 +4879,26 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "6b6562385ea79c384c91d537": {
+      "at": 1796386552,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van Dijk organiza visita al museo de Liverpool",
+        "caption": "Virgil van Dijk, capitán del Liverpool, organizó una visita al museo del club para el equipo. La visita incluyó una educación sobre la tragedia de Hillsborough y la exposición de las seis Copas de Europa ganadas por el club. Van Dijk espera que los jugadores nuevos se inspiren en la historia del club y aprendan sobre su conexión con la ciudad. La visita también incluyó una presentación sobre el trabajo benéfico del LFC Foundation en la comunidad local.",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
