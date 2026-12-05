@@ -2,11 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 41,
+      "attempts": 58,
+      "success": 42,
       "failures": 0,
       "latencies_ms": [
-        2835,
         3512,
         2363,
         2676,
@@ -35,10 +34,10 @@
         5134,
         3220,
         3011,
-        4585
+        4585,
+        2213
       ],
       "quality": [
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -245,7 +245,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -277,7 +276,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -346,28 +346,6 @@
     }
   },
   "cache": {
-    "eeb472934727f66a82df5d2f": {
-      "at": 1796203555,
-      "provider": "groq",
-      "data": {
-        "headline": "Max Verstappen cierra cuarto en Qatar y asegura subcampeonato 2026",
-        "caption": "Max Verstappen logró el cuarto puesto en el Gran Premio de Qatar, a 1,2 segundos de Oscar Piastri. Con ese resultado consolida el subcampeonato de pilotos 2026 y evidencia debilidades del RB22 pese a igualdad de neumáticos.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Oscar Piastri"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": [
-          "Qatar"
-        ]
-      }
-    },
     "f14fdf885a7a1f504b0b8dca": {
       "at": 1796205333,
       "provider": "groq",
@@ -4980,6 +4958,27 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "2cba0bd9d189c4f83ea727eb": {
+      "at": 1796504603,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y Platense compensan huella de carbono",
+        "caption": "El partido entre Boca y Platense en la Copa Argentina incorporó medidas para reducir su impacto ambiental. El encuentro, disputado en Santiago del Estero, recibió un certificado de Créditos de Carbono Voluntarios por las emisiones generadas. Esta iniciativa busca equilibrar el daño ambiental causado por el evento.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Santiago del Estero"
+        ]
       }
     }
   }
