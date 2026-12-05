@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
-      "success": 6,
+      "attempts": 7,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -11,7 +11,8 @@
         3203,
         2825,
         4705,
-        5601
+        5601,
+        3710
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         100,
         100,
         85,
-        70
+        70,
+        85
       ],
       "rejections": 0
     },
@@ -176,7 +178,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -210,6 +211,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -284,29 +286,6 @@
     }
   },
   "cache": {
-    "bde0ec1727e988844526a3e5": {
-      "at": 1796174899,
-      "provider": "groq",
-      "data": {
-        "headline": "Estudiantes despide a Fernando Muslera tras final de la Libertadores",
-        "caption": "Fernando Muslera confirmó que su último partido como profesional fue la derrota 1-0 ante Palmeiras en la final de la Copa Libertadores. Estudiantes le rindió un emotivo homenaje, recordando sus 65 partidos, 22 vallas invictas y los tres títulos que conquistó con el club.",
-        "visual_subject": "Fernando Muslera",
-        "personas": [
-          "Fernando Muslera"
-        ],
-        "clubes": [
-          "Estudiantes",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Torneo Clausura",
-          "Trofeo de Campeones",
-          "Supercopa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "6976d7dfa6a077a1c657f8b2": {
       "at": 1796174901,
       "provider": "cloudflare",
@@ -4859,6 +4838,24 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "aefac89f1eb8219353f6d3d8": {
+      "at": 1796466208,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La F1 cierra temporada en Abu Dhabi",
+        "caption": "La F1 ha cerrado su temporada en Abu Dhabi, con una carrera que ha dejado una sensación de agotamiento y nostalgia. La pista de Abu Dhabi ha sido el escenario final de la temporada 2026, después de que los grandes premios del curso ya estuvieran decididos desde hacía tiempo. La carrera ha sido un cierre emotivo para la temporada, con un festival de adelantamientos y una puesta en escena espectacular. La temporada se ha alargado más de la cuenta, después de las citas de Qatar y Abu Dhabi.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
         ]
       }
     }
