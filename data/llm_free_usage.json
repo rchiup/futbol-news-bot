@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 11,
+      "attempts": 26,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -87,7 +87,8 @@
         2778,
         2420,
         2027,
-        2234
+        2234,
+        2045
       ],
       "quality": [
         85,
@@ -100,6 +101,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 14,
@@ -164,7 +166,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -198,6 +199,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -359,24 +361,6 @@
     }
   },
   "cache": {
-    "41160707a9c14d32f62a49ba": {
-      "at": 1796209505,
-      "provider": "groq",
-      "data": {
-        "headline": "Barcelona olvida intento fallido por Julián Álvarez",
-        "caption": "Los hinchas del Barça han dejado atrás la frustrante puja fallida por Julián Álvarez del Atlético de Madrid. La operación se cerró tres meses después del cierre del mercado y ahora la afición se concentra en otros objetivos.",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Atlético Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "082a921e0d752511148fc1d6": {
       "at": 1796210755,
       "provider": "groq",
@@ -4973,6 +4957,26 @@
         "clubes": [
           "Barcelona",
           "Celta de Vigo"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "1321207362819b69afdc1fa5": {
+      "at": 1796510018,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Raphinha celebra su centésimo gol con Barcelona",
+        "caption": "Raphinha, delantero del Barcelona, anotó su gol número 100 con el club catalán. El gol, que se sumó a su cuenta en LaLiga, consolida su legado como uno de los brasileños más destacados del equipo. En el artículo de ESPN se repasan sus cinco mejores remates, destacando la variedad y calidad de sus jugadas.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha"
+        ],
+        "clubes": [
+          "Barcelona"
         ],
         "competicion": [
           "LaLiga"
