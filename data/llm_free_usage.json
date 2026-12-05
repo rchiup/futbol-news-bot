@@ -2,11 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 51,
-      "success": 39,
+      "attempts": 52,
+      "success": 40,
       "failures": 0,
       "latencies_ms": [
-        2478,
         2587,
         2835,
         3512,
@@ -35,10 +34,10 @@
         3944,
         3249,
         5134,
-        3220
+        3220,
+        3011
       ],
       "quality": [
-        100,
         85,
         100,
         85,
@@ -67,7 +66,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 12,
       "last_error": "content_rejected"
@@ -238,7 +238,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -273,6 +272,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -346,41 +346,6 @@
     }
   },
   "cache": {
-    "a0ea268c020244000b86e0aa": {
-      "at": 1796202993,
-      "provider": "groq",
-      "data": {
-        "headline": "Mimi Xu, la británica de 19 años, llama a Duke \"Hogwarts\"",
-        "caption": "Mimi Xu, quien jugó en el cuadro principal de Wimbledon en 2025 y 2026, está cursando su primer semestre en la Universidad de Duke y describe el campus como \"Hogwarts\". Su experiencia se suma a la creciente tendencia de jugadoras británicas que optan por el circuito universitario estadounidense para impulsar sus carreras profesionales.",
-        "visual_subject": "Mimi Xu",
-        "personas": [
-          "Mimi Xu",
-          "Cameron Norrie",
-          "Arthur Fery",
-          "Joe Salisbury",
-          "Neal Skupski",
-          "Lloyd Glasspool",
-          "Henry Patten",
-          "Jeremy Bates",
-          "Emma Navarro",
-          "Danielle Collins",
-          "Katie Boulter",
-          "Harriet Dart"
-        ],
-        "clubes": [
-          "Duke University"
-        ],
-        "competicion": [
-          "Wimbledon",
-          "US Open",
-          "NCAA Division I women's championship"
-        ],
-        "ciudad": [
-          "Swansea",
-          "North Carolina"
-        ]
-      }
-    },
     "c2e2c12ec260853ae2e58139": {
       "at": 1796202994,
       "provider": "groq",
@@ -4986,6 +4951,26 @@
         ],
         "clubes": [
           "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b8bb61ee14ddee8b06efbd8b": {
+      "at": 1796499818,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cole Palmer supera a sus compañeros de Chelsea",
+        "caption": "Cole Palmer ha marcado al menos un gol en la Premier League contra cada equipo del Big Six, superando casi al resto de su equipo combinado. Ha anotado 11 goles, mientras que el resto de su equipo ha marcado 12 goles en total. Palmer se convierte en uno de los jugadores más destacados de Chelsea en partidos contra los equipos más fuertes de la liga.",
+        "visual_subject": "Cole Palmer",
+        "personas": [
+          "Cole Palmer"
+        ],
+        "clubes": [
+          "Chelsea"
         ],
         "competicion": [
           "Premier League"
