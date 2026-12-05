@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 22,
+      "attempts": 31,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -27,7 +27,8 @@
         2633,
         3795,
         9939,
-        3393
+        3393,
+        2385
       ],
       "quality": [
         100,
@@ -51,6 +52,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 8,
@@ -226,7 +228,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -255,6 +256,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -326,29 +328,6 @@
     }
   },
   "cache": {
-    "ec644d6eb8ab682d0751f518": {
-      "at": 1796177975,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Lautaro Martínez no anota en Serie A, Argentina gana.",
-        "caption": "En la jornada 13 de la Serie A ningún futbolista italiano marcó un gol durante toda la partida. Los 22 tantos fueron obra de jugadores extranjeros, entre ellos Lautaro Martínez y Matías Soulé. Argentina fue el país con mayor cantidad de tantos, superando a la Bundesliga en porcentaje de goles.",
-        "visual_subject": "Lautaro Martínez",
-        "personas": [
-          "Lautaro Martínez",
-          "Matías Soulé",
-          "Nicolás Paz",
-          "Santiago Castro",
-          "Marcus Thuram",
-          "Adrien Rabiot",
-          "Roberto Mancini"
-        ],
-        "clubes": [
-          "Genoa"
-        ],
-        "competicion": "Serie A",
-        "ciudad": "Genoa"
-      }
-    },
     "659febfa3b37233970e37bb9": {
       "at": 1796178023,
       "provider": "openrouter",
@@ -4882,6 +4861,25 @@
         "ciudad": [
           "Molineux"
         ]
+      }
+    },
+    "5397c81f4c4ffbaed86cbb35": {
+      "at": 1796493439,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Dixon Arroyo elogia a Messi",
+        "caption": "Dixon Arroyo, ex compañero de Lionel Messi en el Inter Miami, describió su experiencia jugando con él. Arroyo recordó la etapa que compartieron en el equipo y se deshizo en elogios hacia Messi, comparándolo con Gokú. El ecuatoriano destacó la habilidad y el talento de Messi en el campo.",
+        "visual_subject": "Dixon Arroyo",
+        "personas": [
+          "Dixon Arroyo",
+          "Lionel Messi"
+        ],
+        "clubes": [
+          "Inter Miami"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
