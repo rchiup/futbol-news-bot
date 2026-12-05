@@ -2,11 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 44,
-      "success": 33,
+      "attempts": 45,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        2825,
         4705,
         5601,
         3710,
@@ -35,10 +34,10 @@
         10345,
         4454,
         4553,
-        5518
+        5518,
+        3135
       ],
       "quality": [
-        100,
         85,
         70,
         85,
@@ -67,7 +66,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 11,
       "last_error": "content_rejected"
@@ -238,7 +238,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -275,7 +274,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -344,27 +344,6 @@
     }
   },
   "cache": {
-    "283cdf1a31c88a8f98e1b2f5": {
-      "at": 1796192913,
-      "provider": "groq",
-      "data": {
-        "headline": "EE.UU. pierde 1-0 ante Jamaica y cae en el ranking",
-        "caption": "Estados Unidos cayó 1-0 ante Jamaica en la semifinal del Campeonato Concacaf W, la primera victoria de las Reggae Girlz sobre las americanas. El revés hizo que EE.UU. descendiera al cuarto puesto del ranking FIFA, justo antes del sorteo del Mundial 2027 el 11 de diciembre.",
-        "visual_subject": "",
-        "personas": [
-          "Emma Hayes",
-          "Sophia Wilson"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Concacaf W Championship",
-          "FIFA Women's World Cup"
-        ],
-        "ciudad": [
-          "Mansfield"
-        ]
-      }
-    },
     "078686456f372303579ff205": {
       "at": 1796193828,
       "provider": "groq",
@@ -4968,6 +4947,28 @@
           "Brighton",
           "Bournemouth",
           "Forest"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "3e229a1d5537d0f4c6dc68cd": {
+      "at": 1796497313,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Fernández es titular en Brentford vs Manchester City",
+        "caption": "Enzo Fernández jugará desde el inicio con Manchester City en su partido contra Brentford por la Premier League. El equipo busca acercarse al líder Arsenal en la tabla de posiciones. La partida se lleva a cabo en este momento y se puede seguir en vivo.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Brentford",
+          "Manchester City",
+          "Arsenal"
         ],
         "competicion": [
           "Premier League"
