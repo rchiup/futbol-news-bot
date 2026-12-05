@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 17,
-      "success": 11,
+      "attempts": 18,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -16,7 +16,8 @@
         2031,
         3483,
         2478,
-        2587
+        2587,
+        2835
       ],
       "quality": [
         100,
@@ -29,7 +30,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -98,7 +100,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -195,7 +197,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -233,7 +234,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -302,32 +304,6 @@
     }
   },
   "cache": {
-    "58da12f057e4f0f6f5a40a21": {
-      "at": 1796176893,
-      "provider": "groq",
-      "data": {
-        "headline": "Nicky Butt critica a Lisandro Martínez tras derrota 4-0",
-        "caption": "Nicky Butt, exdelantero del Manchester United, reprochó a Lisandro Martínez que abandonó el campo mirando a la afición tras la derrota 4-0 ante Brentford. El United, con solo una victoria en 12 jornadas, busca reaccionar este miércoles en St. James Park contra Newcastle.",
-        "visual_subject": "Nicky Butt",
-        "personas": [
-          "Nicky Butt",
-          "Lisandro Martínez"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Brentford",
-          "Newcastle United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "London",
-          "Newcastle"
-        ]
-      }
-    },
     "8da5583c7cd33ac0ca2aed45": {
       "at": 1796176895,
       "provider": "groq",
@@ -4851,6 +4827,26 @@
         ],
         "ciudad": [
           "Abu Dhabi"
+        ]
+      }
+    },
+    "a7db7878f55754687bf27f67": {
+      "at": 1796474510,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Agostina Hein gana bronce en Pekín",
+        "caption": "Agostina Hein, la joven argentina de 18 años, se subió al podio de los 400 metros combinados en el Mundial de Pekín al obtener el bronce. Logró su sexto récord sudamericano en la competencia y quedó a solo una centésima de la medalla de plata y 30 centésimas del oro.",
+        "visual_subject": "Agostina Hein",
+        "personas": [
+          "Agostina Hein"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de Pekín"
+        ],
+        "ciudad": [
+          "Pekín"
         ]
       }
     }
