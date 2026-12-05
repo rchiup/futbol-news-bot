@@ -2,15 +2,17 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3163,
         4249,
-        3203
+        3203,
+        2825
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -170,7 +172,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -207,6 +208,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -278,30 +280,6 @@
     }
   },
   "cache": {
-    "66cde193ed9353aa3cd30b9e": {
-      "at": 1796173871,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Germán Portanova celebra victoria de Argentina sobre Alemania",
-        "caption": "La Selección Argentina femenina venció 2-1 a Alemania en un amistoso. El entrenador Germán Portanova destacó que es una de las mejores victorias de su carrera. El equipo se prepara para enfrentar a Uruguay el próximo viernes.",
-        "visual_subject": "Germán Portanova",
-        "personas": [
-          "Germán Portanova",
-          "Agostina Holzheier",
-          "Maricel Pereyra",
-          "Sjoeke Nüsken"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenino 2027",
-          "Copa del Mundo"
-        ],
-        "ciudad": [
-          "La Plata",
-          "Barracas"
-        ]
-      }
-    },
     "a2d51ef50f58b237e8710e40": {
       "at": 1796173874,
       "provider": "cloudflare",
@@ -4843,6 +4821,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "9031b348581dc5515229536f": {
+      "at": 1796446305,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lu Dort se lesiona el hombro en victoria de Hawks",
+        "caption": "Lu Dort, guardia de los Hawks, sufrió una contusión en el hombro izquierdo durante el primer cuarto de la victoria de Atlanta sobre Philadelphia en los cuartos de final de la NBA Cup el viernes por la noche. El incidente ocurrió en el transcurso del partido, que finalmente ganaron los Hawks. La lesión se produjo en un momento clave del encuentro.",
+        "visual_subject": "Lu Dort",
+        "personas": [
+          "Lu Dort"
+        ],
+        "clubes": [
+          "Hawks",
+          "Philadelphia"
+        ],
+        "competicion": [
+          "NBA Cup"
+        ],
+        "ciudad": [
+          "Atlanta",
+          "Philadelphia"
+        ]
       }
     }
   }
