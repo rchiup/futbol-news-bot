@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 22,
-      "success": 16,
+      "attempts": 23,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -21,7 +21,8 @@
         3512,
         2363,
         2676,
-        3012
+        3012,
+        3972
       ],
       "quality": [
         100,
@@ -39,7 +40,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -204,7 +206,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -239,6 +240,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -312,24 +314,6 @@
     }
   },
   "cache": {
-    "c86b53f8ead69d8b1f356753": {
-      "at": 1796177442,
-      "provider": "groq",
-      "data": {
-        "headline": "Mourinho pide justicia para Bellingham tras segunda amarilla",
-        "caption": "José Mourinho, director técnico del Real Madrid, ha exigido que se haga justicia por la expulsión de Jude Bellingham tras recibir su segunda amarilla. El club busca que la sanción sea revisada antes del próximo compromiso de liga.",
-        "visual_subject": "Mourinho",
-        "personas": [
-          "José Mourinho",
-          "Jude Bellingham"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c7c5b2d66c5184874a594def": {
       "at": 1796177703,
       "provider": "openrouter",
@@ -4846,6 +4830,31 @@
         "clubes": [
           "Manchester United",
           "Coventry",
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9395f93e9c52003ad4b73ff7": {
+      "at": 1796482180,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso supera a su ex equipo",
+        "caption": "Xabi Alonso dirigió a Chelsea a una victoria dominante sobre Liverpool, su ex equipo. La expulsión de Bradley Barcola en el segundo tiempo facilitó la tarea para los blues, quienes anotaron tres goles. Alonso tomó decisiones tácticas acertadas, como poner a Moisés Caicedo en el mediocampo y a Josh Acheampong en la defensa central. Liverpool fue superado en todos los aspectos del juego y se vio afectado por la ineffectividad de su delantera, con Alexander Isak como un jugador irrelevante antes de ser reemplazado.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso",
+          "Bradley Barcola",
+          "Moisés Caicedo",
+          "Josh Acheampong",
+          "Alexander Isak"
+        ],
+        "clubes": [
           "Chelsea",
           "Liverpool"
         ],
