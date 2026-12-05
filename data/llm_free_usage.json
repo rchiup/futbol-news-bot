@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
+      "attempts": 32,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -112,21 +112,23 @@
         85,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2942,
         2199,
         1782,
-        1082
+        1082,
+        1257
       ],
       "quality": [
         70,
+        85,
         85,
         85,
         85
@@ -167,14 +169,13 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -210,7 +211,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -219,7 +221,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -255,6 +256,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -371,29 +373,6 @@
     }
   },
   "cache": {
-    "959eca4793e3fad86bebc43e": {
-      "at": 1796221854,
-      "provider": "groq",
-      "data": {
-        "headline": "Atlético Mineiro necesita ganar a Bahía para buscar Libertadores",
-        "caption": "Atlético Mineiro, tras caer ante Boca en la final de la Sudamericana, debe vencer a Bahía en la última fecha del Brasileirão. El conjunto lleva una racha de 10 partidos sin triunfos y depende también de resultados ajenos para clasificar a la Libertadores.",
-        "visual_subject": "Eduardo Domínguez",
-        "personas": [
-          "Eduardo Domínguez"
-        ],
-        "clubes": [
-          "Atlético Mineiro",
-          "Boca",
-          "Bahía"
-        ],
-        "competicion": [
-          "Sudamericana",
-          "Brasileirão",
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "ba164be768993a279438d2a9": {
       "at": 1796228855,
       "provider": "groq",
@@ -5016,6 +4995,45 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "417032db3fb26b531891eb7d": {
+      "at": 1796513512,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Raphinha alcanza cien goles en Barcelona con doblete ante Celta Vigo",
+        "caption": "Raphinha llegó a la cifra de 100 goles en 196 partidos oficiales con Barcelona tras anotar dos veces en la victoria por 4-1 sobre Celta Vigo. El delantero brasileño suma 21 tantos en 15 encuentros de LaLiga, consolidando el liderato de su equipo con nueve puntos de ventaja. El compromiso contó con el regreso goleador de Gavi tras 18 meses de inactividad, mientras que Lamine Yamal fue baja por una lesión en el isquiotibial.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha",
+          "Gavi",
+          "Anthony Gordon",
+          "Lamine Yamal",
+          "Rodri",
+          "Marcos Alonso",
+          "Karim Adeyemi",
+          "Joan García",
+          "Javi Rueda",
+          "Cancelo",
+          "Andrei Radu",
+          "Fermín López",
+          "Williot Swedberg",
+          "José María Sánchez Martínez"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Celta Vigo",
+          "Real Madrid",
+          "Athletic Bilbao"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Barcelona",
+          "Bilbao"
+        ]
       }
     }
   }
