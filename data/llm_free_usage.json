@@ -2,22 +2,24 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 5,
+      "attempts": 6,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3163,
         4249,
         3203,
         2825,
-        4705
+        4705,
+        5601
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        85
+        85,
+        70
       ],
       "rejections": 0
     },
@@ -174,7 +176,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -209,6 +210,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -282,36 +284,6 @@
     }
   },
   "cache": {
-    "e7e19bf779d3bee75ae97e7a": {
-      "at": 1796173877,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "La Liga Profesional confirma calendario para semifinales del Clausura",
-        "caption": "River e Independiente se enfrentarán el domingo 6 de diciembre a las 19.00, mientras que Rosario Central y Boca lo harán a las 22.00. Los ganadores se medirán en la final el sábado 12 de diciembre.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Independiente",
-          "Rosario Central",
-          "Boca",
-          "Instituto",
-          "Vélez",
-          "Barracas Central",
-          "Gimnasia",
-          "Platense"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Córdoba",
-          "La Plata",
-          "Santa Fe"
-        ]
-      }
-    },
     "bde0ec1727e988844526a3e5": {
       "at": 1796174899,
       "provider": "groq",
@@ -4857,6 +4829,36 @@
         "ciudad": [
           "París",
           "Liverpool"
+        ]
+      }
+    },
+    "a6474425e198fc7b47f19189": {
+      "at": 1796457843,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "De Zerbi busca ofrecer esperanza al Tottenham antes del partido contra Arsenal",
+        "caption": "Roberto De Zerbi, entrenador del Tottenham, conoce la emoción de ver a su equipo ganar el derbi contra Arsenal. En mayo de 2022, De Zerbi asistió como fanático al partido en el que el Tottenham ganó 3-0. Ahora, busca repetir esa victoria desde el banquillo. Mikel Arteta, entrenador de Arsenal, tiene un récord dominante en el derbi, con 7 victorias y 1 empate en los últimos 8 partidos. De Zerbi ha estado trabajando en forjar un equipo con estilo y solidez, y aunque el Tottenham empató 1-1 con Fulham en su último partido, muestra signos de mejora.",
+        "visual_subject": "Roberto De Zerbi",
+        "personas": [
+          "Roberto De Zerbi",
+          "Mikel Arteta",
+          "Antonio Conte",
+          "Harry Kane",
+          "Son Heung-min"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Arsenal",
+          "Shakhtar Donetsk",
+          "Brighton",
+          "Marseille"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
