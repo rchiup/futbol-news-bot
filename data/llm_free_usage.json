@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
-      "success": 15,
+      "attempts": 31,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -91,7 +91,8 @@
         2045,
         3528,
         3843,
-        1759
+        1759,
+        2092
       ],
       "quality": [
         85,
@@ -108,7 +109,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -169,7 +171,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -207,6 +208,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -369,21 +371,6 @@
     }
   },
   "cache": {
-    "27a9e706165d32dc8da4f3bb": {
-      "at": 1796220134,
-      "provider": "groq",
-      "data": {
-        "headline": "Scotland pierde 0-2 ante Sweden en ida del repechaje mundial",
-        "caption": "Scotland cayó 0-2 frente a Sweden en el partido de ida del repechaje para la Copa del Mundo femenina. El resultado deja a la escuadra escocesa con una tarea difícil para el segundo encuentro en Suecia. El duelo se disputó en suelo escocés.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "World Cup play-off"
-        ],
-        "ciudad": []
-      }
-    },
     "959eca4793e3fad86bebc43e": {
       "at": 1796221854,
       "provider": "groq",
@@ -5008,6 +4995,27 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "7d2da2ef9eb7b8dbd5d7f1cd": {
+      "at": 1796513022,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mostaza Merlo asegura que River será campeón del Clausura",
+        "caption": "Mostaza Merlo, ex entrenador y asesor del fútbol formativo del Millonario, declaró que River será campeón del Clausura. La frase se pronunció antes de la semifinal contra Independiente, generando expectativas y críticas entre los hinchas rivales. Su pronóstico, sin respaldo de resultados actuales, alimenta el debate sobre la presión mediática en el club.",
+        "visual_subject": "Mostaza Merlo",
+        "personas": [
+          "Mostaza Merlo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Independiente"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
