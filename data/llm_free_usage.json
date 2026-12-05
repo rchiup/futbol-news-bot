@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 19,
+      "attempts": 28,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -24,7 +24,8 @@
         3012,
         3972,
         2769,
-        2633
+        2633,
+        3795
       ],
       "quality": [
         100,
@@ -44,6 +45,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -116,7 +118,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -212,7 +214,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -251,7 +252,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -320,25 +322,6 @@
     }
   },
   "cache": {
-    "42dc1c2d4f7383447036ee22": {
-      "at": 1796177746,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Markus Krosche será el nuevo CEO de fútbol del AC Milan",
-        "caption": "Markus Krosche será el nuevo CEO de fútbol del AC Milan. El exdirector deportivo de Leipzig y Eintracht Frankfurt llega al club italiano para liderar esa área.",
-        "visual_subject": "Markus Krosche",
-        "personas": [
-          "Markus Krosche"
-        ],
-        "clubes": [
-          "AC Milan",
-          "Leipzig",
-          "Eintracht Frankfurt"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "836ade58bfa03f7740ae2d25": {
       "at": 1796177930,
       "provider": "openrouter",
@@ -4850,6 +4833,32 @@
         ],
         "ciudad": [
           "Manchester"
+        ]
+      }
+    },
+    "6a2d08715941abaa246af85e": {
+      "at": 1796489734,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Xabi Alonso elogia a Caicedo",
+        "caption": "Xabi Alonso destacó la importancia de Moises Caicedo en la victoria de Chelsea sobre Liverpool. Caicedo anotó el primer gol y fue fundamental en el triunfo. Alonso lo considera uno de los mejores mediocampistas del mundo. El técnico español destacó la conexión entre Caicedo y el resto del equipo.",
+        "visual_subject": "Moises Caicedo",
+        "personas": [
+          "Xabi Alonso",
+          "Moises Caicedo",
+          "Jermain Defoe",
+          "Romeo Lavia"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
