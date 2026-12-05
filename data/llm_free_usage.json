@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 10,
+      "attempts": 16,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -15,7 +15,8 @@
         3710,
         2031,
         3483,
-        2478
+        2478,
+        2587
       ],
       "quality": [
         100,
@@ -27,13 +28,14 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -46,7 +48,7 @@
         85,
         85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -99,7 +101,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -137,7 +138,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -191,8 +193,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -229,6 +229,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -298,38 +300,6 @@
     }
   },
   "cache": {
-    "b0b773db7a27eff97e871728": {
-      "at": 1796174920,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Travis Binnion es el nuevo entrenador de Blackpool",
-        "caption": "El ex entrenador de Manchester United reemplaza a Ian Evatt, quien fue despedido el mes pasado. Blackpool se encuentra en el puesto 20 de la League One, a un punto de la zona de descenso. Binnion debutará como entrenador en el partido de la FA Cup contra Salisbury el domingo.",
-        "visual_subject": "Travis Binnion",
-        "personas": [
-          "Travis Binnion",
-          "Ian Evatt",
-          "Michael Carrick",
-          "Kobbie Mainoo",
-          "Alejandro Garnacho",
-          "Darren Fletcher"
-        ],
-        "clubes": [
-          "Blackpool",
-          "Manchester United",
-          "Sheffield United",
-          "Luton",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "League One",
-          "FA Cup"
-        ],
-        "ciudad": [
-          "Blackpool",
-          "Manchester"
-        ]
-      }
-    },
     "e1f9ebb3dc40d5707bacda36": {
       "at": 1796175865,
       "provider": "cloudflare",
@@ -4853,6 +4823,29 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1040270bbaa1d3e7d3ebe97e": {
+      "at": 1796471507,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gustavo Velázquez detalla seguridad para Rosario Central vs Boca",
+        "caption": "Gustavo Velázquez, coordinador de Seguridad Deportiva y Eventos Masivos de Santa Fe, explicó el operativo de seguridad para el partido entre Rosario Central y Boca. El encuentro es la semifinal del Clausura y se espera un gran despliegue para garantizar la seguridad de los asistentes. Velázquez proporcionó detalles sobre el horario de apertura del estadio y otras medidas de seguridad.",
+        "visual_subject": "Gustavo Velázquez",
+        "personas": [
+          "Gustavo Velázquez"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Santa Fe"
+        ]
       }
     }
   }
