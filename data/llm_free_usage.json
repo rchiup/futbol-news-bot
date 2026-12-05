@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 10,
-      "success": 7,
+      "attempts": 11,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -12,7 +12,8 @@
         2825,
         4705,
         5601,
-        3710
+        3710,
+        2031
       ],
       "quality": [
         100,
@@ -21,7 +22,8 @@
         100,
         85,
         70,
-        85
+        85,
+        100
       ],
       "rejections": 3,
       "last_error": "content_rejected"
@@ -86,7 +88,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -186,7 +188,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -221,7 +222,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -290,41 +292,6 @@
     }
   },
   "cache": {
-    "968eb6d0d17d2652c0867843": {
-      "at": 1796174905,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Pablo Dóvalo dirigirá Colón-Tristán Suárez",
-        "caption": "Pablo Dóvalo será el árbitro de la semifinal entre Colón y Tristán Suárez. Ambos equipos tienen un historial negativo con el arbitraje de Dóvalo, quien ha dirigido 14 partidos de Colón con solo 2 victorias y 15 partidos de Tristán Suárez con 4 victorias.",
-        "visual_subject": "Pablo Dóvalo",
-        "personas": [
-          "Pablo Dóvalo"
-        ],
-        "clubes": [
-          "Colón",
-          "Tristán Suárez",
-          "Rosario Central",
-          "Barracas Central",
-          "River",
-          "Lanús",
-          "Atlanta",
-          "Chacarita",
-          "Maipú",
-          "Temperley",
-          "Chaco For Ever",
-          "San Telmo",
-          "Acassuso",
-          "Independiente"
-        ],
-        "competicion": [
-          "Primera Nacional",
-          "Liga Profesional",
-          "Torneo Clausura",
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "a41c33f2872cbf9add77b766": {
       "at": 1796174907,
       "provider": "cloudflare",
@@ -4864,6 +4831,23 @@
           "Laguna Paiva",
           "Santa Fe"
         ]
+      }
+    },
+    "2d58b43616fe150c587628de": {
+      "at": 1796468005,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cristiano Ronaldo se acerca a los mil goles",
+        "caption": "Cristiano Ronaldo dio otro paso hacia una cifra histórica de tantos. El jugador se expresó sobre su objetivo y la chance de jugar con su hijo Junior. Aseguró que el momento de jugar con su hijo llegará.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo",
+          "Junior"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
