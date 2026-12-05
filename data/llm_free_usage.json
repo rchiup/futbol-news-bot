@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
-      "success": 21,
+      "attempts": 30,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -26,7 +26,8 @@
         2769,
         2633,
         3795,
-        9939
+        9939,
+        3393
       ],
       "quality": [
         100,
@@ -49,7 +50,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -216,7 +218,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -254,6 +255,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -324,28 +326,6 @@
     }
   },
   "cache": {
-    "ed06a4792eaf444dd0405fb3": {
-      "at": 1796177953,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Yamal y Raphinha anotan 43 de 56 goles del Barcelona",
-        "caption": "Yamal y Raphinha han marcado 43 de los 56 goles del Barcelona. Son los futbolistas con más participaciones directas en goles de las cinco ligas más importantes del Viejo Continente.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal",
-          "Raphinha"
-        ],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [
-          "Europa"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "ec644d6eb8ab682d0751f518": {
       "at": 1796177975,
       "provider": "openrouter",
@@ -4875,6 +4855,32 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "3c4c9d907d9e130ced6157dc": {
+      "at": 1796492026,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wolves derrotan a Southampton y lideran el Championship",
+        "caption": "Wolves se impusieron 4-1 a Southampton en Molineux, con goles de Jack Stephens en propia puerta, Mateus Mané, Adam Armstrong y Fer López. El equipo ahora lleva 10 partidos sin perder y ha ganado cinco de forma consecutiva en casa. La victoria permitió a Wolves alcanzar el primer lugar en el Championship por primera vez esta temporada.",
+        "visual_subject": "Fer López",
+        "personas": [
+          "Jack Stephens",
+          "Mateus Mané",
+          "Adam Armstrong",
+          "Fer López"
+        ],
+        "clubes": [
+          "Wolves",
+          "Southampton"
+        ],
+        "competicion": [
+          "Championship"
+        ],
+        "ciudad": [
+          "Molineux"
         ]
       }
     }
