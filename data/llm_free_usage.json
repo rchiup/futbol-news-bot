@@ -1,153 +1,20 @@
 {
-  "date_utc": "2026-12-04",
+  "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 41,
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        3436,
-        3710,
-        2970,
-        8535,
-        2257,
-        4697,
-        2948,
-        2656,
-        2465,
-        15139,
-        5513,
-        3458,
-        2658,
-        3113,
-        3356,
-        3153,
-        13036,
-        2582,
-        3274,
-        4050,
-        2956,
-        3369,
-        2546,
-        2893,
-        4621,
-        2119,
-        3978,
-        3544,
-        2661,
-        2792
+        3163
       ],
       "quality": [
-        85,
-        100,
-        85,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85
+        100
       ],
-      "rejections": 19,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 30,
-      "success": 8,
-      "failures": 0,
-      "latencies_ms": [
-        2868,
-        2438,
-        2856,
-        5070,
-        2129,
-        3145,
-        2397,
-        2261
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85
-      ],
-      "rejections": 22,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 5,
-      "success": 3,
-      "failures": 0,
-      "latencies_ms": [
-        3356,
-        3233,
-        2023
-      ],
-      "quality": [
-        85,
-        85,
-        85
-      ],
-      "rejections": 2,
-      "last_error": "content_rejected"
-    },
-    "openrouter": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1796392884
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 0
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -246,7 +113,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -282,7 +148,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -349,25 +216,6 @@
     }
   },
   "cache": {
-    "187f8ea93093ea8513835b32": {
-      "at": 1796173866,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Toto Wolff critica a accionistas de Cadillac F1",
-        "caption": "Toto Wolff carga contra los accionistas de Cadillac F1, afirmando que todo es espectáculo y nada de fondo. La polémica surge casi un año después del debut de Cadillac en la Fórmula 1. La venta de acciones del equipo estadounidense ha vuelto a poner en el centro de atención a la undécima escudería.",
-        "visual_subject": "Toto Wolff",
-        "personas": [
-          "Toto Wolff"
-        ],
-        "clubes": [
-          "Cadillac F1"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "4ac287c8b96d5673f99fcc10": {
       "at": 1796173868,
       "provider": "cloudflare",
@@ -4908,6 +4756,28 @@
         ],
         "competicion": "Bundesliga",
         "ciudad": ""
+      }
+    },
+    "36e4f0e5baa8d1d24f3343c2": {
+      "at": 1796429632,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Malik Monk se pierde partido por tobillo",
+        "caption": "Malik Monk, guardia de los Sacramento Kings, atribuyó a un tobillo ajustado su ausencia en el partido contra los New Orleans Pelicans, pese a que el entrenador Doug Christie le pidió que entrara. Esto ocurrió un día antes de que Christie fuera despedido como entrenador. Monk habló con reporteros sobre el incidente.",
+        "visual_subject": "Malik Monk",
+        "personas": [
+          "Malik Monk",
+          "Doug Christie"
+        ],
+        "clubes": [
+          "Sacramento Kings",
+          "New Orleans Pelicans"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": []
       }
     }
   }
