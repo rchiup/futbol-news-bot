@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 12,
+      "attempts": 19,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -17,7 +17,8 @@
         3483,
         2478,
         2587,
-        2835
+        2835,
+        3512
       ],
       "quality": [
         100,
@@ -31,7 +32,8 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -196,7 +198,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -235,6 +236,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -304,29 +306,6 @@
     }
   },
   "cache": {
-    "8da5583c7cd33ac0ca2aed45": {
-      "at": 1796176895,
-      "provider": "groq",
-      "data": {
-        "headline": "Mourinho defiende a Jude Bellingham tras expulsión en derrota 2-1 ante Alavés",
-        "caption": "Mourinho afirmó que Bellingham nunca le mentiría tras la roja que le dejó fuera en la derrota 2-1 de Real Madrid ante el Alavés. El inglés, con cinco goles y cuatro asistencias en 14 partidos, apelará la sanción y espera estar disponible para el próximo duelo contra la Real Sociedad.",
-        "visual_subject": "Jude Bellingham",
-        "personas": [
-          "Jude Bellingham",
-          "Jose Mourinho",
-          "Cesar Soto Grado"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Alavés",
-          "Real Sociedad"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
     "16971da23d007f4a88e3e7ae": {
       "at": 1796176916,
       "provider": "openrouter",
@@ -4847,6 +4826,33 @@
         ],
         "ciudad": [
           "Pekín"
+        ]
+      }
+    },
+    "70495f8fff865b1ba1f91712": {
+      "at": 1796475799,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas de Manchester United bloquean salida de entrenamiento",
+        "caption": "Un grupo de alrededor de 100 hinchas intentó detener la salida del autobús del equipo de Manchester United de la base de entrenamiento de Carrington con el objetivo de suspender el partido contra Coventry en Old Trafford. El entrenador Mauricio Pochettino habló con la policía en las puertas del centro de entrenamiento. La protesta se debió a la oposición a los planes de un nuevo estadio, con el 82% de los hinchas encuestados en contra de la propuesta.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Avram Glazer",
+          "Joel Glazer",
+          "Sir Jim Ratcliffe",
+          "Omar Berrada",
+          "Jason Wilcox"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Trafford",
+          "Old Trafford"
         ]
       }
     }
