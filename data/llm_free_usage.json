@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
+      "attempts": 10,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -23,20 +23,22 @@
         70,
         85
       ],
-      "rejections": 1,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2112
+        2112,
+        2555
       ],
       "quality": [
+        85,
         85
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -84,12 +86,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -127,7 +127,9 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -181,8 +183,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -219,6 +219,8 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -288,28 +290,6 @@
     }
   },
   "cache": {
-    "6976d7dfa6a077a1c657f8b2": {
-      "at": 1796174901,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Pochettino busca frenar mala racha de Manchester United",
-        "caption": "Mauricio Pochettino busca mejorar en todos los aspectos del juego. El equipo busca su primer punto en la Premier League después de sendas derrotas 4-0 ante Liverpool y Brentford. Pochettino espera hacer fichajes en enero.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Brentford",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "968eb6d0d17d2652c0867843": {
       "at": 1796174905,
       "provider": "cloudflare",
@@ -4858,6 +4838,31 @@
         ],
         "ciudad": [
           "Abu Dhabi"
+        ]
+      }
+    },
+    "54ae412f0f6d6aa3a6a030e0": {
+      "at": 1796466740,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "El Negro Altamirano critica a River y pide caudillos",
+        "caption": "El Negro Altamirano, exjugador de River y Independiente, afirmó que el club perdió prestigio tras la semifinal y que necesita caudillos que lo guíen. Sus declaraciones surgieron mientras analizaba el partido y recordaba su trayectoria en el club Alumni de Laguna Paiva, Santa Fe. El comentario ha generado debate entre la afición riverplatense, que cuestiona la crítica de un exjugador.",
+        "visual_subject": "El Negro Altamirano",
+        "personas": [
+          "El Negro Altamirano"
+        ],
+        "clubes": [
+          "River",
+          "Independiente",
+          "Alumni"
+        ],
+        "competicion": [
+          "semifinal"
+        ],
+        "ciudad": [
+          "Laguna Paiva",
+          "Santa Fe"
         ]
       }
     }
