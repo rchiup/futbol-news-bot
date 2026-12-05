@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 10,
+      "attempts": 25,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -86,7 +86,8 @@
         3070,
         2778,
         2420,
-        2027
+        2027,
+        2234
       ],
       "quality": [
         85,
@@ -98,21 +99,24 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2942,
-        2199
+        2199,
+        1782
       ],
       "quality": [
         70,
+        85,
         85
       ],
       "rejections": 1,
@@ -161,8 +165,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -194,6 +196,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -201,7 +205,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -240,7 +243,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -355,57 +359,6 @@
     }
   },
   "cache": {
-    "74363767f8cb1a2fb79fc107": {
-      "at": 1796208760,
-      "provider": "groq",
-      "data": {
-        "headline": "Lionel Messi integra la MLS Best XI 2026 por tercera vez",
-        "caption": "Lionel Messi, capitán de Inter Miami, fue incluido en la MLS Best XI 2026 por tercer año consecutivo. Registró 26 goles y 17 asistencias en 31 partidos, liderando la liga, y se convirtió en el primer jugador en ganar dos Golden Boots seguidos.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi",
-          "Antoine Griezmann",
-          "Brian Schwake",
-          "Jeisson Palacios",
-          "Maxwell Woledzi",
-          "Andy Nájar",
-          "Hany Mukhtar",
-          "Evander",
-          "Andrés Cubas",
-          "Carles Gil",
-          "Petar Musa"
-        ],
-        "clubes": [
-          "Inter Miami CF",
-          "Orlando City",
-          "Nashville SC",
-          "FC Cincinnati",
-          "Vancouver Whitecaps FC",
-          "New England Revolution",
-          "FC Dallas",
-          "Atlético Madrid"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
-    "1c49876c4bb3da2d904b3c66": {
-      "at": 1796209503,
-      "provider": "groq",
-      "data": {
-        "headline": "Manchester United es el club más infravalorado de Europa",
-        "caption": "Manchester United es el club más infravalorado de Europa según su valor de mercado 2026‑27. El análisis de ESPN muestra que, pese a su historia, el equipo inglés rinde por debajo de lo esperado en la Premier League. Este diagnóstico podría influir en futuras decisiones de fichajes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "41160707a9c14d32f62a49ba": {
       "at": 1796209505,
       "provider": "groq",
@@ -4981,6 +4934,48 @@
         ],
         "competicion": [
           "semifinal"
+        ],
+        "ciudad": []
+      }
+    },
+    "2b16047610fed61548738e20": {
+      "at": 1796508433,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester City iguala ante Brentford y cede terreno en la Premier League",
+        "caption": "Manchester City empató 1-1 frente a Brentford en un encuentro disputado este sábado por la Premier League. El equipo dirigido por Pep Guardiola no logró imponer su superioridad en el marcador ante un rival que mantuvo el orden defensivo durante todo el compromiso. Con este resultado, el conjunto ciudadano pierde puntos valiosos en la parte alta de la tabla de posiciones.",
+        "visual_subject": "Pep Guardiola",
+        "personas": [
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Brentford"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "fa0e47e694d48db84ebabd29": {
+      "at": 1796508435,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona gana 4-1 al Celta y acumula 15 triunfos en 16 partidos",
+        "caption": "Barcelona, campeón de LaLiga, venció 4-1 al Celta de Vigo y se consolidó en la punta del torneo. El triunfo eleva su récord a 15 victorias en 16 partidos disputados, una de las estadísticas más destacadas de la temporada. Con este resultado, el culé amplía su ventaja sobre el resto de los rivales y refuerza su posición como favorito al título.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Celta de Vigo"
+        ],
+        "competicion": [
+          "LaLiga"
         ],
         "ciudad": []
       }
