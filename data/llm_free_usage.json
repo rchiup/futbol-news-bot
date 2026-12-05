@@ -2,11 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
-      "success": 40,
+      "attempts": 53,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        2587,
         2835,
         3512,
         2363,
@@ -35,10 +34,10 @@
         3249,
         5134,
         3220,
-        3011
+        3011,
+        4585
       ],
       "quality": [
-        85,
         100,
         85,
         100,
@@ -67,7 +66,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 12,
       "last_error": "content_rejected"
@@ -239,7 +239,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -272,6 +271,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -346,29 +346,6 @@
     }
   },
   "cache": {
-    "c2e2c12ec260853ae2e58139": {
-      "at": 1796202994,
-      "provider": "groq",
-      "data": {
-        "headline": "Steph Catley celebra su 150ª aparición con ceremonia en Geelong",
-        "caption": "Steph Catley recibió una placa y flores antes del amistoso entre Australia y Colombia en el GMHBA Stadium. La jugadora volvió a la alineación y la selección australiana busca afianzar su preparación de cara a la próxima fase de clasificación.",
-        "visual_subject": "Steph Catley",
-        "personas": [
-          "Steph Catley",
-          "Teagan Micah"
-        ],
-        "clubes": [
-          "Australia",
-          "Colombia"
-        ],
-        "competicion": [
-          "amistoso internacional femenino"
-        ],
-        "ciudad": [
-          "Geelong"
-        ]
-      }
-    },
     "eeb472934727f66a82df5d2f": {
       "at": 1796203555,
       "provider": "groq",
@@ -4971,6 +4948,33 @@
         ],
         "clubes": [
           "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f55bcb17be0387d335bcd762": {
+      "at": 1796500224,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal bate récord de dinero de premios en Premier League",
+        "caption": "Arsenal rompió el récord de dinero de premios ganado en una sola temporada de Premier League, con aproximadamente £198.7m como campeones. Manchester United desperdició su ventaja inicial en la temporada 2026/27. Los pagos de premios en la Premier League se componen de seis pagos a través del sistema de 'ingresos centrales' de la división, que asegura una distribución equitativa de fondos. Los clubes reciben una parte fija y una variable, basada en su posición en la tabla y la frecuencia de sus partidos transmitidos.",
+        "visual_subject": "Arsenal",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Manchester City",
+          "Chelsea",
+          "Tottenham Hotspur",
+          "Wolverhampton Wanderers",
+          "Aston Villa",
+          "Nottingham Forest",
+          "Liverpool",
+          "Newcastle"
         ],
         "competicion": [
           "Premier League"
