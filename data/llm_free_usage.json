@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
-      "success": 13,
+      "attempts": 29,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -89,7 +89,8 @@
         2027,
         2234,
         2045,
-        3528
+        3528,
+        3843
       ],
       "quality": [
         85,
@@ -104,6 +105,7 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 15,
@@ -161,13 +163,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -204,7 +205,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -365,34 +367,6 @@
     }
   },
   "cache": {
-    "b48904ae8c83204f026475db": {
-      "at": 1796216988,
-      "provider": "groq",
-      "data": {
-        "headline": "Panel de la Premier League respalda tarjeta roja a Leny Yoro",
-        "caption": "El Panel de Incidentes Clave de la Premier League confirmó que el árbitro Sam Barrott acertó al expulsar a Leny Yoro del Manchester United contra Liverpool. El defensor fue sancionado por impedir una clara oportunidad de gol a Alexander Isak en el minuto 8 del 4-0 que sufrió United en Anfield. La decisión contrasta con la reciente anulación del castigo por la comisión reguladora de la FA.",
-        "visual_subject": "Leny Yoro",
-        "personas": [
-          "Leny Yoro",
-          "Sam Barrott",
-          "Alexander Isak",
-          "Senne Lammens",
-          "Howard Webb",
-          "Mauricio Pochettino",
-          "John Brooks"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "4e9f4d2baa057e7b7c8f13b4": {
       "at": 1796216991,
       "provider": "groq",
@@ -4999,6 +4973,34 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "00dda7a99cb871e80790f749": {
+      "at": 1796511933,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United fans protest owners, delay Coventry match",
+        "caption": "Mauricio Pochettino, entrenador de Manchester United, comentó tras el bloqueo de unos 150 seguidores que retrasó 95 minutos el partido contra Coventry. El grupo Match‑Goers United buscaba aplazar el encuentro, pero la policía abrió paso al autobús y el juego se jugó, enviando un mensaje a los propietarios, los Glazers y Sir Jim Ratcliffe. Los hinchas protestaron por la expulsión de socios, la venta de asientos para hospitalidad y los recortes de personal tras la llegada de Ratcliffe, intensificando la tensión con la directiva. United ganó 3‑1, con doble de Matheus Cunha y gol de Bruno Fernandes, mientras Pochettino pidió concentración en el campo.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Omar Berrada",
+          "Michael Carrick",
+          "Marcus Rashford",
+          "Karl Darlow",
+          "Sir Jim Ratcliffe"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
