@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 11,
       "failures": 0,
       "latencies_ms": [
@@ -31,19 +31,21 @@
         100,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
-      "success": 3,
+      "attempts": 7,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2112,
         2555,
-        2716
+        2716,
+        2317
       ],
       "quality": [
+        85,
         85,
         85,
         85
@@ -96,11 +98,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -139,7 +140,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -194,7 +196,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -231,7 +232,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -300,24 +302,6 @@
     }
   },
   "cache": {
-    "e1f9ebb3dc40d5707bacda36": {
-      "at": 1796175865,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Ross Desmond critica a Brendan Rodgers",
-        "caption": "Ross Desmond, hijo del principal accionista de Celtic, acusó a Brendan Rodgers de ser 'completamente deshonesto' sobre su salida del club. Rodgers se fue de Celtic para dirigir en Arabia Saudita. Los accionistas de Celtic también acusaron a la junta directiva de arrogancia.",
-        "visual_subject": "Ross Desmond",
-        "personas": [
-          "Ross Desmond",
-          "Brendan Rodgers"
-        ],
-        "clubes": [
-          "Celtic"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "58da12f057e4f0f6f5a40a21": {
       "at": 1796176893,
       "provider": "groq",
@@ -4845,6 +4829,28 @@
         ],
         "ciudad": [
           "Santa Fe"
+        ]
+      }
+    },
+    "7b3445b6598483ee9df0c947": {
+      "at": 1796472942,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Elon Musk tacha de hipócrita a Lewis Hamilton",
+        "caption": "Elon Musk tacha de hipócrita a Lewis Hamilton tras las críticas del siete veces campeón a la desigualdad entre los más ricos y los niños que pasan hambre. Hamilton expresó su punto de vista en la rueda de prensa de pilotos del jueves, previa al Gran Premio de Abu Dhabi que cerrará la temporada. Las declaraciones de Musk, difundidas en sus redes, han encendido el debate sobre la responsabilidad de los deportistas al comentar temas sociales. Mientras algunos aficionados defienden la libertad de expresión de Hamilton, otros respaldan la postura de Musk, argumentando que el piloto debería enfocarse en la pista.",
+        "visual_subject": "Lewis Hamilton",
+        "personas": [
+          "Elon Musk",
+          "Lewis Hamilton"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Formula 1",
+          "Gran Premio de Abu Dhabi"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
         ]
       }
     }
