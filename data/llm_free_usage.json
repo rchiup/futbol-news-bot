@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 8,
       "failures": 0,
       "latencies_ms": [
@@ -25,18 +25,20 @@
         85,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2112,
-        2555
+        2555,
+        2716
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -88,13 +90,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -131,6 +132,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -187,7 +189,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -223,7 +224,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -292,26 +294,6 @@
     }
   },
   "cache": {
-    "a41c33f2872cbf9add77b766": {
-      "at": 1796174907,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Colapinto busca mejorar en Abu Dhabi",
-        "caption": "Franco Colapinto busca mostrar una mejor performance en el GP de Abu Dhabi. La última carrera de la temporada se disputará en el circuito de Yas Marina.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [],
-        "competicion": [
-          "GP de Abu Dhabi",
-          "F1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "8ea476b6056428a13c1d471f": {
       "at": 1796174910,
       "provider": "cloudflare",
@@ -4848,6 +4830,31 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a0da1fee4f33e82bdd602eed": {
+      "at": 1796468129,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gemma Grainger dirige a Noruega contra su exselección galesa",
+        "caption": "Gemma Grainger, entrenadora de Noruega, se enfrentará a su antigua selección, la selección femenina de Gales, en el segundo partido del play‑off mundialista en Oslo. Wales llega con un déficit de 2‑1 del primer encuentro jugado en Cardiff y necesita revertir el marcador para mantener viva la ilusión de su primera Copa del Mundo. La capitana Angharad James, que disputará su 149ª camiseta, liderará al equipo dirigido por Rhian Wilkinson, quien busca igualar la hazaña histórica de la clasificación al Euro 2025. El duelo revive la polémica salida de Grainger de Gales en 2024, lo que genera debate entre aficionados sobre su lealtad y la capacidad de Noruega para bloquear el sueño galés.",
+        "visual_subject": "Gemma Grainger",
+        "personas": [
+          "Gemma Grainger",
+          "Angharad James",
+          "Rhian Wilkinson"
+        ],
+        "clubes": [
+          "Noruega",
+          "Gales"
+        ],
+        "competicion": [
+          "Women's World Cup play‑off final"
+        ],
+        "ciudad": [
+          "Oslo"
+        ]
       }
     }
   }
