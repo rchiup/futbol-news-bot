@@ -2,20 +2,22 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 4,
+      "attempts": 5,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3163,
         4249,
         3203,
-        2825
+        2825,
+        4705
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 0
     },
@@ -173,7 +175,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -208,6 +209,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -280,29 +282,6 @@
     }
   },
   "cache": {
-    "a2d51ef50f58b237e8710e40": {
-      "at": 1796173874,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Lo Celso sufrió distensión en ligamento de rodilla",
-        "caption": "El volante argentino se lesionó en un entrenamiento previo al partido ante el Slovan Bratislava. La evolución de la lesión determinará el tiempo de baja. Está molesto por la lesión.",
-        "visual_subject": "Giovani Lo Celso",
-        "personas": [
-          "Giovani Lo Celso",
-          "Manuel Pellegrini"
-        ],
-        "clubes": [
-          "Betis",
-          "Slovan Bratislava",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Champions League",
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "e7e19bf779d3bee75ae97e7a": {
       "at": 1796173877,
       "provider": "cloudflare",
@@ -4844,6 +4823,40 @@
         "ciudad": [
           "Atlanta",
           "Philadelphia"
+        ]
+      }
+    },
+    "7fb7c7e9687e4a7c9e00c2a7": {
+      "at": 1796453493,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Divock Origi se retira del fútbol y estudia en Harvard",
+        "caption": "Divock Origi, ex delantero de Liverpool, ha anunciado su retiro del fútbol profesional a los 31 años. Origi ha decidido enfocarse en su desarrollo personal y empresarial, y actualmente está estudiando en la Escuela de Negocios de Harvard. También está desarrollando una agencia deportiva y estudiando diseño de moda en París. Origi ha expresado su gratitud por su carrera en el fútbol, pero está emocionado de explorar nuevos intereses y desafíos.",
+        "visual_subject": "Divock Origi",
+        "personas": [
+          "Divock Origi",
+          "Xavi Simons",
+          "Zafar Ansari",
+          "Lionel Messi",
+          "Robert Firmino",
+          "Sadio Mane",
+          "Mohamed Salah"
+        ],
+        "clubes": [
+          "Liverpool",
+          "AC Milan",
+          "Barcelona",
+          "Tottenham",
+          "Wolves"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": [
+          "París",
+          "Liverpool"
         ]
       }
     }
