@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 43,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 17,
-      "success": 7,
+      "attempts": 20,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -83,9 +83,11 @@
         2317,
         2877,
         3103,
-        3070
+        3070,
+        2778
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -94,18 +96,20 @@
         85,
         85
       ],
-      "rejections": 10,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2942
+        2942,
+        2199
       ],
       "quality": [
-        70
+        70,
+        85
       ],
       "rejections": 0
     },
@@ -142,13 +146,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -185,7 +186,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -194,7 +198,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -230,6 +233,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -243,7 +247,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -277,7 +280,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -346,44 +350,6 @@
     }
   },
   "cache": {
-    "beaeb9c876eb88a94976d0c9": {
-      "at": 1796205336,
-      "provider": "groq",
-      "data": {
-        "headline": "Danny Cowley denuncia dos jugadores heridos por cristales en Grimsby",
-        "caption": "Dos jugadores de Colchester resultaron cortados por cristales tras la rotura de una ventana en el vestuario, después de la derrota 2-1 ante Grimsby. Moses Sesay denunció abuso racial y Grimsby expulsó al aficionado identificado por los comentarios discriminatorios.",
-        "visual_subject": "Danny Cowley",
-        "personas": [
-          "Danny Cowley",
-          "Moses Sesay"
-        ],
-        "clubes": [
-          "Colchester",
-          "Grimsby"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Grimsby"
-        ]
-      }
-    },
-    "3e625611c589cde61fa22066": {
-      "at": 1796205752,
-      "provider": "groq",
-      "data": {
-        "headline": "Man United vive pesadilla de descenso en la Premier",
-        "caption": "Los jugadores de Man United admiten que podrían descender de la Premier League. La amenaza de descenso se vuelve real tras una temporada complicada.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Man United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "3156fb3c1d58c44876db04d3": {
       "at": 1796206562,
       "provider": "groq",
@@ -4989,6 +4955,48 @@
           "Dublin",
           "Brazil"
         ]
+      }
+    },
+    "b65c6fe6f9e356e357d3b2b6": {
+      "at": 1796505832,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Xabi Alonso califica triunfo de Chelsea sobre Liverpool como el mejor",
+        "caption": "Xabi Alonso destacó la victoria por 3-0 de Chelsea ante Liverpool como la actuación más sólida desde que asumió la dirección técnica del equipo. El entrenador español enfatizó que el plantel debe mantener este nivel de exigencia y consistencia en los próximos compromisos para aspirar a objetivos importantes esta temporada. La contundencia mostrada frente a los de Anfield marca, según el estratega, el estándar de rendimiento que pretende consolidar en su gestión.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "b2a2d71a7ba2100d4c8c56a5": {
+      "at": 1796505835,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho niega que Endrick quiera salir del Real Madrid",
+        "caption": "José Mourinho, entrenador del Real Madrid, aseguró que ninguno de sus jugadores desea salir en la ventana de enero, pese a los rumores sobre Endrick. Los medios habían señalado que Endrick habría comunicado su deseo de abandonar el club en el próximo mercado, lo que generó incertidumbre entre la afición. Mourinho descartó esas informaciones, indicando que la plantilla está enfocada en los objetivos deportivos y que no hay intención de salida.",
+        "visual_subject": "José Mourinho",
+        "personas": [
+          "José Mourinho",
+          "Endrick"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
