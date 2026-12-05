@@ -2,12 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 25,
+      "attempts": 42,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        3163,
-        4249,
         3203,
         2825,
         4705,
@@ -30,11 +28,16 @@
         3393,
         2385,
         2606,
-        2379
+        2379,
+        5560,
+        3564,
+        4425,
+        3518,
+        10345,
+        4454,
+        4553
       ],
       "quality": [
-        100,
-        100,
         100,
         100,
         85,
@@ -57,13 +60,20 @@
         100,
         100,
         100,
-        100
+        100,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -82,7 +92,7 @@
         85,
         85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -130,7 +140,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -140,7 +150,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -173,7 +182,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -232,14 +242,6 @@
         "ok",
         "ok",
         "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -265,7 +267,15 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,174 +344,6 @@
     }
   },
   "cache": {
-    "8b50eaf9067d245ae77f5f51": {
-      "at": 1796180014,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Manchester United suma ocho puntos en 12 fechas y está 19º",
-        "caption": "Manchester United cayó 4-0 ante Brentford y está 19º entre 20, con 26 fechas por jugar. Sus ocho puntos en 12 partidos lo sitúan 322º entre las 360 campañas de la Premier desde 2009; solo 23 equipos sumaban menos a esta altura. Pochettino pidió asumir la realidad: 'no puedes ganar solo con el escudo y con la historia'.",
-        "visual_subject": "",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Brentford"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "b76dd41c3132f851859ff795": {
-      "at": 1796180069,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Nicola Kozlova se pierde el playoff por lesión de cruzado",
-        "caption": "Nicola Kozlova, delantera de Glasgow City, se pierde el playoff por lesión de cruzado. Ukraine enfrenta a Inglaterra en Murcia por clasificar al primer Mundial femenino, sede cambiada por la guerra.",
-        "visual_subject": "Nicola Kozlova",
-        "personas": [
-          "Nicola Kozlova",
-          "Iya Andrushchak"
-        ],
-        "clubes": [
-          "Glasgow City",
-          "Vorksla Poltava"
-        ],
-        "competicion": [
-          "Clasificación al Mundial Femenino"
-        ],
-        "ciudad": [
-          "Murcia"
-        ]
-      }
-    },
-    "5d67122af734df11557adca4": {
-      "at": 1796180097,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Kyra Cooney-Cross vuelve a Geelong sin su madre por primera vez",
-        "caption": "Kyra Cooney-Cross volverá a su ciudad natal con la selección australiana el 11 de diciembre, en el segundo amistoso frente a Colombia. La volante del Arsenal jugará en Geelong por primera vez desde que su madre, Jessica, murió en julio, tras ser diagnosticada en enero con un raro y agresivo cáncer de vías biliares. Entre el público habrá decenas de familiares y amigos.",
-        "visual_subject": "Kyra Cooney-Cross",
-        "personas": [
-          "Kyra Cooney-Cross",
-          "Jessica"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Amistoso Australia vs. Colombia"
-        ],
-        "ciudad": [
-          "Geelong"
-        ]
-      }
-    },
-    "709689843a5a75bae7a2fc6c": {
-      "at": 1796180144,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Sirius conquista su primer título sueco tras remontada en la última fecha",
-        "caption": "El club de Uppsala selló su primer campeonato en 119 años al ganar en Västerås en la jornada final. Hammarby, que lideró gran parte del torneo, vio cómo se escapaba el título en el último suspiro. La celebración desató la euforia de jugadores y aficionados.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Sirius",
-          "Hammarby"
-        ],
-        "competicion": [
-          "Allsvenskan"
-        ],
-        "ciudad": [
-          "Uppsala",
-          "Västerås"
-        ]
-      }
-    },
-    "9271a718484c5c8c61902e5b": {
-      "at": 1796180194,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Entrenadores de la EFL Trophy podrán pedir revisión del VAR desde enero",
-        "caption": "La EFL Trophy probará desde enero un sistema que permite a los entrenadores pedir revisión del VAR, como alternativa al sistema actual. La prueba llega tras más polémicas en la Premier League, donde los errores siguen concentrados en los partidos grandes. La Premier League tiene la tasa de intervención más baja de Europa.",
-        "visual_subject": "",
-        "personas": [
-          "Viktor Gyokeres",
-          "Charlie Austin",
-          "Roberto Rosetti",
-          "John Brooks"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Southampton"
-        ],
-        "competicion": [
-          "EFL Trophy",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5f002df40f0edc0483a566ab": {
-      "at": 1796184877,
-      "provider": "groq",
-      "data": {
-        "headline": "Arteta niega favoritismo arbitral tras empatar 2-2 con City",
-        "caption": "Arteta rechazó que los árbitros favorecieran al Arsenal tras el empate 2-2 contra el Manchester City. El técnico señaló que los datos de la temporada muestran más decisiones desfavorables para los Gunners y usó la rueda de prensa antes del viaje a Brentford para aclararlo.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Viktor Gyökeres",
-          "Josko Gvardiol",
-          "Elliot Anderson",
-          "Enzo Maresca",
-          "Jurriën Timber",
-          "Gabriel Magalhães",
-          "Gianluigi Donnarumma",
-          "Jérémy Doku",
-          "Bruno Guimarães",
-          "Max Dowman",
-          "Marc Guéhi",
-          "Kai Havertz",
-          "Ian Maatsen",
-          "Alexander Isak",
-          "Darren England"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Brentford",
-          "Hull",
-          "Aston Villa",
-          "Sunderland",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "f0f3187be7fffe798771e610": {
-      "at": 1796184879,
-      "provider": "groq",
-      "data": {
-        "headline": "Jamaica derrota a Estados Unidos 1-0 y avanza a final",
-        "caption": "Jamaica superó 1-0 a la selección de EE.UU. en el Campeonato Concacaf Femenino en Mansfield, Texas. Con la victoria, la escarlata sufre su primera derrota histórica y la jamaicana avanza a la final del torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Concacaf W Championship"
-        ],
-        "ciudad": [
-          "Mansfield"
-        ]
-      }
-    },
     "91bb2cfccac04c8ed0291fa5": {
       "at": 1796190875,
       "provider": "groq",
@@ -4906,6 +4748,211 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "df3fc3addb1fc9e6e731a6e3": {
+      "at": 1796496209,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool no es serio contendiente",
+        "caption": "Andoni Iraola y su equipo mostraron una pobre actuación contra Chelsea, lo que cuestiona su capacidad para ganar la Premier League. A pesar de que Chelsea había perdido tres de sus últimos cuatro partidos, empezaron con fuerza y nunca se rindieron. La ausencia de Joao Pedro se sintió y Cole Palmer falló cuatro oportunidades en un período de 10 minutos. Chelsea logró anotar con Moises Caicedo y luego Emmanuel Emegha y Estevao aumentaron la ventaja. La actuación de Liverpool fue criticada por ser plana y pobre, lo que genera debate sobre su capacidad para competir por el título.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Xabi Alonso",
+          "Joao Pedro",
+          "Cole Palmer",
+          "Moises Caicedo",
+          "Virgil van Dijk",
+          "Morgan Rogers",
+          "Alexander Isak",
+          "Bradley Barcola",
+          "Victor Munoz",
+          "Florian Wirtz",
+          "Craig Pawson",
+          "Danny Welbeck",
+          "Milos Kerkez",
+          "Alexis Mac Allister",
+          "Jeremy Jacquet",
+          "Trey Noni",
+          "Emmanuel Emegha",
+          "Estevao"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "50a50e0350938843712eaa7a": {
+      "at": 1796496212,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Endrick se acerca al Arsenal para traspaso en enero",
+        "caption": "Endrick, estrella del Real Madrid, ha contactado al Arsenal para discutir un posible traspaso en enero, según informa Indykaila. El jugador brasileño busca más minutos y el Arsenal lo considera como refuerzo ofensivo. Sin embargo, según Romano, Endrick prefiere unirse al AC Milan, aunque también podría quedarse en el Real Madrid. El entrenador Jose Mourinho no quiere que Endrick se vaya y ha tomado una postura firme al respecto.",
+        "visual_subject": "Endrick",
+        "personas": [
+          "Endrick",
+          "Jose Mourinho",
+          "Romano"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal",
+          "AC Milan"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e1d0813eb78f2cb07828b6bf": {
+      "at": 1796496217,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ryan Gravenberch descarta unirse a Chelsea",
+        "caption": "Ryan Gravenberch, mediocampista de Liverpool, ha decidido no unirse a Chelsea, según el reportero alemán Florian Plettenberg. A pesar de los rumores de un posible traspaso, Gravenberch se muestra comprometido con Liverpool, con quien firmó un contrato a largo plazo en el verano. Sin embargo, el ex CEO de Everton, Keith Wyness, cree que Liverpool podría arrepentirse de haberle ofrecido una renovación a Gravenberch debido a su alto salario y la posible falta de adaptación al sistema del equipo.",
+        "visual_subject": "Ryan Gravenberch",
+        "personas": [
+          "Ryan Gravenberch",
+          "Florian Plettenberg",
+          "Keith Wyness"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Bayern Munich",
+          "Everton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "4efbd42cb1fb039e6e850bf1": {
+      "at": 1796496220,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "PSG rechaza vender a Illia Zabarnyi",
+        "caption": "Illia Zabarnyi, defensor del Paris Saint-Germain, es objeto de interés de Chelsea y Manchester United, pero el club francés se niega a venderlo. Zabarnyi se unió al PSG en un trato de 57 millones de libras en el verano de 2025 y ha sido un jugador clave en la defensa del equipo. A pesar del interés de los clubes ingleses, el PSG está decidido a retener los servicios de Zabarnyi, quien tiene un contrato hasta 2030.",
+        "visual_subject": "Illia Zabarnyi",
+        "personas": [
+          "Illia Zabarnyi",
+          "Xabi Alonso",
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "PSG",
+          "Chelsea",
+          "Manchester United",
+          "Bournemouth",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Ligue 1",
+          "UEFA Champions League",
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "0c2d08ea2ba65e2afd692a40": {
+      "at": 1796496231,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jamie Carragher critica el midfield de Liverpool",
+        "caption": "Jamie Carragher, leyenda de Liverpool, ha revelado que el midfield de su antiguo equipo es un problema que nunca ha estado bien. Esto se hizo evidente en la derrota 3-0 contra Chelsea el sábado. Carragher dijo que el midfield de Liverpool ha sido un problema desde el principio y que es algo que debe ser solucionado. Otros expertos, como Michael Brown y Jermaine Defoe, también criticaron el rendimiento de Liverpool, calificándolo de 'lethárgico' y 'blown away' por Chelsea.",
+        "visual_subject": "Jamie Carragher",
+        "personas": [
+          "Jamie Carragher",
+          "Michael Brown",
+          "Jermaine Defoe",
+          "Alisson Becker",
+          "Dominik Szoboszlai"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Stamford Bridge"
+        ]
+      }
+    },
+    "2715e51a187a8744d33f19ef": {
+      "at": 1796496235,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal acelera fichaje de Adam Wharton",
+        "caption": "Adam Wharton es el objetivo de Arsenal, quien ha acelerado su movimiento para fichar al mediocampista de Crystal Palace. Según reportes, Crystal Palace está preparándose para vender a Wharton, valorado en £75m. Arsenal lidera la carrera por el jugador, seguido de Liverpool y Manchester United. Wharton ha sido vinculado con una posible salida de Crystal Palace durante los últimos dos años, pero aún no ha abandonado el club.",
+        "visual_subject": "Adam Wharton",
+        "personas": [
+          "Adam Wharton",
+          "Emmanuel Petit",
+          "Julian Alvarez"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Liverpool",
+          "Manchester United",
+          "Real Madrid",
+          "Chelsea",
+          "Manchester City",
+          "Bournemouth",
+          "Barcelona",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "46d2d26784df8cb7e7229290": {
+      "at": 1796496247,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool y Manchester United se disputan a Jobe Bellingham",
+        "caption": "Jobe Bellingham, jugador de Borussia Dortmund, es objeto de interés de Liverpool y Manchester United, según informa Football365. El joven futbolista de 21 años ha mejorado notablemente en Dortmund, con 19 apariciones en todas las competiciones esta temporada. Aunque varios clubes del Premier League, incluyendo Arsenal y Chelsea, también están interesados en él, Bellingham no tiene prisa por regresar a Inglaterra y disfruta aprendiendo su oficio en Alemania bajo la dirección de Niko Kovac. Su contrato con Dortmund se extiende hasta 2030, lo que pone a los alemanes en una posición de negociación fuerte.",
+        "visual_subject": "Jobe Bellingham",
+        "personas": [
+          "Jobe Bellingham",
+          "Jude Bellingham",
+          "Niko Kovac"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Manchester United",
+          "Borussia Dortmund",
+          "Arsenal",
+          "Chelsea",
+          "Real Madrid",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga",
+          "UEFA Nations League"
+        ],
+        "ciudad": []
       }
     }
   }
