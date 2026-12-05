@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 9,
+      "attempts": 23,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -85,9 +85,11 @@
         3103,
         3070,
         2778,
-        2420
+        2420,
+        2027
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -153,7 +155,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -192,6 +193,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -353,35 +355,6 @@
     }
   },
   "cache": {
-    "6679c5101ce2dcb1533aab92": {
-      "at": 1796207325,
-      "provider": "groq",
-      "data": {
-        "headline": "Panel de la Premier League respalda expulsión de Leny Yoro",
-        "caption": "El panel de incidentes de la Premier League votó por unanimidad que la tarjeta roja a Leny Yoro fue correcta. Aun así, la apelación del Manchester United fue aceptada y la sanción de un partido fue anulada, por lo que Yoro estará disponible contra Brentford.",
-        "visual_subject": "Leny Yoro",
-        "personas": [
-          "Leny Yoro",
-          "Sam Barrott",
-          "Alexander Isak",
-          "Senne Lammens",
-          "Howard Webb",
-          "Mauricio Pochettino",
-          "John Brooks"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Brentford"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "74363767f8cb1a2fb79fc107": {
       "at": 1796208760,
       "provider": "groq",
@@ -4991,6 +4964,24 @@
           "Boca Juniors"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "15b451b8cd6feb1a72b309e2": {
+      "at": 1796507641,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Dos relegados de Boca quedan fuera de semifinal",
+        "caption": "Los dos jugadores relegados de Boca no fueron convocados por la entrenadora Arruabarrena para la semifinal. La lista de convocados fue más extensa de lo habitual, pero ninguno de los dos quedó incluido. Según Olé Argentina, la ausencia se debe a motivos no especificados que impidieron su participación. La decisión genera críticas entre la afición de Boca, que esperaba ver a los relegados en el cuadro.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "semifinal"
+        ],
         "ciudad": []
       }
     }
