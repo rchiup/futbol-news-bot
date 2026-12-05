@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 13,
       "failures": 0,
       "latencies_ms": [
@@ -106,20 +106,22 @@
         100,
         85
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2942,
         2199,
-        1782
+        1782,
+        1082
       ],
       "quality": [
         70,
+        85,
         85,
         85
       ],
@@ -159,14 +161,13 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -202,7 +203,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -212,7 +214,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -248,6 +249,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -363,26 +365,6 @@
     }
   },
   "cache": {
-    "2c0a2395eb85751a7ccb7198": {
-      "at": 1796211102,
-      "provider": "groq",
-      "data": {
-        "headline": "Chris Coleman es nombrado director técnico de Lituania",
-        "caption": "El exentrenador de Gales Chris Coleman ha sido nombrado jefe de la selección de Lituania. Coleman, quien dejó el Asteras Tripolis en enero de 2026 tras ser despedido por el OH Leuven en 2025, tendrá como primer reto preparar al equipo, ubicado en el puesto 146 del ranking FIFA, para la fase de clasificación al Eurocopa 2028 cuyo sorteo será el 6 de diciembre.",
-        "visual_subject": "Chris Coleman",
-        "personas": [
-          "Chris Coleman"
-        ],
-        "clubes": [
-          "Asteras Tripolis",
-          "OH Leuven"
-        ],
-        "competicion": [
-          "Eurocopa 2028"
-        ],
-        "ciudad": []
-      }
-    },
     "b48904ae8c83204f026475db": {
       "at": 1796216988,
       "provider": "groq",
@@ -4997,6 +4979,27 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "b2c7aa90004bf21b46662b3b": {
+      "at": 1796511096,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Chelsea supera a Liverpool y logra dos triunfos consecutivos en liga",
+        "caption": "Chelsea derrotó 3-0 a Liverpool en Stamford Bridge, alcanzando dos victorias seguidas en la Premier League por primera vez desde mediados de octubre. El conjunto visitante jugó gran parte del encuentro con un hombre menos tras la expulsión de uno de sus futbolistas. Este resultado permite al equipo londinense encadenar triunfos en el torneo local después de un periodo de irregularidad.",
+        "visual_subject": "Chelsea",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
