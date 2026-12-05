@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 8,
+      "attempts": 22,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -84,9 +84,11 @@
         2877,
         3103,
         3070,
-        2778
+        2778,
+        2420
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -151,7 +153,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -190,7 +191,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -351,32 +353,6 @@
     }
   },
   "cache": {
-    "3156fb3c1d58c44876db04d3": {
-      "at": 1796206562,
-      "provider": "groq",
-      "data": {
-        "headline": "Denise O'Sullivan supera récord de Emma Byrne con 135 caps",
-        "caption": "Denise O'Sullivan alcanzará 135 partidos con la selección irlandesa en el segundo leg del repechaje al Mundial femenino contra Polonia. El primer encuentro, jugado en Gdansk, terminó 1‑0 a favor de Irlanda tras el penalti de Katie McCabe, y el duelo decisivo se disputará ante 40.000 espectadores en el Aviva Stadium de Dublín.",
-        "visual_subject": "Denise O'Sullivan",
-        "personas": [
-          "Denise O'Sullivan",
-          "Emma Byrne",
-          "Katie McCabe",
-          "Marissa Sheva",
-          "Megan Connolly"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Women's World Cup play‑off"
-        ],
-        "ciudad": [
-          "Gdansk",
-          "Dublin"
-        ]
-      }
-    },
     "6679c5101ce2dcb1533aab92": {
       "at": 1796207325,
       "provider": "groq",
@@ -4995,6 +4971,24 @@
         ],
         "clubes": [
           "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "31f041b6aec82d7fb01866f2": {
+      "at": 1796506660,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Néstor Lorenzo elogia a jugador de Boca Juniors",
+        "caption": "Néstor Lorenzo, técnico de la selección Colombia, elogió públicamente a un futbolista del plantel xeneize de Boca Juniors. En sus declaraciones destacó el buen presente del jugador y su aporte al ataque del equipo argentino. El reconocimiento del técnico ha generado comentarios entre seguidores de ambas selecciones, algunos lo interpretan como señal de interés futuro y otros lo ven como un gesto de cortesía.",
+        "visual_subject": "Néstor Lorenzo",
+        "personas": [
+          "Néstor Lorenzo"
+        ],
+        "clubes": [
+          "Boca Juniors"
         ],
         "competicion": [],
         "ciudad": []
