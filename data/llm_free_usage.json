@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 16,
+      "attempts": 33,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -92,7 +92,8 @@
         3528,
         3843,
         1759,
-        2092
+        2092,
+        2052
       ],
       "quality": [
         85,
@@ -110,6 +111,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 16,
@@ -169,13 +171,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -212,7 +213,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -373,30 +375,6 @@
     }
   },
   "cache": {
-    "ba164be768993a279438d2a9": {
-      "at": 1796228855,
-      "provider": "groq",
-      "data": {
-        "headline": "Tevez prefiere a Tomás Aranda sobre Leonel Flores",
-        "caption": "Carlos Tevez elogió a Tomás Aranda como el jugador más seguro frente a Leonel Flores. Sus declaraciones avivan la discusión entre la afición sobre quién liderará la delantera del Boca en la final de la Copa Argentina.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez",
-          "Tomás Aranda",
-          "Leonel Flores",
-          "Leandro Lozano",
-          "Álvaro Montero",
-          "Leandro Paredes"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "f8ab37055fcb5da825e1a14f": {
       "at": 1796229429,
       "provider": "groq",
@@ -5034,6 +5012,27 @@
           "Barcelona",
           "Bilbao"
         ]
+      }
+    },
+    "63d283459936e4b8125f20c5": {
+      "at": 1796514510,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Doug Christie es despedido por los Kings tras 2-19",
+        "caption": "Doug Christie, entrenador de los Kings, fue despedido después de que el equipo iniciara la temporada con un récord de 2-19. La decisión, confirmada por fuentes de ESPN, se produce en medio del peor comienzo de la franquicia en la NBA. Mike Woodson asumirá como entrenador interino mientras la dirigencia busca una solución a largo plazo.",
+        "visual_subject": "Doug Christie",
+        "personas": [
+          "Doug Christie",
+          "Mike Woodson"
+        ],
+        "clubes": [
+          "Kings"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": []
       }
     }
   }
