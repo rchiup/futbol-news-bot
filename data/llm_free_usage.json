@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
+      "attempts": 34,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,21 +59,23 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 10,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2112,
         2555,
         2716,
         2317,
-        2877
+        2877,
+        3103
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -128,11 +130,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -171,7 +172,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -229,7 +231,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -263,7 +264,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -332,26 +334,6 @@
     }
   },
   "cache": {
-    "ffc783b93ad297ca422c94b8": {
-      "at": 1796180002,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Manchester City insiste en su inocencia tras las 115 cargas",
-        "caption": "Manchester City enfrenta 115 cargas de la Premier League y sus jugadores no han dicho mucho. El club insiste en su inocencia y la apelación definirá el caso.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "8b50eaf9067d245ae77f5f51": {
       "at": 1796180014,
       "provider": "openrouter",
@@ -4892,6 +4874,37 @@
         "competicion": [],
         "ciudad": [
           "Arroyito"
+        ]
+      }
+    },
+    "a569ac56eb5a784bdedef446": {
+      "at": 1796494600,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Hamilton elogia a Hadjar y critica a Christian Horner",
+        "caption": "Lewis Hamilton declaró estar “ecstatic” al ver a Isack Hadjar conseguir su primera pole en el Gran Premio de Abu Dabi. El siete veces campeón elogió el talento del joven francés y, al mismo tiempo, lanzó una crítica a Christian Horner, exdirector de Red Bull, por la gestión del equipo. Hadjar, que ascendió al equipo senior tras una temporada destacada con Racing Bulls, superó a Max Verstappen en la clasificación, marcando 0,208 segundos de ventaja. Los comentarios de Hamilton reavivan el debate sobre la presión que ejerce Red Bull a sus pilotos y la influencia de su antiguo jefe en la estrategia del equipo.",
+        "visual_subject": "Lewis Hamilton",
+        "personas": [
+          "Lewis Hamilton",
+          "Isack Hadjar",
+          "Christian Horner",
+          "Max Verstappen",
+          "George Russell",
+          "Laurent Mekies",
+          "Anthony Hamilton",
+          "Yassine"
+        ],
+        "clubes": [
+          "Red Bull",
+          "Racing Bulls"
+        ],
+        "competicion": [
+          "Formula 1",
+          "Abu Dhabi Grand Prix"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
         ]
       }
     }
