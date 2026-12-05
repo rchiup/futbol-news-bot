@@ -2,11 +2,10 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 32,
+      "attempts": 44,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3203,
         2825,
         4705,
         5601,
@@ -35,10 +34,10 @@
         3518,
         10345,
         4454,
-        4553
+        4553,
+        5518
       ],
       "quality": [
-        100,
         100,
         85,
         70,
@@ -67,13 +66,14 @@
         85,
         85,
         85,
+        85,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -92,7 +92,7 @@
         85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -149,7 +149,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -183,6 +182,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -239,8 +239,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -275,7 +273,9 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -344,29 +344,6 @@
     }
   },
   "cache": {
-    "91bb2cfccac04c8ed0291fa5": {
-      "at": 1796190875,
-      "provider": "groq",
-      "data": {
-        "headline": "Darko Rajaković califica de inaceptable la pérdida de los Raptors",
-        "caption": "El entrenador Darko Rajaković tachó de inaceptable el arbitraje tras la derrota 119‑114 de los Raptors ante los Rockets. Señaló que Toronto lanzó 14 tiros libres mientras Houston tuvo 39, y que Scottie Barnes anotó 39 puntos con solo tres oportunidades de tiro libre.",
-        "visual_subject": "Darko Rajaković",
-        "personas": [
-          "Darko Rajaković",
-          "Scottie Barnes",
-          "Steven Adams"
-        ],
-        "clubes": [
-          "Toronto Raptors",
-          "Houston Rockets",
-          "San Antonio Spurs"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": ""
-      }
-    },
     "283cdf1a31c88a8f98e1b2f5": {
       "at": 1796192913,
       "provider": "groq",
@@ -4951,6 +4928,49 @@
           "Premier League",
           "Bundesliga",
           "UEFA Nations League"
+        ],
+        "ciudad": []
+      }
+    },
+    "2b10d56dd52512a9187fbc0f": {
+      "at": 1796496371,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool lidera en puntos fuera de casa",
+        "caption": "Liverpool ha obtenido más puntos en partidos fuera de casa que en Anfield esta temporada. Han ganado solo tres de siete partidos en casa, mientras que han ganado cuatro de seis partidos fuera de casa. Esto los coloca como el equipo con más puntos fuera de casa, empatados con Arsenal. Por otro lado, Chelsea es uno de los peores equipos en partidos fuera de casa, con solo siete puntos en siete partidos.",
+        "visual_subject": "Liverpool",
+        "personas": [
+          "Andoni Iraola",
+          "Frank Lampard",
+          "Xabi Alonso",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Arsenal",
+          "Chelsea",
+          "Tottenham",
+          "West Ham",
+          "Fulham",
+          "Palace",
+          "Newcastle",
+          "Aston Villa",
+          "Coventry",
+          "Sunderland",
+          "Manchester United",
+          "Crystal Palace",
+          "Brentford",
+          "Everton",
+          "Leeds",
+          "Hull",
+          "Ipswich",
+          "Brighton",
+          "Bournemouth",
+          "Forest"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
