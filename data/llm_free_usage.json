@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 34,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         85,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -82,9 +82,11 @@
         2716,
         2317,
         2877,
-        3103
+        3103,
+        3070
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -140,7 +142,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -148,7 +150,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -183,7 +184,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -237,7 +239,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -275,7 +276,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -344,39 +346,6 @@
     }
   },
   "cache": {
-    "078686456f372303579ff205": {
-      "at": 1796193828,
-      "provider": "groq",
-      "data": {
-        "headline": "Arsenal no sale de Londres 53 días y lidera la Premier",
-        "caption": "Arsenal no abandonará Londres hasta el 16 de enero, acumulando 53 días sin viajes fuera de la capital y manteniendo una ventaja de seis puntos en la Premier. El conjunto de Mikel Arteta jugará siete partidos en diciembre, con la distancia recorrida más corta de cualquier equipo de la liga. Este calendario favorece al campeón mientras rivales como Manchester City y Liverpool tendrán que desplazarse cientos de millas.",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Chelsea",
-          "Manchester City",
-          "Brentford",
-          "Crystal Palace",
-          "Newcastle",
-          "Brighton",
-          "Liverpool",
-          "Hull",
-          "Fulham"
-        ],
-        "competicion": [
-          "Premier League",
-          "FA Cup"
-        ],
-        "ciudad": [
-          "London",
-          "Hull"
-        ]
-      }
-    },
     "7b63a36a174352e23fbc4989": {
       "at": 1796194501,
       "provider": "groq",
@@ -4972,6 +4941,28 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "d72a16ddab23849a942e23c0": {
+      "at": 1796497657,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chipi Barijho celebra título de la Octava tras superar al Millonario",
+        "caption": "Chipi Barijho, director de la Octava, anunció que el equipo se consagró campeón según el comunicado de Olé Argentina. Al mismo tiempo, la categoría 2011 venció por la mínima al Rojo en la fecha final y se consagró en el torneo de AFA tras superar al Millonario en una reñida tabla anual. Ambos logros generan debate sobre cuál es el verdadero campeón del torneo. La polémica se centra en la coincidencia de títulos y la interpretación de los resultados finales.",
+        "visual_subject": "Chipi Barijho",
+        "personas": [
+          "Chipi Barijho"
+        ],
+        "clubes": [
+          "Boca",
+          "el Rojo",
+          "el Millonario"
+        ],
+        "competicion": [
+          "torneo de AFA"
         ],
         "ciudad": []
       }
