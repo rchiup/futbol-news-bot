@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 17,
+      "attempts": 24,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -22,7 +22,8 @@
         2363,
         2676,
         3012,
-        3972
+        3972,
+        2769
       ],
       "quality": [
         100,
@@ -41,7 +42,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -207,7 +209,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -240,6 +241,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -314,25 +316,6 @@
     }
   },
   "cache": {
-    "c7c5b2d66c5184874a594def": {
-      "at": 1796177703,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Boca y Platense ya están asegurados en la Libertadores 2027",
-        "caption": "Boca y Platense ya tienen su pase garantizado para la Copa Libertadores 2027, sin depender del resultado de la final de la Copa Argentina. El encuentro se disputa el miércoles 2 de diciembre a las 20 horas en el Estadio Único Madre de Ciudades de Santiago del Estero, y el campeón obtendrá una estrella y unos 300 mil dólares.",
-        "visual_subject": "",
-        "personas": [
-          "Leandro Rey Hilfer"
-        ],
-        "clubes": [
-          "Boca",
-          "Platense",
-          "Defensa y Justicia"
-        ],
-        "competicion": "Copa Argentina",
-        "ciudad": "Santiago del Estero"
-      }
-    },
     "ec8a4c3fd2584ec7562d8723": {
       "at": 1796177719,
       "provider": "openrouter",
@@ -4861,6 +4844,23 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "cb02a1e0fb0823120e34cac3": {
+      "at": 1796485651,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas de Manchester United atrasan partido",
+        "caption": "Un grupo de fanáticos de los Red Devils insultó e impidió que el plantel se dirigiera hacia el estadio antes del partido contra Coventry City. La situación se calmó después de un buen rato. Los hinchas bloquearon micros y combis, generando un escenario tenso. La previa del partido estuvo marcada por esta incidente que retrasó el inicio del encuentro.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Coventry City"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
