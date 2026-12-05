@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
-      "success": 12,
+      "attempts": 27,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2112,
@@ -88,7 +88,8 @@
         2420,
         2027,
         2234,
-        2045
+        2045,
+        3528
       ],
       "quality": [
         85,
@@ -102,7 +103,8 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -165,7 +167,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -199,6 +200,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -361,28 +363,6 @@
     }
   },
   "cache": {
-    "082a921e0d752511148fc1d6": {
-      "at": 1796210755,
-      "provider": "groq",
-      "data": {
-        "headline": "Fernando Alonso se pierde el Media Day del GP de Abu Dhabi",
-        "caption": "Fernando Alonso no asistirá al Media Day del Gran Premio de Abu Dhabi por motivos personales. Es la segunda vez consecutiva que el piloto de Aston Martin falta a la jornada de prensa, según el comunicado del equipo.",
-        "visual_subject": "Fernando Alonso",
-        "personas": [
-          "Fernando Alonso"
-        ],
-        "clubes": [
-          "Aston Martin"
-        ],
-        "competicion": [
-          "Formula 1",
-          "GP de Abu Dhabi"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "2c0a2395eb85751a7ccb7198": {
       "at": 1796211102,
       "provider": "groq",
@@ -4980,6 +4960,41 @@
         ],
         "competicion": [
           "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "ca92d7206478d4d89314b87c": {
+      "at": 1796510135,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Igor Thiago empata a Brentford con Manchester City y critica su foco",
+        "caption": "Igor Thiago, delantero del Brentford, anotó el gol que le dio el punto a su equipo al empatar contra Manchester City. El brasileño aprovechó la desconfianza entre Gianluigi Donnarumma y sus defensas, rematando de corta distancia tras un córner que el guardameta italiano desvió. La falta de concentración del conjunto inglés, evidenciada en varias oportunidades desperdiciadas y en la incapacidad de cerrar la ventaja, generó críticas al entrenador Enzo Maresca y a la defensa liderada por Rúben Dias. Brentford, que ha sumado siete puntos frente a Arsenal, United y City en la última semana, mantiene la confianza mientras City sigue sin cerrar la brecha con Arsenal.",
+        "visual_subject": "Igor Thiago",
+        "personas": [
+          "Igor Thiago",
+          "Gianluigi Donnarumma",
+          "Enzo Maresca",
+          "Rúben Dias",
+          "Kevin Schade",
+          "Antoine Semenyo",
+          "Jaidon Anthony",
+          "Keane Lewis-Potter",
+          "Erling Haaland",
+          "Phil Foden",
+          "Rayan Cherki",
+          "Dango Ouattara"
+        ],
+        "clubes": [
+          "Brentford",
+          "Manchester City",
+          "Arsenal",
+          "Manchester United",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
