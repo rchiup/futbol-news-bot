@@ -2,13 +2,15 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3163
+        3163,
+        4249
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -112,7 +114,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -149,6 +150,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -216,23 +218,6 @@
     }
   },
   "cache": {
-    "4ac287c8b96d5673f99fcc10": {
-      "at": 1796173868,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Knicks no visitarán la Casa Blanca",
-        "caption": "El equipo campeón de la NBA no planea visitar la Casa Blanca, según fuentes. La decisión se confirma después de un reporte de The Athletic. Los Knicks defienden su título en la temporada actual.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Knicks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "66cde193ed9353aa3cd30b9e": {
       "at": 1796173871,
       "provider": "cloudflare",
@@ -4777,6 +4762,26 @@
         "competicion": [
           "NBA"
         ],
+        "ciudad": []
+      }
+    },
+    "bd3e4cea3dd9b50f21ec4788": {
+      "at": 1796436367,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gary Medel condiciona su continuidad en Católica",
+        "caption": "Gary Medel admitió sus diferencias con el entrenador argentino Garnero. Aseguró que su sueño es retirarse en Católica, pero se tienen que dar las condiciones. El exdefensor de Boca dejó claro que su continuidad en el club depende de la situación con Garnero. Medel busca condiciones adecuadas para quedarse en el equipo.",
+        "visual_subject": "Gary Medel",
+        "personas": [
+          "Gary Medel",
+          "Garnero"
+        ],
+        "clubes": [
+          "Católica",
+          "Boca"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
