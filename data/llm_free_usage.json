@@ -2,7 +2,7 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 19,
       "failures": 0,
       "latencies_ms": [
@@ -47,20 +47,22 @@
         100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 4,
+      "attempts": 8,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2112,
         2555,
         2716,
-        2317
+        2317,
+        2877
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -114,13 +116,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -157,6 +158,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -212,7 +214,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -249,7 +250,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -318,25 +320,6 @@
     }
   },
   "cache": {
-    "0d76fc6dedfbf8c9ae240d63": {
-      "at": 1796177733,
-      "provider": "openrouter",
-      "data": {
-        "headline": "Jason Wilcox abandona el cargo de director de fútbol del Manchester United",
-        "caption": "Jason Wilcox dejará su puesto como director de fútbol del Manchester United, según informó ESPN. Su salida ocurre mientras el club evalúa opciones para la dirección deportiva antes de la próxima campaña.",
-        "visual_subject": "Jason Wilcox",
-        "personas": [
-          "Jason Wilcox"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "42dc1c2d4f7383447036ee22": {
       "at": 1796177746,
       "provider": "openrouter",
@@ -4847,6 +4830,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "6e33c5e87342f70e20dea811": {
+      "at": 1796486253,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United retrasa su partido contra Coventry por calor",
+        "caption": "Manchester United y Coventry jugarán su encuentro de Premier League una hora después de lo previsto, pasando de las 20:00 a las 21:00 hora local. El cambio se debe al clima extremadamente caliente que se registró en Old Trafford, obligando a los organizadores a ajustar el horario. El equipo de Poche necesita ganar para mantener sus aspiraciones en la tabla. Los seguidores podrán seguir la transmisión en vivo a través de Olé.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
