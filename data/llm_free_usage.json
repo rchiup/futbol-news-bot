@@ -2,8 +2,8 @@
   "date_utc": "2026-12-05",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 8,
+      "attempts": 13,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3163,
@@ -13,7 +13,8 @@
         4705,
         5601,
         3710,
-        2031
+        2031,
+        3483
       ],
       "quality": [
         100,
@@ -23,7 +24,8 @@
         85,
         70,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -90,7 +92,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -188,7 +190,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -225,7 +226,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -294,25 +296,6 @@
     }
   },
   "cache": {
-    "8ea476b6056428a13c1d471f": {
-      "at": 1796174910,
-      "provider": "cloudflare",
-      "data": {
-        "headline": "Andy Roddick critica formato de la Copa Davis",
-        "caption": "Andy Roddick aseguró que la Copa Davis ya no es la misma. El ex número 1 del mundo criticó el formato actual del torneo, que considera completamente diferente al original. Italia ganó su cuarto título consecutivo en Bolonia.",
-        "visual_subject": "Andy Roddick",
-        "personas": [
-          "Andy Roddick"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa Davis"
-        ],
-        "ciudad": [
-          "Bolonia"
-        ]
-      }
-    },
     "99e83a3b4e03ac28e6587f1e": {
       "at": 1796174913,
       "provider": "cloudflare",
@@ -4854,6 +4837,29 @@
         ],
         "ciudad": [
           "Oslo"
+        ]
+      }
+    },
+    "2fa23d96e19b31ac6535965b": {
+      "at": 1796468617,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Xabi Alonso enfrenta su primer partido de Premier League contra Liverpool",
+        "caption": "Xabi Alonso dirige a Chelsea en su primer partido de Premier League contra Liverpool en Stamford Bridge. Con la reciente racha de tres derrotas consecutivas de Chelsea, Alonso se encuentra bajo presión. Un triunfo nervioso sobre Crystal Palace el jueves pasado terminó con la racha de derrotas. Chelsea se encuentra en el noveno lugar, seis puntos y seis lugares detrás de un Liverpool en forma. La victoria de Liverpool podría dejarlos a dos puntos del liderato.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Stamford Bridge"
         ]
       }
     }
