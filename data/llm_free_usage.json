@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 32,
+      "attempts": 33,
       "success": 14,
       "failures": 0,
       "latencies_ms": [
@@ -37,15 +37,14 @@
         85,
         85
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 53,
-      "success": 39,
+      "attempts": 54,
+      "success": 40,
       "failures": 0,
       "latencies_ms": [
-        5166,
         3670,
         4723,
         3825,
@@ -74,12 +73,12 @@
         3930,
         3566,
         3746,
-        2562
+        2562,
+        2280
       ],
       "quality": [
         85,
         85,
-        85,
         100,
         85,
         85,
@@ -106,6 +105,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 14,
@@ -151,12 +151,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -194,7 +193,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -249,7 +249,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -285,6 +284,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -357,24 +357,6 @@
     }
   },
   "cache": {
-    "2a693d7e75912a0c36ac03ac": {
-      "at": 1796280624,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rory McIlroy confía en recuperarse",
-        "caption": "Rory McIlroy, después de un comienzo irregular en el Abierto de Australia, confía en su capacidad para mejorar. El golfista irlandés busca un buen resultado en Kingston Heath. La competencia es fuerte, pero McIlroy está decidido a dejar su huella en el torneo.",
-        "visual_subject": "Rory McIlroy",
-        "personas": [
-          "Rory McIlroy"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia"
-        ],
-        "ciudad": []
-      }
-    },
     "510aa9734c80ca11a8a39c89": {
       "at": 1796290350,
       "provider": "cloudflare",
@@ -5073,6 +5055,27 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "5d83203b49ce653cf152154f": {
+      "at": 1796590429,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca sufre contratiempo horas antes de partido",
+        "caption": "El plantel de Boca espera en el hotel de su concentración en Rosario, antes de jugar por las semifinales del Clausura. El Xeneize se prepara para enfrentar a Central. El contratiempo podría afectar la preparación del equipo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
       }
     }
   }
