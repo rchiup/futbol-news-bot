@@ -2,20 +2,22 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 11,
-      "success": 4,
+      "attempts": 12,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2853,
         4149,
         2326,
-        2116
+        2116,
+        3034
       ],
       "quality": [
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -81,11 +83,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -124,7 +125,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -287,29 +289,6 @@
     }
   },
   "cache": {
-    "fe50a355de0a94b14fffc3ed": {
-      "at": 1796240917,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Dibu titular en Chelsea contra Crystal Palace",
-        "caption": "El arquero argentino Dibu será titular desde el arranque en el duelo de la fecha 13 de la Premier League entre Chelsea y Crystal Palace en Stamford Bridge. El técnico confía en su seguridad bajo los palos tras los últimos entrenamientos. Los seguidores de los Blues esperan que su presencia refuerce la defensa del equipo. El partido se transmite en vivo por Olé.",
-        "visual_subject": "Dibu",
-        "personas": [
-          "Dibu"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
     "907774cc216184f35258679c": {
       "at": 1796242407,
       "provider": "groq",
@@ -4914,6 +4893,46 @@
           "Milán",
           "Frosinone",
           "Barcelona"
+        ]
+      }
+    },
+    "535a6d6b15bffa950fd695dd": {
+      "at": 1796544445,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sarina Wiegman bajo presión por mezclar jóvenes en la Lionesses",
+        "caption": "Sarina Wiegman, entrenadora de la selección de Inglaterra, afirma que la integración de jugadoras jóvenes es clave para el próximo Mundial 2027 en Brasil. Tras la victoria 7‑0 en el agregado contra Ucrania, solo 13 de las 23 convocadas para la Euro 2022 siguen como habituales y apenas nueve participaron en los dos partidos de clasificación, lo que alimenta la polémica entre seguidores que exigen experiencia. Los hinchas debaten si la apuesta por talentos como Freya Godfrey o Maya Le Tissier compromete la continuidad del éxito reciente, mientras la FA prepara partidos de la Nations League contra Austria, Portugal y Francia.",
+        "visual_subject": "Sarina Wiegman",
+        "personas": [
+          "Sarina Wiegman",
+          "Millie Bright",
+          "Leah Williamson",
+          "Lucy Bronze",
+          "Fara Williams",
+          "Jill Scott",
+          "Arjan Veurink",
+          "Anja van Ginhoven",
+          "Kay Cossington",
+          "Freya Godfrey",
+          "Isobel Goodwin",
+          "Lexi Potter",
+          "Erica Meg Parkinson",
+          "Laura Blindkilde Brown",
+          "Aggie Beever-Jones",
+          "Maya Le Tissier"
+        ],
+        "clubes": [
+          "England"
+        ],
+        "competicion": [
+          "World Cup 2027",
+          "Nations League",
+          "Euro 2025"
+        ],
+        "ciudad": [
+          "Wembley",
+          "Brazil"
         ]
       }
     }
