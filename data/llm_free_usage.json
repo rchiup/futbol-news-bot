@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 38,
-      "success": 17,
+      "attempts": 40,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -22,7 +22,8 @@
         1831,
         2475,
         2875,
-        3331
+        3331,
+        2748
       ],
       "quality": [
         100,
@@ -41,9 +42,10 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "cloudflare": {
@@ -118,11 +120,15 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 2,
+      "success": 1,
       "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        2148
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 0,
       "last_error": "invalid_output",
       "blocked_until_utc": 0
@@ -161,8 +167,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -190,6 +194,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -207,7 +213,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -246,9 +251,10 @@
         "ok",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -363,47 +369,6 @@
     }
   },
   "cache": {
-    "5a8db0076cdec85eb4c773d6": {
-      "at": 1796315201,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull City revoluciona el fútbol",
-        "caption": "El exjugador Curtis Davies y el presentador James Allcott hablan con Rick y Lloyd sobre Hull City. Analizan el impacto del equipo en la Premier League. La discusión se centra en la posible influencia de Hull City en el fútbol inglés.",
-        "visual_subject": "",
-        "personas": [
-          "Curtis Davies",
-          "James Allcott",
-          "Rick",
-          "Lloyd"
-        ],
-        "clubes": [
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "be49b33daa2417ce076bcc7f": {
-      "at": 1796316358,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arruabarrena presenta su cuerpo técnico en Boca",
-        "caption": "Julio Arruabarrena llegó a Boca con un equipo de trabajo propio. Se sumaron piezas clave al cuerpo técnico del club multicampeón. Olé Argentina detalla los roles de cada integrante.",
-        "visual_subject": "Julio Arruabarrena",
-        "personas": [
-          "Julio Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "069d15e22fe8a4a7ab74358b": {
       "at": 1796318678,
       "provider": "cloudflare",
@@ -5094,6 +5059,44 @@
         "clubes": [
           "River Plate",
           "Boca Juniors",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "efe175e28ca394cf92f3803b": {
+      "at": 1796597750,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Vasco confirma el once de Boca con una baja obligada",
+        "caption": "El entrenador de Boca, identificado como Vasco, confirmó la alineación que enfrentará a Rosario Central en la semifinal del Clausura. El equipo no podrá repetir la formación anterior debido a la ausencia de Blanco, quien no logró recuperarse a tiempo para el encuentro. El conjunto xeneize busca asegurar su lugar en la final del torneo tras este ajuste táctico de último minuto.",
+        "visual_subject": "Vasco",
+        "personas": [
+          "Vasco",
+          "Blanco"
+        ],
+        "clubes": [
+          "Boca",
+          "Rosario Central"
+        ],
+        "competicion": "Clausura",
+        "ciudad": ""
+      }
+    },
+    "5a6e4bf064a1f58b358f0a7a": {
+      "at": 1796597753,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Correa marca gol contra Independiente en su primer duelo tras descenso",
+        "caption": "Correa volvió a castigar a Independiente al anotar en el primer duelo tras el descenso del club. Trece años después de su gol que envió al Rojo a la B, el delantero volvió a marcar contra su antiguo rival. El tanto reaviva la rivalidad y genera debate entre los hinchas sobre la continuidad del maleficio.",
+        "visual_subject": "Correa",
+        "personas": [
+          "Correa"
+        ],
+        "clubes": [
           "Independiente"
         ],
         "competicion": [],
