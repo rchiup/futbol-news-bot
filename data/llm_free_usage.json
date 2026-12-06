@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 15,
-      "success": 9,
+      "attempts": 16,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -37,7 +37,8 @@
         2522,
         3747,
         2261,
-        4361
+        4361,
+        5166
       ],
       "quality": [
         100,
@@ -48,6 +49,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 6,
@@ -193,7 +195,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -227,6 +228,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -299,26 +301,6 @@
     }
   },
   "cache": {
-    "b009147b524f3b3ff7dd9a2a": {
-      "at": 1796250852,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Agostina Hein rompe récord sudamericano y cierra cuarta en Pekín",
-        "caption": "Agostina Hein, nadadora de 18 años originaria de Campana, terminó cuarta en los 800 metros libre de pileta corta en el Mundial de Pekín. En la prueba, superó la marca sudamericana anterior, estableciendo una nueva plusmarca continental con un tiempo histórico. Su actuación, pese a no alcanzar el podio, fue celebrada como un hito para la natación sudamericana y eleva sus expectativas de cara a futuros campeonatos.",
-        "visual_subject": "Agostina Hein",
-        "personas": [
-          "Agostina Hein"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de Pekín"
-        ],
-        "ciudad": [
-          "Pekín"
-        ]
-      }
-    },
     "fe3a7c5257fff81b9dff5b5b": {
       "at": 1796253338,
       "provider": "groq",
@@ -4933,6 +4915,35 @@
         "competicion": [],
         "ciudad": [
           "Liverpool"
+        ]
+      }
+    },
+    "3197fdcb75073198b85a7a2c": {
+      "at": 1796554918,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Avram Glazer reconoce frustración de hinchas de Manchester United",
+        "caption": "Avram Glazer, copropietario de Manchester United, ha dicho que no culpa a los hinchas del equipo por intentar detener el partido contra Coventry. Un grupo de hinchas descontentos intentó bloquear la salida del autobús del equipo del centro de entrenamiento de Carrington. El kick-off se retrasó 95 minutos. Glazer se mostró decepcionado por las acciones de los hinchas, pero reconoció su frustración. El equipo ganó el partido 3-1 y se elevó al puesto 18 en la tabla.",
+        "visual_subject": "Avram Glazer",
+        "personas": [
+          "Avram Glazer",
+          "Mauricio Pochettino",
+          "Michael Carrick",
+          "Sir Jim Ratcliffe"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry",
+          "Crystal Palace",
+          "Aston Villa",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Old Trafford"
         ]
       }
     }
