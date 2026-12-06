@@ -45,11 +45,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 58,
-      "success": 44,
+      "attempts": 59,
+      "success": 45,
       "failures": 0,
       "latencies_ms": [
-        3690,
         2681,
         4767,
         2785,
@@ -78,10 +77,10 @@
         2760,
         9066,
         4067,
-        3692
+        3692,
+        2713
       ],
       "quality": [
-        85,
         100,
         85,
         85,
@@ -110,7 +109,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -268,7 +268,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -284,6 +283,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -361,24 +361,6 @@
     }
   },
   "cache": {
-    "cce2e4368ccf0090b006810a": {
-      "at": 1796310852,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca felicita a su primer rival en Copa Argentina",
-        "caption": "Boca dejó en el camino a su primer rival en la Copa Argentina y ahora lo felicita por su consagración. El Xeneize se coronó campeón y su primer rival en esta campaña se suma a los que lo felicitan. Tras la victoria de Boca, su primer rival en la competición se unió a los que celebran su título.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "bb56ee9ea2106d650ab9d362": {
       "at": 1796312760,
       "provider": "cloudflare",
@@ -5104,6 +5086,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "11204669f4642829dfcd3e7d": {
+      "at": 1796595229,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jorge Almirón asiste a misa en la previa de la semi",
+        "caption": "Jorge Almirón, entrenador de Central, estuvo presente en la misa del padre Ignacio en la antesala del duelo contra Boca. El encuentro se disputará en el Gigante de Arroyito. La visita del entrenador canalla generó interés en la previa del partido. Almirón busca llevar a su equipo a la final.",
+        "visual_subject": "Jorge Almirón",
+        "personas": [
+          "Jorge Almirón",
+          "padre Ignacio"
+        ],
+        "clubes": [
+          "Central",
+          "Boca"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
