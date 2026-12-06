@@ -706,5 +706,145 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-06T03:36:52.131806+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 2262,
+        "headline": "River e Independiente se enfrentan en semis",
+        "caption": "River e Independiente juegan un clásico en el Monumental a las 19.00 hs. Mientras, en Rosario, Central y Boca chocan en un partido con gusto a revancha a las 22.00 hs. Los partidos definen las semifinales del Clausura.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "invalid_output"
+      }
+    ],
+    "source_title": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-06",
+      "last_success": "cloudflare",
+      "providers": {
+        "groq": {
+          "attempts": 8,
+          "success": 3,
+          "failures": 0,
+          "avg_latency_ms": 3109,
+          "avg_readability": 95.0,
+          "rejections": 5,
+          "last_error": "content_rejected",
+          "recent_availability": 0.95,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "cloudflare": {
+          "attempts": 5,
+          "success": 4,
+          "failures": 0,
+          "avg_latency_ms": 3125,
+          "avg_readability": 100.0,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.97,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.77,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.6,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.2,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.25,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,23 +15,64 @@
         100,
         85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3405,
         2772,
-        4073
+        4073,
+        2249
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1796528539
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
       "rejections": 1,
       "last_error": "content_rejected"
     }
@@ -40,7 +81,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -78,6 +118,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -87,7 +128,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -125,14 +165,14 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -169,6 +209,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -181,7 +222,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -217,23 +257,26 @@
         "err",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1796528539
     },
     "zai": {
       "recent": [
         "err",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 0
@@ -4838,12 +4881,12 @@
       }
     },
     "6f2784dfc2ce6505c22845a6": {
-      "at": 1796522266,
+      "at": 1796528239,
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
         "headline": "River e Independiente se enfrentan en semis",
-        "caption": "River e Independiente juegan un clásico en el Monumental a las 19.00 hs. Mientras, en Rosario, Central y Boca chocan en un partido con gusto a revancha a las 22.00 hs. Ambos partidos son semifinales del Clausura.",
+        "caption": "River e Independiente juegan un clásico en el Monumental a las 19.00 hs. Mientras, en Rosario, Central y Boca chocan en un partido con gusto a revancha a las 22.00 hs. Los partidos definen las semifinales del Clausura.",
         "visual_subject": "",
         "personas": [],
         "clubes": [
