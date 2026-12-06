@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 33,
-      "success": 14,
+      "attempts": 34,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -19,7 +19,8 @@
         2914,
         3274,
         2439,
-        1831
+        1831,
+        2475
       ],
       "quality": [
         100,
@@ -29,6 +30,7 @@
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -151,11 +153,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -194,7 +195,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -357,28 +359,6 @@
     }
   },
   "cache": {
-    "510aa9734c80ca11a8a39c89": {
-      "at": 1796290350,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lamine Camara es pretendido por Chelsea y Liverpool",
-        "caption": "Lamine Camara, mediocampista de AS Monaco, atrae el interés de los gigantes del Premier League Chelsea y Liverpool. Según ESPN, ambos clubes están detrás de su fichaje. Camara es un jugador clave para el equipo francés y su posible transferencia generaría un gran debate entre los hinchas. La noticia ha sido reportada por Transfer Talk, que sigue de cerca los rumores y noticias de transferencias.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Lamine Camara"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "AS Monaco"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "f9eb151de654ca0c74242ce5": {
       "at": 1796292246,
       "provider": "cloudflare",
@@ -5075,6 +5055,26 @@
         ],
         "ciudad": [
           "Rosario"
+        ]
+      }
+    },
+    "09613b6bfec7ce6d94a5b366": {
+      "at": 1796591266,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal empata en derby y sus aspiraciones se debilitan",
+        "caption": "Arsenal quedó emparejado en el derby del Norte de Londres, manteniendo su posición en la tabla sin sumar los tres puntos que necesitaba para seguir como candidato al título. El empate abre una ventana para los rivales, aunque los analistas señalan que ningún equipo parece capaz de presionar seriamente a los gunners en la presente campaña. La falta de un rival claro deja a los aficionados divididos entre la esperanza de una remontada y la realidad de un camino cada vez más estrecho.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "London"
         ]
       }
     }
