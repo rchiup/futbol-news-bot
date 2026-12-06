@@ -45,11 +45,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 56,
-      "success": 42,
+      "attempts": 57,
+      "success": 43,
       "failures": 0,
       "latencies_ms": [
-        3825,
         4104,
         3690,
         2681,
@@ -78,10 +77,10 @@
         2562,
         2280,
         2760,
-        9066
+        9066,
+        4067
       ],
       "quality": [
-        100,
         85,
         85,
         100,
@@ -110,7 +109,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -252,7 +252,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -286,6 +285,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -361,32 +361,6 @@
     }
   },
   "cache": {
-    "f456a1cf845f852553bc683d": {
-      "at": 1796308348,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lamine Yamal se perderá un mes por lesión de isquiotibiales",
-        "caption": "Lamine Yamal, delantero del Barcelona, estará fuera de acción hasta al menos el nuevo año debido a una lesión en el isquiotibial. El jugador de 19 años se lesionó en la victoria 2-1 del Barcelona sobre el Atletico Madrid, abandonando el campo en el minuto 61 después de marcar el gol de la victoria 11 minutos antes. El club describió el problema con su isquiotibial derecho como 'leve' y se espera que regrese a los entrenamientos después del receso por la temporada festiva. Esta lesión lo dejará fuera del partido de la Champions League contra el Manchester City, así como de los partidos de La Liga contra Malaga y Real Sociedad.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Atletico Madrid",
-          "Manchester City",
-          "Malaga",
-          "Real Sociedad",
-          "Espanyol"
-        ],
-        "competicion": [
-          "La Liga",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "c48532582738393cb0eeca4c": {
       "at": 1796310065,
       "provider": "openrouter",
@@ -5096,6 +5070,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "6ecb323a5cc0974d656db4c3": {
+      "at": 1796593660,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal y Tottenham empatan 1-1",
+        "caption": "Mikel Arteta y Arsenal lograron un punto en el derbi de Londres contra Tottenham, extendiendo su racha sin victorias en la Premier League a cuatro partidos. A pesar de no ganar, el equipo puede sentirse satisfecho con el resultado, considerando que Tottenham jugó uno de sus mejores partidos bajo la dirección de Roberto De Zerbi. El empate mantiene a Arsenal en la cima de la tabla, con una ventaja de cuatro puntos sobre sus rivales. La draw fue vista como un resultado decente para ambos equipos, considerando las circunstancias.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
