@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 22,
-      "success": 7,
+      "attempts": 23,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -12,7 +12,8 @@
         2116,
         3034,
         3551,
-        2508
+        2508,
+        2936
       ],
       "quality": [
         100,
@@ -21,13 +22,14 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 47,
+      "attempts": 48,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -94,7 +96,7 @@
         85,
         85
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -137,14 +139,13 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -180,7 +181,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -234,7 +236,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -272,7 +273,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -343,27 +345,6 @@
     }
   },
   "cache": {
-    "7a43ed0070fed656488a64e1": {
-      "at": 1796261199,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca se consagra campeón de la Copa Argentina",
-        "caption": "El equipo de Vasco Arruabarrena derrotó a Platense y se coronó campeón de la Copa Argentina. Con este título, Boca suma una nueva estrella a su palmarés. La tabla histórica de títulos del fútbol argentino se actualiza con este nuevo logro de Boca.",
-        "visual_subject": "Vasco Arruabarrena",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "e73c7608954cf47cf31450de": {
       "at": 1796261202,
       "provider": "gemini",
@@ -4986,6 +4967,43 @@
         "ciudad": [
           "Bilbao",
           "Madrid"
+        ]
+      }
+    },
+    "58825ce87e7d1f3ce84eb1a0": {
+      "at": 1796583499,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal empata con Tottenham y la carrera por el título pierde sentido",
+        "caption": "Arsenal, líder de la Premier League, empató 1-1 contra Tottenham en el derby del norte de Londres. El empate, cuarto consecutivo sin victoria del conjunto de Mikel Arteta, alimenta la percepción de que la lucha por el título 2026/27 carece de significado, según el análisis de Football365. A pesar de la ventaja en la tabla, la escasa producción ofensiva —solo un gol en cada uno de los últimos cuatro partidos— y la dependencia de jugadas a balón parado han generado críticas al estilo del equipo. El portero David Raya destacó con dos atajadas clave, pero la falta de creatividad sigue siendo el punto de discordia entre hinchas y analistas.",
+        "visual_subject": "",
+        "personas": [
+          "Mikel Arteta",
+          "David Raya",
+          "Roberto De Zerbi",
+          "Jan Paul van Hecke",
+          "Luca Williams-Barnett",
+          "Sandro Tonali",
+          "James Maddison",
+          "Bruno Guimaraes",
+          "Antonin Kinsky"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur",
+          "Manchester City",
+          "Liverpool",
+          "Chelsea",
+          "Brighton",
+          "Newcastle United",
+          "Brentford"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
