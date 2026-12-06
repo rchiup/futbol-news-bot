@@ -27,8 +27,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 37,
-      "success": 28,
+      "attempts": 38,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -58,7 +58,8 @@
         2617,
         7044,
         2306,
-        6607
+        6607,
+        4305
       ],
       "quality": [
         100,
@@ -88,7 +89,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected"
@@ -133,7 +135,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -230,7 +232,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -268,7 +269,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -339,27 +341,6 @@
     }
   },
   "cache": {
-    "8a1d04e8559261f2dd1ed836": {
-      "at": 1796256921,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jonas Urbig sufre contusión en el cráneo",
-        "caption": "Jonas Urbig, portero del Bayern Munich, sufrió una contusión en el cráneo durante la victoria de su equipo en la Copa de Alemania contra el Hertha Berlin, según informó el club el miércoles. El equipo ya había sufrido varias bajas recientemente. La lesión de Urbig se produjo en el partido que el Bayern Munich ganó, pero los detalles de la lesión son limitados. El club solo ha confirmado que sufrió una contusión en el cráneo.",
-        "visual_subject": "Jonas Urbig",
-        "personas": [
-          "Jonas Urbig"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Hertha Berlin"
-        ],
-        "competicion": [
-          "Copa de Alemania"
-        ],
-        "ciudad": []
-      }
-    },
     "c23c7f4bb8c684db95f6c1df": {
       "at": 1796256926,
       "provider": "gemini",
@@ -4983,6 +4964,26 @@
         "ciudad": [
           "Pekín"
         ]
+      }
+    },
+    "2490c74b3b0ddc165a2893eb": {
+      "at": 1796577474,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hamilton cree que Ferrari ganaría con motor competitivo",
+        "caption": "Lewis Hamilton afirma que Ferrari tiene las bases sólidas para ganar el Mundial de F1 con una unidad de potencia al nivel de sus rivales. A pesar de un final de temporada complicado, hay optimismo en el equipo. Hamilton destaca la importancia de tener un motor a la altura para lograr el éxito.",
+        "visual_subject": "Lewis Hamilton",
+        "personas": [
+          "Lewis Hamilton"
+        ],
+        "clubes": [
+          "Ferrari"
+        ],
+        "competicion": [
+          "Mundial de F1"
+        ],
+        "ciudad": []
       }
     }
   }
