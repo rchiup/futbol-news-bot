@@ -27,12 +27,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 45,
-      "success": 34,
+      "attempts": 47,
+      "success": 36,
       "failures": 0,
       "latencies_ms": [
-        4549,
-        2522,
         3747,
         2261,
         4361,
@@ -60,14 +58,14 @@
         3306,
         4990,
         2117,
-        2840
+        2840,
+        6740,
+        3930
       ],
       "quality": [
         85,
         100,
         85,
-        100,
-        85,
         85,
         85,
         85,
@@ -92,7 +90,9 @@
         85,
         85,
         100,
-        100
+        100,
+        85,
+        85
       ],
       "rejections": 11,
       "last_error": "content_rejected"
@@ -233,8 +233,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -268,6 +266,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -343,67 +343,6 @@
     }
   },
   "cache": {
-    "2077e4b3f52e7e2b728a9ec6": {
-      "at": 1796258383,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal cede terreno tras empatar ante Brentford por falta de efectividad",
-        "caption": "Arsenal igualó 1-1 frente a Brentford, sumando su cuarto empate consecutivo en la Premier League. A pesar de generar un alto volumen de ocasiones, el equipo dirigido por Mikel Arteta careció de contundencia frente al arco rival. El gol de Dango Ouattara en el minuto 88 sentenció la repartición de puntos, dejando al conjunto londinense con una preocupante falta de eficacia ofensiva en la lucha por el título.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Dango Ouattara",
-          "Eberechi Eze",
-          "Sepp van den Berg",
-          "Ashley Williams",
-          "Mikel Merino",
-          "Caoimhin Kelleher",
-          "Gabriel",
-          "Bukayo Saka",
-          "Kai Havertz",
-          "Viktor Gyokeres"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Brentford",
-          "Everton",
-          "Coventry",
-          "Leeds",
-          "Nottingham Forest",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Brentford"
-        ]
-      }
-    },
-    "7039d1c4b135ad9aaa21a86a": {
-      "at": 1796261195,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca gana 3-0 y se corona campeón",
-        "caption": "El equipo de Vasco Arruabarrena se impuso 3-0 ante Platense en la final de la Copa Argentina. El partido se disputó en el estadio Madre de Ciudades de Santiago del Estero. Con este título, Boca se llevó el cheque correspondiente al campeón.",
-        "visual_subject": "Vasco Arruabarrena",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Santiago del Estero"
-        ]
-      }
-    },
     "7a43ed0070fed656488a64e1": {
       "at": 1796261199,
       "provider": "cloudflare",
@@ -4997,6 +4936,57 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "68a9f4dc24abb2b99a698e46": {
+      "at": 1796583113,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gabriel rescata empate para Arsenal",
+        "caption": "Gabriel Magalhães anotó el gol del empate para Arsenal en el derby contra Tottenham. Mohammed Kudus había abierto el marcador para Spurs con un gol de chilena en la primera mitad. A pesar de que Tottenham dominó gran parte del partido, Arsenal logró empatar gracias a un cabezazo de Gabriel en una jugada de corner. El empate deja a Arsenal con cuatro empates consecutivos en la Premier League.",
+        "visual_subject": "Gabriel Magalhães",
+        "personas": [
+          "Gabriel Magalhães",
+          "Mohammed Kudus",
+          "Mikel Arteta",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a027ebccd13ec8be7a4c5321": {
+      "at": 1796583117,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tchouaméni es expulsado y Real Madrid empata con Athletic Club",
+        "caption": "Aurelién Tchouaméni fue expulsado en la primera mitad del partido entre Real Madrid y Athletic Club, lo que complicó la tarea de su equipo. A pesar de esto, Real Madrid logró empatar 1-1 gracias a un gol de Dean Huijsen. El entrenador José Mourinho consideró que la expulsión de Tchouaméni fue justa, pero cuestionó la actuación del VAR en otro partido. Real Madrid ahora se encuentra a ocho puntos de distancia de Barcelona, el líder de la liga.",
+        "visual_subject": "Aurelién Tchouaméni",
+        "personas": [
+          "Aurelién Tchouaméni",
+          "José Mourinho",
+          "Dean Huijsen"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Athletic Club",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Liga"
+        ],
+        "ciudad": [
+          "Bilbao",
+          "Madrid"
+        ]
       }
     }
   }
