@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 19,
-      "success": 6,
+      "attempts": 20,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -11,7 +11,8 @@
         2326,
         2116,
         3034,
-        3551
+        3551,
+        2508
       ],
       "quality": [
         100,
@@ -19,13 +20,14 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 36,
+      "attempts": 37,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -88,7 +90,7 @@
         100,
         85
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -131,11 +133,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -174,7 +175,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -227,7 +229,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -266,7 +267,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,24 +339,6 @@
     }
   },
   "cache": {
-    "23bf7ebcb1f56968f993673c": {
-      "at": 1796256918,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se juega el pase sin dos jugadores clave",
-        "caption": "El equipo juvenil de River visitará a Talleres este jueves sin dos jugadores importantes. La ausencia se debe a que fueron desafectados. El equipo recibirá el refuerzo de tres jugadores del plantel de Primera.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Talleres",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8a1d04e8559261f2dd1ed836": {
       "at": 1796256921,
       "provider": "cloudflare",
@@ -4979,6 +4963,26 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "b8b5211b64d94c8627418593": {
+      "at": 1796575780,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agostina Hein logra bronce histórico en 400 metros combinados en Pekín",
+        "caption": "Agostina Hein, nadadora argentina, se llevó el bronce en los 400 metros combinados en el Mundial de Pekín, batiendo su sexto récord sudamericano. Tras subir al podio, la atleta celebró en redes diciendo: “¡Qué lindo ser argentino, por Diooosss!”. El logro marca el primer medallista argentino en esa prueba y genera gran orgullo en el natatorio nacional.",
+        "visual_subject": "Agostina Hein",
+        "personas": [
+          "Agostina Hein"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial"
+        ],
+        "ciudad": [
+          "Pekín"
+        ]
       }
     }
   }
