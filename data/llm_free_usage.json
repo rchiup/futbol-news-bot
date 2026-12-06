@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,18 +15,20 @@
         100,
         85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3405,
-        2772
+        2772,
+        4073
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -38,7 +40,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -77,6 +78,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -131,7 +133,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -168,6 +169,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -238,28 +240,6 @@
     }
   },
   "cache": {
-    "3fe9d1669cc660deec437684": {
-      "at": 1796235846,
-      "provider": "groq",
-      "data": {
-        "headline": "Grimsby Town expulsa a niño de 10 años por presunto abuso racial",
-        "caption": "Grimsby Town expulsó a un niño de 10 años del estadio tras la denuncia de abuso racial durante el partido contra Colchester United. El menor fue retirado con un adulto y se le impuso una prohibición de asistir a futuros partidos en Blundell Park mientras avanza la investigación policial. Humberside Police investigará el caso y, junto a la iniciativa Kick It Out, ofrecerá una intervención educativa al joven y a su familia. Colchester United y su entrenador Danny Cowley condenaron el incidente, calificándolo de triste reflejo de la sociedad. El club aseguró que seguirá trabajando para que el estadio sea un entorno seguro y respetuoso.",
-        "visual_subject": "",
-        "personas": [
-          "Moses Sesay",
-          "Danny Cowley"
-        ],
-        "clubes": [
-          "Grimsby Town",
-          "Colchester United"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Grimsby",
-          "Colchester"
-        ]
-      }
-    },
     "07570963eb704166521953e1": {
       "at": 1796238501,
       "provider": "groq",
@@ -4878,6 +4858,27 @@
         "ciudad": [
           "Rosario"
         ]
+      }
+    },
+    "affaa8c8412b1b2a4c131f7c": {
+      "at": 1796522953,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Guéhi causa empate de Manchester City",
+        "caption": "Marc Guéhi, defensor de Manchester City, tuvo un momento de mala suerte que resultó costoso en el empate 1-1 contra Brentford. Según Enzo Maresca, Guéhi no tiene culpa en el incidente. El resultado da a Arsenal la oportunidad de aumentar su ventaja. El entrenador de Manchester City, Enzo Maresca, absuelve a Guéhi de cualquier responsabilidad.",
+        "visual_subject": "Marc Guéhi",
+        "personas": [
+          "Marc Guéhi",
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Brentford",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
