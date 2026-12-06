@@ -29,11 +29,10 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 48,
-      "success": 36,
+      "attempts": 49,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        3747,
         2261,
         4361,
         5166,
@@ -62,10 +61,10 @@
         2117,
         2840,
         6740,
-        3930
+        3930,
+        3566
       ],
       "quality": [
-        85,
         100,
         85,
         85,
@@ -93,6 +92,7 @@
         85,
         100,
         100,
+        85,
         85,
         85
       ],
@@ -139,7 +139,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -235,7 +235,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -274,7 +273,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,29 +345,6 @@
     }
   },
   "cache": {
-    "e73c7608954cf47cf31450de": {
-      "at": 1796261202,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca Juniors alcanza 77 títulos oficiales tras ganar la Copa Argentina",
-        "caption": "Boca Juniors se consagró campeón de la Copa Argentina 2026 tras vencer a Platense en la final. Con este trofeo, el equipo dirigido por Rodolfo Arruabarrena suma su tercer título en la presente temporada. El club xeneize eleva así su palmarés histórico a 77 estrellas oficiales en el fútbol argentino.",
-        "visual_subject": "Rodolfo Arruabarrena",
-        "personas": [
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "3575daa380e7f4175425fd67": {
       "at": 1796263222,
       "provider": "gemini",
@@ -5005,6 +4982,31 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "318dc30fdcb80ec359c8d369": {
+      "at": 1796583794,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Eberechi Eze es criticado por desaparecer ante Tottenham",
+        "caption": "Rob Green criticó a Eberechi Eze por desaparecer en el partido ante Tottenham, mientras que Gary Neville cree que Arsenal estará contento con el empate. El partido terminó 1-1, con goles de Mohammed Kudus y Gabriel Magalhaes. Green destacó que Tottenham mostró su valía en el partido, mientras que Eze no tuvo un buen desempeño. Por otro lado, Neville considera que Arsenal es el equipo más contento con el resultado.",
+        "visual_subject": "Eberechi Eze",
+        "personas": [
+          "Eberechi Eze",
+          "Rob Green",
+          "Gary Neville",
+          "Mohammed Kudus",
+          "Gabriel Magalhaes"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
