@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,28 +15,29 @@
         100,
         85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 3,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3405
+        3405,
+        2772
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 1,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -75,7 +76,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -130,7 +132,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -167,6 +168,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -236,32 +238,6 @@
     }
   },
   "cache": {
-    "d036fa973de6e1791a2288d5": {
-      "at": 1796234762,
-      "provider": "groq",
-      "data": {
-        "headline": "Jesús Owono entrena con Andorra pese a suspensión de 12 partidos",
-        "caption": "Jesús Owono, guardameta del FC Andorra, volvió a entrenar con el grupo pese a cumplir una suspensión de 12 partidos por el choque que dejó fallecido el delantero Jesús de Miguel. La sanción, impuesta por la acción temeraria contra el CD Tenerife, le impide jugar hasta 2027 y su fin dependerá de los resultados del equipo en la Copa del Rey. El entrenador Carles Manso aclaró que la reincorporación definitiva será decisión del propio arquero, aunque el club ya lo ha visto entrenar junto a Pau López y Nico Ratti. Si Andorra avanza a octavos, el último partido sancionado sería ante Albacete el 10 de enero; de no hacerlo, la suspensión se levantaría para el duelo contra Mallorca el 24 de enero.",
-        "visual_subject": "Jesús Owono",
-        "personas": [
-          "Jesús Owono",
-          "Carles Manso",
-          "Jesús de Miguel",
-          "Pau López",
-          "Nico Ratti"
-        ],
-        "clubes": [
-          "FC Andorra",
-          "CD Tenerife",
-          "Albacete",
-          "Mallorca"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "3fe9d1669cc660deec437684": {
       "at": 1796235846,
       "provider": "groq",
@@ -4879,6 +4855,29 @@
           "Concacaf W Championship"
         ],
         "ciudad": ""
+      }
+    },
+    "6f2784dfc2ce6505c22845a6": {
+      "at": 1796522266,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River e Independiente se enfrentan en semis",
+        "caption": "River e Independiente juegan un clásico en el Monumental a las 19.00 hs. Mientras, en Rosario, Central y Boca chocan en un partido con gusto a revancha a las 22.00 hs. Ambos partidos son semifinales del Clausura.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Independiente",
+          "Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
       }
     }
   }
