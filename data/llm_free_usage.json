@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 20,
-      "success": 12,
+      "attempts": 21,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -40,7 +40,8 @@
         4361,
         5166,
         3670,
-        4723
+        4723,
+        3825
       ],
       "quality": [
         100,
@@ -54,7 +55,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -195,7 +197,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -233,6 +234,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -305,27 +307,6 @@
     }
   },
   "cache": {
-    "a4b7e67b5ee69773e63bfaa2": {
-      "at": 1796255052,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Dango Ouattara empata a Arsenal con gol de 88' para Brentford",
-        "caption": "Dango Ouattara, delantero de Brentford, marcó el gol de 88' que empató contra Arsenal. Con ese tanto, Brentford rescata un punto y evita la derrota en el último minuto. El resultado deja al Arsenal sin sumar en tres partidos consecutivos de la Premier League, avivando el debate sobre su falta de contundencia.",
-        "visual_subject": "Dango Ouattara",
-        "personas": [
-          "Dango Ouattara"
-        ],
-        "clubes": [
-          "Brentford",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "7b3ab80daf765693e76f8537": {
       "at": 1796256603,
       "provider": "gemini",
@@ -4928,6 +4909,25 @@
         "competicion": [
           "Champions League",
           "Ligue 1",
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "cbd0dfd3060c38a310f98713": {
+      "at": 1796558440,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Haaland se mete en el Top 20 de la Premier League",
+        "caption": "Erling Haaland, delantero noruego, alcanzó los 124 goles en el fútbol inglés y se ubicó en el Top 20 de los máximos goleadores de la Premier League, un ranking liderado por Alan Shearer. Haaland se suma a un selecto grupo que incluye a un argentino. Con este logro, Haaland continúa demostrando su habilidad goleadora en el fútbol inglés.",
+        "visual_subject": "Erling Haaland",
+        "personas": [
+          "Erling Haaland",
+          "Alan Shearer"
+        ],
+        "clubes": [],
+        "competicion": [
           "Premier League"
         ],
         "ciudad": []
