@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 13,
-      "success": 7,
+      "attempts": 14,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -35,7 +35,8 @@
         2249,
         4549,
         2522,
-        3747
+        3747,
+        2261
       ],
       "quality": [
         100,
@@ -44,7 +45,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -185,7 +187,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -224,7 +225,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -295,29 +297,6 @@
     }
   },
   "cache": {
-    "9fb487d027e83894dc1b34ef": {
-      "at": 1796245385,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Guler lidera la victoria 4-0 de Real Madrid",
-        "caption": "Guler, del Real Madrid, fue la figura al orquestar los cuatro goles del segundo tiempo que sellaron la victoria 4-0 sobre la Real Sociedad. El conjunto blanco, tras la sorpresiva derrota ante el Alavés el sábado, reaccionó con contundencia en San Sebastián el miércoles, recuperando la posición en la tabla. El dominio de Guler en la segunda mitad dejó en evidencia la diferencia de nivel y reavivó la confianza del equipo antes de los próximos compromisos.",
-        "visual_subject": "Guler",
-        "personas": [
-          "Guler"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Real Sociedad"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "San Sebastián"
-        ]
-      }
-    },
     "5a519e27b4836c3da6f14004": {
       "at": 1796246954,
       "provider": "groq",
@@ -4945,6 +4924,24 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "e3cc57826fd119a2d0c291b1": {
+      "at": 1796552021,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "ESPN resume detalles de la Copa Mundial Femenina 2027",
+        "caption": "La Copa Mundial Femenina 2027 en Brasil se acerca, y ESPN resume el formato y los equipos participantes. El torneo contará con la participación de varias selecciones que ya han asegurado su lugar a través de los playoffs de la UEFA. La FIFA ya ha iniciado los preparativos para el evento.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Mundial Femenina 2027"
+        ],
+        "ciudad": [
+          "Brasil"
+        ]
       }
     }
   }
