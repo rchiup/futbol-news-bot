@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 37,
-      "success": 16,
+      "attempts": 38,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -21,7 +21,8 @@
         2439,
         1831,
         2475,
-        2875
+        2875,
+        3331
       ],
       "quality": [
         100,
@@ -39,17 +40,17 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 21,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 59,
-      "success": 45,
+      "attempts": 60,
+      "success": 46,
       "failures": 0,
       "latencies_ms": [
-        2681,
         4767,
         2785,
         3923,
@@ -78,10 +79,10 @@
         9066,
         4067,
         3692,
-        2713
+        2713,
+        5143
       ],
       "quality": [
-        100,
         85,
         85,
         85,
@@ -110,7 +111,8 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -155,11 +157,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -198,7 +199,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -267,7 +269,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -283,6 +284,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -361,60 +363,6 @@
     }
   },
   "cache": {
-    "bb56ee9ea2106d650ab9d362": {
-      "at": 1796312760,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jens Berthel Askou enfrenta a Paris St-Germain",
-        "caption": "Jens Berthel Askou, entrenador de Toulouse, enfrentará a Paris St-Germain en Ligue 1 después de un año de transformación en su carrera y en el fútbol escocés. Askou habla con BBC Scotland sobre su experiencia en Motherwell y cómo ha influido en el estilo de juego en la Premiership escocesa. El equipo de Askou en Motherwell logró un estilo de juego atractivo y obtuvo resultados positivos, lo que ha inspirado a otros entrenadores en la liga.",
-        "visual_subject": "Jens Berthel Askou",
-        "personas": [
-          "Jens Berthel Askou",
-          "Jim Goodwin",
-          "Alfred Johansson",
-          "John McGlynn",
-          "Elijah Just"
-        ],
-        "clubes": [
-          "Toulouse",
-          "Paris St-Germain",
-          "Motherwell",
-          "Falkirk",
-          "Dundee United",
-          "Norwich",
-          "Millwall",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Ligue 1",
-          "Premiership escocesa"
-        ],
-        "ciudad": [
-          "Falkirk",
-          "París"
-        ]
-      }
-    },
-    "1c0b38ea4fcb2826d5eaeefc": {
-      "at": 1796315193,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Argentina avanza en Mundial Sub 17",
-        "caption": "El equipo de Diego Placente venció a Croacia y se clasificó para los cuartos de final de la Copa del Mundo. Ahora buscará avanzar entre los ocho mejores. La próxima fecha será crucial para el equipo argentino.",
-        "visual_subject": "Diego Placente",
-        "personas": [
-          "Diego Placente"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Sub 17",
-          "Copa del Mundo"
-        ],
-        "ciudad": []
-      }
-    },
     "5a8db0076cdec85eb4c773d6": {
       "at": 1796315201,
       "provider": "cloudflare",
@@ -5104,6 +5052,49 @@
         "clubes": [
           "Central",
           "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "cf2184402b8fd27373770a29": {
+      "at": 1796595854,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City es declarado culpable de incumplir reglas financieras",
+        "caption": "La comisión independiente de la Premier League ha publicado un documento de 958 páginas con su veredicto sobre las acusaciones de incumplimiento de reglas financieras por parte de Manchester City. La comisión encontró que el club había incurrido en un esquema de 'financiación disfrazada' para ocultar fondos provenientes de su propietario, el Abu Dhabi United Group. El director ejecutivo de City, Ferran Soriano, y el presidente del club, Khaldoon al-Mubarak, fueron criticados por la comisión por no ser veraces sobre su conocimiento y participación en el esquema. La comisión también describió al miembro de la junta directiva Simon Pearce como un 'testigo completamente poco confiable' que 'mintió consistentemente y de manera repetida' durante su testimonio.",
+        "visual_subject": "Khaldoon al-Mubarak",
+        "personas": [
+          "Khaldoon al-Mubarak",
+          "Ferran Soriano",
+          "Simon Pearce",
+          "Sheikh Mansour"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "2dd39522ffb2c0fee1a16f06": {
+      "at": 1796595857,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mayada vuelve al Monumental y apunta a final contra Boca",
+        "caption": "Mayada volvió al Estadio Monumental y señaló que el River Plate podría medirse con Boca Juniors en una eventual final. El uruguayo campeón en Madrid visitó el Estadio Liberti por primera vez desde su salida de Núñez y alentó al conjunto antes de la semifinal contra Independiente. La presencia de Mayada genera expectativas entre la hinchada, que debate si su influencia será decisiva para alcanzar la final.",
+        "visual_subject": "Mayada",
+        "personas": [
+          "Mayada"
+        ],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Independiente"
         ],
         "competicion": [],
         "ciudad": []
