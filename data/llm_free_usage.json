@@ -27,8 +27,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 40,
-      "success": 29,
+      "attempts": 41,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -59,7 +59,8 @@
         7044,
         2306,
         6607,
-        4305
+        4305,
+        2824
       ],
       "quality": [
         100,
@@ -90,6 +91,7 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 11,
@@ -231,7 +233,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -270,7 +271,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -341,29 +343,6 @@
     }
   },
   "cache": {
-    "c23c7f4bb8c684db95f6c1df": {
-      "at": 1796256926,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Nicolás González recibe el alta médica y vuelve a citación en Juventus",
-        "caption": "Nicolás González está disponible para el duelo de Juventus ante Sassuolo por la Copa Italia. El delantero argentino superó la lesión sufrida el 22 de octubre que lo mantuvo fuera de las canchas durante un mes. Esta ausencia le impidió participar en los amistosos de la selección argentina y en ocho encuentros oficiales con el conjunto de Turín.",
-        "visual_subject": "Nicolás González",
-        "personas": [
-          "Nicolás González"
-        ],
-        "clubes": [
-          "Juventus",
-          "Sassuolo"
-        ],
-        "competicion": [
-          "Copa Italia"
-        ],
-        "ciudad": [
-          "Turín"
-        ]
-      }
-    },
     "a726fe5e0d2df61990687d8f": {
       "at": 1796256929,
       "provider": "cloudflare",
@@ -4984,6 +4963,31 @@
           "Mundial de F1"
         ],
         "ciudad": []
+      }
+    },
+    "32c53bf5723d4567be0f0f61": {
+      "at": 1796578541,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hadjar pierde liderato en Abu Dhabi",
+        "caption": "Isack Hadjar, de Red Bull, logró su primera pole position en el Gran Premio de Abu Dhabi, pero perdió el liderato frente a Andrea Kimi Antonelli en la salida y posteriormente fue adelantado por Max. Hadjar no pudo convertir su pole en victoria. La carrera no salió como Hadjar había imaginado después de su exitosa primera temporada en Red Bull.",
+        "visual_subject": "Isack Hadjar",
+        "personas": [
+          "Isack Hadjar",
+          "Andrea Kimi Antonelli",
+          "Max"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "Gran Premio de Abu Dhabi",
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
