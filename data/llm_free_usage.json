@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 40,
-      "success": 18,
+      "attempts": 41,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -23,7 +23,8 @@
         2475,
         2875,
         3331,
-        2748
+        2748,
+        3794
       ],
       "quality": [
         100,
@@ -43,7 +44,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 22,
       "last_error": "content_rejected"
@@ -168,7 +170,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -206,6 +207,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -369,27 +371,6 @@
     }
   },
   "cache": {
-    "069d15e22fe8a4a7ab74358b": {
-      "at": 1796318678,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca gana la Sudamericana y abre cupos para Argentina",
-        "caption": "Boca Juniors se coronó campeón de la Sudamericana, lo que permitió a Argentina obtener más cupos en la Libertadores 2027. Con este título, Platense e Independiente Rivadavia ya están clasificados, y faltan solo unos pocos equipos para completar los 47 participantes. La conquista de Boca abre oportunidades para otros equipos argentinos.",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Platense",
-          "Independiente Rivadavia"
-        ],
-        "competicion": [
-          "Sudamericana",
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "5c4822da926e03eb006ad820": {
       "at": 1796319272,
       "provider": "cloudflare",
@@ -5101,6 +5082,40 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "77fe715e9d75f5eb06bb8aea": {
+      "at": 1796599879,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Danny Murphy asegura que Tottenham aspira a la Champions tras empatar",
+        "caption": "Danny Murphy, analista de Match of the Day, afirmó que la actuación del Tottenham contra el Arsenal le dio confianza para pelear por puestos de Champions League. El equipo de Roberto de Zerbi empató en el derby del norte de Londres, con un gol de cabeza de Gabriel que salvó el punto a los gunners. Murphy destacó la intensidad física y el equilibrio del medio campo, pero señaló que mantener ese nivel será clave para que los Spurs alcancen la clasificación europea.",
+        "visual_subject": "Danny Murphy",
+        "personas": [
+          "Danny Murphy",
+          "Roberto de Zerbi",
+          "Mikel Arteta",
+          "Dominic Solanke",
+          "Mohammed Kudus",
+          "Luca Williams-Barnett",
+          "Sandro Tonali",
+          "Rodrigo Bentancur",
+          "James Maddison",
+          "Gabriel"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Arsenal",
+          "Brighton & Hove Albion"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "London"
+        ]
       }
     }
   }
