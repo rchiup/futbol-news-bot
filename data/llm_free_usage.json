@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 25,
-      "success": 9,
+      "attempts": 27,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -14,7 +14,9 @@
         3551,
         2508,
         2936,
-        2374
+        2374,
+        1900,
+        2914
       ],
       "quality": [
         100,
@@ -24,6 +26,8 @@
         85,
         85,
         100,
+        85,
+        85,
         85,
         85
       ],
@@ -147,8 +151,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -184,6 +186,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -347,48 +351,6 @@
     }
   },
   "cache": {
-    "f75aec60fe32f7fea9706889": {
-      "at": 1796263225,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jorginho podría enfrentar suspensión de cuatro años",
-        "caption": "Jorginho, mediocampista de Flamengo, dio positivo en una prueba antidopaje realizada antes de las semifinales de la Copa Libertadores en octubre, según fuentes de ESPN. La prueba antidopaje se llevó a cabo en octubre y los resultados podrían tener consecuencias importantes para el jugador. No se han confirmado detalles sobre la sustancia detectada ni el estado actual del procedimiento.",
-        "visual_subject": "Jorginho",
-        "personas": [
-          "Jorginho"
-        ],
-        "clubes": [
-          "Flamengo"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "6eb7fc076e484e21e5e649c2": {
-      "at": 1796263665,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Álvaro Montero rompe récord en Boca",
-        "caption": "Álvaro Montero, arquero de Boca, rompió un récord histórico al lograr ocho encuentros consecutivos sin recibir goles. Esto sucedió tras el triunfo por 3-0 ante Platense en la Copa Argentina. El equipo del Vasco Arruabarrena quedó en la historia gracias a esta marca. Álvaro Montero fue el gran responsable de este logro.",
-        "visual_subject": "Álvaro Montero",
-        "personas": [
-          "Álvaro Montero",
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "225591b2cf967b95c5604df6": {
       "at": 1796263668,
       "provider": "gemini",
@@ -5013,6 +4975,73 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "0beffd6b5a3e2c1c0693cb5d": {
+      "at": 1796584564,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho no garantiza a Mbappé para el choque de Champions contra Arsenal",
+        "caption": "José Mourinho, entrenador del Real Madrid, declaró que no puede dar garantías sobre la disponibilidad de Kylian Mbappé para el próximo choque de Champions League contra el Arsenal. El delantero francés sufrió un problema muscular que le impidió iniciar el empate 1-1 del domingo ante el Athletic Club. La duda sobre su presencia genera incertidumbre en la estrategia del conjunto blanco de cara al duelo europeo.",
+        "visual_subject": "José Mourinho",
+        "personas": [
+          "José Mourinho",
+          "Kylian Mbappé"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal",
+          "Athletic Club"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "6910fa3f6b065e99d0558263": {
+      "at": 1796584568,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta deja fuera a Saliba y Arsenal empata 1-1",
+        "caption": "Mikel Arteta dejó fuera a William Saliba y su Arsenal se quedó sin la victoria ante el Tottenham, terminando 1-1. El gol de Mohammed Kudus al minuto 64 puso al Tottenham adelante, mientras que Gabriel igualó con un cabezazo de 74 minutos tras un tiro libre de Declan Rice. A pesar del empate, los gunners mantienen la ventaja de cuatro puntos sobre el Manchester City, lo que genera críticas entre la afición por la falta de contundencia del conjunto. Los seguidores de Arteta exigen una alineación más equilibrada, mientras la prensa señala la decisión de sacrificar a Saliba como un riesgo no justificado.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "William Saliba",
+          "Mohammed Kudus",
+          "Gabriel",
+          "Declan Rice",
+          "Roberto De Zerbi",
+          "Luca Williams-Barnett",
+          "James Maddison",
+          "Micky van de Ven",
+          "Jurriën Timber",
+          "Viktor Gyökeres",
+          "Dominc Solanke",
+          "Pedro Porro",
+          "Antonín Kinsky",
+          "David Raya",
+          "Martin Odegaard",
+          "Noni Madueke",
+          "Rodrigo Bentancur",
+          "Bruno Guimarães",
+          "Sandro Tonali",
+          "Riccardo Calafiori",
+          "Max Dowman"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "London"
         ]
       }
     }
