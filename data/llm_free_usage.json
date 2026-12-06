@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 36,
+      "attempts": 37,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -41,15 +41,14 @@
         85,
         85
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 55,
-      "success": 41,
+      "attempts": 56,
+      "success": 42,
       "failures": 0,
       "latencies_ms": [
-        4723,
         3825,
         4104,
         3690,
@@ -78,10 +77,10 @@
         3746,
         2562,
         2280,
-        2760
+        2760,
+        9066
       ],
       "quality": [
-        85,
         100,
         85,
         85,
@@ -108,6 +107,7 @@
         85,
         85,
         85,
+        100,
         100,
         100,
         100
@@ -155,12 +155,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -198,7 +197,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -251,7 +251,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -287,6 +286,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -361,28 +361,6 @@
     }
   },
   "cache": {
-    "67e665f2cd6f7b501b830a0b": {
-      "at": 1796298202,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Norris considera su mejor año en F1",
-        "caption": "Lando Norris, piloto de McLaren, afirma que ha tenido su mejor año en la F1, a pesar de que el equipo no ha cumplido con las expectativas en gran parte del campeonato. Norris se prepara para el último fin de semana de la temporada 2026 en Abu Dhabi. El británico destaca que, aunque McLaren no ha estado a la altura, él personalmente ha logrado su mejor temporada desde su llegada a la F1.",
-        "visual_subject": "Lando Norris",
-        "personas": [
-          "Lando Norris"
-        ],
-        "clubes": [
-          "McLaren"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "f456a1cf845f852553bc683d": {
       "at": 1796308348,
       "provider": "cloudflare",
@@ -5090,6 +5068,34 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "d5b03a716773f634b0429239": {
+      "at": 1796593274,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal sigue a Eli Junior Kroupi",
+        "caption": "Eli Junior Kroupi, delantero francés de 20 años de Bournemouth, y Antonio Nusa, extremo noruego de 21 años de RB Leipzig, están en el radar de Arsenal para enero. Según el Sun, el equipo londinense los considera como posibles refuerzos. Además, Arsenal también lidera la carrera por el mediocampista inglés Adam Wharton, de 22 años, del Crystal Palace.",
+        "visual_subject": "Eli Junior Kroupi",
+        "personas": [
+          "Eli Junior Kroupi",
+          "Antonio Nusa",
+          "Phil Foden",
+          "Estevao",
+          "Adam Wharton"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "RB Leipzig",
+          "Bayern Munich",
+          "Chelsea",
+          "Crystal Palace",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
