@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 27,
-      "success": 11,
+      "attempts": 28,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -16,7 +16,8 @@
         2936,
         2374,
         1900,
-        2914
+        2914,
+        3274
       ],
       "quality": [
         100,
@@ -26,6 +27,7 @@
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -149,7 +151,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -186,6 +187,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -351,29 +353,6 @@
     }
   },
   "cache": {
-    "225591b2cf967b95c5604df6": {
-      "at": 1796263668,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca Juniors conquista la Copa Argentina tras golear a Platense",
-        "caption": "Boca Juniors se consagró campeón de la Copa Argentina al vencer 3-0 a Platense en la final disputada este miércoles. El equipo dirigido por Rodolfo Arruabarrena alcanzó su tercer título en pocas semanas, consolidando un cierre de temporada dominante. La prensa internacional destacó la contundencia del cuadro xeneize en el tramo decisivo del año, donde el conjunto logró imponerse con claridad en el marcador final para cerrar su ciclo de éxitos recientes.",
-        "visual_subject": "Rodolfo Arruabarrena",
-        "personas": [
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "524fa9bb92b46e45924e6541": {
       "at": 1796263671,
       "provider": "cloudflare",
@@ -5042,6 +5021,59 @@
         ],
         "ciudad": [
           "London"
+        ]
+      }
+    },
+    "413d20e225e42f7766a1ba29": {
+      "at": 1796584904,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Thomas Tuchel advierte doble jornada contra Israel en Euro 2028",
+        "caption": "Thomas Tuchel, director técnico de Inglaterra, advierte que su selección podría enfrentar a Israel en una doble jornada para la fase de clasificación al Euro 2028. El posible enfrentamiento surge de la ruta alternativa que depende del resultado de Inglaterra en los cuartos de final de la Nations League contra Noruega. Si avanza, el equipo quedará en el Grupo E con Suecia, Rumanía y Bielorrusia; de lo contrario, podría jugar contra Serbia, Israel o Estonia en el Grupo D. La perspectiva de un doble encuentro con Israel genera debate entre aficionados y expertos por los retos logísticos y de seguridad que implicaría. Mientras tanto, una alternativa más atractiva sería medirse contra el equipo de Graham Potter, Suecia, que llega en buena forma.",
+        "visual_subject": "Thomas Tuchel",
+        "personas": [
+          "Thomas Tuchel",
+          "Graham Potter",
+          "Ståle Solbakken"
+        ],
+        "clubes": [
+          "England",
+          "Israel",
+          "Sweden",
+          "Norway",
+          "Belarus",
+          "Romania",
+          "Serbia",
+          "Estonia",
+          "Scotland",
+          "Denmark",
+          "Switzerland",
+          "Latvia",
+          "Malta",
+          "Wales",
+          "Germany",
+          "Belgium",
+          "Georgia",
+          "Cyprus",
+          "Republic of Ireland",
+          "Spain",
+          "France",
+          "North Macedonia",
+          "Armenia",
+          "Northern Ireland",
+          "Netherlands",
+          "Portugal",
+          "Montenegro",
+          "Luxembourg",
+          "Lithuania"
+        ],
+        "competicion": [
+          "Euro 2028 qualifiers",
+          "Nations League"
+        ],
+        "ciudad": [
+          "Belfast"
         ]
       }
     }
