@@ -2,16 +2,18 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2853,
-        4149
+        4149,
+        2326
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -30,12 +32,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -73,7 +74,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -234,34 +236,6 @@
     }
   },
   "cache": {
-    "e4ade95261670d5aa287b349": {
-      "at": 1796233806,
-      "provider": "groq",
-      "data": {
-        "headline": "Northampton despide a Chris Hogg tras inicio desastroso",
-        "caption": "Chris Hogg ha sido despedido como entrenador de Northampton Town después de que el equipo sumara solo cuatro victorias en sus primeros 18 partidos de la League Two, quedando a un paso del descenso. El co‑presidente Joao Xavier declaró que el club necesita \"un nuevo entrenador\" para cumplir sus objetivos a largo plazo. La medida se produce bajo la nueva propiedad del consorcio encabezado por el exdelantero Alexandre Pato, tras la derrota ante Fleetwood Town.",
-        "visual_subject": "Chris Hogg",
-        "personas": [
-          "Chris Hogg",
-          "Joao Xavier",
-          "Alexandre Pato",
-          "Colin Calderwood"
-        ],
-        "clubes": [
-          "Northampton Town",
-          "Fleetwood Town"
-        ],
-        "competicion": [
-          "League Two",
-          "FA Cup",
-          "EFL Cup",
-          "EFL Trophy"
-        ],
-        "ciudad": [
-          "Northampton"
-        ]
-      }
-    },
     "d036fa973de6e1791a2288d5": {
       "at": 1796234762,
       "provider": "groq",
@@ -4884,6 +4858,27 @@
           "LaLiga"
         ],
         "ciudad": []
+      }
+    },
+    "0cc64f8f58d621ca79fae70e": {
+      "at": 1796519060,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Emma Hayes bajo fuego tras vencer a México",
+        "caption": "Emma Hayes, entrenadora de la selección femenina de Estados Unidos, dirigió al USWNT a una victoria sobre México en el Campeonato Concacaf W. El triunfo calmó momentáneamente la presión, pero analistas y aficionados señalaron que la actuación dejó al descubierto deficiencias que podrían costar en la Copa del Mundo 2027. Según ESPN, la escasa solidez defensiva y la falta de creatividad ofensiva son los principales puntos críticos que el cuerpo técnico deberá corregir antes del torneo mundial.",
+        "visual_subject": "Emma Hayes",
+        "personas": [
+          "Emma Hayes"
+        ],
+        "clubes": [
+          "United States women's national team",
+          "Mexico women's national team"
+        ],
+        "competicion": [
+          "Concacaf W Championship"
+        ],
+        "ciudad": ""
       }
     }
   }
