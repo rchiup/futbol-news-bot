@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 23,
-      "success": 15,
+      "attempts": 24,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -43,7 +43,8 @@
         4723,
         3825,
         4104,
-        3690
+        3690,
+        2681
       ],
       "quality": [
         100,
@@ -60,7 +61,8 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -201,7 +203,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -236,6 +237,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -311,26 +313,6 @@
     }
   },
   "cache": {
-    "3add1d4416189581abba5fd1": {
-      "at": 1796256621,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Estêvão lidera la remontada agónica de Chelsea ante Crystal Palace",
-        "caption": "Estêvão marcó el gol definitivo en los descuentos para sellar el triunfo de Chelsea por 2-1 sobre Crystal Palace en Stamford Bridge. El equipo local logró dar vuelta el marcador en el tramo final del encuentro gracias a las anotaciones de Levi Colwill y el joven brasileño. Con este resultado, Chelsea suma tres puntos clave tras un partido donde estuvo gran parte del tiempo en desventaja frente a su rival.",
-        "visual_subject": "Estêvão",
-        "personas": [
-          "Estêvão",
-          "Levi Colwill"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Crystal Palace"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "d6068b79445df392739a2b8f": {
       "at": 1796256626,
       "provider": "cloudflare",
@@ -4944,6 +4926,31 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "fb8850575aad2b5d183515b5": {
+      "at": 1796561915,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nacional de Montevideo gana la Copa AUF Uruguay",
+        "caption": "Martinena anotó para Nacional de Montevideo, que derrotó 3-0 a Juventud de Las Piedras y se consagró campeón. Con este título, Nacional de Montevideo jugará su 31° Copa Libertadores consecutiva. El equipo uruguayo logró una marca internacional envidiable.",
+        "visual_subject": "Martinena",
+        "personas": [
+          "Martinena"
+        ],
+        "clubes": [
+          "Nacional de Montevideo",
+          "Juventud de Las Piedras"
+        ],
+        "competicion": [
+          "Copa AUF Uruguay",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Montevideo",
+          "Las Piedras"
+        ]
       }
     }
   }
