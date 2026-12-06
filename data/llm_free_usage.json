@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 12,
       "failures": 0,
       "latencies_ms": [
@@ -33,15 +33,14 @@
         85,
         85
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 51,
-      "success": 37,
+      "attempts": 52,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        2261,
         4361,
         5166,
         3670,
@@ -70,10 +69,10 @@
         2840,
         6740,
         3930,
-        3566
+        3566,
+        3746
       ],
       "quality": [
-        100,
         85,
         85,
         85,
@@ -100,6 +99,7 @@
         85,
         100,
         100,
+        85,
         85,
         85,
         85
@@ -147,12 +147,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -190,7 +189,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -244,7 +244,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -282,7 +281,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -353,28 +353,6 @@
     }
   },
   "cache": {
-    "524fa9bb92b46e45924e6541": {
-      "at": 1796263671,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Velasco brilla en la final de la Copa Argentina",
-        "caption": "Velasco, delantero de Boca, marcó un golazo en la final de la Copa Argentina ante Platense. El jugador, que había generado dudas después de su paso por Alianza Lima, comienza a mostrar un rendimiento en alza. Su gol y una asistencia destacaron en el partido.",
-        "visual_subject": "Velasco",
-        "personas": [
-          "Velasco"
-        ],
-        "clubes": [
-          "Boca",
-          "Alianza Lima",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "43959b8d3cc0ed1c8b3c36b5": {
       "at": 1796264909,
       "provider": "cloudflare",
@@ -5075,6 +5053,26 @@
         "ciudad": [
           "Belfast"
         ]
+      }
+    },
+    "06b1da1849a104c80c6c5726": {
+      "at": 1796585856,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jan Paul van Hecke lidera los fichajes de la Premier",
+        "caption": "Jan Paul van Hecke, defensor de Tottenham Hotspur, es el fichaje más destacado de la Premier League esta temporada, según las calificaciones de WhoScored. Van Hecke ha sido casi ever-presente para Spurs en la liga y ha anotado dos goles. El defensor holandés tiene una calificación de 7.32, lo que lo convierte en el fichaje más alto de la temporada. Su rendimiento ha sido clave para el equipo, que ha tenido un buen comienzo de temporada.",
+        "visual_subject": "Jan Paul van Hecke",
+        "personas": [
+          "Jan Paul van Hecke"
+        ],
+        "clubes": [
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
