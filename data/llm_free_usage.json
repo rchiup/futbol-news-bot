@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 29,
-      "success": 12,
+      "attempts": 30,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -17,7 +17,8 @@
         2374,
         1900,
         2914,
-        3274
+        3274,
+        2439
       ],
       "quality": [
         100,
@@ -27,6 +28,7 @@
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -147,11 +149,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -190,7 +191,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -353,24 +355,6 @@
     }
   },
   "cache": {
-    "43959b8d3cc0ed1c8b3c36b5": {
-      "at": 1796264909,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme evita protagonismo en nuevo título de Boca",
-        "caption": "El presidente de Boca, Riquelme, recibió la medalla de campeón y se retiró del campo de juego, evitando el protagonismo como en los anteriores campeonatos. Esta actitud ha generado interés en la prensa y el público. Riquelme ha sido conocido por mantener un perfil bajo en estos momentos.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4ce9685dd4dc7278d0d97e79": {
       "at": 1796266069,
       "provider": "gemini",
@@ -5073,6 +5057,32 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c057b6a0da2bb7ab4641c57d": {
+      "at": 1796586223,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Hein bate récord argentino en Mundial de Pekín",
+        "caption": "Hein, nadadora de Campana, cerró su histórica participación en el Mundial de Pekín batiendo otro récord argentino. Junto a sus compañeras Macarena Ceballos, Cecilia Dieleke y Malena Santillán, la selección argentina logró el mejor tiempo nacional en la posta femenina 4x100 combinados, 4 m 03 s 10. Con esa marca superaron la anterior de 2014, consolidando una actuación sobresaliente para el equipo en la competición.",
+        "visual_subject": "Hein",
+        "personas": [
+          "Hein",
+          "Macarena Ceballos",
+          "Cecilia Dieleke",
+          "Malena Santillán"
+        ],
+        "clubes": [
+          "Campana"
+        ],
+        "competicion": [
+          "Mundial de Pekín",
+          "posta femenina 4x100 combinados"
+        ],
+        "ciudad": [
+          "Pekín"
+        ]
       }
     }
   }
