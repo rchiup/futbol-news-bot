@@ -2,13 +2,15 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2853
+        2853,
+        4149
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -18,7 +20,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -56,6 +57,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -218,28 +220,6 @@
     }
   },
   "cache": {
-    "374ce1175bb2daf3264a794f": {
-      "at": 1796231417,
-      "provider": "groq",
-      "data": {
-        "headline": "Santiago Beltrán corta el pelo en la vereda antes de la semifinal",
-        "caption": "Santiago Beltrán, arquero de River Plate, apareció en la vereda de la Universidad del CEMA cortándose el pelo durante la previa de la semifinal del Clausura contra Independiente. El gesto, captado en video, se volvió viral entre los hinchas millonarios mientras acompañaba a un amigo en su graduación universitaria. Beltrán, quien ya disputó 37 partidos esta temporada y está próximo a firmar la extensión de su contrato hasta 2028, aprovechó el momento libre tras el entrenamiento para unirse a la celebración callejera.",
-        "visual_subject": "Santiago Beltrán",
-        "personas": [
-          "Santiago Beltrán"
-        ],
-        "clubes": [
-          "River Plate",
-          "Independiente"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "c4075716361ef8b60c7e078e": {
       "at": 1796232725,
       "provider": "groq",
@@ -4873,6 +4853,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "bcb6cb18d2f34d773b151443": {
+      "at": 1796517468,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca recibe a la multitud en Rosario y aguarda semifinal del domingo",
+        "caption": "Boca fue recibido por una multitud en su paso por Rosario. El plantel ya se encuentra en la ciudad rosarina. El equipo espera la semifinal del domingo para seguir en la competición.",
+        "visual_subject": "",
+        "personas": [
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Vasco",
+          "Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
       }
     }
   }
