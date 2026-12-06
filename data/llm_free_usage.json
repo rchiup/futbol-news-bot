@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 21,
-      "success": 13,
+      "attempts": 22,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -41,7 +41,8 @@
         5166,
         3670,
         4723,
-        3825
+        3825,
+        4104
       ],
       "quality": [
         100,
@@ -56,7 +57,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -198,7 +200,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -234,6 +235,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -307,26 +309,6 @@
     }
   },
   "cache": {
-    "7b3ab80daf765693e76f8537": {
-      "at": 1796256603,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Sebastian Villa anota el gol del triunfo de Boca ante Platense",
-        "caption": "Sebastian Villa marcó el único tanto en la victoria de Boca Juniors sobre Platense en Santiago. El delantero colombiano definió con precisión tras quedar mano a mano frente al portero rival, asegurando la ventaja definitiva para el equipo xeneize. Con este resultado, el conjunto dirigido por Fernando Gago suma tres puntos clave en el cierre de la jornada.",
-        "visual_subject": "Sebastian Villa",
-        "personas": [
-          "Sebastian Villa",
-          "Fernando Gago"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": "Liga Profesional",
-        "ciudad": "Santiago"
-      }
-    },
     "6fcbf6d11f3a10e6001dcf4f": {
       "at": 1796256617,
       "provider": "gemini",
@@ -4931,6 +4913,33 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "fe62810130d4db301012020a": {
+      "at": 1796559516,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham busca frenar a Arsenal",
+        "caption": "Tottenham recibirá a Arsenal en el primer derbi del norte de Londres de la temporada de la Premier League. Los Spurs buscan sumar puntos y derechos de alarde después de empatar 1-1 con Fulham en la jornada anterior. Por su parte, Arsenal lidera la tabla, pero ha empatado sus últimos cuatro partidos en todas las competiciones. El partido se llevará a cabo el domingo 6 de diciembre en el Tottenham Hotspur Stadium. James Maddison podría regresar al once inicial de Tottenham después de ser excluido contra Fulham, mientras que Declan Rice podría recuperar su lugar en el equipo de Arsenal después de recuperarse de una lesión en la pierna.",
+        "visual_subject": "James Maddison",
+        "personas": [
+          "James Maddison",
+          "Declan Rice",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Arsenal",
+          "Fulham",
+          "Brentford"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
