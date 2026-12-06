@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 4,
       "failures": 0,
       "latencies_ms": [
@@ -17,24 +17,26 @@
         85,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3405,
         2772,
         4073,
-        2249
+        2249,
+        4549
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -79,11 +81,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -122,7 +123,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -176,7 +178,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -211,6 +212,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -285,35 +287,6 @@
     }
   },
   "cache": {
-    "7964956ae2475e3d18abe3e7": {
-      "at": 1796239241,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "William Saliba debutará con Arsenal en la Premier League",
-        "caption": "William Saliba jugará su primer partido de la temporada con Arsenal frente a Brentford en la Premier League. El encuentro forma parte de una noche cargada de ocho partidos, entre los que destacan Liverpool contra Sunderland y Manchester City contra Leeds. La inclusión de Saliba, tras su recuperación, eleva las expectativas de la afición gunners. Los partidos se transmitirán en vivo con actualizaciones a partir de las 19:30 GMT.",
-        "visual_subject": "William Saliba",
-        "personas": [
-          "William Saliba"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Brentford",
-          "Liverpool",
-          "Sunderland",
-          "Manchester City",
-          "Leeds",
-          "Chelsea",
-          "Crystal Palace",
-          "Manchester United",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "fe50a355de0a94b14fffc3ed": {
       "at": 1796240917,
       "provider": "groq",
@@ -4904,6 +4877,44 @@
           "Australian Open"
         ],
         "ciudad": []
+      }
+    },
+    "d34b09174dca2a15f9c6c275": {
+      "at": 1796541715,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Inter iguala 4-4 con Frosinone",
+        "caption": "Pio Esposito anotó un doblete para Inter, que igualó 4-4 con Frosinone en Serie A. Frosinone había tomado una ventaja de 4-1, pero Inter remontó con dos goles tardíos. El equipo remains tercero en la tabla, empatado con Roma. La igualdad ocurrió después de que Frosinone se pusiera arriba con goles de Farès Ghedjemis, Anthony Oyono, Tomas Bobcek y Alessio Zerbin.",
+        "visual_subject": "Pio Esposito",
+        "personas": [
+          "Pio Esposito",
+          "Farès Ghedjemis",
+          "Marcus Thuram",
+          "Anthony Oyono",
+          "Tomas Bobcek",
+          "Alessio Zerbin",
+          "Luis Henrique"
+        ],
+        "clubes": [
+          "Inter",
+          "Frosinone",
+          "Roma",
+          "Bayer Leverkusen",
+          "Mönchengladbach",
+          "Barcelona",
+          "Celta Vigo"
+        ],
+        "competicion": [
+          "Serie A",
+          "La Liga",
+          "Bundesliga"
+        ],
+        "ciudad": [
+          "Milán",
+          "Frosinone",
+          "Barcelona"
+        ]
       }
     }
   }
