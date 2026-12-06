@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 10,
-      "success": 6,
+      "attempts": 11,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -34,7 +34,8 @@
         4073,
         2249,
         4549,
-        2522
+        2522,
+        3747
       ],
       "quality": [
         100,
@@ -42,7 +43,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -185,7 +187,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -222,6 +223,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -293,28 +295,6 @@
     }
   },
   "cache": {
-    "e0c51af04d361d75258cdfa8": {
-      "at": 1796243907,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca vive la chance de jugar una final contra River",
-        "caption": "Boca Juniors vive la expectativa de disputar una final contra River Plate en la próxima Copa. El club está a horas de clasificar y el duelo con su histórico rival aviva la tensión entre ambas aficiones. Paralelamente, el equipo de Vasco Arruabarrena se medirá con Platense para definir la Copa Argentina, y al regresar de Santiago tendrá nuevos compromisos.",
-        "visual_subject": "",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "9fb487d027e83894dc1b34ef": {
       "at": 1796245385,
       "provider": "groq",
@@ -4944,6 +4924,27 @@
         "ciudad": [
           "Abu Dhabi"
         ]
+      }
+    },
+    "fe2db5187ba277a811f6eac0": {
+      "at": 1796548914,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "McManaman critica a Barcola por su rendimiento",
+        "caption": "El ex extremo del Liverpool, Steve McManaman, describió a Bradley Barcola como alguien que 'parecía un niño' en la derrota 3-0 ante Chelsea. Barcola tuvo un mal día y recibió su segunda tarjeta roja en su carrera. McManaman insistió en que Barcola 'tuvo un día terrible' y que su actitud fue decepcionante. El técnico del Liverpool, Andoni Iraola, también comentó sobre la expulsión de Barcola, argumentando que la decisión del árbitro no fue consistente.",
+        "visual_subject": "Bradley Barcola",
+        "personas": [
+          "Steve McManaman",
+          "Bradley Barcola",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
