@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 41,
-      "success": 19,
+      "attempts": 42,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -24,7 +24,8 @@
         2875,
         3331,
         2748,
-        3794
+        3794,
+        2777
       ],
       "quality": [
         100,
@@ -45,7 +46,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 22,
       "last_error": "content_rejected"
@@ -169,7 +171,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -207,6 +208,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -371,27 +373,6 @@
     }
   },
   "cache": {
-    "5c4822da926e03eb006ad820": {
-      "at": 1796319272,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Facundo Salinas lleva a Argentina a cuartos",
-        "caption": "Facundo Salinas, delantero de Vélez, anotó tres goles en el segundo tiempo contra Croacia, dando vuelta al partido que estaba 1-2 y terminó 4-2. Con este triplete, Salinas llevó a Argentina a los cuartos de final del Mundial Sub 17. El jugador ha citado a Julián Álvarez como su referente.",
-        "visual_subject": "Facundo Salinas",
-        "personas": [
-          "Facundo Salinas",
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Vélez"
-        ],
-        "competicion": [
-          "Mundial Sub 17"
-        ],
-        "ciudad": []
-      }
-    },
     "b86a9ac870a38ce1269fedad": {
       "at": 1796323864,
       "provider": "groq",
@@ -5115,6 +5096,27 @@
         ],
         "ciudad": [
           "London"
+        ]
+      }
+    },
+    "1266ab032283434781644cdb": {
+      "at": 1796600984,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal elimina a Deportivo Armenio y avanza a la final del Reducido",
+        "caption": "Arsenal venció a Deportivo Armenio en la tanda de penales y se clasificó a la final del Reducido de la Primera B. El duelo, disputado en Sarandí, dejó un empate 0-0 en los dos partidos y se decidió en los tiros desde el punto. Con este triunfo, Arsenal buscará el ascenso a la Primera Nacional frente a Camioneros en la próxima fecha.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Deportivo Armenio"
+        ],
+        "competicion": [
+          "Primera B"
+        ],
+        "ciudad": [
+          "Sarandí"
         ]
       }
     }
