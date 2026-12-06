@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 34,
-      "success": 26,
+      "attempts": 35,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -54,7 +54,8 @@
         2605,
         4742,
         2617,
-        7044
+        7044,
+        2306
       ],
       "quality": [
         100,
@@ -82,7 +83,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -225,7 +227,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -247,6 +248,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -333,25 +335,6 @@
     }
   },
   "cache": {
-    "86c42996324203b0e3267930": {
-      "at": 1796256804,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United lucha por evitar el descenso",
-        "caption": "Manchester United se encuentra en el puesto 19 de la Premier League con solo 8 puntos en 12 partidos. Históricamente, 36 puntos han sido suficientes para evitar el descenso en 9 de las últimas 10 temporadas, aunque la temporada pasada se necesitaron 40 puntos. La temporada actual podría ser una de las más fáciles para evitar el descenso, con 30 puntos posiblemente suficientes para garantizar la permanencia.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "West Ham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1bd7ab0d965334a347d21790": {
       "at": 1796256911,
       "provider": "cloudflare",
@@ -4967,6 +4950,30 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "135f4e7e65253557e5937edf": {
+      "at": 1796573595,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso se despide de Aston Martin",
+        "caption": "Fernando Alonso expresó su satisfacción por dejar atrás un Aston Martin que considera peligroso. El piloto español destacó que han estado al límite de la seguridad. Alonso terminó la carrera en Abu Dhabi por delante de un Williams después de pelear con los Haas F1.",
+        "visual_subject": "Fernando Alonso",
+        "personas": [
+          "Fernando Alonso"
+        ],
+        "clubes": [
+          "Aston Martin",
+          "Haas F1",
+          "Williams"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
