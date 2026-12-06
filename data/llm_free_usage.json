@@ -2,18 +2,20 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 8,
-      "success": 3,
+      "attempts": 9,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2853,
         4149,
-        2326
+        2326,
+        2116
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -77,12 +79,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -120,7 +121,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -283,45 +285,6 @@
     }
   },
   "cache": {
-    "07570963eb704166521953e1": {
-      "at": 1796238501,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Oli McBurnie se consolida como el delantero más eficaz de Europa",
-        "caption": "Oli McBurnie, delantero de Hull City, ha marcado cinco goles en sus últimos cinco partidos, convirtiendo el 83,3 % de sus disparos y convirtiéndose en el delantero con mejor ratio de efectividad de las cinco ligas principales de Europa. El escocés ha logrado este récord pese a que Hull posee solo el 32,9 % de balón, la menor cifra desde 2003‑04, y registra apenas 10,4 tiros por partido. Su labor no se limita a los goles; ha disputado 118 duelos aéreos, la mayor cifra de la Premier, y ha registrado ocho contribuciones (goles y asistencias) en la campaña, situando al club en la novena posición de la tabla.",
-        "visual_subject": "Oli McBurnie",
-        "personas": [
-          "Oli McBurnie",
-          "Sergej Jakirovic",
-          "Dominic Calvert-Lewin",
-          "Erling Haaland",
-          "Evanilson",
-          "Tim Iroegbunam",
-          "Regan Slater"
-        ],
-        "clubes": [
-          "Hull City",
-          "Manchester United",
-          "Manchester City",
-          "Bournemouth",
-          "Chelsea",
-          "Crystal Palace",
-          "Brighton",
-          "Ipswich",
-          "Las Palmas",
-          "Sheffield United",
-          "Swansea"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "7964956ae2475e3d18abe3e7": {
       "at": 1796239241,
       "provider": "groq",
@@ -4921,6 +4884,25 @@
           "Arsenal"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "6ee530373aa5ef9235754b8d": {
+      "at": 1796539780,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Joaquin Niemann gana su segundo Australian Open tras playoff",
+        "caption": "Joaquin Niemann se impuso en el Australian Open al vencer en el playoff a Ryo Hisatsune. Tras un desastre en el último hoyo que lo dejó fuera de la posición de liderato, Niemann recuperó el par y forzó la ronda extra. El duelo se decidió en Kingston Heath, donde el chileno selló su segunda corona en el torneo.",
+        "visual_subject": "Joaquin Niemann",
+        "personas": [
+          "Joaquin Niemann",
+          "Ryo Hisatsune"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open"
+        ],
         "ciudad": []
       }
     }
