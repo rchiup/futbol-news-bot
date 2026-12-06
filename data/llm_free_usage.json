@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 35,
-      "success": 15,
+      "attempts": 36,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -20,7 +20,8 @@
         3274,
         2439,
         1831,
-        2475
+        2475,
+        2875
       ],
       "quality": [
         100,
@@ -30,6 +31,7 @@
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -153,13 +155,12 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -196,7 +197,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -359,26 +361,6 @@
     }
   },
   "cache": {
-    "a8510ae289e430d961353110": {
-      "at": 1796293074,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pascal Gross se convierte en uno de los mejores jugadores de la Premier League",
-        "caption": "Pascal Gross, de 35 años, se ha convertido en uno de los mejores jugadores de la Premier League esta temporada. Según ESPN, Gross había regresado a Brighton en un traspaso que pasó desapercibido, pero ahora es uno de los mejores jugadores de la liga. En una entrevista con ESPN, Gross explica el secreto de su éxito. Gross es uno de los jugadores más veteranos de la Premier League, pero su rendimiento ha sido destacado.",
-        "visual_subject": "Pascal Gross",
-        "personas": [
-          "Pascal Gross"
-        ],
-        "clubes": [
-          "Brighton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "67e665f2cd6f7b501b830a0b": {
       "at": 1796298202,
       "provider": "cloudflare",
@@ -5072,6 +5054,42 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "b7c4b4f9dafe365845550767": {
+      "at": 1796592942,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mikel Arteta bajo críticas tras empatar 1-1 con Tottenham",
+        "caption": "Mikel Arteta, entrenador del Arsenal, recibió críticas tras empatar 1-1 con Tottenham en el derby de norte de Londres. Gabriel anotó de cabeza en los minutos finales para anular el gol espectacular de Mohammed Kudus y asegurar el punto. A pesar de cuatro partidos sin victoria, los Gunners siguen cuatro puntos por encima del Manchester City y siguen favoritos al título. Los críticos señalan la falta de contundencia y ponen en duda la estrategia y los fichajes de Arteta, mientras que sus seguidores defienden la resiliencia que les permitió mantener la corona tras la era de Guardiola y Klopp.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Gabriel",
+          "Mohammed Kudus",
+          "Declan Rice",
+          "Enzo Maresca",
+          "Pep Guardiola",
+          "Jurgen Klopp"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur",
+          "Manchester City",
+          "Liverpool",
+          "Brighton",
+          "Brentford",
+          "Bournemouth",
+          "Leeds United",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
