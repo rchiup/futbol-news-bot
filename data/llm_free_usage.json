@@ -25,22 +25,24 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 10,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3405,
         2772,
         4073,
         2249,
-        4549
+        4549,
+        2522
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -85,7 +87,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -184,7 +186,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -220,7 +221,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -291,27 +293,6 @@
     }
   },
   "cache": {
-    "39a3d5c76552cd9677b8c9b6": {
-      "at": 1796243139,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y Platense disputarán la Copa Argentina en Santiago del Estero",
-        "caption": "Boca Juniors, conocido como el Xeneize, se medirá este miércoles contra Platense en la final de la Copa Argentina. El partido se jugará en el Estadio Único de Santiago del Estero, sede designada por la AFA para la definición del torneo. La victoria otorgará el trofeo al ganador y clasificará al campeón a la Copa Libertadores, lo que intensifica la presión sobre ambos conjuntos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Santiago del Estero"
-        ]
-      }
-    },
     "e0c51af04d361d75258cdfa8": {
       "at": 1796243907,
       "provider": "groq",
@@ -4940,6 +4921,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c622ec3a69aec77f53c696b4": {
+      "at": 1796547325,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen podría ayudar a Hadjar",
+        "caption": "Max Verstappen podría ayudar a Hadjar a conseguir su primera victoria en la F1. Hadjar no ha logrado una victoria en la categoría y Verstappen, cuatro veces campeón del mundo, podría ser clave para su éxito. Sin embargo, el Gran Premio de Abu Dhabi presenta un desafío para abrirse paso entre el pelotón.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Hadjar"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
