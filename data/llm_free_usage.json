@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 18,
-      "success": 10,
+      "attempts": 19,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -38,7 +38,8 @@
         3747,
         2261,
         4361,
-        5166
+        5166,
+        3670
       ],
       "quality": [
         100,
@@ -49,6 +50,7 @@
         100,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -192,7 +194,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -230,7 +231,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -301,52 +303,6 @@
     }
   },
   "cache": {
-    "fe3a7c5257fff81b9dff5b5b": {
-      "at": 1796253338,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bradley Barcola decide el partido y Liverpool vence a Sunderland",
-        "caption": "Bradley Barcola, del Liverpool, anotó su primer gol de liga en el minuto 95 y dio la victoria al equipo inglés contra Sunderland. El delantero recibió el balón tras un disparo de Alexis Mac Allister que se desvió en Dayann Méthalie y, con Kevin Danso manteniéndolo en juego, definió de forma precisa. Sunderland impugnó la legitimidad del tanto y la revisión del VAR, que mantuvo el gol tras un largo examen. El triunfo evita al Liverpool un segundo empate consecutivo y deja a los visitantes con una derrota polémica.",
-        "visual_subject": "Bradley Barcola",
-        "personas": [
-          "Bradley Barcola",
-          "Régis Le Bris",
-          "Alexis Mac Allister",
-          "Dayann Méthalie",
-          "Kevin Danso",
-          "Andoni Iraola",
-          "Florian Wirtz",
-          "Wilson Isidor",
-          "Enzo Le Fée",
-          "Brian Brobbey",
-          "Granit Xhaka",
-          "Habib Diarra",
-          "Victor Muñoz",
-          "Dominik Szoboszlai",
-          "Luke O’Nien",
-          "Chris Rigg",
-          "Chemsdine Talbi",
-          "Virgil van Dijk",
-          "Alexander Isak",
-          "Trai Hume",
-          "Jérémy Jacquet",
-          "Noah Sadiki",
-          "Alisson"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Sunderland"
-        ]
-      }
-    },
     "8905555049ee3fcd982f2f1a": {
       "at": 1796254849,
       "provider": "groq",
@@ -4945,6 +4901,28 @@
         "ciudad": [
           "Old Trafford"
         ]
+      }
+    },
+    "3480bcf3032237078a06e463": {
+      "at": 1796557307,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool se interesa por Dayot Upamecano",
+        "caption": "Dayot Upamecano, defensor de Bayern Munich, ha llamado la atención de Liverpool, Real Madrid y Barcelona, según un reporte. Upamecano tiene una cláusula de rescisión de 65 millones de euros en su contrato, lo que abre la posibilidad de que pueda dejar Bayern en el futuro. El defensor de 28 años ha sido un jugador clave para Bayern, ayudándolos a ganar cuatro títulos de liga y otros trofeos. Liverpool lo considera un posible reemplazo para Virgil van Dijk, cuyo contrato expira en junio.",
+        "visual_subject": "Dayot Upamecano",
+        "personas": [
+          "Dayot Upamecano",
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich",
+          "Real Madrid",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
