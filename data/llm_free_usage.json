@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 2,
+      "attempts": 4,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -13,15 +13,27 @@
         100,
         100
       ],
-      "rejections": 0
+      "rejections": 2,
+      "last_error": "content_rejected"
+    },
+    "cloudflare": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        3405
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -59,7 +71,9 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -115,8 +129,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -151,7 +163,9 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -220,35 +234,6 @@
     }
   },
   "cache": {
-    "c4075716361ef8b60c7e078e": {
-      "at": 1796232725,
-      "provider": "groq",
-      "data": {
-        "headline": "Juan Gauto critica el buen momento de Boca antes de la final",
-        "caption": "Juan Gauto, delantero de Platense, afirmó que el presente de Boca “pesa bastante” antes de la final de la Copa Argentina. El jugador señaló que el conjunto xeneize vive un momento de gran experiencia y que, pese a ello, Platense se siente subestimado y confía en competir de igual a igual. Gauto recordó su regreso al fútbol argentino tras pasos por Basilea y La Coruña, y agradeció la confianza de Martín Palermo y Zunino. Sus declaraciones avivan el debate entre hinchas de ambos clubes sobre la superioridad de Boca.",
-        "visual_subject": "Juan Gauto",
-        "personas": [
-          "Juan Gauto",
-          "Martín Palermo",
-          "Victor Cuesta",
-          "Zunino",
-          "Lozano",
-          "Blanco"
-        ],
-        "clubes": [
-          "Platense",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Saavedra",
-          "Vicente López",
-          "Monte Maíz"
-        ]
-      }
-    },
     "e4ade95261670d5aa287b349": {
       "at": 1796233806,
       "provider": "groq",
@@ -4877,6 +4862,28 @@
         "ciudad": [
           "Rosario"
         ]
+      }
+    },
+    "0840031cb3adc03decd4720a": {
+      "at": 1796518965,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Raphinha ingresa al club de los 100 goles de Barcelona",
+        "caption": "Raphinha marcó dos goles en la victoria 4-1 sobre Celta Vigo y alcanzó los 100 goles con Barcelona. El entrenador Hansi Flick lo calificó de 'increíble'. Con este logro, Raphinha se une a un selecto grupo de jugadores que han alcanzado esta cifra con el club catalán. La victoria sobre Celta Vigo permitió a Barcelona sumar tres puntos importantes en la liga.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha",
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Celta Vigo"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
       }
     }
   }
