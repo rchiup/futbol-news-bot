@@ -25,8 +25,8 @@
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 14,
-      "success": 8,
+      "attempts": 15,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3405,
@@ -36,7 +36,8 @@
         4549,
         2522,
         3747,
-        2261
+        2261,
+        4361
       ],
       "quality": [
         100,
@@ -46,7 +47,8 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -192,7 +194,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -226,6 +227,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -297,41 +299,6 @@
     }
   },
   "cache": {
-    "5a519e27b4836c3da6f14004": {
-      "at": 1796246954,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool ofrece nuevo contrato a Alexis Mac Allister",
-        "caption": "Alexis Mac Allister, mediocampista de Liverpool, recibió una oferta de renovación de contrato, según informó RMC Sport a través de Teamtalk. El argentino, cuyo vínculo actual se extiende hasta el verano de 2028, tendría la posibilidad de firmar una extensión antes de que finalice la temporada. La propuesta ha generado debate entre los hinchas, que cuestionan si el jugador merece un nuevo acuerdo dadas sus actuaciones recientes. El club no ha confirmado aún la firma del nuevo contrato.",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "Endrick",
-          "David Raum",
-          "Virgil van Dijk",
-          "Lewis Hall",
-          "Destiny Udogie",
-          "Dejan Kulusevski",
-          "Robinio Vaz",
-          "Roberto de Zerbi"
-        ],
-        "clubes": [
-          "Liverpool",
-          "AC Milan",
-          "Real Madrid",
-          "Manchester United",
-          "RB Leipzig",
-          "Newcastle United",
-          "Tottenham",
-          "Juventus",
-          "Roma",
-          "Bayern"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b009147b524f3b3ff7dd9a2a": {
       "at": 1796250852,
       "provider": "groq",
@@ -4941,6 +4908,31 @@
         ],
         "ciudad": [
           "Brasil"
+        ]
+      }
+    },
+    "3cf5d8736bc3459c6f808c51": {
+      "at": 1796554543,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van Dijk decide quedarse en Liverpool pese al interés de Barcelona",
+        "caption": "Virgil van Dijk, capitán de Liverpool, está dispuesto a quedarse en Anfield al menos una temporada más, a pesar del interés de Barcelona. El defensor neerlandés, que firmó con Liverpool en enero de 2018, está cerca de finalizar su contrato. Según informes, Van Dijk no pedirá un nuevo contrato, pero estaría dispuesto a quedarse si el club muestra voluntad de retenerlo. El experto en transferencias Fabrizio Romano asegura que Van Dijk no ha sido ofrecido a Barcelona ni a ningún otro club hasta el momento.",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Virgil van Dijk",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona",
+          "Southampton",
+          "AC Milan",
+          "Trabzonspor"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Liverpool"
         ]
       }
     }
