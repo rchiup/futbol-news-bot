@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 15,
       "failures": 0,
       "latencies_ms": [
@@ -39,15 +39,14 @@
         85,
         85
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 54,
-      "success": 40,
+      "attempts": 55,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        3670,
         4723,
         3825,
         4104,
@@ -76,11 +75,11 @@
         3566,
         3746,
         2562,
-        2280
+        2280,
+        2760
       ],
       "quality": [
         85,
-        85,
         100,
         85,
         85,
@@ -107,6 +106,7 @@
         85,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -153,11 +153,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -196,7 +195,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -250,7 +250,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -286,6 +285,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -359,30 +359,6 @@
     }
   },
   "cache": {
-    "f9eb151de654ca0c74242ce5": {
-      "at": 1796292246,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pro Ref cuestiona decisión de VAR en posible mano de Gyökeres",
-        "caption": "Viktor Gyökeres, delantero de Arsenal, bloqueó un cabezazo de Josko Gvardiol en el tiempo extra del partido que terminó 2-2. Pro Ref, el organismo que supervisa el arbitraje en el fútbol inglés, considera que el VAR debió haber solicitado una revisión en el campo. Manchester City se quejó por esta decisión y otras cuatro más, incluyendo el gol de Jurriën Timber y una falta de Max Dowman. La respuesta de Pro Ref fue parte de una carta privada a City.",
-        "visual_subject": "Viktor Gyökeres",
-        "personas": [
-          "Viktor Gyökeres",
-          "Josko Gvardiol",
-          "Jurriën Timber",
-          "Max Dowman",
-          "Marc Guéhi",
-          "Jérémy Doku"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a8510ae289e430d961353110": {
       "at": 1796293074,
       "provider": "cloudflare",
@@ -5076,6 +5052,26 @@
         "ciudad": [
           "London"
         ]
+      }
+    },
+    "0b0f047935d541cc4eb3a5fd": {
+      "at": 1796592575,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas de River prefieren a Boca en la final",
+        "caption": "Los fanáticos de River Plate expresaron su preferencia por enfrentar a Boca Juniors en la final del Clausura, según una consulta realizada por Olé en la previa de la semifinal contra Independiente. La posibilidad de un superclásico en la definición del torneo generó expectación entre los hinchas. La semifinal se disputará en el Monumental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Independiente"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
