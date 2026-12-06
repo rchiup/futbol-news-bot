@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 24,
-      "success": 8,
+      "attempts": 25,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -13,7 +13,8 @@
         3034,
         3551,
         2508,
-        2936
+        2936,
+        2374
       ],
       "quality": [
         100,
@@ -23,13 +24,14 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 16,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 50,
+      "attempts": 51,
       "success": 37,
       "failures": 0,
       "latencies_ms": [
@@ -96,7 +98,7 @@
         85,
         85
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -139,12 +141,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -182,7 +183,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -235,7 +237,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -274,6 +275,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -345,25 +347,6 @@
     }
   },
   "cache": {
-    "3575daa380e7f4175425fd67": {
-      "at": 1796263222,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester United profundiza su crisis tras una nueva derrota en liga",
-        "caption": "Manchester United sumó un nuevo tropiezo en la Premier League, acumulando resultados negativos que mantienen al equipo en una posición crítica. La derrota se suma a una racha de irregularidad que ha puesto bajo cuestionamiento el desempeño del plantel y la gestión deportiva. Mientras tanto, Liverpool logró rescatar una victoria agónica en los minutos finales de su respectivo encuentro, marcando un contraste directo con el presente del cuadro de Manchester.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "f75aec60fe32f7fea9706889": {
       "at": 1796263225,
       "provider": "cloudflare",
@@ -5007,6 +4990,30 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "2fec09477d27ebc00e036f4b": {
+      "at": 1796584002,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal empata 1-1 con Tottenham y sigue liderando",
+        "caption": "Arsenal, dirigido por Mikel Arteta, empató 1-1 contra Tottenham en el clásico londinense. El gol de cada equipo dejó el marcador igualado, pero el resultado permite que el Gunners mantenga la primera posición de la Premier League. Sin embargo, el empate alimenta la polémica entre los hinchas, que cuestionan si el equipo merece seguir liderando tras no lograr la victoria. Mientras tanto, el Manchester City acortó la distancia a cuatro puntos, lo que intensifica la lucha por el título en las próximas jornadas.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
