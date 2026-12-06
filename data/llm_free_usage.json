@@ -2,7 +2,7 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 13,
       "failures": 0,
       "latencies_ms": [
@@ -35,15 +35,14 @@
         85,
         85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 52,
-      "success": 38,
+      "attempts": 53,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        4361,
         5166,
         3670,
         4723,
@@ -72,13 +71,13 @@
         6740,
         3930,
         3566,
-        3746
+        3746,
+        2562
       ],
       "quality": [
         85,
         85,
         85,
-        85,
         100,
         85,
         85,
@@ -104,7 +103,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -149,11 +149,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -192,7 +191,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -245,7 +245,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -284,6 +283,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -355,35 +355,6 @@
     }
   },
   "cache": {
-    "4ce9685dd4dc7278d0d97e79": {
-      "at": 1796266069,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Internacional y Botafogo descienden a la Serie B del fútbol brasileño",
-        "caption": "Internacional perdió 3-2 ante Cruzeiro y Botafogo fue goleado 4-0 por Santos, sentenciando su descenso a la segunda división de Brasil. La jornada final de la temporada dejó a Gremio, Mirassol y Corinthians fuera de la zona de peligro. Ambos clubes históricos deberán disputar la Serie B durante el próximo año tras no lograr los resultados necesarios en la última fecha del campeonato.",
-        "visual_subject": "",
-        "personas": [
-          "Neymar"
-        ],
-        "clubes": [
-          "Internacional",
-          "Botafogo",
-          "Cruzeiro",
-          "Santos",
-          "Gremio",
-          "Mirassol",
-          "Corinthians"
-        ],
-        "competicion": [
-          "Serie A",
-          "Serie B"
-        ],
-        "ciudad": [
-          "Porto Alegre"
-        ]
-      }
-    },
     "017231024c6ebf6cef6b2618": {
       "at": 1796267728,
       "provider": "openrouter",
@@ -5083,6 +5054,30 @@
         "ciudad": [
           "Pekín"
         ]
+      }
+    },
+    "0bde827a9b956bf6769232ec": {
+      "at": 1796588091,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Simeone arranca con Giuliano en el Atlético",
+        "caption": "Giuliano Simeone es titular en el partido de Atlético Madrid contra Betis por LaLiga. Julián Álvarez y Cuti Romero esperan en el banco, mientras que Valentín Gómez es suplente en la visita. El partido es transmitido en vivo por Olé.",
+        "visual_subject": "Giuliano Simeone",
+        "personas": [
+          "Giuliano Simeone",
+          "Julián Álvarez",
+          "Cuti Romero",
+          "Valentín Gómez"
+        ],
+        "clubes": [
+          "Atlético Madrid",
+          "Betis"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
       }
     }
   }
