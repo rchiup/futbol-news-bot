@@ -2,8 +2,8 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 31,
-      "success": 13,
+      "attempts": 32,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         2853,
@@ -18,7 +18,8 @@
         1900,
         2914,
         3274,
-        2439
+        2439,
+        1831
       ],
       "quality": [
         100,
@@ -28,6 +29,7 @@
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -149,13 +151,12 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -192,7 +193,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -355,35 +357,6 @@
     }
   },
   "cache": {
-    "017231024c6ebf6cef6b2618": {
-      "at": 1796267728,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Revs elimina a Union y deja fuera a Cavan Sullivan",
-        "caption": "Cavan Sullivan, de 17 años y figura del Philadelphia Union, quedó fuera de los playoffs tras la derrota 2-1 del Union en el Game 3 contra los New England Revolution. El Revolution, liderado por goles de Jack Harrison y Carles Gil, eliminó a su rival y avanzó a la siguiente ronda. El partido se disputó en Foxborough el miércoles y los tres encuentros de la serie los ganó el equipo local.",
-        "visual_subject": "Cavan Sullivan",
-        "personas": [
-          "Cavan Sullivan",
-          "Jack Harrison",
-          "Carles Gil",
-          "Andre Blake",
-          "Matt Turner",
-          "Danley Jean Jacques"
-        ],
-        "clubes": [
-          "New England Revolution",
-          "Philadelphia Union",
-          "Columbus Crew"
-        ],
-        "competicion": "MLS playoffs",
-        "ciudad": [
-          "Foxborough",
-          "Philadelphia",
-          "Columbus"
-        ]
-      }
-    },
     "2a693d7e75912a0c36ac03ac": {
       "at": 1796280624,
       "provider": "cloudflare",
@@ -5076,6 +5049,28 @@
         ],
         "competicion": [
           "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "b3d8b57dd33f3f1cf6775065": {
+      "at": 1796589384,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pedri se pierde el choque Barcelona‑Manchester City por lesión de ingle",
+        "caption": "Pedri, centrocampista de Barcelona, quedará fuera del partido de Champions League contra el Manchester City programado para el martes. El jugador sufrió una molestia en la ingle durante la victoria del sábado ante el Celta Vigo, lo que obligó al cuerpo técnico a descartarlo. Su ausencia deja al conjunto catalán sin una de sus piezas clave en el mediocampo, generando dudas sobre la alineación que empleará Pep Guardiola.",
+        "visual_subject": "Pedri",
+        "personas": [
+          "Pedri"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City",
+          "Celta Vigo"
+        ],
+        "competicion": [
+          "Champions League"
         ],
         "ciudad": []
       }
