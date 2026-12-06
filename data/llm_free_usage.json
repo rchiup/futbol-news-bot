@@ -2,21 +2,23 @@
   "date_utc": "2026-12-06",
   "providers": {
     "groq": {
-      "attempts": 12,
-      "success": 5,
+      "attempts": 13,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2853,
         4149,
         2326,
         2116,
-        3034
+        3034,
+        3551
       ],
       "quality": [
         100,
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 7,
@@ -87,7 +89,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -126,6 +127,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -289,28 +291,6 @@
     }
   },
   "cache": {
-    "907774cc216184f35258679c": {
-      "at": 1796242407,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Enzo Fernández titular, el Manchester City arriesga contra Leeds",
-        "caption": "Enzo Fernández será titular del Manchester City en el próximo duelo contra Leeds United. El técnico Enzo Maresca lo incluye en el once inicial mientras el equipo busca volver al triunfo en la Premier League tras cinco jornadas sin ganar. El partido se jugará este miércoles a las 16:30 y el City necesita tres puntos para escalar en la tabla. La decisión ha dividido a los hinchas, que cuestionan si el argentino está listo para liderar el mediocampo en un encuentro decisivo.",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández",
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "39a3d5c76552cd9677b8c9b6": {
       "at": 1796243139,
       "provider": "groq",
@@ -4934,6 +4914,32 @@
           "Wembley",
           "Brazil"
         ]
+      }
+    },
+    "6641cae00afcd434a7fbdd85": {
+      "at": 1796546494,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Joe Cole nombra a Moises Caicedo mejor del mundo",
+        "caption": "Joe Cole, exjugador del Chelsea, declaró que Moises Caicedo es el mejor del mundo en su posición tras la victoria 3-0 del Chelsea sobre Liverpool. Caicedo, que volvió a su rol de mediocentro, abrió el marcador de cabeza y fue nombrado jugador del partido. El elogio del comentarista provocó reacciones entre aficionados y analistas, que debatieron si la valoración estaba justificada. El técnico Xabi Alonso también resaltó la influencia de Caicedo, señalando que su llegada al medio campo cambió el juego y reforzó la defensa.",
+        "visual_subject": "Moises Caicedo",
+        "personas": [
+          "Joe Cole",
+          "Moises Caicedo",
+          "Xabi Alonso",
+          "Andoni Iraola",
+          "Emmanuel Emegha",
+          "Estevao"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
