@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
+      "attempts": 22,
       "success": 8,
       "failures": 1,
       "latencies_ms": [
@@ -96,19 +96,21 @@
         70,
         85
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796611679
     },
     "gemini": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         983,
-        1225
+        1225,
+        1956
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -150,11 +152,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -193,14 +194,14 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -239,6 +240,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -358,29 +360,6 @@
     }
   },
   "cache": {
-    "25b1b6b879515725c676d3d8": {
-      "at": 1796403073,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hamilton ve a Ferrari lejos en Abu Dhabi",
-        "caption": "Lewis Hamilton expresó su insatisfacción después de la jornada del viernes en el Gran Premio de Abu Dhabi 2026. A pesar de unas sensaciones positivas en la primera sesión de prácticas, la segunda sesión mostró una realidad más complicada para Ferrari. Hamilton destacó que necesitan encontrar más rendimiento. La escudería todavía busca mejorar antes de la carrera.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "Gran Premio de Abu Dhabi",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "012a74023f0cc895c9baf4e5": {
       "at": 1796407274,
       "provider": "cloudflare",
@@ -5181,6 +5160,25 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "0b059444cdac4da8e0c7c56f": {
+      "at": 1796674976,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Argentina queda eliminada del Mundial Sub 17 tras caer ante España",
+        "caption": "La selección argentina dirigida por Diego Placente se despidió del torneo tras perder en la definición por penales frente a España. El equipo nacional no logró superar la instancia de cuartos de final, dejando el camino libre para que el certamen continúe con tres representantes europeos y uno africano en la lucha por el título. La eliminación marca el fin de la participación del conjunto albiceleste en la competencia juvenil.",
+        "visual_subject": "Diego Placente",
+        "personas": [
+          "Diego Placente"
+        ],
+        "clubes": [
+          "Selección argentina",
+          "Selección española"
+        ],
+        "competicion": "Mundial Sub 17",
+        "ciudad": ""
       }
     }
   }
