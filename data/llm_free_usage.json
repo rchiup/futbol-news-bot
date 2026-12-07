@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 13,
+      "attempts": 20,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -18,7 +18,8 @@
         5778,
         3554,
         4301,
-        3385
+        3385,
+        3698
       ],
       "quality": [
         100,
@@ -33,6 +34,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 6,
@@ -210,7 +212,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -249,6 +250,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -322,37 +324,6 @@
     }
   },
   "cache": {
-    "c256902e0bc1f5958f86ea2a": {
-      "at": 1796340622,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Abnos critica nuevo formato de MLS y su efecto en la Shield",
-        "caption": "Abnos, analista citado por The Guardian, cuestiona el nuevo formato de MLS que introduce una tabla única y divisiones regionales a partir de la temporada 2027‑28. El esquema hará que los 30 equipos jueguen ida y vuelta contra cinco rivales regionales y un partido contra cada resto, mientras que los playoffs pasarán a 16 equipos con rondas de ida‑y‑vuelta. Abnos argumenta que, aunque aumenta la importancia del Supporters’ Shield, el desequilibrio de partidos contra rivales débiles y la pérdida de rivalidades históricas debilitarán la competición. En contraste, Rueter defiende la medida, señalando que reduce viajes, fomenta rivalidades regionales y mantiene la competitividad del torneo. El debate ya genera polémica entre seguidores que temen que la Shield pierda valor frente al MLS Cup.",
-        "visual_subject": "Abnos",
-        "personas": [
-          "Abnos",
-          "Rueter",
-          "Maurer",
-          "Alex"
-        ],
-        "clubes": [
-          "D.C.",
-          "Montréal",
-          "Vancouver"
-        ],
-        "competicion": [
-          "MLS",
-          "Supporters' Shield",
-          "MLS Cup",
-          "playoffs"
-        ],
-        "ciudad": [
-          "Vancouver",
-          "Montréal"
-        ]
-      }
-    },
     "f89c471ca6dde3cc924d14fe": {
       "at": 1796340941,
       "provider": "groq",
@@ -5093,6 +5064,27 @@
         "clubes": [
           "Chelsea",
           "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "dec7b93e15034611ba197357": {
+      "at": 1796637833,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinicius Junior podría dejar el Real Madrid",
+        "caption": "Vinicius Junior podría ser traspasado al Arsenal en enero si el club inglés ofrece 130 millones de euros. El delantero brasileño ha tenido una temporada difícil en el Real Madrid, con solo tres goles en 17 partidos y ha sido objeto de críticas por parte de los aficionados. Según el periodista español Paco Gonzalez, el Real Madrid está dispuesto a vender a Vinicius Junior si recibe una oferta adecuada. El Arsenal sigue buscando un delantero de élite y podría financiar un traspaso de este tamaño en enero.",
+        "visual_subject": "Vinicius Junior",
+        "personas": [
+          "Vinicius Junior",
+          "Mikel Arteta",
+          "Paco Gonzalez"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
         ],
         "competicion": [],
         "ciudad": []
