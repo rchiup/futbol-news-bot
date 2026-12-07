@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 8,
+      "attempts": 23,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -84,7 +84,8 @@
         1963,
         1964,
         2458,
-        3794
+        3794,
+        2882
       ],
       "quality": [
         85,
@@ -94,6 +95,7 @@
         100,
         100,
         70,
+        85,
         85
       ],
       "rejections": 13,
@@ -152,11 +154,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -195,7 +196,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -360,28 +362,6 @@
     }
   },
   "cache": {
-    "012a74023f0cc895c9baf4e5": {
-      "at": 1796407274,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wilfried Nancy es el nuevo entrenador de LAFC",
-        "caption": "Wilfried Nancy ha sido nombrado como el nuevo entrenador de Los Angeles FC, según anunció el club el viernes. Nancy asume el cargo después de la salida del equipo en los playoffs de la MLS. El club busca mejorar su desempeño con la llegada del nuevo entrenador.",
-        "visual_subject": "Wilfried Nancy",
-        "personas": [
-          "Wilfried Nancy"
-        ],
-        "clubes": [
-          "Los Angeles FC"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": [
-          "Los Angeles"
-        ]
-      }
-    },
     "d392fedd7695580631a25d16": {
       "at": 1796407278,
       "provider": "cloudflare",
@@ -5179,6 +5159,27 @@
         ],
         "competicion": "Mundial Sub 17",
         "ciudad": ""
+      }
+    },
+    "23c248aef39125d53034d555": {
+      "at": 1796675813,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y Talleres se enfrentarán por el título del Clausura femenino",
+        "caption": "Boca Juniors y Talleres se medirán por el título del Clausura femenino este viernes en la ciudad de Córdoba. El Xeneize llega como líder con 32 puntos, mientras que el conjunto tuitense los persigue con dos puntos menos, manteniendo la pelea reñida en la segunda mitad del torneo. El duelo, que definirá al campeón, genera gran expectativa entre las hinchadas, pues ambas escuadras han mostrado un fútbol ofensivo y disputado los últimos encuentros.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Talleres"
+        ],
+        "competicion": [
+          "Clausura femenino"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
