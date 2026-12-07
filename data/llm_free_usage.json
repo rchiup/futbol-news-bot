@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 9,
+      "attempts": 15,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -14,7 +14,9 @@
         23518,
         3231,
         2734,
-        4378
+        4378,
+        5778,
+        3554
       ],
       "quality": [
         100,
@@ -25,6 +27,8 @@
         100,
         85,
         100,
+        85,
+        85,
         85
       ],
       "rejections": 4,
@@ -203,8 +207,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -239,6 +241,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -314,43 +318,6 @@
     }
   },
   "cache": {
-    "d1a4a22062e1223efa672576": {
-      "at": 1796334553,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United amenaza el descenso por quinta vez",
-        "caption": "Manchester United enfrenta la amenaza de descender a la segunda división por quinta vez en su historia. Según Olé Argentina, los Red Devils atraviesan una fuerte crisis deportiva que mantiene al club en la zona de descenso. La situación ha reavivado el debate entre hinchas y analistas sobre la gestión del equipo y la capacidad de revertir la caída.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "8d5a09d6b4cdbac05ab9c1be": {
-      "at": 1796334844,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River cuestiona la titularidad de Acuña y Ortega en el lateral",
-        "caption": "River Plate dejó fuera de la alineación a Acuña en los cuartos y dio la titularidad del lateral a Ortega, tras haber empezado Acuña en los octavos. El cambio generó dudas entre la dirigencia y la afición sobre quién debe ocupar el puesto antes de la semifinal. Según el resumen de Olé Argentina, la decisión se basa en el rendimiento de ambos en los partidos previos y podría influir en la solidez defensiva del equipo.",
-        "visual_subject": "Acuña",
-        "personas": [
-          "Acuña",
-          "Ortega"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "fdb130d37eafb041be65064a": {
       "at": 1796335880,
       "provider": "groq",
@@ -5073,6 +5040,66 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "b262b9a096aabcb52fdbd5ea": {
+      "at": 1796631178,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Bradley Barcola incluido en el once peor de la Premier",
+        "caption": "El extremo de Liverpool, Bradley Barcola, fue incluido en el once peor de la Premier League según WhoScored ratings, después de una actuación decepcionante en la derrota 3-0 ante Chelsea. Barcola recibió una tarjeta roja y fue completamente ineficaz en el partido. Otros jugadores de Liverpool como Jeremy Jacquet y Milos Kerkez también fueron incluidos en el once peor.",
+        "visual_subject": "Bradley Barcola",
+        "personas": [
+          "Bradley Barcola",
+          "Jeremy Jacquet",
+          "Milos Kerkez"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Newcastle United",
+          "Aston Villa",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "1dcd04bc32e0b53a499c9100": {
+      "at": 1796631182,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mauricio Pochettino dialoga con hinchas de Manchester United",
+        "caption": "Mauricio Pochettino mostró liderazgo al hablar con un fanático de Manchester United en la base de entrenamiento del club para calmar la situación después de que más de 100 manifestantes bloquearan el autobús del equipo. Pochettino dijo que respetaba a los oponentes y se disculpó por el retraso. El entrenador podría enfrentar un desafío si los hinchas planean más acciones directas.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry",
+          "Tottenham",
+          "Liverpool",
+          "Arsenal",
+          "RB Leipzig",
+          "Brentford",
+          "Manchester City",
+          "Newcastle",
+          "Sunderland"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Liverpool",
+          "Brentford"
+        ]
       }
     }
   }
