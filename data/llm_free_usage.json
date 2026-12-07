@@ -2,12 +2,10 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 30,
+      "attempts": 49,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        5704,
-        2692,
         8863,
         2926,
         2400,
@@ -35,11 +33,11 @@
         4593,
         5902,
         5569,
-        9197
+        9197,
+        2327,
+        3224
       ],
       "quality": [
-        100,
-        100,
         100,
         100,
         100,
@@ -67,7 +65,9 @@
         85,
         85,
         85,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 17,
       "last_error": "content_rejected"
@@ -248,8 +248,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -285,6 +283,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -358,51 +358,6 @@
     }
   },
   "cache": {
-    "e365489577efb125918adfd9": {
-      "at": 1796387895,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tyrese Maxey lidera a los Sixers",
-        "caption": "Tyrese Maxey es considerado el líder de los Sixers por jugadores como LeBron James, Joel Embiid y Jaylen Brown. A pesar de tener jugadores con experiencia en campeonatos y premios MVP, el equipo parece deferir a Maxey. Esto sugiere que Maxey tiene un papel importante en el equipo y es respetado por sus compañeros. La opinión de estos jugadores destaca la influencia de Maxey en los Sixers.",
-        "visual_subject": "Tyrese Maxey",
-        "personas": [
-          "Tyrese Maxey",
-          "LeBron James",
-          "Joel Embiid",
-          "Jaylen Brown"
-        ],
-        "clubes": [
-          "Sixers"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
-    "089bea0385d96941fb2c3dc1": {
-      "at": 1796389892,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Paredes y Di María se enfrentan en semifinal",
-        "caption": "Leandro Paredes y Ángel Di María, amigos fuera del campo, se enfrentarán el domingo en la semifinal entre Boca y Central por un lugar en la final del Torneo Clausura. Ambos jugadores tienen una larga historia de amistad que trasciende el partido. El domingo se medirán en el campo para llevar a su equipo a la final.",
-        "visual_subject": "Leandro Paredes",
-        "personas": [
-          "Leandro Paredes",
-          "Ángel Di María"
-        ],
-        "clubes": [
-          "Boca",
-          "Central"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "58841e8a5154536e72a7218c": {
       "at": 1796390061,
       "provider": "cloudflare",
@@ -5200,6 +5155,48 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "a1fb0eede8319189556ecd79": {
+      "at": 1796657512,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barrios se despidió de Platense",
+        "caption": "Martín Barrios se despidió de Platense y debe volver a Racing. Su futuro dependerá de la opinión de Guillermo Barros Schelotto, próximo técnico de la Academia. Barrios fue uno de los jugadores cedidos con mejor rendimiento.",
+        "visual_subject": "Martín Barrios",
+        "personas": [
+          "Martín Barrios",
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Platense",
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5edc4f935c83ff0154347ebc": {
+      "at": 1796657515,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena apunta al 2027 de Boca",
+        "caption": "El técnico Arruabarrena habló sobre su enfoque en el futuro de Boca, mencionando que la idea es trabajar hacia el 2027. Además, comentó sobre los árbitros y su cruce con Tello en Rosario durante la derrota de Central. El técnico tricampeón parece tener claro su objetivo para lo que viene.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Tello"
+        ],
+        "clubes": [
+          "Boca",
+          "Central"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Rosario"
+        ]
       }
     }
   }
