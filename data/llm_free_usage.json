@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
-      "success": 7,
+      "attempts": 12,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -12,7 +12,8 @@
         2926,
         2400,
         23518,
-        3231
+        3231,
+        2734
       ],
       "quality": [
         100,
@@ -21,7 +22,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -102,7 +104,7 @@
       "rejections": 0
     }
   },
-  "last_success": "zai",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -202,7 +204,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -237,6 +238,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -310,25 +312,6 @@
     }
   },
   "cache": {
-    "548ebd9b773782e29635a30f": {
-      "at": 1796332773,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Independiente y Boca se enfrentan en semifinal del Torneo Proyección de Reserva",
-        "caption": "Independiente, campeón de la tabla anual, recibe a Boca Juniors en la semifinal del Torneo Proyección de Reserva. El duelo, que se jugará en el estadio de Independiente, definirá quién avanza a la final del torneo de reservas. Ambos equipos llegan con plantillas jóvenes que buscan destacar, y la expectativa es alta entre los seguidores de ambas instituciones.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Independiente",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Torneo Proyección de Reserva"
-        ],
-        "ciudad": []
-      }
-    },
     "a3b5ec6aae30758c92944449": {
       "at": 1796332775,
       "provider": "groq",
@@ -5061,6 +5044,25 @@
           "NBA"
         ],
         "ciudad": ""
+      }
+    },
+    "1237f0da7fb1d790406a28a9": {
+      "at": 1796616014,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena cuestiona arbitraje en eliminación de Boca",
+        "caption": "Arruabarrena, tras la eliminación de Boca, criticó el arbitraje por la falta a Valencia y explicó el desgaste que sintió el equipo. También anticipó que habrá llegadas y salidas en el plantel para el 2027. El técnico empezó a proyectar el próximo año después de un semestre histórico.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Valencia"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
