@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 28,
+      "attempts": 45,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -33,7 +33,8 @@
         5047,
         4647,
         4593,
-        5902
+        5902,
+        5569
       ],
       "quality": [
         100,
@@ -63,13 +64,14 @@
         75,
         100,
         85,
+        85,
         85
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 7,
       "failures": 1,
       "latencies_ms": [
@@ -90,7 +92,7 @@
         100,
         70
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796611679
     },
@@ -148,7 +150,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -177,6 +178,7 @@
         "err",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -240,8 +242,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -279,6 +279,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -352,27 +354,6 @@
     }
   },
   "cache": {
-    "383ac0217a9a1782284c208e": {
-      "at": 1796383287,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "George Russell admite estar en el punto más bajo",
-        "caption": "George Russell se ha sincerado sobre su temporada 2026 en la Fórmula 1, describiéndola como decepcionante. Llegaba como favorito al título, pero perdió frente a su compañero de equipo Andrea Kimi Antonelli. Russell afirmó que \"la rueda siempre gira\" y que ahora se encuentra en el punto más bajo de su ciclo. La temporada ha sido difícil para el británico, quien esperaba que su equipo, Mercedes, dominara con el nuevo reglamento.",
-        "visual_subject": "George Russell",
-        "personas": [
-          "George Russell",
-          "Andrea Kimi Antonelli"
-        ],
-        "clubes": [
-          "Mercedes"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "6b6562385ea79c384c91d537": {
       "at": 1796386552,
       "provider": "cloudflare",
@@ -5163,6 +5144,30 @@
         ],
         "ciudad": [
           "Bruges"
+        ]
+      }
+    },
+    "acd0dd02020bb3165d2a9553": {
+      "at": 1796654646,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "IFR evalúa a Al-Mubarak y Soriano de Manchester City",
+        "caption": "La Autoridad Reguladora de Fútbol Independiente (IFR) inició un proceso formal para evaluar la idoneidad de 'ciertas personas nombradas' para liderar el Manchester City. El club chair, Khaldoon al-Mubarak, y el director ejecutivo, Ferran Soriano, fueron criticados por su comportamiento en la decisión de la comisión independiente. La IFR tiene el poder de instruir a los custodios a vender o dejar sus roles si se considera que no son aptos. Manchester City está apelando contra el veredicto de la comisión.",
+        "visual_subject": "Khaldoon al-Mubarak",
+        "personas": [
+          "Khaldoon al-Mubarak",
+          "Ferran Soriano",
+          "Sheikh Mansour"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
