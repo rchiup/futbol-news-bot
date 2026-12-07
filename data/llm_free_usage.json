@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 15,
+      "attempts": 22,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -20,7 +20,8 @@
         4301,
         3385,
         3698,
-        5454
+        5454,
+        2264
       ],
       "quality": [
         100,
@@ -37,7 +38,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -219,7 +221,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -251,6 +252,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -326,26 +328,6 @@
     }
   },
   "cache": {
-    "a3fab51bae3d16b561de287b": {
-      "at": 1796342644,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Dirigentes de Boca y Lanús exploran opción para Mundial de Clubes 2029",
-        "caption": "Según Olé Argentina, dirigentes de Boca y Lanús mantuvieron una charla informal sobre la posibilidad de que los campeones de la Copa Sudamericana se sumen al Mundial de Clubes 2029 si se amplían los cupos. Esta idea surge en un contexto de posible expansión del torneo. La noticia no confirma si esto sucederá, pero abre la puerta a una discusión sobre la participación de equipos sudamericanos en el Mundial de Clubes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Lanús"
-        ],
-        "competicion": [
-          "Mundial de Clubes",
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "a1bb7c68f461437226feecb2": {
       "at": 1796343900,
       "provider": "cloudflare",
@@ -5093,6 +5075,27 @@
         ],
         "ciudad": [
           "Barcelona"
+        ]
+      }
+    },
+    "2772d539d6ff66d35b3b2bbf": {
+      "at": 1796640228,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United y City enfrentan crisis",
+        "caption": "Manchester United y Manchester City viven un período que ha empañado su reputación. Aunque son historias diferentes, ambas están relacionadas con el dinero y las acciones de sus directivos y propietarios. La situación ha generado debate entre los hinchas y expertos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
