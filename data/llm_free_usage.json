@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 8,
+      "attempts": 13,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -13,7 +13,8 @@
         2400,
         23518,
         3231,
-        2734
+        2734,
+        4378
       ],
       "quality": [
         100,
@@ -23,7 +24,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -203,7 +205,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -238,6 +239,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -312,26 +314,6 @@
     }
   },
   "cache": {
-    "a3b5ec6aae30758c92944449": {
-      "at": 1796332775,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Botafogo desciende a la B tras sanciones de la FIFA",
-        "caption": "Botafogo sufrió una goleada 4-0 ante Santos y confirmó su descenso a la segunda división. El club rubro‑negro arrastra graves deudas que han limitado su capacidad de fichar y pagar salarios. Además, la FIFA impuso sanciones que impidieron la inscripción de jugadores clave. La combinación de la crisis financiera y las sanciones ha generado críticas sobre la gestión del directivo y el futuro del Fogão.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Botafogo",
-          "Santos"
-        ],
-        "competicion": [
-          "Libertadores",
-          "Segunda División"
-        ],
-        "ciudad": []
-      }
-    },
     "d1a4a22062e1223efa672576": {
       "at": 1796334553,
       "provider": "groq",
@@ -5062,6 +5044,34 @@
           "Boca"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0aa35f174b24a257a72a6913": {
+      "at": 1796629548,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ian Wright critica a Calafiori y Timber",
+        "caption": "Ian Wright, leyenda del Arsenal, expresó su decepción con el desempeño de los jugadores del Arsenal en el empate 1-1 con Tottenham. Wright destacó que Riccardo Calafiori y Jurrien Timber no dieron lo suficiente para ayudar a la delantera del equipo. El exjugador del Arsenal también llamó a la directiva del club a realizar fichajes en enero para mejorar el rendimiento del equipo.",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright",
+          "Riccardo Calafiori",
+          "Jurrien Timber",
+          "Mikel Arteta",
+          "Gabriel Magalhaes",
+          "Declan Rice",
+          "Mohammed Kudus"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
         "ciudad": []
       }
     }
