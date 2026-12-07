@@ -2,14 +2,16 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         5704,
-        2692
+        2692,
+        8863
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -125,7 +127,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -141,6 +142,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -222,30 +224,6 @@
     }
   },
   "cache": {
-    "487064cfc49dec3860649c37": {
-      "at": 1796323870,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Verón asegura que Cacique Medina seguirá al mando en 2027",
-        "caption": "Verón, presidente de Estudiantes, afirmó que el técnico Cacique Medina permanecerá al frente del plantel en 2027. El comentario surgió tras la derrota del conjunto argentino en la final de la Libertadores en Montevideo contra Palmeiras, donde el equipo mostró más lucha que juego, según el propio Verón. Con esa garantía, el club mantendrá la misma dirección técnica de cara a la próxima campaña.",
-        "visual_subject": "Verón",
-        "personas": [
-          "Verón",
-          "Cacique Medina"
-        ],
-        "clubes": [
-          "Estudiantes",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": [
-          "Montevideo"
-        ]
-      }
-    },
     "b5b9186e26f422681b78344f": {
       "at": 1796323872,
       "provider": "groq",
@@ -4966,6 +4944,27 @@
         ],
         "competicion": [
           "Torneo Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "ad6ddb5b175141ae8bd57d25": {
+      "at": 1796602792,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Murphy y Alderweireld debaten si Arsenal perderá el título",
+        "caption": "Danny Murphy y Toby Alderweireld discuten si el título de la Premier League es de Arsenal esta temporada. Según ellos, otros equipos no pueden aprovechar el descenso de forma del equipo londinense. La pregunta es si alguien puede alcanzar a Arsenal en la carrera por el título.",
+        "visual_subject": "Danny Murphy",
+        "personas": [
+          "Danny Murphy",
+          "Toby Alderweireld"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
