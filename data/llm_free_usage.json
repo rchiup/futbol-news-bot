@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 11,
+      "attempts": 16,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -16,7 +16,8 @@
         2734,
         4378,
         5778,
-        3554
+        3554,
+        4301
       ],
       "quality": [
         100,
@@ -29,7 +30,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -206,7 +208,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -241,6 +242,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -318,34 +320,6 @@
     }
   },
   "cache": {
-    "fdb130d37eafb041be65064a": {
-      "at": 1796335880,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Paul Tierney anula gol de Pedro Porro y enfada a Tottenham",
-        "caption": "Pedro Porro, del Tottenham Hotspur, vio su gol anulado en el minuto 31 contra el Fulham. El árbitro Paul Tierney consideró falta sobre Antonee Robinson antes de que la pelota cruzara la línea, generando polémica entre los seguidores del Spurs. El empate 1-1 dejó al Tottenham en la octava posición mientras el Fulham, con Rodrigo Muniz y Lucas Bergvall anotando, se mantiene a tres puntos del descenso. De Zerbi, tras una primera mitad por debajo, realizó tres cambios en el descanso, pero la decisión arbitral siguió marcando el rumbo del partido.",
-        "visual_subject": "Pedro Porro",
-        "personas": [
-          "Pedro Porro",
-          "Paul Tierney",
-          "Antonee Robinson",
-          "Lucas Bergvall",
-          "Rodrigo Muniz",
-          "Roberto De Zerbi",
-          "Alvaro Arbeloa",
-          "Bernd Leno"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Fulham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "cd4063894e8e282406209ec9": {
       "at": 1796336377,
       "provider": "groq",
@@ -5100,6 +5074,36 @@
           "Liverpool",
           "Brentford"
         ]
+      }
+    },
+    "cd7cc3bd219f686213ce474d": {
+      "at": 1796635254,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Szoboszlai y Wirtz destacan en el equipo de la temporada",
+        "caption": "Dominik Szoboszlai y Florian Wirtz mantienen su lugar en el equipo de la temporada de la Premier League, según las calificaciones de WhoScored. Szoboszlai, junto a Wirtz, es uno de los destacados en el mediocampo. No hay representantes del Arsenal en el equipo. La selección se basa en jugadores con al menos ocho titularidades en la liga.",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Dominik Szoboszlai",
+          "Florian Wirtz"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Arsenal",
+          "Brighton",
+          "Sunderland",
+          "Tottenham Hotspur",
+          "Bournemouth",
+          "Newcastle United",
+          "Hull City",
+          "Aston Villa",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
