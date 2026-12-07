@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 14,
+      "attempts": 21,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -19,7 +19,8 @@
         3554,
         4301,
         3385,
-        3698
+        3698,
+        5454
       ],
       "quality": [
         100,
@@ -34,6 +35,7 @@
         85,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -218,7 +220,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -250,6 +251,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -324,27 +326,6 @@
     }
   },
   "cache": {
-    "f89c471ca6dde3cc924d14fe": {
-      "at": 1796340941,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Campazzo regresa y Real Madrid vence al Barcelona en Euroliga",
-        "caption": "Campazzo, el base cordobés del Real Madrid, volvió a jugar tras superar su lesión y aportó al triunfo del equipo contra el Barcelona. El clásico de Euroliga se decidió a favor del conjunto madrileño, manteniendo su dominio en el duelo histórico. El regreso del argentino fue destacado en la jornada, donde también brillaron otros jugadores argentinos.",
-        "visual_subject": "Campazzo",
-        "personas": [
-          "Campazzo"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Euroliga"
-        ],
-        "ciudad": []
-      }
-    },
     "a3fab51bae3d16b561de287b": {
       "at": 1796342644,
       "provider": "cloudflare",
@@ -5088,6 +5069,31 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "d0f07ab8e58d7ca3a9f8515f": {
+      "at": 1796639894,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona recibe a Man City sin Pedri",
+        "caption": "El Barcelona se enfrenta a Manchester City este martes sin Pedri, quien sufrió una lesión en el partido contra Celta Vigo. Además, Lamine Yamal estará ausente por una lesión de hamstring. Por su parte, Manchester City tiene dudas sobre la disponibilidad de Mateo Kovacic, quien se lesionó en el partido contra Brentford. El encuentro se disputará en el Camp Nou a las 20:00 GMT.",
+        "visual_subject": "Pedri",
+        "personas": [
+          "Pedri",
+          "Lamine Yamal",
+          "Mateo Kovacic"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
       }
     }
   }
