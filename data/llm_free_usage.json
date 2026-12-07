@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
-      "success": 22,
+      "attempts": 34,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -27,7 +27,8 @@
         3696,
         4739,
         2646,
-        5266
+        5266,
+        4417
       ],
       "quality": [
         100,
@@ -51,7 +52,8 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 11,
       "last_error": "content_rejected"
@@ -237,7 +239,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -267,7 +268,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -340,22 +342,6 @@
     }
   },
   "cache": {
-    "00677ed31bdda0670e95a0c3": {
-      "at": 1796374397,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "ESPN prevé semifinales de conferencia de la MLS",
-        "caption": "Analistas de ESPN predicen quién avanzará a las finales de conferencia. La MLS pronto estará reducida a sus cuatro últimos equipos. Los expertos de ESPN dan sus pronósticos para las semifinales de conferencia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
     "74710a1dae78bd3264e0c97f": {
       "at": 1796374400,
       "provider": "cloudflare",
@@ -5096,6 +5082,35 @@
           "La Liga",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "563f586ee977d964fd2794ad": {
+      "at": 1796647911,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wataru Endo está cerca de salir de Liverpool",
+        "caption": "Wataru Endo, uno de los últimos jugadores fichados en la era de Jurgen Klopp, parece no tener futuro en Liverpool. Cinco clubes, incluyendo Urawa Reds, Machida Zelvia, Al Nassr, Johor Darul Ta'zim FC y FC Seoul, están explorando la posibilidad de fichar al jugador en enero. Endo ha sido relegado a un papel irrelevante desde la llegada de Andoni Iraola y no ha jugado ningún partido esta temporada. Según James Pearce de The Athletic, un exit en enero es probable para el jugador.",
+        "visual_subject": "Wataru Endo",
+        "personas": [
+          "Wataru Endo",
+          "Jurgen Klopp",
+          "Andoni Iraola",
+          "James Pearce"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Urawa Reds",
+          "Machida Zelvia",
+          "Al Nassr",
+          "Johor Darul Ta'zim FC",
+          "FC Seoul",
+          "Monaco",
+          "Bournemouth"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
