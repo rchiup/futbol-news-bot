@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
-      "success": 12,
+      "attempts": 27,
+      "success": 13,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -88,7 +88,8 @@
         2882,
         3403,
         2178,
-        2035
+        2035,
+        3763
       ],
       "quality": [
         85,
@@ -102,6 +103,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 13,
@@ -164,7 +166,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -200,6 +201,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -368,27 +370,6 @@
     }
   },
   "cache": {
-    "a5e238200db3e0b47b49539e": {
-      "at": 1796410562,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Kansas City Current, Gotham y Spirit representarán a NWSL",
-        "caption": "El Kansas City Current, Gotham FC y el Washington Spirit representarán a la NWSL en la Copa de Campeones Femenina de la Concacaf 2027. Según la Concacaf, estos equipos serán los representantes de la liga en el primer torneo de clasificación para la Copa Mundial de Clubes. La competencia se llevará a cabo en 2027.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Kansas City Current",
-          "Gotham FC",
-          "Washington Spirit"
-        ],
-        "competicion": [
-          "NWSL",
-          "Concacaf W Champions Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "08746b4b52a4bc89db969235": {
       "at": 1796411196,
       "provider": "cloudflare",
@@ -5206,6 +5187,24 @@
         ],
         "competicion": [
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "bd41f9f4fe6692bbe0c90f3c": {
+      "at": 1796682651,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Zampedri bate récord de goleador siete veces seguidas en Chile",
+        "caption": "Zampedri, delantero argentino, se convirtió en el máximo goleador del torneo nacional chileno por séptima edición consecutiva. Según Olé Argentina, nunca se había registrado en Chile un récord similar y solo un futbolista lo había logrado en toda Sudamérica. El logro refuerza su condición de referente ofensivo en el fútbol del país.",
+        "visual_subject": "Zampedri",
+        "personas": [
+          "Zampedri"
+        ],
+        "clubes": [],
+        "competicion": [
+          "torneo nacional"
         ],
         "ciudad": []
       }
