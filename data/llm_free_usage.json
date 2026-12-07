@@ -2,13 +2,15 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        5704
+        5704,
+        2692
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -124,7 +126,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -140,6 +141,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -220,31 +222,6 @@
     }
   },
   "cache": {
-    "6709fd1c9f34c1d58396f53d": {
-      "at": 1796323867,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Axel Werner enfrenta a Boca con Central en el Torneo Clausura",
-        "caption": "Axel Werner, arquero del Central, vuelve a medirse contra Boca Juniors tras haber debutado con los xeneizes en un superclásico. El guardameta rafaelino había festejado en el Monumental frente a River antes de ganar la pulseada a Jeremías Ledesma para quedarse con los tres palos del Canalla. Con esa titularidad, Werner busca eliminar a Boca y asegurar al Central un puesto en la final del Torneo Clausura, lo que genera debate entre hinchas de ambos equipos.",
-        "visual_subject": "Axel Werner",
-        "personas": [
-          "Axel Werner",
-          "Jeremías Ledesma"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate",
-          "Central Córdoba"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "487064cfc49dec3860649c37": {
       "at": 1796323870,
       "provider": "groq",
@@ -4968,6 +4945,27 @@
         "competicion": [
           "Sudamericana 2027",
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "b9cede9673e122345814ab2c": {
+      "at": 1796601825,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se clasifica a la final",
+        "caption": "River se convirtió en el primer clasificado a la final del Torneo Clausura después de vencer 6-1 a Independiente. Ahora espera por el ganador del partido entre Rosario Central y Boca. La definición podría ser un superclásico si Boca resulta victorioso.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Rosario Central",
+          "Boca",
+          "Independiente"
+        ],
+        "competicion": [
+          "Torneo Clausura"
         ],
         "ciudad": []
       }
