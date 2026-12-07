@@ -19,13 +19,15 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1767
+        1767,
+        2632
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 0
@@ -35,7 +37,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -71,6 +72,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -237,29 +239,6 @@
     }
   },
   "cache": {
-    "1081855721c9be48e87312fe": {
-      "at": 1796324259,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tottenham critica arbitraje en derrota estrecha ante Leeds United",
-        "caption": "Tottenham Hotspur cuestiona el arbitraje que, según el club, le costó la derrota estrecha ante Leeds United. El equipo señala decisiones polémicas que, a su juicio, influyeron en el resultado. La polémica surge tras la mejora mostrada por Fulham bajo Roberto De Zerbi, que busca mantener el impulso contra el Tottenham. El debate entre hinchas se intensifica sobre la influencia de los árbitros en la Premier League.",
-        "visual_subject": "",
-        "personas": [
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Fulham",
-          "Leeds United",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "bed05dabac09dfea4d1a992d": {
       "at": 1796324261,
       "provider": "groq",
@@ -4980,6 +4959,36 @@
           "Torneo Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "4daf39b21fc9ea4a211b94dd": {
+      "at": 1796604847,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta defiende estilo cauteloso tras empatar 1-1 con Spurs",
+        "caption": "Mikel Arteta, entrenador del Arsenal, defendió su planteamiento cauteloso tras el empate 1-1 contra el Tottenham en el derby del norte de Londres. El joven Luca Williams‑Barnett fue la figura del Tottenham, creando la apertura y desbordando por la banda izquierda, mientras que Max Dowman apenas tuvo participación. El artículo de The Guardian señala que el estilo “risk‑averse” de Arteta genera críticas, pese a que el Arsenal lleva 14 partidos invicto y lidera la tabla. El debate se centra en si la falta de agresividad costó el segundo punto.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Luca Williams‑Barnett",
+          "Max Dowman",
+          "Mohammed Kudus",
+          "Andy Robertson",
+          "Martin Ødegaard",
+          "Ezri Konsa",
+          "Noni Madueke"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
