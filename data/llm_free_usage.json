@@ -2,7 +2,7 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -21,24 +21,26 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
-      "success": 5,
+      "attempts": 7,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         1767,
         2632,
         3555,
         3960,
-        1963
+        1963,
+        1964
       ],
       "quality": [
         85,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -60,11 +62,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -103,10 +104,11 @@
         "ok",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796611679
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -162,7 +164,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -195,7 +196,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -266,30 +268,6 @@
     }
   },
   "cache": {
-    "ce6bbfd45614217dd15fd48f": {
-      "at": 1796331083,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Messi queda fuera de la MLS tras derrota del Inter Miami",
-        "caption": "Lionel Messi vio cómo el Inter Miami quedó eliminado de los playoffs de la MLS tras perder contra el Columbus Crew. La eliminación puso fin a la temporada del astro argentino y dejó sin participar a uno de los equipos más publicitados del torneo. Con la salida de Messi, también se despidieron Son Heung‑min, Robert Lewandowski y Antoine Griezmann, lo que alimenta el debate entre hinchas que celebran la paridad y los que lamentan la ausencia de las grandes estrellas.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "Inter Miami",
-          "Columbus Crew"
-        ],
-        "competicion": [
-          "MLS playoffs"
-        ],
-        "ciudad": [
-          "Columbus",
-          "Miami"
-        ]
-      }
-    },
     "3c7831f37930cdd730ae6d7f": {
       "at": 1796331937,
       "provider": "groq",
@@ -5020,6 +4998,25 @@
         "ciudad": [
           "Stamford Bridge"
         ]
+      }
+    },
+    "dbcdf1514f8abc3f3b6645d4": {
+      "at": 1796611774,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG vence a Toulouse y alarga su racha en Ligue 1",
+        "caption": "Paris Saint-Germain superó a Toulouse como visitante, manteniéndose en la cima de la Ligue 1. El equipo parisino no sufrió sobresaltos y prolongó su buena racha en la competición francesa. Con este triunfo, el conjunto sigue liderando la tabla y refuerza su dominio en la temporada.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "PSG",
+          "Toulouse"
+        ],
+        "competicion": [
+          "Ligue 1"
+        ],
+        "ciudad": []
       }
     }
   }
