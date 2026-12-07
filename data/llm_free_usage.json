@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 10,
-      "success": 6,
+      "attempts": 11,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -11,7 +11,8 @@
         8863,
         2926,
         2400,
-        23518
+        23518,
+        3231
       ],
       "quality": [
         100,
@@ -19,14 +20,15 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 6,
+      "attempts": 8,
+      "success": 7,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -34,7 +36,8 @@
         3555,
         3960,
         1963,
-        1964
+        1964,
+        2458
       ],
       "quality": [
         85,
@@ -42,31 +45,67 @@
         85,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 0,
       "last_error": "http_429",
       "blocked_until_utc": 1796611679
     },
     "gemini": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 3,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        983
+        983,
+        1225
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        69684
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1796616241
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        16708
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "zai",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -105,6 +144,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -112,7 +152,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -151,7 +190,8 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -163,7 +203,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -197,7 +236,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -206,7 +246,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -243,50 +282,34 @@
         "err",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1796528539
+      "consecutive_errors": 4,
+      "open_until_utc": 1796616241
     },
     "zai": {
       "recent": [
         "err",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "3c7831f37930cdd730ae6d7f": {
-      "at": 1796331937,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Sunderland acusa error arbitral por gol de Liverpool",
-        "caption": "Sunderland denuncia al Pro Referee Committee por reconocer un error que permitió el gol de apertura de Liverpool en la derrota 2-1 en Anfield. El árbitro concedió el tanto pese a la controversia, y la entidad arbitral admitió que la decisión fue equivocada. El club del norte‑este asegura que el fallo influyó en el resultado y reclama una revisión del proceso arbitral. El incidente reaviva el debate sobre la precisión de los árbitros en la Premier League y la necesidad de mayor control tecnológico.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Sunderland",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "548ebd9b773782e29635a30f": {
       "at": 1796332773,
       "provider": "groq",
@@ -5017,6 +5040,27 @@
           "Ligue 1"
         ],
         "ciudad": []
+      }
+    },
+    "d816050ad0243d31baf73202": {
+      "at": 1796615658,
+      "provider": "zai",
+      "model": "glm-4.5-flash",
+      "data": {
+        "headline": "Caporn gana su primer partido con Wizards ante Knicks",
+        "caption": "Adam Caporn consiguió su primera victoria como entrenador interino de los Washington Wizards, quienes vencieron a los campeones defensores New York Knicks. Esta victoria interrumpe una mala racha para los Wizards y a la vez castiga a los Knicks con su quinta derrota consecutiva. El resultado, aunque no se especifica en el resumen, marca un punto de inflexión para ambos equipos en la temporada 2026-2027.",
+        "visual_subject": "Adam Caporn",
+        "personas": [
+          "Adam Caporn"
+        ],
+        "clubes": [
+          "Washington Wizards",
+          "New York Knicks"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": ""
       }
     }
   }
