@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 14,
+      "attempts": 30,
+      "success": 15,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -90,7 +90,8 @@
         2178,
         2035,
         3763,
-        3399
+        3399,
+        2230
       ],
       "quality": [
         85,
@@ -106,6 +107,7 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 14,
@@ -166,11 +168,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -209,7 +210,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -374,26 +376,6 @@
     }
   },
   "cache": {
-    "8acec225fc3ab2a4dddb40c9": {
-      "at": 1796414448,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Real Avila elimina a Getafe",
-        "caption": "El Real Avila, un club de Cuarta División, eliminó al Getafe en la Copa del Rey. Ahora enfrentará al Real Madrid por primera vez en un partido oficial. La noticia generó una gran emoción en el vestuario del Real Avila.",
-        "visual_subject": "Real Avila",
-        "personas": [],
-        "clubes": [
-          "Real Avila",
-          "Getafe",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "273aca2b722f3dacf164739f": {
       "at": 1796415363,
       "provider": "cloudflare",
@@ -5200,6 +5182,22 @@
         "ciudad": [
           "Banfield"
         ]
+      }
+    },
+    "d3c98c48eedab99185ab11a3": {
+      "at": 1796685317,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Guille Ponce admite sufrir en los penales tras eliminar a Argentina",
+        "caption": "Guille Ponce, arquero de la selección española Sub‑17, confesó que le cuesta mucho afrontar los penales. Tras tapar dos disparos en la tanda que envió a España a los cuartos de final, el guardameta se mostró honesto sobre la presión que le genera la fase decisiva. Además, señaló que, pese a sentirse entre los cuatro mejores, la ansiedad en los penales sigue pesándole.",
+        "visual_subject": "Guille Ponce",
+        "personas": [
+          "Guille Ponce"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
