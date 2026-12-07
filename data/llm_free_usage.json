@@ -2,7 +2,7 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 29,
       "failures": 0,
       "latencies_ms": [
@@ -67,12 +67,12 @@
         85,
         85
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 7,
+      "attempts": 21,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -81,7 +81,8 @@
         3960,
         1963,
         1964,
-        2458
+        2458,
+        3794
       ],
       "quality": [
         85,
@@ -90,7 +91,8 @@
         100,
         100,
         100,
-        70
+        70,
+        85
       ],
       "rejections": 12,
       "last_error": "content_rejected",
@@ -146,11 +148,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -189,7 +190,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -243,7 +245,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -281,7 +282,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -354,26 +356,6 @@
     }
   },
   "cache": {
-    "6b6562385ea79c384c91d537": {
-      "at": 1796386552,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Van Dijk organiza visita al museo de Liverpool",
-        "caption": "Virgil van Dijk, capitán del Liverpool, organizó una visita al museo del club para el equipo. La visita incluyó una educación sobre la tragedia de Hillsborough y la exposición de las seis Copas de Europa ganadas por el club. Van Dijk espera que los jugadores nuevos se inspiren en la historia del club y aprendan sobre su conexión con la ciudad. La visita también incluyó una presentación sobre el trabajo benéfico del LFC Foundation en la comunidad local.",
-        "visual_subject": "Virgil van Dijk",
-        "personas": [
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "720422aac473ba21b3b55143": {
       "at": 1796387741,
       "provider": "cloudflare",
@@ -5168,6 +5150,48 @@
         ],
         "ciudad": [
           "Manchester"
+        ]
+      }
+    },
+    "96c41953db8458c1fd07a572": {
+      "at": 1796654761,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG llega como claro favorito ante Aston Villa",
+        "caption": "PSG llega como claro favorito ante Aston Villa en el choque de Champions League del 8 de diciembre. Los parisinos llegan tras una racha de diez victorias consecutivas en Ligue 1 y con la ausencia de Desire Doue y Khvicha Kvaratskhelia por lesiones de ligamento cruzado. Villa, con Amadou Onana todavía fuera y Matteo Ruggeri dudoso, apuesta a la continuidad de su remontada contra Crystal Palace, mientras Brian Madjo e Ibrahim Mbaye buscan titularidad. Las casas de apuestas sitúan a PSG con cuota 5/6 y a Villa 11/4, lo que alimenta el debate entre hinchas sobre la posibilidad de una sorpresa en Villa Park.",
+        "visual_subject": "",
+        "personas": [
+          "Amadou Onana",
+          "Matteo Ruggeri",
+          "Aaron Wan-Bissaka",
+          "Brian Madjo",
+          "Khvicha Kvaratskhelia",
+          "Desire Doue",
+          "Ibrahim Mbaye",
+          "Senny Mayulu",
+          "Fabian Ruiz",
+          "Mika Godts",
+          "Ousmane Dembele",
+          "Ferran Torres"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Paris Saint-Germain",
+          "Crystal Palace",
+          "Toulouse",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Champions League",
+          "Ligue 1",
+          "Super Cup"
+        ],
+        "ciudad": [
+          "Birmingham",
+          "Paris",
+          "Salzburg",
+          "Toulouse"
         ]
       }
     }
