@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 12,
+      "attempts": 19,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -17,7 +17,8 @@
         4378,
         5778,
         3554,
-        4301
+        4301,
+        3385
       ],
       "quality": [
         100,
@@ -31,7 +32,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -209,7 +211,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -247,7 +248,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -320,36 +322,6 @@
     }
   },
   "cache": {
-    "cd4063894e8e282406209ec9": {
-      "at": 1796336377,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Sunderland director Ghisolfi acusa error del VAR en gol de Liverpool",
-        "caption": "Florent Ghisolfi, director de fútbol del Sunderland, afirmó que Pro Ref reconoció un error en la revisión del gol de apertura de Liverpool. El tanto, anotado por Florian Wirtz, se mantuvo tras un chequeo de VAR que, según el árbitro asistente, resultó inconcluso, aunque le Bris aseguró que el balón había salido de juego. Ghisolfi recordó la conversación con Howard Webb, jefe del cuerpo arbitral, y subrayó la frustración del club por la decisión que, según él, perjudicó el resultado. El Sunderland, que cayó 2-1, sigue en los últimos puestos de la Premier y se prepara para enfrentar a Newcastle.",
-        "visual_subject": "Florent Ghisolfi",
-        "personas": [
-          "Florent Ghisolfi",
-          "Howard Webb",
-          "Regis le Bris",
-          "Florian Wirtz",
-          "Dominik Szoboszlai",
-          "Wilson Isidor",
-          "Bradley Barcola"
-        ],
-        "clubes": [
-          "Sunderland",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Newcastle"
-        ]
-      }
-    },
     "c256902e0bc1f5958f86ea2a": {
       "at": 1796340622,
       "provider": "groq",
@@ -5103,6 +5075,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "305b504b8924d26c5377f8b1": {
+      "at": 1796637104,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Xabi Alonso supera a Liverpool",
+        "caption": "Xabi Alonso, entrenador de Chelsea, utilizó la presión de Liverpool en su contra para obtener una victoria. Andoni Iraola, entrenador de Liverpool, calificó el partido como el 'peor desempeño de la temporada'. Chelsea aprovechó los espacios dejados por la presión de Liverpool y utilizó pases largos para superar a su defensa. La victoria de Chelsea puede haber salvado la temporada de Alonso.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
