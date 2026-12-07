@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 11,
+      "attempts": 26,
+      "success": 12,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -87,7 +87,8 @@
         3794,
         2882,
         3403,
-        2178
+        2178,
+        2035
       ],
       "quality": [
         85,
@@ -100,7 +101,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected",
@@ -162,7 +164,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -199,6 +200,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -366,27 +368,6 @@
     }
   },
   "cache": {
-    "9252187e70c021f89d7f0285": {
-      "at": 1796409342,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Talleres busca título ante Boca",
-        "caption": "La Reserva de Talleres, dirigida por Rodrigo Acosta, busca hacer historia en la final del Torneo Proyección ante Boca. El equipo pasó de quedar afuera de los playoffs en el Apertura a convertirse en protagonista del Clausura, gracias a su ofensiva contundente y juveniles en ascenso. La final será un desafío importante para el equipo de Acosta.",
-        "visual_subject": "Rodrigo Acosta",
-        "personas": [
-          "Rodrigo Acosta"
-        ],
-        "clubes": [
-          "Talleres",
-          "Boca"
-        ],
-        "competicion": [
-          "Torneo Proyección"
-        ],
-        "ciudad": []
-      }
-    },
     "a5e238200db3e0b47b49539e": {
       "at": 1796410562,
       "provider": "cloudflare",
@@ -5208,6 +5189,25 @@
         "ciudad": [
           "Ecuador"
         ]
+      }
+    },
+    "a279005f78e0673685407658": {
+      "at": 1796682330,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca cae ante Rosario Central y queda fuera del Clausura",
+        "caption": "Boca Juniors, eliminado tras perder ante Rosario Central, quedó fuera del Clausura 2026. El plantel ahora se prepara para la pretemporada, aunque la fecha de inicio aún no ha sido confirmada por el club. Los hinchas ya cuestionan la rutina del equipo y exigen ajustes antes de los próximos compromisos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Rosario Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
