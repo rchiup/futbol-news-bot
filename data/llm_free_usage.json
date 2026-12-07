@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 46,
-      "success": 29,
+      "attempts": 47,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -34,7 +34,8 @@
         4647,
         4593,
         5902,
-        5569
+        5569,
+        9197
       ],
       "quality": [
         100,
@@ -63,6 +64,7 @@
         85,
         75,
         100,
+        85,
         85,
         85,
         85
@@ -148,7 +150,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -244,7 +246,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -283,7 +284,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -356,24 +358,6 @@
     }
   },
   "cache": {
-    "720422aac473ba21b3b55143": {
-      "at": 1796387741,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Federico Valverde renueva con Real Madrid hasta 2031",
-        "caption": "Federico Valverde, capitán y referente del Real Madrid, extendió su contrato con el conjunto español hasta junio de 2031. Esta renovación asegura el futuro del jugador en el equipo. Valverde es una de las figuras clave del plantel y su continuidad es un refuerzo importante para el equipo.",
-        "visual_subject": "Federico Valverde",
-        "personas": [
-          "Federico Valverde"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e365489577efb125918adfd9": {
       "at": 1796387895,
       "provider": "cloudflare",
@@ -5193,6 +5177,29 @@
           "Salzburg",
           "Toulouse"
         ]
+      }
+    },
+    "3cab092d468a0a9e7fedb7e7": {
+      "at": 1796656055,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal debe pagar al menos 70 millones por Antonio Nusa",
+        "caption": "Antonio Nusa, delantero de RB Leipzig, podría unirse a Arsenal en enero si el club está dispuesto a pagar al menos 70 millones de euros, según Fabrizio Romano. Nusa ha expresado interés en la Premier League, pero se enfoca en su trabajo en Leipzig. Ian Wright, leyenda de Arsenal, ha instado al club a fichar a Nusa para mejorar su ataque. RB Leipzig no quiere vender a Nusa en enero a menos que reciba una oferta 'loca'.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Fabrizio Romano",
+          "Ian Wright"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
