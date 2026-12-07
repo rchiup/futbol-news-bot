@@ -2,11 +2,10 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 37,
+      "attempts": 55,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        2734,
         4378,
         5778,
         3554,
@@ -35,10 +34,10 @@
         2385,
         3603,
         3517,
-        2953
+        2953,
+        3858
       ],
       "quality": [
-        100,
         85,
         85,
         85,
@@ -67,7 +66,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 17,
       "last_error": "content_rejected"
@@ -247,7 +247,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -278,6 +277,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -358,27 +358,6 @@
     }
   },
   "cache": {
-    "08b178f468c27b62272b4565": {
-      "at": 1796397877,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ferrari descarta plan de Hamilton",
-        "caption": "Lewis Hamilton sugirió un plan para mejorar la estrategia en pista, pero Ferrari podría no aplicarlo. Según fuentes, no es el jefe de estrategia. En el Gran Premio de Qatar, Ferrari ordenó a sus pilotos que mantuvieran sus posiciones para asegurar el segundo puesto en el mundial de constructores.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "Gran Premio de Qatar",
-          "Mundial de Constructores"
-        ],
-        "ciudad": []
-      }
-    },
     "c28bdf5a51df979a6ada2f55": {
       "at": 1796398895,
       "provider": "groq",
@@ -5170,6 +5149,22 @@
         "competicion": [
           "Copa del Mundo"
         ],
+        "ciudad": []
+      }
+    },
+    "2fa90c94a9116aa5f0d6f547": {
+      "at": 1796663344,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Churrería de Funes cierra por crisis económica",
+        "caption": "La Churrería de Funes, un lugar que ganó fama por un pedido de Lionel Messi, anunció que cerrará sus puertas debido a la crisis económica. A través de un mensaje en sus redes sociales, informaron que permanecerán abiertas hasta el 24 de diciembre porque no pueden afrontar los gastos. La crisis económica se ha vuelto insostenible para el negocio.",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi"
+        ],
+        "clubes": [],
+        "competicion": [],
         "ciudad": []
       }
     }
