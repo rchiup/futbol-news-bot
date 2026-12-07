@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 14,
       "failures": 1,
       "latencies_ms": [
@@ -108,20 +108,22 @@
         100,
         85
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796611679
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         983,
         1225,
-        1956
+        1956,
+        2905
       ],
       "quality": [
+        85,
         85,
         85,
         85
@@ -164,11 +166,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -207,7 +208,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -219,7 +221,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "err",
@@ -252,6 +253,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -372,44 +374,6 @@
     }
   },
   "cache": {
-    "6ac3654e4a54ef00cc69a4a0": {
-      "at": 1796411755,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Xabi Alonso cuestiona su estilo de juego",
-        "caption": "Xabi Alonso, entrenador de Chelsea, ha sido criticado por su estilo de juego y la falta de claridad táctica. A pesar de la victoria contra Crystal Palace, Alonso sigue siendo cuestionado por su capacidad para dirigir al equipo. La defensa de Chelsea ha sido débil y el equipo ha carecido de patrones de juego claros. Alonso ha hablado sobre la importancia del control, pero no ha proyectado fuerza o claridad en sus conferencias de prensa. El equipo necesita más sustancia y consistencia para mejorar su posición en la liga.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Jürgen Klopp",
-          "Arne Slot",
-          "Andoni Iraola",
-          "Liam Rosenior",
-          "Levi Colwill",
-          "Estêvão",
-          "Dean Henderson",
-          "João Pedro"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "Crystal Palace",
-          "Bayer Leverkusen",
-          "Bayern Munich",
-          "Bournemouth",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Londres",
-          "Liverpool"
-        ]
-      }
-    },
     "8acec225fc3ab2a4dddb40c9": {
       "at": 1796414448,
       "provider": "cloudflare",
@@ -5213,6 +5177,28 @@
         "ciudad": [
           "Carrington",
           "Old Trafford"
+        ]
+      }
+    },
+    "3a522af3d6fe8870be12e4bc": {
+      "at": 1796684728,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca y Talleres definen al campeón del Torneo Proyección este martes",
+        "caption": "Boca Juniors se enfrenta a Talleres en la final del Torneo Proyección Clausura para definir al nuevo monarca de la categoría Reserva. El encuentro se disputará este martes en el estadio de Banfield. El equipo xeneize llega al compromiso con varios jugadores que ya han conquistado tres títulos en la división, buscando consolidar su dominio en el fútbol formativo argentino ante el conjunto cordobés.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Talleres",
+          "Banfield"
+        ],
+        "competicion": [
+          "Torneo Proyección Clausura"
+        ],
+        "ciudad": [
+          "Banfield"
         ]
       }
     }
