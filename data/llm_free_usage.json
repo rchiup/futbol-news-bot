@@ -2,7 +2,7 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,15 +15,27 @@
         100,
         100
       ],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        1767
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -59,6 +71,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -126,7 +139,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -153,7 +165,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -224,25 +237,6 @@
     }
   },
   "cache": {
-    "b5b9186e26f422681b78344f": {
-      "at": 1796323872,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "San Sebastián se retira de la candidatura al Mundial 2030",
-        "caption": "San Sebastián anunció que se retira de la postulación ibérica para el Mundial 2030, convirtiéndose en la tercera ciudad que renuncia. El estadio Anoeta quedó fuera del proyecto por exigencias económicas y dudas vecinales, lo que complica la logística de la candidatura. La decisión genera preocupación en Madrid, donde autoridades temen que la falta de sedes reduzca las posibilidades de España de albergar el torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2030"
-        ],
-        "ciudad": [
-          "San Sebastián",
-          "Madrid"
-        ]
-      }
-    },
     "1081855721c9be48e87312fe": {
       "at": 1796324259,
       "provider": "groq",
@@ -4965,6 +4959,25 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "0b679f733530806bcb307e69": {
+      "at": 1796604285,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River elimina humillantemente a Independiente y avanza",
+        "caption": "River Plate eliminó humillantemente a Independiente en la fase decisiva del Torneo Clausura, dejando al conjunto rojo fuera de la final. El partido, descrito por Olé Argentina como una exhibición arrolladora del Millonario, terminó con la salida del Rojo sin posibilidad de revertir el resultado. La eliminación genera críticas entre la afición independentista, que cuestiona la falta de efectividad ofensiva y la estrategia defensiva del técnico.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Independiente"
+        ],
+        "competicion": [
+          "Torneo Clausura"
         ],
         "ciudad": []
       }
