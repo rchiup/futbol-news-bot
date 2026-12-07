@@ -2,48 +2,71 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 9,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         5704,
         2692,
-        8863
+        8863,
+        2926,
+        2400,
+        23518
       ],
       "quality": [
+        100,
+        100,
+        100,
         100,
         100,
         100
       ],
-      "rejections": 1,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
-      "success": 2,
-      "failures": 0,
+      "attempts": 6,
+      "success": 5,
+      "failures": 1,
       "latencies_ms": [
         1767,
-        2632
+        2632,
+        3555,
+        3960,
+        1963
       ],
       "quality": [
         85,
+        85,
+        85,
+        100,
+        100
+      ],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796611679
+    },
+    "gemini": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        983
+      ],
+      "quality": [
         85
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "rej",
         "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -76,16 +99,18 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796611679
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -122,7 +147,9 @@
         "ok",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -136,11 +163,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -168,7 +190,12 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -239,146 +266,6 @@
     }
   },
   "cache": {
-    "bed05dabac09dfea4d1a992d": {
-      "at": 1796324261,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Endrick dice que quiere salir de Real Madrid en enero",
-        "caption": "Endrick, delantero brasileño del Real Madrid, ha comunicado su intención de abandonar el club en el mercado de enero, según fuentes citadas por ESPN. La información proviene de fuentes cercanas al jugador que afirman que busca un nuevo proyecto antes de la segunda mitad de la temporada. El anuncio genera incertidumbre en la directiva madridista, que deberá decidir si negociar su salida o retenerlo para la campaña.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "7c4984aeed040a2244f15ec4": {
-      "at": 1796324264,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nashville y Miami quedan fuera y abren la MLS",
-        "caption": "Nashville SC y Inter Miami CF fueron eliminados en la ronda 1 de la MLS, dejando sin opciones a los favoritos del torneo. Según el resumen de ESPN, los dos equipos considerados favoritos para la MLS Cup ya no están en la contienda, lo que convierte la fase de playoffs en una incógnita. La salida de ambos clubes amplía las posibilidades de los demás participantes y genera debate sobre la competitividad de la liga.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Nashville SC",
-          "Inter Miami CF"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": [
-          "Nashville",
-          "Miami"
-        ]
-      }
-    },
-    "0df1dea396cd2bf430054c37": {
-      "at": 1796324507,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River vigila al cuerpo técnico de Biscay en Huracán",
-        "caption": "River Plate está atento al cuerpo técnico que dirige Biscay en Huracán. Biscay, histórico asistente de Marcelo Gallardo, está a un paso de iniciar su primera experiencia como entrenador principal. Según Olé Argentina, el técnico llevaría consigo a dos conocidos del sector de los inferiores en Núñez. El posible interés de River genera debate sobre la capacidad del club para arrebatar talento al rival y sobre la continuidad del proyecto de Huracán.",
-        "visual_subject": "Biscay",
-        "personas": [
-          "Biscay",
-          "Gallardo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Huracán"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Núñez"
-        ]
-      }
-    },
-    "4da33dfd8916f2e7f3c036b6": {
-      "at": 1796325703,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Villa lidera victoria 3-0 de Boca en Copa Argentina",
-        "caption": "Villa, colombiano, fue figura en la victoria 3-0 de Boca Juniors sobre Platense en la Copa Argentina. Con su actuación, el Xeneize sumó un trofeo más a su palmarés y rompió varias marcas históricas del club. El logro se produce tras haber sido campeón de la misma competición, consolidando su papel clave en el equipo.",
-        "visual_subject": "Villa",
-        "personas": [
-          "Villa"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
-    "3787884062cad36c3f38566c": {
-      "at": 1796325706,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Gremio y Mirassol pactan 27 minutos de no agresión para evitar descenso",
-        "caption": "Gremio y Mirassol fueron protagonistas de un polémico pacto de no agresión de 27 minutos que selló la permanencia de ambos en la máxima División del Brasileirao. Tras el gol del equipo gaúcho, Mirassol realizó más de 400 pases en su propio campo mientras el rival no presionó, garantizando el empate tácito. El acuerdo ha generado críticas de dirigentes y aficionados que lo califican de manipulación del deporte. La autoridad del fútbol aún no ha anunciado sanciones, pero el caso alimenta el debate sobre la integridad competitiva.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Gremio",
-          "Mirassol"
-        ],
-        "competicion": [
-          "Brasileirao"
-        ],
-        "ciudad": []
-      }
-    },
-    "3a78798fe88e6220edf02ee0": {
-      "at": 1796329788,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "España será rival de Argentina en cuartos del Mundial Sub‑17",
-        "caption": "Ebrima Tunkara, figura destacada de la selección española sub‑17, será clave en el duelo contra Argentina en los cuartos de final del Mundial Sub‑17. España llegó a la fase decisiva tras vencer a Irlanda 1‑0, mientras que el conjunto dirigido por Diego Placente busca avanzar a semifinales. El próximo encuentro, programado para la próxima semana, plantea un reto importante para la joven generación argentina, que deberá responder al estilo ofensivo de los españoles.",
-        "visual_subject": "Ebrima Tunkara",
-        "personas": [
-          "Ebrima Tunkara",
-          "Diego Placente"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Sub‑17"
-        ],
-        "ciudad": []
-      }
-    },
-    "149f9645f1ed9bc120b73ee2": {
-      "at": 1796331080,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Real Madrid evaluaría fórmula para enviar a Endrick al Milan",
-        "caption": "Endrick, el delantero brasileño, está vinculado a una posible salida al Milan según informa Olé Argentina. El club blanco consideraría replicar la fórmula millonaria que empleó para un jugador de la Selección Argentina, conocida como Operación Nico Paz, y que permitiría que el brasileño se trasladara al Rossoneri. Hasta el momento no hay confirmación oficial y la operación sigue en el terreno de los reportes, generando debate entre hinchas sobre la viabilidad de la jugada.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Milan"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ce6bbfd45614217dd15fd48f": {
       "at": 1796331083,
       "provider": "groq",
@@ -4988,6 +4875,150 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "965865636ae8dcc7f64daac4": {
+      "at": 1796611553,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodrigo Júnior celebra al estilo Boca tras gol contra Marruecos",
+        "caption": "Rodrigo Júnior, delantero de la selección sub‑17 de Brasil, anotó un gol de cabeza al ángulo contra Marruecos y replicó el famoso festejo de los 'turros' de Boca Juniors. El gol se dio en la segunda mitad del encuentro del Mundial Sub‑17, y la celebración, al estilo del Xeneize, fue captada por las cámaras del torneo. El gesto ha despertado opiniones divididas entre seguidores, algunos lo ven como una muestra de personalidad, mientras que otros lo consideran una falta de respeto al rival.",
+        "visual_subject": "Rodrigo Júnior",
+        "personas": [
+          "Rodrigo Júnior"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub 17"
+        ],
+        "ciudad": []
+      }
+    },
+    "fff7ec2dd46d1a7729ddd4a4": {
+      "at": 1796611557,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chelsea aprovecha expulsión y goleó a Liverpool",
+        "caption": "Chelsea, dirigido por su cuerpo técnico, aprovechó la expulsión de Liverpool y goleó al rival en Londres. Los Blues capitalizaron el hombre de más en el segundo tiempo, marcando los goles que liquidaron el partido. Con la victoria, los londinenses se llevan los tres puntos y refuerzan su posición en la tabla de la Premier League.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "977d666d1b38e7f8c719fdd3": {
+      "at": 1796611559,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pedri se incorpora a la lista de lesionados del Barcelona",
+        "caption": "Pedri, mediocampista del Barcelona, se ha sumado a la lista de lesionados tras salir de cambio contra el Celta de Vigo. El jugador ingresó como suplente y, según informó ESPN, quedará al margen de los próximos tres partidos del club. Su baja deja al conjunto sin una de sus piezas clave en el centro del campo.",
+        "visual_subject": "Pedri",
+        "personas": [
+          "Pedri"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Celta"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4bad3133dc80d01cab68f6ac": {
+      "at": 1796611562,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Barcelona confirma lesión muscular de Lamine Yamal tras dudas de Flick",
+        "caption": "Barcelona informó que Lamine Yamal padece una dolencia en el muslo derecho que lo mantendrá fuera de las canchas hasta 2027. El diagnóstico contradice la versión inicial de Hansi Flick, quien tras el partido ante Atlético de Madrid había justificado la sustitución del delantero asegurando que solo estaba cansado. La confirmación médica aclara el estado físico real del jugador, descartando que su salida del campo fuera una simple medida de precaución por fatiga.",
+        "visual_subject": "Lamine Yamal",
+        "personas": [
+          "Lamine Yamal",
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Atlético de Madrid"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
+      }
+    },
+    "8e6fe3354206166fe6cc66a8": {
+      "at": 1796611565,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Julián Álvarez regresa al Camp Nou",
+        "caption": "Julián Álvarez, jugador de la Selección Argentina, regresó al Camp Nou después de un mercado de pases marcado por incertidumbre. La voz del estadio anunció su presencia, generando una reacción entre los hinchas del Barcelona. La novela del mercado de pases parece haber concluido con su regreso al equipo.",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4548f9c23efe04a8a9ba6c2a": {
+      "at": 1796611568,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid golea a la Real Sociedad",
+        "caption": "El Real Madrid se impuso con claridad sobre la Real Sociedad en el encuentro adelantado de la fecha 23 de LaLiga, llevado a cabo en Anoeta. Con este resultado, el Merengue obtuvo tres puntos valiosos. La victoria permitió al equipo madrileño sumar puntos importantes en la competencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Real Madrid",
+          "Real Sociedad"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Anoeta"
+        ]
+      }
+    },
+    "18bd550afdec81cc331f5172": {
+      "at": 1796611602,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Moisés Caicedo abre el marcador para Chelsea",
+        "caption": "Moisés Caicedo anotó el primer gol en el partido entre Chelsea y Liverpool en Stamford Bridge. El ecuatoriano marcó con un gran cabezazo, iniciando el encuentro de manera favorable para su equipo. Este gol es parte de uno de los partidos destacados de la fecha en la Premier League.",
+        "visual_subject": "Moisés Caicedo",
+        "personas": [
+          "Moisés Caicedo"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Stamford Bridge"
         ]
       }
     }
