@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
-      "success": 10,
+      "attempts": 25,
+      "success": 11,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -86,7 +86,8 @@
         2458,
         3794,
         2882,
-        3403
+        3403,
+        2178
       ],
       "quality": [
         85,
@@ -96,6 +97,7 @@
         100,
         100,
         70,
+        85,
         85,
         85,
         85
@@ -161,7 +163,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -198,6 +199,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -364,22 +366,6 @@
     }
   },
   "cache": {
-    "f7bb2cd3ab03721e10fea602": {
-      "at": 1796407281,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "NBA rinde homenaje a Hinkle Fieldhouse",
-        "caption": "La NBA ha diseñado la cancha para la final de la Copa 2026 en homenaje a Hinkle Fieldhouse, uno de los estadios más antiguos del país, que albergará el evento en la Universidad Butler. La decisión busca rendir tributo a la rica historia del lugar. La final de la Copa 2026 se llevará a cabo en este emblemático estadio.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "NBA Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "9252187e70c021f89d7f0285": {
       "at": 1796409342,
       "provider": "cloudflare",
@@ -5199,6 +5185,28 @@
         ],
         "ciudad": [
           "London"
+        ]
+      }
+    },
+    "4034152e7907f916422a285a": {
+      "at": 1796678165,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Estudiantes espera definición del Mundial de Clubes 2029 en Ecuador",
+        "caption": "Estudiantes, conocido como El Pincha, confirmó que no disputará la Libertadores 2027 y que su participación en el Mundial de Clubes 2029 depende de que Liga de Quito tampoco juegue. El club está a la espera de la definición oficial del torneo, que se realizará en Ecuador, y ha subrayado la necesidad de que ambos equipos queden fuera para que la competición avance según sus intereses.",
+        "visual_subject": "Estudiantes",
+        "personas": [],
+        "clubes": [
+          "Estudiantes",
+          "Liga de Quito"
+        ],
+        "competicion": [
+          "Mundial de Clubes 2029",
+          "Libertadores 2027"
+        ],
+        "ciudad": [
+          "Ecuador"
         ]
       }
     }
