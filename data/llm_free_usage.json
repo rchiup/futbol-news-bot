@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 13,
+      "attempts": 28,
+      "success": 14,
       "failures": 1,
       "latencies_ms": [
         1767,
@@ -89,7 +89,8 @@
         3403,
         2178,
         2035,
-        3763
+        3763,
+        3399
       ],
       "quality": [
         85,
@@ -104,7 +105,8 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "content_rejected",
@@ -166,7 +168,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -201,6 +202,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -370,25 +372,6 @@
     }
   },
   "cache": {
-    "08746b4b52a4bc89db969235": {
-      "at": 1796411196,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jugador del Atlético defiende a Simeone",
-        "caption": "Un jugador importante del Atlético de Madrid defendió al entrenador Simeone después de sus polémicos dichos tras la derrota con el Barcelona. En un acto promocional, el jugador aseguró que no cree que Simeone le haya faltado el respeto al plantel y que no hay conflictos en el vestuario. El jugador apoya al entrenador en medio de la polémica.",
-        "visual_subject": "",
-        "personas": [
-          "Simeone"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "6ac3654e4a54ef00cc69a4a0": {
       "at": 1796411755,
       "provider": "cloudflare",
@@ -5207,6 +5190,30 @@
           "torneo nacional"
         ],
         "ciudad": []
+      }
+    },
+    "0e28d386cc5ee6e4429eaff5": {
+      "at": 1796683282,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United protestan y retrasan bus antes de 3-1",
+        "caption": "Mauricio Pochettino, nuevo entrenador de Manchester United, intentó razonar con los manifestantes que bloqueaban la salida del autobús del equipo en Carrington. Más de 100 seguidores, vestidos con chaquetas acolchadas y pasamontañas, rodearon la única salida, obligando a la policía a crear un cordón y retrasando el inicio del partido más de 90 minutos. A pesar del bloqueo, United logró un 3‑1 ante Coventry City y se mantuvo en el puesto 19 de la Premier League. El episodio reaviva el debate sobre la gestión de los Glazer y el poder de la afición para presionar al club.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Carrington",
+          "Old Trafford"
+        ]
       }
     }
   }
