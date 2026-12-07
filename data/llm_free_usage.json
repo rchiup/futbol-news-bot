@@ -2,8 +2,8 @@
   "date_utc": "2026-12-07",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 23,
+      "attempts": 35,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         5704,
@@ -28,7 +28,8 @@
         4739,
         2646,
         5266,
-        4417
+        4417,
+        3304
       ],
       "quality": [
         100,
@@ -53,6 +54,7 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 11,
@@ -238,7 +240,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -269,6 +270,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -342,25 +344,6 @@
     }
   },
   "cache": {
-    "74710a1dae78bd3264e0c97f": {
-      "at": 1796374400,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cesc Fàbregas ingresa al Salón de la Fama de la Premier League",
-        "caption": "Cesc Fàbregas ha sido incluido en el Salón de la Fama de la Premier League, según informa ESPN. Este reconocimiento se produce pocos días después de que también se hiciera con Solomon Campbell. Fàbregas es uno de los jugadores más destacados en la historia de la competición.",
-        "visual_subject": "Cesc Fàbregas",
-        "personas": [
-          "Cesc Fàbregas",
-          "Solomon Campbell"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "bfd05ec065f59b72d8744ca3": {
       "at": 1796374728,
       "provider": "cloudflare",
@@ -5112,6 +5095,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a32a68efb464a6377d97d2b4": {
+      "at": 1796648264,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United culpa a Premier League por lesión de Leny Yoro",
+        "caption": "Leny Yoro sufrió una lesión muscular en el partido contra Coventry. Manchester United cree que la lesión se debió a la negativa de la Premier League de permitirles más tiempo para calentar antes del partido, que se retrasó 95 minutos. El entrenador Mauricio Pochettino expresó su insatisfacción con la situación. La lesión dejará a Yoro fuera de juego por varias semanas.",
+        "visual_subject": "Leny Yoro",
+        "personas": [
+          "Leny Yoro",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
