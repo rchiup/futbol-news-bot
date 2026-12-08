@@ -2,22 +2,24 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 5,
+      "attempts": 6,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3014,
         2953,
         5741,
         12164,
-        4504
+        4504,
+        3495
       ],
       "quality": [
         100,
         85,
         100,
         100,
-        85
+        85,
+        60
       ],
       "rejections": 0
     },
@@ -171,7 +173,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -192,6 +193,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -285,26 +287,6 @@
     }
   },
   "cache": {
-    "e6ed91e3c1ed51f78debebb6": {
-      "at": 1796421715,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Xabi Alonso respalda a Dibu Martínez tras críticas y 19 goles",
-        "caption": "Xabi Alonso, entrenador de Chelsea, confirmó que mantendrá en la alineación titular a Dibu Martínez pese a las críticas recibidas. El arquero, que ha concedido 19 goles en sus primeras nueve presentaciones con los Blues, fue señalado por la afición como responsable de los malos resultados. Alonso, sin embargo, aseguró que confía en Martínez y que el guardameta le salvará en el próximo enfrentamiento contra Liverpool. El debate se intensifica entre los seguidores, que exigen un cambio en la portería, y el cuerpo técnico, que defiende la continuidad del marplatense.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Dibu Martínez"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d830c7ec0b470833f54a97f4": {
       "at": 1796423507,
       "provider": "groq",
@@ -5121,6 +5103,28 @@
           "Premier League",
           "Bundesliga",
           "Nations League"
+        ],
+        "ciudad": []
+      }
+    },
+    "d7d857a996211b83f5c36d36": {
+      "at": 1796717309,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vasseur considera más difícil gestionar a pilotos de F2 que a Hamilton y Leclerc",
+        "caption": "Frederic Vasseur, director de Ferrari, considera que gestionar a dos pilotos de F2 es más complicado que trabajar con pilotos experimentados como Lewis Hamilton y Charles Leclerc. Esto se debe a las tensiones internas en el equipo, que han sido objeto de conversación en el paddock de la Fórmula 1 en las últimas semanas. Vasseur y Leclerc han señalado que se ha hablado demasiado sobre el tema, pero sigue siendo un tema de interés. La gestión de pilotos jóvenes y talentosos puede ser un desafío para los equipos de F1.",
+        "visual_subject": "Frederic Vasseur",
+        "personas": [
+          "Frederic Vasseur",
+          "Charles Leclerc",
+          "Lewis Hamilton"
+        ],
+        "clubes": [
+          "Ferrari"
+        ],
+        "competicion": [
+          "Fórmula 1"
         ],
         "ciudad": []
       }
