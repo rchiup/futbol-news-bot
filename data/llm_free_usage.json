@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
-      "success": 9,
+      "attempts": 14,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -14,7 +14,9 @@
         3495,
         3893,
         2693,
-        7443
+        7443,
+        6779,
+        2983
       ],
       "quality": [
         100,
@@ -25,13 +27,15 @@
         60,
         85,
         85,
-        85
+        85,
+        85,
+        100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -40,7 +44,7 @@
       "quality": [
         85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -89,7 +93,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -127,6 +130,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -181,9 +185,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -220,6 +221,9 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -295,46 +299,6 @@
     }
   },
   "cache": {
-    "ecb77f3c41253c50ce332295": {
-      "at": 1796427848,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Instituto duda del futuro de Diego Flores en 2027",
-        "caption": "Diego Flores, entrenador de Instituto, enfrenta incertidumbre para 2027 pese a que el club renovó a tres figuras clave y aseguró la permanencia de varios referentes del plantel. El conjunto se prepara para su debut en la Copa Sudamericana, pero el futuro del técnico depende de un detalle contractual pendiente. La situación genera debate entre la dirigencia y la afición sobre la continuidad del técnico.",
-        "visual_subject": "Diego Flores",
-        "personas": [
-          "Diego Flores"
-        ],
-        "clubes": [
-          "Instituto"
-        ],
-        "competicion": [
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
-    "88683c9dc79834c3b25f9f04": {
-      "at": 1796428059,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Adam Bareiro agradece a hinchas de Boca tras su regreso",
-        "caption": "Adam Bareiro, delantero del Boca, dirigió un emotivo mensaje a los hinchas tras su regreso al club. El paraguayo compartió imágenes de la consagración y agradeció el respaldo recibido durante su proceso de recuperación. En la final de la Copa Argentina, Bareiro anotó el gol que cerró el título, después de haber abierto el torneo con un doblete. El gesto refuerza su vínculo con la afición y subraya su aporte decisivo en la campaña del club.",
-        "visual_subject": "Adam Bareiro",
-        "personas": [
-          "Adam Bareiro"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "f101a342b212968f7997febb": {
       "at": 1796428063,
       "provider": "gemini",
@@ -5153,6 +5117,46 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "03ce34a5f457910edcce7082": {
+      "at": 1796720239,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Odegaard es criticado por su actuación",
+        "caption": "Martin Odegaard es calificado de 'odioso' por su tendencia a caer al suelo fácilmente en los partidos. En el reciente encuentro, Odegaard se quejó de una falta que muchos consideraron exagerada. El autor del artículo considera que esta actitud contribuye a la percepción negativa de Arsenal. Además, se destaca la importancia de la rotación de jugadores y la gestión de lesiones en la Premier League, especialmente durante la temporada de invierno.",
+        "visual_subject": "Martin Odegaard",
+        "personas": [
+          "Martin Odegaard",
+          "James Maddison"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Chelsea",
+          "Spurs",
+          "Man City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "1d3f21e906661c8d7b061766": {
+      "at": 1796720242,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ningún favorito claro en Champions League",
+        "caption": "La UEFA Champions League no tiene un claro favorito para ganar este año. Cada equipo tiene una debilidad que podría arruinar sus esperanzas. ESPN analiza los posibles puntos débiles de los equipos que podrían afectar su desempeño en el torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "UEFA Champions League"
         ],
         "ciudad": []
       }
