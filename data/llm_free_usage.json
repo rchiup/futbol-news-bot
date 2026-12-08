@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 10,
+      "attempts": 23,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -86,7 +86,8 @@
         2929,
         2558,
         6223,
-        3182
+        3182,
+        4682
       ],
       "quality": [
         85,
@@ -98,7 +99,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 12,
       "last_error": "content_rejected"
@@ -156,7 +158,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -185,6 +186,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -355,29 +357,6 @@
     }
   },
   "cache": {
-    "bf46e26ba174efdddf0adf39": {
-      "at": 1796497788,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Xabi Alonso supera a Liverpool con Chelsea",
-        "caption": "Xabi Alonso lideró a Chelsea a una victoria por 3-0 sobre Liverpool, con Moises Caicedo anotando el primer gol. El equipo de Alonso mostró una destacada madurez y juego colectivo, mientras que Liverpool se vio superado y perdió su primera partido fuera de casa en la temporada. La derrota debería poner fin a las aspiraciones de Liverpool por el título de la Premier League.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Moises Caicedo",
-          "Bradley Barcola"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "3e0357ce6700ca2b2a84c22c": {
       "at": 1796497792,
       "provider": "cloudflare",
@@ -5176,6 +5155,25 @@
         "competicion": [
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "0335004c10bd0d7db2f7edb1": {
+      "at": 1796760198,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Velasco protagoniza tres títulos con Boca tras meses difíciles",
+        "caption": "Velasco, volante de Boca, protagonizó los tres títulos que el club conquistó en 2026. Tras meses difíciles, encontró su lugar bajo la dirección de Arruabarrena y se convirtió en pieza clave del esquema. Al cerrar el año, dedicó los logros a sus seguidores en una emotiva declaración que resaltó la revancha del equipo.",
+        "visual_subject": "Velasco",
+        "personas": [
+          "Velasco",
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
