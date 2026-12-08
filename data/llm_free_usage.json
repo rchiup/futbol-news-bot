@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 33,
-      "success": 16,
+      "attempts": 34,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -92,7 +92,8 @@
         1996,
         2248,
         4084,
-        2569
+        2569,
+        3176
       ],
       "quality": [
         85,
@@ -110,6 +111,7 @@
         100,
         85,
         70,
+        85,
         85
       ],
       "rejections": 17,
@@ -168,7 +170,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -203,6 +204,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -370,37 +372,6 @@
     }
   },
   "cache": {
-    "0f81de193cc8c343c99abfa4": {
-      "at": 1796505218,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lucy Bronze celebra su partido 150 con clasificación",
-        "caption": "Lucy Bronze celebró su 150º partido con la selección inglesa con la clasificación para el Mundial de 2027. England derrotó a Ucrania 3-0 con goles de Alessia Russo, Beth Mead y Georgia Stanway. La victoria significó la clasificación para el Mundial de 2027 en Brasil. Se debate si Lucy Bronze es la mejor futbolista femenina de la historia de Inglaterra.",
-        "visual_subject": "Lucy Bronze",
-        "personas": [
-          "Lucy Bronze",
-          "Alessia Russo",
-          "Beth Mead",
-          "Georgia Stanway",
-          "Katie Smith",
-          "Rachel Brown-Finnis",
-          "Vicki Sparks",
-          "Sarina Wiegman",
-          "Maya Le Tissier",
-          "Rob Schofield"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de 2027"
-        ],
-        "ciudad": [
-          "Wembley",
-          "Dublin",
-          "Brazil"
-        ]
-      }
-    },
     "b65c6fe6f9e356e357d3b2b6": {
       "at": 1796505832,
       "provider": "gemini",
@@ -5175,6 +5146,46 @@
         "ciudad": [
           "Manchester",
           "Barcelona"
+        ]
+      }
+    },
+    "9a2d186a4d67be9c1759344a": {
+      "at": 1796769091,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Willian Pacho anula victoria de Aston Villa contra PSG",
+        "caption": "Willian Pacho, defensa de Aston Villa, anotó un cabezazo en el minuto 89 que obligó al equipo inglés a empatar contra el campeón europeo Paris Saint‑Germain. El gol llegó cuando Villa parecía encaminado a lograr la victoria tras la retirada de Leon Goretzka, aplaudido por el príncipe William. Con el empate, el PSG sufrió su segunda caída de puntos desde el 4 de septiembre, lo que reaviva el debate entre hinchas sobre la solidez defensiva de Villa en partidos de gran presión.",
+        "visual_subject": "Willian Pacho",
+        "personas": [
+          "Willian Pacho",
+          "Leon Goretzka",
+          "Prince William",
+          "Pau Torres",
+          "Boubacar Kamara",
+          "John McGinn",
+          "Achraf Hakimi",
+          "Ian Maatsen",
+          "Illia Zabarnyi",
+          "Johan Manzambi",
+          "Nicolas Jackson",
+          "Warren Zaïre-Emery",
+          "Vitinha",
+          "Zion Suzuki",
+          "Luis Enrique",
+          "Ferran Torres",
+          "Maghnes Akliouche",
+          "Ibrahim Mbaye"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "UEFA Champions League"
+        ],
+        "ciudad": [
+          "Birmingham"
         ]
       }
     }
