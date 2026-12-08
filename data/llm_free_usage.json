@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 22,
+      "attempts": 33,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -27,7 +27,8 @@
         3719,
         4322,
         4948,
-        6195
+        6195,
+        2646
       ],
       "quality": [
         100,
@@ -51,20 +52,23 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 2,
+      "attempts": 11,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2412,
-        3165
+        3165,
+        1901
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -121,7 +125,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -156,7 +159,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -225,8 +229,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -248,6 +250,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -323,51 +327,6 @@
     }
   },
   "cache": {
-    "1040270bbaa1d3e7d3ebe97e": {
-      "at": 1796471507,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gustavo Velázquez detalla seguridad para Rosario Central vs Boca",
-        "caption": "Gustavo Velázquez, coordinador de Seguridad Deportiva y Eventos Masivos de Santa Fe, explicó el operativo de seguridad para el partido entre Rosario Central y Boca. El encuentro es la semifinal del Clausura y se espera un gran despliegue para garantizar la seguridad de los asistentes. Velázquez proporcionó detalles sobre el horario de apertura del estadio y otras medidas de seguridad.",
-        "visual_subject": "Gustavo Velázquez",
-        "personas": [
-          "Gustavo Velázquez"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "Boca"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "Santa Fe"
-        ]
-      }
-    },
-    "7b3445b6598483ee9df0c947": {
-      "at": 1796472942,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Elon Musk tacha de hipócrita a Lewis Hamilton",
-        "caption": "Elon Musk tacha de hipócrita a Lewis Hamilton tras las críticas del siete veces campeón a la desigualdad entre los más ricos y los niños que pasan hambre. Hamilton expresó su punto de vista en la rueda de prensa de pilotos del jueves, previa al Gran Premio de Abu Dhabi que cerrará la temporada. Las declaraciones de Musk, difundidas en sus redes, han encendido el debate sobre la responsabilidad de los deportistas al comentar temas sociales. Mientras algunos aficionados defienden la libertad de expresión de Hamilton, otros respaldan la postura de Musk, argumentando que el piloto debería enfocarse en la pista.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Elon Musk",
-          "Lewis Hamilton"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Formula 1",
-          "Gran Premio de Abu Dhabi"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "a7db7878f55754687bf27f67": {
       "at": 1796474510,
       "provider": "cloudflare",
@@ -5238,6 +5197,48 @@
           "FIFA"
         ],
         "ciudad": []
+      }
+    },
+    "5b1bf3eba2803d06f7cd1173": {
+      "at": 1796734055,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lambiase pide perdón a Verstappen tras su última carrera",
+        "caption": "Lambiase pidió perdón a Max Verstappen antes de su última carrera juntos en la Fórmula 1. El gesto se produjo inmediatamente tras el Gran Premio de Abu Dhabi, donde Verstappen celebró la victoria diciendo que había ganado la primera y la última carrera con él. La pareja, una de las más exitosas de piloto e ingeniero de pista en décadas, había conseguido ambos triunfos partiendo de la cuarta posición en la parrilla. El pedido de disculpas genera debate sobre la presión interna del equipo y la relación entre piloto e ingeniero al cerrar una era.",
+        "visual_subject": "Lambiase",
+        "personas": [
+          "Lambiase",
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Gran Premio de Abu Dhabi"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
+      }
+    },
+    "3c30f5a5216b3dcbffca189e": {
+      "at": 1796734058,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Correa enfrenta a Central en la final",
+        "caption": "Ángel Correa, nacido en Rosario y simpatizante del Canalla, busca el título con River este sábado. Expresó su felicidad en el club y destacó la necesidad de seguir esforzándose. Correa nunca ocultó su vínculo con Central, pero ahora lo enfrentará en la final.",
+        "visual_subject": "Ángel Correa",
+        "personas": [
+          "Ángel Correa"
+        ],
+        "clubes": [
+          "River",
+          "Central"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Rosario"
+        ]
       }
     }
   }
