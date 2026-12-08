@@ -2,11 +2,10 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 38,
+      "attempts": 54,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        7443,
         6779,
         2983,
         2125,
@@ -35,11 +34,11 @@
         2391,
         6737,
         3852,
-        3431
+        3431,
+        3281
       ],
       "quality": [
         85,
-        85,
         100,
         100,
         85,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -137,7 +137,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -233,7 +233,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -272,7 +271,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -347,31 +347,6 @@
     }
   },
   "cache": {
-    "e1d0813eb78f2cb07828b6bf": {
-      "at": 1796496217,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ryan Gravenberch descarta unirse a Chelsea",
-        "caption": "Ryan Gravenberch, mediocampista de Liverpool, ha decidido no unirse a Chelsea, según el reportero alemán Florian Plettenberg. A pesar de los rumores de un posible traspaso, Gravenberch se muestra comprometido con Liverpool, con quien firmó un contrato a largo plazo en el verano. Sin embargo, el ex CEO de Everton, Keith Wyness, cree que Liverpool podría arrepentirse de haberle ofrecido una renovación a Gravenberch debido a su alto salario y la posible falta de adaptación al sistema del equipo.",
-        "visual_subject": "Ryan Gravenberch",
-        "personas": [
-          "Ryan Gravenberch",
-          "Florian Plettenberg",
-          "Keith Wyness"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Bayern Munich",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "4efbd42cb1fb039e6e850bf1": {
       "at": 1796496220,
       "provider": "cloudflare",
@@ -5226,6 +5201,31 @@
         "clubes": [],
         "competicion": [
           "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "b76fc3b1738095875f47fb69": {
+      "at": 1796753724,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United enfrenta a RB Leipzig",
+        "caption": "Manchester United se enfrenta a RB Leipzig en la Champions League. Mientras tanto, Aston Villa juega contra el PSG. La jornada ha comenzado con goles en partidos como Villarreal vs Sabah y Viking vs Feyenoord. Los partidos han tenido momentos polémicos, como penales discutidos y goles anulados. La noche promete ser emocionante en la competición europea.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "RB Leipzig",
+          "Aston Villa",
+          "PSG",
+          "Villarreal",
+          "Sabah",
+          "Viking",
+          "Feyenoord"
+        ],
+        "competicion": [
+          "Champions League"
         ],
         "ciudad": []
       }
