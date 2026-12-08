@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 7,
+      "attempts": 20,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -83,13 +83,15 @@
         2091,
         3190,
         1672,
-        2929
+        2929,
+        2558
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85
@@ -153,7 +155,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -182,6 +183,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -349,28 +351,6 @@
     }
   },
   "cache": {
-    "3e229a1d5537d0f4c6dc68cd": {
-      "at": 1796497313,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Enzo Fernández es titular en Brentford vs Manchester City",
-        "caption": "Enzo Fernández jugará desde el inicio con Manchester City en su partido contra Brentford por la Premier League. El equipo busca acercarse al líder Arsenal en la tabla de posiciones. La partida se lleva a cabo en este momento y se puede seguir en vivo.",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Brentford",
-          "Manchester City",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "d72a16ddab23849a942e23c0": {
       "at": 1796497657,
       "provider": "groq",
@@ -5176,6 +5156,28 @@
         ],
         "competicion": [
           "torneo"
+        ],
+        "ciudad": []
+      }
+    },
+    "5de45d4e21bb37c57caf19c3": {
+      "at": 1796757389,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona busca frenar la racha de ocho victorias del Manchester City",
+        "caption": "Enzo, del Barcelona, inicia el partido contra el Manchester City en la Champions League. Tras el empate del fin de semana en la Premier, el equipo de Maresca llega con la intención de detener la racha de ocho victorias consecutivas del Culé. El duelo, transmitido en vivo por Olé, será decisivo para frenar la tendencia ganadora del Manchester City y reactivar al Barcelona en la fase de grupos.",
+        "visual_subject": "Enzo",
+        "personas": [
+          "Enzo",
+          "Maresca"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Champions League"
         ],
         "ciudad": []
       }
