@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 25,
+      "attempts": 37,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -30,7 +30,8 @@
         6195,
         2646,
         3507,
-        3759
+        3759,
+        3723
       ],
       "quality": [
         100,
@@ -57,7 +58,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 11,
       "last_error": "content_rejected"
@@ -123,7 +125,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -231,7 +233,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -258,7 +259,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -333,27 +335,6 @@
     }
   },
   "cache": {
-    "ac6b2284f224e869b3dc97b8": {
-      "at": 1796478518,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United bajo amenaza de retraso",
-        "caption": "El equipo de Manchester United se encuentra bloqueado en el entrenamiento de Carrington, lo que pone en duda el inicio del partido en Old Trafford. Según Sky Sports, el autobús del equipo sigue bloqueado, lo que hace difícil que el partido comience a tiempo. La situación en Old Trafford es de incertidumbre.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Coventry",
-          "Aston Villa",
-          "Crystal Palace"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "45383d3184bd52991852fbad": {
       "at": 1796480614,
       "provider": "cloudflare",
@@ -5235,6 +5216,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f14b60f9c050e3a1b3bac9e5": {
+      "at": 1796738640,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mekies defiende sanción a Norris",
+        "caption": "Laurent Mekies, director de Red Bull, considera que la sanción de cinco segundos a Lando Norris en el Gran Premio de Abu Dhabi fue una decisión clara. Norris se saltó la chicane de las curvas 6 y 7 de Yas Marina para evitar al Mercedes de George Russell. Mekies no entiende las dudas sobre la sanción, calificándola de muy clara.",
+        "visual_subject": "Laurent Mekies",
+        "personas": [
+          "Laurent Mekies",
+          "Lando Norris",
+          "George Russell"
+        ],
+        "clubes": [
+          "Red Bull",
+          "McLaren",
+          "Mercedes"
+        ],
+        "competicion": [
+          "Gran Premio de Abu Dhabi",
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
