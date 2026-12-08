@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
-      "success": 18,
-      "failures": 0,
+      "attempts": 42,
+      "success": 21,
+      "failures": 1,
       "latencies_ms": [
         2412,
         3165,
@@ -94,7 +94,10 @@
         4084,
         2569,
         3176,
-        3169
+        3169,
+        1913,
+        1992,
+        2365
       ],
       "quality": [
         85,
@@ -114,33 +117,46 @@
         70,
         85,
         85,
-        85
+        85,
+        100,
+        85,
+        100
       ],
-      "rejections": 19,
-      "last_error": "content_rejected"
+      "rejections": 20,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796770477
     },
     "gemini": {
-      "attempts": 8,
-      "success": 2,
-      "failures": 0,
+      "attempts": 13,
+      "success": 4,
+      "failures": 1,
       "latencies_ms": [
         9771,
-        1387
+        1387,
+        8620,
+        8358
       ],
       "quality": [
         85,
+        85,
+        85,
         85
       ],
-      "rejections": 6,
-      "last_error": "content_rejected"
+      "rejections": 8,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 3,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 1,
+      "latencies_ms": [
+        12819
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -164,15 +180,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -207,18 +218,18 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796770477
     },
     "gemini": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -253,9 +264,14 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -307,8 +323,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "err",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -345,7 +359,9 @@
         "ok",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -374,123 +390,6 @@
     }
   },
   "cache": {
-    "b2a2d71a7ba2100d4c8c56a5": {
-      "at": 1796505835,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho niega que Endrick quiera salir del Real Madrid",
-        "caption": "José Mourinho, entrenador del Real Madrid, aseguró que ninguno de sus jugadores desea salir en la ventana de enero, pese a los rumores sobre Endrick. Los medios habían señalado que Endrick habría comunicado su deseo de abandonar el club en el próximo mercado, lo que generó incertidumbre entre la afición. Mourinho descartó esas informaciones, indicando que la plantilla está enfocada en los objetivos deportivos y que no hay intención de salida.",
-        "visual_subject": "José Mourinho",
-        "personas": [
-          "José Mourinho",
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "31f041b6aec82d7fb01866f2": {
-      "at": 1796506660,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Néstor Lorenzo elogia a jugador de Boca Juniors",
-        "caption": "Néstor Lorenzo, técnico de la selección Colombia, elogió públicamente a un futbolista del plantel xeneize de Boca Juniors. En sus declaraciones destacó el buen presente del jugador y su aporte al ataque del equipo argentino. El reconocimiento del técnico ha generado comentarios entre seguidores de ambas selecciones, algunos lo interpretan como señal de interés futuro y otros lo ven como un gesto de cortesía.",
-        "visual_subject": "Néstor Lorenzo",
-        "personas": [
-          "Néstor Lorenzo"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "15b451b8cd6feb1a72b309e2": {
-      "at": 1796507641,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Dos relegados de Boca quedan fuera de semifinal",
-        "caption": "Los dos jugadores relegados de Boca no fueron convocados por la entrenadora Arruabarrena para la semifinal. La lista de convocados fue más extensa de lo habitual, pero ninguno de los dos quedó incluido. Según Olé Argentina, la ausencia se debe a motivos no especificados que impidieron su participación. La decisión genera críticas entre la afición de Boca, que esperaba ver a los relegados en el cuadro.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "semifinal"
-        ],
-        "ciudad": []
-      }
-    },
-    "2b16047610fed61548738e20": {
-      "at": 1796508433,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester City iguala ante Brentford y cede terreno en la Premier League",
-        "caption": "Manchester City empató 1-1 frente a Brentford en un encuentro disputado este sábado por la Premier League. El equipo dirigido por Pep Guardiola no logró imponer su superioridad en el marcador ante un rival que mantuvo el orden defensivo durante todo el compromiso. Con este resultado, el conjunto ciudadano pierde puntos valiosos en la parte alta de la tabla de posiciones.",
-        "visual_subject": "Pep Guardiola",
-        "personas": [
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Brentford"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "fa0e47e694d48db84ebabd29": {
-      "at": 1796508435,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona gana 4-1 al Celta y acumula 15 triunfos en 16 partidos",
-        "caption": "Barcelona, campeón de LaLiga, venció 4-1 al Celta de Vigo y se consolidó en la punta del torneo. El triunfo eleva su récord a 15 victorias en 16 partidos disputados, una de las estadísticas más destacadas de la temporada. Con este resultado, el culé amplía su ventaja sobre el resto de los rivales y refuerza su posición como favorito al título.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Celta de Vigo"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
-    "1321207362819b69afdc1fa5": {
-      "at": 1796510018,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Raphinha celebra su centésimo gol con Barcelona",
-        "caption": "Raphinha, delantero del Barcelona, anotó su gol número 100 con el club catalán. El gol, que se sumó a su cuenta en LaLiga, consolida su legado como uno de los brasileños más destacados del equipo. En el artículo de ESPN se repasan sus cinco mejores remates, destacando la variedad y calidad de sus jugadas.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha"
-        ],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "ca92d7206478d4d89314b87c": {
       "at": 1796510135,
       "provider": "groq",
@@ -5194,6 +5093,123 @@
         "ciudad": [
           "Barcelona"
         ]
+      }
+    },
+    "13aa67ff3d1415503877cf12": {
+      "at": 1796770352,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "CONMEBOL fija el sorteo de la Libertadores el 17 de diciembre",
+        "caption": "CONMEBOL anunció que el sorteo de la fase preliminar de la Copa Libertadores se realizará el jueves 17 de diciembre. El procedimiento definirá los emparejamientos de los equipos que aún luchan por un cupo en la competición continental. El evento está programado para llevarse a cabo sin público, según informó la entidad.",
+        "visual_subject": "CONMEBOL",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "CONMEBOL Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "42afdb9c7ef3d6640294c2fb": {
+      "at": 1796770355,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cristiano Ronaldo enfurece tras 3-1 de Al‑Nassr",
+        "caption": "Cristiano Ronaldo, delantero del Al‑Nassr, mostró un evidente enojo al celebrar el tercer gol que selló la victoria 3‑1 del equipo visitante en la Champions de Asia. El gesto, captado en cámara, se difundió rápidamente en redes y generó polémica entre seguidores y críticos del portugués. Según ESPN, la reacción surgió tras el gol decisivo y no se ha reportado ninguna lesión ni sanción, pero alimentó el debate sobre la actitud del jugador en momentos clave.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Al-Nassr"
+        ],
+        "competicion": [
+          "Champions de Asia"
+        ],
+        "ciudad": []
+      }
+    },
+    "e82f921c781d5540ef194c78": {
+      "at": 1796770357,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Carlos Tevez celebra despedida con excompañeros de talla mundial",
+        "caption": "Carlos Tevez, conocido como El Apache, organizará un partido de homenaje para cerrar su carrera. El encuentro contará con la participación de excompañeros de talla mundial, según confirmó ESPN. El evento busca rendir tributo al delantero y reunir a figuras que compartieron su trayectoria.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e0152e4c5ddbd5fcdc0fb29c": {
+      "at": 1796770371,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Francesco Farioli deja a Chaquito fuera del duelo ante Liverpool",
+        "caption": "El técnico Francesco Farioli decidió no incluir a Chaquito en la convocatoria del Porto para enfrentar al Liverpool por la Champions League. La ausencia del delantero responde a una medida de precaución para que logre recuperarse de las molestias que presenta en su tobillo derecho. El jugador no viajará con el resto del plantel para enfocarse exclusivamente en su rehabilitación física.",
+        "visual_subject": "Chaquito",
+        "personas": [
+          "Chaquito",
+          "Francesco Farioli"
+        ],
+        "clubes": [
+          "Porto",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "17d20cf8faad3bd83981b018": {
+      "at": 1796770379,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mikel Arteta exige repetir el ambiente vivido ante Real Madrid",
+        "caption": "Mikel Arteta recordó la atmósfera que se vivió en el Emirates Stadium hace dos años durante la eliminación del Real Madrid en Champions League. El técnico del Arsenal solicitó a su hinchada replicar esa intensidad en los próximos compromisos del equipo. La declaración busca motivar a los seguidores para recuperar la localía como un factor determinante en instancias decisivas de la competencia europea.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "368ce591daa4ab972e574f4b": {
+      "at": 1796770393,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Directivos del Manchester City son investigados por ingresos inflados",
+        "caption": "Khaldoon al Mubarak, Simon Pearce y Ferran Soriano, directivos del Manchester City, son investigados por generar un plan de ingresos inflados por más de mil millones de dólares. Según ESPN, la investigación contra Khaldoon al Mubarak, Simon Pearce y Ferran Soriano apunta a mentir y engañar en torno a los ingresos del Manchester City. La información disponible describe solo la investigación en curso contra Khaldoon al Mubarak, Simon Pearce y Ferran Soriano, sin una resolución informada por la fuente.",
+        "visual_subject": "Khaldoon al Mubarak",
+        "personas": [
+          "Khaldoon al Mubarak",
+          "Simon Pearce",
+          "Ferran Soriano"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
