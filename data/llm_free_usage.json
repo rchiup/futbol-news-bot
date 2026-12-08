@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 44,
+      "attempts": 45,
       "success": 21,
       "failures": 1,
       "latencies_ms": [
@@ -122,21 +122,23 @@
         85,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796770477
     },
     "gemini": {
-      "attempts": 15,
-      "success": 4,
+      "attempts": 16,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         9771,
         1387,
         8620,
-        8358
+        8358,
+        1206
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -180,11 +182,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -222,6 +223,7 @@
         "ok",
         "ok",
         "err",
+        "rej",
         "rej",
         "rej"
       ],
@@ -231,7 +233,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "err",
         "err",
@@ -269,9 +270,10 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -390,41 +392,6 @@
     }
   },
   "cache": {
-    "ca92d7206478d4d89314b87c": {
-      "at": 1796510135,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Igor Thiago empata a Brentford con Manchester City y critica su foco",
-        "caption": "Igor Thiago, delantero del Brentford, anotó el gol que le dio el punto a su equipo al empatar contra Manchester City. El brasileño aprovechó la desconfianza entre Gianluigi Donnarumma y sus defensas, rematando de corta distancia tras un córner que el guardameta italiano desvió. La falta de concentración del conjunto inglés, evidenciada en varias oportunidades desperdiciadas y en la incapacidad de cerrar la ventaja, generó críticas al entrenador Enzo Maresca y a la defensa liderada por Rúben Dias. Brentford, que ha sumado siete puntos frente a Arsenal, United y City en la última semana, mantiene la confianza mientras City sigue sin cerrar la brecha con Arsenal.",
-        "visual_subject": "Igor Thiago",
-        "personas": [
-          "Igor Thiago",
-          "Gianluigi Donnarumma",
-          "Enzo Maresca",
-          "Rúben Dias",
-          "Kevin Schade",
-          "Antoine Semenyo",
-          "Jaidon Anthony",
-          "Keane Lewis-Potter",
-          "Erling Haaland",
-          "Phil Foden",
-          "Rayan Cherki",
-          "Dango Ouattara"
-        ],
-        "clubes": [
-          "Brentford",
-          "Manchester City",
-          "Arsenal",
-          "Manchester United",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b2c7aa90004bf21b46662b3b": {
       "at": 1796511096,
       "provider": "gemini",
@@ -5210,6 +5177,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "9ff9cfd3caaa72e4ccd60eea": {
+      "at": 1796771261,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Palmeiras elige el mismo predio de Argentina en Qatar 2022",
+        "caption": "Palmeiras se instaló en el complejo deportivo utilizado por la selección argentina durante el Mundial de 2022 para preparar su participación en la Copa Intercontinental. El equipo brasileño realiza sus entrenamientos en estas instalaciones antes de enfrentar a Toluca en los cuartos de final del torneo. La elección del lugar ha generado comparaciones debido al antecedente del título obtenido por el equipo de Lionel Scaloni en el mismo recinto.",
+        "visual_subject": "Palmeiras",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Toluca"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": [
+          "Qatar"
+        ]
       }
     }
   }
