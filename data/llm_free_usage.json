@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 11,
+      "attempts": 16,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -16,7 +16,8 @@
         2693,
         7443,
         6779,
-        2983
+        2983,
+        2125
       ],
       "quality": [
         100,
@@ -29,13 +30,14 @@
         85,
         85,
         85,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -44,7 +46,7 @@
       "quality": [
         85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -93,7 +95,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -130,6 +131,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -186,8 +188,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -223,6 +223,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -299,25 +301,6 @@
     }
   },
   "cache": {
-    "f101a342b212968f7997febb": {
-      "at": 1796428063,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Sven Ulreich asegura el triunfo de Bayern Munich ante Paderborn",
-        "caption": "Sven Ulreich fue la figura indiscutida en la victoria por 1-0 del Bayern Munich frente al Paderborn. El guardameta, que habitualmente ocupa el rol de tercer arquero en el equipo bávaro, intervino de manera decisiva para mantener su arco en cero durante los noventa minutos. Tras el encuentro, el futbolista dedicó el resultado a su hijo fallecido, señalando que sintió una compañía especial durante su actuación bajo los tres palos.",
-        "visual_subject": "Sven Ulreich",
-        "personas": [
-          "Sven Ulreich"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Paderborn"
-        ],
-        "competicion": "Bundesliga",
-        "ciudad": ""
-      }
-    },
     "36e4f0e5baa8d1d24f3343c2": {
       "at": 1796429632,
       "provider": "cloudflare",
@@ -5157,6 +5140,22 @@
         "clubes": [],
         "competicion": [
           "UEFA Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a9e5cff442af3e76bbbb6a7d": {
+      "at": 1796720373,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "ESPN elige sus camisetas favoritas de la Champions",
+        "caption": "ESPN seleccionó sus camisetas favoritas de la Champions League, votando por las primeras, segundas y terceras equipaciones de los clubes más importantes. La lista incluye a clubes actuales y antiguos ganadores del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Champions League"
         ],
         "ciudad": []
       }
