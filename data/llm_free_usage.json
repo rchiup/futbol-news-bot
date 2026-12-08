@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
-      "success": 17,
+      "attempts": 37,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -93,7 +93,8 @@
         2248,
         4084,
         2569,
-        3176
+        3176,
+        3169
       ],
       "quality": [
         85,
@@ -112,13 +113,14 @@
         85,
         70,
         85,
+        85,
         85
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -129,7 +131,7 @@
         85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -167,8 +169,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -205,14 +205,15 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "ok",
@@ -247,6 +248,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -372,29 +374,6 @@
     }
   },
   "cache": {
-    "b65c6fe6f9e356e357d3b2b6": {
-      "at": 1796505832,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Xabi Alonso califica triunfo de Chelsea sobre Liverpool como el mejor",
-        "caption": "Xabi Alonso destacó la victoria por 3-0 de Chelsea ante Liverpool como la actuación más sólida desde que asumió la dirección técnica del equipo. El entrenador español enfatizó que el plantel debe mantener este nivel de exigencia y consistencia en los próximos compromisos para aspirar a objetivos importantes esta temporada. La contundencia mostrada frente a los de Anfield marca, según el estratega, el estándar de rendimiento que pretende consolidar en su gestión.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "b2a2d71a7ba2100d4c8c56a5": {
       "at": 1796505835,
       "provider": "groq",
@@ -5186,6 +5165,34 @@
         ],
         "ciudad": [
           "Birmingham"
+        ]
+      }
+    },
+    "8c7b7fe796b2c13f8fdbba52": {
+      "at": 1796769897,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Raphinha impulsa a Barcelona a la cima tras vencer a City",
+        "caption": "Raphinha, del Barcelona, anotó el gol de la victoria 2-1 contra el Manchester City en la fase de grupos de la Champions League. El delantero marcó el tanto decisivo en el minuto 78, tras un pase de Dani Olmo, y superó a Erling Haaland, quien había empatado minutos antes. Con el triunfo, el Barça quedó provisionalmente líder del grupo, mientras el City afronta una tormenta institucional tras las revelaciones de irregularidades financieras que involucran a su presidente Khaldoon Al Mubarak y al director ejecutivo Ferran Soriano.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha",
+          "Khaldoon Al Mubarak",
+          "Ferran Soriano",
+          "Enzo Maresca",
+          "Erling Haaland",
+          "Dani Olmo"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Barcelona"
         ]
       }
     }
