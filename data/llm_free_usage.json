@@ -2,16 +2,18 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3014,
-        2953
+        2953,
+        5741
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 0
     }
@@ -115,7 +117,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -136,6 +137,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -224,27 +226,6 @@
     }
   },
   "cache": {
-    "1f046fa3494cdc6c2510fe85": {
-      "at": 1796417922,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Exjugador del Barcelona critica su paso por el club",
-        "caption": "Una figura del Palmeiras campeón de la Libertadores reveló que su breve paso por el Barcelona fue la peor época de su carrera. Contó que tuvo una mala relación con Xavi, quien solo le hablaba para decirle buenos días. El jugador expresó su insatisfacción con su experiencia en el club catalán.",
-        "visual_subject": "",
-        "personas": [
-          "Xavi"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "2a86fa74bfd6ba43564af7c1": {
       "at": 1796417925,
       "provider": "cloudflare",
@@ -5048,6 +5029,29 @@
         ],
         "competicion": [
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "9883fe40c85ee73a322b1182": {
+      "at": 1796716172,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca a Antonio Nusa",
+        "caption": "Antonio Nusa, del RB Leipzig, es el objetivo de transferencia de enero del Arsenal. Ian Wright considera que el equipo necesita un fichaje importante para cambiar la mentalidad. Fabrizio Romano afirma que el RB Leipzig no negociará por menos de 70 millones de euros. El equipo busca reforzar su plantilla después de cinco empates consecutivos.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Ian Wright",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
