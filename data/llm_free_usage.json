@@ -2,7 +2,7 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
+      "attempts": 25,
       "success": 18,
       "failures": 0,
       "latencies_ms": [
@@ -45,17 +45,19 @@
         85,
         85
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 1,
+      "attempts": 8,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2412
+        2412,
+        3165
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 6,
@@ -103,11 +105,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -146,7 +147,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -199,7 +201,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -238,7 +239,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,31 +315,6 @@
     }
   },
   "cache": {
-    "54ae412f0f6d6aa3a6a030e0": {
-      "at": 1796466740,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "El Negro Altamirano critica a River y pide caudillos",
-        "caption": "El Negro Altamirano, exjugador de River y Independiente, afirmó que el club perdió prestigio tras la semifinal y que necesita caudillos que lo guíen. Sus declaraciones surgieron mientras analizaba el partido y recordaba su trayectoria en el club Alumni de Laguna Paiva, Santa Fe. El comentario ha generado debate entre la afición riverplatense, que cuestiona la crítica de un exjugador.",
-        "visual_subject": "El Negro Altamirano",
-        "personas": [
-          "El Negro Altamirano"
-        ],
-        "clubes": [
-          "River",
-          "Independiente",
-          "Alumni"
-        ],
-        "competicion": [
-          "semifinal"
-        ],
-        "ciudad": [
-          "Laguna Paiva",
-          "Santa Fe"
-        ]
-      }
-    },
     "2d58b43616fe150c587628de": {
       "at": 1796468005,
       "provider": "cloudflare",
@@ -5193,6 +5170,37 @@
         ],
         "ciudad": [
           "Madrid"
+        ]
+      }
+    },
+    "601b3df40f0f8789b275adb5": {
+      "at": 1796728467,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "England asegura su Mundial con victoria 7-0 a Ucrania",
+        "caption": "Lucy Bronze, defensa de las Lionesses, celebró su 150ª aparición mientras Inglaterra aseguraba su plaza al Mundial con un 7‑0 global contra Ucrania. El doblete, conseguido en la eliminatoria europea, dejó a Inglaterra con un marcador sin respuesta y confirmó su clasificación para el torneo de Brasil 2027. En la misma jornada, la República de Irlanda también se clasificó, desatando la euforia en el Aviva Stadium de Dublín.",
+        "visual_subject": "Lucy Bronze",
+        "personas": [
+          "Lucy Bronze",
+          "Sarina Wiegman",
+          "Carla Ward",
+          "Emma Hayes",
+          "Faye Carruthers",
+          "Suzy Wrack",
+          "Emma Sanders",
+          "Sophie Downey"
+        ],
+        "clubes": [
+          "England",
+          "Republic of Ireland",
+          "Ukraine"
+        ],
+        "competicion": [
+          "World Cup qualification"
+        ],
+        "ciudad": [
+          "Dublín"
         ]
       }
     }
