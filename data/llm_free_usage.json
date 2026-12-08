@@ -2,7 +2,7 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 26,
       "failures": 0,
       "latencies_ms": [
@@ -61,24 +61,26 @@
         85,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 4,
+      "attempts": 13,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2412,
         3165,
         1901,
-        2091
+        2091,
+        3190
       ],
       "quality": [
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -125,11 +127,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "err",
@@ -167,6 +168,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -232,7 +234,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -260,7 +261,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -335,27 +337,6 @@
     }
   },
   "cache": {
-    "45383d3184bd52991852fbad": {
-      "at": 1796480614,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Protestas retrasan partido de Manchester United",
-        "caption": "La disputa de Manchester United con Coventry ha sido retrasada debido a protestas de los aficionados en el campo de entrenamiento de Carrington. Mientras tanto, Chelsea se enfrenta a Liverpool en Stamford Bridge. La protesta en el campo de entrenamiento ha generado un retraso en el inicio del partido.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Coventry",
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "9395f93e9c52003ad4b73ff7": {
       "at": 1796482180,
       "provider": "cloudflare",
@@ -5242,6 +5223,41 @@
         ],
         "ciudad": [
           "Abu Dhabi"
+        ]
+      }
+    },
+    "bfb9111fd1435635c1b716ef": {
+      "at": 1796740183,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cesc Fabregas asegura que Arsenal tiene gran oportunidad contra Real Madrid",
+        "caption": "Cesc Fabregas, exmediocampista del Arsenal y ahora analista, asegura que el Arsenal de Mikel Arteta tiene una gran oportunidad de vencer al Real Madrid en el duelo de Champions en el Emirates. Señala que, pese a los cinco empates consecutivos del equipo en todas las competiciones, la plantilla es más fuerte y puede competir con el histórico campeón. Fabregas recordó su experiencia como entrenador de categorías inferiores del club y el crecimiento que percibió bajo Arteta, lo que alimenta el debate entre los hinchas sobre la real capacidad del conjunto londinense.",
+        "visual_subject": "Cesc Fabregas",
+        "personas": [
+          "Cesc Fabregas",
+          "Mikel Arteta",
+          "Paul Merson",
+          "Jack Wilshere",
+          "Edu"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "Borussia Dortmund",
+          "Bayern Munich",
+          "Barcelona",
+          "Newcastle United"
+        ],
+        "competicion": [
+          "Champions League",
+          "La Liga",
+          "Premier League"
+        ],
+        "ciudad": [
+          "London",
+          "Madrid",
+          "Barcelona"
         ]
       }
     }
