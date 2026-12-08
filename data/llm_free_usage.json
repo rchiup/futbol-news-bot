@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 15,
+      "attempts": 33,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -91,7 +91,8 @@
         2432,
         1996,
         2248,
-        4084
+        4084,
+        2569
       ],
       "quality": [
         85,
@@ -108,7 +109,8 @@
         85,
         100,
         85,
-        70
+        70,
+        85
       ],
       "rejections": 17,
       "last_error": "content_rejected"
@@ -167,7 +169,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -201,7 +202,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,27 +370,6 @@
     }
   },
   "cache": {
-    "2cba0bd9d189c4f83ea727eb": {
-      "at": 1796504603,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y Platense compensan huella de carbono",
-        "caption": "El partido entre Boca y Platense en la Copa Argentina incorporó medidas para reducir su impacto ambiental. El encuentro, disputado en Santiago del Estero, recibió un certificado de Créditos de Carbono Voluntarios por las emisiones generadas. Esta iniciativa busca equilibrar el daño ambiental causado por el evento.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Santiago del Estero"
-        ]
-      }
-    },
     "0f81de193cc8c343c99abfa4": {
       "at": 1796505218,
       "provider": "cloudflare",
@@ -5164,6 +5145,37 @@
           "Campeonato 2022"
         ],
         "ciudad": []
+      }
+    },
+    "ec7cd54d4e352a70df1dc549": {
+      "at": 1796768644,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester City pierde 2-1 ante Barcelona y se acerca sanción por FFP",
+        "caption": "Manchester City, dirigido por Enzo Maresca, cayó 2-1 frente a Barcelona en la Champions League cuando Raphinha marcó el gol de la victoria tras el empate de Erling Haaland. El resultado se produce mientras el club inglés sigue bajo la sombra de su saga de Fair Play Financiero, con posibles sanciones que podrían implicar una fuerte deducción de puntos y riesgo de descenso en la Premier League. La derrota alimenta la crítica a la apelación de Maresca y pone en duda su capacidad para equilibrar la presión interna y europea.",
+        "visual_subject": "",
+        "personas": [
+          "Enzo Maresca",
+          "Fermin Lopez",
+          "Erling Haaland",
+          "Raphinha",
+          "Marc Guehi",
+          "Elliot Anderson"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Barcelona",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Barcelona"
+        ]
       }
     }
   }
