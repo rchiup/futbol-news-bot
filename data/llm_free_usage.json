@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 8,
+      "attempts": 9,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -13,7 +13,8 @@
         4504,
         3495,
         3893,
-        2693
+        2693,
+        7443
       ],
       "quality": [
         100,
@@ -22,6 +23,7 @@
         100,
         85,
         60,
+        85,
         85,
         85
       ],
@@ -178,7 +180,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -195,6 +196,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -291,28 +293,6 @@
     }
   },
   "cache": {
-    "c1c27cba361d3cb866ea366c": {
-      "at": 1796425541,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mariano Herrón lleva a Boca Reserva a la final del Torneo Proyección",
-        "caption": "Mariano Herrón, director técnico de la Reserva de Boca, condujo al equipo a la final del Torneo Proyección tras una contundente goleada a Independiente. El conjunto superó a Independiente con un marcador abultado, asegurando su puesto en la instancia decisiva del torneo. Este éxito refuerza las expectativas de sumar una estrella más al plantel, según el propio Herrón. Además, varios jóvenes ya son considerados candidatos para incorporarse al primer equipo o para una posible cesión al Vasco en 2027.",
-        "visual_subject": "Mariano Herrón",
-        "personas": [
-          "Mariano Herrón"
-        ],
-        "clubes": [
-          "Boca",
-          "Independiente",
-          "Vasco"
-        ],
-        "competicion": [
-          "Torneo Proyección"
-        ],
-        "ciudad": []
-      }
-    },
     "ecb77f3c41253c50ce332295": {
       "at": 1796427848,
       "provider": "groq",
@@ -5138,6 +5118,40 @@
           "Arsenal"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ed995596a6dfb49fff428072": {
+      "at": 1796719538,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Merson afirma que equipos temen más al ataque del Manchester United",
+        "caption": "Paul Merson, leyenda del Arsenal, asegura que los equipos tienen más miedo de enfrentar al ataque del Manchester United que al de los Gunners. Merson destaca que el ataque del Manchester United, con jugadores como Bryan Mbeumo y Matheus Cunha, es más temido que el del Arsenal. El experto critica la venta de Leandro Trossard y considera que el fichaje de Christos Tzolis no es suficiente para reemplazarlo.",
+        "visual_subject": "Paul Merson",
+        "personas": [
+          "Paul Merson",
+          "Bryan Mbeumo",
+          "Matheus Cunha",
+          "Leandro Trossard",
+          "Christos Tzolis",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Real Madrid",
+          "Man City",
+          "Liverpool",
+          "Chelsea",
+          "Newcastle",
+          "Borussia Dortmund",
+          "Brentford",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
