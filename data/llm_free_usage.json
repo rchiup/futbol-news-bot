@@ -2,12 +2,10 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 31,
+      "attempts": 46,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        2953,
-        5741,
         12164,
         4504,
         3495,
@@ -35,11 +33,11 @@
         4073,
         6342,
         3693,
-        5381
+        5381,
+        4007,
+        2677
       ],
       "quality": [
-        85,
-        100,
         100,
         85,
         60,
@@ -67,13 +65,15 @@
         100,
         85,
         100,
-        85
+        85,
+        85,
+        100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -90,7 +90,7 @@
         100,
         85
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -140,7 +140,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -178,7 +177,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -234,9 +234,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -269,6 +266,9 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "ok"
       ],
@@ -345,75 +345,6 @@
     }
   },
   "cache": {
-    "ca1fd790d2ed552d47ef5d1d": {
-      "at": 1796491552,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola critica a su equipo después de la derrota 3-0",
-        "caption": "Andoni Iraola calificó el primer tiempo de su equipo como el peor de su mandato en Liverpool después de la derrota 3-0 ante Chelsea. Bradley Barcola fue expulsado y el equipo mostró una falta de intensidad. Iraola admitió que su equipo estaba cansado, pero no utilizó eso como excusa para la derrota. La lesión de varios jugadores clave y la suspensión de Alexis Mac Allister y Barcola para el próximo partido contra Leeds complican aún más la situación para Liverpool.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Bradley Barcola",
-          "Xabi Alonso",
-          "Alexander Isak",
-          "Conor Bradley",
-          "Giovanni Leoni",
-          "Ryan Gravenberch",
-          "Cody Gakpo",
-          "Hugo Ekitike",
-          "Jeremie Frimpong",
-          "Alexis Mac Allister",
-          "Jermain Defoe",
-          "Dominik Szoboszlai",
-          "Moises Caicedo",
-          "Romeo Lavia",
-          "Victor Munoz"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Everton",
-          "Sunderland",
-          "Arsenal",
-          "Bournemouth",
-          "Leeds"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "3c4c9d907d9e130ced6157dc": {
-      "at": 1796492026,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wolves derrotan a Southampton y lideran el Championship",
-        "caption": "Wolves se impusieron 4-1 a Southampton en Molineux, con goles de Jack Stephens en propia puerta, Mateus Mané, Adam Armstrong y Fer López. El equipo ahora lleva 10 partidos sin perder y ha ganado cinco de forma consecutiva en casa. La victoria permitió a Wolves alcanzar el primer lugar en el Championship por primera vez esta temporada.",
-        "visual_subject": "Fer López",
-        "personas": [
-          "Jack Stephens",
-          "Mateus Mané",
-          "Adam Armstrong",
-          "Fer López"
-        ],
-        "clubes": [
-          "Wolves",
-          "Southampton"
-        ],
-        "competicion": [
-          "Championship"
-        ],
-        "ciudad": [
-          "Molineux"
-        ]
-      }
-    },
     "5397c81f4c4ffbaed86cbb35": {
       "at": 1796493439,
       "provider": "cloudflare",
@@ -5284,6 +5215,47 @@
         ],
         "competicion": [
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "824ee7b30f07da3159401dcc": {
+      "at": 1796749663,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City defiende su inocencia",
+        "caption": "Manchester City argumenta que su defensa es irrefutable ante las acusaciones de incumplimiento de más de 100 reglas financieras. El club sostiene que no hubo un esquema de financiación encubierta y que los patrocinios con empresas de Abu Dabi fueron financiados por el gobierno de Abu Dabi, no por los dueños del club. La Comisión Independiente rechazó esta explicación, considerándola 'concoctada' después del hecho. Manchester City prepara su apelación contra la decisión de la Premier League.",
+        "visual_subject": "Manchester City",
+        "personas": [
+          "Sheikh Mansour",
+          "Simon Pearce"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Abu Dabi"
+        ]
+      }
+    },
+    "ba478ca43a0a93e0e023878a": {
+      "at": 1796749666,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "BBC Sport examina sentencia de 958 páginas sobre cargos a Man City",
+        "caption": "La BBC Sport analiza el fallo de 958 páginas que revela los detalles detrás de los cargos a Man City. El documento proporciona información sobre las acusaciones en contra del club. La sentencia es el resultado de una investigación exhaustiva.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Man City"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
