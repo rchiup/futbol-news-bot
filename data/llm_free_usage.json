@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
+      "attempts": 24,
       "success": 11,
       "failures": 0,
       "latencies_ms": [
@@ -102,17 +102,19 @@
         85,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        9771
+        9771,
+        1387
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 0
@@ -147,7 +149,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -157,7 +159,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -190,7 +191,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -200,7 +202,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "err",
@@ -233,6 +234,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -357,33 +359,6 @@
     }
   },
   "cache": {
-    "3e0357ce6700ca2b2a84c22c": {
-      "at": 1796497792,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Xabi Alonso estuvo a minutos de ser despedido",
-        "caption": "El entrenador de Chelsea, Xabi Alonso, estuvo a minutos de ser despedido antes del partido contra Liverpool, según el periodista Pete O'Rourke. La victoria de Chelsea contra Crystal Palace en el último minuto alivió la presión sobre Alonso. O'Rourke afirma que si Chelsea hubiera perdido, Alonso habría estado en una posición extremadamente difícil con respecto a su trabajo. Ahora, el equipo busca poner juntos una serie de resultados positivos.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Pete O'Rourke"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "Crystal Palace",
-          "Bayer Leverkusen",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "9783a10419f86b919720b57a": {
       "at": 1796499205,
       "provider": "cloudflare",
@@ -5175,6 +5150,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "17e39746281279b3e48e6843": {
+      "at": 1796762748,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Las Leonas y Los Leones debutan en la Pro League en Córdoba",
+        "caption": "Las selecciones argentinas de hockey inician su participación en la Pro League este miércoles en la provincia de Córdoba. Los equipos llegan al torneo tras conseguir medallas históricas en sus recientes participaciones mundialistas. El cuerpo técnico confirmó una baja en la nómina de Las Leonas para estos compromisos iniciales. La jornada marca el reencuentro de ambos planteles con el público local tras sus éxitos internacionales.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Las Leonas",
+          "Los Leones"
+        ],
+        "competicion": [
+          "Pro League"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
