@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
-      "success": 6,
+      "attempts": 7,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -11,7 +11,8 @@
         5741,
         12164,
         4504,
-        3495
+        3495,
+        3893
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         100,
         100,
         85,
-        60
+        60,
+        85
       ],
       "rejections": 0
     },
@@ -174,7 +176,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -193,6 +194,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -287,25 +289,6 @@
     }
   },
   "cache": {
-    "d830c7ec0b470833f54a97f4": {
-      "at": 1796423507,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona olvida a Julián Álvarez y vigila a Yassir Zabiri",
-        "caption": "Julián Álvarez, delantero, ha sido dejado de lado por el Barcelona, que según Olé Argentina ya lo ha olvidado. En contraste, el club catalán sigue de cerca a Yassir Zabiri, el marroquí que fue verdugo de la Selección Argentina en el Mundial Sub‑20 y que aspira a vestir la camiseta culé. La noticia subraya el cambio de enfoque del Barça en su búsqueda de refuerzos ofensivos.",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez",
-          "Yassir Zabiri"
-        ],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "daac84b34d0fadc627a1197d": {
       "at": 1796424451,
       "provider": "groq",
@@ -5127,6 +5110,32 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "da85252bb5ce3bcd40a67d7e": {
+      "at": 1796717623,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Declan Rice renueva con Arsenal hasta 2031",
+        "caption": "Declan Rice, mediocampista de Arsenal, ha firmado un nuevo contrato a largo plazo que lo compromete con el club hasta 2031. Su anterior acuerdo expiraba en 2028. Con este nuevo contrato, Rice igualará el salario de Bukayo Saka, el máximo earner del equipo, que es de alrededor de £350,000 por semana. Rice se unió a Arsenal en 2023 proveniente de West Ham por £105m y se ha convertido en un jugador clave para el equipo.",
+        "visual_subject": "Declan Rice",
+        "personas": [
+          "Declan Rice",
+          "Bukayo Saka",
+          "Mikel Arteta",
+          "Thomas Tuchel"
+        ],
+        "clubes": [
+          "Arsenal",
+          "West Ham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
