@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 12,
+      "attempts": 17,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -17,7 +17,8 @@
         7443,
         6779,
         2983,
-        2125
+        2125,
+        5003
       ],
       "quality": [
         100,
@@ -31,7 +32,8 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -187,7 +189,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -226,7 +227,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -301,28 +303,6 @@
     }
   },
   "cache": {
-    "36e4f0e5baa8d1d24f3343c2": {
-      "at": 1796429632,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Malik Monk se pierde partido por tobillo",
-        "caption": "Malik Monk, guardia de los Sacramento Kings, atribuyó a un tobillo ajustado su ausencia en el partido contra los New Orleans Pelicans, pese a que el entrenador Doug Christie le pidió que entrara. Esto ocurrió un día antes de que Christie fuera despedido como entrenador. Monk habló con reporteros sobre el incidente.",
-        "visual_subject": "Malik Monk",
-        "personas": [
-          "Malik Monk",
-          "Doug Christie"
-        ],
-        "clubes": [
-          "Sacramento Kings",
-          "New Orleans Pelicans"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "bd3e4cea3dd9b50f21ec4788": {
       "at": 1796443018,
       "provider": "cloudflare",
@@ -5158,6 +5138,45 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "9f4840ccfadd4f026f01c3b6": {
+      "at": 1796723363,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool considera fichar a Lucas Chevalier",
+        "caption": "Lucas Chevalier, portero del Paris Saint-Germain, ha surgido como candidato para reemplazar a Giorgi Mamardashvili en Liverpool. Según el medio suizo 4-4-2, el equipo de Anfield está interesado en el francés y podría ficharlo en enero. Chevalier, de 25 años, ha perdido su lugar en el PSG y busca un traspaso. Sin embargo, su ficha por 40 millones de euros en 2025 no ha rendido los resultados esperados y el técnico Luis Enrique no confía en él.",
+        "visual_subject": "Lucas Chevalier",
+        "personas": [
+          "Lucas Chevalier",
+          "Giorgi Mamardashvili",
+          "Luis Enrique",
+          "Andoni Iraola",
+          "Alan Nixon",
+          "Sander Westerveld"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Paris Saint-Germain",
+          "Nottingham Forest",
+          "Tottenham Hotspur",
+          "Aston Villa",
+          "Juventus",
+          "Inter Milan",
+          "Brighton & Hove Albion",
+          "Lens",
+          "Porto",
+          "Real Madrid",
+          "FC Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "París"
+        ]
       }
     }
   }
