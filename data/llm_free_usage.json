@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
-      "success": 6,
+      "attempts": 19,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -82,13 +82,15 @@
         1901,
         2091,
         3190,
-        1672
+        1672,
+        2929
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -137,7 +139,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -152,7 +154,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -180,7 +181,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -347,49 +349,6 @@
     }
   },
   "cache": {
-    "2b10d56dd52512a9187fbc0f": {
-      "at": 1796496371,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool lidera en puntos fuera de casa",
-        "caption": "Liverpool ha obtenido más puntos en partidos fuera de casa que en Anfield esta temporada. Han ganado solo tres de siete partidos en casa, mientras que han ganado cuatro de seis partidos fuera de casa. Esto los coloca como el equipo con más puntos fuera de casa, empatados con Arsenal. Por otro lado, Chelsea es uno de los peores equipos en partidos fuera de casa, con solo siete puntos en siete partidos.",
-        "visual_subject": "Liverpool",
-        "personas": [
-          "Andoni Iraola",
-          "Frank Lampard",
-          "Xabi Alonso",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Arsenal",
-          "Chelsea",
-          "Tottenham",
-          "West Ham",
-          "Fulham",
-          "Palace",
-          "Newcastle",
-          "Aston Villa",
-          "Coventry",
-          "Sunderland",
-          "Manchester United",
-          "Crystal Palace",
-          "Brentford",
-          "Everton",
-          "Leeds",
-          "Hull",
-          "Ipswich",
-          "Brighton",
-          "Bournemouth",
-          "Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "3e229a1d5537d0f4c6dc68cd": {
       "at": 1796497313,
       "provider": "cloudflare",
@@ -5198,6 +5157,27 @@
         "ciudad": [
           "Wellington"
         ]
+      }
+    },
+    "2aa085daed257eb4a1737fd7": {
+      "at": 1796757156,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Di María busca romper sequía contra River en final con Central",
+        "caption": "Di María, que lleva su segunda etapa vistiendo la camiseta del Central, se medirá contra River en la final del torneo. El argentino llega sin haberle dado la vuelta al Millonario, manteniendo una sequía histórica contra el rival. El duelo es decisivo para que Central acceda a un selecto grupo de equipos que avanzan en la competición. El partido, programado para el próximo fin de semana, genera expectativas y debate entre hinchas sobre si el talento de Di María será suficiente para romper la mala racha.",
+        "visual_subject": "Di María",
+        "personas": [
+          "Di María"
+        ],
+        "clubes": [
+          "Central",
+          "River"
+        ],
+        "competicion": [
+          "torneo"
+        ],
+        "ciudad": []
       }
     }
   }
