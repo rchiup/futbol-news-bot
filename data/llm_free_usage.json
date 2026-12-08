@@ -2,13 +2,10 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 33,
+      "attempts": 50,
+      "success": 36,
       "failures": 0,
       "latencies_ms": [
-        12164,
-        4504,
-        3495,
         3893,
         2693,
         7443,
@@ -35,12 +32,12 @@
         3693,
         5381,
         4007,
-        2677
+        2677,
+        2783,
+        2391,
+        6737
       ],
       "quality": [
-        100,
-        85,
-        60,
         85,
         85,
         85,
@@ -67,6 +64,9 @@
         100,
         85,
         85,
+        100,
+        100,
+        100,
         100
       ],
       "rejections": 14,
@@ -231,9 +231,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -270,7 +267,10 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,65 +345,6 @@
     }
   },
   "cache": {
-    "5397c81f4c4ffbaed86cbb35": {
-      "at": 1796493439,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Dixon Arroyo elogia a Messi",
-        "caption": "Dixon Arroyo, ex compañero de Lionel Messi en el Inter Miami, describió su experiencia jugando con él. Arroyo recordó la etapa que compartieron en el equipo y se deshizo en elogios hacia Messi, comparándolo con Gokú. El ecuatoriano destacó la habilidad y el talento de Messi en el campo.",
-        "visual_subject": "Dixon Arroyo",
-        "personas": [
-          "Dixon Arroyo",
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "Inter Miami"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "1ec92d3a772df1690610ea63": {
-      "at": 1796493958,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Xabi Alonso golea con Chelsea a Liverpool",
-        "caption": "Xabi Alonso, entrenador de Chelsea, vivió su mejor día al frente del equipo al derrotar a Liverpool en Stamford Bridge. En un giro del destino, Alonso podría haber estado en el banquillo de Liverpool, pero en su lugar, se impuso con su equipo. La victoria de Chelsea genera debate entre los hinchas de ambos equipos.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "945dfd3b20c61a296b5405cb": {
-      "at": 1796494094,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Almirón se reencuentra con Boca",
-        "caption": "El técnico Eduardo Almirón se enfrentará a Boca en la semifinal en Arroyito. Almirón tiene un pasado como técnico de Independiente, y ahora dirigirá a su equipo contra el Xeneize. El partido tendrá lugar el domingo a las 22.",
-        "visual_subject": "Eduardo Almirón",
-        "personas": [
-          "Eduardo Almirón"
-        ],
-        "clubes": [
-          "Boca",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Arroyito"
-        ]
-      }
-    },
     "a569ac56eb5a784bdedef446": {
       "at": 1796494600,
       "provider": "groq",
@@ -5257,6 +5198,70 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "b7ea00693668c9e026d6d486": {
+      "at": 1796750813,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona recibe a Man City",
+        "caption": "El Barcelona enfrenta a Manchester City en un partido importante de la UEFA Champions League. La jornada 6 de la competición comenzó con partidos clave como el duelo entre el Barcelona y el Manchester City, y el encuentro entre Paris Saint-Germain y Aston Villa. El partido se disputa en el estadio del Barcelona.",
+        "visual_subject": "Xavi Hernández",
+        "personas": [
+          "Xavi Hernández",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City",
+          "Paris Saint-Germain",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "UEFA Champions League"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
+      }
+    },
+    "6166ab2d005b435743a1387c": {
+      "at": 1796750816,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alisson confirma negociaciones de contrato con Liverpool",
+        "caption": "Alisson Becker ha confirmado que sigue en conversaciones con Liverpool para renovar su contrato. El club ha demostrado su interés en que el arquero se quede en Anfield. Según Alisson, las conversaciones siguen en curso.",
+        "visual_subject": "Alisson Becker",
+        "personas": [
+          "Alisson Becker"
+        ],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8cf2e2241f7c36c2d4ff220e": {
+      "at": 1796750823,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta evita hablar sobre el futuro de Vinícius Júnior",
+        "caption": "Mikel Arteta ha evitado responder preguntas sobre el futuro de Vinícius Júnior después de que el Arsenal no lograra fichar al extremo del Real Madrid el verano pasado. El técnico del Arsenal se mostró reservado al respecto. Vinícius Júnior es un jugador clave para el Real Madrid.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
