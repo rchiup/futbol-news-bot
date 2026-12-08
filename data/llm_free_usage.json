@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 18,
+      "attempts": 28,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -23,7 +23,8 @@
         3629,
         2435,
         3979,
-        4916
+        4916,
+        3719
       ],
       "quality": [
         100,
@@ -43,7 +44,8 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected"
@@ -105,7 +107,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -222,7 +224,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -240,7 +241,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -315,23 +317,6 @@
     }
   },
   "cache": {
-    "2d58b43616fe150c587628de": {
-      "at": 1796468005,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo se acerca a los mil goles",
-        "caption": "Cristiano Ronaldo dio otro paso hacia una cifra histórica de tantos. El jugador se expresó sobre su objetivo y la chance de jugar con su hijo Junior. Aseguró que el momento de jugar con su hijo llegará.",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo",
-          "Junior"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a0da1fee4f33e82bdd602eed": {
       "at": 1796468129,
       "provider": "groq",
@@ -5202,6 +5187,30 @@
         "ciudad": [
           "Dublín"
         ]
+      }
+    },
+    "441cb0172d411aa92364ac00": {
+      "at": 1796731316,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal lidera en distancia recorrida en Premier League",
+        "caption": "Arsenal es el equipo que más corre en la Premier League esta temporada, según los datos. El equipo de los Gunners, liderado por Declan Rice, ha superado a Manchester City y Leeds United, que fueron los que más corrieron la temporada pasada. Liverpool y Manchester United, por otro lado, se encuentran en el otro extremo de la lista.",
+        "visual_subject": "Declan Rice",
+        "personas": [
+          "Declan Rice"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Leeds United",
+          "Liverpool",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
