@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 45,
-      "success": 21,
+      "attempts": 46,
+      "success": 22,
       "failures": 1,
       "latencies_ms": [
         2412,
@@ -97,7 +97,8 @@
         3169,
         1913,
         1992,
-        2365
+        2365,
+        2126
       ],
       "quality": [
         85,
@@ -120,7 +121,8 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 23,
       "last_error": "content_rejected",
@@ -182,11 +184,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -225,10 +226,11 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796770477
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -392,27 +394,6 @@
     }
   },
   "cache": {
-    "b2c7aa90004bf21b46662b3b": {
-      "at": 1796511096,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Chelsea supera a Liverpool y logra dos triunfos consecutivos en liga",
-        "caption": "Chelsea derrotó 3-0 a Liverpool en Stamford Bridge, alcanzando dos victorias seguidas en la Premier League por primera vez desde mediados de octubre. El conjunto visitante jugó gran parte del encuentro con un hombre menos tras la expulsión de uno de sus futbolistas. Este resultado permite al equipo londinense encadenar triunfos en el torneo local después de un periodo de irregularidad.",
-        "visual_subject": "Chelsea",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "00dda7a99cb871e80790f749": {
       "at": 1796511933,
       "provider": "groq",
@@ -5198,6 +5179,27 @@
         "ciudad": [
           "Qatar"
         ]
+      }
+    },
+    "2789312e351a4d4ae728a709": {
+      "at": 1796771395,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodri no frena a Barcelona y City pierde en Champions",
+        "caption": "Rodri, mediocampista del Manchester City, fue superado por Barcelona en la última jornada de la Champions League. A pesar de los tres fichajes millonarios en el centro del campo de City, ninguno logró sustituir la influencia de Rodri, quien dirigió el juego para los culés. El triunfo de Barcelona, descrito como una victoria de declaración, deja al City con dudas sobre la efectividad de sus recientes inversiones.",
+        "visual_subject": "Rodri",
+        "personas": [
+          "Rodri"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
