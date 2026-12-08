@@ -2,12 +2,10 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 39,
+      "attempts": 57,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        6779,
-        2983,
         2125,
         5003,
         4085,
@@ -35,11 +33,11 @@
         6737,
         3852,
         3431,
-        3281
+        3281,
+        6773,
+        2696
       ],
       "quality": [
-        85,
-        100,
         100,
         85,
         85,
@@ -67,13 +65,15 @@
         100,
         100,
         85,
+        100,
+        100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -92,7 +92,7 @@
         85,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -142,7 +142,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -180,7 +179,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -233,9 +233,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -269,6 +266,9 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "ok",
         "rej",
@@ -347,61 +347,6 @@
     }
   },
   "cache": {
-    "4efbd42cb1fb039e6e850bf1": {
-      "at": 1796496220,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "PSG rechaza vender a Illia Zabarnyi",
-        "caption": "Illia Zabarnyi, defensor del Paris Saint-Germain, es objeto de interés de Chelsea y Manchester United, pero el club francés se niega a venderlo. Zabarnyi se unió al PSG en un trato de 57 millones de libras en el verano de 2025 y ha sido un jugador clave en la defensa del equipo. A pesar del interés de los clubes ingleses, el PSG está decidido a retener los servicios de Zabarnyi, quien tiene un contrato hasta 2030.",
-        "visual_subject": "Illia Zabarnyi",
-        "personas": [
-          "Illia Zabarnyi",
-          "Xabi Alonso",
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "PSG",
-          "Chelsea",
-          "Manchester United",
-          "Bournemouth",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Ligue 1",
-          "UEFA Champions League",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "0c2d08ea2ba65e2afd692a40": {
-      "at": 1796496231,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jamie Carragher critica el midfield de Liverpool",
-        "caption": "Jamie Carragher, leyenda de Liverpool, ha revelado que el midfield de su antiguo equipo es un problema que nunca ha estado bien. Esto se hizo evidente en la derrota 3-0 contra Chelsea el sábado. Carragher dijo que el midfield de Liverpool ha sido un problema desde el principio y que es algo que debe ser solucionado. Otros expertos, como Michael Brown y Jermaine Defoe, también criticaron el rendimiento de Liverpool, calificándolo de 'lethárgico' y 'blown away' por Chelsea.",
-        "visual_subject": "Jamie Carragher",
-        "personas": [
-          "Jamie Carragher",
-          "Michael Brown",
-          "Jermaine Defoe",
-          "Alisson Becker",
-          "Dominik Szoboszlai"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Stamford Bridge"
-        ]
-      }
-    },
     "2715e51a187a8744d33f19ef": {
       "at": 1796496235,
       "provider": "cloudflare",
@@ -5227,6 +5172,47 @@
         "competicion": [
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "280d86504ca80fb44e031bd8": {
+      "at": 1796755320,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Palermo se defiende de críticas por derrota",
+        "caption": "El entrenador Palermo, que dejó el cargo tras la derrota 0-3 en Santiago del Estero, se defendió de las críticas de los hinchas de Platense. Afirmó que era el primero en querer ganarle a Boca. Los cuestionamientos surgieron después de la final de la Copa Argentina.",
+        "visual_subject": "Palermo",
+        "personas": [
+          "Palermo"
+        ],
+        "clubes": [
+          "Platense",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Santiago del Estero"
+        ]
+      }
+    },
+    "ce88de764b6408353d0104d7": {
+      "at": 1796755330,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ex jugador de River vuelve al Monumental",
+        "caption": "Un exjugador de River Plate que había ganado una final a Rosario Central, estuvo presente en el partido contra Independiente y luego compartió una cena con ex compañeros. El encuentro fue una oportunidad para revivir momentos pasados con sus antiguos colegas de equipo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Rosario Central",
+          "Independiente"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
