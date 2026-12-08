@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
-      "success": 11,
+      "attempts": 25,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -87,7 +87,8 @@
         2558,
         6223,
         3182,
-        4682
+        4682,
+        2432
       ],
       "quality": [
         85,
@@ -100,7 +101,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "content_rejected"
@@ -149,7 +151,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -158,7 +160,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -192,7 +193,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -359,44 +361,6 @@
     }
   },
   "cache": {
-    "9783a10419f86b919720b57a": {
-      "at": 1796499205,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Sarina Wiegman evoluciona a Inglaterra",
-        "caption": "Sarina Wiegman ha estado evolucionando la selección de Inglaterra durante los últimos 12 meses. Con la clasificación para el Mundial de 2027 asegurada, Wiegman ha estado probando a nuevos jugadores y tácticas. Ha dado debuts a cinco jugadores, incluyendo a Lexi Potter y Freya Godfrey, y ha estado experimentando con diferentes formaciones. La selección inglesa busca mejorar y encontrar su identidad antes del Mundial de Brasil.",
-        "visual_subject": "Sarina Wiegman",
-        "personas": [
-          "Sarina Wiegman",
-          "Lexi Potter",
-          "Freya Godfrey",
-          "Jess Carter",
-          "Lucy Bronze",
-          "Esme Morgan",
-          "Maya le Tissier",
-          "Laura Blindkilde Brown",
-          "Beth Mead",
-          "Georgia Stanway",
-          "Keira Walsh",
-          "Lauren James"
-        ],
-        "clubes": [
-          "Chelsea",
-          "London City Lionesses",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Mundial de 2027",
-          "Euro 2025",
-          "Euro 2022"
-        ],
-        "ciudad": [
-          "Londres",
-          "Bristol"
-        ]
-      }
-    },
     "c4bfb7f3d90bb61f913fb8b1": {
       "at": 1796499582,
       "provider": "cloudflare",
@@ -5171,6 +5135,28 @@
         "ciudad": [
           "Córdoba"
         ]
+      }
+    },
+    "44d28ca7b3fbf78ec12b7a92": {
+      "at": 1796763578,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho asegura que Mbappé está listo para Arsenal",
+        "caption": "José Mourinho, entrenador del Real Madrid, declaró que los sentimientos son positivos alrededor de Kylian Mbappé antes del choque contra el Arsenal en la Champions League del miércoles. El delantero francés se encuentra en proceso de recuperación tras una molestia muscular y está disponible para el partido. Mourinho subrayó la importancia de contar con Mbappé para reforzar el ataque del conjunto blanco.",
+        "visual_subject": "José Mourinho",
+        "personas": [
+          "José Mourinho",
+          "Kylian Mbappé"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
