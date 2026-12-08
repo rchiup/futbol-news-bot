@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 13,
+      "attempts": 20,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -18,7 +18,8 @@
         6779,
         2983,
         2125,
-        5003
+        5003,
+        4085
       ],
       "quality": [
         100,
@@ -33,13 +34,14 @@
         85,
         100,
         100,
+        85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -48,7 +50,7 @@
       "quality": [
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -97,7 +99,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -132,6 +133,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -190,8 +192,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -223,6 +223,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -303,26 +305,6 @@
     }
   },
   "cache": {
-    "bd3e4cea3dd9b50f21ec4788": {
-      "at": 1796443018,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gary Medel condiciona su continuidad en Católica",
-        "caption": "Gary Medel admitió sus diferencias con el entrenador argentino Garnero. Aseguró que su sueño es retirarse en Católica, pero que se tienen que dar las condiciones. El exdefensor de Boca dejó claro que su continuidad en el club depende de la salida de Garnero. Medel busca condiciones favorables para quedarse en el equipo.",
-        "visual_subject": "Gary Medel",
-        "personas": [
-          "Gary Medel",
-          "Garnero"
-        ],
-        "clubes": [
-          "Católica",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "9031b348581dc5515229536f": {
       "at": 1796446305,
       "provider": "cloudflare",
@@ -5177,6 +5159,33 @@
           "Liverpool",
           "París"
         ]
+      }
+    },
+    "21ba35faecfa301fff94d87b": {
+      "at": 1796723915,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "BBC ofrece cobertura de Champions League",
+        "caption": "La Champions League regresa esta semana y se puede seguir en la BBC con comentarios y resúmenes de los mejores partidos. Paris St-Germain es el actual campeón de la competición. La BBC ofrecerá resúmenes de cada partido en su sitio web, aplicación y en la plataforma iPlayer, así como análisis de expertos en el programa Match of the Day. También se podrán escuchar comentarios en vivo en BBC Radio 5 Live y en la aplicación BBC Sounds.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Paris St-Germain",
+          "Arsenal",
+          "Liverpool",
+          "Real Madrid",
+          "Barcelona",
+          "Aston Villa",
+          "Manchester City",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League",
+          "FA Cup"
+        ],
+        "ciudad": []
       }
     }
   }
