@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 9,
+      "attempts": 22,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -85,13 +85,15 @@
         1672,
         2929,
         2558,
-        6223
+        6223,
+        3182
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -155,7 +157,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -184,6 +185,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -353,47 +355,6 @@
     }
   },
   "cache": {
-    "49c4700b9f06320f531c04d8": {
-      "at": 1796497784,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Xabi Alonso lidera a Chelsea a victoria",
-        "caption": "Xabi Alonso dirigió a Chelsea a una victoria convincente contra Liverpool, con Emmanuel Emegha destacándose desde el banquillo. Después de una serie de partidos insípidos, Chelsea mostró una gran mejora en su rendimiento, gracias en parte a la elección de Alonso de jugar con un centrodelantero y sus mejores mediocampistas defensivos. La victoria deja a Chelsea en la lucha por un lugar en la Champions League.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Emmanuel Emegha",
-          "Jaydee Canvot",
-          "Alexis Mac Allister",
-          "Dominik Szoboszlai",
-          "Andoni Iraola",
-          "Bradley Barcola",
-          "Pep Chavarría",
-          "Moisés Caicedo",
-          "Roméo Lavia",
-          "Emmanuel Emegha",
-          "Estevão",
-          "Danny Welbeck",
-          "João Pedro",
-          "Wesley Fofana"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "Crystal Palace",
-          "Manchester United",
-          "Tottenham",
-          "Bournemouth",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "bf46e26ba174efdddf0adf39": {
       "at": 1796497788,
       "provider": "cloudflare",
@@ -5191,6 +5152,31 @@
           "Wembley",
           "Leipzig"
         ]
+      }
+    },
+    "ae8ab858bc47b951e794a98b": {
+      "at": 1796758635,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Roma confirma alineación con Soulé, Balerdi y Molina contra Sporting",
+        "caption": "Roma, bajo la dirección de su cuerpo técnico, confirmó la alineación con Soulé, Balerdi y Molina para el partido contra Sporting en la Champions League. Los argentinos Lautaro Soulé y Alejandro Balerdi serán titulares, mientras que Paulo Dybala y Santiago Castro quedarán en el banco. El anuncio se produce antes del encuentro de esta noche, que definirá el avance del grupo.",
+        "visual_subject": "Soulé",
+        "personas": [
+          "Soulé",
+          "Balerdi",
+          "Molina",
+          "Paulo Dybala",
+          "Santiago Castro"
+        ],
+        "clubes": [
+          "Roma",
+          "Sporting"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
