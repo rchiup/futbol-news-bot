@@ -2,7 +2,7 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
+      "attempts": 36,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,22 +59,24 @@
         100,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
-      "success": 3,
+      "attempts": 12,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2412,
         3165,
-        1901
+        1901,
+        2091
       ],
       "quality": [
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -121,11 +123,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -164,6 +165,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -230,7 +232,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -256,7 +257,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -331,26 +333,6 @@
     }
   },
   "cache": {
-    "12f2b2f2887e234923907e38": {
-      "at": 1796476653,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Di María explica su pase frustrado a Boca",
-        "caption": "Ángel Di María será rival de Boca el domingo en la semifinal del Torneo Clausura. Según el jugador, lo normal era que se uniera al equipo, pero algo falló. Di María jugará contra Boca en el Gigante de Arroyito.",
-        "visual_subject": "Ángel Di María",
-        "personas": [
-          "Ángel Di María"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "ac6b2284f224e869b3dc97b8": {
       "at": 1796478518,
       "provider": "cloudflare",
@@ -5236,6 +5218,23 @@
         "ciudad": [
           "Dublin"
         ]
+      }
+    },
+    "95269b7da96556516ed70e0f": {
+      "at": 1796737886,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid informa lesión de dirigente antes del Arsenal",
+        "caption": "Un integrante de la cúpula dirigencial del Real Madrid fue operado, según el parte médico oficial publicado por el club. El Merengue detalló la intervención quirúrgica en el comunicado y la difundió en sus redes. La información se dio a conocer justo antes del próximo duelo contra el Arsenal, generando gran repercusión en redes sociales.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
