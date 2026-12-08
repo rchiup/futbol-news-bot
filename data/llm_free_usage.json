@@ -2,7 +2,7 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
+      "attempts": 53,
       "success": 38,
       "failures": 0,
       "latencies_ms": [
@@ -69,25 +69,27 @@
         100,
         85
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 15,
-      "success": 5,
+      "attempts": 16,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2412,
         3165,
         1901,
         2091,
-        3190
+        3190,
+        1672
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 10,
@@ -135,11 +137,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -178,7 +179,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -231,7 +233,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -270,7 +271,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,28 +347,6 @@
     }
   },
   "cache": {
-    "50a50e0350938843712eaa7a": {
-      "at": 1796496212,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Endrick se acerca al Arsenal para traspaso en enero",
-        "caption": "Endrick, estrella del Real Madrid, ha contactado al Arsenal para discutir un posible traspaso en enero, según informa Indykaila. El jugador brasileño busca más minutos y el Arsenal lo considera como refuerzo ofensivo. Sin embargo, según Romano, Endrick prefiere unirse al AC Milan, aunque también podría quedarse en el Real Madrid. El entrenador Jose Mourinho no quiere que Endrick se vaya y ha tomado una postura firme al respecto.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick",
-          "Jose Mourinho",
-          "Romano"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "AC Milan"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e1d0813eb78f2cb07828b6bf": {
       "at": 1796496217,
       "provider": "cloudflare",
@@ -5227,6 +5207,25 @@
         ],
         "competicion": [
           "Libertadores 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "b1f278457851e304a8d9c1d7": {
+      "at": 1796752112,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lewis Hamilton responde a Elon Musk y cuestiona la desigualdad",
+        "caption": "Lewis Hamilton, siete veces campeón de Fórmula 1, respondió a Elon Musk tras ser llamado hipócrita. En su publicación de Instagram aceptó que le pregunten dónde vive, cuánto paga y qué hace con su dinero, pero devolvió la cuestión a la desigualdad alimentaria, preguntando por qué la comida llega a los niños que pasan hambre. La polémica reaviva el debate sobre la responsabilidad social de los deportistas.",
+        "visual_subject": "Lewis Hamilton",
+        "personas": [
+          "Lewis Hamilton",
+          "Elon Musk"
+        ],
+        "clubes": [],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
