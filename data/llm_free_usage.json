@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 46,
-      "success": 22,
+      "attempts": 47,
+      "success": 23,
       "failures": 1,
       "latencies_ms": [
         2412,
@@ -98,7 +98,8 @@
         1913,
         1992,
         2365,
-        2126
+        2126,
+        2306
       ],
       "quality": [
         85,
@@ -122,7 +123,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 23,
       "last_error": "content_rejected",
@@ -188,7 +190,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -227,6 +228,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -394,34 +396,6 @@
     }
   },
   "cache": {
-    "00dda7a99cb871e80790f749": {
-      "at": 1796511933,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United fans protest owners, delay Coventry match",
-        "caption": "Mauricio Pochettino, entrenador de Manchester United, comentó tras el bloqueo de unos 150 seguidores que retrasó 95 minutos el partido contra Coventry. El grupo Match‑Goers United buscaba aplazar el encuentro, pero la policía abrió paso al autobús y el juego se jugó, enviando un mensaje a los propietarios, los Glazers y Sir Jim Ratcliffe. Los hinchas protestaron por la expulsión de socios, la venta de asientos para hospitalidad y los recortes de personal tras la llegada de Ratcliffe, intensificando la tensión con la directiva. United ganó 3‑1, con doble de Matheus Cunha y gol de Bruno Fernandes, mientras Pochettino pidió concentración en el campo.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Omar Berrada",
-          "Michael Carrick",
-          "Marcus Rashford",
-          "Karl Darlow",
-          "Sir Jim Ratcliffe"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Coventry"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "2e684ae4ecd9278ab66c3583": {
       "at": 1796512062,
       "provider": "groq",
@@ -5200,6 +5174,29 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "ae2d42e843c9fe3f4698776a": {
+      "at": 1796773760,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Almirón lleva historial negativo contra River en su próximo duelo",
+        "caption": "Almirón, entrenador de Rosario Central, se enfrenta a River Plate en un partido decisivo. El técnico llega con una chapa importante tras dos eliminaciones contra el Millonario. Además, la recordada final que perdió en La Plata sigue pesando en su historial. Ese pasado negativo genera debate entre los hinchas sobre sus posibilidades en el encuentro.",
+        "visual_subject": "Almirón",
+        "personas": [
+          "Almirón"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
