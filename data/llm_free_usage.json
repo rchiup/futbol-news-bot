@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 8,
+      "attempts": 21,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -84,13 +84,15 @@
         3190,
         1672,
         2929,
-        2558
+        2558,
+        6223
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -154,7 +156,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -183,6 +184,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -351,28 +353,6 @@
     }
   },
   "cache": {
-    "d72a16ddab23849a942e23c0": {
-      "at": 1796497657,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chipi Barijho celebra título de la Octava tras superar al Millonario",
-        "caption": "Chipi Barijho, director de la Octava, anunció que el equipo se consagró campeón según el comunicado de Olé Argentina. Al mismo tiempo, la categoría 2011 venció por la mínima al Rojo en la fecha final y se consagró en el torneo de AFA tras superar al Millonario en una reñida tabla anual. Ambos logros generan debate sobre cuál es el verdadero campeón del torneo. La polémica se centra en la coincidencia de títulos y la interpretación de los resultados finales.",
-        "visual_subject": "Chipi Barijho",
-        "personas": [
-          "Chipi Barijho"
-        ],
-        "clubes": [
-          "Boca",
-          "el Rojo",
-          "el Millonario"
-        ],
-        "competicion": [
-          "torneo de AFA"
-        ],
-        "ciudad": []
-      }
-    },
     "49c4700b9f06320f531c04d8": {
       "at": 1796497784,
       "provider": "cloudflare",
@@ -5180,6 +5160,37 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "01b22420662ec0d609b1b388": {
+      "at": 1796758038,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal debe fichar a Antonio Nusa antes que a Vinicius, según Romano",
+        "caption": "Arsenal ha recibido la recomendación de priorizar a Antonio Nusa sobre Vinicius Junior, según indica el agente de fichajes Fabrizio Romano. Romano asegura que el extremo noruego del RB Leipzig podría llegar en enero si un club presenta una oferta 'loca' superior a los 70 millones de euros exigidos por Leipzig. El planteamiento genera debate entre la afición, que cuestiona si el Gunners debe apostar por la juventud de Nusa en vez de intentar fichar al astro brasileño del Real Madrid. Mientras tanto, Mikel Arteta sigue sin reforzar la delantera, pese a la escasez de delanteros tras la salida de Trossard, Martinelli y Nwaneri.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Vinicius Junior",
+          "Fabrizio Romano",
+          "Mikel Arteta",
+          "Andy Brassell"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga",
+          "Nations League"
+        ],
+        "ciudad": [
+          "Wembley",
+          "Leipzig"
+        ]
       }
     }
   }
