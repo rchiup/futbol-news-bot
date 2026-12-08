@@ -2,20 +2,22 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 4,
+      "attempts": 5,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3014,
         2953,
         5741,
-        12164
+        12164,
+        4504
       ],
       "quality": [
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 0
     },
@@ -170,7 +172,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -191,6 +192,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -283,24 +285,6 @@
     }
   },
   "cache": {
-    "ee9e98fa84a27bce5c1fe5e6": {
-      "at": 1796420041,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca Juniors oficializa el regreso de LG como nuevo patrocinador oficial",
-        "caption": "Boca Juniors anunció formalmente el retorno de la marca LG a su indumentaria deportiva. El club presentó el vínculo mediante un registro audiovisual que repasa la historia compartida entre ambas partes. La alianza comercial evoca el periodo en que la institución conquistó títulos bajo la gestión de Juan Román Riquelme hace quince años. El acuerdo busca fortalecer los ingresos del club de cara a los próximos desafíos deportivos.",
-        "visual_subject": "Juan Román Riquelme",
-        "personas": [
-          "Juan Román Riquelme"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": null,
-        "ciudad": "Buenos Aires"
-      }
-    },
     "e6ed91e3c1ed51f78debebb6": {
       "at": 1796421715,
       "provider": "groq",
@@ -5110,6 +5094,34 @@
           "Manchester United"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "024b90a614e707a2fcdbf72b": {
+      "at": 1796717089,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool podría repescar a Jarell Quansah",
+        "caption": "Jarell Quansah, defensor de la selección inglesa y actual jugador del Bayer Leverkusen, podría regresar a Liverpool. Según reportes, el club planea activar la cláusula de recompra por alrededor de 50 millones de libras. Quansah se unió al Leverkusen en julio de 2025 por 35 millones de libras y ha sido regular en el equipo alemán. Su valoración ha aumentado significativamente y Liverpool podría beneficiarse de la cláusula de recompra incluida en el trato de venta.",
+        "visual_subject": "Jarell Quansah",
+        "personas": [
+          "Jarell Quansah",
+          "Thomas Tuchel",
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayer Leverkusen",
+          "Barcelona",
+          "Chelsea",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga",
+          "Nations League"
+        ],
         "ciudad": []
       }
     }
