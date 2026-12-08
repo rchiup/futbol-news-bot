@@ -998,5 +998,151 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-08T07:56:17.758039+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "ok",
+        "latency_ms": 2428,
+        "headline": "Manchester United evalúa fichar a Nico Paz",
+        "caption": "Manchester United, según reportes de Football365, está evaluando la incorporación de Nico Paz en su lista de posibles fichajes de enero. El mediocampista, hijo de Zinedine Zidane, forma parte de una preselección de siete jugadores que el club consideraría. La decisión se produciría en el mercado de invierno, lo que generaría debate entre la afición sobre la necesidad de reforzar el centro del campo. Hasta el momento no hay confirmación oficial y el jugador sigue en el Girona.",
+        "readability_score": 85
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "ok",
+        "latency_ms": 9784,
+        "headline": "Manchester United incluye a Nico Paz en su lista de objetivos",
+        "caption": "Manchester United mantiene a Nico Paz entre los siete futbolistas que contempla para reforzar su plantel en el mercado de enero. El club inglés evalúa diversas opciones para potenciar su mediocampo durante el próximo periodo de transferencias. La incorporación del jugador depende de la estrategia definitiva que defina la dirección deportiva del equipo para la segunda mitad de la temporada.",
+        "readability_score": 85
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 12177,
+        "headline": "Manchester United considera a Nico Paz",
+        "caption": "Nico Paz es uno de los siete jugadores que Manchester United está considerando para fichar en enero, según reportes. La lista incluye seis nombres más. El equipo busca refuerzos para la segunda mitad de la temporada. No hay confirmación oficial sobre el interés en Paz.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "source_title": "Man Utd prospects of signing Nico Paz ranked among seven-man January shortlist",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-08",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 4,
+          "success": 4,
+          "failures": 0,
+          "avg_latency_ms": 5968,
+          "avg_readability": 96.2,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.97,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 1,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 2412,
+          "avg_readability": 85.0,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.92,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 1,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 9771,
+          "avg_readability": 85.0,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.78,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.59,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.14,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "timeout",
+          "recent_availability": 0.33,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]

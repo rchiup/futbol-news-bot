@@ -2,27 +2,81 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3014,
         2953,
-        5741
+        5741,
+        12164
       ],
       "quality": [
         100,
         85,
+        100,
         100
       ],
       "rejections": 0
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        2412
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        9771
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1796717838
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -61,6 +115,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -72,7 +127,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "err",
@@ -105,6 +159,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -116,7 +171,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -137,6 +191,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -161,7 +216,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -199,7 +253,8 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -209,41 +264,25 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1796616241
+      "consecutive_errors": 5,
+      "open_until_utc": 1796717838
     },
     "zai": {
       "recent": [
         "err",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "2a86fa74bfd6ba43564af7c1": {
-      "at": 1796417925,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Deco critica al Real Madrid",
-        "caption": "Deco, director deportivo, formuló una declaración sobre el Real Madrid, asegurando que cuando se llega al club, ya se tiene una cartilla hecha de lo que se debe decir. Esto generó un fuerte impacto en el mundo del fútbol. La declaración de Deco puede ser vista como una crítica hacia la política del club. El contexto de esta declaración no está claro, pero puede generar un debate sobre la libertad de expresión en el fútbol.",
-        "visual_subject": "Deco",
-        "personas": [
-          "Deco"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ee9e98fa84a27bce5c1fe5e6": {
       "at": 1796420041,
       "provider": "gemini",
@@ -5053,6 +5092,24 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "faa425c0bd964a3391de03ee": {
+      "at": 1796716638,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United considera a Nico Paz",
+        "caption": "Nico Paz es uno de los siete jugadores que Manchester United está considerando para fichar en enero, según reportes. La lista incluye seis nombres más. El equipo busca refuerzos para la segunda mitad de la temporada. No hay confirmación oficial sobre el interés en Paz.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
