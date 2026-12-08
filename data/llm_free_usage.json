@@ -2,8 +2,8 @@
   "date_utc": "2026-12-08",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 7,
+      "attempts": 8,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3014,
@@ -12,7 +12,8 @@
         12164,
         4504,
         3495,
-        3893
+        3893,
+        2693
       ],
       "quality": [
         100,
@@ -21,6 +22,7 @@
         100,
         85,
         60,
+        85,
         85
       ],
       "rejections": 0
@@ -175,7 +177,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -194,6 +195,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -289,24 +291,6 @@
     }
   },
   "cache": {
-    "daac84b34d0fadc627a1197d": {
-      "at": 1796424451,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Neymar se siente más tranquilo tras la Copa del Mundo",
-        "caption": "Neymar, delantero de Brasil, afirmó que se siente mucho más tranquilo tras la Copa del Mundo. Según su declaración, la ansiedad de no ser convocado por la selección brasileña ya no lo persigue. El comentario surgió al concluir el torneo, donde el jugador ya no lleva la presión de la posible exclusión.",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa del Mundo"
-        ],
-        "ciudad": []
-      }
-    },
     "c1c27cba361d3cb866ea366c": {
       "at": 1796425541,
       "provider": "groq",
@@ -5136,6 +5120,25 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "22af81df4ca5182beb20ad24": {
+      "at": 1796719060,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinícius Júnior podría dejar el Real Madrid",
+        "caption": "Según reportes, Vinícius Júnior podría abandonar el Real Madrid en enero si el club recibe una oferta de 130 millones de euros. El jugador brasileño ha sido vinculado al Arsenal. La decisión dependerá de la oferta recibida por el Real Madrid. Vinícius Júnior es un jugador clave para el equipo madridista, pero el club podría considerar su venta si la oferta es lo suficientemente atractiva.",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
