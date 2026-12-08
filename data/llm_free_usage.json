@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 12,
+      "attempts": 28,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2412,
@@ -88,7 +88,10 @@
         6223,
         3182,
         4682,
-        2432
+        2432,
+        1996,
+        2248,
+        4084
       ],
       "quality": [
         85,
@@ -102,7 +105,10 @@
         85,
         85,
         100,
-        85
+        85,
+        100,
+        85,
+        70
       ],
       "rejections": 13,
       "last_error": "content_rejected"
@@ -157,9 +163,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -194,6 +197,9 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -361,74 +367,6 @@
     }
   },
   "cache": {
-    "c4bfb7f3d90bb61f913fb8b1": {
-      "at": 1796499582,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cody Gakpo anota contra todos los rivales del Big Six",
-        "caption": "Cody Gakpo ha marcado un gol en la Premier League con Liverpool contra todos los rivales del Big Six, excepto Manchester United. Solo Mo Salah lo supera en el equipo actual. Gakpo se suma a la lista de jugadores que han anotado contra los equipos más fuertes de la liga. La lista incluye a jugadores como Mario Balotelli, Lazar Markovic y Jonjo Shelvey, que han anotado un solo gol contra estos rivales.",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo",
-          "Mo Salah"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "b8bb61ee14ddee8b06efbd8b": {
-      "at": 1796499818,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cole Palmer supera a sus compañeros de Chelsea",
-        "caption": "Cole Palmer ha marcado al menos un gol en la Premier League contra cada equipo del Big Six, superando casi al resto de su equipo combinado. Ha anotado 11 goles, mientras que el resto de su equipo ha marcado 12 goles en total. Palmer se convierte en uno de los jugadores más destacados de Chelsea en partidos contra los equipos más fuertes de la liga.",
-        "visual_subject": "Cole Palmer",
-        "personas": [
-          "Cole Palmer"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "f55bcb17be0387d335bcd762": {
-      "at": 1796500224,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal bate récord de dinero de premios en Premier League",
-        "caption": "Arsenal rompió el récord de dinero de premios ganado en una sola temporada de Premier League, con aproximadamente £198.7m como campeones. Manchester United desperdició su ventaja inicial en la temporada 2026/27. Los pagos de premios en la Premier League se componen de seis pagos a través del sistema de 'ingresos centrales' de la división, que asegura una distribución equitativa de fondos. Los clubes reciben una parte fija y una variable, basada en su posición en la tabla y la frecuencia de sus partidos transmitidos.",
-        "visual_subject": "Arsenal",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "Manchester City",
-          "Chelsea",
-          "Tottenham Hotspur",
-          "Wolverhampton Wanderers",
-          "Aston Villa",
-          "Nottingham Forest",
-          "Liverpool",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "2cba0bd9d189c4f83ea727eb": {
       "at": 1796504603,
       "provider": "cloudflare",
@@ -5155,6 +5093,74 @@
         ],
         "competicion": [
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "7327a0f6ef5573cc03999935": {
+      "at": 1796764989,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Tresoldi no decide su selección y lidera la Champions",
+        "caption": "Tresoldi, de madre argentina, es la figura del Brujas de Bélgica tras marcar contra el Napoli en la Champions League. El delantero aún no ha definido para qué selección jugar, lo que genera debate entre los aficionados de ambas latitudes. Su protagonismo en Europa refuerza la expectativa sobre su futuro internacional.",
+        "visual_subject": "Tresoldi",
+        "personas": [
+          "Tresoldi"
+        ],
+        "clubes": [
+          "Brujas de Bélgica"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Napoli"
+        ]
+      }
+    },
+    "1fd8aa8ff282c9521289a4d9": {
+      "at": 1796764991,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mohamed con Toluca busca revancha mientras Palmeiras es favorito",
+        "caption": "Mohamed, delantero de Toluca, llega a la Intercontinental con la idea de una revancha tras la derrota en semifinal del Clausura azteca. El técnico argentino, que recuerda su paso por Rayados, valoró el duelo contra Verdao y señaló que el rival saca ventaja por su historia. Además, afirmó que Palmeiras es el favorito del torneo, lo que genera debate entre los hinchas sobre la influencia del pasado en la competición actual.",
+        "visual_subject": "Mohamed",
+        "personas": [
+          "Mohamed"
+        ],
+        "clubes": [
+          "Toluca",
+          "Palmeiras",
+          "Rayados",
+          "Verdao"
+        ],
+        "competicion": [
+          "Intercontinental",
+          "Clausura azteca"
+        ],
+        "ciudad": []
+      }
+    },
+    "e7ceff9f52961f0839d7190d": {
+      "at": 1796764996,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Delantero de Rosario Central, fan de River, busca revancha contra Racing 2022",
+        "caption": "El delantero de Rosario Central, cuyo nombre rinde homenaje a Enzo Francescoli, es hincha de River Plate y ha declarado que le gustaría vestir La Banda algún día. Proviene de una familia profundamente ligada al Millonario y, pese a jugar para el rival, busca la revancha del campeonato truncado con Racing en 2022. Este sábado estará en la vereda de enfrente, lo que genera debate entre los seguidores de ambos clubes sobre su lealtad y sus aspiraciones.",
+        "visual_subject": "",
+        "personas": [
+          "Enzo Francescoli"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "River Plate",
+          "Racing"
+        ],
+        "competicion": [
+          "Campeonato 2022"
         ],
         "ciudad": []
       }
