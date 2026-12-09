@@ -980,7 +980,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         known = {x.get("id") for x in queue}
         for feed in (scorecards, tennis_scorecards):
             try:
-                matches = (feed.snapshot(reference.astimezone(PUBLISH_TZ), calendar_path=QUEUE.parent / "match_calendar.json")
+                matches = (feed.results(reference.astimezone(PUBLISH_TZ), calendar_path=QUEUE.parent / "match_calendar.json")
                            if feed is scorecards else feed.results(reference.astimezone(PUBLISH_TZ)))
                 for match in matches:
                     if match["id"] not in known:
