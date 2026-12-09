@@ -19,15 +19,20 @@ def facts(item):
 
 def debate_question(item):
     text=headline(item)+" "+clean(item.get("caption"))
-    if SENSITIVE.search(text):
+    if SENSITIVE.search(text) or re.search(r"¿[^?]+\?",text):
+        return ""
+    if item.get("match_result"):
         return ""
     if re.search(r"\b(?:VAR|árbitr\w*|penal\w*|expuls\w*|roja)\b",text,re.I):
-        return "¿Te parece correcta la decisión?"
+        return "¿Decisión justa o un error que condiciona el partido?"
     if re.search(r"\b(?:fichaje|traspaso|renovaci[oó]n)\b",text,re.I):
-        return "¿Harías este movimiento en tu equipo?"
-    # Match questions only when the result IS the story, not a passing mention.
-    if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó])\b",headline(item),re.I):
-        return "¿Qué cambiarías para el próximo partido?"
+        return "¿Refuerzo de verdad o una apuesta que no vale la pena?"
+    if re.search(r"\b(?:despid\w*|destit\w*|crisis|renuncia|desped\w*)\b",headline(item),re.I):
+        return "¿La responsabilidad es del entrenador o de la dirigencia?"
+    if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó]|golead\w*|elimin\w*)\b",headline(item),re.I):
+        return "¿Mérito del rival o fracaso propio?"
+    if re.search(r"\b(?:critica\w*|cuestiona\w*|rechaza\w*|polem\w*|polém\w*)\b",headline(item),re.I):
+        return "¿Tiene razón o se equivoca en su postura?"
     return ""
 
 def variant(item):
@@ -40,7 +45,7 @@ def video_script(item):
     if not fs:
         return h
     first=fs[0]
-    use_headline=variant(item)=="headline_hook" and 4<=len(h.split())<=15 and not SENSITIVE.search(h+" "+first) and SequenceMatcher(None,h.casefold(),first.casefold()).ratio()<.65
+    use_headline=(variant(item)=="headline_hook" or bool(DEBATE.search(h)) or bool(item.get("fixture_final"))) and 4<=len(h.split())<=15 and not SENSITIVE.search(h+" "+first) and SequenceMatcher(None,h.casefold(),first.casefold()).ratio()<.65
     lead = lead_person(item)
     if lead and not names_person(first, lead) and names_person(h, lead):
         use_headline = True
@@ -50,7 +55,7 @@ def video_script(item):
 def instagram_caption(item, caption):
     # Add discussion only when the underlying story supports a real decision.
     question=debate_question(item)
-    if question:
+    if question and question not in caption:
         return caption.rstrip()+"\n\n"+question
     return caption
 
@@ -61,7 +66,8 @@ def crosspost_caption(item, caption, platform):
     # Search-friendly entities rather than generic #FYP. Preserve attribution.
     tags=" ".join("#"+t for t in promotion(item)["hashtags"][:3] if "#"+t not in caption)
     prefix=h.rstrip(".!?")+".\n\n" if h.casefold() not in caption[:len(h)+8].casefold() else ""
-    return prefix+caption.rstrip()+("\n\n"+tags if tags else "")
+    question=debate_question(item)
+    return prefix+caption.rstrip()+("\n\n"+question if question and question not in caption else "")+("\n\n"+tags if tags else "")
 
 def carousel_detail(item):
     if item.get("match_result") or SENSITIVE.search(headline(item)+" "+clean(item.get("caption"))):
