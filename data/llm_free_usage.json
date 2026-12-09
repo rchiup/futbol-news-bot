@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
-      "success": 12,
+      "attempts": 27,
+      "success": 13,
       "failures": 1,
       "latencies_ms": [
         2206,
@@ -88,7 +88,8 @@
         1949,
         2701,
         2368,
-        5393
+        5393,
+        2167
       ],
       "quality": [
         85,
@@ -102,7 +103,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "http_429",
@@ -141,11 +143,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -184,10 +185,11 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796858933
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -351,34 +353,6 @@
     }
   },
   "cache": {
-    "d5b03a716773f634b0429239": {
-      "at": 1796593274,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal sigue a Eli Junior Kroupi",
-        "caption": "Eli Junior Kroupi, delantero francés de 20 años de Bournemouth, y Antonio Nusa, extremo noruego de 21 años de RB Leipzig, están en el radar de Arsenal para enero. Según el Sun, el equipo londinense los considera como posibles refuerzos. Además, Arsenal también lidera la carrera por el mediocampista inglés Adam Wharton, de 22 años, del Crystal Palace.",
-        "visual_subject": "Eli Junior Kroupi",
-        "personas": [
-          "Eli Junior Kroupi",
-          "Antonio Nusa",
-          "Phil Foden",
-          "Estevao",
-          "Adam Wharton"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "RB Leipzig",
-          "Bayern Munich",
-          "Chelsea",
-          "Crystal Palace",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "6ecb323a5cc0974d656db4c3": {
       "at": 1796593660,
       "provider": "cloudflare",
@@ -5132,6 +5106,28 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "584babc83471c3bc088c43ff": {
+      "at": 1796859813,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Otamendi confirmado y Ponzio lidera el probable 11 de River contra Central",
+        "caption": "Otamendi está confirmado en la defensa y Ponzio volverá a titular en el probable once de River para la final del Clausura frente a Central. El técnico mantendrá el equipo que goleó a Independiente en la semifinal del sábado, aunque no descarta ajustes tácticos puntuales. La alineación se publica como pista antes del duelo decisivo del torneo.",
+        "visual_subject": "Otamendi",
+        "personas": [
+          "Otamendi",
+          "Ponzio"
+        ],
+        "clubes": [
+          "River",
+          "Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
