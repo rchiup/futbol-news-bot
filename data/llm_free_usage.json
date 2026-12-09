@@ -1,194 +1,20 @@
 {
-  "date_utc": "2026-12-08",
+  "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 43,
-      "failures": 0,
-      "latencies_ms": [
-        4085,
-        3629,
-        2435,
-        3979,
-        4916,
-        3719,
-        4322,
-        4948,
-        6195,
-        2646,
-        3507,
-        3759,
-        3723,
-        3742,
-        4073,
-        6342,
-        3693,
-        5381,
-        4007,
-        2677,
-        2783,
-        2391,
-        6737,
-        3852,
-        3431,
-        3281,
-        6773,
-        2696,
-        3278,
-        3290
-      ],
-      "quality": [
-        85,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 17,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 48,
-      "success": 24,
-      "failures": 1,
-      "latencies_ms": [
-        2412,
-        3165,
-        1901,
-        2091,
-        3190,
-        1672,
-        2929,
-        2558,
-        6223,
-        3182,
-        4682,
-        2432,
-        1996,
-        2248,
-        4084,
-        2569,
-        3176,
-        3169,
-        1913,
-        1992,
-        2365,
-        2126,
-        2306,
-        2718
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        70,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85
-      ],
-      "rejections": 23,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796770477
-    },
-    "gemini": {
-      "attempts": 16,
-      "success": 5,
-      "failures": 1,
-      "latencies_ms": [
-        9771,
-        1387,
-        8620,
-        8358,
-        1206
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85,
-        85
-      ],
-      "rejections": 10,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 3,
+      "attempts": 1,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
-        12819
+        2942
       ],
       "quality": [
-        85
+        100
       ],
-      "rejections": 2,
-      "last_error": "content_rejected"
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1796717838
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -287,7 +113,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -322,6 +147,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -398,27 +224,6 @@
     }
   },
   "cache": {
-    "7d2da2ef9eb7b8dbd5d7f1cd": {
-      "at": 1796513022,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mostaza Merlo asegura que River será campeón del Clausura",
-        "caption": "Mostaza Merlo, ex entrenador y asesor del fútbol formativo del Millonario, declaró que River será campeón del Clausura. La frase se pronunció antes de la semifinal contra Independiente, generando expectativas y críticas entre los hinchas rivales. Su pronóstico, sin respaldo de resultados actuales, alimenta el debate sobre la presión mediática en el club.",
-        "visual_subject": "Mostaza Merlo",
-        "personas": [
-          "Mostaza Merlo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Independiente"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "417032db3fb26b531891eb7d": {
       "at": 1796513512,
       "provider": "gemini",
@@ -5201,6 +5006,27 @@
         "ciudad": [
           "España"
         ]
+      }
+    },
+    "2ec50dca4645a978563e64f2": {
+      "at": 1796775042,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "David Jones dice que Wrexham es ambicioso",
+        "caption": "El entrenador de Wrexham, David Jones, afirmó que su equipo es ambicioso y quiere más después de su victoria 2-0 sobre Charlton. George Thomason anotó un gol espectacular y Jacques Ekomie agregó otro con una cabezada en el último minuto. La victoria se produjo en el Racecourse Ground.",
+        "visual_subject": "David Jones",
+        "personas": [
+          "David Jones",
+          "George Thomason",
+          "Jacques Ekomie"
+        ],
+        "clubes": [
+          "Wrexham",
+          "Charlton"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
