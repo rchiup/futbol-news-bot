@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 21,
+      "attempts": 31,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -26,7 +26,8 @@
         2261,
         3587,
         5598,
-        7809
+        7809,
+        3613
       ],
       "quality": [
         100,
@@ -49,7 +50,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected"
@@ -74,7 +76,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -171,7 +173,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -209,7 +210,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -284,24 +286,6 @@
     }
   },
   "cache": {
-    "c3d50b1d78ea5eaaba941f6d": {
-      "at": 1796567159,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City es declarado culpable",
-        "caption": "La Premier League publicó un documento de 958 páginas que detalla cómo Manchester City fue encontrado culpable de la mayoría de los cargos relacionados con incumplimientos de las reglas financieras de la liga. El documento proporciona los motivos escritos completos y sin editar detrás del veredicto de culpabilidad. La Premier League había encontrado a Manchester City culpable de varios cargos relacionados con violaciones de las reglas financieras.",
-        "visual_subject": "Manchester City",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "5ff663ac3f577de14c08c62a": {
       "at": 1796567850,
       "provider": "cloudflare",
@@ -5050,6 +5034,27 @@
           "Dubai",
           "Bahréin"
         ]
+      }
+    },
+    "a79715161147a8eb22ab42f7": {
+      "at": 1796819851,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Martín Palermo elogia a Merentiel, Valencia y Bareiro",
+        "caption": "Martín Palermo destacó a Merentiel, Valencia y Bareiro, valorando sus características. Sobre Bareiro, dijo que lo quiere siempre en su equipo. Los jugadores mencionados son parte de Boca Juniors, equipo que Palermo conoce bien. La competencia a la que se refiere es muy grande, según el Titán.",
+        "visual_subject": "Martín Palermo",
+        "personas": [
+          "Martín Palermo",
+          "Merentiel",
+          "Valencia",
+          "Bareiro"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
