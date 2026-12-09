@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
+      "attempts": 48,
       "success": 33,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         85
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
-      "success": 6,
+      "attempts": 15,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2206,
@@ -82,11 +82,13 @@
         5267,
         3392,
         3923,
-        3843
+        3843,
+        2799
       ],
       "quality": [
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -96,11 +98,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -139,6 +140,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -193,7 +195,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -231,7 +232,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -306,31 +308,6 @@
     }
   },
   "cache": {
-    "265222496e5f8ac6fd49bbd4": {
-      "at": 1796578898,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Norris es sancionado en Abu Dhabi",
-        "caption": "Lando Norris, de McLaren, fue sancionado con cinco segundos por una maniobra en el Gran Premio de Abu Dhabi. Aunque logró recuperar el cuarto puesto en la última vuelta, la sanción le costó a McLaren el tercer lugar en el Mundial de Constructores, que fue a parar a Red Bull. La maniobra ocurrió un giro antes de que Norris cruzara la meta por delante de George Russell. Los comisarios decidieron sancionar al británico, lo que decidió el campeonato entre los dos equipos.",
-        "visual_subject": "Lando Norris",
-        "personas": [
-          "Lando Norris",
-          "George Russell"
-        ],
-        "clubes": [
-          "McLaren",
-          "Red Bull"
-        ],
-        "competicion": [
-          "Mundial de Constructores",
-          "Gran Premio de Abu Dhabi"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "1ef4e53851210de4a4e96cb8": {
       "at": 1796579284,
       "provider": "cloudflare",
@@ -5123,6 +5100,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "285fae7c97d51bcad1f3580c": {
+      "at": 1796836940,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "FIFA obliga a federaciones a destinar 30% del fondo a jugadoras",
+        "caption": "FIFA anunció que exigirá a las federaciones participantes en la próxima Copa Mundial Femenina que repartan al menos el 30 % del premio total a sus jugadoras. El fondo estimado asciende a 220 millones de dólares, con un pot garantizado de al menos 73 millones para las futbolistas, y la medida se decidirá en el Consejo de Doha la próxima semana. Mientras la US Soccer Federation ya entrega el 80 % de los ingresos a sus selecciones, otras federaciones podrían ver reducido su margen, lo que ha generado críticas sobre la equidad del reparto. La defensora inglesa Lucy Bronze pidió a FIFA liderar la igualdad salarial, recordando la brecha con el premio masculino de 511 millones. Además, FIFA se comprometió a reinvertir todas las ganancias del torneo en el desarrollo del fútbol femenino.",
+        "visual_subject": "",
+        "personas": [
+          "Jill Ellis",
+          "Lucy Bronze",
+          "Mauricio Pochettino",
+          "Emma Hayes"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Women's World Cup"
+        ],
+        "ciudad": [
+          "Doha",
+          "Brasil"
+        ]
       }
     }
   }
