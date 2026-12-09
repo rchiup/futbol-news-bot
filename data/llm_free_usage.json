@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
+      "attempts": 34,
       "success": 22,
       "failures": 0,
       "latencies_ms": [
@@ -53,22 +53,24 @@
         85,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
-      "success": 4,
+      "attempts": 12,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2206,
         1900,
         5267,
-        3392
+        3392,
+        3923
       ],
       "quality": [
         85,
         100,
+        85,
         85,
         85
       ],
@@ -76,11 +78,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -119,7 +120,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -173,7 +175,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -210,6 +211,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -286,31 +288,6 @@
     }
   },
   "cache": {
-    "5ff663ac3f577de14c08c62a": {
-      "at": 1796567850,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Max Verstappen gana en Abu Dhabi",
-        "caption": "Max Verstappen se llevó la victoria en el GP de Abu Dhabi 2026, con Oscar Piastri y Kimi Antonelli completando el podio. La carrera fue emocionante a nivel estratégico, con McLaren siendo el gran vencedor. La victoria de Verstappen cierra el Mundial de F1 2026. La clasificación final del Mundial de pilotos y constructores muestra a los ganadores con todos los puntos y posiciones.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Oscar Piastri",
-          "Kimi Antonelli"
-        ],
-        "clubes": [
-          "McLaren"
-        ],
-        "competicion": [
-          "Mundial de F1 2026",
-          "GP de Abu Dhabi 2026"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "c44fb131caa12430a0aa90e3": {
       "at": 1796568580,
       "provider": "cloudflare",
@@ -5055,6 +5032,52 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8dccc3a11526d12e7d395d77": {
+      "at": 1796821552,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jamie O'Hara insta a Manchester United a gastar en fichajes",
+        "caption": "Jamie O'Hara, exmediocampista del Manchester United, ha pedido al club que inicie una mega compra de jugadores en enero. El exjugador señaló a Antonio Rudiger, Morgan Gibbs-White, Richarlison y Adam Wharton como fichajes prioritarios para reforzar una defensa que ha sido calificada de “atroz” esta temporada. Según la información, el presupuesto de Mauricio Pochettino ronda los 50 millones de libras, lo que genera dudas entre la afición sobre la viabilidad de adquirir a los capitanes de Nottingham Forest y Crystal Palace. Mientras algunos hinchas apoyan la idea de inyectar liderazgo inmediato, otros temen que el gasto supere la capacidad financiera del club.",
+        "visual_subject": "Jamie O'Hara",
+        "personas": [
+          "Jamie O'Hara",
+          "Antonio Rudiger",
+          "Morgan Gibbs-White",
+          "Richarlison",
+          "Adam Wharton",
+          "Mauricio Pochettino",
+          "Ashley Young",
+          "David Raum",
+          "Luke Shaw",
+          "Joshua Zirkzee",
+          "Lisandro Martinez",
+          "Noussair Mazraoui",
+          "Calvin Bassey",
+          "Nathan Collins",
+          "Jacobo Ramon"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Real Madrid",
+          "Nottingham Forest",
+          "Crystal Palace",
+          "Tottenham Hotspur",
+          "Fulham",
+          "Brentford",
+          "Como",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Madrid",
+          "Nottingham"
+        ]
       }
     }
   }
