@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 13,
+      "attempts": 28,
+      "success": 14,
       "failures": 1,
       "latencies_ms": [
         2206,
@@ -89,7 +89,8 @@
         2701,
         2368,
         5393,
-        2167
+        2167,
+        2431
       ],
       "quality": [
         85,
@@ -104,7 +105,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "http_429",
@@ -147,7 +149,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -186,6 +187,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -353,30 +355,6 @@
     }
   },
   "cache": {
-    "6ecb323a5cc0974d656db4c3": {
-      "at": 1796593660,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal y Tottenham empatan 1-1",
-        "caption": "Mikel Arteta y Arsenal lograron un punto en el derbi de Londres contra Tottenham, extendiendo su racha sin victorias en la Premier League a cuatro partidos. A pesar de no ganar, el equipo puede sentirse satisfecho con el resultado, considerando que Tottenham jugó uno de sus mejores partidos bajo la dirección de Roberto De Zerbi. El empate mantiene a Arsenal en la cima de la tabla, con una ventaja de cuatro puntos sobre sus rivales. La draw fue vista como un resultado decente para ambos equipos, considerando las circunstancias.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "3c4342c96bdde6d756cc3341": {
       "at": 1796594989,
       "provider": "cloudflare",
@@ -5128,6 +5106,31 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "7e805352fc22e622b337077c": {
+      "at": 1796860020,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool es criticado por ceder dos goles tardíos ante Porto",
+        "caption": "Liverpool perdió 1-2 ante el Porto en la fase de grupos de la Champions League y fue duramente cuestionado por analistas. Stephen Warnock, Nedum Onuoha y Rory Smith señalaron que el equipo cedió dos goles en los últimos minutos, evidenciando falta de concentración y problemas defensivos. El gol de Porto en el minuto 85 y el de la prórroga dejaron al conjunto inglés sin opciones de remontada, lo que alimenta el debate sobre la dirección táctica de Jürgen Klopp. La derrota pone en entredicho la capacidad del Liverpool para controlar partidos clave y genera críticas entre la afición y la prensa.",
+        "visual_subject": "",
+        "personas": [
+          "Stephen Warnock",
+          "Nedum Onuoha",
+          "Rory Smith"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
