@@ -2,13 +2,15 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2942
+        2942,
+        2055
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -112,7 +114,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -147,6 +148,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -224,45 +226,6 @@
     }
   },
   "cache": {
-    "417032db3fb26b531891eb7d": {
-      "at": 1796513512,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Raphinha alcanza cien goles en Barcelona con doblete ante Celta Vigo",
-        "caption": "Raphinha llegó a la cifra de 100 goles en 196 partidos oficiales con Barcelona tras anotar dos veces en la victoria por 4-1 sobre Celta Vigo. El delantero brasileño suma 21 tantos en 15 encuentros de LaLiga, consolidando el liderato de su equipo con nueve puntos de ventaja. El compromiso contó con el regreso goleador de Gavi tras 18 meses de inactividad, mientras que Lamine Yamal fue baja por una lesión en el isquiotibial.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha",
-          "Gavi",
-          "Anthony Gordon",
-          "Lamine Yamal",
-          "Rodri",
-          "Marcos Alonso",
-          "Karim Adeyemi",
-          "Joan García",
-          "Javi Rueda",
-          "Cancelo",
-          "Andrei Radu",
-          "Fermín López",
-          "Williot Swedberg",
-          "José María Sánchez Martínez"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Celta Vigo",
-          "Real Madrid",
-          "Athletic Bilbao"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Bilbao"
-        ]
-      }
-    },
     "63d283459936e4b8125f20c5": {
       "at": 1796514510,
       "provider": "groq",
@@ -5026,6 +4989,24 @@
           "Charlton"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a8694208f8e1d2abd2b26bdf": {
+      "at": 1796776908,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River define filtro para socios",
+        "caption": "River Plate confirmó que priorizará a abonados y socios con mayor asistencia en el torneo para la venta de entradas para la final del Clausura. El procedimiento es similar al utilizado en el Apertura. Los socios con mayor asistencia tendrán prioridad en la compra de entradas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
         "ciudad": []
       }
     }
