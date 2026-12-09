@@ -2,21 +2,23 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 10,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2942,
         2055,
         4201,
         3097,
-        3138
+        3138,
+        8641
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        85,
         85
       ],
       "rejections": 4,
@@ -38,7 +40,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -135,7 +137,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -173,7 +174,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -269,27 +271,6 @@
         "ciudad": [
           "Rosario"
         ]
-      }
-    },
-    "affaa8c8412b1b2a4c131f7c": {
-      "at": 1796522953,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Guéhi causa empate de Manchester City",
-        "caption": "Marc Guéhi, defensor de Manchester City, tuvo un momento de mala suerte que resultó costoso en el empate 1-1 contra Brentford. Según Enzo Maresca, Guéhi no tiene culpa en el incidente. El resultado da a Arsenal la oportunidad de aumentar su ventaja. El entrenador de Manchester City, Enzo Maresca, absuelve a Guéhi de cualquier responsabilidad.",
-        "visual_subject": "Marc Guéhi",
-        "personas": [
-          "Marc Guéhi",
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Brentford",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
       }
     },
     "6ee530373aa5ef9235754b8d": {
@@ -5027,6 +5008,30 @@
         ],
         "competicion": [
           "NBA Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "69bfc4b8f1bcee4a244de80a": {
+      "at": 1796802257,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fikayo Tomori podría unirse a Manchester United",
+        "caption": "Fikayo Tomori, defensor de AC Milan, podría ser una opción para Manchester United en el mercado de invierno. Con su contrato expirando al final de la temporada, Tomori no ha sido un titular regular en Milan y ha sido relacionado con un posible regreso a la Premier League. Se informa que United está considerando una oferta por el jugador de 28 años, quien podría ser una adquisición asequible para el equipo. Tomori ha jugado más de 150 partidos en Serie A y ha sido internacional con Inglaterra en seis ocasiones.",
+        "visual_subject": "Fikayo Tomori",
+        "personas": [
+          "Fikayo Tomori",
+          "Ruben Amorim"
+        ],
+        "clubes": [
+          "Manchester United",
+          "AC Milan",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Serie A",
+          "Premier League"
         ],
         "ciudad": []
       }
