@@ -6,36 +6,104 @@ import requests
 from PIL import Image, ImageDraw, ImageOps
 from graphics import font, _original_background
 
-def results(reference, session=requests):
+import json
+from datetime import datetime, timezone
+
+LEAGUES = {
+    "arg.1": "Liga Argentina", "arg.copa": "Copa Argentina",
+    "chi.1": "Liga Chilena", "conmebol.libertadores": "Copa Libertadores",
+    "conmebol.sudamericana": "Copa Sudamericana", "uefa.champions": "Champions League",
+    "eng.1": "Premier League", "esp.1": "La Liga", "ita.1": "Serie A",
+    "ger.1": "Bundesliga", "fra.1": "Ligue 1", "bra.1": "Brasileirão",
+}
+MAJOR = ("boca", "river plate", "racing club", "independiente", "san lorenzo",
+         "estudiantes", "colo colo", "universidad de chile", "universidad católica",
+         "real madrid", "barcelona", "manchester united", "manchester city", "liverpool",
+         "arsenal", "chelsea", "bayern", "paris saint", "juventus", "inter milan",
+         "ac milan", "atlético madrid", "flamengo", "palmeiras", "santos", "corinthians")
+FINALS = {"STATUS_FULL_TIME", "STATUS_FINAL", "STATUS_FINAL_PEN", "STATUS_FINAL_AET"}
+
+def important(league, teams):
+    return league in {"arg.1", "arg.copa", "chi.1", "conmebol.libertadores",
+                      "conmebol.sudamericana", "uefa.champions"} or any(
+        name in team["name"].casefold() for team in teams for name in MAJOR)
+
+def snapshot(reference, session=requests, calendar_path=None):
+    """Refresh upcoming matches and recent finals; isolate unavailable leagues."""
+    if reference.tzinfo is None:
+        reference = reference.replace(tzinfo=timezone.utc)
     day = reference.strftime("%Y%m%d")
-    response = session.get("https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard", params={"dates":day}, timeout=12)
-    response.raise_for_status()
-    out = []
-    for event in response.json().get("events", []):
-        for comp in event.get("competitions", []):
-            if comp.get("status", {}).get("type", {}).get("name") != "STATUS_FULL_TIME":
-                continue
-            teams = sorted(comp.get("competitors", []), key=lambda x:x.get("homeAway")!="home")
-            if len(teams)!=2 or any(not str(t.get("score","")).isdigit() for t in teams):
-                continue
-            rows = [{"name":t["team"]["displayName"],"abbr":t["team"].get("abbreviation",""),"logo":t["team"].get("logo",""),"score":int(t["score"])} for t in teams]
-            label = f"{rows[0]['name']} {rows[0]['score']}-{rows[1]['score']} {rows[1]['name']}"
-            scorers = []
-            for detail in comp.get("details", []):
-                if detail.get("scoringPlay"):
-                    for athlete in detail.get("athletesInvolved", []):
-                        if athlete.get("displayName"):
-                            scorers.append(athlete["displayName"]+" "+detail.get("clock",{}).get("displayValue",""))
-            caption = "Resultado final de la Champions League: "+label+"."
-            if scorers: caption += " Goles: "+", ".join(scorers)+"."
-            out.append({"id":"ucl-final-"+str(event["id"]), "title":label,"headline":label,"description":caption,"caption":caption+" Datos: ESPN.","score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows})
-    return out
+    yesterday = (reference-timedelta(days=1)).strftime("%Y%m%d")
+    horizon = (reference+timedelta(days=7)).strftime("%Y%m%d")
+    cards, fixtures = [], []
+    failures = []
+    for league, label in LEAGUES.items():
+        try:
+            response = session.get("https://site.api.espn.com/apis/site/v2/sports/soccer/"+league+"/scoreboard",
+                params={"dates":yesterday+"-"+horizon,"limit":200}, timeout=5)
+            response.raise_for_status()
+            events = response.json().get("events", [])
+            for event in events:
+                for comp in event.get("competitions", []):
+                    teams = sorted(comp.get("competitors", []), key=lambda x:x.get("homeAway")!="home")
+                    if len(teams)!=2:
+                        continue
+                    rows = [{"name":t["team"]["displayName"],"abbr":t["team"].get("abbreviation",""),"logo":t["team"].get("logo",""),"score":int(t["score"]) if str(t.get("score","")).isdigit() else None} for t in teams]
+                    if not important(league, rows):
+                        continue
+                    kickoff = datetime.fromisoformat(str(comp.get("date") or event["date"]).replace("Z","+00:00"))
+                    status = comp.get("status", {}).get("type", {})
+                    key = ("ucl-final-" if league=="uefa.champions" else "football-final-"+league+"-")+str(event["id"])
+                    fixtures.append({"id":key,"league":label,"kickoff":kickoff.isoformat(),"state":status.get("name"),"teams":rows})
+                    if status.get("name") not in FINALS or any(t["score"] is None for t in rows):
+                        continue
+                    if not timedelta(0) <= reference-kickoff <= timedelta(hours=8):
+                        continue
+                    a,b=rows
+                    title=f"{a['name']} {a['score']}-{b['score']} {b['name']}"
+                    caption=f"Resultado final de {label}: {title}."
+                    if a["score"]==b["score"]:
+                        caption+=" ¿Quién dejó escapar la victoria?"
+                    else:
+                        winner,loser=(a,b) if a["score"]>b["score"] else (b,a)
+                        caption+=f" {winner['name']} se quedó con el triunfo. ¿Mérito del ganador o errores de {loser['name']}?"
+                    if status.get("name")=="STATUS_FINAL_PEN":
+                        caption=f"Resultado de {label}: {title}. El partido se definió por penales. ¿Qué te pareció el desenlace?"
+                    scorers=[]
+                    for detail in comp.get("details", []):
+                        if detail.get("scoringPlay"):
+                            for athlete in detail.get("athletesInvolved", []):
+                                if athlete.get("displayName"):
+                                    scorers.append(athlete["displayName"]+" "+detail.get("clock",{}).get("displayValue",""))
+                    if scorers:
+                        caption+=" Goles informados: "+", ".join(scorers)+"."
+                    cards.append({"id":key,"title":title,"headline":title,"description":caption,"caption":caption+" Datos: ESPN.","score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"competition_label":label,"fixture_final":True,"kickoff":kickoff.isoformat()})
+        except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            failures.append(league)
+    if calendar_path:
+        path=Path(calendar_path)
+        previous={}
+        try:
+            previous=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,ValueError):
+            pass
+        failed_labels={LEAGUES[k] for k in failures}
+        fixtures.extend(x for x in previous.get("fixtures",[]) if x.get("league") in failed_labels and x.get("kickoff","") >= (reference-timedelta(days=1)).isoformat())
+        data={"updated_at":reference.isoformat(),"unavailable_leagues":failures,"fixtures":sorted({x["id"]:x for x in fixtures}.values(),key=lambda x:x["kickoff"])}
+        path.parent.mkdir(parents=True,exist_ok=True)
+        tmp=path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+        tmp.replace(path)
+    return cards
+
+def results(reference, session=requests):
+    return snapshot(reference, session=session)
 
 def render(item, destination, brand):
     im = _original_background((88,212,234)).convert("RGB")
     d = ImageDraw.Draw(im)
     d.text((60,65),brand,font=font(40),fill="white")
-    d.text((540,245),"CHAMPIONS LEAGUE",font=font(54),fill="white",anchor="mm")
+    d.text((540,245),str(item.get("competition_label","CHAMPIONS LEAGUE")).upper(),font=font(48),fill="white",anchor="mm")
     d.text((540,325),"RESULTADO FINAL",font=font(32),fill=(88,212,234),anchor="mm")
     for x,t in zip((255,825),item["match_result"]):
         logo=t["logo"]
