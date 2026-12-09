@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 22,
+      "attempts": 37,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -27,7 +27,8 @@
         3587,
         5598,
         7809,
-        3613
+        3613,
+        3912
       ],
       "quality": [
         100,
@@ -51,25 +52,28 @@
         85,
         85,
         85,
+        100,
         100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 13,
-      "success": 5,
+      "attempts": 14,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2206,
         1900,
         5267,
         3392,
-        3923
+        3923,
+        3843
       ],
       "quality": [
         85,
         100,
+        85,
         85,
         85,
         85
@@ -78,11 +82,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -121,7 +124,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -176,8 +180,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -213,7 +215,9 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -288,55 +292,6 @@
     }
   },
   "cache": {
-    "c44fb131caa12430a0aa90e3": {
-      "at": 1796568580,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Exjugador de Boca cuida campo de juego",
-        "caption": "Un exjugador de Boca Juniors se desempeña actualmente como canchero de un equipo histórico del continente. Según Olé Argentina, este futbolista tuvo un breve paso por el Xeneize. Actualmente, su función es cuidar el campo de juego de este equipo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "890d0d2ca29f241c5ee9a320": {
-      "at": 1796569312,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Estevao se queda en Chelsea",
-        "caption": "El extremo Estevao seguirá en el Chelsea en enero, según Fabrizio Romano, después de hacer contribuciones clave recientemente. A pesar de los rumores de que podría buscar una salida, Romano asegura que el Chelsea considera a Estevao una parte clave de su proyecto y no descarta ofrecerle un nuevo contrato pronto. Mikael Silvestre había sugerido que Estevao sería un buen fichaje para el Manchester United, pero parece que el Chelsea no lo dejará ir.",
-        "visual_subject": "Estevao",
-        "personas": [
-          "Estevao",
-          "Fabrizio Romano",
-          "Mikael Silvestre",
-          "Alonso",
-          "Gabby Agbonlahor",
-          "Cole Palmer"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Manchester United",
-          "Paris Saint-Germain",
-          "Real Madrid",
-          "Palmeiras",
-          "Aston Villa",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "04e0187db2d9cfa2e357da79": {
       "at": 1796569780,
       "provider": "cloudflare",
@@ -5078,6 +5033,74 @@
           "Madrid",
           "Nottingham"
         ]
+      }
+    },
+    "3424b07930ddbc96c980e921": {
+      "at": 1796823668,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "England admite transición y apuesta a nuevos talentos",
+        "caption": "England, la selección femenina de fútbol, admite estar en transición de cara al Mundial 2027. El cuerpo técnico, liderado por Sarina Wiegman, ha integrado a cinco debutantes durante la fase de clasificación, como Lexi Potter y Freya Godfrey, mezclándolos con veteranas como Leah Williamson y Beth Mead. Esta decisión genera debate entre las aficionadas, que temen perder la experiencia de las jugadoras clave mientras buscan renovar el plantel. El sorteo se realizará el viernes en Río de Janeiro, donde Inglaterra figura en el Pot 1 junto a Brasil, España y Alemania.",
+        "visual_subject": "",
+        "personas": [
+          "Sarina Wiegman",
+          "Lexi Potter",
+          "Freya Godfrey",
+          "Leah Williamson",
+          "Lucy Bronze",
+          "Beth Mead",
+          "Alexia Putellas",
+          "Klara Buhl",
+          "Lindsey Heaps",
+          "Rose Lavelle",
+          "Trinity Rodman",
+          "Emma Hayes"
+        ],
+        "clubes": [
+          "Chelsea",
+          "London City Lionesses",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Women's World Cup 2027"
+        ],
+        "ciudad": [
+          "Rio de Janeiro"
+        ]
+      }
+    },
+    "c01b8bfc1f59604d9d909dd7": {
+      "at": 1796823672,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal apunta a Champions League",
+        "caption": "Arsenal, con su pre-temporada de ganar uno de los dos grandes, ahora apunta a ganar la Champions League. El equipo ha demostrado su superioridad en la Premier League y se espera que priorice el éxito europeo. Si Arsenal tuviera los delanteros de Liverpool, podría lograrlo. Mientras tanto, Manchester United ya está considerado como un equipo condenado.",
+        "visual_subject": "Arsenal",
+        "personas": [
+          "Xabi Alonso",
+          "Oliver Glasner"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Liverpool",
+          "Manchester United",
+          "Aston Villa",
+          "Bournemouth",
+          "Brentford",
+          "Brighton",
+          "Chelsea",
+          "Coventry",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League",
+          "Europa League",
+          "Europa Conference League"
+        ],
+        "ciudad": []
       }
     }
   }
