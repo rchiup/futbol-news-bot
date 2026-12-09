@@ -120,3 +120,35 @@ class NewsroomRegressionTests(unittest.TestCase):
     def test_known_south_american_figures_are_relevant(self):
         for title in ("Carlos Tevez analiza el futuro de Boca", "Barros Schelotto abandona Vélez"):
             self.assertGreaterEqual(editorial.audience_priority({"title": title}), 25)
+
+    def test_argentina_precedes_chile(self):
+        self.assertGreater(editorial.audience_focus({"title": "Boca gana la final", "sport": "FUTBOL"}), editorial.audience_focus({"title": "Colo Colo gana la final", "sport": "FUTBOL"}))
+
+    def test_fixture_final_bypasses_wait_not_rejection(self):
+        import editor_approval
+        row = {"fixture_final": True, "match_result": [{"score": 2}, {"score": 1}]}
+        with patch.dict("os.environ", {"EDITOR_APPROVAL_ENABLED": "true"}):
+            self.assertTrue(editor_approval.allowed(row, "instagram", NOW))
+            self.assertFalse(editor_approval.allowed(row, "instagram", NOW, False))
+            row["editor_decisions"] = {"instagram": {"action": "reject"}}
+            self.assertFalse(editor_approval.allowed(row, "instagram", NOW))
+
+    def test_calendar_only_creates_verified_recent_final(self):
+        import scorecards
+        client = Mock()
+        teams = [{"homeAway":"home","team":{"displayName":"Boca Juniors"},"score":"2"},
+                 {"homeAway":"away","team":{"displayName":"River Plate"},"score":"1"}]
+        def event(identifier, stamp, status):
+            return {"id": identifier, "date": stamp, "competitions": [{"competitors": teams, "status": {"type":{"name":status}}}]}
+        client.get.return_value.json.return_value = {"events":[
+            event("1", (NOW-timedelta(hours=2)).isoformat(), "STATUS_FULL_TIME"),
+            event("2", (NOW-timedelta(hours=1)).isoformat(), "STATUS_IN_PROGRESS"),
+            event("3", (NOW+timedelta(days=1)).isoformat(), "STATUS_SCHEDULED"),
+            event("4", (NOW-timedelta(hours=20)).isoformat(), "STATUS_FULL_TIME")]}
+        with TemporaryDirectory() as temp, patch.dict(scorecards.LEAGUES, {"arg.1":"Liga Argentina"}, clear=True):
+            path=Path(temp)/"calendar.json"
+            cards=scorecards.snapshot(NOW, client, path)
+            self.assertEqual(len(cards),1)
+            self.assertEqual(cards[0]["id"],"football-final-arg.1-1")
+            self.assertIn("2-1",cards[0]["caption"])
+            self.assertEqual(len(json.loads(path.read_text())["fixtures"]),4)
