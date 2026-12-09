@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 11,
+      "attempts": 19,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -16,7 +16,8 @@
         5273,
         2934,
         5200,
-        3791
+        3791,
+        2648
       ],
       "quality": [
         100,
@@ -29,7 +30,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -152,7 +154,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -183,6 +184,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -262,27 +264,6 @@
     }
   },
   "cache": {
-    "fe2db5187ba277a811f6eac0": {
-      "at": 1796548914,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "McManaman critica a Barcola por su rendimiento",
-        "caption": "El ex extremo del Liverpool, Steve McManaman, describió a Bradley Barcola como alguien que 'parecía un niño' en la derrota 3-0 ante Chelsea. Barcola tuvo un mal día y recibió su segunda tarjeta roja en su carrera. McManaman insistió en que Barcola 'tuvo un día terrible' y que su actitud fue decepcionante. El técnico del Liverpool, Andoni Iraola, también comentó sobre la expulsión de Barcola, argumentando que la decisión del árbitro no fue consistente.",
-        "visual_subject": "Bradley Barcola",
-        "personas": [
-          "Steve McManaman",
-          "Bradley Barcola",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e3cc57826fd119a2d0c291b1": {
       "at": 1796552021,
       "provider": "cloudflare",
@@ -5033,6 +5014,25 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "c6c54127eba94056ed6310ad": {
+      "at": 1796810638,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Miami apunta a ser como la Super Bowl de la F1",
+        "caption": "El Gran Premio de Miami busca destacar en el calendario de Fórmula 1. Con 24 citas en el calendario, los promotores de Miami buscan superar a otras pruebas. El evento quiere ser comparable a la Super Bowl en términos de importancia y espectacularidad. El Gran Premio de Miami se convirtió en la segunda prueba estadounidense en 2022, junto a Austin.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Miami",
+          "Austin"
+        ]
       }
     }
   }
