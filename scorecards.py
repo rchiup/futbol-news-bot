@@ -62,13 +62,19 @@ def snapshot(reference, session=requests, calendar_path=None):
                     a,b=rows
                     title=f"{a['name']} {a['score']}-{b['score']} {b['name']}"
                     caption=f"Resultado final de {label}: {title}."
-                    if a["score"]==b["score"]:
-                        caption+=" ¿Quién dejó escapar la victoria?"
+                    if status.get("name")=="STATUS_FINAL_PEN":
+                        caption+= " Se definió por penales. ¿Qué equipo merecía ganar?"
+                    elif a["score"]==b["score"]:
+                        caption+=" ¿Punto ganado o dos puntos regalados? Que se pronuncien las hinchadas."
                     else:
                         winner,loser=(a,b) if a["score"]>b["score"] else (b,a)
-                        caption+=f" {winner['name']} se quedó con el triunfo. ¿Mérito del ganador o errores de {loser['name']}?"
-                    if status.get("name")=="STATUS_FINAL_PEN":
-                        caption=f"Resultado de {label}: {title}. El partido se definió por penales. ¿Qué te pareció el desenlace?"
+                        margin=abs(a["score"]-b["score"])
+                        if margin>=3:
+                            caption=f"Goleada de {winner['name']} ante {loser['name']}: {title}. ¿Exhibición del ganador o papelón del derrotado?"
+                        elif margin==1:
+                            caption+=f" {winner['name']} ganó por la mínima. ¿Triunfo merecido o una derrota que {loser['name']} pudo evitar?"
+                        else:
+                            caption+=f" {winner['name']} ganó por dos goles. ¿Mérito del ganador o fracaso deportivo de {loser['name']}?"
                     scorers=[]
                     for detail in comp.get("details", []):
                         if detail.get("scoringPlay"):
