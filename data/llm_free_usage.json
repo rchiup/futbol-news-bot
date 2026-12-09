@@ -2,15 +2,17 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2942,
         2055,
-        4201
+        4201,
+        3097
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -114,7 +116,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -149,6 +150,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -228,24 +230,6 @@
     }
   },
   "cache": {
-    "c60e8020aa30412e05af0021": {
-      "at": 1796515960,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Titular de Boca declara miedo a los turros",
-        "caption": "Durante una entrevista, el titular de Boca Juniors confesó que le da miedo el grupo al que llama “turros”. El pilar del tricampeón explicó cómo se reparten las amistades dentro del plantel y señaló que ese temor afecta al conjunto. Asimismo, indicó que el mismo grupo vuelve loco a Vasco Arruabarrena, generando tensión interna.",
-        "visual_subject": "",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "bcb6cb18d2f34d773b151443": {
       "at": 1796517468,
       "provider": "groq",
@@ -5009,6 +4993,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8110aca2e6a85c3cd5fa7a52": {
+      "at": 1796780995,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zverev y Djokovic confirmados para el Abierto de Australia",
+        "caption": "Alexander Zverev y Novak Djokovic están entre los confirmados para el Abierto de Australia, según informó Tennis Australia. El torneo se llevará a cabo en Melbourne Park en enero y contará con 99 de los 100 mejores jugadores masculinos y 97 de las 100 mejores jugadoras femeninas. Notablemente, Jannik Sinner no estará en la competencia.",
+        "visual_subject": "Alexander Zverev",
+        "personas": [
+          "Alexander Zverev",
+          "Novak Djokovic",
+          "Jannik Sinner"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Abierto de Australia"
+        ],
+        "ciudad": [
+          "Melbourne"
+        ]
       }
     }
   }
