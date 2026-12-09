@@ -106,14 +106,14 @@ class EditorialTests(unittest.TestCase):
             queue_path.parent.mkdir(parents=True, exist_ok=True)
             entry = {
                 "id": "fifa-without-relevant-photo",
-                "title": "FIFA confirma la sede del Mundial Femenino 2035",
-                "headline": "FIFA confirma al Reino Unido como sede del Mundial Femenino",
-                "description": "La FIFA anunció al Reino Unido como sede del torneo en 2035.",
+                "title": "FIFA confirma la sede de la final del Mundial masculino 2038",
+                "headline": "FIFA confirma al Reino Unido como sede de la final del Mundial masculino",
+                "description": "La FIFA anunció al Reino Unido como sede del torneo en 2038.",
                 "source_url": "https://news.example.org/fifa-2035",
                 "status": "draft", "score": 34, "sport": "FUTBOL",
                 "category": "SELECCIONES", "llm_provider": "groq",
                 "published_at": self.reference.isoformat(),
-                "caption": "La FIFA confirmó la sede para el Mundial Femenino.",
+                "caption": "La FIFA confirmó la sede para el Mundial masculino.",
             }
             with patch.object(editorial, "ROOT", root), \
                  patch.object(editorial, "QUEUE", queue_path), \
