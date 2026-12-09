@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -19,27 +19,28 @@
         100,
         85
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2206
+        2206,
+        1900
       ],
       "quality": [
-        85
+        85,
+        100
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -75,6 +76,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -131,7 +133,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -170,7 +171,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -245,27 +247,6 @@
     }
   },
   "cache": {
-    "0cc64f8f58d621ca79fae70e": {
-      "at": 1796519060,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Emma Hayes bajo fuego tras vencer a México",
-        "caption": "Emma Hayes, entrenadora de la selección femenina de Estados Unidos, dirigió al USWNT a una victoria sobre México en el Campeonato Concacaf W. El triunfo calmó momentáneamente la presión, pero analistas y aficionados señalaron que la actuación dejó al descubierto deficiencias que podrían costar en la Copa del Mundo 2027. Según ESPN, la escasa solidez defensiva y la falta de creatividad ofensiva son los principales puntos críticos que el cuerpo técnico deberá corregir antes del torneo mundial.",
-        "visual_subject": "Emma Hayes",
-        "personas": [
-          "Emma Hayes"
-        ],
-        "clubes": [
-          "United States women's national team",
-          "Mexico women's national team"
-        ],
-        "competicion": [
-          "Concacaf W Championship"
-        ],
-        "ciudad": ""
-      }
-    },
     "6f2784dfc2ce6505c22845a6": {
       "at": 1796528239,
       "provider": "cloudflare",
@@ -5026,6 +5007,27 @@
           "Boston",
           "Atlanta"
         ]
+      }
+    },
+    "6c1c70ad54b55f6b0ead2c0d": {
+      "at": 1796797919,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Victor Wembanyama lidera a los Spurs a la final del NBA Cup",
+        "caption": "Victor Wembanyama, de los San Antonio Spurs, anotó 35 puntos al derrotar a los Memphis Grizzlies. El alero marcó 20 puntos en el primer cuarto y lideró una victoria por 109-91. Con este triunfo, los Spurs se clasifican al partido final del NBA Cup.",
+        "visual_subject": "Victor Wembanyama",
+        "personas": [
+          "Victor Wembanyama"
+        ],
+        "clubes": [
+          "Spurs",
+          "Grizzlies"
+        ],
+        "competicion": [
+          "NBA Cup"
+        ],
+        "ciudad": []
       }
     }
   }
