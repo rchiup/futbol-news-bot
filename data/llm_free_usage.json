@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 14,
+      "attempts": 30,
+      "success": 15,
       "failures": 1,
       "latencies_ms": [
         2206,
@@ -90,7 +90,8 @@
         2368,
         5393,
         2167,
-        2431
+        2431,
+        1904
       ],
       "quality": [
         85,
@@ -106,6 +107,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 14,
@@ -147,11 +149,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -190,7 +191,8 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -357,26 +359,6 @@
     }
   },
   "cache": {
-    "11204669f4642829dfcd3e7d": {
-      "at": 1796595229,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jorge Almirón asiste a misa en la previa de la semi",
-        "caption": "Jorge Almirón, entrenador de Central, estuvo presente en la misa del padre Ignacio en la antesala del duelo contra Boca. El encuentro se disputará en el Gigante de Arroyito. La visita del entrenador canalla generó interés en la previa del partido. Almirón busca llevar a su equipo a la final.",
-        "visual_subject": "Jorge Almirón",
-        "personas": [
-          "Jorge Almirón",
-          "padre Ignacio"
-        ],
-        "clubes": [
-          "Central",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "cf2184402b8fd27373770a29": {
       "at": 1796595854,
       "provider": "cloudflare",
@@ -5119,6 +5101,24 @@
         ],
         "competicion": "Torneo Clausura",
         "ciudad": "Rosario"
+      }
+    },
+    "f2c09012199389e5be0d284e": {
+      "at": 1796860421,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Madison Keys descarta Australian Open 2027",
+        "caption": "Madison Keys, la tenista estadounidense, confirmó que no jugará el Australian Open 2027. La decisión llega en medio de un receso que la jugadora tomó tras una temporada irregular y sin resultados destacados. Según el comunicado, Keys prefiere enfocarse en su recuperación física y mental antes de volver a los grandes escenarios. Analistas de la ATP señalan que su ausencia podría costarle puntos importantes en el ranking y abrir oportunidades a otras rivales.",
+        "visual_subject": "Madison Keys",
+        "personas": [
+          "Madison Keys"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open"
+        ],
+        "ciudad": []
       }
     }
   }
