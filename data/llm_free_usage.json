@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 14,
       "failures": 1,
       "latencies_ms": [
@@ -108,20 +108,22 @@
         100,
         85
       ],
-      "rejections": 13,
-      "last_error": "http_429",
+      "rejections": 14,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796858933
     },
     "gemini": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 6,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         19453,
         3727,
-        884
+        884,
+        833
       ],
       "quality": [
+        85,
         85,
         85,
         85
@@ -145,11 +147,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -188,14 +189,14 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -234,6 +235,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -355,39 +357,6 @@
     }
   },
   "cache": {
-    "3c4342c96bdde6d756cc3341": {
-      "at": 1796594989,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Troy Deeney elige su equipo de la semana",
-        "caption": "Troy Deeney, comentarista de la BBC, ha elegido su equipo y entrenador de la semana en la Premier League. Entre sus elecciones se encuentran Caoimhin Kelleher, Semi Ajayi y Gabriel. Deeney destaca el rendimiento de estos jugadores en los partidos recientes. También incluye a Mauricio Pochettino como entrenador de la semana por su capacidad para manejar la situación y llevar a su equipo a la victoria.",
-        "visual_subject": "Troy Deeney",
-        "personas": [
-          "Troy Deeney",
-          "Caoimhin Kelleher",
-          "Semi Ajayi",
-          "Gabriel",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Brentford",
-          "Hull",
-          "Arsenal",
-          "Brighton",
-          "Sunderland",
-          "Chelsea",
-          "Everton",
-          "Manchester United",
-          "Leeds",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "11204669f4642829dfcd3e7d": {
       "at": 1796595229,
       "provider": "cloudflare",
@@ -5131,6 +5100,25 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "e009a421e1900b863fde6ea6": {
+      "at": 1796860115,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jorge Almirón recupera a un volante clave para la final ante River",
+        "caption": "Jorge Almirón cuenta con el regreso de un mediocampista fundamental en Rosario Central a pocos días de la definición del Torneo Clausura. El entrenador argentino recupera a una pieza trascendental en su esquema táctico tras superar sus problemas físicos. Esta vuelta al equipo titular entrega una alternativa necesaria para enfrentar el duelo decisivo contra River Plate.",
+        "visual_subject": "Jorge Almirón",
+        "personas": [
+          "Jorge Almirón"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "River Plate"
+        ],
+        "competicion": "Torneo Clausura",
+        "ciudad": "Rosario"
       }
     }
   }
