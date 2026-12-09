@@ -164,14 +164,46 @@ def audience_priority(item):
     decisive = bool(re.search(r"\b(?:grand prix|super bowl|world series|stanley cup|nba finals|nocaut|knockout|playoffs?|titulo mundial|world title)\b", t))
     return min(100, 25*decisive + 35*local + 25*star + 25*event + 20*impact + (25 if conflict and (local or star or event) else 0))
 
+def audience_focus(item):
+    """Growth focus: recognisable senior men's football, especially Chile and Argentina.
+    Use headline/title rather than incidental names buried in long source articles.
+    """
+    t = norm(" ".join(str(item.get(k) or "") for k in ("title", "headline")))
+    female = re.search(r"\b(?:futbol femenino|seleccion femenina|femenin[oa]s?|women|womens|women s|wsl|nwsl|liga f|femeni|feminino)\b", t)
+    youth = re.search(r"\b(?:sub ?(?:15|17|19|20|21|23)|under ?(?:17|19|20|21|23)|u(?:17|19|20|21|23)|juvenil)\b", t)
+    if female or youth or str(item.get("sport") or "FUTBOL").upper() not in {"FUTBOL", "FOOTBALL", "SOCCER"}:
+        return 0
+    chile = re.search(r"\b(?:colo colo|universidad de chile|universidad catolica|la roja|seleccion chilena|futbol chileno|campeonato nacional|cobreloa|coquimbo unido|ohiggins|o higgins|huachipato|palestino|union espanola|alexis sanchez|arturo vidal|pellegrini|felicevich|dario osorio|erick pulgar|marcelino nunez|ben brereton|gary medel|eduardo vargas|claudio bravo)\b", t)
+    argentina = re.search(r"\b(?:boca(?: juniors)?|river plate|river|racing club|san lorenzo|velez|estudiantes de la plata|rosario central|newell s|seleccion argentina|futbol argentino|scaloni|messi|di maria|julian alvarez|lautaro martinez|dibu martinez|carlos tevez|barros schelotto|riquelme|gallardo)\b", t)
+    global_team = re.search(r"\b(?:real madrid|barcelona|barca|manchester united|manchester city|liverpool|arsenal|chelsea|tottenham|bayern|psg|paris saint germain|juventus|inter milan|ac milan|atletico de madrid|atletico madrid|flamengo|palmeiras|corinthians|santos|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|jorginho|kimmich)\b", t)
+    tournament = re.search(r"\b(?:libertadores|champions league|mundial|world cup|copa america|sudamericana|premier league|clasico|superclasico)\b", t)
+    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol\w*|gan\w*|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record)\b", t)
+    if not meaningful and not item.get("match_result"):
+        return 0
+    if chile:
+        return 100
+    if argentina:
+        return 90
+    if global_team:
+        return 75
+    if tournament:
+        return 60
+    return 0
+
+
 def audience_allowed(item, platforms=editor_approval.PLATFORMS):
     priority = audience_priority(item)
-    # A verified sporting consequence is a second-tier candidate after the leaders.
-    return (priority >= 25 or editor_approval.approved(item, platforms)
+    if editor_approval.approved(item, platforms) or item.get("manual_requested"):
+        return True
+    # Apply the growth experiment to automatic selection for Instagram/TikTok.
+    # Preserve the existing broader YouTube policy and independent approvals.
+    if "youtube" not in platforms:
+        return audience_focus(item) >= 60
+    return (audience_focus(item) >= 60 or priority >= 25
             or (priority >= 20 and item.get("score", 0) >= MIN_PUBLISH_SCORE and sports_topic(item)))
 
 def audience_order(item, reference):
-    return (editor_approval.approved(item), audience_priority(item), novelty_priority(item, reference))
+    return (editor_approval.approved(item), audience_focus(item), audience_priority(item), novelty_priority(item, reference))
 
 
 def sufficient_delivery_score(item, platforms):
