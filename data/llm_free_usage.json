@@ -2,15 +2,10 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 37,
+      "attempts": 60,
+      "success": 42,
       "failures": 0,
       "latencies_ms": [
-        5273,
-        2934,
-        5200,
-        3791,
-        2648,
         3591,
         9196,
         4139,
@@ -35,14 +30,14 @@
         2551,
         3488,
         2776,
-        3374
+        3374,
+        5371,
+        2292,
+        2916,
+        4786,
+        2536
       ],
       "quality": [
-        85,
-        85,
-        85,
-        85,
-        100,
         85,
         85,
         85,
@@ -67,14 +62,19 @@
         100,
         85,
         100,
+        100,
+        85,
+        100,
+        100,
+        85,
         100
       ],
-      "rejections": 16,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
-      "success": 8,
+      "attempts": 19,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2206,
@@ -84,7 +84,8 @@
         3923,
         3843,
         2799,
-        3274
+        3274,
+        1949
       ],
       "quality": [
         85,
@@ -94,19 +95,17 @@
         85,
         85,
         85,
+        85,
         85
       ],
-      "rejections": 8,
+      "rejections": 10,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -143,6 +142,9 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -204,13 +206,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -233,6 +228,13 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
         "ok",
         "ok",
         "ok"
@@ -310,212 +312,6 @@
     }
   },
   "cache": {
-    "58825ce87e7d1f3ce84eb1a0": {
-      "at": 1796583499,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal empata con Tottenham y la carrera por el título pierde sentido",
-        "caption": "Arsenal, líder de la Premier League, empató 1-1 contra Tottenham en el derby del norte de Londres. El empate, cuarto consecutivo sin victoria del conjunto de Mikel Arteta, alimenta la percepción de que la lucha por el título 2026/27 carece de significado, según el análisis de Football365. A pesar de la ventaja en la tabla, la escasa producción ofensiva —solo un gol en cada uno de los últimos cuatro partidos— y la dependencia de jugadas a balón parado han generado críticas al estilo del equipo. El portero David Raya destacó con dos atajadas clave, pero la falta de creatividad sigue siendo el punto de discordia entre hinchas y analistas.",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "David Raya",
-          "Roberto De Zerbi",
-          "Jan Paul van Hecke",
-          "Luca Williams-Barnett",
-          "Sandro Tonali",
-          "James Maddison",
-          "Bruno Guimaraes",
-          "Antonin Kinsky"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham Hotspur",
-          "Manchester City",
-          "Liverpool",
-          "Chelsea",
-          "Brighton",
-          "Newcastle United",
-          "Brentford"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "318dc30fdcb80ec359c8d369": {
-      "at": 1796583794,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Eberechi Eze es criticado por desaparecer ante Tottenham",
-        "caption": "Rob Green criticó a Eberechi Eze por desaparecer en el partido ante Tottenham, mientras que Gary Neville cree que Arsenal estará contento con el empate. El partido terminó 1-1, con goles de Mohammed Kudus y Gabriel Magalhaes. Green destacó que Tottenham mostró su valía en el partido, mientras que Eze no tuvo un buen desempeño. Por otro lado, Neville considera que Arsenal es el equipo más contento con el resultado.",
-        "visual_subject": "Eberechi Eze",
-        "personas": [
-          "Eberechi Eze",
-          "Rob Green",
-          "Gary Neville",
-          "Mohammed Kudus",
-          "Gabriel Magalhaes"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "2fec09477d27ebc00e036f4b": {
-      "at": 1796584002,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal empata 1-1 con Tottenham y sigue liderando",
-        "caption": "Arsenal, dirigido por Mikel Arteta, empató 1-1 contra Tottenham en el clásico londinense. El gol de cada equipo dejó el marcador igualado, pero el resultado permite que el Gunners mantenga la primera posición de la Premier League. Sin embargo, el empate alimenta la polémica entre los hinchas, que cuestionan si el equipo merece seguir liderando tras no lograr la victoria. Mientras tanto, el Manchester City acortó la distancia a cuatro puntos, lo que intensifica la lucha por el título en las próximas jornadas.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "0beffd6b5a3e2c1c0693cb5d": {
-      "at": 1796584564,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho no garantiza a Mbappé para el choque de Champions contra Arsenal",
-        "caption": "José Mourinho, entrenador del Real Madrid, declaró que no puede dar garantías sobre la disponibilidad de Kylian Mbappé para el próximo choque de Champions League contra el Arsenal. El delantero francés sufrió un problema muscular que le impidió iniciar el empate 1-1 del domingo ante el Athletic Club. La duda sobre su presencia genera incertidumbre en la estrategia del conjunto blanco de cara al duelo europeo.",
-        "visual_subject": "José Mourinho",
-        "personas": [
-          "José Mourinho",
-          "Kylian Mbappé"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "Athletic Club"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "6910fa3f6b065e99d0558263": {
-      "at": 1796584568,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arteta deja fuera a Saliba y Arsenal empata 1-1",
-        "caption": "Mikel Arteta dejó fuera a William Saliba y su Arsenal se quedó sin la victoria ante el Tottenham, terminando 1-1. El gol de Mohammed Kudus al minuto 64 puso al Tottenham adelante, mientras que Gabriel igualó con un cabezazo de 74 minutos tras un tiro libre de Declan Rice. A pesar del empate, los gunners mantienen la ventaja de cuatro puntos sobre el Manchester City, lo que genera críticas entre la afición por la falta de contundencia del conjunto. Los seguidores de Arteta exigen una alineación más equilibrada, mientras la prensa señala la decisión de sacrificar a Saliba como un riesgo no justificado.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "William Saliba",
-          "Mohammed Kudus",
-          "Gabriel",
-          "Declan Rice",
-          "Roberto De Zerbi",
-          "Luca Williams-Barnett",
-          "James Maddison",
-          "Micky van de Ven",
-          "Jurriën Timber",
-          "Viktor Gyökeres",
-          "Dominc Solanke",
-          "Pedro Porro",
-          "Antonín Kinsky",
-          "David Raya",
-          "Martin Odegaard",
-          "Noni Madueke",
-          "Rodrigo Bentancur",
-          "Bruno Guimarães",
-          "Sandro Tonali",
-          "Riccardo Calafiori",
-          "Max Dowman"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
-    "413d20e225e42f7766a1ba29": {
-      "at": 1796584904,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Thomas Tuchel advierte doble jornada contra Israel en Euro 2028",
-        "caption": "Thomas Tuchel, director técnico de Inglaterra, advierte que su selección podría enfrentar a Israel en una doble jornada para la fase de clasificación al Euro 2028. El posible enfrentamiento surge de la ruta alternativa que depende del resultado de Inglaterra en los cuartos de final de la Nations League contra Noruega. Si avanza, el equipo quedará en el Grupo E con Suecia, Rumanía y Bielorrusia; de lo contrario, podría jugar contra Serbia, Israel o Estonia en el Grupo D. La perspectiva de un doble encuentro con Israel genera debate entre aficionados y expertos por los retos logísticos y de seguridad que implicaría. Mientras tanto, una alternativa más atractiva sería medirse contra el equipo de Graham Potter, Suecia, que llega en buena forma.",
-        "visual_subject": "Thomas Tuchel",
-        "personas": [
-          "Thomas Tuchel",
-          "Graham Potter",
-          "Ståle Solbakken"
-        ],
-        "clubes": [
-          "England",
-          "Israel",
-          "Sweden",
-          "Norway",
-          "Belarus",
-          "Romania",
-          "Serbia",
-          "Estonia",
-          "Scotland",
-          "Denmark",
-          "Switzerland",
-          "Latvia",
-          "Malta",
-          "Wales",
-          "Germany",
-          "Belgium",
-          "Georgia",
-          "Cyprus",
-          "Republic of Ireland",
-          "Spain",
-          "France",
-          "North Macedonia",
-          "Armenia",
-          "Northern Ireland",
-          "Netherlands",
-          "Portugal",
-          "Montenegro",
-          "Luxembourg",
-          "Lithuania"
-        ],
-        "competicion": [
-          "Euro 2028 qualifiers",
-          "Nations League"
-        ],
-        "ciudad": [
-          "Belfast"
-        ]
-      }
-    },
     "06b1da1849a104c80c6c5726": {
       "at": 1796585856,
       "provider": "cloudflare",
@@ -5103,6 +4899,183 @@
         "competicion": [
           "Liga Profesional",
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "d6d7c9e67b06c307bc16379a": {
+      "at": 1796858497,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Borja Sainz decide el partido a favor de Porto",
+        "caption": "Borja Sainz anotó en el minuto 89 para darle la victoria a Porto sobre Liverpool en Anfield. El equipo portugués necesitó de una remontada en los últimos minutos, ya que Florian Wirtz había anotado para Liverpool. Pepê también anotó para Porto en el minuto 80. Esta victoria es la primera de Porto en suelo inglés después de 26 intentos. La derrota es la segunda consecutiva para Liverpool, lo que les complica la clasificación en la Champions League.",
+        "visual_subject": "Borja Sainz",
+        "personas": [
+          "Borja Sainz",
+          "Florian Wirtz",
+          "Pepê",
+          "Andoni Iraola",
+          "Diogo Jota",
+          "Joe Gomez",
+          "Virgil van Dijk",
+          "Alexander Isak",
+          "Dominik Szoboszlai",
+          "Bradley Barcola",
+          "Diogo Costa",
+          "Lewis Koumas",
+          "Samu",
+          "Gabri Veiga",
+          "Jérémy Jacquet",
+          "Alisson",
+          "Ronald Araújo",
+          "Zaidu Sanusi",
+          "Jakub Kiwior",
+          "William Gomes",
+          "Alexis Mac Allister",
+          "Victor Froholdt",
+          "Pablo Rosario",
+          "Jan Bednarek"
+        ],
+        "clubes": [
+          "Porto",
+          "Liverpool",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "c59f2006519984f865b09b1e": {
+      "at": 1796858499,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal y Bayern deben trabajar para clasificar",
+        "caption": "Con solo dos jornadas de la fase de grupos por delante, la clasificación para los octavos de final de la Champions League comienza a definirse. El Arsenal y el Bayern Munich tienen trabajo por hacer para asegurar su paso a la siguiente ronda. La clasificación dependerá de los resultados de los próximos partidos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b965c5e682d775d884ecc39c": {
+      "at": 1796858522,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Porto remonta y vence a Liverpool",
+        "caption": "Porto anotó dos goles tardíos para remontar y vencer a Liverpool en la Champions League. Según el informe de BBC Sport, el partido terminó 1-2 a favor de Porto. Esta victoria significó una gran sorpresa en el torneo.",
+        "visual_subject": "Porto",
+        "personas": [],
+        "clubes": [
+          "Liverpool",
+          "Porto"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "05fe249ad5ac9d0399ca8ff7": {
+      "at": 1796858527,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool cae 2-1 ante Porto",
+        "caption": "El Liverpool sufrió una derrota inesperada ante el Porto por 2-1 en la Champions League. A pesar de que Florian Wirtz abrió el marcador en el minuto 60, el Porto remontó con goles de Pepê y Borja Sainz en los minutos 80 y 89. La derrota es un revés para el Liverpool, que ahora se encuentra en el séptimo lugar y con trabajo por hacer en los dos últimos partidos para evitar los playoffs. La victoria es la primera del Porto en suelo inglés en 25 visitas.",
+        "visual_subject": "Florian Wirtz",
+        "personas": [
+          "Florian Wirtz",
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Dominik Szoboszlai",
+          "Virgil van Dijk",
+          "Pepê",
+          "Borja Sainz",
+          "Trey Nyoni",
+          "Bradley Barcola",
+          "Hugo Ekitike",
+          "Cody Gakpo",
+          "Diogo Jota"
+        ],
+        "clubes": [
+          "Liverpool",
+          "FC Porto",
+          "Chelsea",
+          "Leeds"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "f3fa68f4df1f878e8639089b": {
+      "at": 1796858529,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "PSG iguala a Aston Villa con gol en el 88",
+        "caption": "Aston Villa estuvo cerca de lograr una victoria memorable, pero el Paris St-Germain anotó un gol en el minuto 88 para empatar 1-1 en Villa Park. De esta manera, el PSG mantiene su invicto en la fase de liga de la Champions League. El partido terminó con un marcador de 1-1, lo que significó un empate para ambos equipos.",
+        "visual_subject": "Ninguno",
+        "personas": [],
+        "clubes": [
+          "Aston Villa",
+          "Paris St-Germain"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Villa Park"
+        ]
+      }
+    },
+    "51680a7ab3309f0d9816032d": {
+      "at": 1796858531,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Tottenham lidera carrera por Gustavo Varela pese a precio disparado",
+        "caption": "Gustavo Varela, delantero portugués con 12 goles en Serie A, está en la mira de Tottenham Hotspur, que se posiciona como principal candidato a su fichaje. Los informes indican un valor entre 35 y 50 millones de euros y una cláusula de préstamo que obligaría al jugador a regresar a Monza tras la compra. Juventus, AC Milan, Inter, Arsenal, Chelsea, Manchester City, Newcastle, Sunderland, Barcelona y Borussia Dortmund también aparecen en la lista de interesados, lo que intensifica la disputa por el delantero. La diferencia de precios y la condición de préstamo generan dudas sobre la viabilidad del traspaso en el mercado de enero.",
+        "visual_subject": "Gustavo Varela",
+        "personas": [
+          "Gustavo Varela"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Juventus",
+          "AC Milan",
+          "Inter Milan",
+          "Arsenal",
+          "Chelsea",
+          "Manchester City",
+          "Newcastle United",
+          "Sunderland",
+          "Barcelona",
+          "Borussia Dortmund",
+          "Monza"
+        ],
+        "competicion": [
+          "Serie A",
+          "Premier League"
         ],
         "ciudad": []
       }
