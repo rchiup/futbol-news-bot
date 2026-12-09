@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 7,
+      "attempts": 15,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -12,7 +12,8 @@
         3097,
         3138,
         8641,
-        2798
+        2798,
+        5273
       ],
       "quality": [
         100,
@@ -21,7 +22,8 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -140,7 +142,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -179,6 +180,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -254,44 +256,6 @@
     }
   },
   "cache": {
-    "d34b09174dca2a15f9c6c275": {
-      "at": 1796541715,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Inter iguala 4-4 con Frosinone",
-        "caption": "Pio Esposito anotó un doblete para Inter, que igualó 4-4 con Frosinone en Serie A. Frosinone había tomado una ventaja de 4-1, pero Inter remontó con dos goles tardíos. El equipo remains tercero en la tabla, empatado con Roma. La igualdad ocurrió después de que Frosinone se pusiera arriba con goles de Farès Ghedjemis, Anthony Oyono, Tomas Bobcek y Alessio Zerbin.",
-        "visual_subject": "Pio Esposito",
-        "personas": [
-          "Pio Esposito",
-          "Farès Ghedjemis",
-          "Marcus Thuram",
-          "Anthony Oyono",
-          "Tomas Bobcek",
-          "Alessio Zerbin",
-          "Luis Henrique"
-        ],
-        "clubes": [
-          "Inter",
-          "Frosinone",
-          "Roma",
-          "Bayer Leverkusen",
-          "Mönchengladbach",
-          "Barcelona",
-          "Celta Vigo"
-        ],
-        "competicion": [
-          "Serie A",
-          "La Liga",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Milán",
-          "Frosinone",
-          "Barcelona"
-        ]
-      }
-    },
     "535a6d6b15bffa950fd695dd": {
       "at": 1796544445,
       "provider": "groq",
@@ -5053,6 +5017,31 @@
           "Liverpool"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "00f78ea6729219c07bf9c7d2": {
+      "at": 1796807993,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea puede revertir acuerdo de Garnacho con Aston Villa",
+        "caption": "Alejandro Garnacho se encuentra en limbo después de unirse a Aston Villa en préstamo desde Chelsea en la ventana de transferencia de verano. Aston Villa firmó a Garnacho en un préstamo por una temporada con una opción condicional de compra por alrededor de £43m. Sin embargo, Garnacho apenas ha jugado para el equipo de la Premier League al inicio de esta temporada. Según fuentes, Aston Villa quiere enviar a Garnacho de regreso a Chelsea en enero, pero esto se complica por la falta de una cláusula de salida para la ventana de transferencia de invierno. Chelsea puede tener que reconsiderar su expectativa de que Garnacho se quede en Aston Villa a largo plazo para proteger su valor y evitar una situación similar a la de Harvey Elliott con Liverpool.",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Unai Emery",
+          "Harvey Elliott"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa",
+          "Liverpool",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
