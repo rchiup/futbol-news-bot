@@ -2,14 +2,16 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2942,
-        2055
+        2055,
+        4201
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -113,7 +115,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -148,6 +149,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -226,27 +228,6 @@
     }
   },
   "cache": {
-    "63d283459936e4b8125f20c5": {
-      "at": 1796514510,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Doug Christie es despedido por los Kings tras 2-19",
-        "caption": "Doug Christie, entrenador de los Kings, fue despedido después de que el equipo iniciara la temporada con un récord de 2-19. La decisión, confirmada por fuentes de ESPN, se produce en medio del peor comienzo de la franquicia en la NBA. Mike Woodson asumirá como entrenador interino mientras la dirigencia busca una solución a largo plazo.",
-        "visual_subject": "Doug Christie",
-        "personas": [
-          "Doug Christie",
-          "Mike Woodson"
-        ],
-        "clubes": [
-          "Kings"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "c60e8020aa30412e05af0021": {
       "at": 1796515960,
       "provider": "groq",
@@ -5007,6 +4988,26 @@
         "competicion": [
           "Clausura"
         ],
+        "ciudad": []
+      }
+    },
+    "674273e821715bf6e181452b": {
+      "at": 1796779083,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cole Palmer y Morgan Rogers llevan a 12 mujeres a hotel",
+        "caption": "Cole Palmer y Morgan Rogers, jugadores del Chelsea, fueron a un hotel de lujo después de la goleada al Liverpool. El problema surgió en la recepción cuando no aceptaron una tarjeta de crédito de uno de ellos. La policía intervino en el incidente. La situación se desencadenó debido a un problema con el pago en el hotel.",
+        "visual_subject": "Cole Palmer y Morgan Rogers",
+        "personas": [
+          "Cole Palmer",
+          "Morgan Rogers"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
