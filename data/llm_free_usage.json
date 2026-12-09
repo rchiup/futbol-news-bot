@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
+      "attempts": 13,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -21,30 +21,31 @@
         85,
         85
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2206,
-        1900
+        1900,
+        5267
       ],
       "quality": [
         85,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -83,7 +84,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -138,7 +140,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -174,6 +175,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -250,29 +252,6 @@
     }
   },
   "cache": {
-    "6f2784dfc2ce6505c22845a6": {
-      "at": 1796528239,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River e Independiente se enfrentan en semis",
-        "caption": "River e Independiente juegan un clásico en el Monumental a las 19.00 hs. Mientras, en Rosario, Central y Boca chocan en un partido con gusto a revancha a las 22.00 hs. Los partidos definen las semifinales del Clausura.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Independiente",
-          "Central",
-          "Boca"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "6ee530373aa5ef9235754b8d": {
       "at": 1796539780,
       "provider": "groq",
@@ -5032,6 +5011,44 @@
         "competicion": [
           "Serie A",
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ab24e884d054fc028060cc07": {
+      "at": 1796807150,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gary Neville dice que Barcola e Isak llevarían a Arsenal a Champions",
+        "caption": "Gary Neville, leyenda del Manchester United, afirmó que el Arsenal solo necesita a Bradley Barcola y Alexander Isak, procedentes del Liverpool, para conquistar la Champions League rápidamente. El exjugador señaló que, pese a contar con una defensa sólida y un buen mediocampo, el equipo de Mikel Arteta ha mostrado falta de explosividad en ataque, evidenciada por cinco empates consecutivos en todas las competiciones. Neville añadió que la incorporación de delanteros como Barcola o Isak, junto a Bukayo Saka, podría transformar al conjunto londinense, que lidera la Premier League con cuatro puntos de ventaja sobre el Manchester City. Sin embargo, el propio Arsenal intentó reforzar su línea ofensiva el verano pasado, persiguiendo a Vinicius Junior, Morgan Rogers y Julian Alvarez, lo que muestra la incertidumbre sobre los fichajes necesarios.",
+        "visual_subject": "Gary Neville",
+        "personas": [
+          "Gary Neville",
+          "Bradley Barcola",
+          "Alexander Isak",
+          "Mikel Arteta",
+          "Bukayo Saka",
+          "Vinicius Junior",
+          "Morgan Rogers",
+          "Julian Alvarez",
+          "Kai Havertz",
+          "Viktor Gyokeres",
+          "Christos Tzolis",
+          "Eberechi Eze",
+          "Leandro Trossard"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Liverpool",
+          "Manchester United",
+          "Manchester City",
+          "Real Madrid",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
         ],
         "ciudad": []
       }
