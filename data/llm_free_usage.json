@@ -2,11 +2,10 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
-      "success": 33,
+      "attempts": 50,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        3097,
         3138,
         8641,
         2798,
@@ -35,10 +34,10 @@
         3538,
         4221,
         2726,
-        6616
+        6616,
+        2551
       ],
       "quality": [
-        100,
         85,
         85,
         100,
@@ -67,7 +66,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -100,7 +100,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -196,7 +196,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -235,7 +234,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -310,24 +310,6 @@
     }
   },
   "cache": {
-    "87005f221d55bcec33cd610e": {
-      "at": 1796579397,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Real Madrid empató con Athletic Bilbao",
-        "caption": "El Real Madrid igualó con el Athletic Bilbao y se distancia del líder Barcelona. El Merengue jugó con uno menos durante más de una hora. El resultado es un empate 2-2.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Real Madrid",
-          "Athletic Bilbao",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "2ce18035f039d8e59b425c83": {
       "at": 1796582254,
       "provider": "cloudflare",
@@ -5109,6 +5091,27 @@
         ],
         "ciudad": [
           "Múnich"
+        ]
+      }
+    },
+    "37235e3174d069c5becec79e": {
+      "at": 1796837929,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen muestra su Mercedes para Daytona",
+        "caption": "Max Verstappen ha presentado el diseño de su Mercedes-AMG GT3 para las 24 Horas de Daytona de 2027. El piloto de F1 competirá en la categoría GTD Pro del IMSA SportsCar Championship. La carrera se disputará del 28 al 31 de enero.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "24 Horas de Daytona",
+          "IMSA SportsCar Championship"
+        ],
+        "ciudad": [
+          "Daytona"
         ]
       }
     }
