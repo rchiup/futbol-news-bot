@@ -9,7 +9,13 @@ class PlatformStrategyTests(unittest.TestCase):
     def setUp(self):
         self.item={"id":"sample","headline":"El VAR cambia el resultado del partido","caption":"El árbitro revisó el penal en el VAR. La decisión llegó en el último minuto del partido.","sport":"FUTBOL"}
     def test_platform_caption(self):
-        self.assertIn("¿Te parece correcta",s.instagram_caption(self.item,self.item["caption"]))
+        question = "¿Decisión justa o un error que condiciona el partido?"
+        instagram = s.instagram_caption(self.item,self.item["caption"])
+        self.assertIn(question, instagram)
+        self.assertEqual(instagram.count(question), 1)
+        self.assertIn(self.item["caption"], instagram)
+        self.assertIn(question, s.crosspost_caption(self.item,self.item["caption"],"tiktok"))
+        self.assertEqual(s.instagram_caption(self.item, instagram), instagram)
         self.assertIn("#Futbol",s.crosspost_caption(self.item,self.item["caption"],"tiktok"))
         self.assertEqual(s.crosspost_caption(self.item,self.item["caption"],"youtube"),self.item["caption"])
     def test_sensitive(self):
