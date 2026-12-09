@@ -2,20 +2,22 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2942,
         2055,
         4201,
-        3097
+        3097,
+        3138
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -33,7 +35,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -130,7 +132,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -168,7 +169,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -243,28 +245,6 @@
     }
   },
   "cache": {
-    "0840031cb3adc03decd4720a": {
-      "at": 1796518965,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Raphinha ingresa al club de los 100 goles de Barcelona",
-        "caption": "Raphinha marcó dos goles en la victoria 4-1 sobre Celta Vigo y alcanzó los 100 goles con Barcelona. El entrenador Hansi Flick lo calificó de 'increíble'. Con este logro, Raphinha se une a un selecto grupo de jugadores que han alcanzado esta cifra con el club catalán. La victoria sobre Celta Vigo permitió a Barcelona sumar tres puntos importantes en la liga.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha",
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Celta Vigo"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "0cc64f8f58d621ca79fae70e": {
       "at": 1796519060,
       "provider": "groq",
@@ -5022,6 +5002,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8c7c685f41ea951c5d1e2e81": {
+      "at": 1796786513,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tatum lidera a Celtics con 7 triples",
+        "caption": "Jayson Tatum anotó 33 puntos y convirtió un récord personal de 7 triples en la temporada, llevando a los Boston Celtics a una victoria de 111-97 sobre los Atlanta Hawks el martes por la noche, avanzando así a la final de la NBA Cup. Con este resultado, los Celtics aseguran su participación en la próxima ronda. Tatum fue clave en el éxito de su equipo, demostrando su habilidad desde la línea de tres puntos. La victoria de los Celtics los coloca en una posición favorable para el próximo desafío.",
+        "visual_subject": "Jayson Tatum",
+        "personas": [
+          "Jayson Tatum"
+        ],
+        "clubes": [
+          "Boston Celtics",
+          "Atlanta Hawks"
+        ],
+        "competicion": [
+          "NBA Cup"
+        ],
+        "ciudad": [
+          "Boston",
+          "Atlanta"
+        ]
       }
     }
   }
