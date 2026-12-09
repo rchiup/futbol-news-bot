@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 9,
-      "failures": 0,
+      "attempts": 26,
+      "success": 12,
+      "failures": 1,
       "latencies_ms": [
         2206,
         1900,
@@ -85,7 +85,10 @@
         3843,
         2799,
         3274,
-        1949
+        1949,
+        2701,
+        2368,
+        5393
       ],
       "quality": [
         85,
@@ -96,23 +99,52 @@
         85,
         85,
         85,
+        85,
+        85,
+        85,
         85
       ],
-      "rejections": 10,
-      "last_error": "content_rejected"
+      "rejections": 13,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796858933
+    },
+    "gemini": {
+      "attempts": 5,
+      "success": 3,
+      "failures": 1,
+      "latencies_ms": [
+        19453,
+        3727,
+        884
+      ],
+      "quality": [
+        85,
+        85,
+        85
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected",
+      "blocked_until_utc": 0
+    },
+    "openrouter": {
+      "attempts": 2,
+      "success": 2,
+      "failures": 0,
+      "latencies_ms": [
+        17585,
+        24509
+      ],
+      "quality": [
+        85,
+        85
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -145,18 +177,20 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796858933
     },
     "gemini": {
       "recent": [
-        "ok",
-        "rej",
-        "err",
-        "err",
-        "err",
         "err",
         "ok",
         "ok",
@@ -190,6 +224,11 @@
         "ok",
         "err",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err",
         "rej",
         "ok"
       ],
@@ -246,8 +285,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -283,6 +320,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -312,195 +351,6 @@
     }
   },
   "cache": {
-    "06b1da1849a104c80c6c5726": {
-      "at": 1796585856,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jan Paul van Hecke lidera los fichajes de la Premier",
-        "caption": "Jan Paul van Hecke, defensor de Tottenham Hotspur, es el fichaje más destacado de la Premier League esta temporada, según las calificaciones de WhoScored. Van Hecke ha sido casi ever-presente para Spurs en la liga y ha anotado dos goles. El defensor holandés tiene una calificación de 7.32, lo que lo convierte en el fichaje más alto de la temporada. Su rendimiento ha sido clave para el equipo, que ha tenido un buen comienzo de temporada.",
-        "visual_subject": "Jan Paul van Hecke",
-        "personas": [
-          "Jan Paul van Hecke"
-        ],
-        "clubes": [
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c057b6a0da2bb7ab4641c57d": {
-      "at": 1796586223,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Hein bate récord argentino en Mundial de Pekín",
-        "caption": "Hein, nadadora de Campana, cerró su histórica participación en el Mundial de Pekín batiendo otro récord argentino. Junto a sus compañeras Macarena Ceballos, Cecilia Dieleke y Malena Santillán, la selección argentina logró el mejor tiempo nacional en la posta femenina 4x100 combinados, 4 m 03 s 10. Con esa marca superaron la anterior de 2014, consolidando una actuación sobresaliente para el equipo en la competición.",
-        "visual_subject": "Hein",
-        "personas": [
-          "Hein",
-          "Macarena Ceballos",
-          "Cecilia Dieleke",
-          "Malena Santillán"
-        ],
-        "clubes": [
-          "Campana"
-        ],
-        "competicion": [
-          "Mundial de Pekín",
-          "posta femenina 4x100 combinados"
-        ],
-        "ciudad": [
-          "Pekín"
-        ]
-      }
-    },
-    "0bde827a9b956bf6769232ec": {
-      "at": 1796588091,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Simeone arranca con Giuliano en el Atlético",
-        "caption": "Giuliano Simeone es titular en el partido de Atlético Madrid contra Betis por LaLiga. Julián Álvarez y Cuti Romero esperan en el banco, mientras que Valentín Gómez es suplente en la visita. El partido es transmitido en vivo por Olé.",
-        "visual_subject": "Giuliano Simeone",
-        "personas": [
-          "Giuliano Simeone",
-          "Julián Álvarez",
-          "Cuti Romero",
-          "Valentín Gómez"
-        ],
-        "clubes": [
-          "Atlético Madrid",
-          "Betis"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
-    "b3d8b57dd33f3f1cf6775065": {
-      "at": 1796589384,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pedri se pierde el choque Barcelona‑Manchester City por lesión de ingle",
-        "caption": "Pedri, centrocampista de Barcelona, quedará fuera del partido de Champions League contra el Manchester City programado para el martes. El jugador sufrió una molestia en la ingle durante la victoria del sábado ante el Celta Vigo, lo que obligó al cuerpo técnico a descartarlo. Su ausencia deja al conjunto catalán sin una de sus piezas clave en el mediocampo, generando dudas sobre la alineación que empleará Pep Guardiola.",
-        "visual_subject": "Pedri",
-        "personas": [
-          "Pedri"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City",
-          "Celta Vigo"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5d83203b49ce653cf152154f": {
-      "at": 1796590429,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca sufre contratiempo horas antes de partido",
-        "caption": "El plantel de Boca espera en el hotel de su concentración en Rosario, antes de jugar por las semifinales del Clausura. El Xeneize se prepara para enfrentar a Central. El contratiempo podría afectar la preparación del equipo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
-    "09613b6bfec7ce6d94a5b366": {
-      "at": 1796591266,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal empata en derby y sus aspiraciones se debilitan",
-        "caption": "Arsenal quedó emparejado en el derby del Norte de Londres, manteniendo su posición en la tabla sin sumar los tres puntos que necesitaba para seguir como candidato al título. El empate abre una ventana para los rivales, aunque los analistas señalan que ningún equipo parece capaz de presionar seriamente a los gunners en la presente campaña. La falta de un rival claro deja a los aficionados divididos entre la esperanza de una remontada y la realidad de un camino cada vez más estrecho.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
-    "0b0f047935d541cc4eb3a5fd": {
-      "at": 1796592575,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hinchas de River prefieren a Boca en la final",
-        "caption": "Los fanáticos de River Plate expresaron su preferencia por enfrentar a Boca Juniors en la final del Clausura, según una consulta realizada por Olé en la previa de la semifinal contra Independiente. La posibilidad de un superclásico en la definición del torneo generó expectación entre los hinchas. La semifinal se disputará en el Monumental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Independiente"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
-    "b7c4b4f9dafe365845550767": {
-      "at": 1796592942,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mikel Arteta bajo críticas tras empatar 1-1 con Tottenham",
-        "caption": "Mikel Arteta, entrenador del Arsenal, recibió críticas tras empatar 1-1 con Tottenham en el derby de norte de Londres. Gabriel anotó de cabeza en los minutos finales para anular el gol espectacular de Mohammed Kudus y asegurar el punto. A pesar de cuatro partidos sin victoria, los Gunners siguen cuatro puntos por encima del Manchester City y siguen favoritos al título. Los críticos señalan la falta de contundencia y ponen en duda la estrategia y los fichajes de Arteta, mientras que sus seguidores defienden la resiliencia que les permitió mantener la corona tras la era de Guardiola y Klopp.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Gabriel",
-          "Mohammed Kudus",
-          "Declan Rice",
-          "Enzo Maresca",
-          "Pep Guardiola",
-          "Jurgen Klopp"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham Hotspur",
-          "Manchester City",
-          "Liverpool",
-          "Brighton",
-          "Brentford",
-          "Bournemouth",
-          "Leeds United",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "d5b03a716773f634b0429239": {
       "at": 1796593274,
       "provider": "cloudflare",
@@ -5078,6 +4928,210 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "0889c2d9855a5be513f83142": {
+      "at": 1796858755,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Palmeiras vence 2-1 a Toluca y avanza a final",
+        "caption": "Palmeiras, club brasileño, venció 2-1 a Toluca de México en la Copa Intercontinental, asegurando el título del \"Derby of the Americas\". El gol de la victoria llegó en la segunda mitad, dejando al conjunto mexicano sin posibilidad de respuesta y permitiendo al equipo paulista avanzar un paso más hacia la final del torneo. Con este triunfo, Palmeiras se posiciona entre los favoritos para disputar la final, mientras Toluca deberá revaluar su desempeño en la fase de grupos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Toluca"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": []
+      }
+    },
+    "489cbfe789e34f42e88e82ae": {
+      "at": 1796858777,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Porto derrota a Liverpool y complica el futuro de Mac Allister",
+        "caption": "Porto venció a Liverpool en una jornada marcada por el homenaje a Diogo Jota, sumando su tercera victoria consecutiva en la Champions League. Este resultado frena las aspiraciones del equipo inglés de clasificar directamente a los octavos de final. Alexis Mac Allister fue titular en la caída de su escuadra, que ahora deberá ajustar piezas para asegurar su lugar en la siguiente fase del torneo continental.",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Diogo Jota",
+          "Alexis Mac Allister",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Porto",
+          "Liverpool"
+        ],
+        "competicion": "Champions League",
+        "ciudad": ""
+      }
+    },
+    "d7e421947580f5b83c0e90e0": {
+      "at": 1796858784,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Maximilian Beier lidera la remontada de Borussia Dortmund ante Inter",
+        "caption": "Maximilian Beier anotó en el quinto minuto de descuento para sellar el triunfo 2-1 de Borussia Dortmund sobre Inter en la Champions League. El equipo alemán revirtió el marcador inicial de Federico Dimarco gracias a un penal convertido por Serhou Guirassy en la segunda mitad. Con este resultado, el conjunto italiano pierde terreno en la fase de liga, mientras que los locales consolidan su rendimiento en casa tras un encuentro disputado hasta el final.",
+        "visual_subject": "Maximilian Beier",
+        "personas": [
+          "Maximilian Beier",
+          "Federico Dimarco",
+          "Serhou Guirassy"
+        ],
+        "clubes": [
+          "Borussia Dortmund",
+          "Inter"
+        ],
+        "competicion": "Champions League",
+        "ciudad": ""
+      }
+    },
+    "f21a6aefb20199350950c502": {
+      "at": 1796858805,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Un brasileño calificó a Nico Paz como estrella mundial",
+        "caption": "Nico Paz, volante de la Selección Argentina que juega en el Como, recibió elogios de un brasileño por su buen nivel actual. El brasileño calificó a Nico Paz como una estrella mundial y un jugador diferencial, según el titular publicado por Olé Argentina. Nico Paz sigue recibiendo elogios por su rendimiento con el Como, según el resumen de la nota de Olé Argentina.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Como"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "54d5187021f7441cc01a7834": {
+      "at": 1796858807,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Conmebol confirma fecha del sorteo de la fase 1 de la Libertadores",
+        "caption": "Conmebol confirmó la fecha del sorteo de la fase 1 del certamen continental 2027, según anunció la organización La Gloria Eterna. El sorteo definirá los emparejamientos de las etapas preliminares y los clubes argentinos se mostraron atentos a la información. Aunque no se reveló el día exacto, la confirmación permite a los equipos planificar sus plantillas y logística para la próxima campaña.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Libertadores 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "d1e3d6c5c7aeb174cf8af269": {
+      "at": 1796858813,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal descarta a Vinicius Jr como objetivo de fichaje",
+        "caption": "Vinicius Jr, extremo del Real Madrid y la selección de Brasil, ha sido descartado por Arsenal como objetivo de fichaje. El club londinense anunció que buscará un nuevo extremo izquierdo en la ventana de enero, tras decidir no seguir persiguiendo al brasileño de 26 años. Mientras tanto, Manchester United está abierto a renovar a Harry Maguire, Lisandro Martínez y Luke Shaw, y el técnico del AC Milan, Rubén Amorim, busca superar al United fichando al lateral izquierdo David Raum. Otros rumores incluyen a Juventus por Rayan Ait‑Nouri y a Hull City por Alisson Santana.",
+        "visual_subject": "Vinicius Jr",
+        "personas": [
+          "Vinicius Jr",
+          "Harry Maguire",
+          "Lisandro Martínez",
+          "Luke Shaw",
+          "Rubén Amorim",
+          "David Raum",
+          "Rayan Ait‑Nouri",
+          "Tyrick Mitchell",
+          "Cristhian Mosquera",
+          "Dario Osorio",
+          "Lesley Ugochukwu",
+          "Antony",
+          "Alisson Santana",
+          "Marlon Gomes",
+          "Bruno Fernandes"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "Manchester United",
+          "AC Milan",
+          "Juventus",
+          "Manchester City",
+          "Crystal Palace",
+          "Burnley",
+          "Everton",
+          "Galatasaray",
+          "Hull City",
+          "Shakhtar Donetsk",
+          "Newcastle",
+          "Real Betis",
+          "Lazio",
+          "Como",
+          "Fenerbahce",
+          "Inter Milan",
+          "Benfica",
+          "Saudi Pro League",
+          "RB Leipzig",
+          "Midtjylland"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Bundesliga",
+          "Saudi Pro League"
+        ],
+        "ciudad": []
+      }
+    },
+    "8e54376a4847847da7c561ec": {
+      "at": 1796858839,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Julian Ward es advertido por posible error de 31 millones de libras",
+        "caption": "Julian Ward, director deportivo de Liverpool, fue advertido por un posible error de 31 millones de libras tras la derrota ante Porto en Anfield. Trey Nyoni fue el mejor jugador en la cancha y Owen Hargreaves lo calificó de impecable, pero no pudo cubrir el mediocampo. Alexis Mac Allister fue culpable del empate de Pepe y Dominik Szoboszlai retrocedió en la jugada del gol del triunfo de Borja Sainz. Steven Gerrard había cuestionado tras la derrota ante Chelsea que Mac Allister y Szoboszlai sean la pareja ideal para todos los partidos.",
+        "visual_subject": "Julian Ward",
+        "personas": [
+          "Julian Ward",
+          "Trey Nyoni",
+          "Owen Hargreaves",
+          "Alexis Mac Allister",
+          "Dominik Szoboszlai",
+          "Pepe",
+          "Borja Sainz",
+          "Steven Gerrard"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f94eec8a373a1d5f4de0f2c7": {
+      "at": 1796858840,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jugador de Boca busca definir su futuro tras finalizar su préstamo",
+        "caption": "El futbolista de Boca Juniors regresa al club tras completar una temporada a préstamo donde disputó 29 partidos y marcó tres goles. El jugador manifestó su intención de conversar con el técnico Rodolfo Arruabarrena para definir su continuidad en el plantel. Su retorno ofrece una alternativa necesaria para el entrenador, quien cuenta con pocas variantes en esa posición específica del campo de juego.",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Liga Profesional de Fútbol"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
