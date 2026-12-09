@@ -55,7 +55,7 @@ def snapshot(reference, session=requests, calendar_path=None):
                     status = comp.get("status", {}).get("type", {})
                     key = ("ucl-final-" if league=="uefa.champions" else "football-final-"+league+"-")+str(event["id"])
                     fixtures.append({"id":key,"league":label,"kickoff":kickoff.isoformat(),"state":status.get("name"),"teams":rows})
-                    if status.get("name") not in FINALS or any(t["score"] is None for t in rows):
+                    if status.get("name") not in FINALS or status.get("completed") is False or any(t["score"] is None for t in rows):
                         continue
                     if not timedelta(0) <= reference-kickoff <= timedelta(hours=8):
                         continue
@@ -96,8 +96,8 @@ def snapshot(reference, session=requests, calendar_path=None):
         tmp.replace(path)
     return cards
 
-def results(reference, session=requests):
-    return snapshot(reference, session=session)
+def results(reference, session=requests, calendar_path=None):
+    return snapshot(reference, session=session, calendar_path=calendar_path)
 
 def render(item, destination, brand):
     im = _original_background((88,212,234)).convert("RGB")
