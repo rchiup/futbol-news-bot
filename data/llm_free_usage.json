@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 33,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         85
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 16,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2206,
@@ -83,11 +83,13 @@
         3392,
         3923,
         3843,
-        2799
+        2799,
+        3274
       ],
       "quality": [
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -102,7 +104,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -140,6 +141,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -194,7 +196,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -233,6 +234,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -308,45 +310,6 @@
     }
   },
   "cache": {
-    "1ef4e53851210de4a4e96cb8": {
-      "at": 1796579284,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Dean Huijsen rescata un punto para el Real Madrid",
-        "caption": "Dean Huijsen anotó el gol del empate para el Real Madrid, que jugó con diez hombres después de la expulsión de Aurélien Tchouaméni. El Athletic Club había tomado la ventaja con un gol de Aymeric Laporte, pero Huijsen igualó el marcador cinco minutos después. El resultado deja al Real Madrid en segundo lugar, ocho puntos por detrás del líder Barcelona. La expulsión de Tchouaméni ocurrió en el minuto 33 después de una revisión por VAR.",
-        "visual_subject": "Dean Huijsen",
-        "personas": [
-          "Dean Huijsen",
-          "Aurélien Tchouaméni",
-          "Aymeric Laporte",
-          "Yuri Berchiche",
-          "Arda Güler",
-          "Alex Berenguer",
-          "Oihan Sancet",
-          "Thibaut Courtois",
-          "Nico Williams",
-          "Antonio Rüdiger",
-          "Unai Simón",
-          "Iñaki Williams",
-          "Jude Bellingham",
-          "Hugo Rincón",
-          "Robert Navarro",
-          "Kylian Mbappé",
-          "Carlos Espí"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Athletic Club",
-          "Barcelona",
-          "Celta Vigo"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "87005f221d55bcec33cd610e": {
       "at": 1796579397,
       "provider": "cloudflare",
@@ -5123,6 +5086,29 @@
         "ciudad": [
           "Doha",
           "Brasil"
+        ]
+      }
+    },
+    "03d9b3d5760cf13b7a9a76b4": {
+      "at": 1796837631,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern Munich arriesga quedarse fuera de la Champions por lesiones",
+        "caption": "Bayern Munich está en una situación crítica al ver amenazada su clasificación directa a los octavos de final de la Champions League. El gigante bávaro juega sin varias de sus figuras, entre ellas los problemas en el arco que debilitan su defensa. La delicada situación de Musiala y la renovación pendiente de Olise aumentan la incertidumbre interna. Estos problemas alimentan rumores de conflictos internos y ponen en riesgo el semestre del club.",
+        "visual_subject": "",
+        "personas": [
+          "Musiala",
+          "Olise"
+        ],
+        "clubes": [
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Múnich"
         ]
       }
     }
