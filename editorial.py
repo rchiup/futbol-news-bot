@@ -178,11 +178,14 @@ def audience_focus(item):
     global_team = re.search(r"\b(?:real madrid|barcelona|barca|manchester united|manchester city|liverpool|arsenal|chelsea|tottenham|bayern|psg|paris saint germain|juventus|inter milan|ac milan|atletico de madrid|atletico madrid|flamengo|palmeiras|corinthians|santos|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|jorginho|kimmich)\b", t)
     tournament = re.search(r"\b(?:libertadores|champions league|mundial|world cup|copa america|sudamericana|premier league|clasico|superclasico)\b", t)
     meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol\w*|gan\w*|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record)\b", t)
+    if item.get("fixture_final"):
+        label = item.get("competition_label", "")
+        return 100 if label in {"Liga Argentina", "Copa Argentina"} else 90 if label == "Liga Chilena" else 80
     if not meaningful and not item.get("match_result"):
         return 0
-    if chile:
-        return 100
     if argentina:
+        return 100
+    if chile:
         return 90
     if global_team:
         return 75
@@ -203,7 +206,7 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
             or (priority >= 20 and item.get("score", 0) >= MIN_PUBLISH_SCORE and sports_topic(item)))
 
 def audience_order(item, reference):
-    return (editor_approval.approved(item), audience_focus(item), audience_priority(item), novelty_priority(item, reference))
+    return (editor_approval.approved(item), bool(item.get("fixture_final")), audience_focus(item), audience_priority(item), novelty_priority(item, reference))
 
 
 def sufficient_delivery_score(item, platforms):
@@ -977,7 +980,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
         known = {x.get("id") for x in queue}
         for feed in (scorecards, tennis_scorecards):
             try:
-                for match in feed.results(reference.astimezone(PUBLISH_TZ)):
+                matches = (feed.snapshot(reference.astimezone(PUBLISH_TZ), calendar_path=QUEUE.parent / "match_calendar.json")
+                           if feed is scorecards else feed.results(reference.astimezone(PUBLISH_TZ)))
+                for match in matches:
                     if match["id"] not in known:
                         match["queued_at"] = iso(reference)
                         queue.append(match)
