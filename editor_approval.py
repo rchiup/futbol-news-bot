@@ -81,5 +81,7 @@ def allowed(row, platform, reference, synced=True):
         return False
     if action(row,platform)=="approve":
         return True
+    if row.get("fixture_final") and row.get("match_result"):
+        return True  # Verified final scores are time-sensitive; explicit rejects still win.
     ready = dt(row.get("editor_ready_at"))
     return bool(ready and reference-ready >= timedelta(hours=1))
