@@ -2,7 +2,7 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 21,
       "failures": 0,
       "latencies_ms": [
@@ -51,32 +51,33 @@
         85,
         85
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 8,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2206,
         1900,
-        5267
+        5267,
+        3392
       ],
       "quality": [
         85,
         100,
+        85,
         85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -115,6 +116,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -171,7 +173,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -207,7 +208,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -282,30 +284,6 @@
     }
   },
   "cache": {
-    "1e52de8df812535b06248c18": {
-      "at": 1796564845,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola no considera a Endo",
-        "caption": "Andoni Iraola, entrenador de Liverpool, no considera a Wataru Endo según James Pearce. En su lugar, el equipo está siguiendo de cerca a Lamine Camara de Monaco. Pearce afirma que Iraola no tiene intención de mantener a Endo o a Federico Chiesa, y que la prioridad es reforzar el medio campo. Camara había sido vinculado a Chelsea en el pasado, pero el traspaso no se concretó.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Wataru Endo",
-          "Lamine Camara",
-          "James Pearce",
-          "Jamie Carragher"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Monaco",
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c3d50b1d78ea5eaaba941f6d": {
       "at": 1796567159,
       "provider": "cloudflare",
@@ -5034,6 +5012,44 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "0fcd66348ecc4cd116679b9d": {
+      "at": 1796818621,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Steve Nicol denuncia prohibición de alcohol a Celtic en 1986",
+        "caption": "Steve Nicol, exmediocampista de Liverpool, recordó que durante el vuelo compartido a Dubai en 1986 los jugadores del Celtic tenían prohibido beber alcohol mientras sus compañeros ingleses no lo estaban. El avión sufrió una avería en el motor y realizó un aterrizaje de emergencia en Bahréin, quedando ocho horas varados. Kenny Dalglish minimizó el incidente, pero el vicepresidente del Celtic, Kevin Kelly, expresó su alivio por la seguridad de los jugadores. El episodio vuelve a generar debate sobre el trato desigual entre los equipos en aquel viaje.",
+        "visual_subject": "Steve Nicol",
+        "personas": [
+          "Steve Nicol",
+          "Kenny Dalglish",
+          "Peter Robinson",
+          "Kevin Kelly",
+          "Danny McGrain",
+          "Paul McStay",
+          "Roy Aitken",
+          "Alan McInally",
+          "Mo Johnston",
+          "Alan Hansen",
+          "Ian Rush",
+          "Bruce Grobbelaar"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Celtic",
+          "Dundee",
+          "Watford",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Dubai Super Cup"
+        ],
+        "ciudad": [
+          "Dubai",
+          "Bahréin"
+        ]
       }
     }
   }
