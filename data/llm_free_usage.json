@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 9,
+      "attempts": 17,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -14,7 +14,8 @@
         8641,
         2798,
         5273,
-        2934
+        2934,
+        5200
       ],
       "quality": [
         100,
@@ -24,6 +25,7 @@
         85,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -144,7 +146,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -181,6 +182,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -258,32 +260,6 @@
     }
   },
   "cache": {
-    "6641cae00afcd434a7fbdd85": {
-      "at": 1796546494,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Joe Cole nombra a Moises Caicedo mejor del mundo",
-        "caption": "Joe Cole, exjugador del Chelsea, declaró que Moises Caicedo es el mejor del mundo en su posición tras la victoria 3-0 del Chelsea sobre Liverpool. Caicedo, que volvió a su rol de mediocentro, abrió el marcador de cabeza y fue nombrado jugador del partido. El elogio del comentarista provocó reacciones entre aficionados y analistas, que debatieron si la valoración estaba justificada. El técnico Xabi Alonso también resaltó la influencia de Caicedo, señalando que su llegada al medio campo cambió el juego y reforzó la defensa.",
-        "visual_subject": "Moises Caicedo",
-        "personas": [
-          "Joe Cole",
-          "Moises Caicedo",
-          "Xabi Alonso",
-          "Andoni Iraola",
-          "Emmanuel Emegha",
-          "Estevao"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "c622ec3a69aec77f53c696b4": {
       "at": 1796547325,
       "provider": "cloudflare",
@@ -5024,6 +5000,33 @@
           "Central"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b87d968d74c9fd71bffa8e56": {
+      "at": 1796809303,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool podría vender a Szoboszlai al Real Madrid",
+        "caption": "Dominik Szoboszlai podría dejar Liverpool para unirse al Real Madrid en enero si el equipo inglés logra fichar a sus objetivos. Szoboszlai ha tenido un rendimiento irregular en Liverpool, especialmente en su posición en el mediocampo. El entrenador Andoni Iraola defiende al jugador, argumentando que la crítica es normal en los grandes clubes cuando no se obtienen buenos resultados. Mientras tanto, se informa que el Real Madrid está interesado en fichar a Szoboszlai y que Liverpool podría vender si encuentra un reemplazo adecuado, como el mediocampista de Monaco Lamine Camara.",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Dominik Szoboszlai",
+          "Andoni Iraola",
+          "Lamine Camara"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "Monaco",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
         "ciudad": []
       }
     }
