@@ -162,7 +162,7 @@ def audience_priority(item):
         return 100
     conflict = bool(re.search(r"\b(?:polem\w*|controvers\w*|escandal\w*|critica\w*|criticiz\w*|denunc\w*|acus\w*|arbitr\w*|referee|var|expuls\w*|sancion\w*|despid\w*|destit\w*|sacked|boicot\w*|rechaz\w*|enfrentamiento|disput\w*)\b", t))
     decisive = bool(re.search(r"\b(?:grand prix|super bowl|world series|stanley cup|nba finals|nocaut|knockout|playoffs?|titulo mundial|world title)\b", t))
-    return min(100, 25*decisive + 35*local + 25*star + 25*event + 20*impact + (25 if conflict and (local or star or event) else 0))
+    return min(100, 25*decisive + 35*local + 25*star + 25*event + 20*impact + (35 if conflict and (local or star or event) else 0))
 
 def audience_focus(item):
     """Growth focus: recognisable senior men's football, especially Chile and Argentina.
@@ -206,7 +206,8 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
             or (priority >= 20 and item.get("score", 0) >= MIN_PUBLISH_SCORE and sports_topic(item)))
 
 def audience_order(item, reference):
-    return (editor_approval.approved(item), bool(item.get("fixture_final")), audience_focus(item), audience_priority(item), novelty_priority(item, reference))
+    return (editor_approval.approved(item), bool(item.get("fixture_final")), audience_focus(item),
+            audience_priority(item), novelty_priority(item, reference))
 
 
 def sufficient_delivery_score(item, platforms):
@@ -525,7 +526,7 @@ def ai_messages(item: dict) -> list[dict]:
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
-        "ESTILO EDITORIAL DE ALTO IMPACTO: escribe para una comunidad de hinchas que discute fútbol, no para un boletín neutro. Si existe conflicto real, hazlo el centro del titular: identifica quién cuestiona a quién, cuál fue la decisión y qué pierde o gana cada lado. Usa verbos fuertes pero exactos (cuestiona, rechaza, exige, critica, apunta contra, queda fuera). No uses verbos como estalla, humilla, roba o traiciona salvo que el hecho o una cita atribuida realmente lo sustente. En el caption contrasta dos posturas documentadas si existen; si no, explica la consecuencia concreta que genera debate. No inventes una segunda postura ni atribuyas reacciones de hinchas inexistentes. Ejemplo hipotético de enfoque: si un entrenador critica públicamente un penal, titula con su crítica y el penal, no con un resumen del partido. No copies este ejemplo como noticia. Sin insultos, acusaciones sin evidencia ni citas inventadas. Distingue opinión de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
+        "ESTILO EDITORIAL PICANTE: escribe como un panel deportivo argentino-chileno que abre debate entre hinchas. El titular debe vender el conflicto deportivo concreto desde la primera palabra, no esconderlo al final. Prioriza papelones deportivos cuando el resultado lo justifique, clásicos, decisiones discutibles, promesas incumplidas verificadas, presión sobre entrenadores, declaraciones cruzadas y fichajes que dividen opiniones. Se permiten expresiones como golpe durísimo, paliza (goleada clara), contra las cuerdas (situación deportiva demostrable), y fracaso (objetivo explícitamente incumplido). No uses estas expresiones automáticamente ni inventes consecuencias. Si existe conflicto real, hazlo el centro del titular: identifica quién cuestiona a quién, cuál fue la decisión y qué pierde o gana cada lado. Usa verbos fuertes pero exactos (cuestiona, rechaza, exige, critica, apunta contra, queda fuera). No uses verbos como estalla, humilla, roba o traiciona salvo que el hecho o una cita atribuida realmente lo sustente. En el caption contrasta dos posturas documentadas si existen; si no, explica la consecuencia concreta que genera debate. No inventes una segunda postura ni atribuyas reacciones de hinchas inexistentes. Ejemplo hipotético de enfoque: si un entrenador critica públicamente un penal, titula con su crítica y el penal, no con un resumen del partido. No copies este ejemplo como noticia. Sin insultos, acusaciones sin evidencia ni citas inventadas. Distingue opinión de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
         "visual_subject: SOLO nombre y apellido de la persona protagonista mencionada textualmente en el titular o resumen ORIGINAL, o cadena vacía. "
