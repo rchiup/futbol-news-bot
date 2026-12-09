@@ -2,8 +2,8 @@
   "date_utc": "2026-12-09",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 6,
+      "attempts": 14,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2942,
@@ -11,7 +11,8 @@
         4201,
         3097,
         3138,
-        8641
+        8641,
+        2798
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -42,7 +44,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -139,7 +141,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -177,7 +178,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -252,25 +254,6 @@
     }
   },
   "cache": {
-    "6ee530373aa5ef9235754b8d": {
-      "at": 1796539780,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Joaquin Niemann gana su segundo Australian Open tras playoff",
-        "caption": "Joaquin Niemann se impuso en el Australian Open al vencer en el playoff a Ryo Hisatsune. Tras un desastre en el último hoyo que lo dejó fuera de la posición de liderato, Niemann recuperó el par y forzó la ronda extra. El duelo se decidió en Kingston Heath, donde el chileno selló su segunda corona en el torneo.",
-        "visual_subject": "Joaquin Niemann",
-        "personas": [
-          "Joaquin Niemann",
-          "Ryo Hisatsune"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open"
-        ],
-        "ciudad": []
-      }
-    },
     "d34b09174dca2a15f9c6c275": {
       "at": 1796541715,
       "provider": "cloudflare",
@@ -5050,6 +5033,26 @@
           "Premier League",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "122a85d0d6d7d5a4f63c36d4": {
+      "at": 1796807402,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Destiny Udogie es objetivo de Manchester United y Liverpool",
+        "caption": "Destiny Udogie, defensor de Tottenham Hotspur, es seguido por Liverpool y Manchester United para reforzar su lateral izquierdo. Según ESPN, ambos equipos están alerta sobre una posible transferencia. Udogie podría ser una opción para aumentar la profundidad en la posición de left-back. La noticia surge de rumores de transferencia.",
+        "visual_subject": "Destiny Udogie",
+        "personas": [
+          "Destiny Udogie"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Manchester United",
+          "Liverpool"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
