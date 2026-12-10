@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 10,
+      "attempts": 30,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -86,7 +86,8 @@
         3083,
         4196,
         2139,
-        3973
+        3973,
+        2776
       ],
       "quality": [
         100,
@@ -95,6 +96,7 @@
         85,
         70,
         70,
+        85,
         85,
         85,
         85,
@@ -153,7 +155,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -192,7 +193,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -361,29 +363,6 @@
     }
   },
   "cache": {
-    "2c77850f43e730892adce56c": {
-      "at": 1796660061,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Anthony Elanga supera a Bradley Barcola",
-        "caption": "Anthony Elanga, delantero de Newcastle United, se convierte en el jugador más rápido de la Premier League, superando a Bradley Barcola de Liverpool. Elanga alcanzó una velocidad de 35 km/h, según los datos de Gradient Sports. Barcola, quien había liderado la lista, ahora ocupa el tercer lugar con una velocidad de 34.66 km/h, detrás de Victor Munoz, también de Liverpool, quien alcanzó 34.78 km/h.",
-        "visual_subject": "Anthony Elanga",
-        "personas": [
-          "Anthony Elanga",
-          "Bradley Barcola",
-          "Victor Munoz"
-        ],
-        "clubes": [
-          "Newcastle United",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1fd75f1ec49fb5a391cea9f9": {
       "at": 1796661966,
       "provider": "cloudflare",
@@ -5124,6 +5103,35 @@
           "Bundesliga"
         ],
         "ciudad": []
+      }
+    },
+    "8544ea0b1db10f3f9d03c8c5": {
+      "at": 1796922378,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rayan Cherki podría abandonar el Manchester City y buscar al Chelsea",
+        "caption": "Rayan Cherki, mediocampista del Manchester City, está siendo señalado como posible salida del club. Según el informe de Football365, el jugador ha disputado solo 33 minutos en los últimos cuatro partidos de Premier League y ha sido relegado al banquillo por el técnico Enzo Maresca, quien lo consideró insuficiente en los entrenamientos. El ex‑scout Bryan King afirma que Cherki está generando problemas y que, de no mejorar su situación, podría buscar un nuevo destino. Por su parte, el insider de Chelsea Si Phillips confirmó que el club inglés vigila al francés como posible fichaje, pese a dudas previas sobre su actitud. Si se concreta el traspaso, el caso reavivaría el debate sobre la gestión de jóvenes talentos en el City.",
+        "visual_subject": "Rayan Cherki",
+        "personas": [
+          "Rayan Cherki",
+          "Enzo Maresca",
+          "Bryan King",
+          "Si Phillips",
+          "Enzo Fernandez",
+          "Mateo Kovacic"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "London"
+        ]
       }
     }
   }
