@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 13,
+      "attempts": 34,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -89,7 +89,8 @@
         3973,
         2776,
         2011,
-        3435
+        3435,
+        4174
       ],
       "quality": [
         100,
@@ -104,23 +105,24 @@
         85,
         85,
         85,
+        85,
         85
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
       "last_error": "http_503",
-      "blocked_until_utc": 1796923381
+      "blocked_until_utc": 1796928944
     },
     "openrouter": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -131,7 +133,7 @@
         100,
         85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -159,8 +161,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -198,7 +198,9 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -206,7 +208,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -240,14 +241,15 @@
         "rej",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796923381
+      "consecutive_errors": 6,
+      "open_until_utc": 1796928944
     },
     "cloudflare": {
       "recent": [
@@ -298,7 +300,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -336,6 +337,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -367,29 +369,6 @@
     }
   },
   "cache": {
-    "4f8c0986f80d08b2d8afd1e5": {
-      "at": 1796667305,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vitinha destaca importancia de jugadores inteligentes",
-        "caption": "El mediocampista portugués Vitinha afirma que tener jugadores inteligentes es clave para los tácticos de Luis Enrique. Vitinha, quien ha jugado más partidos con PSG desde la llegada de Luis Enrique, destaca la importancia de la comprensión del juego y la toma de decisiones en el campo. Según Vitinha, el estilo de juego de PSG se basa en la movilidad y la ocupación de espacios, lo que requiere jugadores que puedan leer el juego y tomar decisiones rápidas.",
-        "visual_subject": "Vitinha",
-        "personas": [
-          "Vitinha",
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "PSG",
-          "Aston Villa",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "9164a0a22313895c70eaedcd": {
       "at": 1796669453,
       "provider": "cloudflare",
@@ -5140,6 +5119,29 @@
         ],
         "competicion": [
           "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "7f715066d9ba76b0cba975a1": {
+      "at": 1796926542,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Haití enfrenta a Ghana en último intento de clasificación al Mundial femenino",
+        "caption": "Haití y Ghana se enfrentarán en la fase de última oportunidad para clasificar al Mundial femenino 2027, según informó ESPN. El sorteo también dejó a Austria contra El Salvador y a Sudáfrica contra Venezuela. Los encuentros decidirán quién avanza a la ronda final de clasificación, generando una presión extra para ambas selecciones en su camino al torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Haiti",
+          "Ghana",
+          "Austria",
+          "El Salvador",
+          "South Africa",
+          "Venezuela"
+        ],
+        "competicion": [
+          "Women's World Cup 2027"
         ],
         "ciudad": []
       }
