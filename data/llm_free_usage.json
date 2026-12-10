@@ -2,7 +2,7 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 38,
+      "attempts": 39,
       "success": 29,
       "failures": 0,
       "latencies_ms": [
@@ -67,24 +67,26 @@
         85,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2604,
         2889,
         2878,
-        1317
+        1317,
+        3133
       ],
       "quality": [
         100,
         85,
         85,
-        85
+        85,
+        70
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -132,11 +134,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -175,7 +176,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -229,7 +231,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -267,7 +268,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -344,42 +346,6 @@
     }
   },
   "cache": {
-    "dd0a547a6a9a7c7353f5e7c9": {
-      "at": 1796642983,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nottingham Forest ofrece 20 millones por Mamardashvili",
-        "caption": "Giorgi Mamardashvili, arquero de Liverpool, podría dejar el club debido a la falta de minutos. Nottingham Forest está dispuesto a pagar 20 millones de libras por su fichaje. Mamardashvili ha hecho solo 22 apariciones en los últimos dos años, ya que Alisson sigue siendo el titular. El entrenador de Forest, Oliver Glasner, podría ofrecerle un papel titular para convencerlo de unirse al equipo.",
-        "visual_subject": "Giorgi Mamardashvili",
-        "personas": [
-          "Giorgi Mamardashvili",
-          "Oliver Glasner",
-          "Alisson",
-          "Alan Nixon",
-          "Andoni Iraola",
-          "Virgil van Dijk",
-          "Lucca Brughmans",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Nottingham Forest",
-          "Valencia",
-          "Newcastle",
-          "Chelsea",
-          "Genk"
-        ],
-        "competicion": [
-          "Premier League",
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Nottingham"
-        ]
-      }
-    },
     "1f88239098fc9677006c7a64": {
       "at": 1796645026,
       "provider": "cloudflare",
@@ -5143,6 +5109,40 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "3009fe90f90582b67469fa22": {
+      "at": 1796905905,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "The Sun cuestiona ausencia de Liverpool en cálculo de clasificación automática",
+        "caption": "Liverpool quedó fuera del cálculo de clasificación automática a la Champions según The Sun. El diario argumenta que, pese a estar séptimo y a un punto del Sporting de Lisboa, el club podría perder el puesto automático mientras los cinco equipos de Premier League enfrentan riesgo similar. Sin embargo, la propia tabla muestra que la probabilidad de que ninguna escuadra inglesa acceda directamente es mínima. El debate se intensifica tras la derrota de Arsenal ante el Real Madrid, que alimenta la crítica a la forma europea de los clubes ingleses.",
+        "visual_subject": "",
+        "personas": [
+          "Dean Huijsen",
+          "Kylian Mbappe",
+          "Erling Haaland",
+          "Oliver Holt",
+          "Jamie Carragher"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Arsenal",
+          "Real Madrid",
+          "Sporting Lisbon",
+          "Aston Villa",
+          "Manchester City",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": [
+          "London",
+          "Lisbon"
+        ]
       }
     }
   }
