@@ -1,161 +1,38 @@
 {
-  "date_utc": "2026-12-09",
+  "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 42,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        3591,
-        9196,
-        4139,
-        4790,
-        2856,
-        2261,
-        3587,
-        5598,
-        7809,
-        3613,
-        3912,
-        13057,
-        7850,
-        2757,
-        10298,
-        4370,
-        2572,
-        3538,
-        4221,
-        2726,
-        6616,
-        2551,
-        3488,
-        2776,
-        3374,
-        5371,
-        2292,
-        2916,
-        4786,
-        2536
+        7830
       ],
       "quality": [
-        85,
-        85,
-        85,
-        85,
-        75,
-        100,
-        85,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100
-      ],
-      "rejections": 18,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 30,
-      "success": 15,
-      "failures": 1,
-      "latencies_ms": [
-        2206,
-        1900,
-        5267,
-        3392,
-        3923,
-        3843,
-        2799,
-        3274,
-        1949,
-        2701,
-        2368,
-        5393,
-        2167,
-        2431,
-        1904
-      ],
-      "quality": [
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85
-      ],
-      "rejections": 14,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796858933
-    },
-    "gemini": {
-      "attempts": 6,
-      "success": 4,
-      "failures": 1,
-      "latencies_ms": [
-        19453,
-        3727,
-        884,
-        833
-      ],
-      "quality": [
-        85,
-        85,
-        85,
         85
       ],
       "rejections": 1,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "content_rejected"
     },
-    "openrouter": {
-      "attempts": 2,
-      "success": 2,
+    "groq": {
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        17585,
-        24509
+        2604
       ],
       "quality": [
-        85,
-        85
+        100
       ],
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -192,6 +69,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -251,8 +129,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -284,6 +160,8 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -359,49 +237,6 @@
     }
   },
   "cache": {
-    "cf2184402b8fd27373770a29": {
-      "at": 1796595854,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City es declarado culpable de incumplir reglas financieras",
-        "caption": "La comisión independiente de la Premier League ha publicado un documento de 958 páginas con su veredicto sobre las acusaciones de incumplimiento de reglas financieras por parte de Manchester City. La comisión encontró que el club había incurrido en un esquema de 'financiación disfrazada' para ocultar fondos provenientes de su propietario, el Abu Dhabi United Group. El director ejecutivo de City, Ferran Soriano, y el presidente del club, Khaldoon al-Mubarak, fueron criticados por la comisión por no ser veraces sobre su conocimiento y participación en el esquema. La comisión también describió al miembro de la junta directiva Simon Pearce como un 'testigo completamente poco confiable' que 'mintió consistentemente y de manera repetida' durante su testimonio.",
-        "visual_subject": "Khaldoon al-Mubarak",
-        "personas": [
-          "Khaldoon al-Mubarak",
-          "Ferran Soriano",
-          "Simon Pearce",
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "2dd39522ffb2c0fee1a16f06": {
-      "at": 1796595857,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mayada vuelve al Monumental y apunta a final contra Boca",
-        "caption": "Mayada volvió al Estadio Monumental y señaló que el River Plate podría medirse con Boca Juniors en una eventual final. El uruguayo campeón en Madrid visitó el Estadio Liberti por primera vez desde su salida de Núñez y alentó al conjunto antes de la semifinal contra Independiente. La presencia de Mayada genera expectativas entre la hinchada, que debate si su influencia será decisiva para alcanzar la final.",
-        "visual_subject": "Mayada",
-        "personas": [
-          "Mayada"
-        ],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "efe175e28ca394cf92f3803b": {
       "at": 1796597750,
       "provider": "gemini",
@@ -5117,6 +4952,47 @@
         "clubes": [],
         "competicion": [
           "Australian Open"
+        ],
+        "ciudad": []
+      }
+    },
+    "e639c8d9aae8900e9df5168f": {
+      "at": 1796861379,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Los Leones vencen a Francia en penales y debutan triunfantes",
+        "caption": "Los Leones, selección argentina, superaron a Francia en su debut de la Pro League al imponerse 2‑1 en los penales tras empatar 0‑0 en tiempo regular, en Córdoba. Con la victoria obtuvieron el punto bonus que les coloca en una posición favorable. En el mismo día, Las Leonas, campeonas del mundo, iniciaron su participación frente a China.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Los Leones",
+          "Francia"
+        ],
+        "competicion": [
+          "Pro League"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
+      }
+    },
+    "a23fa8d612704dc76e7878a5": {
+      "at": 1796861386,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Athletic Bilbao cuestiona al Real Madrid",
+        "caption": "El Athletic Bilbao apuntó duramente contra el Real Madrid luego de que el club merengue acusara que fueron perjudicados en el último encuentro por La Liga. El conjunto vasco indicó que el Real Madrid se esfuerza más en vencer a la Casa Blanca que al Barcelona. La declaración del Athletic Bilbao generó un debate sobre la grandeza de los clubes y cómo se mide. El Athletic Bilbao afirmó que la grandeza no se mide sólo por los títulos.",
+        "visual_subject": "Athletic Bilbao",
+        "personas": [],
+        "clubes": [
+          "Athletic Bilbao",
+          "Real Madrid",
+          "Barcelona"
+        ],
+        "competicion": [
+          "La Liga"
         ],
         "ciudad": []
       }
