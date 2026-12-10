@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 55,
+      "attempts": 56,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -136,19 +136,21 @@
         85,
         85
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
-      "success": 3,
+      "attempts": 14,
+      "success": 4,
       "failures": 6,
       "latencies_ms": [
         7040,
         1398,
-        1137
+        1137,
+        1353
       ],
       "quality": [
+        85,
         85,
         85,
         85
@@ -193,11 +195,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -236,14 +237,14 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -282,6 +283,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -405,34 +407,6 @@
     }
   },
   "cache": {
-    "024b90a614e707a2fcdbf72b": {
-      "at": 1796717089,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool podría repescar a Jarell Quansah",
-        "caption": "Jarell Quansah, defensor de la selección inglesa y actual jugador del Bayer Leverkusen, podría regresar a Liverpool. Según reportes, el club planea activar la cláusula de recompra por alrededor de 50 millones de libras. Quansah se unió al Leverkusen en julio de 2025 por 35 millones de libras y ha sido regular en el equipo alemán. Su valoración ha aumentado significativamente y Liverpool podría beneficiarse de la cláusula de recompra incluida en el trato de venta.",
-        "visual_subject": "Jarell Quansah",
-        "personas": [
-          "Jarell Quansah",
-          "Thomas Tuchel",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayer Leverkusen",
-          "Barcelona",
-          "Chelsea",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga",
-          "Nations League"
-        ],
-        "ciudad": []
-      }
-    },
     "d7d857a996211b83f5c36d36": {
       "at": 1796717309,
       "provider": "cloudflare",
@@ -5200,6 +5174,28 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "e847b6ff9381fc82d69ac452": {
+      "at": 1796944174,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca Juniors define su calendario oficial para la temporada 2027",
+        "caption": "Boca Juniors ya tiene establecida la programación para su debut oficial en la temporada 2027. El equipo dirigido por el Vasco Arruabarrena comienza a organizar sus compromisos anuales, donde la Copa Libertadores aparece como el objetivo principal del club. La planificación busca optimizar el rendimiento del plantel de cara a los desafíos internacionales que afrontará el conjunto argentino.",
+        "visual_subject": "Vasco Arruabarrena",
+        "personas": [
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
