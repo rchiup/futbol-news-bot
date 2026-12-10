@@ -2,11 +2,10 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 32,
+      "attempts": 51,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        7773,
         4091,
         3326,
         8761,
@@ -35,10 +34,10 @@
         2584,
         3091,
         3338,
-        5448
+        5448,
+        3355
       ],
       "quality": [
-        100,
         85,
         100,
         100,
@@ -67,6 +66,7 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 18,
@@ -138,7 +138,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -237,7 +237,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -273,7 +272,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -350,36 +350,6 @@
     }
   },
   "cache": {
-    "b270a2626b2f0a8cdf2e5c05": {
-      "at": 1796648846,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Emmanuel Petit advierte a Nico Paz sobre el riesgo de unirse a Man Utd",
-        "caption": "Emmanuel Petit, leyenda del Arsenal, ha advertido al jugador de Como, Nico Paz, sobre los riesgos de unirse a Man Utd, considerándolo un 'gran riesgo' para su carrera. Petit destacó que Man Utd no es el mismo club que antes y que Paz debería esperar a que otros clubes top se interesen en él. El jugador de 21 años ha sido vinculado con varios clubes, incluyendo el Arsenal y el Real Madrid, que tiene una cláusula de recompra valorada en 80 millones de euros.",
-        "visual_subject": "Emmanuel Petit",
-        "personas": [
-          "Emmanuel Petit",
-          "Nico Paz",
-          "Mauricio Pochettino",
-          "Michael Carrick",
-          "Jason Wilcox",
-          "Bruno Fernandes",
-          "Cesc Fàbregas"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Man Utd",
-          "Como",
-          "Real Madrid",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "0aae80ddedc00930599c0580": {
       "at": 1796648978,
       "provider": "cloudflare",
@@ -5135,6 +5105,32 @@
           "Manchester",
           "Leipzig",
           "Salzburg"
+        ]
+      }
+    },
+    "27023053cfc2405a05dcc043": {
+      "at": 1796909375,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Komar recuerda a camada 2007 de Rosario Central",
+        "caption": "Fernando Komar, ex coordinador del fútbol infantil de Rosario Central, recordó la camada 2007 que formó a jugadores como Ovando, Cantizano y Verón. En una charla con Olé, Komar habló sobre cómo esta generación arrancó antes de la final con River. Según Komar, \"el potrero sigue en sus botines\". Esta camada busca conquistar el Clausura.",
+        "visual_subject": "Fernando Komar",
+        "personas": [
+          "Fernando Komar",
+          "Ovando",
+          "Cantizano",
+          "Verón"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "River"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
         ]
       }
     }
