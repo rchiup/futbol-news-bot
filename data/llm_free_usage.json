@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 53,
+      "attempts": 54,
       "success": 27,
       "failures": 0,
       "latencies_ms": [
@@ -134,18 +134,20 @@
         85,
         85
       ],
-      "rejections": 26,
+      "rejections": 27,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 12,
-      "success": 2,
+      "attempts": 13,
+      "success": 3,
       "failures": 6,
       "latencies_ms": [
         7040,
-        1398
+        1398,
+        1137
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -189,13 +191,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -232,7 +233,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -240,7 +242,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -278,7 +279,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -401,29 +403,6 @@
     }
   },
   "cache": {
-    "9883fe40c85ee73a322b1182": {
-      "at": 1796716172,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal busca a Antonio Nusa",
-        "caption": "Antonio Nusa, del RB Leipzig, es el objetivo de transferencia de enero del Arsenal. Ian Wright considera que el equipo necesita un fichaje importante para cambiar la mentalidad. Fabrizio Romano afirma que el RB Leipzig no negociará por menos de 70 millones de euros. El equipo busca reforzar su plantilla después de cinco empates consecutivos.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Ian Wright",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "faa425c0bd964a3391de03ee": {
       "at": 1796716638,
       "provider": "cloudflare",
@@ -5175,6 +5154,29 @@
         ],
         "ciudad": [
           "Bucharest"
+        ]
+      }
+    },
+    "a2b969191c06242f8740d920": {
+      "at": 1796942619,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River Plate se juega el año y su futuro internacional ante la final",
+        "caption": "Leonardo Ponzio confirmó la logística de River Plate para las horas previas a la definición del torneo Clausura. El equipo millonario encara este encuentro bajo una presión máxima, ya que el resultado no solo determinará al campeón local, sino que también definirá su clasificación a la Copa Libertadores 2027. La dirigencia busca mantener la concentración del plantel ante un compromiso que marcará el balance de toda la temporada.",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Buenos Aires"
         ]
       }
     }
