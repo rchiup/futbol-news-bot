@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 12,
+      "attempts": 32,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -88,7 +88,8 @@
         2139,
         3973,
         2776,
-        2011
+        2011,
+        3435
       ],
       "quality": [
         100,
@@ -97,6 +98,7 @@
         85,
         70,
         70,
+        85,
         85,
         85,
         85,
@@ -158,7 +160,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -195,6 +196,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -365,22 +367,6 @@
     }
   },
   "cache": {
-    "2fa90c94a9116aa5f0d6f547": {
-      "at": 1796663344,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Churrería de Funes cierra por crisis económica",
-        "caption": "La Churrería de Funes, un lugar que ganó fama por un pedido de Lionel Messi, anunció que cerrará sus puertas debido a la crisis económica. A través de un mensaje en sus redes sociales, informaron que permanecerán abiertas hasta el 24 de diciembre porque no pueden afrontar los gastos. La crisis económica se ha vuelto insostenible para el negocio.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4f8c0986f80d08b2d8afd1e5": {
       "at": 1796667305,
       "provider": "cloudflare",
@@ -5134,6 +5120,26 @@
         ],
         "competicion": [
           "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "3a9c7e90818c25b72adac72a": {
+      "at": 1796925916,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Riquelme critica mercado y apunta a Libertadores 2027",
+        "caption": "Riquelme, presidente de Boca Juniors, señaló que el mercado actual del club presenta grietas y recordó errores del pasado mientras reafirma su objetivo de conquistar la Libertadores en 2027. En la rueda de prensa también abordó las salidas y los refuerzos recientes, así como los títulos obtenidos bajo su gestión. El dirigente enfatizó que su única meta es ver a la hinchada festejar, una frase que ha dividido a los seguidores entre quienes confían en su proyecto y quienes cuestionan la falta de claridad en la política de fichajes. El debate se intensifica mientras el club se prepara para la próxima temporada, con la presión de cumplir la promesa libertadores.",
+        "visual_subject": "Riquelme",
+        "personas": [
+          "Riquelme"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Libertadores"
         ],
         "ciudad": []
       }
