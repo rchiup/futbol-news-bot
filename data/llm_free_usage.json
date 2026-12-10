@@ -2,33 +2,37 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 7,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         7830,
         2314,
         7773,
-        4091
+        4091,
+        3326
       ],
       "quality": [
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2604
+        2604,
+        2889
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 0
     }
@@ -38,7 +42,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -75,6 +78,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -130,8 +134,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -168,6 +170,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -243,48 +247,6 @@
     }
   },
   "cache": {
-    "1266ab032283434781644cdb": {
-      "at": 1796600984,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal elimina a Deportivo Armenio y avanza a la final del Reducido",
-        "caption": "Arsenal venció a Deportivo Armenio en la tanda de penales y se clasificó a la final del Reducido de la Primera B. El duelo, disputado en Sarandí, dejó un empate 0-0 en los dos partidos y se decidió en los tiros desde el punto. Con este triunfo, Arsenal buscará el ascenso a la Primera Nacional frente a Camioneros en la próxima fecha.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Deportivo Armenio"
-        ],
-        "competicion": [
-          "Primera B"
-        ],
-        "ciudad": [
-          "Sarandí"
-        ]
-      }
-    },
-    "f57eb6725ccd7e72bf612bb6": {
-      "at": 1796601611,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barracas clasifica a la Sudamericana 2027",
-        "caption": "Barracas Central aseguró su clasificación a la Sudamericana 2027 después de que Independiente cayera por 6-1 ante River en las semifinales del Clausura. Esta derrota permitió al Guapo obtener su pasaje al segundo máximo certamen continental. La goleada de River fue clave para la clasificación de Barracas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barracas Central",
-          "Independiente",
-          "River"
-        ],
-        "competicion": [
-          "Sudamericana 2027",
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "b9cede9673e122345814ab2c": {
       "at": 1796601825,
       "provider": "cloudflare",
@@ -4999,6 +4961,64 @@
         "ciudad": [
           "Istanbul",
           "Anfield"
+        ]
+      }
+    },
+    "b9d1713b32ab65d44197e98b": {
+      "at": 1796862350,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta recibe críticas por récord de 4 goles en primer tiempo",
+        "caption": "Mikel Arteta, entrenador de Arsenal, fue señalado tras la derrota 4-2 ante el Real Madrid en la Champions League, donde los Gunners concedieron cuatro goles en la primera mitad, un récord no visto desde 1963. El resultado amplía la mala racha del club, que acumula seis partidos sin victoria en todas las competiciones y no ha mantenido su portería a cero en ninguno de ellos. Ex‑defensa Matt Upson criticó la fragilidad defensiva y el propio Mourinho afirmó haber explotado la “DNA” del Arsenal, mientras que el sustituto Ezri Konsa fue reemplazado a media hora tras ser superado por Kylian Mbappé. Arteta describió el encuentro como “un juego realmente extraño” y prometió corregir los fallos defensivos de inmediato.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Ezri Konsa",
+          "Kylian Mbappe",
+          "Matt Upson",
+          "Jose Mourinho"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f4384e167446802ea1a02b7d": {
+      "at": 1796862353,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Konsa cuestionado tras derrota de Arsenal",
+        "caption": "Ezri Konsa podría perder su lugar en el once inicial de Arsenal después de la derrota 4-2 contra Real Madrid. El técnico Mikel Arteta podría optar por William Saliba. La derrota pone en duda la clasificación de Arsenal en el Top 8 de la Champions League. El equipo de Mark Chapman analiza la situación junto a John Murray, Matt Upson y Pat Nevin.",
+        "visual_subject": "Ezri Konsa",
+        "personas": [
+          "Ezri Konsa",
+          "William Saliba",
+          "Mikel Arteta",
+          "Mark Chapman",
+          "John Murray",
+          "Matt Upson",
+          "Pat Nevin",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "Liverpool",
+          "Porto"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
