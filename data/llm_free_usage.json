@@ -2,11 +2,10 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 38,
+      "attempts": 60,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        3110,
         5329,
         8119,
         5529,
@@ -35,10 +34,10 @@
         4319,
         4932,
         2720,
-        5212
+        5212,
+        2409
       ],
       "quality": [
-        100,
         85,
         85,
         85,
@@ -67,7 +66,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -239,7 +239,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -274,6 +273,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -352,26 +352,6 @@
     }
   },
   "cache": {
-    "a1fb0eede8319189556ecd79": {
-      "at": 1796657512,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barrios se despidió de Platense",
-        "caption": "Martín Barrios se despidió de Platense y debe volver a Racing. Su futuro dependerá de la opinión de Guillermo Barros Schelotto, próximo técnico de la Academia. Barrios fue uno de los jugadores cedidos con mejor rendimiento.",
-        "visual_subject": "Martín Barrios",
-        "personas": [
-          "Martín Barrios",
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Platense",
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "5edc4f935c83ff0154347ebc": {
       "at": 1796657515,
       "provider": "cloudflare",
@@ -5105,6 +5085,26 @@
           "Tottenham Hotspur"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "54586ae2edcc38d388c0fa35": {
+      "at": 1796916529,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River fuera de la clasificación",
+        "caption": "River, dirigido por Ponzio, no se clasificaría al Mundial de Clubes 2029 según la tabla actual de la Conmebol. La final del sábado es crucial para cambiar su situación. Si el corte se cerrara ahora, el equipo no estaría entre los clasificados.",
+        "visual_subject": "Ponzio",
+        "personas": [
+          "Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Mundial de Clubes"
+        ],
         "ciudad": []
       }
     }
