@@ -2,11 +2,10 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 31,
+      "attempts": 44,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        2314,
         7773,
         4091,
         3326,
@@ -35,11 +34,11 @@
         3451,
         2584,
         3091,
-        3338
+        3338,
+        5448
       ],
       "quality": [
         100,
-        100,
         85,
         100,
         100,
@@ -67,13 +66,14 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
+      "attempts": 13,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -90,7 +90,7 @@
         85,
         70
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -143,7 +143,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -179,6 +178,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -233,8 +233,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -270,6 +268,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -348,35 +348,6 @@
     }
   },
   "cache": {
-    "563f586ee977d964fd2794ad": {
-      "at": 1796647911,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wataru Endo está cerca de salir de Liverpool",
-        "caption": "Wataru Endo, uno de los últimos jugadores fichados en la era de Jurgen Klopp, parece no tener futuro en Liverpool. Cinco clubes, incluyendo Urawa Reds, Machida Zelvia, Al Nassr, Johor Darul Ta'zim FC y FC Seoul, están explorando la posibilidad de fichar al jugador en enero. Endo ha sido relegado a un papel irrelevante desde la llegada de Andoni Iraola y no ha jugado ningún partido esta temporada. Según James Pearce de The Athletic, un exit en enero es probable para el jugador.",
-        "visual_subject": "Wataru Endo",
-        "personas": [
-          "Wataru Endo",
-          "Jurgen Klopp",
-          "Andoni Iraola",
-          "James Pearce"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Urawa Reds",
-          "Machida Zelvia",
-          "Al Nassr",
-          "Johor Darul Ta'zim FC",
-          "FC Seoul",
-          "Monaco",
-          "Bournemouth"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a32a68efb464a6377d97d2b4": {
       "at": 1796648264,
       "provider": "cloudflare",
@@ -5132,6 +5103,27 @@
         "competicion": [
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "6f626de142e1977f2858e20c": {
+      "at": 1796906752,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Flick supera a Guardiola y Luis Enrique",
+        "caption": "Hans-Dieter Flick alcanzó un récord en Barcelona al superar los números de Guardiola y Luis Enrique. El conjunto catalán llegó a los 400 goles bajo su conducción, rompiendo la marca que habían logrado dos de los técnicos más importantes en la historia del club. Flick logró este récord tras vencer al Manchester City.",
+        "visual_subject": "Hans-Dieter Flick",
+        "personas": [
+          "Hans-Dieter Flick",
+          "Guardiola",
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
