@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 32,
-      "success": 25,
+      "attempts": 34,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -30,7 +30,9 @@
         8533,
         4794,
         2995,
-        6070
+        6070,
+        4333,
+        2631
       ],
       "quality": [
         85,
@@ -57,7 +59,9 @@
         85,
         85,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -221,8 +225,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -253,6 +255,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -336,47 +340,6 @@
     }
   },
   "cache": {
-    "2772d539d6ff66d35b3b2bbf": {
-      "at": 1796640228,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United y City enfrentan crisis",
-        "caption": "Manchester United y Manchester City viven un período que ha empañado su reputación. Aunque son historias diferentes, ambas están relacionadas con el dinero y las acciones de sus directivos y propietarios. La situación ha generado debate entre los hinchas y expertos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "b68731d37c04f80960e0b525": {
-      "at": 1796641680,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mancini se distancia de informe de Premier League sobre Manchester City",
-        "caption": "Roberto Mancini ha dicho que no es su problema después de que el informe de la Premier League de 958 páginas mencionara su nombre en relación con las infracciones de Manchester City. El informe detalla las supuestas violaciones de las reglas por parte del club. Mancini ha sido nombrado repetidamente en el documento no editado de la Premier League.",
-        "visual_subject": "Roberto Mancini",
-        "personas": [
-          "Roberto Mancini"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "24cd5d370d684fd7c759048b": {
       "at": 1796641783,
       "provider": "cloudflare",
@@ -5134,6 +5097,47 @@
           "Arsenal",
           "Real Madrid",
           "AC Milan"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "9a8aefe8e805e1da4bb349f9": {
+      "at": 1796903981,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool inicia conversaciones para fichar a Lamine Camara",
+        "caption": "Lamine Camara, mediocampista de Monaco, ha aprobado un contrato hasta 2032. Según el periodista Nicolo Schira, Liverpool ha iniciado conversaciones para su fichaje. El equipo inglés busca reforzar su mediocampo después de una debacle en su partido contra Porto. Camara había estado cerca de fichar por Chelsea en el pasado, pero el traspaso no se concretó.",
+        "visual_subject": "Lamine Camara",
+        "personas": [
+          "Lamine Camara",
+          "Andoni Iraola",
+          "Pete O'Rourke",
+          "Nicolo Schira"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Monaco",
+          "Chelsea",
+          "Everton"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7fd8f4b3b9f7147c8cafe3ae": {
+      "at": 1796903984,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona gana y suma millones",
+        "caption": "El Barcelona se aseguró su lugar entre los mejores 16 de la fase de liga al vencer al Manchester City. Según Olé Argentina, esta victoria generó una importante entrada de dinero para el club. El triunfo frente a los Citizens significó un gran ingreso para las arcas del Barcelona.",
+        "visual_subject": "Barcelona",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
         ],
         "competicion": [],
         "ciudad": []
