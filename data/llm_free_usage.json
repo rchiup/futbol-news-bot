@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 17,
       "failures": 0,
       "latencies_ms": [
@@ -114,15 +114,19 @@
         85,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 0,
+      "attempts": 7,
+      "success": 1,
       "failures": 6,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        7040
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 0,
       "last_error": "http_503",
       "blocked_until_utc": 1796928944
@@ -163,11 +167,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -206,14 +209,14 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -252,10 +255,11 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1796928944
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -375,24 +379,6 @@
     }
   },
   "cache": {
-    "7deab7ec5bf3357f964a9df9": {
-      "at": 1796674359,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Sheikh Mansour no sabía de irregularidades de Manchester City",
-        "caption": "Sheikh Mansour, dueño de Manchester City, no tenía conocimiento de las irregularidades financieras del club, según la investigación. La comisión no encontró evidencia que lo vinculara con el esquema. El club mantiene su posición de que la decisión contiene errores y es injusta. La falta de evidencia contra Mansour impide que se le obligue a vender el club.",
-        "visual_subject": "Sheikh Mansour",
-        "personas": [
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "0b059444cdac4da8e0c7c56f": {
       "at": 1796674976,
       "provider": "gemini",
@@ -5133,6 +5119,23 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "b893e4fe28564548a3695c0b": {
+      "at": 1796929389,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "España e Italia disputan la final inédita del Mundial Sub 17",
+        "caption": "España e Italia se enfrentan este domingo en Doha para definir al campeón del Mundial Sub 17. Ambas selecciones llegan al duelo decisivo con el objetivo de conquistar el primer título de su historia en esta categoría. El encuentro marca un hito al tratarse de una final inédita entre dos potencias europeas que buscan consolidar el trabajo de sus divisiones inferiores en Qatar.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Selección de España",
+          "Selección de Italia"
+        ],
+        "competicion": "Mundial Sub 17",
+        "ciudad": "Doha"
       }
     }
   }
