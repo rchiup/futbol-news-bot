@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 14,
+      "attempts": 35,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -90,7 +90,8 @@
         2776,
         2011,
         3435,
-        4174
+        4174,
+        3115
       ],
       "quality": [
         100,
@@ -99,6 +100,7 @@
         85,
         70,
         70,
+        85,
         85,
         85,
         85,
@@ -161,7 +163,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -200,7 +201,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -369,25 +371,6 @@
     }
   },
   "cache": {
-    "9164a0a22313895c70eaedcd": {
-      "at": 1796669453,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "López descarta rumores sobre Manchester United",
-        "caption": "El delantero de Palmeiras, López, aseguró que tiene la cabeza en el club brasileño. A pesar de que suenan clubes europeos, López se muestra enfocado en su actual equipo. El interés del Manchester United había generado especulaciones sobre su futuro.",
-        "visual_subject": "López",
-        "personas": [
-          "López"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "9227d77f8799c1afc227d000": {
       "at": 1796670759,
       "provider": "cloudflare",
@@ -5143,6 +5126,25 @@
         "competicion": [
           "Women's World Cup 2027"
         ],
+        "ciudad": []
+      }
+    },
+    "0d3b711230199ecf6a0b26c7": {
+      "at": 1796926657,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern Munich en aprieto tras sorpresiva derrota ante Slavia Prague",
+        "caption": "Bayern Munich sufrió una sorpresiva derrota ante Slavia Prague, lo que pone en jaque su campaña. El equipo alemán, que había sido señalado como favorito, cayó en un partido que dejó dudas sobre su capacidad para competir en la temporada. Al mismo tiempo, Arsenal fue humillado por el Real Madrid, evidenciando problemas similares en el club inglés. Bill Connelly resume la semana señalando que ambos equipos podrían enfrentar un año mucho más complicado de lo esperado.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Bayern Munich",
+          "Slavia Prague",
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
