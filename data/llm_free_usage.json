@@ -2,7 +2,7 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 12,
       "failures": 0,
       "latencies_ms": [
@@ -33,29 +33,30 @@
         85,
         85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2604,
-        2889
+        2889,
+        2878
       ],
       "quality": [
         100,
+        85,
         85
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -92,6 +93,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -148,7 +150,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -186,7 +187,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -261,30 +263,6 @@
     }
   },
   "cache": {
-    "4bad3133dc80d01cab68f6ac": {
-      "at": 1796611562,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Barcelona confirma lesión muscular de Lamine Yamal tras dudas de Flick",
-        "caption": "Barcelona informó que Lamine Yamal padece una dolencia en el muslo derecho que lo mantendrá fuera de las canchas hasta 2027. El diagnóstico contradice la versión inicial de Hansi Flick, quien tras el partido ante Atlético de Madrid había justificado la sustitución del delantero asegurando que solo estaba cansado. La confirmación médica aclara el estado físico real del jugador, descartando que su salida del campo fuera una simple medida de precaución por fatiga.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal",
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Atlético de Madrid"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "8e6fe3354206166fe6cc66a8": {
       "at": 1796611565,
       "provider": "cloudflare",
@@ -5056,6 +5034,44 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "db5162217e79b77b7908f25b": {
+      "at": 1796889087,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Antonio Nusa lidera la lista de fichajes del Arsenal",
+        "caption": "Antonio Nusa, extremo izquierdo del Benfica, es señalado como el fichaje más probable del Arsenal para el mercado de enero. La venta de Leandro Trossard y Gabriel Martinelli dejó al club londinense con escasez en la banda izquierda, y según Football365 el portugués encabeza una lista de siete opciones. Arteta tendría que decidir entre Nusa y otros nombres como Christos Tzolis o Kenan Yildiz, aunque ninguno está garantizado.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Leandro Trossard",
+          "Gabriel Martinelli",
+          "Christos Tzolis",
+          "Kenan Yildiz",
+          "Eli Junior Kroupi",
+          "Endrick",
+          "Alex Baena"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Benfica",
+          "Chelsea",
+          "Juventus",
+          "Bournemouth",
+          "Real Madrid",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga"
+        ],
+        "ciudad": [
+          "London",
+          "Madrid"
+        ]
       }
     }
   }
