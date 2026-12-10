@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
-      "success": 11,
+      "attempts": 31,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -87,7 +87,8 @@
         4196,
         2139,
         3973,
-        2776
+        2776,
+        2011
       ],
       "quality": [
         100,
@@ -96,6 +97,7 @@
         85,
         70,
         70,
+        85,
         85,
         85,
         85,
@@ -157,7 +159,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -194,6 +195,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -363,24 +365,6 @@
     }
   },
   "cache": {
-    "1fd75f1ec49fb5a391cea9f9": {
-      "at": 1796661966,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Claire Hutton sufre lesión de ligamento cruzado",
-        "caption": "La mediocampista de la selección femenina de Estados Unidos, Claire Hutton, sufrió una lesión en el ligamento cruzado anterior de su rodilla derecha el sábado. Según ESPN, esta lesión pone en duda su participación en la Copa del Mundo. La lesión ocurrió en un incidente durante un partido y ahora se encuentra en proceso de evaluación para determinar el alcance de la lesión y el tiempo de recuperación.",
-        "visual_subject": "Claire Hutton",
-        "personas": [
-          "Claire Hutton"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa del Mundo"
-        ],
-        "ciudad": []
-      }
-    },
     "2fa90c94a9116aa5f0d6f547": {
       "at": 1796663344,
       "provider": "cloudflare",
@@ -5132,6 +5116,26 @@
           "Manchester",
           "London"
         ]
+      }
+    },
+    "ab37cd223c085f287a3e8953": {
+      "at": 1796925577,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "McLaren y Lando Norris caen al cuarto puesto y pierden defensa del título",
+        "caption": "Lando Norris, piloto de McLaren, vio cómo su equipo descendió al cuarto lugar en la clasificación del campeonato, poniendo en evidencia una defensa del título muy débil. La caída se produce tras la última carrera, donde la escudería no logró mantener la ventaja acumulada. Analistas y aficionados critican la falta de consistencia y la estrategia en los últimos Grandes Premios, señalando que el equipo parece haber perdido el ritmo que lo llevó a la cima.",
+        "visual_subject": "Lando Norris",
+        "personas": [
+          "Lando Norris"
+        ],
+        "clubes": [
+          "McLaren"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
       }
     }
   }
