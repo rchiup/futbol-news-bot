@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 15,
+      "attempts": 21,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -20,7 +20,8 @@
         5529,
         7661,
         2861,
-        3000
+        3000,
+        3106
       ],
       "quality": [
         85,
@@ -37,7 +38,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -162,7 +164,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -194,6 +195,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -270,25 +272,6 @@
     }
   },
   "cache": {
-    "dbcdf1514f8abc3f3b6645d4": {
-      "at": 1796611774,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG vence a Toulouse y alarga su racha en Ligue 1",
-        "caption": "Paris Saint-Germain superó a Toulouse como visitante, manteniéndose en la cima de la Ligue 1. El equipo parisino no sufrió sobresaltos y prolongó su buena racha en la competición francesa. Con este triunfo, el conjunto sigue liderando la tabla y refuerza su dominio en la temporada.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "PSG",
-          "Toulouse"
-        ],
-        "competicion": [
-          "Ligue 1"
-        ],
-        "ciudad": []
-      }
-    },
     "d816050ad0243d31baf73202": {
       "at": 1796615658,
       "provider": "zai",
@@ -5080,6 +5063,26 @@
         "competicion": [
           "Fórmula 1"
         ],
+        "ciudad": []
+      }
+    },
+    "1284dac17755e054d8f14bfb": {
+      "at": 1796895952,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Klopp explica ausencia de Van Dijk contra Porto",
+        "caption": "Virgil van Dijk no jugó contra Porto debido a que el entrenador de Liverpool no quiso arriesgar su lesión. Van Dijk será evaluado para el próximo partido del equipo. La decisión se tomó después de la derrota 2-1 ante Porto.",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Virgil van Dijk",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
