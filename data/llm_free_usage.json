@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 29,
+      "attempts": 40,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -34,7 +34,8 @@
         4333,
         2631,
         3451,
-        2584
+        2584,
+        3091
       ],
       "quality": [
         85,
@@ -65,7 +66,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected"
@@ -134,7 +136,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -230,7 +232,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -269,7 +270,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -346,22 +348,6 @@
     }
   },
   "cache": {
-    "1f88239098fc9677006c7a64": {
-      "at": 1796645026,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "ESPN presenta ranking de mascotas de la Copa Mundial Femenina",
-        "caption": "La cadena ESPN ha revelado su ranking de las mascotas de la Copa Mundial Femenina, desde la peor hasta la mejor. Zanara, la mascota de Brasil 2027, es la última en ser presentada. El ranking incluye a Nutmeg, la mascota de Estados Unidos en 1999.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial Femenina"
-        ],
-        "ciudad": []
-      }
-    },
     "77c7c09d04dc4b5882015925": {
       "at": 1796645269,
       "provider": "cloudflare",
@@ -5143,6 +5129,23 @@
           "London",
           "Lisbon"
         ]
+      }
+    },
+    "e6d20be0efe12d707d3a9828": {
+      "at": 1796906078,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ex River podría dejar Flamengo",
+        "caption": "Un ex jugador de River Plate que actualmente juega para Flamengo podría abandonar el equipo brasileño. Su representante ha abierto la puerta a una posible salida, lo que ha generado preocupación en el equipo. El jugador había pasado por el CARP y es considerado una opción valiosa en el Mengao. La posible salida se debe a negociaciones con clubes del fútbol ruso.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Flamengo"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
