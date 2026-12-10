@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 46,
-      "success": 22,
+      "attempts": 47,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -98,7 +98,8 @@
         3032,
         3666,
         2414,
-        2121
+        2121,
+        3266
       ],
       "quality": [
         100,
@@ -122,7 +123,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 24,
       "last_error": "content_rejected"
@@ -183,7 +185,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -221,6 +222,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -391,30 +393,6 @@
     }
   },
   "cache": {
-    "0e28d386cc5ee6e4429eaff5": {
-      "at": 1796683282,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United protestan y retrasan bus antes de 3-1",
-        "caption": "Mauricio Pochettino, nuevo entrenador de Manchester United, intentó razonar con los manifestantes que bloqueaban la salida del autobús del equipo en Carrington. Más de 100 seguidores, vestidos con chaquetas acolchadas y pasamontañas, rodearon la única salida, obligando a la policía a crear un cordón y retrasando el inicio del partido más de 90 minutos. A pesar del bloqueo, United logró un 3‑1 ante Coventry City y se mantuvo en el puesto 19 de la Premier League. El episodio reaviva el debate sobre la gestión de los Glazer y el poder de la afición para presionar al club.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Coventry City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Carrington",
-          "Old Trafford"
-        ]
-      }
-    },
     "3a522af3d6fe8870be12e4bc": {
       "at": 1796684728,
       "provider": "gemini",
@@ -5133,6 +5111,22 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f8b33dee7a687e419d035f63": {
+      "at": 1796936996,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Se sortea el Mundial Femenino 2027 y se definen zonas",
+        "caption": "El sorteo del Mundial Femenino 2027 se realizará este viernes 11 de diciembre a las 13:30, según informó Olé Argentina. En la transmisión se definirán las zonas del torneo que se disputará el próximo año en Brasil, determinando los posibles rivales de la selección argentina. El proceso de sorteo será clave para los grupos y generará expectativas entre los seguidores del fútbol femenino en Chile y la región.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenino 2027"
         ],
         "ciudad": []
       }
