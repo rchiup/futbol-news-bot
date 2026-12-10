@@ -2,18 +2,20 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         7830,
         2314,
-        7773
+        7773,
+        4091
       ],
       "quality": [
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -130,7 +132,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -164,6 +165,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -241,40 +243,6 @@
     }
   },
   "cache": {
-    "77fe715e9d75f5eb06bb8aea": {
-      "at": 1796599879,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Danny Murphy asegura que Tottenham aspira a la Champions tras empatar",
-        "caption": "Danny Murphy, analista de Match of the Day, afirmó que la actuación del Tottenham contra el Arsenal le dio confianza para pelear por puestos de Champions League. El equipo de Roberto de Zerbi empató en el derby del norte de Londres, con un gol de cabeza de Gabriel que salvó el punto a los gunners. Murphy destacó la intensidad física y el equilibrio del medio campo, pero señaló que mantener ese nivel será clave para que los Spurs alcancen la clasificación europea.",
-        "visual_subject": "Danny Murphy",
-        "personas": [
-          "Danny Murphy",
-          "Roberto de Zerbi",
-          "Mikel Arteta",
-          "Dominic Solanke",
-          "Mohammed Kudus",
-          "Luca Williams-Barnett",
-          "Sandro Tonali",
-          "Rodrigo Bentancur",
-          "James Maddison",
-          "Gabriel"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Arsenal",
-          "Brighton & Hove Albion"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
     "1266ab032283434781644cdb": {
       "at": 1796600984,
       "provider": "groq",
@@ -4998,6 +4966,40 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "6f9e6b1e3123450dae79804b": {
+      "at": 1796862102,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool pierde liderazgo y cae ante Porto",
+        "caption": "Andoni Iraola, entrenador de Liverpool, vio cómo su equipo lideraba con 10 minutos por jugarse, pero finalmente perdió ante Porto. Según Owen Hargreaves, Liverpool debería haber ganado el partido. Iraola no considera que el equipo cambie su forma de jugar después de anotar, pero reconoce que el resultado es difícil de aceptar. Esta es la segunda vez en cinco semanas que Liverpool pierde un partido en la Champions League después de liderar.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Owen Hargreaves",
+          "Francesco Farioli",
+          "Kostas Tsimikas"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto",
+          "Fenerbahce",
+          "Everton",
+          "Sunderland",
+          "Arsenal",
+          "Crystal Palace",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": [
+          "Istanbul",
+          "Anfield"
+        ]
       }
     }
   }
