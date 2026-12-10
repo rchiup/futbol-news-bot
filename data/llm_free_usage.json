@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 7,
+      "attempts": 11,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -12,13 +12,17 @@
         4091,
         3326,
         8761,
-        4929
+        4929,
+        2860,
+        3110
       ],
       "quality": [
         85,
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100
@@ -138,8 +142,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -174,6 +176,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -251,55 +255,6 @@
     }
   },
   "cache": {
-    "0b679f733530806bcb307e69": {
-      "at": 1796604285,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River elimina humillantemente a Independiente y avanza",
-        "caption": "River Plate eliminó humillantemente a Independiente en la fase decisiva del Torneo Clausura, dejando al conjunto rojo fuera de la final. El partido, descrito por Olé Argentina como una exhibición arrolladora del Millonario, terminó con la salida del Rojo sin posibilidad de revertir el resultado. La eliminación genera críticas entre la afición independentista, que cuestiona la falta de efectividad ofensiva y la estrategia defensiva del técnico.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Independiente"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
-    "4daf39b21fc9ea4a211b94dd": {
-      "at": 1796604847,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arteta defiende estilo cauteloso tras empatar 1-1 con Spurs",
-        "caption": "Mikel Arteta, entrenador del Arsenal, defendió su planteamiento cauteloso tras el empate 1-1 contra el Tottenham en el derby del norte de Londres. El joven Luca Williams‑Barnett fue la figura del Tottenham, creando la apertura y desbordando por la banda izquierda, mientras que Max Dowman apenas tuvo participación. El artículo de The Guardian señala que el estilo “risk‑averse” de Arteta genera críticas, pese a que el Arsenal lleva 14 partidos invicto y lidera la tabla. El debate se centra en si la falta de agresividad costó el segundo punto.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Luca Williams‑Barnett",
-          "Max Dowman",
-          "Mohammed Kudus",
-          "Andy Robertson",
-          "Martin Ødegaard",
-          "Ezri Konsa",
-          "Noni Madueke"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "965865636ae8dcc7f64daac4": {
       "at": 1796611553,
       "provider": "groq",
@@ -5024,6 +4979,44 @@
         "competicion": [
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "4f5b5afe45db41924c7cafb9": {
+      "at": 1796875420,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nicolás Jarry enfrenta problemas físicos",
+        "caption": "Nicolás Jarry apenas disputó un partido a nivel ATP en la temporada, donde cayó derrotado ante Dino Prizmic en el ATP 250 de Santiago. El tenista chileno ha tenido varios problemas físicos que han afectado su rendimiento. Con pocos logros en la temporada, Jarry busca mejorar su juego para la próxima temporada.",
+        "visual_subject": "Nicolás Jarry",
+        "personas": [
+          "Nicolás Jarry",
+          "Dino Prizmic"
+        ],
+        "clubes": [],
+        "competicion": [
+          "ATP 250"
+        ],
+        "ciudad": [
+          "Santiago"
+        ]
+      }
+    },
+    "e8ffbd0f048f420715d42d27": {
+      "at": 1796875423,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nadal descarta que Djokovic alcance 25 Grand Slams",
+        "caption": "Rafael Nadal fue consultado sobre el futuro de Novak Djokovic y expresó que no cree que su rival llegue a los 25 Grand Slams. El mallorquín se refirió a las aspiraciones de Djokovic en el tenis. Nadal y Djokovic han tenido una rivalidad destacada en el tenis.",
+        "visual_subject": "Rafael Nadal",
+        "personas": [
+          "Rafael Nadal",
+          "Novak Djokovic"
+        ],
+        "clubes": [],
+        "competicion": [],
         "ciudad": []
       }
     }
