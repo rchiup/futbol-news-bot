@@ -2,11 +2,10 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 36,
+      "attempts": 58,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        4929,
         2860,
         3110,
         5329,
@@ -35,12 +34,12 @@
         3355,
         5236,
         4319,
-        4932
+        4932,
+        2720
       ],
       "quality": [
         100,
         100,
-        100,
         85,
         85,
         85,
@@ -67,6 +66,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 21,
@@ -140,7 +140,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -236,7 +236,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -275,7 +274,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -352,48 +352,6 @@
     }
   },
   "cache": {
-    "96c41953db8458c1fd07a572": {
-      "at": 1796654761,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG llega como claro favorito ante Aston Villa",
-        "caption": "PSG llega como claro favorito ante Aston Villa en el choque de Champions League del 8 de diciembre. Los parisinos llegan tras una racha de diez victorias consecutivas en Ligue 1 y con la ausencia de Desire Doue y Khvicha Kvaratskhelia por lesiones de ligamento cruzado. Villa, con Amadou Onana todavía fuera y Matteo Ruggeri dudoso, apuesta a la continuidad de su remontada contra Crystal Palace, mientras Brian Madjo e Ibrahim Mbaye buscan titularidad. Las casas de apuestas sitúan a PSG con cuota 5/6 y a Villa 11/4, lo que alimenta el debate entre hinchas sobre la posibilidad de una sorpresa en Villa Park.",
-        "visual_subject": "",
-        "personas": [
-          "Amadou Onana",
-          "Matteo Ruggeri",
-          "Aaron Wan-Bissaka",
-          "Brian Madjo",
-          "Khvicha Kvaratskhelia",
-          "Desire Doue",
-          "Ibrahim Mbaye",
-          "Senny Mayulu",
-          "Fabian Ruiz",
-          "Mika Godts",
-          "Ousmane Dembele",
-          "Ferran Torres"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Paris Saint-Germain",
-          "Crystal Palace",
-          "Toulouse",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Champions League",
-          "Ligue 1",
-          "Super Cup"
-        ],
-        "ciudad": [
-          "Birmingham",
-          "Paris",
-          "Salzburg",
-          "Toulouse"
-        ]
-      }
-    },
     "3cab092d468a0a9e7fedb7e7": {
       "at": 1796656055,
       "provider": "cloudflare",
@@ -5123,6 +5081,29 @@
         "ciudad": [
           "Córdoba"
         ]
+      }
+    },
+    "f845300f160b4808170355d3": {
+      "at": 1796912843,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Courtois cuestiona arbitraje en LaLiga",
+        "caption": "Thibaut Courtois, arquero del Real Madrid, criticó el arbitraje en LaLiga, destacando que en la Champions League se cumple todo a rajatabla. Además, respaldó a su compañero Vinicius. La declaración de Courtois surge después de la victoria del Real Madrid ante el Arsenal, donde el equipo mostró un buen rendimiento, pero el arquero belga prefirió hacer autocrítica sobre el rendimiento en el campeonato local.",
+        "visual_subject": "Thibaut Courtois",
+        "personas": [
+          "Thibaut Courtois",
+          "Vinicius"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [
+          "LaLiga",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
