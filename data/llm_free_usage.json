@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 16,
+      "attempts": 22,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -21,7 +21,8 @@
         7661,
         2861,
         3000,
-        3106
+        3106,
+        2969
       ],
       "quality": [
         85,
@@ -39,6 +40,7 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 5,
@@ -163,7 +165,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -195,6 +196,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -272,27 +274,6 @@
     }
   },
   "cache": {
-    "d816050ad0243d31baf73202": {
-      "at": 1796615658,
-      "provider": "zai",
-      "model": "glm-4.5-flash",
-      "data": {
-        "headline": "Caporn gana su primer partido con Wizards ante Knicks",
-        "caption": "Adam Caporn consiguió su primera victoria como entrenador interino de los Washington Wizards, quienes vencieron a los campeones defensores New York Knicks. Esta victoria interrumpe una mala racha para los Wizards y a la vez castiga a los Knicks con su quinta derrota consecutiva. El resultado, aunque no se especifica en el resumen, marca un punto de inflexión para ambos equipos en la temporada 2026-2027.",
-        "visual_subject": "Adam Caporn",
-        "personas": [
-          "Adam Caporn"
-        ],
-        "clubes": [
-          "Washington Wizards",
-          "New York Knicks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": ""
-      }
-    },
     "1237f0da7fb1d790406a28a9": {
       "at": 1796616014,
       "provider": "cloudflare",
@@ -5084,6 +5065,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f810da097c62df9adcbdd95e": {
+      "at": 1796896909,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Newey elige suspensión delantera para Aston Martin",
+        "caption": "Adrian Newey apuesta por la suspensión delantera 'pull rod' para el Aston Martin de la F1 2027. Esto se da luego de que Esteban Ocon no pudo pilotar el Aston Martin AMR26 en las pruebas de Abu Dhabi debido a su estatura. Ocon había sido contactado por el equipo de Silverstone para ocupar el puesto de tercer piloto en el año que viene.",
+        "visual_subject": "Adrian Newey",
+        "personas": [
+          "Adrian Newey",
+          "Esteban Ocon"
+        ],
+        "clubes": [
+          "Aston Martin",
+          "Haas"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
