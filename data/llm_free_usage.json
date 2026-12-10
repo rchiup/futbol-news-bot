@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 28,
+      "attempts": 38,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -33,7 +33,8 @@
         6070,
         4333,
         2631,
-        3451
+        3451,
+        2584
       ],
       "quality": [
         85,
@@ -63,7 +64,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected"
@@ -228,7 +230,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -265,7 +266,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -342,31 +344,6 @@
     }
   },
   "cache": {
-    "77b6f60854de41686fbecbb7": {
-      "at": 1796641918,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jeff Bezos consorcio aprueba compra de participación en Liverpool",
-        "caption": "El consorcio 1892 Holdings, que incluye al fundador de Amazon Jeff Bezos y al cofundador de Facebook Eduardo Saverin, ha obtenido la aprobación de los reguladores para comprar cerca del 40% de Liverpool. La operación, valorada entre £5bn y £6bn, da a 1892 Holdings alrededor del 38% del club, aunque Fenway Sports Group (FSG) retendrá la mayoría de la propiedad y el control de las operaciones. El líder del consorcio, Amit Bhatia, se convertirá en vicepresidente de Liverpool y se unirá a una junta ampliada.",
-        "visual_subject": "Jeff Bezos",
-        "personas": [
-          "Jeff Bezos",
-          "Eduardo Saverin",
-          "Amit Bhatia",
-          "Mike Gordon"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Queens Park Rangers"
-        ],
-        "competicion": [
-          "Premier League",
-          "Women's Super League Football"
-        ],
-        "ciudad": []
-      }
-    },
     "dd0a547a6a9a7c7353f5e7c9": {
       "at": 1796642983,
       "provider": "cloudflare",
@@ -5147,6 +5124,25 @@
         "ciudad": [
           "Río de Janeiro"
         ]
+      }
+    },
+    "03e39a91c011faf0188e8660": {
+      "at": 1796905165,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Inglaterra pierde peso en Champions",
+        "caption": "Los clubes de la Premier League mostraron un rendimiento preocupante en Europa, con ninguno de los cinco equipos ganando en esta fecha. Liverpool es el único representante inglés entre los primeros ocho de la fase de liga. Esta situación genera debate sobre el declive del fútbol inglés en la competición europea.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
