@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 27,
+      "attempts": 55,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -103,7 +103,8 @@
         3057,
         3962,
         2628,
-        4292
+        4292,
+        3292
       ],
       "quality": [
         100,
@@ -130,6 +131,7 @@
         100,
         85,
         100,
+        85,
         85,
         85,
         85
@@ -191,12 +193,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -234,7 +235,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -403,24 +405,6 @@
     }
   },
   "cache": {
-    "faa425c0bd964a3391de03ee": {
-      "at": 1796716638,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United considera a Nico Paz",
-        "caption": "Nico Paz es uno de los siete jugadores que Manchester United está considerando para fichar en enero, según reportes. La lista incluye seis nombres más. El equipo busca refuerzos para la segunda mitad de la temporada. No hay confirmación oficial sobre el interés en Paz.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "024b90a614e707a2fcdbf72b": {
       "at": 1796717089,
       "provider": "cloudflare",
@@ -5178,6 +5162,44 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "d7f1b6fcc54154bf90b00d2d": {
+      "at": 1796942760,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chelsea busca a Antonio Nusa y Leipzig se niega a venderlo",
+        "caption": "Antonio Nusa, extremo noruego de 21 años, está en el centro de la carrera de fichajes de Chelsea, que lo valora en unos £85 millones. RB Leipzig, sin embargo, ha declarado que no venderá al jugador en enero y solo consideraría ofertas superiores a £100 millones, según ESPN. La postura del club alemán frena los planes londinenses y genera debate entre los seguidores de ambos equipos sobre la viabilidad de la operación. Mientras tanto, otros rumores como el deseo de Richarlison de pasar al Manchester United y el interés de Liverpool por Lamine Camara de Mónaco complican aún más el mercado invernal.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Richarlison",
+          "Lamine Camara",
+          "Kevin de Bruyne",
+          "Antonio Rudiger",
+          "Roberto Martinez",
+          "Didier Deschamps",
+          "Abde Ezzalzouli",
+          "Samu Aghehowa"
+        ],
+        "clubes": [
+          "Chelsea",
+          "RB Leipzig",
+          "Tottenham",
+          "Manchester United",
+          "Liverpool",
+          "Monaco",
+          "Arsenal",
+          "Real Betis",
+          "Real Madrid",
+          "Napoli",
+          "PSV Eindhoven"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
