@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 47,
-      "success": 23,
+      "attempts": 48,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -99,7 +99,8 @@
         3666,
         2414,
         2121,
-        3266
+        3266,
+        3057
       ],
       "quality": [
         100,
@@ -124,7 +125,8 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 24,
       "last_error": "content_rejected"
@@ -185,7 +187,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -222,6 +223,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -393,28 +395,6 @@
     }
   },
   "cache": {
-    "3a522af3d6fe8870be12e4bc": {
-      "at": 1796684728,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca y Talleres definen al campeón del Torneo Proyección este martes",
-        "caption": "Boca Juniors se enfrenta a Talleres en la final del Torneo Proyección Clausura para definir al nuevo monarca de la categoría Reserva. El encuentro se disputará este martes en el estadio de Banfield. El equipo xeneize llega al compromiso con varios jugadores que ya han conquistado tres títulos en la división, buscando consolidar su dominio en el fútbol formativo argentino ante el conjunto cordobés.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Talleres",
-          "Banfield"
-        ],
-        "competicion": [
-          "Torneo Proyección Clausura"
-        ],
-        "ciudad": [
-          "Banfield"
-        ]
-      }
-    },
     "d3c98c48eedab99185ab11a3": {
       "at": 1796685317,
       "provider": "groq",
@@ -5129,6 +5109,27 @@
           "Mundial Femenino 2027"
         ],
         "ciudad": []
+      }
+    },
+    "2f3702e3efc1f3752f7467a9": {
+      "at": 1796937835,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca persigue a ex River y busca historia en Clausura",
+        "caption": "El jugador, que tuvo paso por River Plate, recibió la oferta del Xeneize y ahora buscará gritar campeón con Boca Juniors en el Clausura, enfrentándose al Millonario en La Plata. Según Olé Argentina, el intento de Boca de incorporarlo reaviva la rivalidad y pone al club de la zona sur contra su histórico rival en un duelo decisivo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
