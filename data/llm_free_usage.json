@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 11,
+      "attempts": 14,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -16,7 +16,8 @@
         2860,
         3110,
         5329,
-        8119
+        8119,
+        5529
       ],
       "quality": [
         85,
@@ -28,6 +29,7 @@
         100,
         100,
         100,
+        85,
         85,
         85
       ],
@@ -147,7 +149,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -178,6 +179,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -259,25 +261,6 @@
     }
   },
   "cache": {
-    "977d666d1b38e7f8c719fdd3": {
-      "at": 1796611559,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pedri se incorpora a la lista de lesionados del Barcelona",
-        "caption": "Pedri, mediocampista del Barcelona, se ha sumado a la lista de lesionados tras salir de cambio contra el Celta de Vigo. El jugador ingresó como suplente y, según informó ESPN, quedará al margen de los próximos tres partidos del club. Su baja deja al conjunto sin una de sus piezas clave en el centro del campo.",
-        "visual_subject": "Pedri",
-        "personas": [
-          "Pedri"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Celta"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4bad3133dc80d01cab68f6ac": {
       "at": 1796611562,
       "provider": "gemini",
@@ -5048,6 +5031,31 @@
           "Manchester",
           "Liverpool"
         ]
+      }
+    },
+    "3c1edb9f11219a8e7fb7d087": {
+      "at": 1796887775,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "McManaman cuestiona a Iraola y cuatro jugadores de Liverpool",
+        "caption": "Steve McManaman criticó duramente la derrota de Liverpool ante Porto y culpó al entrenador Andoni Iraola y a cuatro jugadores del equipo, Alexander Isak, Dominik Szoboszlai, Victor Munoz y Milos Kerkez, por no haber aprovechado la ventaja inicial. McManaman destacó que los cambios realizados por Iraola empeoraron el rendimiento del equipo. La derrota ha generado preocupación en Liverpool antes de enfrentar a Leeds.",
+        "visual_subject": "Steve McManaman",
+        "personas": [
+          "Steve McManaman",
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Dominik Szoboszlai",
+          "Victor Munoz",
+          "Milos Kerkez"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto",
+          "Leeds"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
