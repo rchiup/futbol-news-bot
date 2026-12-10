@@ -2,11 +2,10 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 51,
-      "success": 33,
+      "attempts": 52,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        4091,
         3326,
         8761,
         4929,
@@ -35,10 +34,10 @@
         3091,
         3338,
         5448,
-        3355
+        3355,
+        5236
       ],
       "quality": [
-        85,
         100,
         100,
         100,
@@ -67,7 +66,8 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -236,7 +236,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -273,6 +272,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -350,27 +350,6 @@
     }
   },
   "cache": {
-    "0aae80ddedc00930599c0580": {
-      "at": 1796648978,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pipa Benedetto anuncia salida de Barcelona de Ecuador",
-        "caption": "Pipa Benedetto, ex futbolista de Boca, anunció su salida del club Barcelona de Ecuador en redes sociales. El jugador ya tenía conflictos en el conjunto dirigido por Pablo Trobbiani. Benedetto publicó un comunicado para informar su decisión.",
-        "visual_subject": "Pipa Benedetto",
-        "personas": [
-          "Pipa Benedetto",
-          "Pablo Trobbiani",
-          "Marcos Rojo"
-        ],
-        "clubes": [
-          "Barcelona de Ecuador",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1f7b8d302d46ea76333179b8": {
       "at": 1796651797,
       "provider": "cloudflare",
@@ -5131,6 +5110,37 @@
         ],
         "ciudad": [
           "Rosario"
+        ]
+      }
+    },
+    "53b4fbcb4d23cc21ca6537c1": {
+      "at": 1796909497,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas del Manchester United piden la salida de los Glazers",
+        "caption": "Los hinchas del Manchester United están desesperados por ver la salida de los dueños actuales, los Glazers. La familia Glazer adquirió el club en 2005 mediante una compra apalancada, lo que ha generado una deuda de más de 500 millones de libras. Desde entonces, el club ha pagado más de 800 millones de libras en intereses y dividendos, lo que ha generado críticas por la gestión de los recursos. Los hinchas también critican la falta de inversión en el equipo y la priorización de los intereses de los accionistas sobre el éxito deportivo.",
+        "visual_subject": "Glazers",
+        "personas": [
+          "Glazers",
+          "Sir Alex Ferguson",
+          "David Gill",
+          "Joel Glazer",
+          "Bryan Glazer",
+          "Avram Glazer",
+          "Malcolm Glazer",
+          "Ed Woodward",
+          "Omar Berrada",
+          "Jason Wilcox"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
