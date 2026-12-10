@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 24,
+      "attempts": 32,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -29,7 +29,8 @@
         3208,
         8533,
         4794,
-        2995
+        2995,
+        6070
       ],
       "quality": [
         85,
@@ -55,7 +56,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -221,7 +223,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -252,6 +253,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -334,31 +336,6 @@
     }
   },
   "cache": {
-    "d0f07ab8e58d7ca3a9f8515f": {
-      "at": 1796639894,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barcelona recibe a Man City sin Pedri",
-        "caption": "El Barcelona se enfrenta a Manchester City este martes sin Pedri, quien sufrió una lesión en el partido contra Celta Vigo. Además, Lamine Yamal estará ausente por una lesión de hamstring. Por su parte, Manchester City tiene dudas sobre la disponibilidad de Mateo Kovacic, quien se lesionó en el partido contra Brentford. El encuentro se disputará en el Camp Nou a las 20:00 GMT.",
-        "visual_subject": "Pedri",
-        "personas": [
-          "Pedri",
-          "Lamine Yamal",
-          "Mateo Kovacic"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "2772d539d6ff66d35b3b2bbf": {
       "at": 1796640228,
       "provider": "cloudflare",
@@ -5132,6 +5109,31 @@
         ],
         "clubes": [
           "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1128314e1d2c9a82b3300245": {
+      "at": 1796903376,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ian Wright defiende la posible contratación de Endrick",
+        "caption": "Ian Wright cree que Arsenal debe intentar fichar a Endrick, delantero brasileño de Real Madrid, en el mercado de invierno. Endrick, de 20 años, costó 70 millones de euros a Madrid cuando se hizo el trato con Palmeiras en diciembre de 2022. Wright también piensa que el entrenador Mikel Arteta debería dar descanso a Declan Rice y probar una nueva formación en el mediocampo con Myles Lewis-Skelly y Bruno Guimaraes. Arsenal busca un delantero en el mercado de invierno y Endrick es uno de los objetivos.",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright",
+          "Endrick",
+          "Mikel Arteta",
+          "Declan Rice",
+          "Myles Lewis-Skelly",
+          "Bruno Guimaraes"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "AC Milan"
         ],
         "competicion": [],
         "ciudad": []
