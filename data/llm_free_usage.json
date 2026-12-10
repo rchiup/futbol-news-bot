@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 9,
       "failures": 0,
       "latencies_ms": [
@@ -98,28 +98,30 @@
         85,
         85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 0,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
       "last_error": "http_503",
-      "blocked_until_utc": 1796918523
+      "blocked_until_utc": 1796920555
     },
     "openrouter": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        14756
+        14756,
+        11624
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -145,11 +147,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -188,6 +189,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -195,7 +197,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -232,12 +233,13 @@
         "rej",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1796918523
+      "consecutive_errors": 4,
+      "open_until_utc": 1796920555
     },
     "cloudflare": {
       "recent": [
@@ -290,7 +292,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -326,7 +327,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -357,25 +359,6 @@
     }
   },
   "cache": {
-    "d03925976bce30ece226f39a": {
-      "at": 1796658891,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ponzio suma buenas noticias en River",
-        "caption": "Leonel Ponzio, del plantel de River, sumó buenas noticias en el entrenamiento del equipo. El plantel retomó las prácticas este lunes luego de la goleada a Independiente, ya pensando en la definición del sábado. Ponzio se encuentra en el entrenamiento del equipo.",
-        "visual_subject": "Leonel Ponzio",
-        "personas": [
-          "Leonel Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4e6fc47460ba9abe2d5afc49": {
       "at": 1796659825,
       "provider": "cloudflare",
@@ -5105,6 +5088,33 @@
         "clubes": [],
         "competicion": [
           "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "3a5538841111a69ef1927885": {
+      "at": 1796919967,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Gus Poyet asegura que Arsenal vendería a Gyokeres por Alvarez",
+        "caption": "Gus Poyet afirmó a BetBrothers que Arsenal vendería a Viktor Gyokeres si ficha a Julian Alvarez, en una posible operación de enero. Gyokeres llegó a Arsenal en el verano de 2025 por unos 64 millones de libras y no rindió como se esperaba. Poyet sostuvo que Viktor Gyokeres necesita centros desde los costados y que en el club adecuado puede volver a marcar muchos goles. Djibril Cisse, en cambio, cuestionó el nivel de Viktor Gyokeres en Arsenal, aunque recordó que un goleador nunca pierde esa capacidad.",
+        "visual_subject": "Viktor Gyokeres",
+        "personas": [
+          "Viktor Gyokeres",
+          "Julian Alvarez",
+          "Gus Poyet",
+          "Mikel Arteta",
+          "Djibril Cisse"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Chelsea",
+          "Liverpool",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
