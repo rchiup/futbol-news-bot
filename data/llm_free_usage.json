@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
-      "success": 15,
+      "attempts": 37,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -91,7 +91,9 @@
         2011,
         3435,
         4174,
-        3115
+        3115,
+        2401,
+        3189
       ],
       "quality": [
         100,
@@ -108,7 +110,9 @@
         85,
         85,
         85,
-        85
+        85,
+        85,
+        100
       ],
       "rejections": 20,
       "last_error": "content_rejected"
@@ -163,8 +167,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -202,6 +204,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -371,61 +375,6 @@
     }
   },
   "cache": {
-    "9227d77f8799c1afc227d000": {
-      "at": 1796670759,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea se enfrentará a Manchester United",
-        "caption": "El sorteo de la tercera ronda de la FA Cup determinó que Chelsea jugará contra Manchester United. Otro partido destacado es el de Nottingham Forest contra Liverpool. Los partidos se disputarán alrededor del fin de semana del 9 de enero de 2027. El sorteo se realizó a las 18:40 GMT.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Manchester United",
-          "Nottingham Forest",
-          "Liverpool"
-        ],
-        "competicion": [
-          "FA Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "e3f58f3b49d024ff563eaa42": {
-      "at": 1796674107,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United visita a Chelsea",
-        "caption": "Manchester United ha sido emparejado como visitante ante Chelsea en la tercera ronda de la FA Cup. Este partido es uno de los seis enfrentamientos entre equipos de la Premier League en esta ronda. Mauricio Pochettino regresará a Stamford Bridge por primera vez desde su salida del club en el verano de 2024. Los actuales campeones, Manchester City, viajarán a Exeter de la League Two, mientras que el campeón de la Premier League, Arsenal, visitará a Bradford City de la tercera división.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Chelsea",
-          "Manchester City",
-          "Arsenal",
-          "Bradford City",
-          "Coventry City",
-          "Barrow",
-          "Crewe",
-          "Nottingham Forest",
-          "Liverpool",
-          "Tottenham",
-          "Mansfield Town",
-          "Newport City",
-          "Swansea"
-        ],
-        "competicion": [
-          "FA Cup",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "7deab7ec5bf3357f964a9df9": {
       "at": 1796674359,
       "provider": "cloudflare",
@@ -5143,6 +5092,44 @@
           "Slavia Prague",
           "Arsenal",
           "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ea28e30132868094f33c94ce": {
+      "at": 1796928833,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River agota entradas para la final contra Rosario Central",
+        "caption": "River agotó en menos de una hora todas las entradas disponibles para la final contra Rosario Central. El sector del Estadio Único de La Plata quedará completamente lleno de hinchas millonarios que buscarán alentar al equipo en la disputa del título. El partido también definirá la clasificación a la Copa Libertadores, lo que eleva la presión sobre ambos clubes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Rosario Central"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "4d03062f8a45296355e9e8b5": {
+      "at": 1796928837,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arruabarrena corta renovación de Marchesin en Boca",
+        "caption": "Agustín Marchesin quería renovar su contrato con Boca Juniors y buscaba una revancha deportiva, pero el técnico Sebastián Arruabarrena puso punto final a la negociación. El entrenador informó que el portero no continuará en el plantel, cerrando la opción de extensión. Con la decisión, Boca pierde a su refuerzo top y Marchesin deberá buscar nuevo destino.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Agustín Marchesin",
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
         ],
         "competicion": [],
         "ciudad": []
