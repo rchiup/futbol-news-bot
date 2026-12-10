@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 27,
+      "attempts": 36,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -32,7 +32,8 @@
         2995,
         6070,
         4333,
-        2631
+        2631,
+        3451
       ],
       "quality": [
         85,
@@ -61,13 +62,14 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 4,
       "failures": 0,
       "latencies_ms": [
@@ -82,7 +84,7 @@
         85,
         85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -135,7 +137,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -171,7 +172,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -224,8 +226,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -263,7 +263,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -340,26 +342,6 @@
     }
   },
   "cache": {
-    "24cd5d370d684fd7c759048b": {
-      "at": 1796641783,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Almirón apunta a la final",
-        "caption": "Carlos Almirón, entrenador de Rosario Central, ya se enfoca en la final contra River después de eliminar a Boca con un marcador de 2-0. El técnico asegura que el equipo está con mucha confianza y busca recuperar piezas clave del plantel para la definición. La final se perfila como un encuentro emocionante después de la victoria sobre el Xeneize.",
-        "visual_subject": "Carlos Almirón",
-        "personas": [
-          "Carlos Almirón"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "Boca",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "77b6f60854de41686fbecbb7": {
       "at": 1796641918,
       "provider": "cloudflare",
@@ -5141,6 +5123,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "00874ecaa7ea206d1a68c1a6": {
+      "at": 1796904577,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Leah Williamson se prepara para el Mundial 2027",
+        "caption": "La capitana de Inglaterra, Leah Williamson, está ansiosa por participar en el Mundial 2027 después de perderse el torneo de 2023 debido a una lesión. Inglaterra se enfrentará a su sorteo de grupos en Río de Janeiro el viernes. Williamson destacó que la clasificación les ha dado la oportunidad de experimentar otro campeonato mundial. La draw se llevará a cabo en el Museo de Arte Moderno de Río de Janeiro.",
+        "visual_subject": "Leah Williamson",
+        "personas": [
+          "Leah Williamson",
+          "Sarina Wiegman"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Mundial 2027",
+          "Nations League"
+        ],
+        "ciudad": [
+          "Río de Janeiro"
+        ]
       }
     }
   }
