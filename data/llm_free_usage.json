@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
-      "success": 18,
+      "attempts": 41,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -94,7 +94,8 @@
         3115,
         2401,
         3189,
-        2162
+        2162,
+        3032
       ],
       "quality": [
         100,
@@ -114,6 +115,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 22,
@@ -171,13 +173,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -214,7 +215,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -383,42 +385,6 @@
     }
   },
   "cache": {
-    "f8954eedd954cbbf8fcf97af": {
-      "at": 1796677303,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal pierde a Bukayo Saka por lesión de cuádriceps",
-        "caption": "Bukayo Saka, delantero del Arsenal, está descartado para el choque contra el Real Madrid por una lesión en el cuádriceps. El club londinero también afronta la ausencia de Martin Zubimendi por una molestia en el tendón de la corva y mantiene dudas sobre la disponibilidad de William Saliba tras una lesión de espalda. Por su parte, el Real Madrid revisará el estado de Kylian Mbappé, quien sufre molestias en el muslo tras entrar en los últimos minutos del empate ante el Athletic Club.",
-        "visual_subject": "Bukayo Saka",
-        "personas": [
-          "Bukayo Saka",
-          "Martin Zubimendi",
-          "William Saliba",
-          "Kylian Mbappé",
-          "Mikel Arteta",
-          "Martin Odegaard",
-          "Mikel Merino",
-          "Ezri Konsa",
-          "Aurelien Tchouameni",
-          "Ibrahima Konaté",
-          "Rodrygo",
-          "Raúl Asencio",
-          "Thierry Henry",
-          "Declan Rice"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
     "4034152e7907f916422a285a": {
       "at": 1796678165,
       "provider": "groq",
@@ -5140,6 +5106,26 @@
           "Fecha FIFA"
         ],
         "ciudad": []
+      }
+    },
+    "d3e536d5ae5e147fc190e4d7": {
+      "at": 1796933646,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Huracán rescinde contrato de Marcelo Pérez tras gastar 1,8 M",
+        "caption": "Marcelo Pérez, delantero paraguayo del Huracán, tuvo su contrato rescindido de forma sorpresiva. El club había invertido 1,8 millones de dólares en su fichaje, comparándolo con Mbappé, pero la relación se terminó a mediados de año, generando alarma en la afición de Parque Patricios. La decisión, anunciada por el propio club, ha reavivado el debate sobre la gestión financiera y la política de fichajes del Globo.",
+        "visual_subject": "Marcelo Pérez",
+        "personas": [
+          "Marcelo Pérez"
+        ],
+        "clubes": [
+          "Huracán"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Parque Patricios"
+        ]
       }
     }
   }
