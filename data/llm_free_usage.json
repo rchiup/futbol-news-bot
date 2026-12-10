@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 13,
+      "attempts": 19,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -18,7 +18,8 @@
         5329,
         8119,
         5529,
-        7661
+        7661,
+        2861
       ],
       "quality": [
         85,
@@ -33,7 +34,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -160,7 +162,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -191,7 +192,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -266,27 +268,6 @@
     }
   },
   "cache": {
-    "4548f9c23efe04a8a9ba6c2a": {
-      "at": 1796611568,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Real Madrid golea a la Real Sociedad",
-        "caption": "El Real Madrid se impuso con claridad sobre la Real Sociedad en el encuentro adelantado de la fecha 23 de LaLiga, llevado a cabo en Anoeta. Con este resultado, el Merengue obtuvo tres puntos valiosos. La victoria permitió al equipo madrileño sumar puntos importantes en la competencia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Real Madrid",
-          "Real Sociedad"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Anoeta"
-        ]
-      }
-    },
     "18bd550afdec81cc331f5172": {
       "at": 1796611602,
       "provider": "cloudflare",
@@ -5077,6 +5058,27 @@
         "clubes": [
           "Arsenal",
           "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "30faa69d1fd822c2bb29faa7": {
+      "at": 1796893519,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal se enfoca en Nusa",
+        "caption": "Arsenal se encuentra a la cabeza en la carrera por el extremo de RB Leipzig, Antonio Nusa, después de que su persecución de Vinicius Jr terminara. Según ESPN, el equipo londinense supera a Manchester United en la disputa por el jugador. La noticia surge en el marco de los rumores de transferencia en el fútbol europeo.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Vinicius Jr"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "RB Leipzig"
         ],
         "competicion": [],
         "ciudad": []
