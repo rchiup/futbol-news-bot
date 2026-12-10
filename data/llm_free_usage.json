@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 49,
-      "success": 25,
+      "attempts": 50,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -101,7 +101,8 @@
         2121,
         3266,
         3057,
-        3962
+        3962,
+        2628
       ],
       "quality": [
         100,
@@ -128,6 +129,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 24,
@@ -189,7 +191,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -224,6 +225,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -397,25 +399,6 @@
     }
   },
   "cache": {
-    "f3cbaba2799c1afa087aa9b3": {
-      "at": 1796689302,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Omar Artan dirige partido de Conference League",
-        "caption": "Omar Artan, árbitro somalí expulsado del Mundial, fue elegido para dirigir un partido de la Conference League. Es el primer no europeo en ser seleccionado para un encuentro de fase de grupos de la UEFA. Fue deportado por Estados Unidos cuando intentó dirigir en el Mundial.",
-        "visual_subject": "Omar Artan",
-        "personas": [
-          "Omar Artan"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Conference League",
-          "Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "e15bf4fbaa5f74be9b031d64": {
       "at": 1796693733,
       "provider": "cloudflare",
@@ -5136,6 +5119,26 @@
           "NBA Cup Final"
         ],
         "ciudad": ""
+      }
+    },
+    "b9da7d2a6414eddfa95a6af0": {
+      "at": 1796941361,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agente de Merentiel critica a Boca por no llamarlo",
+        "caption": "El representante de Merentiel criticó a Boca Juniors por no haberlo llamado a entrenar pese a que al delantero le queda un año de contrato. Según el agente, Merentiel, apodado “La Bestia”, firmó su último vínculo que se extiende hasta 2027 y aún no recibió una propuesta de renovación. El reclamo, publicado por Olé Argentina, incluye la frase del agente: “¿Qué más tiene que demostrar?” y pone en evidencia la tensión entre el jugador y la dirigencia del club.",
+        "visual_subject": "",
+        "personas": [
+          "Merentiel"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Fútbol"
+        ],
+        "ciudad": []
       }
     }
   }
