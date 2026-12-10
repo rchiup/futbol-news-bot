@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 18,
+      "attempts": 27,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -23,7 +23,9 @@
         3000,
         3106,
         2969,
-        4120
+        4120,
+        2752,
+        2418
       ],
       "quality": [
         85,
@@ -43,7 +45,9 @@
         85,
         100,
         100,
-        85
+        85,
+        85,
+        100
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -162,8 +166,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -201,7 +203,9 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -276,60 +280,6 @@
     }
   },
   "cache": {
-    "0aa35f174b24a257a72a6913": {
-      "at": 1796629548,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ian Wright critica a Calafiori y Timber",
-        "caption": "Ian Wright, leyenda del Arsenal, expresó su decepción con el desempeño de los jugadores del Arsenal en el empate 1-1 con Tottenham. Wright destacó que Riccardo Calafiori y Jurrien Timber no dieron lo suficiente para ayudar a la delantera del equipo. El exjugador del Arsenal también llamó a la directiva del club a realizar fichajes en enero para mejorar el rendimiento del equipo.",
-        "visual_subject": "Ian Wright",
-        "personas": [
-          "Ian Wright",
-          "Riccardo Calafiori",
-          "Jurrien Timber",
-          "Mikel Arteta",
-          "Gabriel Magalhaes",
-          "Declan Rice",
-          "Mohammed Kudus"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "b262b9a096aabcb52fdbd5ea": {
-      "at": 1796631178,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bradley Barcola incluido en el once peor de la Premier",
-        "caption": "El extremo de Liverpool, Bradley Barcola, fue incluido en el once peor de la Premier League según WhoScored ratings, después de una actuación decepcionante en la derrota 3-0 ante Chelsea. Barcola recibió una tarjeta roja y fue completamente ineficaz en el partido. Otros jugadores de Liverpool como Jeremy Jacquet y Milos Kerkez también fueron incluidos en el once peor.",
-        "visual_subject": "Bradley Barcola",
-        "personas": [
-          "Bradley Barcola",
-          "Jeremy Jacquet",
-          "Milos Kerkez"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Newcastle United",
-          "Aston Villa",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1dcd04bc32e0b53a499c9100": {
       "at": 1796631182,
       "provider": "cloudflare",
@@ -5093,6 +5043,46 @@
         "competicion": [
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "e5a04dbddf5c103217986c61": {
+      "at": 1796899781,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mourinho defiende su trabajo en Real Madrid",
+        "caption": "José Mourinho defendió su labor en el Real Madrid después de que su equipo derrotara al Arsenal 4-2, logrando seis victorias en seis partidos en la Champions League. Con este resultado, el Real Madrid se posiciona en la cima de la tabla y se clasifica para los octavos de final, a pesar de sus dificultades en LaLiga. Mourinho destacó la capacidad de su equipo para aprovechar el 'ADN del Arsenal'.",
+        "visual_subject": "José Mourinho",
+        "personas": [
+          "José Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Champions League",
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "ce1d1d9e80dbaae749b204a4": {
+      "at": 1796899783,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona rechaza petición de Dani Alves",
+        "caption": "Dani Alves solicitó utilizar las instalaciones del club para una conferencia de prensa después de que se confirmara su absolución de una acusación de agresión sexual. Sin embargo, el club barcelonés ha rechazado su petición, según una fuente citada por ESPN. La decisión de absolver a Alves había sido confirmada esta semana.",
+        "visual_subject": "Dani Alves",
+        "personas": [
+          "Dani Alves"
+        ],
+        "clubes": [
+          "Barcelona"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
