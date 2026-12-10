@@ -2,7 +2,7 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
+      "attempts": 48,
       "success": 32,
       "failures": 0,
       "latencies_ms": [
@@ -69,25 +69,27 @@
         85,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
-      "success": 5,
+      "attempts": 17,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2604,
         2889,
         2878,
         1317,
-        3133
+        3133,
+        3006
       ],
       "quality": [
         100,
         85,
         85,
         85,
+        70,
         70
       ],
       "rejections": 11,
@@ -136,11 +138,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -179,7 +180,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -238,7 +240,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -268,6 +269,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -348,30 +350,6 @@
     }
   },
   "cache": {
-    "a32a68efb464a6377d97d2b4": {
-      "at": 1796648264,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United culpa a Premier League por lesión de Leny Yoro",
-        "caption": "Leny Yoro sufrió una lesión muscular en el partido contra Coventry. Manchester United cree que la lesión se debió a la negativa de la Premier League de permitirles más tiempo para calentar antes del partido, que se retrasó 95 minutos. El entrenador Mauricio Pochettino expresó su insatisfacción con la situación. La lesión dejará a Yoro fuera de juego por varias semanas.",
-        "visual_subject": "Leny Yoro",
-        "personas": [
-          "Leny Yoro",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Coventry"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "b270a2626b2f0a8cdf2e5c05": {
       "at": 1796648846,
       "provider": "cloudflare",
@@ -5125,6 +5103,39 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "504afbeb524de11cd18c8573": {
+      "at": 1796907889,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United no nombrará sustituto de Wilcox antes del cierre del mercado",
+        "caption": "Manchester United confirmó que no nombrará un nuevo director de fútbol para sustituir a Jason Wilcox antes de que cierre el mercado de fichajes el 1 de febrero. El club iniciará conversaciones con posibles candidatos en los próximos días, pero la búsqueda no se limitará a personas desempleadas y el director de reclutamiento Christopher Vivell seguirá liderando la operativa de enero junto al cuerpo técnico, incluido el entrenador Mauricio Pochettino. Esta ausencia de un director de fútbol permanente genera dudas entre la afición sobre la capacidad del club para cerrar acuerdos estratégicos en la ventana de transferencias.",
+        "visual_subject": "Jason Wilcox",
+        "personas": [
+          "Jason Wilcox",
+          "Christopher Vivell",
+          "Mauricio Pochettino",
+          "Matt Hargreaves",
+          "Michael Sansoni",
+          "Kyle Macaulay",
+          "Johann Plenge"
+        ],
+        "clubes": [
+          "Manchester United",
+          "RB Leipzig",
+          "Red Bull",
+          "Chelsea",
+          "Al-Ittihad",
+          "Espanyol"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Manchester",
+          "Leipzig",
+          "Salzburg"
+        ]
       }
     }
   }
