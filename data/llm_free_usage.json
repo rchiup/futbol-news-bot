@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 9,
+      "attempts": 28,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -85,7 +85,8 @@
         3006,
         3083,
         4196,
-        2139
+        2139,
+        3973
       ],
       "quality": [
         100,
@@ -94,6 +95,7 @@
         85,
         70,
         70,
+        85,
         85,
         85,
         85
@@ -147,11 +149,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -190,7 +191,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -359,25 +361,6 @@
     }
   },
   "cache": {
-    "4e6fc47460ba9abe2d5afc49": {
-      "at": 1796659825,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham iguala a Arsenal en derby",
-        "caption": "Tottenham empató con Arsenal en el derby londinense, lo que muestra el resurgimiento de los Spurs. A pesar del empate, Arsenal sigue siendo el favorito para el título esta temporada. El partido terminó 2-2.",
-        "visual_subject": "Tottenham",
-        "personas": [],
-        "clubes": [
-          "Tottenham",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "2c77850f43e730892adce56c": {
       "at": 1796660061,
       "provider": "cloudflare",
@@ -5115,6 +5098,30 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "e277cd525347a32a6c3c4bb3": {
+      "at": 1796922073,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool da luz verde a la salida de Wataru Endu",
+        "caption": "Wataru Endu, mediocampista del Liverpool, tiene luz verde para abandonar el club en el mercado de enero, según informa Football365. El informe indica que el técnico Andoni Iraola no confía en él y que el jugador prefiere seguir en Europa, descartando por ahora un regreso a Asia. Entre los posibles destinos se menciona la Bundesliga, mientras que Al‑Nassr muestra interés pero tendría que superar sus preferencias y exigencias salariales. La salida permitiría al Liverpool liberar una plaza y recuperar una modesta cuota antes de que finalice su contrato.",
+        "visual_subject": "Wataru Endu",
+        "personas": [
+          "Wataru Endu",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "VfB Stuttgart",
+          "Al-Nassr"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
         ],
         "ciudad": []
       }
