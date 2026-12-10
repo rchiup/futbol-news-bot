@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 10,
+      "attempts": 13,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -15,7 +15,8 @@
         4929,
         2860,
         3110,
-        5329
+        5329,
+        8119
       ],
       "quality": [
         85,
@@ -27,6 +28,7 @@
         100,
         100,
         100,
+        85,
         85
       ],
       "rejections": 2,
@@ -146,7 +148,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -177,6 +178,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -257,27 +259,6 @@
     }
   },
   "cache": {
-    "fff7ec2dd46d1a7729ddd4a4": {
-      "at": 1796611557,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chelsea aprovecha expulsión y goleó a Liverpool",
-        "caption": "Chelsea, dirigido por su cuerpo técnico, aprovechó la expulsión de Liverpool y goleó al rival en Londres. Los Blues capitalizaron el hombre de más en el segundo tiempo, marcando los goles que liquidaron el partido. Con la victoria, los londinenses se llevan los tres puntos y refuerzan su posición en la tabla de la Premier League.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "977d666d1b38e7f8c719fdd3": {
       "at": 1796611559,
       "provider": "groq",
@@ -5027,6 +5008,46 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "32e1dc8f3e0a5e4b7cac80ee": {
+      "at": 1796886693,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Bruno Guimaraes se siente solo un número en Arsenal",
+        "caption": "Bruno Guimaraes, el héroe de Newcastle United, se unió a Arsenal pero ahora se siente como solo un número en el equipo. Después de ser el capitán y levantar el primer trofeo en 56 años con Newcastle, Guimaraes se mudó a Arsenal y ha sido recibido con frialdad por los fanáticos de su antiguo equipo. Aunque probablemente obtendrá una medalla de campeón de la Premier League esta temporada, ha estado en la periferia del equipo y no ha empezado partidos importantes como el contra Real Madrid.",
+        "visual_subject": "Bruno Guimaraes",
+        "personas": [
+          "Bruno Guimaraes",
+          "Joelinton",
+          "Jack Grealish",
+          "Jack Rodwell",
+          "Scott Sinclair",
+          "Eberechi Eze"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Newcastle United",
+          "Manchester City",
+          "Liverpool",
+          "Crystal Palace",
+          "Aston Villa",
+          "Everton",
+          "Swansea",
+          "Sunderland",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Newcastle",
+          "Manchester",
+          "Liverpool"
+        ]
       }
     }
   }
