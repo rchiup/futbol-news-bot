@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 52,
-      "success": 26,
+      "attempts": 53,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -102,7 +102,8 @@
         3266,
         3057,
         3962,
-        2628
+        2628,
+        4292
       ],
       "quality": [
         100,
@@ -129,6 +130,7 @@
         100,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -194,7 +196,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -230,7 +231,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -399,29 +401,6 @@
     }
   },
   "cache": {
-    "e15bf4fbaa5f74be9b031d64": {
-      "at": 1796693733,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Otamendi y Di María se enfrentan en la final",
-        "caption": "Nicolas Otamendi y Ángel Di María, capitanes de River y Central respectivamente, son amigos íntimos que compartieron 178 partidos y seis títulos en la Selección y el Benfica. Ahora se enfrentarán en la final del campeonato el sábado. Su amistad se remonta a su tiempo juntos en el Benfica y la Selección argentina. La final del campeonato definirá al campeón del Clausura.",
-        "visual_subject": "Nicolas Otamendi y Ángel Di María",
-        "personas": [
-          "Nicolas Otamendi",
-          "Ángel Di María"
-        ],
-        "clubes": [
-          "River",
-          "Central",
-          "Benfica"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "9883fe40c85ee73a322b1182": {
       "at": 1796716172,
       "provider": "cloudflare",
@@ -5139,6 +5118,64 @@
           "Fútbol"
         ],
         "ciudad": []
+      }
+    },
+    "c090d83e86f2cf3f2a1dcd9c": {
+      "at": 1796942263,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bournemouth pierde su racha perfecta y cae 3-2 ante Viktoria Plzen",
+        "caption": "Bournemouth sufrió su primera derrota en la Europa League al caer 3-2 frente a Viktoria Plzen. Los Cherries, que buscaban ser el primer equipo en ganar sus seis primeros partidos europeos, habían liderado dos veces con goles de Eli Junior Kroupi y Amine Adli antes de ser superados por los goles de Christophe Kabongo, Filip Prebsl y Tobias Paliscak. El revés los descoloca del primer puesto, descendiendo al cuarto lugar a un punto del nuevo líder Juventus, y genera un intenso debate entre la afición sobre la capacidad del técnico para mantener la racha tras una serie ganadora de 11 partidos.",
+        "visual_subject": "",
+        "personas": [
+          "Eli Junior Kroupi",
+          "Amine Adli",
+          "Christophe Kabongo",
+          "Filip Prebsl",
+          "Tobias Paliscak",
+          "Jeff Ekhator",
+          "Nicolás González",
+          "Randal Kolo Muani",
+          "João Victor",
+          "Kasper Høgh",
+          "Camilo Durán",
+          "Muamer Tankovic",
+          "Yang Hyun-jun",
+          "Sam Johnstone",
+          "Henning Berg",
+          "Ewandro",
+          "Eddie Nketiah",
+          "Jørgen Strand Larsen",
+          "Ousmane Sow",
+          "Kajetan Szmyt",
+          "Jean‑Philippe Mateta",
+          "Thomas Frank",
+          "Axel Disasi",
+          "Honest Ahanor",
+          "Yuki Kobayashi",
+          "Quinten Timber",
+          "Kamil Jozwiak",
+          "Dean Henderson",
+          "Daichi Kamada",
+          "Chris Richards"
+        ],
+        "clubes": [
+          "Bournemouth",
+          "Viktoria Plzen",
+          "Juventus",
+          "Hapoel Be’er Sheva",
+          "Celtic",
+          "Omonia",
+          "Crystal Palace",
+          "Jagiellonia Bialystok"
+        ],
+        "competicion": [
+          "Europa League"
+        ],
+        "ciudad": [
+          "Bucharest"
+        ]
       }
     }
   }
