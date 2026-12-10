@@ -2,7 +2,7 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 56,
+      "attempts": 57,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         85
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 6,
+      "attempts": 22,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -82,7 +82,8 @@
         2878,
         1317,
         3133,
-        3006
+        3006,
+        3083
       ],
       "quality": [
         100,
@@ -90,7 +91,8 @@
         85,
         85,
         70,
-        70
+        70,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -138,11 +140,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -181,7 +182,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -235,7 +237,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -272,6 +273,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -350,30 +352,6 @@
     }
   },
   "cache": {
-    "acd0dd02020bb3165d2a9553": {
-      "at": 1796654646,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "IFR evalúa a Al-Mubarak y Soriano de Manchester City",
-        "caption": "La Autoridad Reguladora de Fútbol Independiente (IFR) inició un proceso formal para evaluar la idoneidad de 'ciertas personas nombradas' para liderar el Manchester City. El club chair, Khaldoon al-Mubarak, y el director ejecutivo, Ferran Soriano, fueron criticados por su comportamiento en la decisión de la comisión independiente. La IFR tiene el poder de instruir a los custodios a vender o dejar sus roles si se considera que no son aptos. Manchester City está apelando contra el veredicto de la comisión.",
-        "visual_subject": "Khaldoon al-Mubarak",
-        "personas": [
-          "Khaldoon al-Mubarak",
-          "Ferran Soriano",
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "96c41953db8458c1fd07a572": {
       "at": 1796654761,
       "provider": "groq",
@@ -5122,6 +5100,28 @@
         "ciudad": [
           "Manchester",
           "Barcelona"
+        ]
+      }
+    },
+    "4bee3c18d588ab525c337b82": {
+      "at": 1796912268,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca pierde la final del Torneo Proyección contra Talleres",
+        "caption": "Boca Juniors quedó subcampeón del Torneo Proyección Clausura tras perder ante Talleres de Córdoba. El Xeneize había destacado durante el año por la transformación de su reserva, que forjó varias figuras que hoy son pilares en el primer equipo. Sin embargo, el tropiezo en la final reaviva el debate sobre si la apuesta en la cantera está rindiendo frutos a nivel senior. El resultado deja al plantel a la espera de la próxima fase y a la dirigencia bajo presión para traducir el trabajo de la reserva en títulos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Talleres de Córdoba",
+          "Vasco"
+        ],
+        "competicion": [
+          "Torneo Proyección Clausura"
+        ],
+        "ciudad": [
+          "Córdoba"
         ]
       }
     }
