@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 17,
+      "attempts": 39,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         2604,
@@ -93,7 +93,8 @@
         4174,
         3115,
         2401,
-        3189
+        3189,
+        2162
       ],
       "quality": [
         100,
@@ -112,7 +113,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -167,11 +169,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -210,7 +211,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -379,25 +381,6 @@
     }
   },
   "cache": {
-    "0b059444cdac4da8e0c7c56f": {
-      "at": 1796674976,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Argentina queda eliminada del Mundial Sub 17 tras caer ante España",
-        "caption": "La selección argentina dirigida por Diego Placente se despidió del torneo tras perder en la definición por penales frente a España. El equipo nacional no logró superar la instancia de cuartos de final, dejando el camino libre para que el certamen continúe con tres representantes europeos y uno africano en la lucha por el título. La eliminación marca el fin de la participación del conjunto albiceleste en la competencia juvenil.",
-        "visual_subject": "Diego Placente",
-        "personas": [
-          "Diego Placente"
-        ],
-        "clubes": [
-          "Selección argentina",
-          "Selección española"
-        ],
-        "competicion": "Mundial Sub 17",
-        "ciudad": ""
-      }
-    },
     "23c248aef39125d53034d555": {
       "at": 1796675813,
       "provider": "groq",
@@ -5136,6 +5119,25 @@
         ],
         "competicion": "Mundial Sub 17",
         "ciudad": "Doha"
+      }
+    },
+    "dd8d41c59c8fe58b6e8e8262": {
+      "at": 1796930596,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Argentina Sub 16 gana 2-0 a Independiente del Valle",
+        "caption": "La Selección Sub 16 de Argentina se impuso 2-0 ante Independiente del Valle en la Copa UC. Los dos goles fueron anotados por futbolistas formados en Boca, lo que subraya la influencia del club en la cantera nacional. Con la victoria, Argentina abre su campaña en el torneo juvenil con buen ritmo y genera expectativas sobre el desempeño de los talentos emergentes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Independiente del Valle"
+        ],
+        "competicion": [
+          "Copa UC"
+        ],
+        "ciudad": []
       }
     }
   }
