@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 14,
+      "attempts": 20,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -19,7 +19,8 @@
         8119,
         5529,
         7661,
-        2861
+        2861,
+        3000
       ],
       "quality": [
         85,
@@ -35,7 +36,8 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -161,7 +163,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -193,6 +194,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -268,29 +270,6 @@
     }
   },
   "cache": {
-    "18bd550afdec81cc331f5172": {
-      "at": 1796611602,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Moisés Caicedo abre el marcador para Chelsea",
-        "caption": "Moisés Caicedo anotó el primer gol en el partido entre Chelsea y Liverpool en Stamford Bridge. El ecuatoriano marcó con un gran cabezazo, iniciando el encuentro de manera favorable para su equipo. Este gol es parte de uno de los partidos destacados de la fecha en la Premier League.",
-        "visual_subject": "Moisés Caicedo",
-        "personas": [
-          "Moisés Caicedo"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Stamford Bridge"
-        ]
-      }
-    },
     "dbcdf1514f8abc3f3b6645d4": {
       "at": 1796611774,
       "provider": "groq",
@@ -5081,6 +5060,26 @@
           "RB Leipzig"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "bdcd44cafb1af1ca69c77329": {
+      "at": 1796893897,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liam Lawson cuestiona demora en renovación",
+        "caption": "Liam Lawson, piloto de Red Bull Racing, expresó su frustración por la demora en la renovación de su contrato para 2027. Mencionó que cuanto mejor iba su temporada, menos sentido le encontraba a la espera y admitió sentir que estaban esperando a que fallara. Estas declaraciones fueron realizadas en el podcast oficial de la Fórmula 1, F1 Beyond the Grid. La renovación de su contrato seguía sin concretarse a pesar de sumar puntos constantemente.",
+        "visual_subject": "Liam Lawson",
+        "personas": [
+          "Liam Lawson"
+        ],
+        "clubes": [
+          "Red Bull Racing"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
         "ciudad": []
       }
     }
