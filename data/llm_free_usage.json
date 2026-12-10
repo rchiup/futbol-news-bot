@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
-      "success": 9,
+      "attempts": 12,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -14,7 +14,8 @@
         8761,
         4929,
         2860,
-        3110
+        3110,
+        5329
       ],
       "quality": [
         85,
@@ -25,7 +26,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -145,7 +147,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -176,6 +177,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -255,24 +257,6 @@
     }
   },
   "cache": {
-    "965865636ae8dcc7f64daac4": {
-      "at": 1796611553,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rodrigo Júnior celebra al estilo Boca tras gol contra Marruecos",
-        "caption": "Rodrigo Júnior, delantero de la selección sub‑17 de Brasil, anotó un gol de cabeza al ángulo contra Marruecos y replicó el famoso festejo de los 'turros' de Boca Juniors. El gol se dio en la segunda mitad del encuentro del Mundial Sub‑17, y la celebración, al estilo del Xeneize, fue captada por las cámaras del torneo. El gesto ha despertado opiniones divididas entre seguidores, algunos lo ven como una muestra de personalidad, mientras que otros lo consideran una falta de respeto al rival.",
-        "visual_subject": "Rodrigo Júnior",
-        "personas": [
-          "Rodrigo Júnior"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Sub 17"
-        ],
-        "ciudad": []
-      }
-    },
     "fff7ec2dd46d1a7729ddd4a4": {
       "at": 1796611557,
       "provider": "groq",
@@ -5017,6 +5001,31 @@
         ],
         "clubes": [],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5add655cd98226d7d2b9f0b5": {
+      "at": 1796886445,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Thierry Henry critica a tres jugadores del Arsenal",
+        "caption": "Thierry Henry cuestionó a Gabriel, Piero Hincapie y Ezri Konsa después de la derrota 4-2 del Arsenal ante el Real Madrid en la Champions League. Henry se mostró sorprendido por la defensa del Arsenal, que concedió cuatro goles en el primer tiempo. Criticó a Gabriel por su posición en el segundo gol y a Hincapie por su falta de marcaje. También se refirió a la actuación de Konsa, quien fue superado por Kylian Mbappe en varias ocasiones.",
+        "visual_subject": "Thierry Henry",
+        "personas": [
+          "Thierry Henry",
+          "Gabriel",
+          "Piero Hincapie",
+          "Ezri Konsa",
+          "Kylian Mbappe"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
         "ciudad": []
       }
     }
