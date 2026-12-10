@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 12,
+      "attempts": 16,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -17,7 +17,8 @@
         3110,
         5329,
         8119,
-        5529
+        5529,
+        7661
       ],
       "quality": [
         85,
@@ -29,6 +30,7 @@
         100,
         100,
         100,
+        85,
         85,
         85,
         85
@@ -53,7 +55,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -149,7 +151,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -188,7 +189,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -263,24 +265,6 @@
     }
   },
   "cache": {
-    "8e6fe3354206166fe6cc66a8": {
-      "at": 1796611565,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Julián Álvarez regresa al Camp Nou",
-        "caption": "Julián Álvarez, jugador de la Selección Argentina, regresó al Camp Nou después de un mercado de pases marcado por incertidumbre. La voz del estadio anunció su presencia, generando una reacción entre los hinchas del Barcelona. La novela del mercado de pases parece haber concluido con su regreso al equipo.",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4548f9c23efe04a8a9ba6c2a": {
       "at": 1796611568,
       "provider": "cloudflare",
@@ -5072,6 +5056,29 @@
           "London",
           "Madrid"
         ]
+      }
+    },
+    "6e4802f027c4b5abdca36889": {
+      "at": 1796890242,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Carragher critica a Jover por set pieces",
+        "caption": "Jamie Carragher criticó duramente al entrenador de set pieces de Arsenal, Nicolas Jover, después de la derrota 4-2 ante Real Madrid. Carragher consideró que la estrategia de Jover fue 'absoluta locura' al permitir que Kylian Mbappe se enfrentara a Ezri Konsa en un uno contra uno. 'No se trata de Konsa, se trata de la estrategia', dijo Carragher. La derrota de Arsenal fue su primera vez en recibir cuatro goles en el primer tiempo de un partido en casa desde 1963.",
+        "visual_subject": "Jamie Carragher",
+        "personas": [
+          "Jamie Carragher",
+          "Nicolas Jover",
+          "Kylian Mbappe",
+          "Ezri Konsa",
+          "Thierry Henry"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
