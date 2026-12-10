@@ -2,8 +2,8 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 20,
+      "attempts": 28,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         7830,
@@ -25,7 +25,8 @@
         2969,
         4120,
         2752,
-        2418
+        2418,
+        3208
       ],
       "quality": [
         85,
@@ -47,27 +48,72 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 8,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2604,
         2889,
-        2878
+        2878,
+        1317
       ],
       "quality": [
         100,
+        85,
         85,
         85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_503",
+      "blocked_until_utc": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        14756
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1796902495
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
@@ -78,7 +124,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -113,7 +158,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -121,7 +167,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -159,15 +204,15 @@
         "err",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -204,6 +249,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -213,7 +259,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -249,6 +294,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -262,10 +308,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1796717838
+      "consecutive_errors": 6,
+      "open_until_utc": 1796902495
     },
     "zai": {
       "recent": [
@@ -273,47 +320,14 @@
         "err",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "1dcd04bc32e0b53a499c9100": {
-      "at": 1796631182,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mauricio Pochettino dialoga con hinchas de Manchester United",
-        "caption": "Mauricio Pochettino mostró liderazgo al hablar con un fanático de Manchester United en la base de entrenamiento del club para calmar la situación después de que más de 100 manifestantes bloquearan el autobús del equipo. Pochettino dijo que respetaba a los oponentes y se disculpó por el retraso. El entrenador podría enfrentar un desafío si los hinchas planean más acciones directas.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Coventry",
-          "Tottenham",
-          "Liverpool",
-          "Arsenal",
-          "RB Leipzig",
-          "Brentford",
-          "Manchester City",
-          "Newcastle",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Liverpool",
-          "Brentford"
-        ]
-      }
-    },
     "cd7cc3bd219f686213ce474d": {
       "at": 1796635254,
       "provider": "cloudflare",
@@ -5083,6 +5097,25 @@
           "Barcelona"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4d1b63dc9246beeca80d8cca": {
+      "at": 1796900095,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Audi reconoce que Red Bull tiene mejor motor",
+        "caption": "Red Bull ha construido el mejor motor de combustión interna de la temporada 2026 de Fórmula 1, según la valoración de la FIA. Esto es sorprendente, ya que es el primer año que Red Bull compite con un motor de fabricación propia. La FIA ha situado al motor de Red Bull-Ford como referencia en la clasificación del ADUO. Audi explica por qué Red Bull ha logrado esto.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Red Bull",
+          "Audi"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
         "ciudad": []
       }
     }

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T07:56:17.758039+00:00",
+  "checked_at_utc": "2026-12-10T10:54:34.957486+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -15,19 +15,16 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "status": "ok",
-      "latency_ms": 2428,
-      "headline": "Manchester United evalúa fichar a Nico Paz",
-      "caption": "Manchester United, según reportes de Football365, está evaluando la incorporación de Nico Paz en su lista de posibles fichajes de enero. El mediocampista, hijo de Zinedine Zidane, forma parte de una preselección de siete jugadores que el club consideraría. La decisión se produciría en el mercado de invierno, lo que generaría debate entre la afición sobre la necesidad de reforzar el centro del campo. Hasta el momento no hay confirmación oficial y el jugador sigue en el Girona.",
+      "latency_ms": 1327,
+      "headline": "Audi reconoce que Red Bull construyó motor superior",
+      "caption": "Audi ha declarado que el motor de Red Bull‑Ford supera al suyo propio. Según la FIA, el propulsor de Red Bull‑Ford es la referencia en la clasificación ADUO de la temporada 2026. La afirmación resulta sorprendente porque este es el primer año en que Red Bull compite con un motor de fabricación propia. Audi justifica su posición señalando diferencias técnicas, aunque no detalla los parámetros exactos.",
       "readability_score": 85
     },
     {
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
-      "status": "ok",
-      "latency_ms": 9784,
-      "headline": "Manchester United incluye a Nico Paz en su lista de objetivos",
-      "caption": "Manchester United mantiene a Nico Paz entre los siete futbolistas que contempla para reforzar su plantel en el mercado de enero. El club inglés evalúa diversas opciones para potenciar su mediocampo durante el próximo periodo de transferencias. La incorporación del jugador depende de la estrategia definitiva que defina la dirección deportiva del equipo para la segunda mitad de la temporada.",
-      "readability_score": 85
+      "status": "failed",
+      "reason": "http_503"
     },
     {
       "provider": "cerebras",
@@ -37,17 +34,20 @@
     {
       "provider": "openrouter",
       "model": "openrouter/free",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 14764,
+      "headline": "Audi explica por qué el motor de Red Bull supera al suyo",
+      "caption": "Audi explica por qué Red Bull construyó un motor mejor que el suyo en la temporada 2026 de Fórmula 1. La FIA situó el motor Red Bull-Ford como referencia en la clasificación del ADUO y lo valoró como el mejor motor de combustión interna del año. Red Bull compitió este año por primera vez en la Fórmula 1 con un motor de fabricación propia.",
+      "readability_score": 100
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "status": "ok",
-      "latency_ms": 12177,
-      "headline": "Manchester United considera a Nico Paz",
-      "caption": "Nico Paz es uno de los siete jugadores que Manchester United está considerando para fichar en enero, según reportes. La lista incluye seis nombres más. El equipo busca refuerzos para la segunda mitad de la temporada. No hay confirmación oficial sobre el interés en Paz.",
-      "readability_score": 100
+      "latency_ms": 3217,
+      "headline": "Audi reconoce que Red Bull tiene mejor motor",
+      "caption": "Red Bull ha construido el mejor motor de combustión interna de la temporada 2026 de Fórmula 1, según la valoración de la FIA. Esto es sorprendente, ya que es el primer año que Red Bull compite con un motor de fabricación propia. La FIA ha situado al motor de Red Bull-Ford como referencia en la clasificación del ADUO. Audi explica por qué Red Bull ha logrado esto.",
+      "readability_score": 85
     },
     {
       "provider": "nvidia",
@@ -62,58 +62,58 @@
       "reason": "timeout"
     }
   ],
-  "source_title": "Man Utd prospects of signing Nico Paz ranked among seven-man January shortlist",
-  "sport": "FUTBOL",
+  "source_title": "Así explica Audi por qué Red Bull ha construido un motor mejor que el suyo",
+  "sport": "F1",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-08",
+    "date_utc": "2026-12-10",
     "last_success": "cloudflare",
     "providers": {
       "cloudflare": {
-        "attempts": 4,
-        "success": 4,
+        "attempts": 28,
+        "success": 21,
         "failures": 0,
-        "avg_latency_ms": 5968,
-        "avg_readability": 96.2,
-        "rejections": 0,
-        "last_error": null,
+        "avg_latency_ms": 4575,
+        "avg_readability": 92.9,
+        "rejections": 7,
+        "last_error": "content_rejected",
         "recent_availability": 0.97,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
-        "attempts": 1,
-        "success": 1,
+        "attempts": 8,
+        "success": 4,
         "failures": 0,
-        "avg_latency_ms": 2412,
-        "avg_readability": 85.0,
-        "rejections": 0,
-        "last_error": null,
+        "avg_latency_ms": 2422,
+        "avg_readability": 88.8,
+        "rejections": 4,
+        "last_error": "content_rejected",
         "recent_availability": 0.92,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
         "attempts": 1,
-        "success": 1,
-        "failures": 0,
-        "avg_latency_ms": 9771,
-        "avg_readability": 85.0,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
         "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.78,
+        "last_error": "http_503",
+        "recent_availability": 0.81,
         "circuit_open": false,
         "demoted": false
       },
       "openrouter": {
         "attempts": 1,
-        "success": 0,
+        "success": 1,
         "failures": 0,
-        "avg_latency_ms": null,
-        "avg_readability": null,
-        "rejections": 1,
-        "last_error": "content_rejected",
-        "recent_availability": 0.59,
+        "avg_latency_ms": 14756,
+        "avg_readability": 100.0,
+        "rejections": 0,
+        "last_error": null,
+        "recent_availability": 0.61,
         "circuit_open": false,
         "demoted": false
       },
@@ -125,7 +125,7 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "http_410",
-        "recent_availability": 0.14,
+        "recent_availability": 0.12,
         "circuit_open": true,
         "demoted": false
       },
@@ -137,7 +137,7 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "timeout",
-        "recent_availability": 0.33,
+        "recent_availability": 0.29,
         "circuit_open": false,
         "demoted": false
       }
