@@ -2,21 +2,23 @@
   "date_utc": "2026-12-10",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 5,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         7830,
         2314,
         7773,
         4091,
-        3326
+        3326,
+        8761
       ],
       "quality": [
         85,
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 2,
@@ -133,7 +135,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -172,6 +173,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -247,27 +249,6 @@
     }
   },
   "cache": {
-    "b9cede9673e122345814ab2c": {
-      "at": 1796601825,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se clasifica a la final",
-        "caption": "River se convirtió en el primer clasificado a la final del Torneo Clausura después de vencer 6-1 a Independiente. Ahora espera por el ganador del partido entre Rosario Central y Boca. La definición podría ser un superclásico si Boca resulta victorioso.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Rosario Central",
-          "Boca",
-          "Independiente"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "ad6ddb5b175141ae8bd57d25": {
       "at": 1796602792,
       "provider": "cloudflare",
@@ -5020,6 +5001,25 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "be7b252838caedb375c2dfb2": {
+      "at": 1796862687,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tsimikas critica a Liverpool por mismo error",
+        "caption": "Kostas Tsimikas, defensor de Liverpool, culpa a su equipo por cometer el mismo error en la derrota 2-1 ante Porto. Según Tsimikas, el equipo debe entrenar más duro para mejorar sus actuaciones. La derrota pone en evidencia la necesidad de correcciones en el equipo. Tsimikas habla después de que Liverpool dejara escapar una ventaja inicial.",
+        "visual_subject": "Kostas Tsimikas",
+        "personas": [
+          "Kostas Tsimikas"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Porto"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
