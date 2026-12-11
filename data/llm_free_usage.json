@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 33,
-      "success": 17,
+      "attempts": 34,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -90,7 +90,8 @@
         8017,
         2314,
         3277,
-        3847
+        3847,
+        2879
       ],
       "quality": [
         85,
@@ -109,7 +110,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -261,7 +263,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -294,6 +295,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -379,31 +381,6 @@
     }
   },
   "cache": {
-    "ae8ab858bc47b951e794a98b": {
-      "at": 1796758635,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Roma confirma alineación con Soulé, Balerdi y Molina contra Sporting",
-        "caption": "Roma, bajo la dirección de su cuerpo técnico, confirmó la alineación con Soulé, Balerdi y Molina para el partido contra Sporting en la Champions League. Los argentinos Lautaro Soulé y Alejandro Balerdi serán titulares, mientras que Paulo Dybala y Santiago Castro quedarán en el banco. El anuncio se produce antes del encuentro de esta noche, que definirá el avance del grupo.",
-        "visual_subject": "Soulé",
-        "personas": [
-          "Soulé",
-          "Balerdi",
-          "Molina",
-          "Paulo Dybala",
-          "Santiago Castro"
-        ],
-        "clubes": [
-          "Roma",
-          "Sporting"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "0335004c10bd0d7db2f7edb1": {
       "at": 1796760198,
       "provider": "groq",
@@ -5099,6 +5076,27 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "fd2990102443491da3fe3949": {
+      "at": 1797010630,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea y Manchester United se enfrentarán en FA Cup",
+        "caption": "El sorteo de la tercera ronda de la FA Cup determinó que Chelsea y Manchester United se enfrentarán en un partido destacado. Este duelo incluirá un choque de argentinos y es uno de los 32 partidos que se disputarán entre equipos de la Premier y el Championship. El encuentro promete ser emocionante debido a la rivalidad entre ambos equipos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Manchester United"
+        ],
+        "competicion": [
+          "FA Cup",
+          "Premier",
+          "Championship"
+        ],
+        "ciudad": []
       }
     }
   }
