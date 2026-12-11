@@ -2,11 +2,10 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 53,
-      "success": 30,
+      "attempts": 54,
+      "success": 31,
       "failures": 3,
       "latencies_ms": [
-        2769,
         2052,
         3821,
         3190,
@@ -35,10 +34,10 @@
         3517,
         2622,
         2643,
-        2755
+        2755,
+        3682
       ],
       "quality": [
-        85,
         85,
         85,
         100,
@@ -67,6 +66,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 20,
@@ -74,7 +74,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 58,
+      "attempts": 59,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -141,7 +141,7 @@
         100,
         85
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -195,11 +195,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -238,9 +237,10 @@
         "rej",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -292,7 +292,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -330,6 +329,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -409,24 +409,6 @@
     }
   },
   "cache": {
-    "a8694208f8e1d2abd2b26bdf": {
-      "at": 1796776908,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River define filtro para socios",
-        "caption": "River Plate confirmó que priorizará a abonados y socios con mayor asistencia en el torneo para la venta de entradas para la final del Clausura. El procedimiento es similar al utilizado en el Apertura. Los socios con mayor asistencia tendrán prioridad en la compra de entradas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "674273e821715bf6e181452b": {
       "at": 1796779083,
       "provider": "cloudflare",
@@ -5076,6 +5058,39 @@
         "clubes": [],
         "competicion": [
           "Copa Mundial"
+        ],
+        "ciudad": []
+      }
+    },
+    "12f863206149fdd73e553622": {
+      "at": 1797026383,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal triunfa 4-1 y la presión sobre Clarke‑Reed aumenta",
+        "caption": "Melissa Clarke‑Reed dirigió a Arsenal a una victoria 4‑1 sobre Everton en su debut como entrenadora interina, pero la presión sobre su mandato se intensifica tras la reciente destitución de Renée Slegers y el asistente Aaron D’Antino. El Gunners necesitaba los tres puntos en un encuentro que se volvió imprescindible tras el empate sin goles contra West Ham antes del receso internacional. Los seguidores aplauden la mejora, aunque algunos critican la falta de dominio en la primera mitad y exigen mayor consistencia. Con el triunfo, Arsenal se mantiene sexto, a cinco puntos del tercer puesto.",
+        "visual_subject": "Melissa Clarke-Reed",
+        "personas": [
+          "Melissa Clarke-Reed",
+          "Renée Slegers",
+          "Aaron D’Antino",
+          "Alessia Russo",
+          "Taylor Hinds",
+          "Caitlin Foord",
+          "Chloe Kelly",
+          "Kirsty Hanson",
+          "Martin Ho"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Everton",
+          "Tottenham",
+          "Charlton",
+          "West Ham",
+          "London City Lionesses"
+        ],
+        "competicion": [
+          "Women's Super League"
         ],
         "ciudad": []
       }
