@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 14,
-      "success": 8,
+      "attempts": 16,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -13,7 +13,8 @@
         2459,
         2409,
         2050,
-        3539
+        3539,
+        2031
       ],
       "quality": [
         85,
@@ -23,14 +24,15 @@
         85,
         85,
         85,
+        85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -49,7 +51,7 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -70,8 +72,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -108,6 +108,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -163,7 +165,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -198,6 +199,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -278,48 +280,6 @@
     }
   },
   "cache": {
-    "4a0a3f11439941054e8db4bb": {
-      "at": 1796732746,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool busca victoria ante Porto",
-        "caption": "Liverpool, que perdió 3-0 ante Chelsea, busca una victoria en casa ante Porto en la Champions League. Los Reds han ganado 16 de sus últimos 17 partidos en casa en la fase de grupos. Porto, que ha ganado solo uno de sus 25 partidos fuera de casa ante clubes ingleses, está en 22do lugar en la tabla. La lesión de Santiago Gimenez es una preocupación para Porto.",
-        "visual_subject": "Jürgen Klopp",
-        "personas": [
-          "Jürgen Klopp",
-          "Cody Gakpo",
-          "Conor Bradley",
-          "Giovanni Leoni",
-          "Hugo Ekitike",
-          "Ryan Gravenberch",
-          "Jeremie Frimpong",
-          "Bradley Barcola",
-          "Santiago Gimenez",
-          "William Gomes",
-          "Gabri Veiga",
-          "Martim Fernandes",
-          "Chris Smalling",
-          "Vasco Sousa"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto",
-          "Chelsea",
-          "Leeds",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Champions League",
-          "Premier League",
-          "Portuguese Primeira Liga"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Porto"
-        ]
-      }
-    },
     "f30ee893d4b71c3a05399bff": {
       "at": 1796733170,
       "provider": "cloudflare",
@@ -5004,6 +4964,28 @@
           "Champions League"
         ],
         "ciudad": ""
+      }
+    },
+    "e8e5f570bee91be978442781": {
+      "at": 1796981139,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River y Central muestran brecha de 14 goles a favor del Canalla",
+        "caption": "Di María, jugador de River, es citado como uno de los pesos clave en la radiografía de la final del Clausura entre River y Central. El análisis de Olé Argentina contabiliza 118 goles entre los dos finalistas y destaca una diferencia estadística de 14 a 0 a favor del Canalla. Correa, jugador de River, también aparece como factor determinante en la comparación de los tres enfrentamientos del año. El contraste entre la producción ofensiva de River y la eficiencia del Canalla alimenta el debate entre hinchas sobre cuál de los dos equipos mostró mayor contundencia en la campaña.",
+        "visual_subject": "Di María",
+        "personas": [
+          "Di María",
+          "Correa"
+        ],
+        "clubes": [
+          "River",
+          "Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
