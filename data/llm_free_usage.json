@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 11,
-      "success": 6,
+      "attempts": 12,
+      "success": 7,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -11,13 +11,15 @@
         3821,
         3190,
         2459,
-        2409
+        2409,
+        2050
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -26,7 +28,7 @@
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -45,7 +47,7 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -66,7 +68,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -105,7 +106,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -159,7 +161,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -196,6 +197,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -274,37 +276,6 @@
     }
   },
   "cache": {
-    "601b3df40f0f8789b275adb5": {
-      "at": 1796728467,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "England asegura su Mundial con victoria 7-0 a Ucrania",
-        "caption": "Lucy Bronze, defensa de las Lionesses, celebró su 150ª aparición mientras Inglaterra aseguraba su plaza al Mundial con un 7‑0 global contra Ucrania. El doblete, conseguido en la eliminatoria europea, dejó a Inglaterra con un marcador sin respuesta y confirmó su clasificación para el torneo de Brasil 2027. En la misma jornada, la República de Irlanda también se clasificó, desatando la euforia en el Aviva Stadium de Dublín.",
-        "visual_subject": "Lucy Bronze",
-        "personas": [
-          "Lucy Bronze",
-          "Sarina Wiegman",
-          "Carla Ward",
-          "Emma Hayes",
-          "Faye Carruthers",
-          "Suzy Wrack",
-          "Emma Sanders",
-          "Sophie Downey"
-        ],
-        "clubes": [
-          "England",
-          "Republic of Ireland",
-          "Ukraine"
-        ],
-        "competicion": [
-          "World Cup qualification"
-        ],
-        "ciudad": [
-          "Dublín"
-        ]
-      }
-    },
     "441cb0172d411aa92364ac00": {
       "at": 1796731316,
       "provider": "cloudflare",
@@ -5010,6 +4981,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f0a996110815bc69370108c4": {
+      "at": 1796979340,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sydney Watts anota hat trick y Vanderbilt vence 3-0 a Notre Dame",
+        "caption": "Sydney Watts, del equipo femenino de Vanderbilt, logró su primer hat trick en la semifinal del NCAA College Cup al anotar tres goles contra Notre Dame. El marcador final fue 3-0 a favor de Vanderbilt, que con esa victoria asegura su lugar en la final del torneo. El desempeño de Watts destaca en un torneo donde la defensa de Notre Dame no pudo contenerla, y abre la expectativa para el duelo final contra el otro clasificado.",
+        "visual_subject": "Sydney Watts",
+        "personas": [
+          "Sydney Watts"
+        ],
+        "clubes": [
+          "Vanderbilt",
+          "Notre Dame"
+        ],
+        "competicion": [
+          "NCAA College Cup"
+        ],
+        "ciudad": ""
       }
     }
   }
