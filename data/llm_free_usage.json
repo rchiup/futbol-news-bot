@@ -2,11 +2,10 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 54,
-      "success": 31,
+      "attempts": 55,
+      "success": 32,
       "failures": 3,
       "latencies_ms": [
-        2052,
         3821,
         3190,
         2459,
@@ -35,10 +34,10 @@
         2622,
         2643,
         2755,
-        3682
+        3682,
+        2075
       ],
       "quality": [
-        85,
         85,
         100,
         85,
@@ -66,6 +65,7 @@
         100,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -195,11 +195,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -238,6 +237,7 @@
         "rej",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -409,28 +409,6 @@
     }
   },
   "cache": {
-    "8110aca2e6a85c3cd5fa7a52": {
-      "at": 1796780995,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zverev y Djokovic confirmados para el Abierto de Australia",
-        "caption": "Alexander Zverev y Novak Djokovic están entre los confirmados para el Abierto de Australia, según informó Tennis Australia. El torneo se llevará a cabo en Melbourne Park en enero y contará con 99 de los 100 mejores jugadores masculinos y 97 de las 100 mejores jugadoras femeninas. Notablemente, Jannik Sinner no estará en la competencia.",
-        "visual_subject": "Alexander Zverev",
-        "personas": [
-          "Alexander Zverev",
-          "Novak Djokovic",
-          "Jannik Sinner"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
     "c41ba8a8fbfc31511c119139": {
       "at": 1796781716,
       "provider": "groq",
@@ -5089,6 +5067,29 @@
         ],
         "competicion": [
           "UEFA"
+        ],
+        "ciudad": []
+      }
+    },
+    "f7fca0d7bdaf17ec1128c6c8": {
+      "at": 1797029858,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fabrizio Romano descarta interés de PSG por Marcus Rashford",
+        "caption": "Marcus Rashford, delantero de Manchester United, fue descartado como objetivo de fichaje por Paris Saint‑Germain según el informe de Fabrizio Romano. Romano declaró en DAZN que el club francés no planea incorporarlo en la ventana de enero, pese a los rumores que circulaban sobre su interés. El entrenador de United, Mauricio Pochettino, mostró su entusiasmo por el jugador tras tres semanas de entrenamiento, señalando su calidad y versatilidad. La contradicción entre el optimismo del técnico y la ausencia de una oferta oficial de PSG alimenta la incertidumbre sobre el futuro del internacional inglés.",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Fabrizio Romano",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
