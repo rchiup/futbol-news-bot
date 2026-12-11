@@ -72,8 +72,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 42,
-      "success": 24,
+      "attempts": 43,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -99,7 +99,8 @@
         4498,
         3558,
         2843,
-        2182
+        2182,
+        2526
       ],
       "quality": [
         85,
@@ -125,6 +126,7 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 18,
@@ -181,7 +183,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -277,7 +279,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -316,7 +317,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -395,46 +397,6 @@
     }
   },
   "cache": {
-    "9a2d186a4d67be9c1759344a": {
-      "at": 1796769091,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Willian Pacho anula victoria de Aston Villa contra PSG",
-        "caption": "Willian Pacho, defensa de Aston Villa, anotó un cabezazo en el minuto 89 que obligó al equipo inglés a empatar contra el campeón europeo Paris Saint‑Germain. El gol llegó cuando Villa parecía encaminado a lograr la victoria tras la retirada de Leon Goretzka, aplaudido por el príncipe William. Con el empate, el PSG sufrió su segunda caída de puntos desde el 4 de septiembre, lo que reaviva el debate entre hinchas sobre la solidez defensiva de Villa en partidos de gran presión.",
-        "visual_subject": "Willian Pacho",
-        "personas": [
-          "Willian Pacho",
-          "Leon Goretzka",
-          "Prince William",
-          "Pau Torres",
-          "Boubacar Kamara",
-          "John McGinn",
-          "Achraf Hakimi",
-          "Ian Maatsen",
-          "Illia Zabarnyi",
-          "Johan Manzambi",
-          "Nicolas Jackson",
-          "Warren Zaïre-Emery",
-          "Vitinha",
-          "Zion Suzuki",
-          "Luis Enrique",
-          "Ferran Torres",
-          "Maghnes Akliouche",
-          "Ibrahim Mbaye"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "UEFA Champions League"
-        ],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
     "8c7b7fe796b2c13f8fdbba52": {
       "at": 1796769897,
       "provider": "groq",
@@ -5092,6 +5054,25 @@
         ],
         "ciudad": [
           "Río de Janeiro"
+        ]
+      }
+    },
+    "1b9ca28d5aebb9e988cc79b5": {
+      "at": 1797014359,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Palmeiras suma fortuna antes de semifinal",
+        "caption": "Palmeiras acumula más de 53 millones de dólares en premios deportivos. El equipo suma un patrocinador principal que puede aportarle hasta 20 millones por temporada. Este sábado, Palmeiras enfrentará al Mamelodi Sundowns en Doha.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Doha"
         ]
       }
     }
