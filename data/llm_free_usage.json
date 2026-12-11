@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 30,
-      "success": 14,
+      "attempts": 31,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -87,7 +87,8 @@
         2776,
         3402,
         4536,
-        8017
+        8017,
+        2314
       ],
       "quality": [
         85,
@@ -103,6 +104,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 16,
@@ -258,7 +260,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -291,6 +292,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -373,27 +375,6 @@
     }
   },
   "cache": {
-    "2aa085daed257eb4a1737fd7": {
-      "at": 1796757156,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Di María busca romper sequía contra River en final con Central",
-        "caption": "Di María, que lleva su segunda etapa vistiendo la camiseta del Central, se medirá contra River en la final del torneo. El argentino llega sin haberle dado la vuelta al Millonario, manteniendo una sequía histórica contra el rival. El duelo es decisivo para que Central acceda a un selecto grupo de equipos que avanzan en la competición. El partido, programado para el próximo fin de semana, genera expectativas y debate entre hinchas sobre si el talento de Di María será suficiente para romper la mala racha.",
-        "visual_subject": "Di María",
-        "personas": [
-          "Di María"
-        ],
-        "clubes": [
-          "Central",
-          "River"
-        ],
-        "competicion": [
-          "torneo"
-        ],
-        "ciudad": []
-      }
-    },
     "5de45d4e21bb37c57caf19c3": {
       "at": 1796757389,
       "provider": "groq",
@@ -5089,6 +5070,24 @@
         "ciudad": [
           "Arabia Saudita"
         ]
+      }
+    },
+    "3b87c547b665cea22af0733e": {
+      "at": 1797009326,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Joven de Boca quiere quedarse",
+        "caption": "Un futbolista formado en Boca, con contrato hasta 2028, busca pelear por un lugar en el plantel después de un paso por la Primera Nacional. El jugador ya expresó su deseo de quedarse en el club. Su contrato vigente hasta 2028 le da oportunidad de luchar por un puesto.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": []
       }
     }
   }
