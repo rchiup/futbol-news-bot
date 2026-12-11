@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 59,
+      "attempts": 61,
       "success": 33,
       "failures": 3,
       "latencies_ms": [
@@ -69,7 +69,7 @@
         85,
         85
       ],
-      "rejections": 23,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -145,20 +145,22 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 8,
-      "success": 3,
+      "attempts": 10,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         2055,
         938,
-        958
+        958,
+        5226
       ],
       "quality": [
         100,
         85,
+        85,
         85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -199,12 +201,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -242,7 +242,9 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -253,8 +255,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -287,6 +287,8 @@
         "err",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -413,30 +415,6 @@
     }
   },
   "cache": {
-    "69bfc4b8f1bcee4a244de80a": {
-      "at": 1796802257,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Fikayo Tomori podría unirse a Manchester United",
-        "caption": "Fikayo Tomori, defensor de AC Milan, podría ser una opción para Manchester United en el mercado de invierno. Con su contrato expirando al final de la temporada, Tomori no ha sido un titular regular en Milan y ha sido relacionado con un posible regreso a la Premier League. Se informa que United está considerando una oferta por el jugador de 28 años, quien podría ser una adquisición asequible para el equipo. Tomori ha jugado más de 150 partidos en Serie A y ha sido internacional con Inglaterra en seis ocasiones.",
-        "visual_subject": "Fikayo Tomori",
-        "personas": [
-          "Fikayo Tomori",
-          "Ruben Amorim"
-        ],
-        "clubes": [
-          "Manchester United",
-          "AC Milan",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Serie A",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ab24e884d054fc028060cc07": {
       "at": 1796807150,
       "provider": "groq",
@@ -5095,6 +5073,32 @@
           "NBA"
         ],
         "ciudad": []
+      }
+    },
+    "5323e067b4298bfb26826e57": {
+      "at": 1797032742,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Ponzio busca ratificar el nivel de River ante Rosario Central",
+        "caption": "Leonardo Ponzio declaró que River tiene la obligación de ratificar su rendimiento en la final frente a Rosario Central. Por el lado del equipo rosarino, Pablo Javier Ricchetti confirmó los regresos de Ávila, Ovando y Campaz para el encuentro decisivo. Santiago Beltrán y Agustín Sández también comparecieron ante la prensa para palpitar el duelo que definirá el título.",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio",
+          "Pablo Javier Ricchetti",
+          "Jorge Almirón",
+          "Ávila",
+          "Ovando",
+          "Campaz",
+          "Santiago Beltrán",
+          "Agustín Sández"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": "Final",
+        "ciudad": ""
       }
     }
   }
