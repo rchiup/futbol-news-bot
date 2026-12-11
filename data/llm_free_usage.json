@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 37,
-      "success": 21,
+      "attempts": 38,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -94,7 +94,8 @@
         2879,
         3401,
         3419,
-        4498
+        4498,
+        3558
       ],
       "quality": [
         85,
@@ -117,7 +118,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -273,7 +275,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -298,6 +299,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -387,28 +389,6 @@
     }
   },
   "cache": {
-    "7327a0f6ef5573cc03999935": {
-      "at": 1796764989,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tresoldi no decide su selección y lidera la Champions",
-        "caption": "Tresoldi, de madre argentina, es la figura del Brujas de Bélgica tras marcar contra el Napoli en la Champions League. El delantero aún no ha definido para qué selección jugar, lo que genera debate entre los aficionados de ambas latitudes. Su protagonismo en Europa refuerza la expectativa sobre su futuro internacional.",
-        "visual_subject": "Tresoldi",
-        "personas": [
-          "Tresoldi"
-        ],
-        "clubes": [
-          "Brujas de Bélgica"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Napoli"
-        ]
-      }
-    },
     "1fd8aa8ff282c9521289a4d9": {
       "at": 1796764991,
       "provider": "groq",
@@ -5103,6 +5083,31 @@
         "competicion": [
           "Premier League",
           "Europa League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "072c47bd8081824df9e01b4a": {
+      "at": 1797013526,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca romper racha sin victorias",
+        "caption": "Arsenal intenta acabar con su racha sin victorias en casa ante Bournemouth el domingo. El equipo de Arsenal busca mejorar su rendimiento después de una serie de partidos sin victorias. Mientras tanto, Manchester City recibirá a Chelsea el sábado. La lesión de Smith Rowe es una de las preocupaciones para Arsenal.",
+        "visual_subject": "Arsenal",
+        "personas": [
+          "Smith Rowe"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": [
           "Londres"
