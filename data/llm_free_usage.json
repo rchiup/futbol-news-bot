@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 48,
-      "success": 28,
+      "attempts": 49,
+      "success": 29,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -33,7 +33,8 @@
         4147,
         6159,
         3517,
-        2622
+        2622,
+        2643
       ],
       "quality": [
         85,
@@ -63,14 +64,15 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 41,
+      "attempts": 42,
       "success": 24,
       "failures": 0,
       "latencies_ms": [
@@ -125,7 +127,7 @@
         85,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -179,11 +181,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -222,7 +223,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -275,7 +277,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -314,7 +315,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -393,37 +395,6 @@
     }
   },
   "cache": {
-    "ec7cd54d4e352a70df1dc549": {
-      "at": 1796768644,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester City pierde 2-1 ante Barcelona y se acerca sanción por FFP",
-        "caption": "Manchester City, dirigido por Enzo Maresca, cayó 2-1 frente a Barcelona en la Champions League cuando Raphinha marcó el gol de la victoria tras el empate de Erling Haaland. El resultado se produce mientras el club inglés sigue bajo la sombra de su saga de Fair Play Financiero, con posibles sanciones que podrían implicar una fuerte deducción de puntos y riesgo de descenso en la Premier League. La derrota alimenta la crítica a la apelación de Maresca y pone en duda su capacidad para equilibrar la presión interna y europea.",
-        "visual_subject": "",
-        "personas": [
-          "Enzo Maresca",
-          "Fermin Lopez",
-          "Erling Haaland",
-          "Raphinha",
-          "Marc Guehi",
-          "Elliot Anderson"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Barcelona",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Champions League",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Barcelona"
-        ]
-      }
-    },
     "9a2d186a4d67be9c1759344a": {
       "at": 1796769091,
       "provider": "groq",
@@ -5104,6 +5075,24 @@
           "Mundial Femenino"
         ],
         "ciudad": []
+      }
+    },
+    "c92b534aada17e345970b53b": {
+      "at": 1797013909,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "EEUU se medirá con Suecia en el Mundial femenino 2027",
+        "caption": "Estados Unidos (USWNT) se medirá con Suecia en la fase de grupos del Mundial femenino 2027 tras recibir un sorteo complicado en Río de Janeiro. El duelo reaviva la rivalidad de la última Copa, donde ambas selecciones se enfrentaron en la fase de grupos. El cruce definirá quién avanza con ventaja al siguiente tramo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial femenino 2027"
+        ],
+        "ciudad": [
+          "Río de Janeiro"
+        ]
       }
     }
   }
