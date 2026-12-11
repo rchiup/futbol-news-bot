@@ -1,205 +1,23 @@
 {
-  "date_utc": "2026-12-10",
+  "date_utc": "2026-12-11",
   "providers": {
-    "cloudflare": {
-      "attempts": 60,
-      "success": 39,
-      "failures": 0,
-      "latencies_ms": [
-        5329,
-        8119,
-        5529,
-        7661,
-        2861,
-        3000,
-        3106,
-        2969,
-        4120,
-        2752,
-        2418,
-        3208,
-        8533,
-        4794,
-        2995,
-        6070,
-        4333,
-        2631,
-        3451,
-        2584,
-        3091,
-        3338,
-        5448,
-        3355,
-        5236,
-        4319,
-        4932,
-        2720,
-        5212,
-        2409
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85,
-        85,
-        100
-      ],
-      "rejections": 21,
-      "last_error": "content_rejected"
-    },
     "groq": {
-      "attempts": 56,
-      "success": 28,
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        2604,
-        2889,
-        2878,
-        1317,
-        3133,
-        3006,
-        3083,
-        4196,
-        2139,
-        3973,
-        2776,
-        2011,
-        3435,
-        4174,
-        3115,
-        2401,
-        3189,
-        2162,
-        3032,
-        3666,
-        2414,
-        2121,
-        3266,
-        3057,
-        3962,
-        2628,
-        4292,
-        3292
+        2769
       ],
       "quality": [
-        100,
-        85,
-        85,
-        85,
-        70,
-        70,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        85,
-        85,
         85
       ],
-      "rejections": 28,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 14,
-      "success": 4,
-      "failures": 6,
-      "latencies_ms": [
-        7040,
-        1398,
-        1137,
-        1353
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85
-      ],
-      "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796928944
-    },
-    "openrouter": {
-      "attempts": 6,
-      "success": 2,
-      "failures": 0,
-      "latencies_ms": [
-        14756,
-        11624
-      ],
-      "quality": [
-        100,
-        85
-      ],
-      "rejections": 4,
-      "last_error": "content_rejected"
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1796902495
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -238,7 +56,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -407,28 +226,6 @@
     }
   },
   "cache": {
-    "d7d857a996211b83f5c36d36": {
-      "at": 1796717309,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vasseur considera más difícil gestionar a pilotos de F2 que a Hamilton y Leclerc",
-        "caption": "Frederic Vasseur, director de Ferrari, considera que gestionar a dos pilotos de F2 es más complicado que trabajar con pilotos experimentados como Lewis Hamilton y Charles Leclerc. Esto se debe a las tensiones internas en el equipo, que han sido objeto de conversación en el paddock de la Fórmula 1 en las últimas semanas. Vasseur y Leclerc han señalado que se ha hablado demasiado sobre el tema, pero sigue siendo un tema de interés. La gestión de pilotos jóvenes y talentosos puede ser un desafío para los equipos de F1.",
-        "visual_subject": "Frederic Vasseur",
-        "personas": [
-          "Frederic Vasseur",
-          "Charles Leclerc",
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "da85252bb5ce3bcd40a67d7e": {
       "at": 1796717623,
       "provider": "cloudflare",
@@ -5196,6 +4993,28 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "dd59d119af6a532dcf96d35e": {
+      "at": 1796947410,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rosario Central necesita vencer a River para entrar al grupo",
+        "caption": "Rosario Central, dirigido por Jorge Almirón, busca vencer a River en la gran final del Torneo Clausura para ingresar al selecto grupo del campeonato. El conjunto ya eliminó a Boca en semifinales, lo que eleva la expectativa de los hinchas. Un triunfo contra River abriría la puerta a la élite del torneo y reavivaría el debate sobre la capacidad del técnico para superar a los grandes.",
+        "visual_subject": "Jorge Almirón",
+        "personas": [
+          "Jorge Almirón"
+        ],
+        "clubes": [
+          "Rosario Central",
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
