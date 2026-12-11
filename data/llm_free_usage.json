@@ -2,17 +2,21 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 9,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         2769,
         2052,
-        3821
+        3821,
+        3190,
+        2459
       ],
       "quality": [
         85,
         85,
+        85,
+        100,
         85
       ],
       "rejections": 3,
@@ -20,7 +24,7 @@
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 8,
+      "attempts": 10,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -37,7 +41,7 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -54,13 +58,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -97,10 +99,12 @@
         "rej",
         "ok",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1796959923
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -155,8 +159,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -189,7 +191,9 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -266,53 +270,6 @@
     }
   },
   "cache": {
-    "396fca054f9ce0d41dcd5b68": {
-      "at": 1796724329,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Declan Rice ingresa al club de los 300 mil",
-        "caption": "Declan Rice se ha convertido en el duodécimo jugador de la Premier League en ingresar al club de los £300,000 a la semana, pero sigue estando muy por debajo de Erling Haaland. La lista de los jugadores mejor pagados de la Premier League incluye a otros jugadores como Alexander Isak, Phil Foden y Ryan Gravenberch, quienes ganan £280,000 a la semana. Erling Haaland es el jugador mejor pagado, con un salario de £525,000 a la semana.",
-        "visual_subject": "Declan Rice",
-        "personas": [
-          "Declan Rice",
-          "Erling Haaland",
-          "Alexander Isak",
-          "Phil Foden",
-          "Ryan Gravenberch"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Manchester City",
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "19380dcd49bbafae3c753926": {
-      "at": 1796727891,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Declan Rice renueva con Arsenal",
-        "caption": "Declan Rice, mediocampista de Arsenal, ha firmado un nuevo contrato a largo plazo, según confirmó el club el martes. El jugador busca su segundo título de la Premier League. El acuerdo se produce en un momento clave para el equipo.",
-        "visual_subject": "Declan Rice",
-        "personas": [
-          "Declan Rice"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "e286406e768a656ae042a35f": {
       "at": 1796728139,
       "provider": "cloudflare",
@@ -5025,6 +4982,48 @@
           "Barcelona"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f18228cfba3ceb4333e60f59": {
+      "at": 1796959934,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Napoli avanza a playoffs tras penal de De Bruyne",
+        "caption": "Napoli venció a Brujas y se metió en los playoffs de la Champions League. El gol decisivo llegó en el minuto 81, cuando Kevin De Bruyne ejecutó un penal que dio los tres puntos al conjunto italiano. Con la victoria, Napoli suma los puntos necesarios para avanzar a la fase de playoffs, mientras Brujas queda fuera de la contienda.",
+        "visual_subject": "Kevin De Bruyne",
+        "personas": [
+          "Kevin De Bruyne"
+        ],
+        "clubes": [
+          "Napoli",
+          "Brujas"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "fae4d2a1ced7ad1b08574021": {
+      "at": 1796959941,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "AEK empata 1-1 con Galatasaray en la Champions League",
+        "caption": "Zini, delantero de AEK, anotó el gol del empate contra Galatasaray en la fase de grupos de la Champions League. El tanto llegó en el tiempo de descuento, tras una jugada de contraataque que sorprendió al equipo turco. Con el 1-1, AEK suma un punto y Galatasaray también obtiene su primer punto, dejando la tabla muy reñida. El resultado obliga a ambos conjuntos a buscar la victoria en los próximos partidos para asegurar la clasificación.",
+        "visual_subject": "Zini",
+        "personas": [
+          "Zini"
+        ],
+        "clubes": [
+          "AEK",
+          "Galatasaray"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
         "ciudad": []
       }
     }
