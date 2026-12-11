@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 46,
+      "attempts": 47,
       "success": 28,
       "failures": 2,
       "latencies_ms": [
@@ -65,13 +65,13 @@
         100,
         85
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 27,
-      "success": 11,
+      "attempts": 28,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -84,7 +84,8 @@
         3445,
         17827,
         3201,
-        2776
+        2776,
+        3402
       ],
       "quality": [
         85,
@@ -94,6 +95,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -157,7 +159,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "ok",
@@ -196,6 +197,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -251,7 +253,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -288,6 +289,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -367,24 +369,6 @@
     }
   },
   "cache": {
-    "ce88de764b6408353d0104d7": {
-      "at": 1796755330,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ex jugador de River vuelve al Monumental",
-        "caption": "Un exjugador de River Plate que había ganado una final a Rosario Central, estuvo presente en el partido contra Independiente y luego compartió una cena con ex compañeros. El encuentro fue una oportunidad para revivir momentos pasados con sus antiguos colegas de equipo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Rosario Central",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d0541a76d660a2f5cd563b0f": {
       "at": 1796755668,
       "provider": "cloudflare",
@@ -5088,6 +5072,24 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4639f29127263d6bc7811065": {
+      "at": 1797005280,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "EEUU y España conocen rivales",
+        "caption": "La selección estadounidense y la campeona defensora España, junto con el anfitrión Brasil, descubren sus grupos para el próximo verano. El sorteo de la Copa Mundial Femenina de 2027 define los enfrentamientos. La USWNT busca su próximo desafío en el torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Mundial Femenina de 2027"
+        ],
+        "ciudad": [
+          "Brasil"
+        ]
       }
     }
   }
