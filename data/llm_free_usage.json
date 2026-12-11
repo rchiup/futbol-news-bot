@@ -2,11 +2,10 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 61,
-      "success": 33,
+      "attempts": 62,
+      "success": 34,
       "failures": 3,
       "latencies_ms": [
-        3190,
         2459,
         2409,
         2050,
@@ -35,10 +34,10 @@
         2755,
         3682,
         2075,
-        2078
+        2078,
+        3212
       ],
       "quality": [
-        100,
         85,
         85,
         85,
@@ -64,6 +63,7 @@
         100,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -201,11 +201,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -244,7 +243,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -415,44 +415,6 @@
     }
   },
   "cache": {
-    "ab24e884d054fc028060cc07": {
-      "at": 1796807150,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Gary Neville dice que Barcola e Isak llevarían a Arsenal a Champions",
-        "caption": "Gary Neville, leyenda del Manchester United, afirmó que el Arsenal solo necesita a Bradley Barcola y Alexander Isak, procedentes del Liverpool, para conquistar la Champions League rápidamente. El exjugador señaló que, pese a contar con una defensa sólida y un buen mediocampo, el equipo de Mikel Arteta ha mostrado falta de explosividad en ataque, evidenciada por cinco empates consecutivos en todas las competiciones. Neville añadió que la incorporación de delanteros como Barcola o Isak, junto a Bukayo Saka, podría transformar al conjunto londinense, que lidera la Premier League con cuatro puntos de ventaja sobre el Manchester City. Sin embargo, el propio Arsenal intentó reforzar su línea ofensiva el verano pasado, persiguiendo a Vinicius Junior, Morgan Rogers y Julian Alvarez, lo que muestra la incertidumbre sobre los fichajes necesarios.",
-        "visual_subject": "Gary Neville",
-        "personas": [
-          "Gary Neville",
-          "Bradley Barcola",
-          "Alexander Isak",
-          "Mikel Arteta",
-          "Bukayo Saka",
-          "Vinicius Junior",
-          "Morgan Rogers",
-          "Julian Alvarez",
-          "Kai Havertz",
-          "Viktor Gyokeres",
-          "Christos Tzolis",
-          "Eberechi Eze",
-          "Leandro Trossard"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Liverpool",
-          "Manchester United",
-          "Manchester City",
-          "Real Madrid",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "122a85d0d6d7d5a4f63c36d4": {
       "at": 1796807402,
       "provider": "cloudflare",
@@ -5099,6 +5061,28 @@
         ],
         "competicion": "Final",
         "ciudad": ""
+      }
+    },
+    "2753dd641205ff95262d555a": {
+      "at": 1797033299,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Santiago Beltrán comenta su año en River y el incentivo final",
+        "caption": "Santiago Beltrán, arquero de River, definió su 2026 en la antesala del Clausura y recordó que jugar en el club ni siquiera estaba en sus mejores sueños. El guardameta destacó el papel de Ponzio en el equipo y señaló que el posible boleto a la Libertadores funciona como un incentivo extra para la final. Sus declaraciones llegan cuando el club se prepara para la definición del torneo y generan expectativas sobre el desempeño del conjunto en la fase decisiva.",
+        "visual_subject": "Santiago Beltrán",
+        "personas": [
+          "Santiago Beltrán",
+          "Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Clausura",
+          "Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
