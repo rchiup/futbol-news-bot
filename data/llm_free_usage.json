@@ -74,12 +74,10 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 52,
-      "success": 31,
+      "attempts": 54,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3277,
-        3909,
         3714,
         2018,
         6316,
@@ -107,12 +105,12 @@
         5511,
         2250,
         2847,
-        4039
+        4039,
+        2062,
+        2501
       ],
       "quality": [
         100,
-        85,
-        100,
         100,
         100,
         85,
@@ -139,7 +137,9 @@
         85,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -293,8 +293,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -330,6 +328,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -409,48 +409,6 @@
     }
   },
   "cache": {
-    "9ff9cfd3caaa72e4ccd60eea": {
-      "at": 1796771261,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Palmeiras elige el mismo predio de Argentina en Qatar 2022",
-        "caption": "Palmeiras se instaló en el complejo deportivo utilizado por la selección argentina durante el Mundial de 2022 para preparar su participación en la Copa Intercontinental. El equipo brasileño realiza sus entrenamientos en estas instalaciones antes de enfrentar a Toluca en los cuartos de final del torneo. La elección del lugar ha generado comparaciones debido al antecedente del título obtenido por el equipo de Lionel Scaloni en el mismo recinto.",
-        "visual_subject": "Palmeiras",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Toluca"
-        ],
-        "competicion": [
-          "Copa Intercontinental"
-        ],
-        "ciudad": [
-          "Qatar"
-        ]
-      }
-    },
-    "2789312e351a4d4ae728a709": {
-      "at": 1796771395,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rodri no frena a Barcelona y City pierde en Champions",
-        "caption": "Rodri, mediocampista del Manchester City, fue superado por Barcelona en la última jornada de la Champions League. A pesar de los tres fichajes millonarios en el centro del campo de City, ninguno logró sustituir la influencia de Rodri, quien dirigió el juego para los culés. El triunfo de Barcelona, descrito como una victoria de declaración, deja al City con dudas sobre la efectividad de sus recientes inversiones.",
-        "visual_subject": "Rodri",
-        "personas": [
-          "Rodri"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "ae2d42e843c9fe3f4698776a": {
       "at": 1796773760,
       "provider": "groq",
@@ -5096,6 +5054,41 @@
           "Manchester",
           "Londres"
         ]
+      }
+    },
+    "d1de0642069d72dcbc764d88": {
+      "at": 1797021300,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Futbolista de Boca decide no renovar contrato",
+        "caption": "Un futbolista de Boca confirmó que no continuará en el club a partir de 2027. Explicó que vivió momentos muy lindos en el equipo, pero decidió no renovar su contrato. La decisión del jugador pone fin a su ciclo en el club.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c4cd910c2c9a0d423260f019": {
+      "at": 1797021303,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Portanova confía en su equipo",
+        "caption": "El entrenador argentino Germán Portanova expresó su confianza en sus jugadoras tras el sorteo del Mundial Femenino. La Selección Argentina enfrentará a España, Australia y Malawi en el Grupo C de la Copa del Mundo de Brasil 2027. Portanova destacó su fe en el equipo.",
+        "visual_subject": "Germán Portanova",
+        "personas": [
+          "Germán Portanova"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenino",
+          "Copa del Mundo de Brasil 2027"
+        ],
+        "ciudad": []
       }
     }
   }
