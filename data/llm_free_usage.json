@@ -72,8 +72,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 45,
-      "success": 25,
+      "attempts": 47,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -100,7 +100,9 @@
         3558,
         2843,
         2182,
-        2526
+        2526,
+        7819,
+        3449
       ],
       "quality": [
         85,
@@ -127,7 +129,9 @@
         100,
         85,
         100,
-        100
+        100,
+        85,
+        85
       ],
       "rejections": 20,
       "last_error": "content_rejected"
@@ -281,8 +285,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -318,7 +320,9 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -397,50 +401,6 @@
     }
   },
   "cache": {
-    "8c7b7fe796b2c13f8fdbba52": {
-      "at": 1796769897,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Raphinha impulsa a Barcelona a la cima tras vencer a City",
-        "caption": "Raphinha, del Barcelona, anotó el gol de la victoria 2-1 contra el Manchester City en la fase de grupos de la Champions League. El delantero marcó el tanto decisivo en el minuto 78, tras un pase de Dani Olmo, y superó a Erling Haaland, quien había empatado minutos antes. Con el triunfo, el Barça quedó provisionalmente líder del grupo, mientras el City afronta una tormenta institucional tras las revelaciones de irregularidades financieras que involucran a su presidente Khaldoon Al Mubarak y al director ejecutivo Ferran Soriano.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha",
-          "Khaldoon Al Mubarak",
-          "Ferran Soriano",
-          "Enzo Maresca",
-          "Erling Haaland",
-          "Dani Olmo"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
-    "13aa67ff3d1415503877cf12": {
-      "at": 1796770352,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "CONMEBOL fija el sorteo de la Libertadores el 17 de diciembre",
-        "caption": "CONMEBOL anunció que el sorteo de la fase preliminar de la Copa Libertadores se realizará el jueves 17 de diciembre. El procedimiento definirá los emparejamientos de los equipos que aún luchan por un cupo en la competición continental. El evento está programado para llevarse a cabo sin público, según informó la entidad.",
-        "visual_subject": "CONMEBOL",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "CONMEBOL Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "42afdb9c7ef3d6640294c2fb": {
       "at": 1796770355,
       "provider": "groq",
@@ -5073,6 +5033,52 @@
         "competicion": [],
         "ciudad": [
           "Doha"
+        ]
+      }
+    },
+    "fa7b70ed1a5dd75916ad3644": {
+      "at": 1797015288,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Abde Ezzalzouli es objetivo de Arsenal",
+        "caption": "El extremo de Real Betis, Abde Ezzalzouli, es un objetivo para Arsenal en la ventana de transferencia de enero. Según el ex internacional marroquí Nordin Amrabat, Abde está aprendiendo inglés porque quiere jugar en Inglaterra. El presidente de Real Betis, Ángel Haro, ha dicho que no consideran vender a Abde en este momento, pero admitió que hay conversaciones con varios clubes. La cláusula de rescisión de Abde es considerada 'asequible' para los grandes clubes del fútbol mundial.",
+        "visual_subject": "Abde Ezzalzouli",
+        "personas": [
+          "Abde Ezzalzouli",
+          "Nordin Amrabat",
+          "Ángel Haro"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Betis"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "5102e2982b2a8e49f8c871ef": {
+      "at": 1797015292,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Burnham publica lista de 54 eventos con Manchester City",
+        "caption": "Andy Burnham, ex alcalde de Greater Manchester, ha publicado una lista de 54 eventos y reuniones con figuras del Manchester City, tras presión de partidos opositores. La lista incluye desde asistir a cenas hasta dar discursos en lanzamientos de programas de aprendizaje. Burnham asegura que actuó de manera correcta en sus tratos con el club. La publicación de la lista busca mostrar transparencia en sus relaciones con el equipo, cuyos dueños eran importantes inversores inmobiliarios en la ciudad durante su mandato.",
+        "visual_subject": "Andy Burnham",
+        "personas": [
+          "Andy Burnham",
+          "Khaldoon Al Mubarak"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
