@@ -74,11 +74,10 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 59,
-      "success": 36,
+      "attempts": 60,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        3581,
         3445,
         17827,
         3201,
@@ -107,10 +106,10 @@
         2501,
         2589,
         2472,
-        2809
+        2809,
+        3188
       ],
       "quality": [
-        85,
         100,
         100,
         100,
@@ -139,6 +138,7 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 23,
@@ -195,7 +195,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -291,7 +291,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -330,7 +329,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -409,26 +409,6 @@
     }
   },
   "cache": {
-    "674273e821715bf6e181452b": {
-      "at": 1796779083,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cole Palmer y Morgan Rogers llevan a 12 mujeres a hotel",
-        "caption": "Cole Palmer y Morgan Rogers, jugadores del Chelsea, fueron a un hotel de lujo después de la goleada al Liverpool. El problema surgió en la recepción cuando no aceptaron una tarjeta de crédito de uno de ellos. La policía intervino en el incidente. La situación se desencadenó debido a un problema con el pago en el hotel.",
-        "visual_subject": "Cole Palmer y Morgan Rogers",
-        "personas": [
-          "Cole Palmer",
-          "Morgan Rogers"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8110aca2e6a85c3cd5fa7a52": {
       "at": 1796780995,
       "provider": "cloudflare",
@@ -5091,6 +5071,24 @@
         ],
         "competicion": [
           "Women's Super League"
+        ],
+        "ciudad": []
+      }
+    },
+    "375ac59b8668cc0893b63259": {
+      "at": 1797029127,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Premier League sufre récord negativo en Europa",
+        "caption": "Los equipos de la Premier League sufrieron una semana negra en las copas internacionales, con nueve de ellos sin victorias. En total, hubo cuatro empates y cinco derrotas en los torneos continentales de la UEFA, lo que dejó un saldo muy preocupante. Según Olé Argentina, esta fecha histórica pone en evidencia la difícil situación de los clubes ingleses en el ámbito internacional.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Premier League"
+        ],
+        "competicion": [
+          "UEFA"
         ],
         "ciudad": []
       }
