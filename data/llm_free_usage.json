@@ -2,13 +2,15 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2769
+        2769,
+        2052
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 0
@@ -21,7 +23,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -57,6 +58,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -226,32 +228,6 @@
     }
   },
   "cache": {
-    "da85252bb5ce3bcd40a67d7e": {
-      "at": 1796717623,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Declan Rice renueva con Arsenal hasta 2031",
-        "caption": "Declan Rice, mediocampista de Arsenal, ha firmado un nuevo contrato a largo plazo que lo compromete con el club hasta 2031. Su anterior acuerdo expiraba en 2028. Con este nuevo contrato, Rice igualará el salario de Bukayo Saka, el máximo earner del equipo, que es de alrededor de £350,000 por semana. Rice se unió a Arsenal en 2023 proveniente de West Ham por £105m y se ha convertido en un jugador clave para el equipo.",
-        "visual_subject": "Declan Rice",
-        "personas": [
-          "Declan Rice",
-          "Bukayo Saka",
-          "Mikel Arteta",
-          "Thomas Tuchel"
-        ],
-        "clubes": [
-          "Arsenal",
-          "West Ham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "22af81df4ca5182beb20ad24": {
       "at": 1796719060,
       "provider": "cloudflare",
@@ -5015,6 +4991,36 @@
           "Torneo Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "4cc5ef7862daba39588eb3e6": {
+      "at": 1796947648,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andoni Iraola critica la falta de chispa de Liverpool",
+        "caption": "Andoni Iraola, entrenador de Liverpool, asegura que su equipo debería haber ganado tres de sus últimos cuatro partidos y que le falta el impulso necesario. Señala que, pese a la victoria en la Champions contra el Club Brugge, el conjunto no ha convencido en la Premier. El técnico busca recuperar la energía antes del próximo duelo contra Leeds. La presión sobre el plantel crece entre los seguidores, que exigen respuestas inmediatas.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Álvaro Arbeloa",
+          "Harry Wilson",
+          "Oscar Bobb",
+          "Josh King",
+          "Kevin"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Newcastle United",
+          "Sunderland",
+          "Fulham",
+          "Brentford",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
