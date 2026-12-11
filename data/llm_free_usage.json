@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 37,
-      "success": 22,
+      "attempts": 39,
+      "success": 24,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -27,7 +27,9 @@
         1499,
         2692,
         2607,
-        3174
+        3174,
+        1941,
+        2521
       ],
       "quality": [
         85,
@@ -49,6 +51,8 @@
         70,
         85,
         100,
+        85,
+        85,
         85,
         85,
         85
@@ -143,8 +147,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -180,6 +182,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -351,50 +355,6 @@
     }
   },
   "cache": {
-    "b7ea00693668c9e026d6d486": {
-      "at": 1796750813,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barcelona recibe a Man City",
-        "caption": "El Barcelona enfrenta a Manchester City en un partido importante de la UEFA Champions League. La jornada 6 de la competición comenzó con partidos clave como el duelo entre el Barcelona y el Manchester City, y el encuentro entre Paris Saint-Germain y Aston Villa. El partido se disputa en el estadio del Barcelona.",
-        "visual_subject": "Xavi Hernández",
-        "personas": [
-          "Xavi Hernández",
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City",
-          "Paris Saint-Germain",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "UEFA Champions League"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
-    "6166ab2d005b435743a1387c": {
-      "at": 1796750816,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alisson confirma negociaciones de contrato con Liverpool",
-        "caption": "Alisson Becker ha confirmado que sigue en conversaciones con Liverpool para renovar su contrato. El club ha demostrado su interés en que el arquero se quede en Anfield. Según Alisson, las conversaciones siguen en curso.",
-        "visual_subject": "Alisson Becker",
-        "personas": [
-          "Alisson Becker"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8cf2e2241f7c36c2d4ff220e": {
       "at": 1796750823,
       "provider": "cloudflare",
@@ -5062,6 +5022,45 @@
         "ciudad": [
           "Valencia"
         ]
+      }
+    },
+    "ecbfc1d5920f2f09456b7e77": {
+      "at": 1797001930,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Hansi Flick descarta fichajes en enero y genera polémica",
+        "caption": "Hansi Flick, entrenador del Barcelona, declaró que el club se inclina a no realizar fichajes en el mercado de enero pese a las crecientes exigencias de reforzar la defensa. El técnico subrayó que el plantel actual tiene la capacidad para superar la temporada sin incorporaciones, y que los recursos se destinarán a otras áreas. Esta postura ha encendido el debate entre la afición y la prensa, que demandan refuerzos inmediatos para evitar una posible vulnerabilidad defensiva. El anuncio se produjo el 11 de diciembre de 2026, según informó ESPN.",
+        "visual_subject": "Hansi Flick",
+        "personas": [
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8d5c07bf4a6c74e2f2e1b1b3": {
+      "at": 1797001932,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta confirma regreso de Bukayo Saka a entrenamiento",
+        "caption": "Bukayo Saka, delantero del Arsenal, volverá a entrenar a jornada completa dentro de dos semanas, según indicó Mikel Arteta. El jugador se perdió varias semanas por una lesión en el cuádriceps, y el técnico espera que regrese antes de Navidad para reforzar al equipo en la recta final de la Premier League. Arteta subrayó que el progreso es positivo y que el club está gestionando su recuperación con cautela.",
+        "visual_subject": "Bukayo Saka",
+        "personas": [
+          "Bukayo Saka",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
