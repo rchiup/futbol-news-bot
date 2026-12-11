@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 33,
-      "success": 20,
+      "attempts": 34,
+      "success": 21,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -25,7 +25,8 @@
         2936,
         3249,
         1499,
-        2692
+        2692,
+        2607
       ],
       "quality": [
         85,
@@ -47,6 +48,7 @@
         70,
         85,
         100,
+        85,
         85
       ],
       "rejections": 11,
@@ -137,7 +139,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -176,6 +177,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -347,29 +349,6 @@
     }
   },
   "cache": {
-    "824ee7b30f07da3159401dcc": {
-      "at": 1796749663,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City defiende su inocencia",
-        "caption": "Manchester City argumenta que su defensa es irrefutable ante las acusaciones de incumplimiento de más de 100 reglas financieras. El club sostiene que no hubo un esquema de financiación encubierta y que los patrocinios con empresas de Abu Dabi fueron financiados por el gobierno de Abu Dabi, no por los dueños del club. La Comisión Independiente rechazó esta explicación, considerándola 'concoctada' después del hecho. Manchester City prepara su apelación contra la decisión de la Premier League.",
-        "visual_subject": "Manchester City",
-        "personas": [
-          "Sheikh Mansour",
-          "Simon Pearce"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Abu Dabi"
-        ]
-      }
-    },
     "ba478ca43a0a93e0e023878a": {
       "at": 1796749666,
       "provider": "cloudflare",
@@ -5045,6 +5024,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "cb77fa51a0d245c2100fc892": {
+      "at": 1796999727,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "David Ornstein descarta traspaso invernal de Lamine Camara",
+        "caption": "Lamine Camara, mediocampista del Mónaco, no se moverá en el mercado de enero, según el periodista David Ornstein de The Athletic. Ornstein asegura que, pese al interés de Liverpool y Chelsea, los clubes están negociando para el verano y no ven una salida invernal. El informe también recuerda que Chelsea se mostró furioso por la retirada de Mónaco y se alejó del caso, mientras Liverpool sigue siguiendo al jugador para una posible incorporación futura. La polémica sobre quién logrará ficharlo alimenta el debate entre hinchas de ambos equipos.",
+        "visual_subject": "Lamine Camara",
+        "personas": [
+          "Lamine Camara",
+          "David Ornstein",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Monaco",
+          "Liverpool",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League",
+          "Ligue 1"
+        ],
+        "ciudad": ""
       }
     }
   }
