@@ -2,9 +2,9 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 15,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         2769,
         2052,
@@ -40,11 +40,11 @@
         85
       ],
       "rejections": 9,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1796959923
+      "last_error": "http_400",
+      "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -65,13 +65,13 @@
         100,
         85
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         2055
       ],
@@ -79,16 +79,19 @@
         100
       ],
       "rejections": 2,
-      "last_error": "content_rejected"
+      "last_error": "http_503",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        36747
+        36747,
+        61608
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 0
@@ -116,11 +119,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -159,16 +161,16 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -205,15 +207,15 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -250,6 +252,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -264,7 +267,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -297,6 +299,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -330,23 +333,6 @@
     }
   },
   "cache": {
-    "95269b7da96556516ed70e0f": {
-      "at": 1796737886,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Real Madrid informa lesión de dirigente antes del Arsenal",
-        "caption": "Un integrante de la cúpula dirigencial del Real Madrid fue operado, según el parte médico oficial publicado por el club. El Merengue detalló la intervención quirúrgica en el comunicado y la difundió en sus redes. La información se dio a conocer justo antes del próximo duelo contra el Arsenal, generando gran repercusión en redes sociales.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f14b60f9c050e3a1b3bac9e5": {
       "at": 1796738640,
       "provider": "cloudflare",
@@ -5050,6 +5036,29 @@
           "Premier League",
           "La Liga",
           "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "77b7c8b56526fb1adcd9c48d": {
+      "at": 1796991292,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Infantino, Diallo y Tashima instados a reevaluar riesgos en Mundial 2034",
+        "caption": "Los tres candidatos a la presidencia de la FIFA, Gianni Infantino, Philippe Diallo y Kozo Tashima, recibieron una carta abierta de la Internacional de Trabajadores de la Construcción y la Madera (BWI) y la Alianza Deporte y Derechos que les exige comprometerse a reevaluar los riesgos de derechos humanos del Mundial 2034 en Arabia Saudita y crear un fondo permanente de reparación para trabajadores afectados. La misiva advierte que el torneo será la primera prueba del próximo mandato y denuncia que, pese al acuerdo quinquenal con la FIFA, no se han realizado inspecciones en obras saudíes ni se ha constituido el fondo. La secretaria general de la BWI, Paola Cammilli, y la directora de la Alianza, Andrea Florence, sostienen que la efectividad del mecanismo depende de acceso real a los trabajadores y rendición de cuentas. La presidenta de la federación noruega, Lise Klaveness, respalda la iniciativa y busca proponerla en el congreso de marzo, que coincide con la elección. La FIFA y el ministerio saudí de recursos humanos fueron consultados sin respuesta hasta el cierre.",
+        "visual_subject": "Gianni Infantino",
+        "personas": [
+          "Gianni Infantino",
+          "Philippe Diallo",
+          "Kozo Tashima",
+          "Paola Cammilli",
+          "Andrea Florence",
+          "Lise Klaveness"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2034"
         ],
         "ciudad": []
       }
