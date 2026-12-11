@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 51,
-      "success": 29,
+      "attempts": 52,
+      "success": 30,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -34,7 +34,8 @@
         6159,
         3517,
         2622,
-        2643
+        2643,
+        2755
       ],
       "quality": [
         85,
@@ -65,18 +66,18 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 20,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 50,
-      "success": 30,
+      "attempts": 52,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        8606,
         3277,
         3909,
         3714,
@@ -105,10 +106,10 @@
         3449,
         5511,
         2250,
-        2847
+        2847,
+        4039
       ],
       "quality": [
-        85,
         100,
         85,
         100,
@@ -137,9 +138,10 @@
         85,
         85,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -198,7 +200,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -236,7 +237,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -289,8 +291,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -328,6 +328,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -407,49 +409,6 @@
     }
   },
   "cache": {
-    "17d20cf8faad3bd83981b018": {
-      "at": 1796770379,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Mikel Arteta exige repetir el ambiente vivido ante Real Madrid",
-        "caption": "Mikel Arteta recordó la atmósfera que se vivió en el Emirates Stadium hace dos años durante la eliminación del Real Madrid en Champions League. El técnico del Arsenal solicitó a su hinchada replicar esa intensidad en los próximos compromisos del equipo. La declaración busca motivar a los seguidores para recuperar la localía como un factor determinante en instancias decisivas de la competencia europea.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "368ce591daa4ab972e574f4b": {
-      "at": 1796770393,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Directivos del Manchester City son investigados por ingresos inflados",
-        "caption": "Khaldoon al Mubarak, Simon Pearce y Ferran Soriano, directivos del Manchester City, son investigados por generar un plan de ingresos inflados por más de mil millones de dólares. Según ESPN, la investigación contra Khaldoon al Mubarak, Simon Pearce y Ferran Soriano apunta a mentir y engañar en torno a los ingresos del Manchester City. La información disponible describe solo la investigación en curso contra Khaldoon al Mubarak, Simon Pearce y Ferran Soriano, sin una resolución informada por la fuente.",
-        "visual_subject": "Khaldoon al Mubarak",
-        "personas": [
-          "Khaldoon al Mubarak",
-          "Simon Pearce",
-          "Ferran Soriano"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "9ff9cfd3caaa72e4ccd60eea": {
       "at": 1796771261,
       "provider": "gemini",
@@ -5091,6 +5050,52 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1728b0f50499ce0ab735266b": {
+      "at": 1797020731,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fallece la Pantera Rodríguez, arquero que sustituyó a Gatti en Boca 1981",
+        "caption": "La Pantera Rodríguez falleció, dejando el recuerdo de su paso como arquero que sustituyó a Gatti en Boca en 1981. Carlos, como también lo recordaban, disputó 26 partidos en aquel histórico Metro donde el equipo, bajo la dirección de Silvio Marzolini, se consagró y contó con la presencia de Diego Maradona en la cancha. Su aporte al xeneize quedó marcado en la historia del club y genera tributo entre los hinchas.",
+        "visual_subject": "Pantera Rodríguez",
+        "personas": [
+          "Pantera Rodríguez",
+          "Gatti",
+          "Maradona",
+          "Silvio Marzolini"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4c891b3aa1424c3790c7d823": {
+      "at": 1797020736,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Maresca enfrenta a Chelsea después de su 'divorcio'",
+        "caption": "Enzo Maresca, entrenador de Manchester City, se prepara para enfrentar a Chelsea, el club que dejó de manera acrimoniosa hace un año. Maresca había ganado la Europa Conference League y el Mundial de Clubes con Chelsea, pero su relación con la jerarquía del club se deterioró completamente, lo que llevó a su partida. Ahora, Maresca dice que está contento con su vida en Manchester City y con la jerarquía del club. El partido de sábado será su primer enfrentamiento contra Chelsea desde su renuncia en enero.",
+        "visual_subject": "Enzo Maresca",
+        "personas": [
+          "Enzo Maresca",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Londres"
+        ]
       }
     }
   }
