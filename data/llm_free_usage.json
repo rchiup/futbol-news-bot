@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 20,
-      "success": 13,
+      "attempts": 21,
+      "success": 14,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -18,7 +18,8 @@
         2438,
         5473,
         4206,
-        3826
+        3826,
+        2332
       ],
       "quality": [
         85,
@@ -33,7 +34,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected",
@@ -80,7 +82,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -116,6 +117,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -288,24 +290,6 @@
     }
   },
   "cache": {
-    "29dba2bb932f281a85691fad": {
-      "at": 1796734465,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Florentino Pérez se somete a cirugía por ruptura de tendón de Aquiles",
-        "caption": "Florentino Pérez, presidente del Real Madrid, ha sufrido una ruptura del tendón de Aquiles y se ha sometido a una operación, según ha anunciado el club. El procedimiento se llevó a cabo después de que Pérez sufriera la lesión. La noticia ha sido confirmada por el club a través de un comunicado oficial.",
-        "visual_subject": "Florentino Pérez",
-        "personas": [
-          "Florentino Pérez"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "3c686392e6c18dab2c937044": {
       "at": 1796734811,
       "provider": "cloudflare",
@@ -5012,6 +4996,25 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "3903f11bdf329ccfe2ec1df9": {
+      "at": 1796988118,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alexander Zverev y Elena Rybakina nombrados campeones mundiales del año",
+        "caption": "Alexander Zverev, número uno del ranking, y Elena Rybakina, también No. 1, fueron proclamados campeones mundiales del año. El anuncio lo realizó ESPN Tennis el viernes, reconociendo su desempeño sobresaliente en la temporada 2026. El galardón no implica cambios de ranking, pero refuerza su posición como referentes del tenis actual.",
+        "visual_subject": "Alexander Zverev",
+        "personas": [
+          "Alexander Zverev",
+          "Elena Rybakina"
+        ],
+        "clubes": [],
+        "competicion": [
+          "World Tennis"
         ],
         "ciudad": []
       }
