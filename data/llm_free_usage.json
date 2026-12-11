@@ -2,29 +2,31 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 11,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         2769,
         2052,
         3821,
         3190,
-        2459
+        2459,
+        2409
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85
       ],
-      "rejections": 3,
-      "last_error": "http_429",
+      "rejections": 4,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 13,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -43,7 +45,7 @@
         100,
         100
       ],
-      "rejections": 5,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -60,12 +62,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -103,7 +103,9 @@
         "rej",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -158,8 +160,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -195,7 +195,9 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -272,36 +274,6 @@
     }
   },
   "cache": {
-    "ee31e1dba5553bee8c70390a": {
-      "at": 1796728355,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Erling Haaland podría dejar Manchester City",
-        "caption": "Erling Haaland, delantero de Manchester City, podría cambiar de equipo la próxima temporada debido a la posible sanción a su club. Según Football365, Haaland sería el jugador más buscado del mundo si City es sancionado. Entre las opciones para el noruego se mencionan clubes como Bayern Munich, Real Madrid y Chelsea, aunque cada uno tiene sus propias limitaciones financieras o de plantilla. Haaland ha expresado en el pasado su admiración por Real Madrid, pero el club español ya cuenta con una delantera talentosa.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Harry Kane",
-          "Kylian Mbappe"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Bayern Munich",
-          "Real Madrid",
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga",
-          "Championship"
-        ],
-        "ciudad": [
-          "Madrid"
-        ]
-      }
-    },
     "601b3df40f0f8789b275adb5": {
       "at": 1796728467,
       "provider": "groq",
@@ -5018,6 +4990,25 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "1042270bcc555d0ded1ea803": {
+      "at": 1796979230,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal descarta a Vinícius Júnior y busca extremo izquierdo",
+        "caption": "Vinícius Júnior, delantero del Real Madrid, parece fuera del radar de Arsenal para el mercado de enero. Según ESPN ScoutCenter, el club londinense está buscando un extremo izquierdo que refuerce su ataque. La imposibilidad de fichar a Vinícius Júnior, quien había sido mencionado como posible objetivo, obliga a los gunners a explorar otras opciones. El informe no indica a qué jugador apuntará Arsenal, solo señala la necesidad de cubrir la banda izquierda.",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
