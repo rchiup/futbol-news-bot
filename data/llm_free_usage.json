@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 28,
-      "success": 16,
+      "attempts": 29,
+      "success": 17,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -21,7 +21,8 @@
         3826,
         2332,
         5269,
-        2946
+        2946,
+        2936
       ],
       "quality": [
         85,
@@ -39,7 +40,8 @@
         85,
         100,
         85,
-        85
+        85,
+        70
       ],
       "rejections": 10,
       "last_error": "content_rejected",
@@ -132,7 +134,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -166,6 +167,7 @@
         "rej",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -337,34 +339,6 @@
     }
   },
   "cache": {
-    "52839b7c7b44fd7ddfd42065": {
-      "at": 1796741018,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Florian Wirtz y Morgan Rogers destacan en distancia recorrida",
-        "caption": "Florian Wirtz y Morgan Rogers se encuentran entre los 10 jugadores que más distancia han recorrido en la Premier League esta temporada. Según Gradient Sports, Wirtz y Rogers han demostrado su dedicación y esfuerzo en el campo. La lista también incluye a otros jugadores como Pascal Gross, Ethan Ampadu y Boubacar Kamara, quienes han destacado por su resistencia y capacidad para cubrir grandes distancias durante los partidos.",
-        "visual_subject": "Florian Wirtz",
-        "personas": [
-          "Florian Wirtz",
-          "Morgan Rogers",
-          "Pascal Gross",
-          "Ethan Ampadu",
-          "Boubacar Kamara"
-        ],
-        "clubes": [
-          "Leeds United",
-          "Chelsea",
-          "Brighton",
-          "Hull City",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "727e2bf08b28c9d8e992b79b": {
       "at": 1796742680,
       "provider": "cloudflare",
@@ -5049,6 +5023,42 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "e745e1be6ad302315c38bc27": {
+      "at": 1796993944,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal intensifica la carrera por Antonio Nusa y Leipzig exige cifra récord",
+        "caption": "Antonio Nusa, delantero del RB Leipzig, es el objetivo principal de Arsenal en la ventana de enero. El club londinense, que lleva seis partidos sin victoria y ha perdido a Leandro Trossard, Gabriel Martinelli y Ethan Nwaneri, busca reforzar su ataque con un extremo que ya suma 19 participaciones en gol en 20 partidos. Sin embargo, Leipzig ha dejado claro que solo considerará una oferta de nueve cifras, lo que complica la negociación y divide a la afición gunners. Paris Saint‑Germain y Chelsea también aparecen como rivales, intensificando el debate sobre si Arsenal podrá pagar la suma exigida.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Leandro Trossard",
+          "Gabriel Martinelli",
+          "Ethan Nwaneri",
+          "Christos Tzolis",
+          "Vinicius Junior",
+          "Bradley Barcola",
+          "Morgan Rogers"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig",
+          "Paris Saint‑Germain",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Leipzig"
+        ]
       }
     }
   }
