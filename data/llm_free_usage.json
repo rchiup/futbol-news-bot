@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 35,
-      "success": 19,
+      "attempts": 36,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -92,7 +92,8 @@
         3277,
         3847,
         2879,
-        3401
+        3401,
+        3419
       ],
       "quality": [
         85,
@@ -113,7 +114,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -266,7 +268,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -296,6 +297,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -383,27 +385,6 @@
     }
   },
   "cache": {
-    "17e39746281279b3e48e6843": {
-      "at": 1796762748,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Las Leonas y Los Leones debutan en la Pro League en Córdoba",
-        "caption": "Las selecciones argentinas de hockey inician su participación en la Pro League este miércoles en la provincia de Córdoba. Los equipos llegan al torneo tras conseguir medallas históricas en sus recientes participaciones mundialistas. El cuerpo técnico confirmó una baja en la nómina de Las Leonas para estos compromisos iniciales. La jornada marca el reencuentro de ambos planteles con el público local tras sus éxitos internacionales.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Las Leonas",
-          "Los Leones"
-        ],
-        "competicion": [
-          "Pro League"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "44d28ca7b3fbf78ec12b7a92": {
       "at": 1796763578,
       "provider": "groq",
@@ -5093,6 +5074,22 @@
         "personas": [
           "Sarina Wiegman"
         ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenino 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "bf21c38043f7c4b853fea2bb": {
+      "at": 1797012877,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Argentina enfrenta a España en Mundial Femenino 2027",
+        "caption": "La selección argentina de fútbol femenino cayó en un grupo complicado en el Mundial Femenino 2027, donde se enfrentará a la vigente campeona, España. Tras mejorar su posición en el ranking FIFA, la Albiceleste deberá medirse contra el mejor seleccionado femenino del mundo. El sorteo determinó que Argentina compartirá zona con España en el torneo.",
+        "visual_subject": "Argentina",
+        "personas": [],
         "clubes": [],
         "competicion": [
           "Mundial Femenino 2027"
