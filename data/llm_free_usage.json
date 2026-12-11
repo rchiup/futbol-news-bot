@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 30,
-      "success": 18,
+      "attempts": 32,
+      "success": 19,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -23,7 +23,8 @@
         5269,
         2946,
         2936,
-        3249
+        3249,
+        1499
       ],
       "quality": [
         85,
@@ -43,15 +44,16 @@
         85,
         85,
         70,
-        85
+        85,
+        100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 21,
-      "success": 8,
+      "attempts": 22,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -61,7 +63,8 @@
         2018,
         6316,
         3581,
-        3445
+        3445,
+        17827
       ],
       "quality": [
         85,
@@ -71,6 +74,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 13,
@@ -127,14 +131,12 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -170,7 +172,9 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -223,7 +227,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -262,6 +265,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -341,62 +345,6 @@
     }
   },
   "cache": {
-    "472f1b3a4384a092a8f356ad": {
-      "at": 1796742686,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Paul Scholes critica a Martin Odegaard y Mikel Arteta",
-        "caption": "Paul Scholes, leyenda del Manchester United, ha emitido un juicio brutal sobre Martin Odegaard y Mikel Arteta, del Arsenal. Scholes considera que Odegaard es un problema para el equipo porque juega en áreas incorrectas del campo y no aprovecha su rol de número 10. También critica a Arteta por sus tácticas negativas, argumentando que no permite la libertad necesaria a jugadores como Eberechi Eze. Arteta justificó la decisión de sacar a Odegaard y Kai Havertz durante el partido contra el Tottenham, citando la necesidad de más presencia en el área y la energía de Mikel Merino.",
-        "visual_subject": "Paul Scholes",
-        "personas": [
-          "Paul Scholes",
-          "Martin Odegaard",
-          "Mikel Arteta",
-          "Eberechi Eze",
-          "Kai Havertz",
-          "Mikel Merino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Arsenal",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "0418f44e3e76d6b572995792": {
-      "at": 1796742690,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool elige a Alisson sobre Mamardashvili",
-        "caption": "Liverpool ha decidido que Alisson será su portero titular, lo que podría llevar a la salida de Giorgi Mamardashvili en enero. Mamardashvili, que se unió a Liverpool en 2025, no ha podido desplazar a Alisson como titular y ahora es candidato a dejar el club. Napoli y Atletico Madrid están en alerta para posiblemente fichar al portero georgiano.",
-        "visual_subject": "Alisson",
-        "personas": [
-          "Alisson",
-          "Giorgi Mamardashvili"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Napoli",
-          "Atletico Madrid",
-          "Valencia",
-          "Chelsea",
-          "Juventus",
-          "Nottingham Forest",
-          "PSG",
-          "Brighton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "87808c657a3852db7e431b4a": {
       "at": 1796744604,
       "provider": "cloudflare",
@@ -5059,6 +5007,40 @@
           "San Martín de Tucumán"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ffbe2253def406baa8890902": {
+      "at": 1796996624,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca lidera mercado y negocia dos refuerzos",
+        "caption": "Boca Juniors se posicionó como el primero en el mercado de pases, según informa Olé Argentina. El club ya está negociando la llegada de dos refuerzos para reforzar al plantel tricampeón de cara a los desafíos que le esperan en 2027. La movida busca potenciar al equipo y responder a los pedidos de la dirigencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0521adea68b5c91b29fa9647": {
+      "at": 1796996643,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Spurs busca revancha en la final de la NBA",
+        "caption": "Los Spurs regresan a la final de la NBA y buscan resolver asuntos pendientes. Según ESPN NBA, el equipo está listo para amendar su negocio inconcluso. La cita textual 'Everybody got served' sugiere que el equipo está preparado para enfrentar el desafío.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Spurs"
+        ],
+        "competicion": [
+          "NBA"
+        ],
         "ciudad": []
       }
     }
