@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 47,
+      "attempts": 48,
       "success": 28,
       "failures": 2,
       "latencies_ms": [
@@ -65,13 +65,13 @@
         100,
         85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 38,
-      "success": 22,
+      "attempts": 41,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -95,7 +95,9 @@
         3401,
         3419,
         4498,
-        3558
+        3558,
+        2843,
+        2182
       ],
       "quality": [
         85,
@@ -119,9 +121,11 @@
         85,
         100,
         85,
+        100,
+        85,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -181,7 +185,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -217,6 +220,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -272,9 +276,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -310,6 +311,9 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -389,52 +393,6 @@
     }
   },
   "cache": {
-    "1fd8aa8ff282c9521289a4d9": {
-      "at": 1796764991,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mohamed con Toluca busca revancha mientras Palmeiras es favorito",
-        "caption": "Mohamed, delantero de Toluca, llega a la Intercontinental con la idea de una revancha tras la derrota en semifinal del Clausura azteca. El técnico argentino, que recuerda su paso por Rayados, valoró el duelo contra Verdao y señaló que el rival saca ventaja por su historia. Además, afirmó que Palmeiras es el favorito del torneo, lo que genera debate entre los hinchas sobre la influencia del pasado en la competición actual.",
-        "visual_subject": "Mohamed",
-        "personas": [
-          "Mohamed"
-        ],
-        "clubes": [
-          "Toluca",
-          "Palmeiras",
-          "Rayados",
-          "Verdao"
-        ],
-        "competicion": [
-          "Intercontinental",
-          "Clausura azteca"
-        ],
-        "ciudad": []
-      }
-    },
-    "e7ceff9f52961f0839d7190d": {
-      "at": 1796764996,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Delantero de Rosario Central, fan de River, busca revancha contra Racing 2022",
-        "caption": "El delantero de Rosario Central, cuyo nombre rinde homenaje a Enzo Francescoli, es hincha de River Plate y ha declarado que le gustaría vestir La Banda algún día. Proviene de una familia profundamente ligada al Millonario y, pese a jugar para el rival, busca la revancha del campeonato truncado con Racing en 2022. Este sábado estará en la vereda de enfrente, lo que genera debate entre los seguidores de ambos clubes sobre su lealtad y sus aspiraciones.",
-        "visual_subject": "",
-        "personas": [
-          "Enzo Francescoli"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "River Plate",
-          "Racing"
-        ],
-        "competicion": [
-          "Campeonato 2022"
-        ],
-        "ciudad": []
-      }
-    },
     "ec7cd54d4e352a70df1dc549": {
       "at": 1796768644,
       "provider": "groq",
@@ -5112,6 +5070,40 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "9f453a0ba0deaa078443e738": {
+      "at": 1797013795,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Netflix obtiene derechos de transmisión de la Copa Mundial",
+        "caption": "Netflix ha ganado los derechos para transmitir la Copa Mundial de 2030 y 2034 en Estados Unidos, según tres personas con conocimiento de las negociaciones. La noticia fue confirmada por fuentes a The Associated Press. Esto marca un cambio significativo en la forma en que se transmitirán los partidos de la Copa Mundial en el país. La plataforma de streaming se ha convertido en una opción cada vez más popular para ver eventos deportivos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Mundial"
+        ],
+        "ciudad": [
+          "Estados Unidos"
+        ]
+      }
+    },
+    "4c9286dbfeda4e63a929a16f": {
+      "at": 1797013801,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "USWNT se enfrenta a rivales en grupo",
+        "caption": "La selección femenina de Estados Unidos tiene su grupo definido para el Mundial. El equipo necesita superar a sus oponentes para avanzar. La USWNT se prepara para enfrentar a sus rivales en la fase de grupos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenino"
+        ],
+        "ciudad": []
       }
     }
   }
