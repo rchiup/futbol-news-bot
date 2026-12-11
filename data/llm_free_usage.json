@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 41,
-      "success": 25,
+      "attempts": 42,
+      "success": 26,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -30,7 +30,8 @@
         3174,
         1941,
         2521,
-        4147
+        4147,
+        6159
       ],
       "quality": [
         85,
@@ -52,6 +53,7 @@
         70,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -145,11 +147,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -188,7 +189,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -359,24 +361,6 @@
     }
   },
   "cache": {
-    "308525cb6ec5c9e7e73f7832": {
-      "at": 1796752017,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Colo Colo jugará sin público",
-        "caption": "Conmebol rechazó el pedido de Colo Colo para reducir la sanción por graves incidentes en 2025. El equipo chileno deberá jugar la fase de grupos de la Libertadores 2027 sin público. La sanción se debió a incidentes ocurridos en 2025 y el equipo no logró reducirla. Esto significa que Colo Colo deberá disputar sus partidos sin el apoyo de su hinchada en el estadio.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Colo Colo"
-        ],
-        "competicion": [
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "b1f278457851e304a8d9c1d7": {
       "at": 1796752112,
       "provider": "groq",
@@ -5067,6 +5051,43 @@
           "La Liga"
         ],
         "ciudad": []
+      }
+    },
+    "19c491896a156fb7de0bd875": {
+      "at": 1797003021,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United compite por Archie Brown con cláusula de 20 m",
+        "caption": "Manchester United ha sido señalado como uno de los principales candidatos para fichar al lateral izquierdo de 23 años, Archie Brown, del Fenerbahçe, gracias a la cláusula de rescisión de 20 millones de libras. El club inglés busca reforzar la posición tras un inicio desastroso en la campaña 2026/27, con Pochettino y su equipo en zona de descenso después de 14 partidos. Sin embargo, compite con Arsenal, Tottenham, Liverpool, Chelsea, Newcastle, Aston Villa, Brighton y Everton, que también han mostrado interés según TEAMtalk. Brown, que se siente a gusto en Estambul y está jugando su mejor fútbol, podría estar tentado por volver a Inglaterra.",
+        "visual_subject": "Archie Brown",
+        "personas": [
+          "Archie Brown",
+          "Mauricio Pochettino",
+          "Jason Wilcox",
+          "Lewis Hall",
+          "Adrien Truffert",
+          "Alejandro Balde"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Fenerbahçe",
+          "Arsenal",
+          "Tottenham Hotspur",
+          "Liverpool",
+          "Chelsea",
+          "Newcastle United",
+          "Aston Villa",
+          "Brighton",
+          "Everton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Estambul"
+        ]
       }
     }
   }
