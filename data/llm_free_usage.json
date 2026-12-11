@@ -74,11 +74,10 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 55,
-      "success": 34,
+      "attempts": 56,
+      "success": 35,
       "failures": 0,
       "latencies_ms": [
-        2018,
         6316,
         3581,
         3445,
@@ -107,11 +106,11 @@
         4039,
         2062,
         2501,
-        2589
+        2589,
+        2472
       ],
       "quality": [
         100,
-        100,
         85,
         100,
         100,
@@ -139,7 +138,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -291,7 +291,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -327,6 +326,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -409,29 +409,6 @@
     }
   },
   "cache": {
-    "7a65e0b61b3c339501db7c15": {
-      "at": 1796774227,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nico Paz recibe ovación en España antes del Betis‑Como (Champions League)",
-        "caption": "Nico Paz, figura de la Selección Argentina, volvió a España y recibió una ovación de los aficionados antes del partido Betis vs Como por la Champions League. El delantero, nacido en el país ibérico, aprovechó la ocasión para firmar autógrafos y tomarse fotos con la afición que lo recibió con entusiasmo. El encuentro, programado para la jornada de la Champions League, marcó su regreso al terreno español tras su paso por la selección.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz"
-        ],
-        "clubes": [
-          "Betis",
-          "Como"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "España"
-        ]
-      }
-    },
     "2ec50dca4645a978563e64f2": {
       "at": 1796775042,
       "provider": "cloudflare",
@@ -5087,6 +5064,25 @@
         "ciudad": [
           "La Plata"
         ]
+      }
+    },
+    "afd0fc6f1201df0e9745ced9": {
+      "at": 1797022780,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jugador de Colón busca ascenso",
+        "caption": "El jugador que estuvo en el Manchester City, debutó a los 16 años con Gaby Milito y fue vendido al Viejo Continente por seis millones de dólares, busca el ascenso con Colón este domingo. Su carrera se vio afectada por lesiones, pero ahora busca meterse en el corazón de los hinchas sabaleros.",
+        "visual_subject": "",
+        "personas": [
+          "Gaby Milito"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Colón"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
