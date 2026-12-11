@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 31,
-      "success": 15,
+      "attempts": 32,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -88,7 +88,8 @@
         3402,
         4536,
         8017,
-        2314
+        2314,
+        3277
       ],
       "quality": [
         85,
@@ -104,6 +105,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -259,7 +261,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -292,6 +293,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -375,28 +377,6 @@
     }
   },
   "cache": {
-    "5de45d4e21bb37c57caf19c3": {
-      "at": 1796757389,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona busca frenar la racha de ocho victorias del Manchester City",
-        "caption": "Enzo, del Barcelona, inicia el partido contra el Manchester City en la Champions League. Tras el empate del fin de semana en la Premier, el equipo de Maresca llega con la intención de detener la racha de ocho victorias consecutivas del Culé. El duelo, transmitido en vivo por Olé, será decisivo para frenar la tendencia ganadora del Manchester City y reactivar al Barcelona en la fase de grupos.",
-        "visual_subject": "Enzo",
-        "personas": [
-          "Enzo",
-          "Maresca"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "01b22420662ec0d609b1b388": {
       "at": 1796758038,
       "provider": "groq",
@@ -5086,6 +5066,29 @@
         ],
         "competicion": [
           "Primera Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "79ea84796b32368d7ea8cb1c": {
+      "at": 1797009705,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Aston Martin necesita más de Lawrence Stroll",
+        "caption": "Lawrence Stroll, dueño de Aston Martin, enfrenta desafíos más allá del fichaje de Wheatley. Un año atrás, Adrian Newey fue anunciado como jefe de equipo, sucediendo a Andy Cowell, y reavivando especulaciones sobre Christian Horner. La situación en el equipo sigue siendo un tema de debate. Aston Martin busca mejorar su posición en la competición.",
+        "visual_subject": "Lawrence Stroll",
+        "personas": [
+          "Lawrence Stroll",
+          "Adrian Newey",
+          "Andy Cowell",
+          "Christian Horner"
+        ],
+        "clubes": [
+          "Aston Martin"
+        ],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
