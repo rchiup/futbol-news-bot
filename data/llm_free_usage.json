@@ -24,20 +24,22 @@
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 10,
-      "success": 5,
+      "attempts": 11,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         8606,
         3277,
         3909,
         3714,
-        2018
+        2018,
+        6316
       ],
       "quality": [
         85,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -58,7 +60,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -158,7 +160,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -193,7 +194,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -270,35 +272,6 @@
     }
   },
   "cache": {
-    "e286406e768a656ae042a35f": {
-      "at": 1796728139,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Aston Villa busca a dos extremos brasileños",
-        "caption": "Aston Villa está interesado en contratar a dos extremos brasileños, según informes. Los agentes de uno de ellos confirmaron que hubo contacto con el club. Se trata de Riquelme, de Fluminense, y Alisson, de Shakhtar Donetsk. Riquelme podría costar alrededor de 7 millones de euros, mientras que Alisson tiene varios clubes interesados, incluyendo a Sunderland, Bournemouth y Leipzig.",
-        "visual_subject": "",
-        "personas": [
-          "Riquelme",
-          "Alisson"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Fluminense",
-          "Shakhtar Donetsk",
-          "Sunderland",
-          "Bournemouth",
-          "Bayer Leverkusen",
-          "RB Leipzig",
-          "Lazio",
-          "AC Milan"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
     "ee31e1dba5553bee8c70390a": {
       "at": 1796728355,
       "provider": "cloudflare",
@@ -5023,6 +4996,27 @@
         ],
         "competicion": [
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "849f5dab617d58fea2a08bf3": {
+      "at": 1796969852,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal bajo en ranking de minutos de jugadores Sub 21",
+        "caption": "Arsenal ocupa un lugar bajo en el ranking de minutos jugados por futbolistas Sub 21 en la Premier League. Max Dowman, uno de sus principales prospectos, solo ha jugado 49 minutos en la temporada. En cambio, Lewis-Skelly ha jugado más de 500 minutos. El equipo londinense ha sido criticado por no dar suficientes oportunidades a sus jóvenes jugadores.",
+        "visual_subject": "Max Dowman",
+        "personas": [
+          "Max Dowman",
+          "Lewis-Skelly"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
