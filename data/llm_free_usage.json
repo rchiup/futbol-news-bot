@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 32,
-      "success": 19,
+      "attempts": 33,
+      "success": 20,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -24,7 +24,8 @@
         2946,
         2936,
         3249,
-        1499
+        1499,
+        2692
       ],
       "quality": [
         85,
@@ -45,7 +46,8 @@
         85,
         70,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 11,
       "last_error": "content_rejected",
@@ -131,12 +133,11 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -174,7 +175,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,28 +347,6 @@
     }
   },
   "cache": {
-    "87808c657a3852db7e431b4a": {
-      "at": 1796744604,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ponzio y Almirón definen cronograma para la final",
-        "caption": "Leonardo Ponzio y Jorge Almirón han definido el cronograma semanal para River y Rosario Central respectivamente, en la cuenta regresiva a la final del Clausura. Ambos técnicos buscan optimizar los entrenamientos y la preparación de sus equipos para el partido decisivo. La definición del torneo se acerca y los detalles logísticos son fundamentales para el éxito de cada equipo.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio",
-          "Jorge Almirón"
-        ],
-        "clubes": [
-          "River",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "824ee7b30f07da3159401dcc": {
       "at": 1796749663,
       "provider": "cloudflare",
@@ -5040,6 +5020,29 @@
         ],
         "competicion": [
           "NBA"
+        ],
+        "ciudad": []
+      }
+    },
+    "0635433ffd1fa51b5afb861f": {
+      "at": 1796998305,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mikel Arteta es cuestionado por la sequía de victorias de Arsenal",
+        "caption": "Mikel Arteta, entrenador del Arsenal, es cuestionado por la escasa producción ofensiva del equipo. A pesar de liderar la Premier League, los Gunners no han ganado un partido de liga desde principios de noviembre, según el análisis de Football365. El artículo señala la falta de opciones por las bandas, la dependencia de jugadores como Bukayo Saka, quien sufre molestias, y los intentos de Arteta de invertir a sus laterales y a los defensores Riccardo Calafiori y Jurrien Timber sin resultados. Esta situación genera debate entre los hinchas, que exigen ajustes tácticos antes de que la carrera por el título se complique.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Bukayo Saka",
+          "Riccardo Calafiori",
+          "Jurrien Timber"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
