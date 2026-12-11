@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 36,
-      "success": 21,
+      "attempts": 37,
+      "success": 22,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -26,7 +26,8 @@
         3249,
         1499,
         2692,
-        2607
+        2607,
+        3174
       ],
       "quality": [
         85,
@@ -48,6 +49,7 @@
         70,
         85,
         100,
+        85,
         85,
         85
       ],
@@ -139,7 +141,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -178,7 +179,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -349,24 +351,6 @@
     }
   },
   "cache": {
-    "ba478ca43a0a93e0e023878a": {
-      "at": 1796749666,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "BBC Sport examina sentencia de 958 páginas sobre cargos a Man City",
-        "caption": "La BBC Sport analiza el fallo de 958 páginas que revela los detalles detrás de los cargos a Man City. El documento proporciona información sobre las acusaciones en contra del club. La sentencia es el resultado de una investigación exhaustiva.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Man City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b7ea00693668c9e026d6d486": {
       "at": 1796750813,
       "provider": "cloudflare",
@@ -5049,6 +5033,35 @@
           "Ligue 1"
         ],
         "ciudad": ""
+      }
+    },
+    "d90918b77ddfd3b3d5ad8a8b": {
+      "at": 1797000977,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool condiciona cancelación del préstamo de Harvey Elliott",
+        "caption": "Harvey Elliott, del Liverpool, está en el centro de una posible cancelación de su préstamo con el Valencia. Según el periodista Matteo Moretto, el club español quiere devolver al inglés en enero por la escasa minutos y la carga financiera que representa. Liverpool, sin embargo, ha dejado claro que solo aprobará la rescisión si otro equipo asume al jugador, pues no figura en los planes de Andoni Iraola. El caso reaviva la polémica sobre la falta de oportunidades del mediocampista, que ya había fracasado en su paso por Aston Villa y es cuestionado por su antiguo entrenador Arne Slot.",
+        "visual_subject": "Harvey Elliott",
+        "personas": [
+          "Harvey Elliott",
+          "Matteo Moretto",
+          "Andoni Iraola",
+          "Arne Slot",
+          "Andy Brassell",
+          "Jurgen Klopp"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Valencia",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Valencia"
+        ]
       }
     }
   }
