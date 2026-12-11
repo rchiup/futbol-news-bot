@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 36,
-      "success": 20,
+      "attempts": 37,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -93,7 +93,8 @@
         3847,
         2879,
         3401,
-        3419
+        3419,
+        4498
       ],
       "quality": [
         85,
@@ -115,7 +116,8 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -267,7 +269,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -297,6 +298,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -385,28 +387,6 @@
     }
   },
   "cache": {
-    "44d28ca7b3fbf78ec12b7a92": {
-      "at": 1796763578,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho asegura que Mbappé está listo para Arsenal",
-        "caption": "José Mourinho, entrenador del Real Madrid, declaró que los sentimientos son positivos alrededor de Kylian Mbappé antes del choque contra el Arsenal en la Champions League del miércoles. El delantero francés se encuentra en proceso de recuperación tras una molestia muscular y está disponible para el partido. Mourinho subrayó la importancia de contar con Mbappé para reforzar el ataque del conjunto blanco.",
-        "visual_subject": "José Mourinho",
-        "personas": [
-          "José Mourinho",
-          "Kylian Mbappé"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "7327a0f6ef5573cc03999935": {
       "at": 1796764989,
       "provider": "groq",
@@ -5095,6 +5075,38 @@
           "Mundial Femenino 2027"
         ],
         "ciudad": []
+      }
+    },
+    "d81f52f5252b2c5e1fec2c83": {
+      "at": 1797012975,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca romper racha de empates contra Bournemouth",
+        "caption": "Arsenal, líder de la Premier League, busca romper su racha de cuatro empates consecutivos cuando reciba a Bournemouth el domingo. Los Gunners han tenido un rendimiento irregular en las últimas semanas, mientras que Bournemouth ha demostrado ser un rival difícil en sus visitas al Emirates. El equipo de Mikel Arteta está sin Bukayo Saka por lesión y tiene dudas sobre la disponibilidad de Martin Zubimendi. Por su parte, Bournemouth tiene varias bajas, incluyendo a Alex Toth, Julian Araujo y Juanlu Sanchez.",
+        "visual_subject": "",
+        "personas": [
+          "Mikel Arteta",
+          "Bukayo Saka",
+          "Martin Zubimendi",
+          "Alex Toth",
+          "Julian Araujo",
+          "Juanlu Sanchez"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Real Madrid",
+          "Hull",
+          "Viktoria Plzen"
+        ],
+        "competicion": [
+          "Premier League",
+          "Europa League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
