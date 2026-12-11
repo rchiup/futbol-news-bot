@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 29,
-      "success": 17,
+      "attempts": 30,
+      "success": 18,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -22,7 +22,8 @@
         2332,
         5269,
         2946,
-        2936
+        2936,
+        3249
       ],
       "quality": [
         85,
@@ -41,7 +42,8 @@
         100,
         85,
         85,
-        70
+        70,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected",
@@ -133,7 +135,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -167,6 +168,7 @@
         "rej",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -339,27 +341,6 @@
     }
   },
   "cache": {
-    "727e2bf08b28c9d8e992b79b": {
-      "at": 1796742680,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Central definirán un cupo",
-        "caption": "La final entre River y Central decidirá el último equipo argentino en la Copa Libertadores 2027. Si River gana, irá al bombo 1 junto con Boca, mientras que si Gimnasia LP gana, irá a la Fase 2. Argentina ya tiene seis equipos clasificados.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Central",
-          "Boca",
-          "Gimnasia LP"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "472f1b3a4384a092a8f356ad": {
       "at": 1796742686,
       "provider": "cloudflare",
@@ -5059,6 +5040,26 @@
           "Londres",
           "Leipzig"
         ]
+      }
+    },
+    "af0300cbef9b1a62322518f0": {
+      "at": 1796995920,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Confusión: Bruno Cabrera, ¿refuerzo de Riestra o de Lanús?",
+        "caption": "Bruno Cabrera, delantero proveniente de San Martín de Tucumán, aparece en dos informes contradictorios: el título de Olé indica que el club Riestra lo fichó como refuerzo proveniente de Lanús, mientras que el resumen del RSS señala su llegada al Malevo, Lanús. Esta discrepancia genera dudas entre hinchas y analistas sobre el verdadero destino del jugador y su impacto en la lucha contra el descenso de Riestra o en la plantilla de Lanús. Hasta el momento no se ha confirmado oficialmente el traspaso y ambos clubes no emitieron declaraciones.",
+        "visual_subject": "Bruno Cabrera",
+        "personas": [
+          "Bruno Cabrera"
+        ],
+        "clubes": [
+          "Riestra",
+          "Lanús",
+          "San Martín de Tucumán"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
