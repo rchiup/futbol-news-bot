@@ -2,9 +2,9 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 52,
+      "attempts": 53,
       "success": 30,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         2769,
         2052,
@@ -70,11 +70,11 @@
         85
       ],
       "rejections": 20,
-      "last_error": "content_rejected",
+      "last_error": "http_400",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 57,
+      "attempts": 58,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -141,11 +141,11 @@
         100,
         85
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 1,
       "failures": 1,
       "latencies_ms": [
@@ -154,8 +154,8 @@
       "quality": [
         100
       ],
-      "rejections": 2,
-      "last_error": "http_503",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
@@ -199,7 +199,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -238,15 +237,15 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -284,7 +283,8 @@
         "rej",
         "ok",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -293,7 +293,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -330,7 +329,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
