@@ -72,8 +72,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 48,
-      "success": 28,
+      "attempts": 49,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -103,7 +103,8 @@
         2526,
         7819,
         3449,
-        5511
+        5511,
+        2250
       ],
       "quality": [
         85,
@@ -133,7 +134,8 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 20,
       "last_error": "content_rejected"
@@ -286,7 +288,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -322,6 +323,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -403,22 +405,6 @@
     }
   },
   "cache": {
-    "e82f921c781d5540ef194c78": {
-      "at": 1796770357,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Carlos Tevez celebra despedida con excompañeros de talla mundial",
-        "caption": "Carlos Tevez, conocido como El Apache, organizará un partido de homenaje para cerrar su carrera. El encuentro contará con la participación de excompañeros de talla mundial, según confirmó ESPN. El evento busca rendir tributo al delantero y reunir a figuras que compartieron su trayectoria.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e0152e4c5ddbd5fcdc0fb29c": {
       "at": 1796770371,
       "provider": "gemini",
@@ -5086,6 +5072,26 @@
         ],
         "ciudad": [
           "Manchester"
+        ]
+      }
+    },
+    "5df05803f184e208d2b82c40": {
+      "at": 1797017128,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zunino dirigirá la final del Mundial Sub 17",
+        "caption": "Sebastián Zunino, árbitro argentino, será el encargado de dirigir la final del Mundial Sub 17 entre España e Italia, el domingo en Qatar. Lo acompañarán dos compatriotas en el duelo. La designación fue confirmada oficialmente.",
+        "visual_subject": "Sebastián Zunino",
+        "personas": [
+          "Sebastián Zunino"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub 17"
+        ],
+        "ciudad": [
+          "Qatar"
         ]
       }
     }
