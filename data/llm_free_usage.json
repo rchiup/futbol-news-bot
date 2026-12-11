@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 17,
-      "success": 10,
+      "attempts": 18,
+      "success": 11,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -15,13 +15,15 @@
         2050,
         3539,
         2031,
-        2438
+        2438,
+        5473
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -74,7 +76,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -113,6 +114,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -282,26 +284,6 @@
     }
   },
   "cache": {
-    "2721ff2b54cf5627346dcd93": {
-      "at": 1796733413,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Textor denunciará ante la FIFA el partido que sentenció el descenso de Botafogo",
-        "caption": "John Textor, dueño de Botafogo, denunciará ante la FIFA el partido que determinó el descenso de su equipo. Aunque un tribunal brasileño se negó a investigar un presunto acuerdo en el cierre del torneo, Textor busca que se retome el caso. El empresario acudirá a la sede de la FIFA para presentar su denuncia.",
-        "visual_subject": "John Textor",
-        "personas": [
-          "John Textor"
-        ],
-        "clubes": [
-          "Botafogo"
-        ],
-        "competicion": [
-          "FIFA"
-        ],
-        "ciudad": []
-      }
-    },
     "5b1bf3eba2803d06f7cd1173": {
       "at": 1796734055,
       "provider": "groq",
@@ -4982,6 +4964,26 @@
           "Aston Villa"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b44b18411be76f12ca570c1e": {
+      "at": 1796983916,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool lanza camiseta 'secret' de 45 libras y divide a hinchas",
+        "caption": "Liverpool ha presentado la camiseta 'Supporter' de 45 libras, una versión más económica del uniforme titular. La prenda replica el diseño del kit local, con escudo, logo de Adidas y patrocinador, y está oficialmente licenciada. A 45 libras para adultos y 35 para niños, busca una alternativa al kit oficial de 85 libras y frena la venta de falsificaciones. Al no haberla anunciado antes, el lanzamiento ha generado debate entre los hinchas sobre su real intención.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Liverpool",
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
