@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 42,
-      "success": 26,
+      "attempts": 46,
+      "success": 28,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -31,7 +31,9 @@
         1941,
         2521,
         4147,
-        6159
+        6159,
+        3517,
+        2622
       ],
       "quality": [
         85,
@@ -59,15 +61,17 @@
         85,
         85,
         85,
+        85,
+        100,
         85
       ],
-      "rejections": 14,
+      "rejections": 16,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 25,
-      "success": 10,
+      "attempts": 27,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -79,7 +83,8 @@
         3581,
         3445,
         17827,
-        3201
+        3201,
+        2776
       ],
       "quality": [
         85,
@@ -91,9 +96,10 @@
         85,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -147,14 +153,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
-        "rej",
         "err",
         "ok",
         "ok",
@@ -190,7 +192,11 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -246,8 +252,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -281,6 +285,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -361,73 +367,6 @@
     }
   },
   "cache": {
-    "b1f278457851e304a8d9c1d7": {
-      "at": 1796752112,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lewis Hamilton responde a Elon Musk y cuestiona la desigualdad",
-        "caption": "Lewis Hamilton, siete veces campeón de Fórmula 1, respondió a Elon Musk tras ser llamado hipócrita. En su publicación de Instagram aceptó que le pregunten dónde vive, cuánto paga y qué hace con su dinero, pero devolvió la cuestión a la desigualdad alimentaria, preguntando por qué la comida llega a los niños que pasan hambre. La polémica reaviva el debate sobre la responsabilidad social de los deportistas.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton",
-          "Elon Musk"
-        ],
-        "clubes": [],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "b76fc3b1738095875f47fb69": {
-      "at": 1796753724,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United enfrenta a RB Leipzig",
-        "caption": "Manchester United se enfrenta a RB Leipzig en la Champions League. Mientras tanto, Aston Villa juega contra el PSG. La jornada ha comenzado con goles en partidos como Villarreal vs Sabah y Viking vs Feyenoord. Los partidos han tenido momentos polémicos, como penales discutidos y goles anulados. La noche promete ser emocionante en la competición europea.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "RB Leipzig",
-          "Aston Villa",
-          "PSG",
-          "Villarreal",
-          "Sabah",
-          "Viking",
-          "Feyenoord"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "280d86504ca80fb44e031bd8": {
-      "at": 1796755320,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Palermo se defiende de críticas por derrota",
-        "caption": "El entrenador Palermo, que dejó el cargo tras la derrota 0-3 en Santiago del Estero, se defendió de las críticas de los hinchas de Platense. Afirmó que era el primero en querer ganarle a Boca. Los cuestionamientos surgieron después de la final de la Copa Argentina.",
-        "visual_subject": "Palermo",
-        "personas": [
-          "Palermo"
-        ],
-        "clubes": [
-          "Platense",
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Santiago del Estero"
-        ]
-      }
-    },
     "ce88de764b6408353d0104d7": {
       "at": 1796755330,
       "provider": "cloudflare",
@@ -5088,6 +5027,67 @@
           "Manchester",
           "Estambul"
         ]
+      }
+    },
+    "696205385c411e50031e1521": {
+      "at": 1797003634,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ledesma, escaso bajo Gallardo, busca título contra River",
+        "caption": "Ledesma, quien llegó al plantel bajo la dirección de Eduardo Demichelis, tuvo escasas oportunidades cuando Marcelo Gallardo lo dirigió. Ahora el delantero se prepara para una final contra River Plate, lo que reaviva el debate entre hinchas sobre su rol en el equipo. El encuentro definirá si logra el título que persigue.",
+        "visual_subject": "Ledesma",
+        "personas": [
+          "Ledesma",
+          "Eduardo Demichelis",
+          "Marcelo Gallardo",
+          "Micho"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": ""
+      }
+    },
+    "6a118343eb2700f6ee6c30df": {
+      "at": 1797003642,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Brentford empata con Arsenal y Manchester City, amarga a gigantes",
+        "caption": "Keith Andrews y Brentford empataron contra el Arsenal y el Manchester City en apenas tres días, dejando amargada a ambas escuadras gigantes de la Premier League. Los dos resultados fueron agónicos y surgieron en un lapso de 72 horas, lo que provocó que los seguidores de Brentford encontraran una curiosa coincidencia que ahora consideran un nuevo número de la suerte. El hecho ha generado debate entre los hinchas de los tres equipos, pues mientras los de Brentford celebran la hazaña, los de los gigantes critican la falta de contundencia de sus rivales.",
+        "visual_subject": "Keith Andrews",
+        "personas": [
+          "Keith Andrews"
+        ],
+        "clubes": [
+          "Brentford",
+          "Arsenal",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c47fa4c1d3dc672f6e39f677": {
+      "at": 1797003646,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pochettino advierte a jugador lesionado de United",
+        "caption": "Mauricio Pochettino ha advertido de manera juguetona a uno de sus jugadores lesionados en Manchester United que tendrá que invitarlo a cenar si falta a otra reunión del equipo. El entrenador busca asegurar la participación de todos en las reuniones. La medida es para mantener la cohesión y el compromiso del equipo pese a las lesiones.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
