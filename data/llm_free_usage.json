@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 34,
-      "success": 18,
+      "attempts": 35,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -91,7 +91,8 @@
         2314,
         3277,
         3847,
-        2879
+        2879,
+        3401
       ],
       "quality": [
         85,
@@ -111,7 +112,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -265,7 +267,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -295,6 +296,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -381,25 +383,6 @@
     }
   },
   "cache": {
-    "0335004c10bd0d7db2f7edb1": {
-      "at": 1796760198,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Velasco protagoniza tres títulos con Boca tras meses difíciles",
-        "caption": "Velasco, volante de Boca, protagonizó los tres títulos que el club conquistó en 2026. Tras meses difíciles, encontró su lugar bajo la dirección de Arruabarrena y se convirtió en pieza clave del esquema. Al cerrar el año, dedicó los logros a sus seguidores en una emotiva declaración que resaltó la revancha del equipo.",
-        "visual_subject": "Velasco",
-        "personas": [
-          "Velasco",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "17e39746281279b3e48e6843": {
       "at": 1796762748,
       "provider": "gemini",
@@ -5095,6 +5078,24 @@
           "FA Cup",
           "Premier",
           "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "fea6c91be79a891b0d580ad8": {
+      "at": 1797011385,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Inglaterra empatado con Colombia en el Mundial 2027",
+        "caption": "La selección de Inglaterra fue sorteada con Dinamarca, Colombia y Marruecos en su grupo para el Mundial Femenino 2027. El equipo dirigido por Sarina Wiegman debutará el 25 de junio contra Marruecos y luego enfrentará a Colombia el 30 de junio y a Dinamarca el 5 de julio. Según la BBC, este grupo se considera complicado para las inglesas, ya que se enfrentarán a los colombianos, a quienes ya habían enfrentado en los cuartos de final del Mundial 2023.",
+        "visual_subject": "Sarina Wiegman",
+        "personas": [
+          "Sarina Wiegman"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenino 2027"
         ],
         "ciudad": []
       }
