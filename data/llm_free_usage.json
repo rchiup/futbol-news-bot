@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 29,
-      "success": 13,
+      "attempts": 30,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -86,7 +86,8 @@
         3201,
         2776,
         3402,
-        4536
+        4536,
+        8017
       ],
       "quality": [
         85,
@@ -101,7 +102,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -253,7 +255,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -290,6 +291,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -371,30 +373,6 @@
     }
   },
   "cache": {
-    "ec1e7a89e10ff05df3700ee0": {
-      "at": 1796756292,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liam Lawson se une a Vettel y Bottas en Carrera de Campeones",
-        "caption": "Liam Lawson confirmó su participación en la Carrera de Campeones de 2027, que se celebrará en enero en Nueva Zelanda. El piloto neozelandés se unirá a Valtteri Bottas, Sebastian Vettel y David Coulthard en el evento. La carrera tendrá lugar en el Hnry Stadium de Wellington.",
-        "visual_subject": "Liam Lawson",
-        "personas": [
-          "Liam Lawson",
-          "Sebastian Vettel",
-          "Valtteri Bottas",
-          "David Coulthard"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Carrera de Campeones",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Wellington"
-        ]
-      }
-    },
     "2aa085daed257eb4a1737fd7": {
       "at": 1796757156,
       "provider": "groq",
@@ -5091,6 +5069,26 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "afb2615c9c83d56507a1f37c": {
+      "at": 1797008741,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Retegui anota el primer gol",
+        "caption": "El delantero ítalo-argentino Retegui marcó el primer gol en el primer estadio inaugurado para el Mundial 2034 en Arabia Saudita. El estadio se estrenó a ocho años de la disputa del torneo. Retegui fue el encargado de abrir el marcador en este nuevo escenario deportivo.",
+        "visual_subject": "Retegui",
+        "personas": [
+          "Retegui"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2034"
+        ],
+        "ciudad": [
+          "Arabia Saudita"
+        ]
       }
     }
   }
