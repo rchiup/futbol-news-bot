@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 27,
-      "success": 15,
+      "attempts": 28,
+      "success": 16,
       "failures": 2,
       "latencies_ms": [
         2769,
@@ -20,7 +20,8 @@
         4206,
         3826,
         2332,
-        5269
+        5269,
+        2946
       ],
       "quality": [
         85,
@@ -37,6 +38,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 10,
@@ -121,11 +123,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -164,9 +165,10 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -335,41 +337,6 @@
     }
   },
   "cache": {
-    "bfb9111fd1435635c1b716ef": {
-      "at": 1796740183,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Cesc Fabregas asegura que Arsenal tiene gran oportunidad contra Real Madrid",
-        "caption": "Cesc Fabregas, exmediocampista del Arsenal y ahora analista, asegura que el Arsenal de Mikel Arteta tiene una gran oportunidad de vencer al Real Madrid en el duelo de Champions en el Emirates. Señala que, pese a los cinco empates consecutivos del equipo en todas las competiciones, la plantilla es más fuerte y puede competir con el histórico campeón. Fabregas recordó su experiencia como entrenador de categorías inferiores del club y el crecimiento que percibió bajo Arteta, lo que alimenta el debate entre los hinchas sobre la real capacidad del conjunto londinense.",
-        "visual_subject": "Cesc Fabregas",
-        "personas": [
-          "Cesc Fabregas",
-          "Mikel Arteta",
-          "Paul Merson",
-          "Jack Wilshere",
-          "Edu"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid",
-          "Borussia Dortmund",
-          "Bayern Munich",
-          "Barcelona",
-          "Newcastle United"
-        ],
-        "competicion": [
-          "Champions League",
-          "La Liga",
-          "Premier League"
-        ],
-        "ciudad": [
-          "London",
-          "Madrid",
-          "Barcelona"
-        ]
-      }
-    },
     "52839b7c7b44fd7ddfd42065": {
       "at": 1796741018,
       "provider": "cloudflare",
@@ -5056,6 +5023,32 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "90b130a5f94909cc4e520a3c": {
+      "at": 1796993704,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Carragher exige retirar a Wirtz, Gerrard lo defiende",
+        "caption": "Florian Wirtz, del Liverpool, fue nombrado Jugador del Mes de la Premier League en noviembre. Tras la derrota 3-0 ante Manchester City, el exdefensor Jamie Carragher pidió que se le retirara del once, mientras Steven Gerrard, leyenda del club, elogió su reciente explosión ofensiva. Wirtz participó en cinco goles (dos marcados y tres asistidos) en sus cuatro partidos de liga del mes, liderando la tabla de involucraciones. El entrenador Andoni Iraola le dio mayor libertad y, según Gerrard, la combinación con jugadores como Alexander Isak y Cody Gakpo ha potenciado su rendimiento, avivando el debate entre aficionados.",
+        "visual_subject": "Florian Wirtz",
+        "personas": [
+          "Florian Wirtz",
+          "Jamie Carragher",
+          "Steven Gerrard",
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayer Leverkusen"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
