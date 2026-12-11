@@ -70,8 +70,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 32,
-      "success": 16,
+      "attempts": 33,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -89,7 +89,8 @@
         4536,
         8017,
         2314,
-        3277
+        3277,
+        3847
       ],
       "quality": [
         85,
@@ -107,7 +108,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -260,7 +262,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -293,6 +294,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -377,37 +379,6 @@
     }
   },
   "cache": {
-    "01b22420662ec0d609b1b388": {
-      "at": 1796758038,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal debe fichar a Antonio Nusa antes que a Vinicius, según Romano",
-        "caption": "Arsenal ha recibido la recomendación de priorizar a Antonio Nusa sobre Vinicius Junior, según indica el agente de fichajes Fabrizio Romano. Romano asegura que el extremo noruego del RB Leipzig podría llegar en enero si un club presenta una oferta 'loca' superior a los 70 millones de euros exigidos por Leipzig. El planteamiento genera debate entre la afición, que cuestiona si el Gunners debe apostar por la juventud de Nusa en vez de intentar fichar al astro brasileño del Real Madrid. Mientras tanto, Mikel Arteta sigue sin reforzar la delantera, pese a la escasez de delanteros tras la salida de Trossard, Martinelli y Nwaneri.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Vinicius Junior",
-          "Fabrizio Romano",
-          "Mikel Arteta",
-          "Andy Brassell"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga",
-          "Nations League"
-        ],
-        "ciudad": [
-          "Wembley",
-          "Leipzig"
-        ]
-      }
-    },
     "ae8ab858bc47b951e794a98b": {
       "at": 1796758635,
       "provider": "groq",
@@ -5091,6 +5062,43 @@
           "F1"
         ],
         "ciudad": []
+      }
+    },
+    "580c9460500e2e08142e0837": {
+      "at": 1797009937,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta exige más a Arsenal",
+        "caption": "Mikel Arteta, entrenador de Arsenal, pide a su equipo que mejore después de seis partidos sin victoria. Arteta señaló que el éxito de la temporada pasada ha creado un 'monstruo' que demanda más victorias. El equipo recibió críticas por su defensa en la derrota 4-2 contra el Real Madrid. Arteta espera que Bukayo Saka regrese a los entrenamientos en los próximos 10 días.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Kylian Mbappé",
+          "Bukayo Saka",
+          "Xabi Alonso",
+          "Cole Palmer",
+          "Morgan Rogers",
+          "Frank Lampard",
+          "João Pedro",
+          "Reece James"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "Chelsea",
+          "Bournemouth",
+          "Manchester City",
+          "Liverpool",
+          "Manchester United",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
