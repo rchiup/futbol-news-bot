@@ -72,8 +72,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 49,
-      "success": 29,
+      "attempts": 50,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -104,7 +104,8 @@
         7819,
         3449,
         5511,
-        2250
+        2250,
+        2847
       ],
       "quality": [
         85,
@@ -135,6 +136,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 20,
@@ -287,7 +289,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -323,6 +324,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -405,28 +407,6 @@
     }
   },
   "cache": {
-    "e0152e4c5ddbd5fcdc0fb29c": {
-      "at": 1796770371,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Francesco Farioli deja a Chaquito fuera del duelo ante Liverpool",
-        "caption": "El técnico Francesco Farioli decidió no incluir a Chaquito en la convocatoria del Porto para enfrentar al Liverpool por la Champions League. La ausencia del delantero responde a una medida de precaución para que logre recuperarse de las molestias que presenta en su tobillo derecho. El jugador no viajará con el resto del plantel para enfocarse exclusivamente en su rehabilitación física.",
-        "visual_subject": "Chaquito",
-        "personas": [
-          "Chaquito",
-          "Francesco Farioli"
-        ],
-        "clubes": [
-          "Porto",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "17d20cf8faad3bd83981b018": {
       "at": 1796770379,
       "provider": "gemini",
@@ -5093,6 +5073,24 @@
         "ciudad": [
           "Qatar"
         ]
+      }
+    },
+    "25dedf70b831d1525cb553e0": {
+      "at": 1797017274,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hugo Lloris se retira del fútbol",
+        "caption": "El arquero Hugo Lloris, campeón del Mundial, ha anunciado su retiro del fútbol a los 39 años después de 21 años de carrera. Lloris jugó tres temporadas con el LAFC. La noticia ha sido confirmada por la fuente ESPN.",
+        "visual_subject": "Hugo Lloris",
+        "personas": [
+          "Hugo Lloris"
+        ],
+        "clubes": [
+          "LAFC"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
