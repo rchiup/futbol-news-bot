@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -13,16 +13,28 @@
         85,
         85
       ],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "cloudflare": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        8606
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -59,7 +71,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -114,7 +127,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -149,6 +161,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -228,25 +241,6 @@
     }
   },
   "cache": {
-    "22af81df4ca5182beb20ad24": {
-      "at": 1796719060,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinícius Júnior podría dejar el Real Madrid",
-        "caption": "Según reportes, Vinícius Júnior podría abandonar el Real Madrid en enero si el club recibe una oferta de 130 millones de euros. El jugador brasileño ha sido vinculado al Arsenal. La decisión dependerá de la oferta recibida por el Real Madrid. Vinícius Júnior es un jugador clave para el equipo madridista, pero el club podría considerar su venta si la oferta es lo suficientemente atractiva.",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ed995596a6dfb49fff428072": {
       "at": 1796719538,
       "provider": "cloudflare",
@@ -5021,6 +5015,29 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "ab3f807c9a8398b5787d5a6a": {
+      "at": 1796954425,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Diego Gigliani comenta influencia de Messi en St. Louis City",
+        "caption": "Diego Gigliani, gerente general de St. Louis City, habló con Olé sobre su carrera y el impacto de la llegada de Lionel Messi en la gestión de la franquicia. Gigliani destacó cómo su experiencia en el City Group lo ayudó a asumir su cargo actual. La llegada de Messi ha generado un gran interés en la MLS y St. Louis City busca aprovechar esta oportunidad para crecer como franquicia.",
+        "visual_subject": "Diego Gigliani",
+        "personas": [
+          "Diego Gigliani",
+          "Lionel Messi"
+        ],
+        "clubes": [
+          "St. Louis City"
+        ],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": [
+          "St. Louis"
+        ]
       }
     }
   }
