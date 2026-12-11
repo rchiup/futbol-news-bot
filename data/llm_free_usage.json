@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 55,
+      "attempts": 57,
       "success": 32,
       "failures": 3,
       "latencies_ms": [
@@ -69,8 +69,8 @@
         85,
         85
       ],
-      "rejections": 20,
-      "last_error": "http_400",
+      "rejections": 22,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
@@ -145,14 +145,18 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
-      "success": 1,
+      "attempts": 7,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
-        2055
+        2055,
+        938,
+        958
       ],
       "quality": [
-        100
+        100,
+        85,
+        85
       ],
       "rejections": 3,
       "last_error": "content_rejected",
@@ -195,12 +199,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -238,15 +240,15 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -284,9 +286,11 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -409,48 +413,6 @@
     }
   },
   "cache": {
-    "c41ba8a8fbfc31511c119139": {
-      "at": 1796781716,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River se reconstruye en tres meses y llega a la final",
-        "caption": "River, bajo la dirección de su cuerpo técnico, se reconstruyó en tan solo tres meses y alcanzó la final del torneo. El proceso comenzó con el debut contra Banfield y se consolidó con una goleada a Independiente, sumando 98 días de trabajo intenso. Según Olé Argentina, la fórmula incluyó cambios tácticos y de plantilla que transformaron al equipo en tiempo récord.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Banfield",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "8c7c685f41ea951c5d1e2e81": {
-      "at": 1796786513,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tatum lidera a Celtics con 7 triples",
-        "caption": "Jayson Tatum anotó 33 puntos y convirtió un récord personal de 7 triples en la temporada, llevando a los Boston Celtics a una victoria de 111-97 sobre los Atlanta Hawks el martes por la noche, avanzando así a la final de la NBA Cup. Con este resultado, los Celtics aseguran su participación en la próxima ronda. Tatum fue clave en el éxito de su equipo, demostrando su habilidad desde la línea de tres puntos. La victoria de los Celtics los coloca en una posición favorable para el próximo desafío.",
-        "visual_subject": "Jayson Tatum",
-        "personas": [
-          "Jayson Tatum"
-        ],
-        "clubes": [
-          "Boston Celtics",
-          "Atlanta Hawks"
-        ],
-        "competicion": [
-          "NBA Cup"
-        ],
-        "ciudad": [
-          "Boston",
-          "Atlanta"
-        ]
-      }
-    },
     "6c1c70ad54b55f6b0ead2c0d": {
       "at": 1796797919,
       "provider": "groq",
@@ -5092,6 +5054,45 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "1bb53070f63c8febd92e8a37": {
+      "at": 1797032365,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Leonardo Ponzio admite nerviosismo previo a su primera final con River",
+        "caption": "Leonardo Ponzio enfrenta el desafío de consolidar el funcionamiento de River tras los últimos compromisos ante Independiente e Instituto. El entrenador reconoció que la preparación del encuentro decisivo por el título le ha restado horas de sueño. La dirigencia y los hinchas esperan que el equipo mantenga la regularidad mostrada recientemente para asegurar el trofeo en juego.",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River",
+          "Independiente",
+          "Instituto"
+        ],
+        "competicion": "Final",
+        "ciudad": ""
+      }
+    },
+    "76f2c57e311b727f60b68c91": {
+      "at": 1797032370,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Juan Pablo Nehin interpretará el himno en la final de River",
+        "caption": "Juan Pablo Nehin, quien nació con hipoacusia bilateral y representó a la selección argentina de fútbol, será el encargado de realizar la interpretación del himno nacional en lenguaje de señas durante la ceremonia previa a la final. El encuentro definitorio enfrentará a River Plate y Rosario Central. Esta participación destaca la trayectoria del exjugador en el deporte adaptado y su rol en la visibilización de la inclusión en eventos masivos del fútbol argentino.",
+        "visual_subject": "Juan Pablo Nehin",
+        "personas": [
+          "Juan Pablo Nehin"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": "Final de la Copa",
+        "ciudad": ""
       }
     }
   }
