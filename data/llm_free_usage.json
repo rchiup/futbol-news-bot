@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 19,
-      "success": 12,
+      "attempts": 20,
+      "success": 13,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -17,13 +17,15 @@
         2031,
         2438,
         5473,
-        4206
+        4206,
+        3826
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -79,7 +81,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -115,6 +116,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -286,27 +288,6 @@
     }
   },
   "cache": {
-    "3c30f5a5216b3dcbffca189e": {
-      "at": 1796734058,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Correa enfrenta a Central en la final",
-        "caption": "Ángel Correa, nacido en Rosario y simpatizante del Canalla, busca el título con River este sábado. Expresó su felicidad en el club y destacó la necesidad de seguir esforzándose. Correa nunca ocultó su vínculo con Central, pero ahora lo enfrentará en la final.",
-        "visual_subject": "Ángel Correa",
-        "personas": [
-          "Ángel Correa"
-        ],
-        "clubes": [
-          "River",
-          "Central"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "29dba2bb932f281a85691fad": {
       "at": 1796734465,
       "provider": "cloudflare",
@@ -5002,6 +4983,37 @@
           "Serie A"
         ],
         "ciudad": ""
+      }
+    },
+    "cbe415619cc043b915443166": {
+      "at": 1796987551,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal recibe rechazo de Vasco por oferta a Breno Sales",
+        "caption": "Fabrizio Romano informó que el Arsenal ha presentado una propuesta verbal a Vasco da Gama por el defensa brasileño de 17 años Breno Sales. Según el propio Romano, la oferta ronda los 12 millones de euros, cifra que el club sudamericano consideró insuficiente. Vasco da Gama respondió de inmediato exigiendo al menos 20 millones, dejando al Gunners con la decisión de subir la puja o buscar alternativas. El negociado, que se perfila como una incorporación a futuro para 2028, reaviva el debate entre la afición sobre la política de fichajes del entrenador Mikel Arteta, quien ya ha sido criticado por la escasa ofensiva del equipo.",
+        "visual_subject": "Fabrizio Romano",
+        "personas": [
+          "Fabrizio Romano",
+          "Breno Sales",
+          "Mikel Arteta",
+          "Leandro Trossard",
+          "Gabriel Martinelli",
+          "Ethan Nwaneri",
+          "Christos Tzolis",
+          "Morgan Rogers",
+          "Bradley Barcola",
+          "Vinicius Junior",
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Vasco da Gama"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
