@@ -2,31 +2,56 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 3,
-      "success": 2,
-      "failures": 0,
+      "attempts": 7,
+      "success": 3,
+      "failures": 1,
       "latencies_ms": [
         2769,
-        2052
+        2052,
+        3821
       ],
       "quality": [
         85,
+        85,
         85
       ],
-      "rejections": 1,
-      "last_error": "content_rejected"
+      "rejections": 3,
+      "last_error": "http_429",
+      "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 1,
+      "attempts": 8,
+      "success": 5,
+      "failures": 0,
+      "latencies_ms": [
+        8606,
+        3277,
+        3909,
+        3714,
+        2018
+      ],
+      "quality": [
+        85,
+        100,
+        85,
+        100,
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 2,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
-        8606
+        2055
       ],
       "quality": [
-        85
+        100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
   "last_success": "cloudflare",
@@ -34,10 +59,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -72,15 +93,17 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1796959923
     },
     "gemini": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -118,6 +141,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -127,13 +152,6 @@
       "recent": [
         "ok",
         "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -164,6 +182,13 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -241,162 +266,6 @@
     }
   },
   "cache": {
-    "ed995596a6dfb49fff428072": {
-      "at": 1796719538,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Merson afirma que equipos temen más al ataque del Manchester United",
-        "caption": "Paul Merson, leyenda del Arsenal, asegura que los equipos tienen más miedo de enfrentar al ataque del Manchester United que al de los Gunners. Merson destaca que el ataque del Manchester United, con jugadores como Bryan Mbeumo y Matheus Cunha, es más temido que el del Arsenal. El experto critica la venta de Leandro Trossard y considera que el fichaje de Christos Tzolis no es suficiente para reemplazarlo.",
-        "visual_subject": "Paul Merson",
-        "personas": [
-          "Paul Merson",
-          "Bryan Mbeumo",
-          "Matheus Cunha",
-          "Leandro Trossard",
-          "Christos Tzolis",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "Real Madrid",
-          "Man City",
-          "Liverpool",
-          "Chelsea",
-          "Newcastle",
-          "Borussia Dortmund",
-          "Brentford",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "03ce34a5f457910edcce7082": {
-      "at": 1796720239,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Odegaard es criticado por su actuación",
-        "caption": "Martin Odegaard es calificado de 'odioso' por su tendencia a caer al suelo fácilmente en los partidos. En el reciente encuentro, Odegaard se quejó de una falta que muchos consideraron exagerada. El autor del artículo considera que esta actitud contribuye a la percepción negativa de Arsenal. Además, se destaca la importancia de la rotación de jugadores y la gestión de lesiones en la Premier League, especialmente durante la temporada de invierno.",
-        "visual_subject": "Martin Odegaard",
-        "personas": [
-          "Martin Odegaard",
-          "James Maddison"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Chelsea",
-          "Spurs",
-          "Man City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "1d3f21e906661c8d7b061766": {
-      "at": 1796720242,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ningún favorito claro en Champions League",
-        "caption": "La UEFA Champions League no tiene un claro favorito para ganar este año. Cada equipo tiene una debilidad que podría arruinar sus esperanzas. ESPN analiza los posibles puntos débiles de los equipos que podrían afectar su desempeño en el torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "UEFA Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "a9e5cff442af3e76bbbb6a7d": {
-      "at": 1796720373,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "ESPN elige sus camisetas favoritas de la Champions",
-        "caption": "ESPN seleccionó sus camisetas favoritas de la Champions League, votando por las primeras, segundas y terceras equipaciones de los clubes más importantes. La lista incluye a clubes actuales y antiguos ganadores del torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9f4840ccfadd4f026f01c3b6": {
-      "at": 1796723363,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool considera fichar a Lucas Chevalier",
-        "caption": "Lucas Chevalier, portero del Paris Saint-Germain, ha surgido como candidato para reemplazar a Giorgi Mamardashvili en Liverpool. Según el medio suizo 4-4-2, el equipo de Anfield está interesado en el francés y podría ficharlo en enero. Chevalier, de 25 años, ha perdido su lugar en el PSG y busca un traspaso. Sin embargo, su ficha por 40 millones de euros en 2025 no ha rendido los resultados esperados y el técnico Luis Enrique no confía en él.",
-        "visual_subject": "Lucas Chevalier",
-        "personas": [
-          "Lucas Chevalier",
-          "Giorgi Mamardashvili",
-          "Luis Enrique",
-          "Andoni Iraola",
-          "Alan Nixon",
-          "Sander Westerveld"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Paris Saint-Germain",
-          "Nottingham Forest",
-          "Tottenham Hotspur",
-          "Aston Villa",
-          "Juventus",
-          "Inter Milan",
-          "Brighton & Hove Albion",
-          "Lens",
-          "Porto",
-          "Real Madrid",
-          "FC Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "París"
-        ]
-      }
-    },
-    "21ba35faecfa301fff94d87b": {
-      "at": 1796723915,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "BBC ofrece cobertura de Champions League",
-        "caption": "La Champions League regresa esta semana y se puede seguir en la BBC con comentarios y resúmenes de los mejores partidos. Paris St-Germain es el actual campeón de la competición. La BBC ofrecerá resúmenes de cada partido en su sitio web, aplicación y en la plataforma iPlayer, así como análisis de expertos en el programa Match of the Day. También se podrán escuchar comentarios en vivo en BBC Radio 5 Live y en la aplicación BBC Sounds.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Paris St-Germain",
-          "Arsenal",
-          "Liverpool",
-          "Real Madrid",
-          "Barcelona",
-          "Aston Villa",
-          "Manchester City",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Champions League",
-          "Premier League",
-          "FA Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "396fca054f9ce0d41dcd5b68": {
       "at": 1796724329,
       "provider": "cloudflare",
@@ -5038,6 +4907,125 @@
         "ciudad": [
           "St. Louis"
         ]
+      }
+    },
+    "a81b14ed10edc1213f2839d6": {
+      "at": 1796959792,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona supera a Manchester City",
+        "caption": "El Barcelona se impuso en un duelo de alto nivel contra el Manchester City, consolidando su posición en la lucha por la Champions League. El equipo Blaugrana demostró su solidez en el encuentro, lo que les permite mantenerse en lo más alto de la competencia. La victoria es un importante paso para el Barcelona en su búsqueda del título.",
+        "visual_subject": "Ninguno",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "539f6d76ba0b64cb61da9b46": {
+      "at": 1796959796,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern Munich pierde ante Slavia Praga y su defensa colapsa",
+        "caption": "Bayern Munich cayó ante Slavia Praga en la fase de grupos de la Champions League, una derrota que sorprendió a la afición. El conjunto bávaro concedió cinco goles, evidenciando fallas defensivas que dejaron al portero sin opciones. Tras el resultado, la prensa y los seguidores cuestionan la estrategia del entrenador y la solidez de la línea defensiva. El revés pone en riesgo la clasificación del Bayern y alimenta el debate sobre posibles cambios tácticos antes del próximo partido.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Bayern Munich",
+          "Slavia Praga"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "0a1aed12bd8b83e1b29362c6": {
+      "at": 1796959807,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Roma y Sporting empatan sin goles",
+        "caption": "La Roma y el Sporting de Portugal igualaron sin anotaciones en la sexta fecha de la fase de grupos de la Champions League. El partido se disputó en la capital italiana y ninguna de las dos escuadras pudo abrir el marcador. Con este resultado, ambas equipos quedan con opciones de clasificación, aunque dependerán de otros resultados. La igualdad a cero goles refleja la igualdad en el juego entre ambos equipos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Roma",
+          "Sporting de Portugal"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Roma"
+        ]
+      }
+    },
+    "8742d8a56548c952330178e2": {
+      "at": 1796959821,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Medellín derrota a Atlético Nacional",
+        "caption": "JuanFer Quintero y Simarra anotaron para Medellín, que venció a Atlético Nacional en el clásico. Con este resultado, Medellín se convierte en líder del Grupo A de los cuadrangulares. La victoria se dio gracias a los goles de sus jugadores, lo que les permite avanzar en la competencia.",
+        "visual_subject": "JuanFer Quintero",
+        "personas": [
+          "JuanFer Quintero",
+          "Simarra"
+        ],
+        "clubes": [
+          "Medellín",
+          "Atlético Nacional"
+        ],
+        "competicion": [
+          "Grupo A de los cuadrangulares"
+        ],
+        "ciudad": []
+      }
+    },
+    "df9d43a858634726f49cb346": {
+      "at": 1796959826,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "España derrota a Senegal y clasifica a la final del Mundial Sub 17",
+        "caption": "España superó a Senegal en la semifinal del Mundial Sub 17 disputado en Qatar. El equipo español aseguró su lugar en el partido decisivo que se jugará este domingo. Su rival en la final saldrá del enfrentamiento entre Italia y Francia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Selección de España",
+          "Selección de Senegal",
+          "Selección de Italia",
+          "Selección de Francia"
+        ],
+        "competicion": "Mundial Sub 17",
+        "ciudad": "Qatar"
+      }
+    },
+    "968df8afd685716d2bcad8eb": {
+      "at": 1796959828,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Fernández lamenta derrota del City",
+        "caption": "Enzo Fernández expresó su frustración después de la caída del Manchester City ante el Barcelona por 2-1. El argentino destacó las ocasiones que su equipo no pudo aprovechar. Fernández analizó la derrota y admitió que se van con un sabor amargo.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
