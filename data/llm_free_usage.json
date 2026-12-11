@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 16,
-      "success": 9,
+      "attempts": 17,
+      "success": 10,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -14,13 +14,15 @@
         2409,
         2050,
         3539,
-        2031
+        2031,
+        2438
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85,
@@ -72,7 +74,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -111,7 +112,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -280,32 +282,6 @@
     }
   },
   "cache": {
-    "f30ee893d4b71c3a05399bff": {
-      "at": 1796733170,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gustavo Varela es objetivo de Liverpool",
-        "caption": "Gustavo Varela, delantero de Monza, es un objetivo para Liverpool, quien podría ganar la carrera por su fichaje después de que el CEO de Juventus admitió que les será difícil hacer nuevas contrataciones. Varela ha anotado 14 goles en 14 partidos esta temporada y varios clubes, incluyendo Tottenham Hotspur, han mostrado interés en él. Monza busca al menos 40 millones de euros por su venta.",
-        "visual_subject": "Gustavo Varela",
-        "personas": [
-          "Gustavo Varela",
-          "Alexander Isak",
-          "Hugo Ekitike",
-          "Giovanni Carnevali"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Juventus",
-          "Monza",
-          "Tottenham Hotspur",
-          "Sunderland",
-          "Brentford"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "2721ff2b54cf5627346dcd93": {
       "at": 1796733413,
       "provider": "cloudflare",
@@ -4985,6 +4961,27 @@
         "competicion": [
           "Clausura"
         ],
+        "ciudad": []
+      }
+    },
+    "e136bc2e082846c2639ee55e": {
+      "at": 1796983663,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alejandro Garnacho vetoa traslado a Arabia Saudí y complica salida en enero",
+        "caption": "Alejandro Garnacho, extremo argentino del Aston Villa, ha decidido vetar el posible traspaso a un club de la Saudi Pro League en la ventana de enero. El jugador llegó al Villa este verano procedente del Chelsea con una opción de compra condicionada a sus minutos, pero apenas ha jugado y no figura en los planes de Unai Emery. Villa busca evitar activar la cláusula y venderlo, mientras Chelsea tampoco lo quiere reincorporar; la oferta saudí, aunque lucrativa, choca con la preferencia de Garnacho por un destino europeo, complicando la negociación.",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Unai Emery",
+          "Nicolo Schira"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
