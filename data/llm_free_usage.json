@@ -74,11 +74,10 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 54,
-      "success": 33,
+      "attempts": 55,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        3714,
         2018,
         6316,
         3581,
@@ -107,12 +106,12 @@
         2847,
         4039,
         2062,
-        2501
+        2501,
+        2589
       ],
       "quality": [
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -139,7 +138,8 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -292,7 +292,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -328,6 +327,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -409,29 +409,6 @@
     }
   },
   "cache": {
-    "ae2d42e843c9fe3f4698776a": {
-      "at": 1796773760,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Almirón lleva historial negativo contra River en su próximo duelo",
-        "caption": "Almirón, entrenador de Rosario Central, se enfrenta a River Plate en un partido decisivo. El técnico llega con una chapa importante tras dos eliminaciones contra el Millonario. Además, la recordada final que perdió en La Plata sigue pesando en su historial. Ese pasado negativo genera debate entre los hinchas sobre sus posibilidades en el encuentro.",
-        "visual_subject": "Almirón",
-        "personas": [
-          "Almirón"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "7a65e0b61b3c339501db7c15": {
       "at": 1796774227,
       "provider": "groq",
@@ -5089,6 +5066,27 @@
           "Copa del Mundo de Brasil 2027"
         ],
         "ciudad": []
+      }
+    },
+    "277e1fabb94f69c786e8d306": {
+      "at": 1797022172,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Rosario Central cuestionan estado del césped",
+        "caption": "A 24 horas de la final del Clausura, el estado del campo de juego del Único de La Plata generó preocupación tanto en River como en Rosario Central. Según Olé Argentina, el césped encendió las alarmas en ambos equipos. La condición del campo podría influir en el desarrollo del partido. La final entre River y Rosario Central es uno de los encuentros más esperados del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Rosario Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
