@@ -2,7 +2,7 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 21,
+      "attempts": 22,
       "success": 14,
       "failures": 1,
       "latencies_ms": [
@@ -37,13 +37,13 @@
         85,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "blocked_until_utc": 1796959923
     },
     "cloudflare": {
-      "attempts": 16,
-      "success": 6,
+      "attempts": 17,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         8606,
@@ -51,7 +51,8 @@
         3909,
         3714,
         2018,
-        6316
+        6316,
+        3581
       ],
       "quality": [
         85,
@@ -59,13 +60,14 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -74,15 +76,48 @@
       "quality": [
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        36747
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1796994701
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        29085
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "zai",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -121,7 +156,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -131,7 +167,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -167,14 +202,14 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -213,14 +248,14 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -259,7 +294,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -271,10 +307,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1796902495
+      "consecutive_errors": 7,
+      "open_until_utc": 1796994701
     },
     "zai": {
       "recent": [
@@ -283,9 +320,10 @@
         "rej",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     }
   },
@@ -4970,34 +5008,24 @@
       }
     },
     "cbe415619cc043b915443166": {
-      "at": 1796987551,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
+      "at": 1796989930,
+      "provider": "zai",
+      "model": "glm-4.5-flash",
       "data": {
-        "headline": "Arsenal recibe rechazo de Vasco por oferta a Breno Sales",
-        "caption": "Fabrizio Romano informó que el Arsenal ha presentado una propuesta verbal a Vasco da Gama por el defensa brasileño de 17 años Breno Sales. Según el propio Romano, la oferta ronda los 12 millones de euros, cifra que el club sudamericano consideró insuficiente. Vasco da Gama respondió de inmediato exigiendo al menos 20 millones, dejando al Gunners con la decisión de subir la puja o buscar alternativas. El negociado, que se perfila como una incorporación a futuro para 2028, reaviva el debate entre la afición sobre la política de fichajes del entrenador Mikel Arteta, quien ya ha sido criticado por la escasa ofensiva del equipo.",
-        "visual_subject": "Fabrizio Romano",
+        "headline": "Arsenal ofrece por 'próximo Gabriel' pero Vasco pide más dinero",
+        "caption": "Fabrizio Romano confirmó que Arsenal hizo una oferta verbal por Breno Sales, defensa de 17 años de Vasco da Gama, quien es considerado la 'próxima Gabriel Magalhaes'. Los Gunners ofrecieron inicialmente 12 millones de euros, pero el club brasileño rechazó la propuesta y exige al menos 20 millones por el joven defensor. Esta sería una operación para el futuro, con posible llegada en 2028, no para el próximo mercado de enero.",
+        "visual_subject": "Breno Sales",
         "personas": [
-          "Fabrizio Romano",
           "Breno Sales",
-          "Mikel Arteta",
-          "Leandro Trossard",
-          "Gabriel Martinelli",
-          "Ethan Nwaneri",
-          "Christos Tzolis",
-          "Morgan Rogers",
-          "Bradley Barcola",
-          "Vinicius Junior",
-          "Antonio Nusa"
+          "Fabrizio Romano",
+          "Mikel Arteta"
         ],
         "clubes": [
           "Arsenal",
           "Vasco da Gama"
         ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
+        "competicion": "",
+        "ciudad": ""
       }
     },
     "3903f11bdf329ccfe2ec1df9": {

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T10:54:34.957486+00:00",
+  "checked_at_utc": "2026-12-11T11:50:53.379162+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -14,17 +14,14 @@
     {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "status": "ok",
-      "latency_ms": 1327,
-      "headline": "Audi reconoce que Red Bull construyó motor superior",
-      "caption": "Audi ha declarado que el motor de Red Bull‑Ford supera al suyo propio. Según la FIA, el propulsor de Red Bull‑Ford es la referencia en la clasificación ADUO de la temporada 2026. La afirmación resulta sorprendente porque este es el primer año en que Red Bull compite con un motor de fabricación propia. Audi justifica su posición señalando diferencias técnicas, aunque no detalla los parámetros exactos.",
-      "readability_score": 85
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
       "status": "failed",
-      "reason": "http_503"
+      "reason": "invalid_output"
     },
     {
       "provider": "cerebras",
@@ -35,18 +32,18 @@
       "provider": "openrouter",
       "model": "openrouter/free",
       "status": "ok",
-      "latency_ms": 14764,
-      "headline": "Audi explica por qué el motor de Red Bull supera al suyo",
-      "caption": "Audi explica por qué Red Bull construyó un motor mejor que el suyo en la temporada 2026 de Fórmula 1. La FIA situó el motor Red Bull-Ford como referencia en la clasificación del ADUO y lo valoró como el mejor motor de combustión interna del año. Red Bull compitió este año por primera vez en la Fórmula 1 con un motor de fabricación propia.",
-      "readability_score": 100
+      "latency_ms": 36763,
+      "headline": "Vasco da Gama exige 20 millones a Arsenal por Breno Sales",
+      "caption": "Breno Sales, defensor de 17 años de Vasco da Gama, es el objetivo de Arsenal para el futuro, según Fabrizio Romano. Los Gunners hicieron una oferta verbal de unos 12 millones de euros, pero el club brasileño respondió de inmediato exigiendo al menos 20 millones y descartó la cifra inicial. Romano aclaró que el traspaso no se cerraría en enero, sino posiblemente en 2028. La movida ocurre mientras Arsenal suma seis partidos sin ganar y enfrenta críticas por su ataque.",
+      "readability_score": 85
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "status": "ok",
-      "latency_ms": 3217,
-      "headline": "Audi reconoce que Red Bull tiene mejor motor",
-      "caption": "Red Bull ha construido el mejor motor de combustión interna de la temporada 2026 de Fórmula 1, según la valoración de la FIA. Esto es sorprendente, ya que es el primer año que Red Bull compite con un motor de fabricación propia. La FIA ha situado al motor de Red Bull-Ford como referencia en la clasificación del ADUO. Audi explica por qué Red Bull ha logrado esto.",
+      "latency_ms": 3596,
+      "headline": "Arsenal ofrece por Breno Sales",
+      "caption": "El experto en transferencias Fabrizio Romano reveló que Arsenal hizo una oferta por el defensor juvenil Breno Sales, considerado el próximo Gabriel Magalhaes. Según Romano, el club brasileño Vasco da Gama respondió de inmediato, solicitando más dinero por el jugador. La oferta inicial de Arsenal fue de alrededor de 12 millones de euros, pero Vasco da Gama busca un valor de al menos 20 millones de euros. La negociación se encuentra en curso, con Arsenal hablando con los agentes del jugador y representantes de Vasco da Gama.",
       "readability_score": 85
     },
     {
@@ -58,50 +55,53 @@
     {
       "provider": "zai",
       "model": "glm-4.5-flash",
-      "status": "failed",
-      "reason": "timeout"
+      "status": "ok",
+      "latency_ms": 29099,
+      "headline": "Arsenal ofrece por 'próximo Gabriel' pero Vasco pide más dinero",
+      "caption": "Fabrizio Romano confirmó que Arsenal hizo una oferta verbal por Breno Sales, defensa de 17 años de Vasco da Gama, quien es considerado la 'próxima Gabriel Magalhaes'. Los Gunners ofrecieron inicialmente 12 millones de euros, pero el club brasileño rechazó la propuesta y exige al menos 20 millones por el joven defensor. Esta sería una operación para el futuro, con posible llegada en 2028, no para el próximo mercado de enero.",
+      "readability_score": 85
     }
   ],
-  "source_title": "Así explica Audi por qué Red Bull ha construido un motor mejor que el suyo",
-  "sport": "F1",
+  "source_title": "Fabrizio Romano reveals Arsenal offer to sign ‘next Gabriel’ as Gunners receive immediate response",
+  "sport": "FUTBOL",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-10",
-    "last_success": "cloudflare",
+    "date_utc": "2026-12-11",
+    "last_success": "zai",
     "providers": {
-      "cloudflare": {
-        "attempts": 28,
-        "success": 21,
-        "failures": 0,
-        "avg_latency_ms": 4575,
-        "avg_readability": 92.9,
+      "groq": {
+        "attempts": 22,
+        "success": 14,
+        "failures": 1,
+        "avg_latency_ms": 3042,
+        "avg_readability": 87.1,
         "rejections": 7,
         "last_error": "content_rejected",
-        "recent_availability": 0.97,
+        "recent_availability": 0.93,
         "circuit_open": false,
         "demoted": false
       },
-      "groq": {
-        "attempts": 8,
-        "success": 4,
+      "cloudflare": {
+        "attempts": 17,
+        "success": 7,
         "failures": 0,
-        "avg_latency_ms": 2422,
-        "avg_readability": 88.8,
-        "rejections": 4,
+        "avg_latency_ms": 4489,
+        "avg_readability": 93.6,
+        "rejections": 10,
         "last_error": "content_rejected",
-        "recent_availability": 0.92,
+        "recent_availability": 0.95,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 1,
-        "success": 0,
-        "failures": 1,
-        "avg_latency_ms": null,
-        "avg_readability": null,
-        "rejections": 0,
-        "last_error": "http_503",
-        "recent_availability": 0.81,
+        "attempts": 3,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 2055,
+        "avg_readability": 100.0,
+        "rejections": 2,
+        "last_error": "content_rejected",
+        "recent_availability": 0.64,
         "circuit_open": false,
         "demoted": false
       },
@@ -109,11 +109,11 @@
         "attempts": 1,
         "success": 1,
         "failures": 0,
-        "avg_latency_ms": 14756,
-        "avg_readability": 100.0,
+        "avg_latency_ms": 36747,
+        "avg_readability": 85.0,
         "rejections": 0,
         "last_error": null,
-        "recent_availability": 0.61,
+        "recent_availability": 0.62,
         "circuit_open": false,
         "demoted": false
       },
@@ -125,19 +125,19 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "http_410",
-        "recent_availability": 0.12,
+        "recent_availability": 0.11,
         "circuit_open": true,
         "demoted": false
       },
       "zai": {
         "attempts": 1,
-        "success": 0,
-        "failures": 1,
-        "avg_latency_ms": null,
-        "avg_readability": null,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 29085,
+        "avg_readability": 85.0,
         "rejections": 0,
-        "last_error": "timeout",
-        "recent_availability": 0.29,
+        "last_error": null,
+        "recent_availability": 0.38,
         "circuit_open": false,
         "demoted": false
       }
