@@ -2,8 +2,8 @@
   "date_utc": "2026-12-11",
   "providers": {
     "groq": {
-      "attempts": 12,
-      "success": 7,
+      "attempts": 13,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         2769,
@@ -12,13 +12,15 @@
         3190,
         2459,
         2409,
-        2050
+        2050,
+        3539
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85,
         85,
         85
@@ -68,7 +70,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -107,6 +108,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -276,30 +278,6 @@
     }
   },
   "cache": {
-    "441cb0172d411aa92364ac00": {
-      "at": 1796731316,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal lidera en distancia recorrida en Premier League",
-        "caption": "Arsenal es el equipo que más corre en la Premier League esta temporada, según los datos. El equipo de los Gunners, liderado por Declan Rice, ha superado a Manchester City y Leeds United, que fueron los que más corrieron la temporada pasada. Liverpool y Manchester United, por otro lado, se encuentran en el otro extremo de la lista.",
-        "visual_subject": "Declan Rice",
-        "personas": [
-          "Declan Rice"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Leeds United",
-          "Liverpool",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "4a0a3f11439941054e8db4bb": {
       "at": 1796732746,
       "provider": "cloudflare",
@@ -5000,6 +4978,30 @@
         ],
         "competicion": [
           "NCAA College Cup"
+        ],
+        "ciudad": ""
+      }
+    },
+    "2cbe96fa36facca6cd6c2ae9": {
+      "at": 1796980407,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta es cuestionado por la derrota 4-2 del Arsenal ante Real Madrid",
+        "caption": "Mikel Arteta, entrenador del Arsenal, recibió críticas tras la derrota 4-2 ante el Real Madrid en la fase de grupos de la Champions League. Columnistas como Jeremy y otros señalaron que el planteamiento táctico del técnico fue insuficiente y que la falta de ajustes permitió al conjunto español dominar el encuentro. Además, se cuestionó la ausencia de un delantero de élite para romper la defensa rival, mientras Arteta defendió su enfoque evolutivo.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Mbappe",
+          "Konsa",
+          "Timber"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Champions League"
         ],
         "ciudad": ""
       }
