@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
-      "success": 11,
+      "attempts": 31,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -87,11 +87,13 @@
         2682,
         1762,
         2934,
-        2680
+        2680,
+        2881
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -153,7 +155,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -191,6 +192,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -365,24 +367,6 @@
     }
   },
   "cache": {
-    "f21a6aefb20199350950c502": {
-      "at": 1796858805,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Un brasileño calificó a Nico Paz como estrella mundial",
-        "caption": "Nico Paz, volante de la Selección Argentina que juega en el Como, recibió elogios de un brasileño por su buen nivel actual. El brasileño calificó a Nico Paz como una estrella mundial y un jugador diferencial, según el titular publicado por Olé Argentina. Nico Paz sigue recibiendo elogios por su rendimiento con el Como, según el resumen de la nota de Olé Argentina.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz"
-        ],
-        "clubes": [
-          "Como"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "54d5187021f7441cc01a7834": {
       "at": 1796858807,
       "provider": "groq",
@@ -5027,6 +5011,31 @@
         "ciudad": [
           "Manchester",
           "Barcelona"
+        ]
+      }
+    },
+    "9b88805f92485700e43b2f7d": {
+      "at": 1797108692,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Luis Enrique impulsa al PSG a victoria 2-0 sobre Paris FC",
+        "caption": "Luis Enrique dirigió al PSG a una victoria por 2-0 sobre el Paris FC en el Parque de los Príncipes, consolidando su impulso antes de la final de la Copa Intercontinental. El conjunto parisino llega envalentonado al duelo decisivo contra Mamelodi Sundowns, que eliminó a Palmeiras.",
+        "visual_subject": "Luis Enrique",
+        "personas": [
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "PSG",
+          "Paris FC",
+          "Mamelodi Sundowns",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": [
+          "París"
         ]
       }
     }
