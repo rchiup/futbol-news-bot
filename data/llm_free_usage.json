@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -11,7 +11,8 @@
         2760,
         2368,
         3303,
-        5472
+        5472,
+        2813
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -40,7 +42,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -142,7 +144,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -175,7 +176,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -254,35 +256,6 @@
     }
   },
   "cache": {
-    "773309ff4e5ac7ca026e6bfc": {
-      "at": 1796812902,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Emma Raducanu regresa al Abierto de Australia",
-        "caption": "La ex número uno británica Emma Raducanu ha sido incluida en la lista de entrada para el Abierto de Australia en enero. Raducanu no ha jugado desde junio debido a una fractura de estrés en el shin y planeaba regresar a la competición en la Copa de Naciones en Australia en enero de 2027. Sin embargo, gracias a un ranking protegido de 38, podrá competir en Melbourne Park. El Abierto de Australia se llevará a cabo del 17 al 31 de enero.",
-        "visual_subject": "Emma Raducanu",
-        "personas": [
-          "Emma Raducanu",
-          "Novak Djokovic",
-          "Serena Williams",
-          "Nick Kyrgios",
-          "Elena Rybakina",
-          "Aryna Sabalenka",
-          "Jannik Sinner",
-          "Carlos Alcaraz"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia",
-          "US Open",
-          "Copa de Naciones"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
     "07dd899c2888e0cccd2f9bf3": {
       "at": 1796813231,
       "provider": "cloudflare",
@@ -4946,6 +4919,26 @@
           "Liverpool",
           "Brighton",
           "Argentina"
+        ]
+      }
+    },
+    "4dedee554a015a88c04bb3a0": {
+      "at": 1797062265,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mercedes domina la era híbrida",
+        "caption": "La introducción de los motores híbridos en 2014 no tuvo una gran acogida entre los aficionados. Sin embargo, Mercedes supo entender a la perfección el reglamento y consiguió fabricar un propulsor que les dio una gran ventaja. El final de la temporada 2021 en Abu Dhabi es considerado uno de los más épicos de la era híbrida.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Mercedes"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Abu Dhabi"
         ]
       }
     }
