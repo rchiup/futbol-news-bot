@@ -60,3 +60,16 @@ def due(queue,platform,reference,minutes=15):
     return True
 def safe_existing_video(item):
     return bool(item.get("reel_video_url") and int((item.get("reel_quality") or {}).get("version") or 0)>=2)
+
+
+def tiktok_due(queue, reference):
+    """Six attempts per rolling day, including unconfirmed submissions."""
+    recent = 0
+    for row in queue:
+        stamp = row.get("tiktok_attempt_at")
+        if not stamp and not pending_platform(row, "tiktok"):
+            stamp = row.get("crosspost_attempt_at")
+        when = timestamp(stamp)
+        if when and reference - timedelta(days=1) < when <= reference:
+            recent += 1
+    return recent < 6 and due(queue, "tiktok", reference, 210)

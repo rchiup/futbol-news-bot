@@ -917,6 +917,37 @@ def reel_slot_open(queue, reference) -> bool:
     return last is None or reference - last >= timedelta(minutes=gap)
 
 
+def deliver_tiktok(candidate, queue, reference):
+    """Render independently so a cached IG/YouTube asset never replaces this cut."""
+    from publisher import upload_public_video
+    script = platform_strategy.tiktok_script(candidate)
+    if not script:
+        return False
+    cut = dict(candidate, short_script=script, video_style="tiktok")
+    cover = make_card(cut, lookup=True, network_lookup=True)
+    portrait = ROOT / "output" / "portraits" / (cut["id"] + ".jpg")
+    photo = cut.get("photo_used") and portrait.exists()
+    if not photo and not cut.get("fixture_final") and not story_weight(cut):
+        return False
+    video = reels.render(cut, portrait if photo else cover,
+                         ROOT / "output" / "reels" / (cut["id"] + "-tt.mp4"), BRAND)
+    url = upload_public_video(video, cut["id"] + "-tt-" + video_signature(cut)[:12])
+    caption = clean_public_caption(strip_filler(cut["caption"]))
+    credit = photo_attribution(cut.get("portrait_info")) if photo else ""
+    if credit:
+        caption += "\n\n" + credit
+    if photo and (cut.get("portrait_info") or {}).get("entity_kind") == "club":
+        caption += "\nFoto de archivo del estadio."
+    candidate.update(tiktok_video_url=url, tiktok_quality=cut["reel_quality"],
+                     tiktok_hook=platform_strategy.hot_hook(cut), tiktok_photo_used=bool(photo),
+                     tiktok_attempt_at=iso(reference))
+    save_queue(queue)
+    buffer_publish.crosspost(candidate, url, caption, persist=lambda: save_queue(queue),
+                             platforms=["tiktok"])
+    save_queue(queue)
+    return True
+
+
 def run(reference: datetime | None = None, session=None) -> dict:
     reference = reference or now_utc()
     queue = load_queue()
@@ -1131,7 +1162,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         from publisher import upload_public_video
         import youtube_direct
         direct_enabled = youtube_direct.configured() and os.getenv("YOUTUBE_DIRECT_ENABLED","").lower()=="true"
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60"))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if (delivery_scheduler.tiktok_due(queue, reference) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         # Explicitly requested recovery: Buffer rejected this post before sending.
         messi = next((x for x in queue if x.get("id")=="manual-messi-mls-20261127"), None)
         messi_date = parse_iso((messi or {}).get("published_at", ""))
@@ -1145,6 +1176,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             save_queue(queue)
             due_platforms = [p for p in due_platforms if p!="youtube"]
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
+        short_renders = 0
         for candidate in sorted(queue,key=lambda x:(editor_approval.approved(x,due_platforms),audience_order(x,reference)),reverse=True):
             if not due_platforms:
                 break
@@ -1169,13 +1201,26 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 and same_story(candidate, other, reference) for other in reversed(queue))]
             if not destinations:
                 continue
-            if len(reels.narration(candidate))<2:
+            if "tiktok" in destinations:
+                destinations.remove("tiktok")
+                if short_renders < 3 and platform_strategy.tiktok_script(candidate):
+                    short_renders += 1
+                    try:
+                        if deliver_tiktok(candidate, queue, reference):
+                            due_platforms.remove("tiktok")
+                    except Exception as exc:
+                        print("[TIKTOK] Short unavailable: " + type(exc).__name__)
+                        if candidate.get("tiktok_attempt_at") == iso(reference):
+                            due_platforms.remove("tiktok")
+                if short_renders >= 3 and "tiktok" in due_platforms:
+                    due_platforms.remove("tiktok")
+            if not destinations or len(reels.narration(candidate))<2:
                 continue
             try:
                 if not reusable_video(candidate):
                     cover=make_card(candidate,lookup=True,network_lookup=True)
                     portrait=ROOT/"output"/"portraits"/(candidate["id"]+".jpg")
-                    candidate["video_style"]="tiktok"
+                    candidate["video_style"]="youtube"
                     candidate["video_hook_variant"]=platform_strategy.variant(candidate)
                     video=reels.render(candidate,portrait if candidate.get("photo_used") and portrait.exists() else cover,ROOT/"output"/"reels"/(candidate["id"]+".mp4"),BRAND)
                     candidate["video_signature"] = video_signature(candidate)

@@ -209,6 +209,10 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         if re.search(pattern, story):
             ribbon, accent = label, color
             break
+    from platform_strategy import hot_hook
+    hook = hot_hook(item).upper()
+    if hook and font(32).getlength(hook) <= 930:
+        ribbon = hook
     key = str(item.get("id") or "preview")[:36]
     output = Path(destination or Path("output/previews") / f"{key}.jpg")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -263,7 +267,7 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
     # Sports tag is small, above—not competing with—the actual news.
     tag_face = font(25)
     tag_label = ribbon
-    tag_width = min(520, draw.textbbox((0, 0), tag_label, font=tag_face)[2] + 45)
+    tag_width = min(945, draw.textbbox((0, 0), tag_label, font=tag_face)[2] + 45)
     tag_y = max(617, title_top - 88)
     draw.rounded_rectangle((66, tag_y, 66+tag_width, tag_y+54),
                            radius=8, fill=(*accent, 245))
