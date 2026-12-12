@@ -1,0 +1,107 @@
+"""Direct Facebook Reels delivery; only the explicitly configured Chao page."""
+import os
+from urllib.parse import urlsplit
+import requests
+
+PAGE_ID = "1610063538850706"
+
+def settings():
+    token = os.getenv("FB_PAGE_ACCESS_TOKEN", "").strip()
+    user = os.getenv("IG_ACCESS_TOKEN", "").strip()
+    version = os.getenv("META_GRAPH_VERSION", "v27.0")
+    if not version.startswith("v") or not version[1:].replace(".", "").isdigit():
+        raise ValueError("Invalid Meta version")
+    return token, user, "https://graph.facebook.com/" + version
+
+def checked(response):
+    if response.status_code >= 400:
+        try:
+            error = response.json().get("error", {})
+            print("[FACEBOOK] Graph HTTP", response.status_code, "code", error.get("code"), "subcode", error.get("error_subcode"))
+        except (ValueError, AttributeError):
+            pass
+        raise RuntimeError("Facebook Graph request rejected")
+    return response.json()
+
+def page_access(session=requests):
+    token, user, root = settings()
+    if not token and user:
+        # Resolve only the intended page. Never log the returned token.
+        result = checked(session.get(root + "/" + PAGE_ID,
+            params={"fields": "id,name,access_token"},
+            headers={"Authorization": "Bearer " + user}, timeout=15))
+        if str(result.get("id")) != PAGE_ID:
+            raise RuntimeError("Facebook page mismatch")
+        token = result.get("access_token", "")
+    if not token:
+        raise RuntimeError("Facebook page token unavailable")
+    headers = {"Authorization": "Bearer " + token}
+    page = checked(session.get(root + "/me", params={"fields": "id,name"}, headers=headers, timeout=15))
+    if str(page.get("id")) != PAGE_ID or "".join(str(page.get("name","")).lower().split()) != "chaofelicevich":
+        raise RuntimeError("Facebook page identity mismatch")
+    return root, headers
+
+def probe(session=requests):
+    try:
+        root, headers = page_access(session)
+        print("[FACEBOOK] Target page identity verified; publishing permission still requires a successful publish")
+        return root, headers
+    except (requests.RequestException, ValueError, TypeError, RuntimeError):
+        print("[FACEBOOK] Page access unavailable; check Meta permissions or FB_PAGE_ACCESS_TOKEN")
+        return None
+
+def refresh(item, access, session=requests):
+    video_id = str(item.get("direct_facebook_id") or "")
+    if not video_id.isdigit() or not access:
+        return
+    root, headers = access
+    try:
+        video = checked(session.get(root + "/" + video_id,
+            params={"fields": "status,permalink_url"}, headers=headers, timeout=15))
+        status = video.get("status") or {}
+        phase = status.get("publishing_phase") or {}
+        url = video.get("permalink_url") or ""
+        if phase.get("status") == "complete" and phase.get("publish_status") == "published" and urlsplit(url).hostname in {"www.facebook.com","facebook.com","m.facebook.com","fb.watch"}:
+            item.update(direct_facebook_status="published", direct_facebook_url=url)
+        elif phase.get("status") == "error" or status.get("video_status") == "error":
+            item["direct_facebook_status"] = "failed"
+        else:
+            item["direct_facebook_status"] = "processing"
+    except (requests.RequestException, ValueError, TypeError, RuntimeError):
+        item["direct_facebook_status"] = "check_required"
+
+def submit(item, url, caption, access, persist, session=requests):
+    from delivery_scheduler import pending_platform
+    if not access or not pending_platform(item, "facebook"):
+        return
+    if urlsplit(url).hostname != "res.cloudinary.com" or urlsplit(url).scheme != "https":
+        print("[FACEBOOK] Invalid hosted video URL")
+        return
+    root, headers = access
+    item["direct_facebook_status"] = "submitting"
+    persist()
+    try:
+        start = checked(session.post(root + "/" + PAGE_ID + "/video_reels",
+            data={"upload_phase": "start"}, headers=headers, timeout=20))
+        video_id = str(start.get("video_id") or "")
+        upload = start.get("upload_url") or ""
+        if not video_id.isdigit() or urlsplit(upload).hostname != "rupload.facebook.com" or urlsplit(upload).scheme != "https":
+            raise RuntimeError("Invalid upload session")
+        item["direct_facebook_id"] = video_id
+        persist()
+        uploaded = checked(session.post(upload, headers={"Authorization": headers["Authorization"].replace("Bearer ", "OAuth ", 1), "file_url": url}, timeout=60))
+        if uploaded.get("success") is not True:
+            raise RuntimeError("Upload not confirmed")
+        finish = checked(session.post(root + "/" + PAGE_ID + "/video_reels",
+            data={"upload_phase":"finish","video_id":video_id,"video_state":"PUBLISHED","description":caption[:2000]},
+            headers=headers, timeout=30))
+        if finish.get("success") is not True:
+            raise RuntimeError("Finish not confirmed")
+        item["direct_facebook_status"] = "processing"
+        refresh(item, access, session)
+    except (requests.RequestException, ValueError, TypeError, RuntimeError) as exc:
+        item["direct_facebook_status"] = "check_required"
+        item["direct_facebook_error"] = type(exc).__name__
+        print("[FACEBOOK] Delivery requires verification; no automatic duplicate")
+    finally:
+        persist()
