@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
-      "success": 8,
+      "attempts": 27,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -84,11 +84,13 @@
         3171,
         2383,
         2913,
-        2682
+        2682,
+        1762
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -145,7 +147,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -181,6 +182,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -357,38 +359,6 @@
     }
   },
   "cache": {
-    "51680a7ab3309f0d9816032d": {
-      "at": 1796858531,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tottenham lidera carrera por Gustavo Varela pese a precio disparado",
-        "caption": "Gustavo Varela, delantero portugués con 12 goles en Serie A, está en la mira de Tottenham Hotspur, que se posiciona como principal candidato a su fichaje. Los informes indican un valor entre 35 y 50 millones de euros y una cláusula de préstamo que obligaría al jugador a regresar a Monza tras la compra. Juventus, AC Milan, Inter, Arsenal, Chelsea, Manchester City, Newcastle, Sunderland, Barcelona y Borussia Dortmund también aparecen en la lista de interesados, lo que intensifica la disputa por el delantero. La diferencia de precios y la condición de préstamo generan dudas sobre la viabilidad del traspaso en el mercado de enero.",
-        "visual_subject": "Gustavo Varela",
-        "personas": [
-          "Gustavo Varela"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Juventus",
-          "AC Milan",
-          "Inter Milan",
-          "Arsenal",
-          "Chelsea",
-          "Manchester City",
-          "Newcastle United",
-          "Sunderland",
-          "Barcelona",
-          "Borussia Dortmund",
-          "Monza"
-        ],
-        "competicion": [
-          "Serie A",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "0889c2d9855a5be513f83142": {
       "at": 1796858755,
       "provider": "groq",
@@ -4989,6 +4959,32 @@
         "caption": "Liverpool y Leeds United empataron 0-0 en Anfield, dejando al equipo inglés sin goles. El empate prolonga la forma indiferente de Liverpool en la Premier League, que sigue sin concretar oportunidades y genera dudas sobre su ataque.",
         "visual_subject": "",
         "personas": [],
+        "clubes": [
+          "Liverpool",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "60ca5dda39c4a39bd6eea8ef": {
+      "at": 1797105928,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Szoboszlai en la cuerda floja tras desastre contra Leeds",
+        "caption": "Dominik Szoboszlai, mediocampista del Liverpool, admitió su descontento tras el empate 0‑0 con Leeds United en Anfield. Sus pobres números – perdió siete de ocho duelos y fue sustituido – reavivan el debate sobre si el técnico Andoni Iraola debe dejarlo en el banquillo.",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Dominik Szoboszlai",
+          "Andoni Iraola",
+          "Trey Nyoni",
+          "Florian Wirtz"
+        ],
         "clubes": [
           "Liverpool",
           "Leeds United"
