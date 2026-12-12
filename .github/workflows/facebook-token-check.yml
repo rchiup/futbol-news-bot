@@ -20,6 +20,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           META_GRAPH_VERSION: 'v27.0'
         run: |
           python - <<'PY'
@@ -39,4 +40,33 @@ jobs:
           if not access:
               raise SystemExit("FAIL: Target page token or identity unavailable")
           print("PASS: Facebook page access verified; no content published")
+          import os
+          page = os.getenv("FB_PAGE_ACCESS_TOKEN", "")
+          ig = os.getenv("IG_ACCESS_TOKEN", "")
+          expected_id = os.getenv("IG_USER_ID", "")
+          def inspect(label, host, path, credential, fields):
+              if not credential:
+                  print(label + ": missing credential")
+                  return {}
+              try:
+                  response = requests.get(host + "/" + path, params={"fields": fields}, headers={"Authorization": "Bearer " + credential}, timeout=15)
+                  data = response.json()
+                  if not response.ok or "error" in data:
+                      print(label + ": failed, code " + str(data.get("error", {}).get("code", response.status_code)))
+                      return {}
+                  print(label + ": readable")
+                  return data
+              except Exception:
+                  print(label + ": request failed")
+                  return {}
+          linked = inspect("New page Instagram link", root, "me", page, "id,instagram_business_account{id,username}")
+          account = linked.get("instagram_business_account") or {}
+          if account:
+              print("Linked Instagram username matches: " + str(account.get("username", "").lower() == "chaofelicevich"))
+              print("Linked Instagram ID matches configured ID: " + str(str(account.get("id")) == expected_id))
+              inspect("New page token Instagram access", root, str(account["id"]), page, "id,username")
+          if expected_id:
+              inspect("Existing Instagram token via Facebook", root, expected_id, ig, "id,username")
+              inspect("Existing Instagram token via Instagram", "https://graph.instagram.com/v27.0", expected_id, ig, "id,username")
+          print("Read-only checks do not prove content publishing permission.")
           PY
