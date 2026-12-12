@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 27,
       "failures": 0,
       "latencies_ms": [
@@ -63,22 +63,24 @@
         100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 4,
+      "attempts": 23,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2550,
         2325,
         2463,
-        2299
+        2299,
+        3171
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100
       ],
@@ -127,11 +129,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -170,7 +171,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -223,7 +225,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -262,7 +263,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -343,32 +345,6 @@
     }
   },
   "cache": {
-    "2a62deaabf76328ed0cdacfd": {
-      "at": 1796836342,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mikel Arteta defiende a Bruno Guimaraes",
-        "caption": "Bruno Guimaraes ha sido criticado en las últimas semanas, pero Mikel Arteta insiste en que el brasileño está trabajando de manera efectiva. Sin embargo, algunos dentro del Arsenal creen que Alex Scott, de Bournemouth, podría haber sido una mejor opción por £100m. Guimaraes se unió al Arsenal en un traspaso de £75m en el verano y aunque comenzó con un buen rendimiento, su forma ha disminuido significativamente en las últimas semanas. Jamie Carragher ha expresado sus dudas sobre el jugador, diciendo que es un jugador decente, pero que le faltan cosas.",
-        "visual_subject": "Bruno Guimaraes",
-        "personas": [
-          "Bruno Guimaraes",
-          "Mikel Arteta",
-          "Jamie Carragher",
-          "Alex Scott"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Newcastle",
-          "Real Madrid",
-          "Bournemouth",
-          "Chelsea",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "285fae7c97d51bcad1f3580c": {
       "at": 1796836940,
       "provider": "groq",
@@ -4972,6 +4948,39 @@
           "WSL"
         ],
         "ciudad": []
+      }
+    },
+    "886a5f0e6090699be40c8f7b": {
+      "at": 1797093580,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sonia Bompastor de Chelsea critica falta de tarjeta roja contra Mapi Leon",
+        "caption": "Sonia Bompastor, entrenadora de Chelsea, criticó al árbitro por no expulsar a Mapi Leon tras una dura entrada en la victoria 5-1 sobre London City Lionesses. El triunfo amplía la ventaja de la azulina en la WSL, pero la polémica arbitral aviva el debate entre hinchas y expertos.",
+        "visual_subject": "Sonia Bompastor",
+        "personas": [
+          "Sonia Bompastor",
+          "Alyssa Thompson",
+          "Elene Lete",
+          "Mapi Leon",
+          "Lucy Bronze",
+          "Ellen White",
+          "Eder Maestre"
+        ],
+        "clubes": [
+          "Chelsea",
+          "London City Lionesses",
+          "Manchester City",
+          "Arsenal",
+          "Brighton",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": [
+          "London"
+        ]
       }
     }
   }
