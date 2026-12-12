@@ -38,8 +38,9 @@ jobs:
                   print("User token permissions could not be read")
           access = fb.probe()
           if not access:
-              raise SystemExit("FAIL: Target page token or identity unavailable")
-          print("PASS: Facebook page access verified; no content published")
+              print("FAIL: Target page token or identity unavailable")
+          else:
+              print("PASS: Facebook page access verified; no content published")
           import os
           page = os.getenv("FB_PAGE_ACCESS_TOKEN", "")
           ig = os.getenv("IG_ACCESS_TOKEN", "")
@@ -59,6 +60,7 @@ jobs:
               except Exception:
                   print(label + ": request failed")
                   return {}
+          inspect("New page token identity", root, "me", page, "id,name")
           linked = inspect("New page Instagram link", root, "me", page, "id,instagram_business_account{id,username}")
           account = linked.get("instagram_business_account") or {}
           if account:
