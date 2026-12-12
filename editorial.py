@@ -42,6 +42,7 @@ import publish_cooldowns
 from quality_gate import score_error, photo_safe, identity_error, sports_topic, certainty_error, copy_error, DOPING, norm
 import buffer_publish
 import twitter_buffer
+import threads_direct
 from growth import append_promotion
 from news_novelty import duplicate_reason, novelty_priority, same_story
 
@@ -1218,6 +1219,16 @@ def run(reference: datetime | None = None, session=None) -> dict:
                         break
                 if delivery_scheduler.due(queue, "facebook", reference, 60):
                     due_platforms.append("facebook")
+        if threads_direct.enabled():
+            for row in reversed(queue):
+                checked = parse_iso(row.get("direct_threads_checked_at", ""))
+                if (row.get("direct_threads_id") and row.get("direct_threads_status") == "accepted"
+                        and (not checked or reference - checked >= timedelta(hours=1))):
+                    threads_direct.refresh(row, reference)
+                    save_queue(queue)
+                    break
+            if threads_direct.ready(queue, reference):
+                due_platforms.append("threads")
         if twitter_buffer.due(queue, reference):
             due_platforms.append("twitter")
         print("[CROSSPOST] Available destinations: "+str(due_platforms))
@@ -1246,6 +1257,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 and same_story(candidate, other, reference) for other in reversed(queue))]
             if not destinations:
                 continue
+            if "threads" in destinations:
+                destinations.remove("threads")
+                if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
+                    text = platform_strategy.discussion_text(candidate)
+                    if text:
+                        threads_direct.submit(candidate, text, reference, lambda: save_queue(queue))
+                        due_platforms.remove("threads")
             if "twitter" in destinations:
                 destinations.remove("twitter")
                 if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
@@ -1283,7 +1301,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 if credit:
                     caption+="\n\n"+credit
                 if "facebook" in destinations:
-                    facebook_direct.submit(candidate, candidate["reel_video_url"], caption, fb_access, persist=lambda:save_queue(queue))
+                    facebook_direct.submit(candidate, candidate["reel_video_url"], platform_strategy.discussion_text(candidate, caption), fb_access, persist=lambda:save_queue(queue))
                 buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
                 for platform in destinations:
                     if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio","direct")):
