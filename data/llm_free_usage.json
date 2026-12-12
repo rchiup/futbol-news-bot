@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -21,28 +21,29 @@
         85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
-      "success": 1,
+      "attempts": 6,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2550
+        2550,
+        2325
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -81,7 +82,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -141,7 +143,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -172,6 +173,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -252,33 +254,6 @@
     }
   },
   "cache": {
-    "63fd91d233149a7985715486": {
-      "at": 1796812078,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "KMI Panel cuestiona igualador de Arsenal",
-        "caption": "El KMI Panel decidió que el igualador de Arsenal en su partido contra Manchester City debería haber sido anulado por una falta sobre Gianluigi Donnarumma. La falta fue cometida por Gabriel y el panel consideró que el contacto fue claro y suficiente para anular el gol. Además, el panel también decidió que Manchester City debería haber sido otorgado un penal por una mano de Viktor Gyokeres. La decisión del panel ha generado debate sobre la efectividad del VAR en la Premier League.",
-        "visual_subject": "Gabriel",
-        "personas": [
-          "Gabriel",
-          "Gianluigi Donnarumma",
-          "Viktor Gyokeres",
-          "Leny Yoro",
-          "Kevin Schade"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Manchester United",
-          "Brentford"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "773309ff4e5ac7ca026e6bfc": {
       "at": 1796812902,
       "provider": "cloudflare",
@@ -4939,6 +4914,39 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "6f84ea6535ca89d908890348": {
+      "at": 1797061520,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mac Allister y Liverpool enfrentan estancamiento contractual",
+        "caption": "Alexis Mac Allister, mediocampista del Liverpool, informó que las negociaciones para una nueva extensión contractual apenas inician. Según su agente, Carlos Mac Allister, los primeros ofrecimientos no fueron satisfactorios y el club debe presentar una propuesta sólida, mientras el jugador ya contempla retirarse en Argentina y jugar en Argentinos Juniors al final de su carrera.",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Alexis Mac Allister",
+          "Carlos Mac Allister",
+          "Martin Arevalo",
+          "Ismael Mahmoud",
+          "Kevin Mac Allister",
+          "Arne Slot",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Brighton",
+          "Argentinos Juniors",
+          "Union Saint-Gilloise"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Brighton",
+          "Argentina"
+        ]
       }
     }
   }
