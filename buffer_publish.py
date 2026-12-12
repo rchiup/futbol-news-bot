@@ -11,6 +11,21 @@ _resolved_channel = None
 def configured():
     return bool(os.getenv("BUFFER_API_KEY","").strip())
 
+def quota_available(session=requests):
+    try:
+        response = session.post("https://api.buffer.com",
+            json={"query":"query { account { organizations { id } } }"},
+            headers={"Authorization":"Bearer " + os.environ["BUFFER_API_KEY"].strip()}, timeout=15)
+        cooldown.observe("buffer", response)
+        response.raise_for_status()
+        orgs = response.json()["data"]["account"]["organizations"]
+        remaining = int(response.headers["x-ratelimit-remaining"])
+        print("[BUFFER] Remaining requests", remaining)
+        return remaining > 0 and any(o.get("id") == "6b062863eae0fc1b09ba9b34" for o in orgs)
+    except (requests.RequestException, ValueError, TypeError, KeyError, AttributeError):
+        return False
+
+
 def graphql(query, session=requests):
     key = os.environ["BUFFER_API_KEY"].strip()
     response = session.post("https://api.buffer.com", json={"query":query},

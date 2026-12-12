@@ -30,6 +30,8 @@ def observe(provider,response,now=None):
     except (ValueError,TypeError):
         pass
     _state[provider]=until.isoformat()
+    if provider == "buffer":
+        _state["buffer_quota_checked"] = now.isoformat()
     print("[RATE] "+provider+" deferred until "+until.isoformat())
     return True
 def observe_exception(provider,exc):
@@ -40,3 +42,12 @@ def observe_exception(provider,exc):
 def defer(provider, minutes):
     if available(provider):
         _state[provider] = (datetime.now(timezone.utc) + timedelta(minutes=minutes)).isoformat()
+
+def recheck_buffer(now, check):
+    """Revalidate legacy pauses once. Respect every new Retry-After."""
+    if available("buffer", now) or _state.get("buffer_quota_checked"):
+        return
+    _state["buffer_quota_checked"] = now.isoformat()
+    if check():
+        _state.pop("buffer", None)
+        print("[BUFFER] Restored after verified quota increase")
