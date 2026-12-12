@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 35,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 7,
+      "attempts": 26,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -83,11 +83,13 @@
         2299,
         3171,
         2383,
-        2913
+        2913,
+        2682
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -139,11 +141,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -180,6 +181,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -235,7 +237,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -274,7 +275,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -355,27 +357,6 @@
     }
   },
   "cache": {
-    "f3fa68f4df1f878e8639089b": {
-      "at": 1796858529,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "PSG iguala a Aston Villa con gol en el 88",
-        "caption": "Aston Villa estuvo cerca de lograr una victoria memorable, pero el Paris St-Germain anotó un gol en el minuto 88 para empatar 1-1 en Villa Park. De esta manera, el PSG mantiene su invicto en la fase de liga de la Champions League. El partido terminó con un marcador de 1-1, lo que significó un empate para ambos equipos.",
-        "visual_subject": "Ninguno",
-        "personas": [],
-        "clubes": [
-          "Aston Villa",
-          "Paris St-Germain"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Villa Park"
-        ]
-      }
-    },
     "51680a7ab3309f0d9816032d": {
       "at": 1796858531,
       "provider": "groq",
@@ -4997,6 +4978,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1be3fa4bfcbc13a6b06ab81f": {
+      "at": 1797105816,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool frustrado ante Leeds y se queda sin gol",
+        "caption": "Liverpool y Leeds United empataron 0-0 en Anfield, dejando al equipo inglés sin goles. El empate prolonga la forma indiferente de Liverpool en la Premier League, que sigue sin concretar oportunidades y genera dudas sobre su ataque.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Liverpool",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
