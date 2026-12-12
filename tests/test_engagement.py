@@ -25,7 +25,7 @@ class EngagementTests(unittest.TestCase):
             {"name":"Boca", "score":2}, {"name":"River", "score":2}],
             "competition_label":"Liga Argentina", "headline":"Boca 2-2 River",
             "caption":"Boca 2-2 River. Final de partido en Liga Argentina. ¿Quién jugó mejor? Datos: ESPN."}
-        self.assertEqual(strategy.youtube_title(item), "Boca 2-2 River | Liga Argentina")
+        self.assertTrue(strategy.youtube_title(item).endswith("Boca 2-2 River | Liga Argentina"))
         self.assertEqual(strategy.crosspost_caption(item,item["caption"],"tiktok").count("2-2"),1)
         self.assertNotIn("ESPN",strategy.video_script(item))
         self.assertIn("2 a 2",reels.spoken_text(strategy.video_script(item)))
@@ -44,3 +44,30 @@ class EngagementTests(unittest.TestCase):
         _,_,x,y=layer.getchannel("A").getbbox()
         self.assertLessEqual(x,reels.SAFE_RIGHT+1)
         self.assertLessEqual(y,reels.SAFE_BOTTOM)
+
+    def test_short_is_separate_and_sourced(self):
+        item = {"headline":"Boca cuestiona el arbitraje", "caption":"Boca cuestionó el arbitraje tras quedar eliminado de la Copa Argentina en cuartos de final."}
+        script = strategy.tiktok_script(item)
+        self.assertTrue(script.startswith("¿Error arbitral o excusa barata?"))
+        self.assertIn(item["caption"], script)
+        self.assertEqual(" ".join(reels.narration(dict(item, short_script=script))), script)
+        self.assertNotIn("excusa barata", " ".join(reels.narration(item)))
+        self.assertFalse(strategy.hot_hook(dict(item, caption="El árbitro sufrió una agresión.")))
+
+    def test_short_clock(self):
+        from datetime import datetime, timedelta, timezone
+        from delivery_scheduler import tiktok_due
+        now = datetime.now(timezone.utc)
+        rows = [{"tiktok_attempt_at":(now-timedelta(hours=4+i*3.6)).isoformat()} for i in range(6)]
+        self.assertFalse(tiktok_due(rows, now))
+        self.assertTrue(tiktok_due(rows[:-1], now))
+        self.assertFalse(tiktok_due([{"tiktok_attempt_at":now.isoformat()}], now))
+
+    def test_score_opinion_only_names_loser(self):
+        row = dict(headline="River 0-4 Boca", match_result=[dict(name="River",score=0),dict(name="Boca",score=4)],
+                   match_question="¿Qué falló?", fixture_final=True, competition_label="Liga Argentina",
+                   caption="River 0-4 Boca. ¿Qué falló? Datos: ESPN.")
+        copy = strategy.crosspost_caption(row, row["caption"], "tiktok")
+        self.assertTrue(copy.startswith("¿Papelón histórico de River?"))
+        self.assertEqual(copy.count("?"), 1)
+        self.assertIn("Datos: ESPN.", copy)

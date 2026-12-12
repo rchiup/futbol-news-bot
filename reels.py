@@ -33,7 +33,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from graphics import font as fallback_font
-from platform_strategy import debate_question, video_script
+from platform_strategy import debate_question, hot_hook, video_script
 
 W, H = 1080, 1920
 FPS = 30
@@ -103,13 +103,13 @@ def narration(item):
     Every platform now uses the hook-first script: the validated headline
     opens when it adds information (A/B variant), then the caption facts.
     """
-    raw = video_script(item) if item.get("caption") else str(item.get("headline") or "")
+    raw = item.get("short_script") or (video_script(item) if item.get("caption") else str(item.get("headline") or ""))
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
     chunks = []
     for sentence in re.split(r"(?<=[.!?])\s+", text):
         if sentence.strip():
-            chunks.extend(split_beats(sentence))
+            chunks.extend(split_beats(sentence, 5 if item.get("short_script") else 7))
     return [c for c in chunks if c]
 
 
@@ -232,6 +232,9 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     y = min(y, SAFE_BOTTOM - 142 - block_h)
     if hook:
         tag = tag_for(item)
+        opinion = hot_hook(item).upper() if not item.get("short_script") else ""
+        if opinion and d.textlength(opinion, font=ui_font(34)) <= limit - 48:
+            tag = opinion
         tw = d.textlength(tag, font=ui_font(34))
         d.rounded_rectangle((SAFE_LEFT, y - 92, SAFE_LEFT + tw + 44, y - 30), radius=8, fill=ACCENT)
         d.text((SAFE_LEFT + 22, y - 61), tag, font=ui_font(34), fill=INK, anchor="lm")
@@ -249,7 +252,7 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_RIGHT, bar_y + 8), radius=4, fill=(255, 255, 255, 70))
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_LEFT + (SAFE_RIGHT - SAFE_LEFT) * (index + 1) / count, bar_y + 8), radius=4, fill=ACCENT)
     if index == count - 1:
-        question = debate_question(item)
+        question = "" if item.get("short_script") else debate_question(item)
         if question:
             for size in range(36, 19, -2):
                 face = ui_font(size)
@@ -399,6 +402,19 @@ def render(item, cover, destination, brand):
         root = Path(temp)
         beats, durations, engine = synth_beats(chunks, root)
         total = sum(durations)
+        if item.get("short_script"):
+            # Adjust narration before generating frames to preserve sync.
+            tempo = max(.80, min(1.22, total / max(7.2, min(11.8, total))))
+            if abs(tempo - 1) > .001:
+                for j, src in enumerate(beats):
+                    dst = root / f"paced{j}.wav"
+                    command(["ffmpeg", "-y", "-v", "error", "-i", str(src),
+                             "-af", f"atempo={tempo}", str(dst)])
+                    beats[j] = dst
+                    durations[j] = duration_of(dst)
+                total = sum(durations)
+            if not 7 <= total <= 12:
+                raise ValueError("Short outside target length")
         if not 3 <= total <= 90:
             raise ValueError("Unexpected voice duration")
         bg_path = root / "bg.png"
@@ -414,7 +430,7 @@ def render(item, cover, destination, brand):
             rendered_frames += frames
             mode = MOTIONS[(seed + i) % len(MOTIONS)] if i else "zoom_in"
             mp4 = root / f"s{i}.mp4"
-            transition = "" if i == 0 else ",fade=in:st=0:d=0.06:alpha=1"
+            transition = "" if i == 0 or item.get("short_script") else ",fade=in:st=0:d=0.06:alpha=1"
             offset = "0" if i == 0 else "max(0,20-t*300)"
             graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"
                      f"[1:v]format=rgba{transition}[fg];"

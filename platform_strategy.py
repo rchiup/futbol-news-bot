@@ -62,7 +62,11 @@ def video_script(item):
 
 
 def instagram_caption(item, caption):
-    # Add discussion only when the underlying story supports a real decision.
+    hook = hot_hook(item)
+    if hook and item.get("match_question") and item["match_question"] in caption:
+        caption = caption.replace(item["match_question"], "").strip()
+    if hook and "?" not in caption:
+        return hook + "\n\n" + caption
     question=debate_question(item)
     if question and question not in caption:
         return caption.rstrip()+"\n\n"+question
@@ -77,6 +81,11 @@ def crosspost_caption(item, caption, platform):
     first = clean(caption).split(". ", 1)[0]
     overlap = SequenceMatcher(None, h.casefold(), first.casefold()).ratio()
     prefix=h.rstrip(".!?")+".\n\n" if not item.get("match_result") and overlap < .60 and len(caption.split()) < 45 and h.casefold() not in caption[:len(h)+8].casefold() else ""
+    hook = hot_hook(item)
+    if hook and item.get("match_question") and item["match_question"] in caption:
+        caption = caption.replace(item["match_question"], "").strip()
+    if hook and "?" not in caption:
+        return hook + "\n\n" + caption.rstrip() + ("\n\n" + tags if tags else "")
     question=debate_question(item)
     return prefix+caption.rstrip()+("\n\n"+question if question and question not in caption else "")+("\n\n"+tags if tags else "")
 
@@ -95,6 +104,79 @@ def youtube_title(item):
     league = clean(item.get("competition_label"))
     if item.get("fixture_final") and league and len(title + league) <= 97:
         title += " | " + league
+    hook = hot_hook(item)
+    if hook and len(hook + " " + title) <= 100:
+        title = hook + " " + title
     if len(title) > 100:
         title = title[:99].rsplit(" ", 1)[0] + "…"
     return title
+
+
+def hot_hook(item):
+    """Editorial opinion only. Never invent a score, culprit or outcome."""
+    h = headline(item)
+    text = h + " " + clean(item.get("caption"))
+    if SENSITIVE.search(text) or re.search(
+            r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|suspensi[oó]n|sanci[oó]n|enferm\w*|salud|investig\w*|victima|víctima)\b", text, re.I):
+        return ""
+    teams = item.get("match_result")
+    if teams:
+        if not item.get("fixture_final") or len(teams) != 2 or not all(
+                isinstance(t, dict) and isinstance(t.get("score"), int) for t in teams):
+            return ""
+        a, b = teams
+        if "penales" in text.lower():
+            return "¿Quién aguanta esa presión?"
+        margin = abs(a["score"] - b["score"])
+        if margin >= 3:
+            loser = (a if a["score"] < b["score"] else b).get("name")
+            return f"¿Papelón histórico de {loser}?" if loser else "¿Baile o papelón?"
+        if not margin:
+            return "¿Quién regaló el partido?" if a["score"] >= 2 else "¿A quién le sirve esto?"
+        return "¿Quién se lleva la culpa?" if margin == 1 else "¿Baile o puro resultado?"
+    if re.search(r"\b(?:podría|sería|rumor\w*|habría|posible|interés|negocia\w*)\b", text, re.I):
+        return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso", h, re.I) else ""
+    for pattern, question in (
+        (r"penal(?:ti)? (?:polémico|discutido|cuestionado)", "¿Penal o regalo del año?"),
+        (r"arbitraje|árbitro|var polémico|polémica con el var", "¿Error arbitral o excusa barata?"),
+        (r"remontada|remontó", "¿Hazaña o regalo monumental?"),
+        (r"goleada|goleó|goleado", "¿Exhibición o papelón histórico?"),
+        (r"eliminado|eliminación|queda fuera", "¿Fracaso total o exageramos?"),
+        (r"enfurece|furioso|indignado", "¿Tiene razón o armó un show?"),
+        (r"expulsado|expulsión|tarjeta roja", "¿Roja clarísima o puro teatro?"),
+        (r"golazo|chilena espectacular", "¿Gol del año o exageramos?"),
+        (r"clásico|superclásico", "¿Quién llega con más miedo?"),
+        (r"fichaje|fichó|traspaso", "¿Bombazo o plata a la basura?"),
+        (r"despide|destituye|destitución", "¿Era él o la dirigencia?"),
+        (r"critica|cuestiona|arremete", "¿Dijo la verdad o se pasó?"),
+        (r"derrota|perdió (?:ante|contra|en)|pierde (?:ante|contra|en)", "¿Quién da la cara ahora?"),
+        (r"se corona|sale campeón|gana el título", "¿Ya entra en la historia?"),
+    ):
+        if re.search(r"\b(?:" + pattern + r")\b", h, re.I):
+            return question
+    return ""
+
+
+def tiktok_script(item):
+    """Use complete sentences. Keep qualifications, avoid cut-off quotes."""
+    hook = hot_hook(item)
+    if not hook:
+        return ""
+    if item.get("fixture_final"):
+        fact = headline(item) + ". Resultado final en " + clean(item.get("competition_label")) + "."
+        if "Se definió por penales" in clean(item.get("caption")):
+            fact += " Se definió por penales."
+    else:
+        sentences = facts(item)
+        if not sentences:
+            return ""
+        fact = sentences[0]
+        if len(fact.split()) < 13 and len(sentences) > 1 and len((fact + " " + sentences[1]).split()) <= 24:
+            fact += " " + sentences[1]
+        if len(fact.split()) > 25:
+            fact = headline(item).rstrip(".") + "."
+        qualifier = r"\b(?:podría|sería|rumor\w*|habría|posible|según|negocia\w*)\b"
+        if re.search(qualifier, headline(item)+" "+sentences[0], re.I) and not re.search(qualifier, fact, re.I):
+            return ""
+    script = hook + " " + fact
+    return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
