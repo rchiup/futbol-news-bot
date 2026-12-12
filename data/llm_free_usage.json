@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 15,
+      "attempts": 32,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -20,7 +20,8 @@
         3045,
         2692,
         2061,
-        2932
+        2932,
+        1834
       ],
       "quality": [
         100,
@@ -32,6 +33,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -204,7 +206,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -238,6 +239,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -319,52 +321,6 @@
     }
   },
   "cache": {
-    "8dccc3a11526d12e7d395d77": {
-      "at": 1796821552,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jamie O'Hara insta a Manchester United a gastar en fichajes",
-        "caption": "Jamie O'Hara, exmediocampista del Manchester United, ha pedido al club que inicie una mega compra de jugadores en enero. El exjugador señaló a Antonio Rudiger, Morgan Gibbs-White, Richarlison y Adam Wharton como fichajes prioritarios para reforzar una defensa que ha sido calificada de “atroz” esta temporada. Según la información, el presupuesto de Mauricio Pochettino ronda los 50 millones de libras, lo que genera dudas entre la afición sobre la viabilidad de adquirir a los capitanes de Nottingham Forest y Crystal Palace. Mientras algunos hinchas apoyan la idea de inyectar liderazgo inmediato, otros temen que el gasto supere la capacidad financiera del club.",
-        "visual_subject": "Jamie O'Hara",
-        "personas": [
-          "Jamie O'Hara",
-          "Antonio Rudiger",
-          "Morgan Gibbs-White",
-          "Richarlison",
-          "Adam Wharton",
-          "Mauricio Pochettino",
-          "Ashley Young",
-          "David Raum",
-          "Luke Shaw",
-          "Joshua Zirkzee",
-          "Lisandro Martinez",
-          "Noussair Mazraoui",
-          "Calvin Bassey",
-          "Nathan Collins",
-          "Jacobo Ramon"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Real Madrid",
-          "Nottingham Forest",
-          "Crystal Palace",
-          "Tottenham Hotspur",
-          "Fulham",
-          "Brentford",
-          "Como",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Madrid",
-          "Nottingham"
-        ]
-      }
-    },
     "3424b07930ddbc96c980e921": {
       "at": 1796823668,
       "provider": "groq",
@@ -4992,6 +4948,22 @@
           "Premier League",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "261f4751262eeb3f9b6b8495": {
+      "at": 1797081073,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca festeja Día Mundial del Hincha",
+        "caption": "El club argentino celebra este sábado el Día Mundial del Hincha de Boca en la Bombonera. El festejo es para socios y no socios y comienza desde el mediodía.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
