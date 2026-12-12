@@ -13,14 +13,20 @@ def settings():
         raise ValueError("Invalid Meta version")
     return token, user, "https://graph.facebook.com/" + version
 
+class GraphError(RuntimeError):
+    def __init__(self, code):
+        self.code = code if isinstance(code, int) else 0
+        super().__init__(f"graph_{self.code}")
+
+
 def checked(response):
     if response.status_code >= 400:
         try:
             error = response.json().get("error", {})
             print("[FACEBOOK] Graph HTTP", response.status_code, "code", error.get("code"), "subcode", error.get("error_subcode"))
         except (ValueError, AttributeError):
-            pass
-        raise RuntimeError("Facebook Graph request rejected")
+            error = {}
+        raise GraphError(error.get("code"))
     return response.json()
 
 def page_access(session=requests):
@@ -61,9 +67,11 @@ def refresh(item, access, session=requests):
         status = video.get("status") or {}
         phase = status.get("publishing_phase") or {}
         url = video.get("permalink_url") or ""
-        if phase.get("status") == "complete" and phase.get("publish_status") == "published" and urlsplit(url).hostname in {"www.facebook.com","facebook.com","m.facebook.com","fb.watch"}:
+        if url.startswith("/") and not url.startswith("//"):
+            url = "https://www.facebook.com" + url
+        if phase.get("status") in {"complete", "completed"} and urlsplit(url).scheme == "https" and phase.get("publish_status") == "published" and urlsplit(url).hostname in {"www.facebook.com","facebook.com","m.facebook.com","fb.watch"}:
             item.update(direct_facebook_status="published", direct_facebook_url=url)
-        elif phase.get("status") == "error" or status.get("video_status") == "error":
+        elif phase.get("publish_status") == "error" or phase.get("status") == "error" or status.get("video_status") == "error":
             item["direct_facebook_status"] = "failed"
         else:
             item["direct_facebook_status"] = "processing"
@@ -78,6 +86,7 @@ def submit(item, url, caption, access, persist, session=requests):
         print("[FACEBOOK] Invalid hosted video URL")
         return
     root, headers = access
+    stage = "start"
     item["direct_facebook_status"] = "submitting"
     persist()
     try:
@@ -89,9 +98,11 @@ def submit(item, url, caption, access, persist, session=requests):
             raise RuntimeError("Invalid upload session")
         item["direct_facebook_id"] = video_id
         persist()
+        stage = "upload"
         uploaded = checked(session.post(upload, headers={"Authorization": headers["Authorization"].replace("Bearer ", "OAuth ", 1), "file_url": url}, timeout=60))
         if uploaded.get("success") is not True:
             raise RuntimeError("Upload not confirmed")
+        stage = "finish"
         finish = checked(session.post(root + "/" + PAGE_ID + "/video_reels",
             data={"upload_phase":"finish","video_id":video_id,"video_state":"PUBLISHED","description":caption[:2000]},
             headers=headers, timeout=30))
@@ -100,8 +111,11 @@ def submit(item, url, caption, access, persist, session=requests):
         item["direct_facebook_status"] = "processing"
         refresh(item, access, session)
     except (requests.RequestException, ValueError, TypeError, RuntimeError) as exc:
-        item["direct_facebook_status"] = "check_required"
-        item["direct_facebook_error"] = type(exc).__name__
-        print("[FACEBOOK] Delivery requires verification; no automatic duplicate")
+        # Only finish can make a Reel public. Never resend after an ambiguous finish.
+        status = "check_required" if stage == "finish" else "rejected"
+        reason = str(exc) if isinstance(exc, GraphError) else type(exc).__name__
+        item.update(direct_facebook_status=status, direct_facebook_error=reason,
+                    direct_facebook_stage=stage)
+        print("[FACEBOOK]", stage, status, reason)
     finally:
         persist()

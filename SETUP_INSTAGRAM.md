@@ -108,3 +108,12 @@ intentar publicaciones fallidas sin revisar Instagram primero: podrían haber
 sido publicadas pese a una respuesta de error.
 
 La calidad editorial y los derechos de uso de imágenes son críticos.
+
+## Renovar Facebook e Instagram juntos desde el PC
+
+1. En https://developers.facebook.com/apps/2665797190605001/ verifica que futnews tenga el caso de uso de administración de páginas con pages_manage_posts.
+2. En https://developers.facebook.com/tools/explorer/ elige futnews y genera un **token de usuario** con pages_show_list, pages_read_engagement, pages_manage_posts, instagram_basic, instagram_content_publish e instagram_manage_insights. Autoriza Chaofelicevich para Facebook y Chiu Store para el Instagram conectado.
+3. Desde el repositorio actualizado, con Python 3 y GitHub CLI autenticado mediante `gh auth login`, ejecuta `python renew_meta.py`. Ingresa el token de usuario y la clave de la app de Configuración básica en los campos ocultos del terminal. No los pegues en issues, chats o comandos.
+4. El programa intercambia el token con Meta y valida ambas páginas antes de actualizar FB_PAGE_ACCESS_TOKEN e IG_ACCESS_TOKEN mediante GitHub CLI. Si falla el segundo guardado, corrige el acceso y vuelve a ejecutar. Comprueba los dos mensajes de actualización y luego los resultados en Football News Engine. Solo una publicación con confirmación de Meta demuestra que el envío funcionó.
+
+Referencia de Meta https://developers.facebook.com/documentation/facebook-login/guides/access-tokens/get-long-lived

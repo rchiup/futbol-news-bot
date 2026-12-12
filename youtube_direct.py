@@ -27,6 +27,9 @@ def log_error(stage, exc):
                 reasons += [error.get("status", "")]
         except (ValueError, TypeError, AttributeError):
             pass
+    if "invalid_grant" in reasons:
+        cooldown.defer("youtube_direct", minutes=30)
+        print("::warning::Renew YOUTUBE_TOKEN_JSON. Google rejected the refresh token.")
     # Only short machine-readable identifiers, never URLs, tokens or raw bodies.
     safe = [x for x in reasons if isinstance(x, str) and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,63}", x)]
     print("[YOUTUBE DIRECT] stage="+stage+" http="+str(status)+" reasons="+",".join(safe)+" exception="+type(exc).__name__)
@@ -117,7 +120,7 @@ def submit(item, url, caption, session=requests, persist=None):
 
 def refresh(item, session=requests):
     identifier=item.get("direct_youtube_id")
-    if not configured() or not identifier or item.get("direct_youtube_status") in ("failed","rejected","private") or (item.get("direct_youtube_status")=="published" and item.get("direct_youtube_url")):
+    if not configured() or not cooldown.available("youtube_direct") or not identifier or item.get("direct_youtube_status") in ("failed","rejected","private") or (item.get("direct_youtube_status")=="published" and item.get("direct_youtube_url")):
         return
     try:
         token=access_token(session)

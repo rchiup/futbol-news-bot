@@ -83,6 +83,9 @@ def available_instagram_slots(session=requests, fallback_slots: int = 0) -> int:
         print(f"[META] Account publishing quota: {usage}/{total}; remaining {remaining}")
         return remaining
     except (requests.RequestException, ValueError, TypeError, KeyError, IndexError) as exc:
+        if getattr(getattr(exc, "response", None), "status_code", None) == 401:
+            print("::warning::Instagram authentication rejected. Renew IG_ACCESS_TOKEN.")
+            return 0
         print(f"[META] Publishing quota unavailable; conservative fallback: {type(exc).__name__}")
         return max(0, fallback_slots)
 
