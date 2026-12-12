@@ -2,11 +2,10 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 56,
-      "success": 32,
+      "attempts": 57,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        2760,
         2368,
         3303,
         5472,
@@ -35,11 +34,11 @@
         2711,
         2577,
         2435,
-        4319
+        4319,
+        2772
       ],
       "quality": [
         100,
-        100,
         85,
         85,
         100,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 24,
       "last_error": "content_rejected"
@@ -236,7 +236,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -271,6 +270,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -355,25 +355,6 @@
     }
   },
   "cache": {
-    "c59f2006519984f865b09b1e": {
-      "at": 1796858499,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal y Bayern deben trabajar para clasificar",
-        "caption": "Con solo dos jornadas de la fase de grupos por delante, la clasificación para los octavos de final de la Champions League comienza a definirse. El Arsenal y el Bayern Munich tienen trabajo por hacer para asegurar su paso a la siguiente ronda. La clasificación dependerá de los resultados de los próximos partidos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "b965c5e682d775d884ecc39c": {
       "at": 1796858522,
       "provider": "cloudflare",
@@ -5014,6 +4995,29 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "03467fcf324a186c45cc49ba": {
+      "at": 1797103271,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tapia y Coello remontan en Premier Padel Finals",
+        "caption": "Tapia y Coello salvaron tres match points para avanzar a la final del Premier Padel Finals. Los N°1 remontaron un partidazo ante Franco Stupaczuk y Jon Sanz por 7-5, 3-6 y 7-5. Buscarán conquistar su 15° título de la temporada en Barcelona.",
+        "visual_subject": "Tapia y Coello",
+        "personas": [
+          "Tapia",
+          "Coello",
+          "Franco Stupaczuk",
+          "Jon Sanz"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier Padel Finals"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
       }
     }
   }
