@@ -41,6 +41,7 @@ import editor_approval
 import publish_cooldowns
 from quality_gate import score_error, photo_safe, identity_error, sports_topic, certainty_error, copy_error, DOPING, norm
 import buffer_publish
+import twitter_buffer
 from growth import append_promotion
 from news_novelty import duplicate_reason, novelty_priority, same_story
 
@@ -1187,11 +1188,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 break
 
     # Independent clocks, verified account limits and shared video rendering.
-    if session is None and os.getenv("ENABLE_PUBLISH","").lower()=="true" and os.getenv("AUTO_APPROVE","").lower()=="true" and os.getenv("ENABLE_REELS","").lower()=="true":
+    if session is None and os.getenv("ENABLE_PUBLISH","").lower()=="true" and os.getenv("AUTO_APPROVE","").lower()=="true":
+        video_enabled = os.getenv("ENABLE_REELS","").lower()=="true"
         from publisher import upload_public_video
         import youtube_direct
         direct_enabled = youtube_direct.configured() and os.getenv("YOUTUBE_DIRECT_ENABLED","").lower()=="true"
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if (delivery_scheduler.tiktok_due(queue, reference) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         # Explicitly requested recovery: Buffer rejected this post before sending.
         messi = next((x for x in queue if x.get("id")=="manual-messi-mls-20261127"), None)
         messi_date = parse_iso((messi or {}).get("published_at", ""))
@@ -1206,7 +1208,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             due_platforms = [p for p in due_platforms if p!="youtube"]
         import facebook_direct
         fb_access = None
-        if os.getenv("FACEBOOK_DIRECT_ENABLED", "").lower() == "true":
+        if video_enabled and os.getenv("FACEBOOK_DIRECT_ENABLED", "").lower() == "true":
             fb_access = facebook_direct.probe()
             if fb_access:
                 for previous in reversed(queue):
@@ -1216,7 +1218,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                         break
                 if delivery_scheduler.due(queue, "facebook", reference, 60):
                     due_platforms.append("facebook")
-        print("[CROSSPOST] Available video destinations: "+str(due_platforms))
+        if twitter_buffer.due(queue, reference):
+            due_platforms.append("twitter")
+        print("[CROSSPOST] Available destinations: "+str(due_platforms))
         short_renders = 0
         for candidate in sorted(queue,key=lambda x:(editor_approval.approved(x,due_platforms),audience_order(x,reference)),reverse=True):
             if not due_platforms:
@@ -1242,6 +1246,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 and same_story(candidate, other, reference) for other in reversed(queue))]
             if not destinations:
                 continue
+            if "twitter" in destinations:
+                destinations.remove("twitter")
+                if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
+                    tweet = twitter_buffer.compose(candidate)
+                    if tweet and twitter_buffer.due(queue, reference):
+                        twitter_buffer.submit(candidate, tweet, reference, lambda: save_queue(queue))
+                        due_platforms.remove("twitter")
             if "tiktok" in destinations:
                 destinations.remove("tiktok")
                 if short_renders < 3 and platform_strategy.tiktok_script(candidate):

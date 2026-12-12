@@ -19,7 +19,7 @@ def verification_due(queue, reference, available, limit=2):
     """Rotate read-only checks across all submissions, including finals missing a URL."""
     pending = []
     for row in queue:
-        for platform in PLATFORMS:
+        for platform in (*PLATFORMS, "twitter"):
             for provider in PROVIDERS:
                 field = f"{provider}_{platform}"
                 if not row.get(field + "_id") or not available(provider):
