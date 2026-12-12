@@ -2,15 +2,17 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2799,
         2643,
-        2760
+        2760,
+        2368
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -114,7 +116,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -150,6 +151,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -232,33 +234,6 @@
     }
   },
   "cache": {
-    "b87d968d74c9fd71bffa8e56": {
-      "at": 1796809303,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool podría vender a Szoboszlai al Real Madrid",
-        "caption": "Dominik Szoboszlai podría dejar Liverpool para unirse al Real Madrid en enero si el equipo inglés logra fichar a sus objetivos. Szoboszlai ha tenido un rendimiento irregular en Liverpool, especialmente en su posición en el mediocampo. El entrenador Andoni Iraola defiende al jugador, argumentando que la crítica es normal en los grandes clubes cuando no se obtienen buenos resultados. Mientras tanto, se informa que el Real Madrid está interesado en fichar a Szoboszlai y que Liverpool podría vender si encuentra un reemplazo adecuado, como el mediocampista de Monaco Lamine Camara.",
-        "visual_subject": "Dominik Szoboszlai",
-        "personas": [
-          "Dominik Szoboszlai",
-          "Andoni Iraola",
-          "Lamine Camara"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Real Madrid",
-          "Monaco",
-          "Chelsea",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "b3f77d1e4c05b2ffcfcabb48": {
       "at": 1796809655,
       "provider": "cloudflare",
@@ -4895,6 +4870,26 @@
         "clubes": [
           "Spurs",
           "Celtics"
+        ],
+        "competicion": [
+          "NBA Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "b507f444f90717cc18c73f70": {
+      "at": 1797052893,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "De'Aaron Fox se lesiona el tendón de hamstrings",
+        "caption": "De'Aaron Fox, guardia de los Spurs, salió del partido por lesión en el tercer cuarto. La lesión en el tendón de hamstrings derecho lo dejó fuera del juego de campeonato de la NBA Cup.",
+        "visual_subject": "De'Aaron Fox",
+        "personas": [
+          "De'Aaron Fox"
+        ],
+        "clubes": [
+          "Spurs"
         ],
         "competicion": [
           "NBA Cup"
