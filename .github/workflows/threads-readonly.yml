@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Read profile only
+      - name: Check both profiles without publishing
         env:
           PAGE_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: |
