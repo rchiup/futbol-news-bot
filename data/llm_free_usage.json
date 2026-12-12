@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
-      "success": 27,
+      "attempts": 50,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -32,7 +32,8 @@
         2585,
         3164,
         3472,
-        4034
+        4034,
+        4580
       ],
       "quality": [
         100,
@@ -61,7 +62,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 22,
       "last_error": "content_rejected"
@@ -129,7 +131,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -227,7 +229,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -264,7 +265,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -345,30 +347,6 @@
     }
   },
   "cache": {
-    "285fae7c97d51bcad1f3580c": {
-      "at": 1796836940,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "FIFA obliga a federaciones a destinar 30% del fondo a jugadoras",
-        "caption": "FIFA anunció que exigirá a las federaciones participantes en la próxima Copa Mundial Femenina que repartan al menos el 30 % del premio total a sus jugadoras. El fondo estimado asciende a 220 millones de dólares, con un pot garantizado de al menos 73 millones para las futbolistas, y la medida se decidirá en el Consejo de Doha la próxima semana. Mientras la US Soccer Federation ya entrega el 80 % de los ingresos a sus selecciones, otras federaciones podrían ver reducido su margen, lo que ha generado críticas sobre la equidad del reparto. La defensora inglesa Lucy Bronze pidió a FIFA liderar la igualdad salarial, recordando la brecha con el premio masculino de 511 millones. Además, FIFA se comprometió a reinvertir todas las ganancias del torneo en el desarrollo del fútbol femenino.",
-        "visual_subject": "",
-        "personas": [
-          "Jill Ellis",
-          "Lucy Bronze",
-          "Mauricio Pochettino",
-          "Emma Hayes"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Women's World Cup"
-        ],
-        "ciudad": [
-          "Doha",
-          "Brasil"
-        ]
-      }
-    },
     "03d9b3d5760cf13b7a9a76b4": {
       "at": 1796837631,
       "provider": "groq",
@@ -4980,6 +4958,49 @@
         ],
         "ciudad": [
           "London"
+        ]
+      }
+    },
+    "1133ccc858a13c9d1c3687e6": {
+      "at": 1797096560,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool y Leeds empatan sin goles",
+        "caption": "Liverpool y Leeds igualaron sin goles en Anfield, con James Trafford realizando varias paradas clave para evitar la victoria de los locales. El portero de Leeds fue fundamental en la segunda mitad, cuando Liverpool mejoró su juego y tuvo varias oportunidades de marcar. La falta de efectividad en el ataque y la solidez defensiva de Leeds permitieron a los visitantes llevarse un punto de Anfield.",
+        "visual_subject": "James Trafford",
+        "personas": [
+          "James Trafford",
+          "Andoni Iraola",
+          "Daniel Farke",
+          "Stuart Attwell",
+          "Dominic Calvert-Lewin",
+          "Jayden Bogle",
+          "Ethan Ampadu",
+          "Ao Tanaka",
+          "Alexander Isak",
+          "Virgil van Dijk",
+          "Alexis Mac Allister",
+          "Bradley Barcola",
+          "Ronald Araujo",
+          "Jeremy Jacquet",
+          "Florian Wirtz",
+          "Tarik Muharemovic",
+          "Harry Wilson",
+          "Alisson",
+          "Joe Gomez",
+          "Victor Muñoz",
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Leeds"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
         ]
       }
     }
