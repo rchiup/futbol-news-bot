@@ -35,3 +35,8 @@ def observe(provider,response,now=None):
 def observe_exception(provider,exc):
     response=getattr(exc,"response",None)
     return observe(provider,response) if response is not None else False
+
+
+def defer(provider, minutes):
+    if available(provider):
+        _state[provider] = (datetime.now(timezone.utc) + timedelta(minutes=minutes)).isoformat()
