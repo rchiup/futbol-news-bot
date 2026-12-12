@@ -1234,7 +1234,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not editor_approval.allowed(item,"instagram",reference,approval_synced) or not audience_allowed(item,("instagram",)):
                 continue
             if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
-                if not format_due(queue, reference, "image", 60) or not format_due(queue, reference, "reel", 60):
+                if not format_due(queue, reference, "image", 12) or not format_due(queue, reference, "reel", 12):
                     continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):

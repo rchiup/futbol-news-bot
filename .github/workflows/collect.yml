@@ -111,7 +111,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID }}
           ENABLE_REELS: ${{ vars.ENABLE_REELS || 'true' }}
-          REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.4' }}
+          REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.8' }}
           REEL_MIN_GAP_MINUTES: ${{ vars.REEL_MIN_GAP_MINUTES || '8' }}
           PIPER_MODEL: /home/runner/.cache/chao-piper/es_MX-ald-medium.onnx
           KOKORO_DIR: /home/runner/.cache/chao-kokoro
@@ -133,7 +133,7 @@ jobs:
           ENABLE_AI_ART: 'false'
           AI_ART_MAX_PER_RUN: '2'
           AI_ART_MAX_DAILY: '24' # Free daily Cloudflare Neurons cap still applies
-          MAX_POSTS_PER_DAY: '12'
+          MAX_POSTS_PER_DAY: '48'
           REQUIRE_PHOTO: 'false' # prefer verified photos; original editorial graphics are the safe fallback
           REQUIRE_SUBJECT_PHOTO: 'false'
           MAX_PER_SOURCE_6H: '6'
