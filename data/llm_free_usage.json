@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
+      "attempts": 30,
       "success": 14,
       "failures": 0,
       "latencies_ms": [
@@ -37,30 +37,31 @@
         100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 15,
-      "success": 2,
+      "attempts": 16,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2550,
-        2325
+        2325,
+        2463
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -99,7 +100,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -152,7 +154,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -185,6 +186,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -270,27 +272,6 @@
     }
   },
   "cache": {
-    "a79715161147a8eb22ab42f7": {
-      "at": 1796819851,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Martín Palermo elogia a Merentiel, Valencia y Bareiro",
-        "caption": "Martín Palermo destacó a Merentiel, Valencia y Bareiro, valorando sus características. Sobre Bareiro, dijo que lo quiere siempre en su equipo. Los jugadores mencionados son parte de Boca Juniors, equipo que Palermo conoce bien. La competencia a la que se refiere es muy grande, según el Titán.",
-        "visual_subject": "Martín Palermo",
-        "personas": [
-          "Martín Palermo",
-          "Merentiel",
-          "Valencia",
-          "Bareiro"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8dccc3a11526d12e7d395d77": {
       "at": 1796821552,
       "provider": "groq",
@@ -4941,6 +4922,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "37d0d10d66455a58c6ddd424": {
+      "at": 1797076041,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Erling Haaland rechaza jugar en Championship si el City desciende",
+        "caption": "Erling Haaland, delantero del Manchester City, habría declarado que no quiere permanecer en el Etihad si el club cae al Championship, según varios reportes. Los informes indican que su entorno ya contempla un posible traspaso al Barcelona, pues el noruego considera que jugar fuera de la Premier League sería un retroceso en su carrera.",
+        "visual_subject": "Erling Haaland",
+        "personas": [
+          "Erling Haaland",
+          "Raphinha"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Barcelona"
+        ]
       }
     }
   }
