@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 9,
+      "attempts": 16,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -14,7 +14,8 @@
         5472,
         2813,
         2288,
-        3278
+        3278,
+        2963
       ],
       "quality": [
         100,
@@ -25,7 +26,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -145,7 +147,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -179,6 +180,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -260,22 +262,6 @@
     }
   },
   "cache": {
-    "ecd786b52ae8288a2818e43d": {
-      "at": 1796816175,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lionel Messi tiene su propia muñeca Barbie",
-        "caption": "Lionel Messi, el famoso futbolista, ahora tiene su propia muñeca Barbie. Según ESPN, esta novedosa muñeca permite a los fanáticos tener a su ídolo en casa de una manera diferente. La noticia ha generado interés entre los seguidores del deporte.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "59b4082c75b23cbaf011074e": {
       "at": 1796816369,
       "provider": "cloudflare",
@@ -4944,6 +4930,26 @@
           "La Liga",
           " Mundial"
         ],
+        "ciudad": []
+      }
+    },
+    "680746020995c12fae9932bc": {
+      "at": 1797065492,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rüdiger es objetivo de Manchester United y Chelsea",
+        "caption": "Antonio Rüdiger, defensor del Real Madrid, es buscado por Manchester United y Chelsea, según informes de transferencia. La lucha por su fichaje podría ser intensa entre estos dos clubes ingleses. ESPN reporta que ambos equipos están interesados en el jugador.",
+        "visual_subject": "Antonio Rüdiger",
+        "personas": [
+          "Antonio Rüdiger"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Chelsea",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
