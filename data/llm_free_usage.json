@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 10,
+      "attempts": 30,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -86,11 +86,13 @@
         2913,
         2682,
         1762,
-        2934
+        2934,
+        2680
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -151,7 +153,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -190,6 +191,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -363,27 +365,6 @@
     }
   },
   "cache": {
-    "d7e421947580f5b83c0e90e0": {
-      "at": 1796858784,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Maximilian Beier lidera la remontada de Borussia Dortmund ante Inter",
-        "caption": "Maximilian Beier anotó en el quinto minuto de descuento para sellar el triunfo 2-1 de Borussia Dortmund sobre Inter en la Champions League. El equipo alemán revirtió el marcador inicial de Federico Dimarco gracias a un penal convertido por Serhou Guirassy en la segunda mitad. Con este resultado, el conjunto italiano pierde terreno en la fase de liga, mientras que los locales consolidan su rendimiento en casa tras un encuentro disputado hasta el final.",
-        "visual_subject": "Maximilian Beier",
-        "personas": [
-          "Maximilian Beier",
-          "Federico Dimarco",
-          "Serhou Guirassy"
-        ],
-        "clubes": [
-          "Borussia Dortmund",
-          "Inter"
-        ],
-        "competicion": "Champions League",
-        "ciudad": ""
-      }
-    },
     "f21a6aefb20199350950c502": {
       "at": 1796858805,
       "provider": "openrouter",
@@ -5017,6 +4998,35 @@
         ],
         "ciudad": [
           "Málaga"
+        ]
+      }
+    },
+    "b28f057f7230553aaf4b019b": {
+      "at": 1797107720,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United descarta a Rayan Ait‑Nouri y apunta a Alejandro Balde",
+        "caption": "Manchester United ha decidido no fichar a Rayan Ait‑Nouri y mantiene abiertas las conversaciones con el Barcelona para adquirir a Alejandro Balde. Según Football365, el club catalán exigiría unos €40 millones por el lateral español, mientras United busca reforzar su defensa tras una temporada que los dejó en zona de descenso.",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Rayan Ait‑Nouri",
+          "Dean Jones",
+          "Jorge Mendes",
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Barcelona",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Barcelona"
         ]
       }
     }
