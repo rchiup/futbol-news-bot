@@ -136,6 +136,10 @@ def hot_hook(item):
         return "¿Quién se lleva la culpa?" if margin == 1 else "¿Baile o puro resultado?"
     if re.search(r"\b(?:podría|sería|rumor\w*|habría|posible|interés|negocia\w*)\b", text, re.I):
         return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso", h, re.I) else ""
+    if re.search(r"día (?:mundial )?del hincha de boca", text, re.I):
+        return "¿Qué partido te hizo hincha de Boca?"
+    if re.search(r"hinchas de River", text, re.I) and re.search(r"equipo ideal|once ideal|11 más votado", text, re.I):
+        return "¿A quién pondrías sí o sí de titular en River?"
     for pattern, question in (
         (r"penal(?:ti)? (?:polémico|discutido|cuestionado)", "¿Penal o regalo del año?"),
         (r"arbitraje|árbitro|var polémico|polémica con el var", "¿Error arbitral o excusa barata?"),
