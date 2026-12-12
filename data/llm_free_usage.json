@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 12,
+      "attempts": 33,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -88,11 +88,13 @@
         1762,
         2934,
         2680,
-        2881
+        2881,
+        1938
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -157,7 +159,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -196,7 +197,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -369,22 +371,6 @@
     }
   },
   "cache": {
-    "54d5187021f7441cc01a7834": {
-      "at": 1796858807,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Conmebol confirma fecha del sorteo de la fase 1 de la Libertadores",
-        "caption": "Conmebol confirmó la fecha del sorteo de la fase 1 del certamen continental 2027, según anunció la organización La Gloria Eterna. El sorteo definirá los emparejamientos de las etapas preliminares y los clubes argentinos se mostraron atentos a la información. Aunque no se reveló el día exacto, la confirmación permite a los equipos planificar sus plantillas y logística para la próxima campaña.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "d1e3d6c5c7aeb174cf8af269": {
       "at": 1796858813,
       "provider": "groq",
@@ -5039,6 +5025,23 @@
         "ciudad": [
           "París"
         ]
+      }
+    },
+    "0743fd1616a382cd7a347d82": {
+      "at": 1797110227,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "VAR vuelve a ser el centro del debate en el empate City-Chelsea",
+        "caption": "El VAR volvió a ser protagonista en el frenético empate entre Manchester City y Chelsea. Los cinco goles del segundo tiempo pusieron a prueba la revisión de decisiones, reavivando la polémica sobre su aplicación.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
