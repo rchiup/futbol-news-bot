@@ -23,7 +23,7 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 USER_AGENT = "ChaoFelicevichFootballBot/2.0 (educational automated newsroom; GitHub rchiup/futbol-news-bot)"
 ALLOWED_LICENSES = {"cc0", "public domain", "public domain mark"}
-ATTRIBUTION_LICENSES = {"cc by 4.0", "cc by 3.0", "cc by 2.0",
+ATTRIBUTION_LICENSES = {"cc by 4.0", "cc by 3.0", "cc by 2.0", "cc by 2.5", "cc by sa 2.5",
                         "cc by sa 4.0", "cc by sa 3.0", "cc by sa 2.0"}
 FOOTBALL_DESCRIPTIONS = ("football", "soccer", "futbolista", "fútbol", "footballer",
                          "football manager", "football coach", "futebolista")
@@ -52,7 +52,7 @@ def _get_json(session, endpoint: str, params: dict) -> dict:
     return response.json()
 
 
-def _check_commons_file(subject: str, qid: str, filename: str, session=requests) -> dict | None:
+def _check_commons_file(subject: str, qid: str, filename: str, session=requests, *, free_index=False) -> dict | None:
     """Check the exact Commons file's machine-readable metadata and credits."""
     if not filename or len(filename) > 200 or "/" in filename or "|" in filename:
         return None
@@ -66,10 +66,23 @@ def _check_commons_file(subject: str, qid: str, filename: str, session=requests)
             license_name = str(meta.get("LicenseShortName", {}).get("value", "")).strip().lower()
             license_url = str(meta.get("LicenseUrl", {}).get("value", ""))
             rights = str(meta.get("Copyrighted", {}).get("value", "")).strip().lower()
+            inferred = []
+            license_url = license_url.strip().replace("http://creativecommons.org/", "https://creativecommons.org/")
+            match = re.fullmatch(r"https://creativecommons.org/licenses/(by(?:-sa)?)/(2[.]0|2[.]5|3[.]0|4[.]0)/?", license_url)
+            if not license_name and match:
+                license_name = "cc " + match[1] + " " + match[2]
+                inferred.append("name_from_url")
+            if match:
+                license_url = license_url.rstrip("/") + "/"
             normalized_license = re.sub(r"\s+", " ", license_name.replace("-", " ").replace("_", " "))
             public_domain = normalized_license in ALLOWED_LICENSES
             credited = normalized_license in ATTRIBUTION_LICENSES
-            if not (public_domain or credited):
+            indexed = (free_index and not license_name and not license_url and rights in {"", "0", "false"}
+                       and not any(meta.get(k,{}).get("value") for k in ("Restrictions","Permission","UsageTerms","License")))
+            if indexed:
+                inferred.append("free_index")
+                license_name = "unspecified"
+            if not (public_domain or credited or indexed):
                 continue
             artist_html = str(meta.get("Artist", {}).get("value", ""))
             artist = " ".join(unescape(re.sub(r"<[^>]+>", " ", artist_html)).split())[:95]
@@ -79,9 +92,13 @@ def _check_commons_file(subject: str, qid: str, filename: str, session=requests)
                 version = normalized_license.split()[-1]
                 if len(artist) < 3:
                     continue
-                if not license_url.startswith(f"https://creativecommons.org/licenses/{expected}/{version}/"):
+                canonical = f"https://creativecommons.org/licenses/{expected}/{version}/"
+                if not license_url:
+                    license_url = canonical
+                    inferred.append("url_from_name")
+                if not license_url.startswith(canonical):
                     continue
-            elif normalized_license != "cc0" and rights not in {"false", "0"}:
+            elif normalized_license != "cc0" and rights not in {"", "false", "0"}:
                 continue
             if record.get("mime", "") not in {"image/jpeg", "image/png", "image/webp"}:
                 continue
@@ -91,11 +108,11 @@ def _check_commons_file(subject: str, qid: str, filename: str, session=requests)
             if not url.startswith("https://upload.wikimedia.org/"):
                 continue
             return {
-                "subject": subject, "wikidata_id": qid,
+                "subject": subject, "wikidata_id": qid, "inferred_metadata": inferred,
                 "image_url": url, "license": license_name,
                 "license_url": license_url, "commons_filename": filename,
-                "photographer": artist if credited else "",
-                "credit_required": credited, "share_alike": share_alike,
+                "photographer": artist if credited or indexed else "",
+                "credit_required": credited or indexed, "share_alike": share_alike,
                 "width": int(record.get("width", 0)), "height": int(record.get("height", 0)),
                 "file_page": "https://commons.wikimedia.org/wiki/File:" + quote(filename.replace(" ", "_")),
             }
@@ -162,6 +179,8 @@ def photo_attribution(info: dict | None) -> str:
     license_name = str(info.get("license", "")).strip().upper()
     page = str(info.get("file_page", "")).strip()
     license_url = str(info.get("license_url", "")).strip()
+    if indexed_free(info):
+        return "📷 Foto de archivo: " + (author or "Wikimedia Commons") + " · recorte y edición. " + page
     if not author or not (page.startswith("https://commons.wikimedia.org/wiki/File:") or
                           page.startswith("https://www.flickr.com/photos/")):
         raise ValueError("Licensed photo is missing attribution details")
@@ -173,10 +192,20 @@ def photo_attribution(info: dict | None) -> str:
     return f"📷 Foto: {author} · {license_name} · {provider} (recorte y edición). {page} · {license_url}{extra}"
 
 
+def indexed_free(info):
+    return (info.get("license") == "unspecified" and "free_index" in info.get("inferred_metadata", [])
+            and info.get("photo_provider") in {"Wikipedia es", "Wikipedia en"}
+            and info.get("credit_required") and not info.get("license_url")
+            and str(info.get("image_url")).startswith("https://upload.wikimedia.org/wikipedia/commons/")
+            and str(info.get("file_page")).startswith("https://commons.wikimedia.org/wiki/File:"))
+
+
 def reusable_rights(info):
     if not isinstance(info, dict):
         return False
     license_name = " ".join(str(info.get("license") or "").lower().replace("-", " ").split())
+    if indexed_free(info):
+        return True
     if license_name in ALLOWED_LICENSES | {"pdm"}:
         return bool(info.get("file_page"))
     if license_name not in ATTRIBUTION_LICENSES or not info.get("credit_required"):
@@ -196,6 +225,8 @@ def photo_attribution_compact(info: dict | None) -> str:
     """
     if not info or not info.get("credit_required"):
         return ""
+    if indexed_free(info):
+        return photo_attribution(info)
     # Validate and retain the full rights trail instead of simply dropping it.
     photo_attribution(info)
     author = " ".join(str(info.get("photographer", "")).split())
