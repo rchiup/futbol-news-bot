@@ -1,0 +1,35 @@
+name: Threads read-only auth check
+on:
+  push:
+    branches: [codex/threads-readonly-1212]
+permissions: {}
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Read profile only
+        env:
+          PAGE_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, http.client
+          token = os.environ.get("PAGE_TOKEN", "").strip()
+          if not token:
+              print("CHECK missing secret")
+              raise SystemExit()
+          for host, path, label in [
+              ("graph.facebook.com","/v27.0/me?fields=id","Facebook"),
+              ("graph.threads.net","/v1.0/me?fields=id,username","Threads")]:
+              try:
+                  conn = http.client.HTTPSConnection(host, timeout=15)
+                  conn.request("GET", path, headers={"Authorization":"Bearer "+token})
+                  r = conn.getresponse()
+                  body = json.loads(r.read())
+                  code = (body.get("error") or {}).get("code")
+                  ok = r.status == 200 and bool(body.get("id"))
+                  match = body.get("id")=="1610063538850706" if label=="Facebook" else str(body.get("username","")).lower()=="chaofelicevich"
+                  print("CHECK", label, r.status, "error", code if type(code)==int else "-", "valid",ok,"expected",match)
+              except Exception as exc:
+                  print("CHECK",label,type(exc).__name__)
+          PY
