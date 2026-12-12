@@ -6,8 +6,10 @@ import re
 from urllib.parse import urlparse
 import requests
 import publish_cooldowns as cooldown
+from platform_strategy import youtube_title
 
 API = "https://www.googleapis.com"
+
 def configured():
     return bool(os.getenv("YOUTUBE_TOKEN_JSON", "").strip())
 
@@ -63,7 +65,7 @@ def submit(item, url, caption, session=requests, persist=None):
                 raise ValueError("video too large")
         if not data:
             raise ValueError("empty video")
-        title = (str(item.get("headline") or "Noticias deportivas")[:91]+" #Shorts")[:100]
+        title = youtube_title(item)
         metadata = {"snippet":{"title":title,"description":caption[:4900],"categoryId":"17"},
                     "status":{"privacyStatus":"public","selfDeclaredMadeForKids":False}}
         stage = "upload_init"

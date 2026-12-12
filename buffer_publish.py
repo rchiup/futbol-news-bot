@@ -3,8 +3,10 @@ import json
 import os
 import requests
 import publish_cooldowns as cooldown
+from platform_strategy import youtube_title
 
 _resolved_channel = None
+
 
 def configured():
     return bool(os.getenv("BUFFER_API_KEY","").strip())
@@ -138,7 +140,7 @@ def buffer_youtube(item, video_url, caption, session=requests, persist=None):
     if persist:
         persist()
     literal = lambda v: json.dumps(v, ensure_ascii=False)
-    title = (str(item.get("headline") or "Noticias deportivas")[:91] + " #Shorts")[:100]
+    title = youtube_title(item)
     query = """mutation { createPost(input: {
       text: %s channelId: %s schedulingType: automatic mode: shareNow
       aiAssisted: true needsApproval: false

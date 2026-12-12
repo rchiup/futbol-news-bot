@@ -170,14 +170,14 @@ def audience_focus(item):
     """
     t = norm(" ".join(str(item.get(k) or "") for k in ("title", "headline")))
     female = re.search(r"\b(?:futbol femenino|seleccion femenina|femenin[oa]s?|women|womens|women s|wsl|nwsl|liga f|femeni|feminino)\b", t)
-    youth = re.search(r"\b(?:sub ?(?:15|17|19|20|21|23)|under ?(?:17|19|20|21|23)|u(?:17|19|20|21|23)|juvenil)\b", t)
+    youth = re.search(r"\b(?:sub ?(?:15|17|19|20|21|23)|under ?(?:17|19|20|21|23)|u(?:17|19|20|21|23)|juvenil|reservas?|torneo proyeccion)\b", t)
     if female or youth or str(item.get("sport") or "FUTBOL").upper() not in {"FUTBOL", "FOOTBALL", "SOCCER"}:
         return 0
     chile = re.search(r"\b(?:colo colo|universidad de chile|universidad catolica|la roja|seleccion chilena|futbol chileno|campeonato nacional|cobreloa|coquimbo unido|ohiggins|o higgins|huachipato|palestino|union espanola|alexis sanchez|arturo vidal|pellegrini|felicevich|dario osorio|erick pulgar|marcelino nunez|ben brereton|gary medel|eduardo vargas|claudio bravo)\b", t)
     argentina = re.search(r"\b(?:boca(?: juniors)?|river plate|river|racing club|san lorenzo|velez|estudiantes de la plata|rosario central|newell s|seleccion argentina|futbol argentino|scaloni|messi|di maria|julian alvarez|lautaro martinez|dibu martinez|carlos tevez|barros schelotto|riquelme|gallardo)\b", t)
     global_team = re.search(r"\b(?:real madrid|barcelona|barca|manchester united|manchester city|liverpool|arsenal|chelsea|tottenham|bayern|psg|paris saint germain|juventus|inter milan|ac milan|atletico de madrid|atletico madrid|flamengo|palmeiras|corinthians|santos|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|jorginho|kimmich)\b", t)
     tournament = re.search(r"\b(?:libertadores|champions league|mundial|world cup|copa america|sudamericana|premier league|clasico|superclasico)\b", t)
-    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol\w*|gan\w*|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record)\b", t)
+    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|cuestion\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol(?:es|azo|azos)?|gan(?:a|an|o|aron|ador|adora)|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record)\b", t)
     if item.get("fixture_final"):
         label = item.get("competition_label", "")
         return 100 if label in {"Liga Argentina", "Copa Argentina"} else 90 if label == "Liga Chilena" else 80
@@ -198,15 +198,23 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
     priority = audience_priority(item)
     if editor_approval.approved(item, platforms) or item.get("manual_requested"):
         return True
-    # Apply the growth experiment to automatic selection for Instagram/TikTok.
-    # Preserve the existing broader YouTube policy and independent approvals.
-    if "youtube" not in platforms:
-        return audience_focus(item) >= 60
+    if len(platforms) == 1:
+        return audience_focus(item) >= 60 and story_weight(item) >= 0
+    # Broader discovery for the editor board only.
     return (audience_focus(item) >= 60 or priority >= 25
             or (priority >= 20 and item.get("score", 0) >= MIN_PUBLISH_SCORE and sports_topic(item)))
 
+
+def story_weight(item):
+    text = norm(str(item.get("headline") or item.get("title") or ""))
+    if re.search(r"\b(?:donde ver|a que hora|minuto a minuto|en vivo|horarios|watch live)\b", text):
+        return -1
+    stakes = bool(re.search(r"\b(?:arbitraje|var|expulsion|penal|remontada|elimina\w*|clasifica\w*|campeon|superclasico|goleada|cuestiona|critica)\b", text))
+    return int(stakes) + int(bool(item.get("fixture_final")))
+
+
 def audience_order(item, reference):
-    return (editor_approval.approved(item), bool(item.get("fixture_final")), audience_focus(item),
+    return (editor_approval.approved(item), story_weight(item), audience_focus(item),
             audience_priority(item), novelty_priority(item, reference))
 
 
@@ -522,7 +530,7 @@ def ai_messages(item: dict) -> list[dict]:
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
         "Incluye nombre y apellido o club. Nada telegráfico ('Pep rechaza selección italiana' está MAL; "
         "'Guardiola descarta dirigir a Italia, pero no cierra la puerta' está BIEN). Sin mayúsculas sostenidas, sin emojis, sin signos de exclamación.\n"
-        "CAPTION: 3 a 5 frases informativas, idealmente 280 a 550 caracteres, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
+        "CAPTION: 2 o 3 frases, idealmente 160 a 300 caracteres. Una sola noticia por pieza. En la segunda frase aporta el dato que cambia la lectura del titular. Conserva atribución y contexto aunque requieran más espacio, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
@@ -1123,7 +1131,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         from publisher import upload_public_video
         import youtube_direct
         direct_enabled = youtube_direct.configured() and os.getenv("YOUTUBE_DIRECT_ENABLED","").lower()=="true"
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference,15) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60"))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         # Explicitly requested recovery: Buffer rejected this post before sending.
         messi = next((x for x in queue if x.get("id")=="manual-messi-mls-20261127"), None)
         messi_date = parse_iso((messi or {}).get("published_at", ""))
@@ -1211,7 +1219,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
     if publish_requested and not missing and in_posting_window:
         from publisher import publish_image, available_instagram_slots
         remaining_meta_slots = available_instagram_slots(fallback_slots=max(0, 40 - rolling_post_count(queue, reference)))
-        allowed_this_run = min(posts_per_run, remaining_meta_slots, max(0, POSTS_PER_DAY - rolling_post_count(queue, reference)))
+        allowed_this_run = min(int(os.getenv("IG_RUN_CAP", "1")), posts_per_run, remaining_meta_slots, max(0, POSTS_PER_DAY - rolling_post_count(queue, reference)))
         # Novelty and recency outrank a saved portrait; never publish the
         # same protagonist again just because their news came via another feed.
         already_posted = [x for x in queue if x.get("status") == "published"]
@@ -1225,6 +1233,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 continue
             if not editor_approval.allowed(item,"instagram",reference,approval_synced) or not audience_allowed(item,("instagram",)):
                 continue
+            if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
+                if not format_due(queue, reference, "image", 60) or not format_due(queue, reference, "reel", 60):
+                    continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
                 break

@@ -42,7 +42,7 @@ ACCENT = (205, 255, 75)
 INK = (8, 13, 22)
 ASSETS = Path(__file__).resolve().parent / "assets" / "fonts"
 HANDLE = os.getenv("BRAND_HANDLE", "@chaofelicevich")
-QUALITY_VERSION = 3
+QUALITY_VERSION = 4
 
 
 # ---------------------------------------------------------------- text ----
@@ -149,14 +149,17 @@ def layout_words(draw, words, fnt, limit):
 
 def tag_for(item) -> str:
     text = " ".join(str(item.get(k) or "") for k in ("headline", "title", "caption")).lower()
-    for pattern, label in ((r"\b(?:var|penal|polémic|expuls|árbitr)", "POLÉMICA"),
+    if item.get("fixture_final"):
+        return "RESULTADO FINAL"
+    for pattern, label in ((r"\b(?:var\b|penal\b|arbitraje|árbitr)", "ARBITRAJE"),
+                           (r"\bexpuls", "EXPULSIÓN"),
                            (r"\b(?:fichaje|traspaso|ficha|renueva|contrato)", "MERCADO"),
-                           (r"\b(?:lesi[oó]n|lesionad|baja)", "LESIÓN"),
-                           (r"\b(?:campe[oó]n|t[ií]tulo|corona)", "CAMPEÓN"),
+                           (r"\b(?:lesi[oó]n|lesionad)", "LESIÓN"),
+                           (r"\b(?:campe[oó]n\b|t[ií]tulo\b|corona\b)", "TÍTULO"),
                            (r"\b(?:la roja|chilen|colo[- ]colo|universidad de chile|alexis|vidal)", "CHILE")):
         if re.search(pattern, text):
             return label
-    return "ÚLTIMA HORA"
+    return "FÚTBOL" if item.get("sport","FUTBOL") == "FUTBOL" else "DEPORTES"
 
 
 # -------------------------------------------------------------- layers ----
@@ -177,10 +180,6 @@ def background(cover, item) -> Image.Image:
         big = display_font(420)
         for row in range(4):
             d.text((-60 - (seed % 200) + row * 90, 260 + row * 520), sport, font=big, fill=(18, 32, 48))
-        if item.get("match_result") and cover and Path(cover).exists():
-            with Image.open(cover) as src:
-                panel = ImageOps.contain(src.convert("RGB"), (int(bw * .8), int(bh * .45)))
-                im.paste(panel, ((bw - panel.width) // 2, int(bh * .2)))
     shade = Image.new("RGBA", (bw, bh))
     sd = ImageDraw.Draw(shade)
     for y in range(bh):
@@ -200,22 +199,37 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     d.text((SAFE_LEFT + 76, SAFE_TOP + 6), brand, font=ui_font(30), fill="white")
     d.text((SAFE_LEFT + 76, SAFE_TOP + 40), str(item.get("sport") or "DEPORTES").upper(), font=ui_font(22, "Bold"), fill=ACCENT)
 
+    teams = item.get("match_result")
+    if item.get("fixture_final") and teams and len(teams) == 2:
+        # Stay clear of the caption area; keep the score visible across cuts.
+        left, right = teams
+        score = f"{left['score']}  –  {right['score']}"
+        d.rounded_rectangle((SAFE_LEFT, 364, SAFE_RIGHT, 657), 28, fill=(5, 12, 23, 234))
+        d.text((501, 508), score, anchor="mm", font=display_font(116), fill=ACCENT)
+        for x, team in ((212, left), (790, right)):
+            name = str(team.get("abbr") or team["name"]).upper()
+            size = 74
+            while size > 12 and d.textlength(name, font=display_font(size)) > 240:
+                size -= 2
+            d.text((x, 508), name, anchor="mm", font=display_font(size), fill="white")
+
     shown = re.sub(r"[,;:]$", "", chunk.strip())  # a dangling comma reads like a typo on screen
     words = shown.upper().split()
     marks = highlights(shown)
     limit = SAFE_RIGHT - SAFE_LEFT
     size = 150 if hook else 118
-    while size > 64:
+    while size > 28:
         fnt = display_font(size)
         lines = layout_words(d, words, fnt, limit)
-        if len(lines) <= (3 if hook else 3):
+        if len(lines) <= 3 and all(d.textlength(" ".join(w for w, _ in line), font=fnt) <= limit - 8 for line in lines):
             break
         size -= 4
     fnt = display_font(size)
     lines = layout_words(d, words, fnt, limit)
-    line_h = int(size * 1.08)
+    line_h = max(int(size * 1.12), fnt.getbbox("ÁÉÍÓÚÑjg")[3] + 6)
     block_h = line_h * len(lines)
     y = int((SAFE_BOTTOM + 760) / 2 - block_h / 2) if not hook else 820
+    y = min(y, SAFE_BOTTOM - 142 - block_h)
     if hook:
         tag = tag_for(item)
         tw = d.textlength(tag, font=ui_font(34))
@@ -236,9 +250,12 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_LEFT + (SAFE_RIGHT - SAFE_LEFT) * (index + 1) / count, bar_y + 8), radius=4, fill=ACCENT)
     if index == count - 1:
         question = debate_question(item)
-        cta = question or "Síguenos para más"
-        d.text((SAFE_LEFT, bar_y + 34), cta.upper() if not question else cta, font=ui_font(36), fill="white")
-        d.text((SAFE_LEFT, bar_y + 86), HANDLE, font=ui_font(28, "SemiBold"), fill=ACCENT)
+        if question:
+            for size in range(36, 19, -2):
+                face = ui_font(size)
+                if d.textlength(question, font=face) <= limit - 10:
+                    d.text((SAFE_LEFT, bar_y - 72), question, font=face, fill=ACCENT)
+                    break
     return layer
 
 
@@ -278,6 +295,7 @@ def command(args, timeout=90, input_text=None):
 
 def spoken_text(text):
     """Latin American pronunciation overrides; never modify displayed captions."""
+    text = re.sub(r"(?<![\w-])(\d{1,2})-(\d{1,2})(?![\w-])", r"\1 a \2", text)
     names = {"PSV": "pe ese ve", "VAR": "var", "FIFA": "fifa", "UEFA": "uefa", "FC": "efe ce"}
     return re.sub(r"\b(?:PSV|VAR|FIFA|UEFA|FC)\b", lambda m: names[m.group(0)], text)
 
@@ -396,9 +414,11 @@ def render(item, cover, destination, brand):
             rendered_frames += frames
             mode = MOTIONS[(seed + i) % len(MOTIONS)] if i else "zoom_in"
             mp4 = root / f"s{i}.mp4"
+            transition = "" if i == 0 else ",fade=in:st=0:d=0.06:alpha=1"
+            offset = "0" if i == 0 else "max(0,20-t*300)"
             graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"
-                     f"[1:v]format=rgba,fade=in:st=0:d=0.06:alpha=1[fg];"
-                     f"[bg][fg]overlay=x=0:y='max(0,36-t*360)':format=auto,format=yuv420p[v]")
+                     f"[1:v]format=rgba{transition}[fg];"
+                     f"[bg][fg]overlay=x=0:y='{offset}':format=auto,format=yuv420p[v]")
             command(["ffmpeg", "-y", "-v", "error", "-i", str(bg_path), "-loop", "1", "-i", str(fg),
                      "-filter_complex", graph, "-map", "[v]", "-frames:v", str(frames), "-r", str(FPS),
                      "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-threads", "2", str(mp4)],

@@ -53,7 +53,7 @@ class ReelTests(unittest.TestCase):
                 output=reels.render(item,cover,Path(tmp)/"reel.mp4","CHAO FELICEVICH")
             self.assertGreater(output.stat().st_size,1000)
         q=item["reel_quality"]
-        self.assertEqual(q["version"],3)
+        self.assertEqual(q["version"],4)
         self.assertGreater(q["mean_db"],-40)
         self.assertEqual(" ".join(spoken)," ".join(reels.narration(item)))  # one TTS call per caption beat
         self.assertEqual(len(q["caption_bounds_s"]),len(reels.narration(item))+1)

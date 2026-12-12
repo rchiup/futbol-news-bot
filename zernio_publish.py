@@ -2,8 +2,10 @@
 import os
 import requests
 import publish_cooldowns as cooldown
+from platform_strategy import youtube_title
 
 BASE = "https://zernio.com/api/v1"
+
 
 def submit(item, platform, url, caption, session=requests, persist=None):
     key = os.getenv("ZERNIO_API_KEY", "").strip()
@@ -33,7 +35,7 @@ def submit(item, platform, url, caption, session=requests, persist=None):
     body = {"content":caption[:2100 if platform=="tiktok" else 4900],
             "mediaItems":[{"type":"video","url":url}],"platforms":[entry],"publishNow":True}
     if platform=="youtube":
-        entry["platformSpecificData"]={"title":(str(item.get("headline") or "Noticias deportivas")[:91]+" #Shorts")[:100],
+        entry["platformSpecificData"]={"title":youtube_title(item),
             "visibility":"public","madeForKids":False,"categoryId":"17"}
     else:
         body["tiktokSettings"]={"privacy_level":"PUBLIC_TO_EVERYONE","allow_comment":True,
