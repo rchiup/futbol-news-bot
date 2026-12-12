@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 36,
-      "success": 15,
+      "attempts": 38,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -91,7 +91,8 @@
         2881,
         1938,
         2998,
-        2577
+        2577,
+        2849
       ],
       "quality": [
         100,
@@ -108,21 +109,24 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         960,
         2053,
-        1004
+        1004,
+        960
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -165,8 +169,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -204,6 +206,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -212,7 +216,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -250,6 +253,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -377,53 +381,6 @@
     }
   },
   "cache": {
-    "584babc83471c3bc088c43ff": {
-      "at": 1796859813,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Otamendi confirmado y Ponzio lidera el probable 11 de River contra Central",
-        "caption": "Otamendi está confirmado en la defensa y Ponzio volverá a titular en el probable once de River para la final del Clausura frente a Central. El técnico mantendrá el equipo que goleó a Independiente en la semifinal del sábado, aunque no descarta ajustes tácticos puntuales. La alineación se publica como pista antes del duelo decisivo del torneo.",
-        "visual_subject": "Otamendi",
-        "personas": [
-          "Otamendi",
-          "Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
-    "7e805352fc22e622b337077c": {
-      "at": 1796860020,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool es criticado por ceder dos goles tardíos ante Porto",
-        "caption": "Liverpool perdió 1-2 ante el Porto en la fase de grupos de la Champions League y fue duramente cuestionado por analistas. Stephen Warnock, Nedum Onuoha y Rory Smith señalaron que el equipo cedió dos goles en los últimos minutos, evidenciando falta de concentración y problemas defensivos. El gol de Porto en el minuto 85 y el de la prórroga dejaron al conjunto inglés sin opciones de remontada, lo que alimenta el debate sobre la dirección táctica de Jürgen Klopp. La derrota pone en entredicho la capacidad del Liverpool para controlar partidos clave y genera críticas entre la afición y la prensa.",
-        "visual_subject": "",
-        "personas": [
-          "Stephen Warnock",
-          "Nedum Onuoha",
-          "Rory Smith"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "e009a421e1900b863fde6ea6": {
       "at": 1796860115,
       "provider": "gemini",
@@ -5000,6 +4957,48 @@
           "LaLiga"
         ],
         "ciudad": []
+      }
+    },
+    "f07107af6850a5ce6b9b0717": {
+      "at": 1797112628,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Leyendas de River se reúnen en un palco para la final",
+        "caption": "Ubaldo Fillol, Norberto Alonso y Enzo Pérez encabezaron la comitiva de figuras históricas que viajó a La Plata para alentar al equipo ante Rosario Central. La presencia de los ídolos en el estadio Único buscó respaldar al plantel en la definición por el título.",
+        "visual_subject": "Enzo Pérez",
+        "personas": [
+          "Ubaldo Fillol",
+          "Norberto Alonso",
+          "Enzo Pérez"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": "Final de torneo",
+        "ciudad": "La Plata"
+      }
+    },
+    "767166abb8b5c73f744b8701": {
+      "at": 1797112630,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River y Central critican el césped en la final del Clausura",
+        "caption": "River Plate y Central Córdoba criticaron el pésimo estado del césped del Estadio Único de La Plata antes de la final del Clausura. El deteriorado terreno de juego llamó la atención de todos en la previa, según informó Olé Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Central Córdoba"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
