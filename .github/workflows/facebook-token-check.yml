@@ -1,0 +1,42 @@
+name: Facebook token check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/facebook-token-check.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Verify Facebook Page token without publishing
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: 'v27.0'
+        run: |
+          python - <<'PY'
+          import facebook_direct as fb
+          import requests
+          token, user, root = fb.settings()
+          if user:
+              try:
+                  r = requests.get(root + "/me/permissions", headers={"Authorization": "Bearer " + user}, timeout=15)
+                  data = fb.checked(r)
+                  granted = {p.get("permission") for p in data.get("data", []) if p.get("status") == "granted"}
+                  for name in ("pages_show_list", "pages_manage_posts", "pages_read_engagement", "read_insights"):
+                      print(name + ": " + ("granted" if name in granted else "not granted"))
+              except Exception:
+                  print("User token permissions could not be read")
+          access = fb.probe()
+          if not access:
+              raise SystemExit("FAIL: Target page token or identity unavailable")
+          print("PASS: Facebook page access verified; no content published")
+          PY
