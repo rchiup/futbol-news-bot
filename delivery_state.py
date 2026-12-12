@@ -18,7 +18,7 @@ import json
 import sys
 from pathlib import Path
 
-PLATFORMS = ("instagram", "tiktok", "youtube", "facebook")
+PLATFORMS = ("instagram", "tiktok", "youtube", "facebook", "twitter")
 PROVIDERS = ("direct", "zernio", "buffer")  # direct = official YouTube Data API upload
 LIFECYCLE = ("queued", "rendering", "ready", "sending", "accepted", "processing",
              "published", "rejected", "verify_pending", "quota_exhausted", "not_attempted")

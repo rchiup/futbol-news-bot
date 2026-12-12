@@ -178,7 +178,7 @@ def build(root=ROOT, now=None):
     reason_rows = "".join(f"<tr><td>{e(k)}</td><td>{v}</td></tr>" for k, v in reasons.most_common(12))
 
     def link(r):
-        for p in ("tiktok", "youtube"):
+        for p in ("tiktok", "youtube", "facebook", "twitter"):
             url = delivery_state.public_url(r, p)
             if url and url.startswith("https://"):
                 yield f'<a href="{e(url)}" rel="noopener">{p}</a>'
@@ -251,16 +251,16 @@ svg{{width:100%;max-width:720px;height:auto}}.b-reel{{fill:var(--acc)}}.b-img{{f
 <section><h2>Calendario de partidos importantes</h2><p id="fixture-updated" class="na">Consultando calendario…</p><div id="fixture-list"></div></section></main><script>
 (function(){{
 const repo='rchiup/futbol-news-bot', api='https://api.github.com/repos/'+repo, board=document.getElementById('editor-board'), info=document.getElementById('editor-refresh'), tabs=document.getElementById('editor-tabs'), feedback=document.getElementById('editor-feedback'), field=document.getElementById('editor-token');
-const channels=['youtube','instagram','tiktok'], names={{youtube:'YouTube Shorts',instagram:'Instagram',tiktok:'TikTok'}};
+const channels=['youtube','instagram','tiktok','facebook','twitter'], names={{youtube:'YouTube Shorts',instagram:'Instagram',tiktok:'TikTok',facebook:'Facebook',twitter:'X / Twitter'}};
 let token='', selected='youtube', rows=[], optimistic=new Map(), busy=false, view='pending';
 function el(tag,text,parent,cls){{const x=document.createElement(tag);if(text)x.textContent=text;if(cls)x.className=cls;parent.appendChild(x);return x;}}
 function headers(t){{return {{Authorization:'Bearer '+t,Accept:'application/vnd.github+json','Content-Type':'application/json'}};}}
-function submitted(row,p){{return !['not_attempted','queued','ready'].includes(row.delivery[p]);}}
+function submitted(row,p){{return !['not_attempted','queued','ready'].includes(row.delivery[p] || "not_attempted");}}
 const stateNames={{published:'Publicada',accepted:'Aceptada por el proveedor',sending:'En envío',processing:'En procesamiento',verify_pending:'Pendiente de verificación',rejected:'Error de entrega',quota_exhausted:'Cuota agotada'}};
 function decisionFor(row,p){{const remote=(row.editor_decisions||{{}})[p], local=optimistic.get(row.id+':'+p);return local&&(!remote||local.issue>remote.issue)?local:remote;}}
 function pendingFor(row,p){{return !submitted(row,p)&&!decisionFor(row,p);}}
 function visibleFor(row,p){{return view==='pending'?pendingFor(row,p):view==='decided'?Boolean(decisionFor(row,p))&&!submitted(row,p):submitted(row,p);}}
-function applyIssues(issues){{for(const item of issues){{if(item.pull_request||item.user?.login?.toLowerCase()!=='rchiup')continue;const match=String(item.title||'').match(/^EDITOR (approve|reject) (instagram|youtube|tiktok|all) ([A-Za-z0-9_-]+)$/);if(!match)continue;const [,action,p,id]=match;for(const c of p==='all'?channels:[p]){{const key=id+':'+c,previous=optimistic.get(key);if(!previous||item.number>previous.issue)optimistic.set(key,{{action,issue:item.number}});}}}}}}
+function applyIssues(issues){{for(const item of issues){{if(item.pull_request||item.user?.login?.toLowerCase()!=='rchiup')continue;const match=String(item.title||'').match(/^EDITOR (approve|reject) (instagram|youtube|tiktok|facebook|twitter|all) ([A-Za-z0-9_-]+)$/);if(!match)continue;const [,action,p,id]=match;for(const c of p==='all'?channels:[p]){{const key=id+':'+c,previous=optimistic.get(key);if(!previous||item.number>previous.issue)optimistic.set(key,{{action,issue:item.number}});}}}}}}
 async function syncIssues(){{for(let page=1;page<=10;page++){{const response=await fetch(api+'/issues?state=all&creator=rchiup&since='+encodeURIComponent(new Date(Date.now()-3*86400000).toISOString())+'&sort=created&direction=desc&per_page=100&page='+page,{{headers:token?headers(token):{{Accept:'application/vnd.github+json'}},cache:'no-store'}});if(!response.ok)throw Error('Issues HTTP '+response.status);const data=await response.json();applyIssues(data);if(data.length<100)break;}}}}
 function plain(s){{return String(s||'').replace(/https?:\\/\\/\\S+/g,'').replace(/\\s+/g,' ').trim();}}
 function summary(row){{const text=plain(row.caption||row.description||row.headline||row.title);const pieces=text.match(/[^.!?]+[.!?]+(?:\\s|$)|[^.!?]+$/g)||[text];return pieces.slice(0,2).join(' ').trim().slice(0,280);}}
