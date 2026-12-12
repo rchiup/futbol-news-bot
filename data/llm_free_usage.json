@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 16,
+      "attempts": 39,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -92,11 +92,13 @@
         1938,
         2998,
         2577,
-        2849
+        2849,
+        1909
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -169,7 +171,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -208,6 +209,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -381,25 +383,6 @@
     }
   },
   "cache": {
-    "e009a421e1900b863fde6ea6": {
-      "at": 1796860115,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jorge Almirón recupera a un volante clave para la final ante River",
-        "caption": "Jorge Almirón cuenta con el regreso de un mediocampista fundamental en Rosario Central a pocos días de la definición del Torneo Clausura. El entrenador argentino recupera a una pieza trascendental en su esquema táctico tras superar sus problemas físicos. Esta vuelta al equipo titular entrega una alternativa necesaria para enfrentar el duelo decisivo contra River Plate.",
-        "visual_subject": "Jorge Almirón",
-        "personas": [
-          "Jorge Almirón"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "River Plate"
-        ],
-        "competicion": "Torneo Clausura",
-        "ciudad": "Rosario"
-      }
-    },
     "f2c09012199389e5be0d284e": {
       "at": 1796860421,
       "provider": "groq",
@@ -4999,6 +4982,26 @@
         "ciudad": [
           "La Plata"
         ]
+      }
+    },
+    "8b18f746bb238f9494d4076b": {
+      "at": 1797113252,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mamelodi Sundowns sorprende a Palmeiras y avanza a final contra PSG",
+        "caption": "Mamelodi Sundowns, campeón africano, eliminó a Palmeiras en la tanda de penales y se clasificó para la final de la Intercontinental Cup. El triunfo, considerado una gran sorpresa, coloca al equipo sudafricano frente a Paris Saint‑Germain en la gran final.",
+        "visual_subject": "Mamelodi Sundowns",
+        "personas": [],
+        "clubes": [
+          "Mamelodi Sundowns",
+          "Palmeiras",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Intercontinental Cup"
+        ],
+        "ciudad": []
       }
     }
   }
