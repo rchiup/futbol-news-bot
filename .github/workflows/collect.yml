@@ -110,7 +110,7 @@ jobs:
           BUFFER_YOUTUBE_CHANNEL_ID: "6b062ce18541f09ecb948793"
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ENABLE_TWITTER: ${{ vars.ENABLE_TWITTER || 'true' }}
-          BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID || '6b0628b08541f09ecb943a14' }}
           ENABLE_REELS: ${{ vars.ENABLE_REELS || 'true' }}
           REEL_TARGET_SHARE: ${{ vars.REEL_TARGET_SHARE || '0.8' }}
           REEL_MIN_GAP_MINUTES: ${{ vars.REEL_MIN_GAP_MINUTES || '8' }}

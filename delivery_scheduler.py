@@ -27,8 +27,16 @@ def verification_due(queue, reference, available, limit=2):
                 state = provider_state(row, platform, provider)
                 if state in {"published", "quota_exhausted", "rejected"} or row.get(field + "_status") == "private":
                     continue
-                checked = timestamp(row.get(field + "_checked_at") or row.get(platform + "_attempt_at")
-                                    or row.get("crosspost_attempt_at"))
+                attempted = timestamp(row.get(platform + "_attempt_at") or row.get("crosspost_attempt_at")
+                                      or row.get("posted_at") or row.get("published_at"))
+                previous = timestamp(row.get(field + "_checked_at"))
+                if provider in {"buffer", "zernio"}:
+                    # Historical submissions stay recorded, never resubmitted.
+                    if not attempted or reference - attempted > timedelta(hours=48):
+                        continue
+                    if previous and reference - previous < timedelta(hours=6):
+                        continue
+                checked = previous or attempted
                 if checked and reference - checked < timedelta(minutes=30):
                     continue
                 pending.append((checked or datetime.min.replace(tzinfo=timezone.utc), row, provider, platform))

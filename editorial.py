@@ -1034,14 +1034,22 @@ def run(reference: datetime | None = None, session=None) -> dict:
     if session is None and os.getenv("ENABLE_PUBLISH", "").lower()=="true":
         import zernio_publish
         import youtube_direct
+        if buffer_publish.configured():
+            publish_cooldowns.recheck_buffer(reference, buffer_publish.quota_available)
         providers = {"zernio": zernio_publish, "buffer": buffer_publish}
         def can_poll(provider):
             if provider == "direct":
                 return youtube_direct.configured() and publish_cooldowns.available("youtube_direct")
+            if provider == "buffer" and not publish_cooldowns.available("buffer_poll"):
+                return False
             return publish_cooldowns.available(provider) and (
                 buffer_publish.configured() if provider == "buffer" else bool(os.getenv("ZERNIO_API_KEY")))
         for previous, provider, platform in delivery_scheduler.verification_due(queue, reference, can_poll):
+            if not can_poll(provider):
+                continue
             previous[f"{provider}_{platform}_checked_at"] = iso(reference)
+            if provider == "buffer":
+                publish_cooldowns.defer("buffer_poll", minutes=120)
             if provider == "direct":
                 youtube_direct.refresh(previous)
             else:

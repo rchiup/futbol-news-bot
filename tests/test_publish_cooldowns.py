@@ -18,3 +18,26 @@ class CooldownTests(unittest.TestCase):
         c.configure([{}])
         self.assertFalse(c.observe("buffer",Mock(status_code=200,headers={}),datetime.now(timezone.utc)))
         self.assertTrue(c.available("buffer"))
+
+    def test_restored_capacity_does_not_override_new_429(self):
+        now = datetime.now(timezone.utc)
+        queue = [{"provider_cooldowns":{"buffer":(now+timedelta(days=10)).isoformat()}}]
+        c.configure(queue)
+        check = Mock(return_value=True)
+        c.recheck_buffer(now, check)
+        self.assertTrue(c.available("buffer",now))
+        c.observe("buffer", Mock(status_code=429, headers={"Retry-After":"86400"}), now)
+        c.configure(queue)
+        c.recheck_buffer(now,check)
+        check.assert_called_once()
+        self.assertFalse(c.available("buffer",now))
+
+    def test_failed_probe_preserves_pause_across_runs(self):
+        now = datetime.now(timezone.utc)
+        queue = [{"provider_cooldowns":{"buffer":(now+timedelta(days=10)).isoformat()}}]
+        check = Mock(return_value=False)
+        for _ in range(2):
+            c.configure(queue)
+            c.recheck_buffer(now,check)
+        check.assert_called_once()
+        self.assertFalse(c.available("buffer",now))

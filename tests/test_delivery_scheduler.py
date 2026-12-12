@@ -24,3 +24,11 @@ class DeliveryTests(unittest.TestCase):
         self.assertTrue(item["buffer_youtube_url"].endswith("abc"))
     def test_errors(self):
         self.assertEqual(b.classify_error("The daily posting limit for this channel has been reached!"),"daily_limit")
+
+    def test_old_posts_do_not_drain_shared_quota(self):
+        now=datetime.now(timezone.utc)
+        rows=[{"buffer_twitter_id":str(i),"twitter_attempt_at":(now-timedelta(hours=h)).isoformat()}
+              for i,h in enumerate([500,9,1])]
+        rows[1]["buffer_twitter_checked_at"]=(now-timedelta(hours=2)).isoformat()
+        self.assertEqual(d.verification_due(rows,now,lambda _:True),[(rows[2],"buffer","twitter")])
+        self.assertFalse(d.pending_platform(rows[0],"twitter"))
