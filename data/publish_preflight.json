@@ -1,21 +1,28 @@
 {
-  "checked_at_utc": "2026-12-08T23:44:56.196890+00:00",
+  "checked_at_utc": "2026-12-12T06:04:55.372094+00:00",
   "read_only": true,
-  "account_match": true,
+  "account_match": null,
   "graph_ig_profile": {
-    "ok": true,
-    "username_matches": true
+    "ok": false,
+    "http": 401,
+    "meta_code": 190,
+    "meta_subcode": 463,
+    "error_type": "OAuthException"
   },
   "assigned_account": {
-    "ok": true,
-    "target_found": false,
-    "number_of_assigned_accounts": 0,
+    "ok": false,
+    "http": 401,
+    "meta_code": 190,
+    "meta_subcode": 463,
+    "error_type": "OAuthException",
     "not_required_for_user_token": true
   },
   "quota": {
-    "ok": true,
-    "quota_usage": 48,
-    "quota_total": 100
+    "ok": false,
+    "http": 401,
+    "meta_code": 190,
+    "meta_subcode": 463,
+    "error_type": "OAuthException"
   },
   "credentials_present": {
     "IG_USER_ID": true,
@@ -25,5 +32,5 @@
     "CLOUDINARY_API_SECRET": true,
     "GROQ_API_KEY": true
   },
-  "status": "ready"
+  "status": "publishing_auth_problem"
 }
