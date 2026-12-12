@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 20,
+      "attempts": 39,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -25,7 +25,9 @@
         2486,
         4247,
         3166,
-        2121
+        2121,
+        3747,
+        4397
       ],
       "quality": [
         100,
@@ -47,7 +49,9 @@
         100,
         100,
         100,
-        100
+        100,
+        100,
+        85
       ],
       "rejections": 17,
       "last_error": "content_rejected"
@@ -209,8 +213,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -245,6 +247,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -329,47 +333,6 @@
     }
   },
   "cache": {
-    "4e2026973516b154537eca38": {
-      "at": 1796825347,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nadal descarta que Djokovic llegue a 25 Grand Slam",
-        "caption": "Rafael Nadal se refirió al futuro de Novak Djokovic y expresó su opinión sobre la posibilidad del serbio de ganar otro Grand Slam. Nadal afirmó que Djokovic no llegará a 25 títulos de Grand Slam. Además, habló sobre el retiro de Roger Federer y la carrera de Andy Murray, y recordó su propia trayectoria en el tenis.",
-        "visual_subject": "Rafael Nadal",
-        "personas": [
-          "Rafael Nadal",
-          "Novak Djokovic",
-          "Roger Federer",
-          "Andy Murray"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "b83025d99acda8f094d5effe": {
-      "at": 1796826239,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme y Arruabarrena presencian la final del Torneo Proyección",
-        "caption": "Riquelme y Arruabarrena asistieron a la final del Torneo Proyección en la cancha de Banfield. La atención se centró en ellos, destacados personajes del tricampeón del año. El evento se llevó a cabo el martes.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Banfield"
-        ],
-        "competicion": [
-          "Torneo Proyección"
-        ],
-        "ciudad": []
-      }
-    },
     "2f61fde06144fc660565697d": {
       "at": 1796827061,
       "provider": "cloudflare",
@@ -4950,6 +4913,66 @@
           "LaLiga"
         ],
         "ciudad": []
+      }
+    },
+    "23f2e8a07bd28efe5d6d8ce8": {
+      "at": 1797087546,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea golea a London City 5-1",
+        "caption": "Chelsea, líder de la WSL, demostró su superioridad al vencer a London City Lionesses por 5-1. El equipo de Stamford Bridge se impuso con goles de Alyssa Thompson, un autogol, Wieke Kaptein, Ellie Carpenter y Aggie Beever-Jones. London City solo pudo consolar con un gol de Alexia Putellas.",
+        "visual_subject": "Alyssa Thompson",
+        "personas": [
+          "Alyssa Thompson",
+          "Alexia Putellas",
+          "Lucy Bronze",
+          "Wieke Kaptein",
+          "Ellie Carpenter",
+          "Aggie Beever-Jones"
+        ],
+        "clubes": [
+          "Chelsea",
+          "London City Lionesses",
+          "Manchester City",
+          "Manchester United",
+          "Arsenal",
+          "Brighton"
+        ],
+        "competicion": [
+          "WSL"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "a949bc39884ebb215fd3b455": {
+      "at": 1797087551,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City evitó pagar hasta 58 millones de libras en impuestos",
+        "caption": "El club de fútbol inglés Manchester City habría evitado pagar entre 47 y 58 millones de libras en impuestos durante ocho temporadas, según un análisis de la thinktank Tax Policy Associates. Los pagos anuales de 10 millones de libras a los jugadores por 'derechos de imagen' fueron considerados como salarios disfrazados, lo que permitió al club ahorrar millones de libras en impuestos. La investigación se suma a las ya existentes sobre las finanzas del club, que enfrenta una apelación contra la decisión de la Premier League de sancionarlo por incumplir las reglas financieras.",
+        "visual_subject": "Manchester City",
+        "personas": [
+          "Andy Burnham",
+          "Dan Neidle",
+          "Roberto Mancini",
+          "Yaya Touré",
+          "Garry Cook",
+          "Khaldoon al-Mubarak",
+          "Sheikh Mansour"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
