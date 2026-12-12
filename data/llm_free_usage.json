@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
-      "success": 18,
+      "attempts": 42,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -94,11 +94,13 @@
         2577,
         2849,
         1909,
-        3027
+        3027,
+        1843
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -171,11 +173,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -214,7 +215,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -387,26 +389,6 @@
     }
   },
   "cache": {
-    "a23fa8d612704dc76e7878a5": {
-      "at": 1796861386,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Athletic Bilbao cuestiona al Real Madrid",
-        "caption": "El Athletic Bilbao apuntó duramente contra el Real Madrid luego de que el club merengue acusara que fueron perjudicados en el último encuentro por La Liga. El conjunto vasco indicó que el Real Madrid se esfuerza más en vencer a la Casa Blanca que al Barcelona. La declaración del Athletic Bilbao generó un debate sobre la grandeza de los clubes y cómo se mide. El Athletic Bilbao afirmó que la grandeza no se mide sólo por los títulos.",
-        "visual_subject": "Athletic Bilbao",
-        "personas": [],
-        "clubes": [
-          "Athletic Bilbao",
-          "Real Madrid",
-          "Barcelona"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
     "2680ac6f45ca0a9af9e9735e": {
       "at": 1796861648,
       "provider": "cloudflare",
@@ -5021,6 +5003,26 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "1f83fa5bb646a7da9aa9f6c7": {
+      "at": 1797118878,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Copetti ve anulado su gol por offside en la final del Clausura",
+        "caption": "Copetti, delantero de Rosario Central, vio anulado su gol de 1‑0 en la final del Clausura. El VAR tardó seis minutos en revisar y determinó que un leve desvío previo había puesto a su compañero en offside, decisión que generó polémica.",
+        "visual_subject": "Copetti",
+        "personas": [
+          "Copetti"
+        ],
+        "clubes": [
+          "Rosario Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
       }
     }
   }
