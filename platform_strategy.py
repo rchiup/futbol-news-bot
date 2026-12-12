@@ -180,3 +180,26 @@ def tiktok_script(item):
             return ""
     script = hook + " " + fact
     return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
+
+
+def discussion_text(item, caption=None):
+    """One grounded question. Keep full credits on Facebook, use standalone text on Threads."""
+    body = str(caption if caption is not None else item.get("caption") or "").strip()
+    if not body:
+        return ""
+    if caption is None and len(body) > 415:
+        # Don't truncate a qualification or quote to fit a short post.
+        return ""
+    question = hot_hook(item)
+    original = item.get("match_question")
+    if original and question and original in body:
+        body = body.replace(original, "").strip()
+    if "?" in body:
+        question = ""
+    if caption is None:
+        source = clean(item.get("source"))
+        credit = "\n\nFuente: " + source if source and "Datos: " not in body else ""
+        base = body + credit
+        result = body + ("\n\n" + question if question else "") + credit
+        return result if len(result) <= 500 else base if len(base) <= 500 else ""
+    return (question + "\n\n" if question else "") + body
