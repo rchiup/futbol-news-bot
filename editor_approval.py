@@ -4,8 +4,8 @@ import re
 from datetime import datetime, timedelta, timezone
 import requests
 
-PLATFORMS = ("instagram", "youtube", "tiktok")
-COMMAND = re.compile(r"^EDITOR (approve|reject) (instagram|youtube|tiktok|all) ([A-Za-z0-9_-]{1,100})$")
+PLATFORMS = ("instagram", "youtube", "tiktok", "facebook")
+COMMAND = re.compile(r"^EDITOR (approve|reject) (instagram|youtube|tiktok|facebook|all) ([A-Za-z0-9_-]{1,100})$")
 REPO = "rchiup/futbol-news-bot"
 OWNER = "rchiup"
 
