@@ -1,0 +1,39 @@
+name: Instagram readonly
+on: 
+  pull_request:
+    types: [opened]
+permissions: {}
+jobs:
+  check:
+    if: github.head_ref == 'codex/ig-fb-recheck-1212' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check account, permissions and quota
+        env:
+          TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG: ${{ secrets.IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import http.client,json,os
+          ig=os.environ["IG"].strip()
+          token=os.environ["TOKEN"].strip()
+          if not token or not ig.isdigit():
+              print("IGCHECK missing")
+              raise SystemExit()
+          for label,path in [("facebook","me?fields=id,name"),("profile",ig+"?fields=id,username"),("permissions","me/permissions"),("quota",ig+"/content_publishing_limit?fields=quota_usage"),("latest",ig+"/media?fields=timestamp&limit=1")]:
+              try:
+                  c=http.client.HTTPSConnection("graph.facebook.com",timeout=15)
+                  c.request("GET","/v27.0/"+path,headers={"Authorization":"Bearer "+(os.environ["FB"].strip() if label=="facebook" else token)})
+                  r=c.getresponse()
+                  d=json.loads(r.read())
+                  code=(d.get("error") or {}).get("code")
+                  data=d.get("data") or [{}]
+                  value={"facebook":str(d.get("id"))=="1610063538850706","profile":d.get("username","").lower()=="chaofelicevich" and str(d.get("id"))==ig,
+                     "permissions":any(x.get("permission")=="instagram_content_publish" and x.get("status")=="granted" for x in data),
+                     "quota":data[0].get("quota_usage"),"latest":data[0].get("timestamp")}[label]
+                  print("IGCHECK",label,r.status,code if type(code)==int else "-",value)
+              except Exception as e:
+                  print("IGCHECK",label,type(e).__name__)
+          PY
