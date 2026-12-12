@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 33,
-      "success": 13,
+      "attempts": 36,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -89,7 +89,9 @@
         2934,
         2680,
         2881,
-        1938
+        1938,
+        2998,
+        2577
       ],
       "quality": [
         100,
@@ -104,20 +106,24 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
         960,
-        2053
+        2053,
+        1004
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -159,9 +165,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -198,6 +201,9 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -205,7 +211,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -244,9 +249,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -371,115 +377,6 @@
     }
   },
   "cache": {
-    "d1e3d6c5c7aeb174cf8af269": {
-      "at": 1796858813,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal descarta a Vinicius Jr como objetivo de fichaje",
-        "caption": "Vinicius Jr, extremo del Real Madrid y la selección de Brasil, ha sido descartado por Arsenal como objetivo de fichaje. El club londinense anunció que buscará un nuevo extremo izquierdo en la ventana de enero, tras decidir no seguir persiguiendo al brasileño de 26 años. Mientras tanto, Manchester United está abierto a renovar a Harry Maguire, Lisandro Martínez y Luke Shaw, y el técnico del AC Milan, Rubén Amorim, busca superar al United fichando al lateral izquierdo David Raum. Otros rumores incluyen a Juventus por Rayan Ait‑Nouri y a Hull City por Alisson Santana.",
-        "visual_subject": "Vinicius Jr",
-        "personas": [
-          "Vinicius Jr",
-          "Harry Maguire",
-          "Lisandro Martínez",
-          "Luke Shaw",
-          "Rubén Amorim",
-          "David Raum",
-          "Rayan Ait‑Nouri",
-          "Tyrick Mitchell",
-          "Cristhian Mosquera",
-          "Dario Osorio",
-          "Lesley Ugochukwu",
-          "Antony",
-          "Alisson Santana",
-          "Marlon Gomes",
-          "Bruno Fernandes"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid",
-          "Manchester United",
-          "AC Milan",
-          "Juventus",
-          "Manchester City",
-          "Crystal Palace",
-          "Burnley",
-          "Everton",
-          "Galatasaray",
-          "Hull City",
-          "Shakhtar Donetsk",
-          "Newcastle",
-          "Real Betis",
-          "Lazio",
-          "Como",
-          "Fenerbahce",
-          "Inter Milan",
-          "Benfica",
-          "Saudi Pro League",
-          "RB Leipzig",
-          "Midtjylland"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A",
-          "Bundesliga",
-          "Saudi Pro League"
-        ],
-        "ciudad": []
-      }
-    },
-    "8e54376a4847847da7c561ec": {
-      "at": 1796858839,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Julian Ward es advertido por posible error de 31 millones de libras",
-        "caption": "Julian Ward, director deportivo de Liverpool, fue advertido por un posible error de 31 millones de libras tras la derrota ante Porto en Anfield. Trey Nyoni fue el mejor jugador en la cancha y Owen Hargreaves lo calificó de impecable, pero no pudo cubrir el mediocampo. Alexis Mac Allister fue culpable del empate de Pepe y Dominik Szoboszlai retrocedió en la jugada del gol del triunfo de Borja Sainz. Steven Gerrard había cuestionado tras la derrota ante Chelsea que Mac Allister y Szoboszlai sean la pareja ideal para todos los partidos.",
-        "visual_subject": "Julian Ward",
-        "personas": [
-          "Julian Ward",
-          "Trey Nyoni",
-          "Owen Hargreaves",
-          "Alexis Mac Allister",
-          "Dominik Szoboszlai",
-          "Pepe",
-          "Borja Sainz",
-          "Steven Gerrard"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "f94eec8a373a1d5f4de0f2c7": {
-      "at": 1796858840,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jugador de Boca busca definir su futuro tras finalizar su préstamo",
-        "caption": "El futbolista de Boca Juniors regresa al club tras completar una temporada a préstamo donde disputó 29 partidos y marcó tres goles. El jugador manifestó su intención de conversar con el técnico Rodolfo Arruabarrena para definir su continuidad en el plantel. Su retorno ofrece una alternativa necesaria para el entrenador, quien cuenta con pocas variantes en esa posición específica del campo de juego.",
-        "visual_subject": "Rodolfo Arruabarrena",
-        "personas": [
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Liga Profesional de Fútbol"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "584babc83471c3bc088c43ff": {
       "at": 1796859813,
       "provider": "groq",
@@ -5041,6 +4938,67 @@
           "Chelsea"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1b06d59fbac80b40f0a04325": {
+      "at": 1797111080,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Reglamento de AFA clasifica a Boca a un torneo de 2028",
+        "caption": "Boca Juniors aseguró su participación en una competencia internacional programada para 2028 debido a una particular interpretación de las bases de la AFA. El club ya contaba con cuatro clasificaciones confirmadas para copas de 2027 tras los títulos obtenidos durante esta temporada.",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "AFA"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    },
+    "8de0fd0feb54a6877a1035cb": {
+      "at": 1797111083,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Camioneros y Arsenal abren final del reducido de Primera B Metro",
+        "caption": "Camioneros recibirá a Arsenal este domingo en la final del reducido de la Primera B Metro, disputada por un cupo a la Primera Nacional. El encuentro definirá quién avanza al ascenso y genera gran expectativa entre los seguidores de ambos clubes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Camioneros",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Primera B Metro"
+        ],
+        "ciudad": []
+      }
+    },
+    "ac457a36cb387b1d85d19b88": {
+      "at": 1797111086,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona aplasta a Málaga 6-0 y amplía ventaja sobre el Real Madrid",
+        "caption": "Barcelona, bajo la dirección de Hansi Flick, goleó 6-0 a Málaga en la jornada final de la tabla. El triunfo mantiene al club catalán en la cima de LaLiga con una amplia ventaja sobre el Real Madrid, avivando el debate sobre la distancia que separa a ambos gigantes.",
+        "visual_subject": "Hansi Flick",
+        "personas": [
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Málaga",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
         "ciudad": []
       }
     }
