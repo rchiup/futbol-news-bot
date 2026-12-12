@@ -1204,6 +1204,18 @@ def run(reference: datetime | None = None, session=None) -> dict:
             print("[MESSI RECOVERY] Zernio outcome: "+outcome)
             save_queue(queue)
             due_platforms = [p for p in due_platforms if p!="youtube"]
+        import facebook_direct
+        fb_access = None
+        if os.getenv("FACEBOOK_DIRECT_ENABLED", "").lower() == "true":
+            fb_access = facebook_direct.probe()
+            if fb_access:
+                for previous in reversed(queue):
+                    if previous.get("direct_facebook_id") and previous.get("direct_facebook_status") in {"processing", "check_required", "submitting"}:
+                        facebook_direct.refresh(previous, fb_access)
+                        save_queue(queue)
+                        break
+                if delivery_scheduler.due(queue, "facebook", reference, 60):
+                    due_platforms.append("facebook")
         print("[CROSSPOST] Available video destinations: "+str(due_platforms))
         short_renders = 0
         for candidate in sorted(queue,key=lambda x:(editor_approval.approved(x,due_platforms),audience_order(x,reference)),reverse=True):
@@ -1259,7 +1271,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 credit=photo_attribution(candidate.get("portrait_info")) if candidate.get("photo_used") else ""
                 if credit:
                     caption+="\n\n"+credit
-                buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=destinations)
+                if "facebook" in destinations:
+                    facebook_direct.submit(candidate, candidate["reel_video_url"], caption, fb_access, persist=lambda:save_queue(queue))
+                buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
                 for platform in destinations:
                     if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio","direct")):
                         candidate[platform+"_attempt_at"]=iso(reference)
