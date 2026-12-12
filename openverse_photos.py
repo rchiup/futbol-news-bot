@@ -45,7 +45,7 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
     res = session.get(
         SEARCH_API,
         params={"q": subject + (" stadium" if kind == "club" else " " + sport_query), "license_type": "commercial,modification",
-                "page_size": 12},
+                "page_size": 30},
         headers={"User-Agent": "ChaoFelicevichFootballBot/2.1 (open photos; contact via GitHub)"},
         timeout=12,
     )
@@ -65,7 +65,7 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
                 continue
         elif not title_matches_person(title, subject):
             continue
-        if str(row.get("category", "")).lower() != "photograph":
+        if str(row.get("category") or "").lower() not in {"", "photograph"}:
             continue
         if row.get("mature", False):
             continue
@@ -82,9 +82,16 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
         author = " ".join(unescape(re.sub(r"<[^>]+>", " ", str(row.get("creator") or ""))).split())[:95]
         if credit and len(author) < 3:
             continue
-        if credit and license_version not in {"2.0", "3.0", "4.0"}:
+        if credit and license_version not in {"2.0", "2.5", "3.0", "4.0"}:
             continue
         license_url = str(row.get("license_url") or "")
+        inferred = []
+        if not row.get("category"):
+            inferred.append("photo_from_title")
+        license_url = license_url.strip().replace("http://creativecommons.org/", "https://creativecommons.org/")
+        if credit and not license_url:
+            license_url = f"https://creativecommons.org/licenses/{license_name}/{license_version}/"
+            inferred.append("url_from_name")
         if credit and not license_url.startswith(
             f"https://creativecommons.org/licenses/{license_name}/{license_version}/"
         ):
@@ -94,7 +101,7 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
                 page.startswith("https://commons.wikimedia.org/wiki/File:")):
             continue
         return {
-            "subject": subject, "image_url": url,
+            "subject": subject, "image_url": url, "inferred_metadata": inferred,
             "width": int(row.get("width") or 0), "height": int(row.get("height") or 0), "license": (
                 "CC " + license_name.upper().replace("-", "-") + " " + license_version
                 if credit else license_name.upper()

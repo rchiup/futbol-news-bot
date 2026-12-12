@@ -27,7 +27,7 @@ from ai_art import generate_illustration, ai_image_provider_configured, resolve_
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
-from photo_bank import entities, choose_photo
+from photo_bank import entities, choose_photo, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
 import scorecards
@@ -785,6 +785,12 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
 
     if lookup:
         approved = pick_curated(subject, title, summary) if sport == "FUTBOL" else None
+        curated = approved
+        if approved and usable_photo(approved, item):
+            # Rotate only portraits of the same person, never an opponent.
+            alternate = next((p for p in cached_options(item, load_bank())
+                              if norm(p.get("subject")) == norm(approved.get("subject"))), None)
+            approved = alternate or approved
         if not approved or not usable_photo(approved, item):
             approved = choose_photo(item, network=network_lookup)
         if approved and usable_photo(approved, item):
@@ -806,6 +812,13 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                             break
                     except (requests.RequestException, KeyError, ValueError):
                         pass
+            if not item.get("portrait_info") and names and sport == "FUTBOL":
+                try:
+                    wiki = wiki_portrait(names[0])
+                    if usable_photo(wiki, item):
+                        item["portrait_info"] = wiki
+                except (requests.RequestException, KeyError, TypeError, ValueError):
+                    pass
             if not item.get("portrait_info"):
                 for kind, candidates in (("person", names[:2]), ("club", groups["clubes"][:2])):
                     for name in candidates:
@@ -819,16 +832,32 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                     if item.get("portrait_info"):
                         break
 
-        if item.get("portrait_info") and usable_photo(item["portrait_info"], item):
+        bank = load_bank()
+        first = item.get("portrait_info")
+        tried = set()
+        for info in (first, curated, *cached_options(item, bank)):
+            if not usable_photo(info, item) or info["image_url"] in tried:
+                continue
+            if len(tried) >= 3:
+                break
+            tried.add(info["image_url"])
             try:
+                if info is not first:
+                    dest.unlink(missing_ok=True)
                 if dest.exists():
                     photo_path = dest
-                elif item["portrait_info"].get("photo_provider") == "Openverse":
-                    photo_path = download_openverse_photo(item["portrait_info"], dest)
+                elif info.get("photo_provider") == "Openverse":
+                    photo_path = download_openverse_photo(info, dest)
                 else:
-                    photo_path = download_portrait(item["portrait_info"], dest)
+                    photo_path = download_portrait(info, dest)
             except (requests.RequestException, OSError, ValueError) as exc:
+                dest.unlink(missing_ok=True)
                 print(f"[PHOTO] Relevant portrait unavailable: {type(exc).__name__}")
+                continue
+            item["portrait_info"] = info
+            if network_lookup and remember(bank, info):
+                save_bank(bank)
+            break
 
     ai_used = False
     if (not photo_path and allow_ai
