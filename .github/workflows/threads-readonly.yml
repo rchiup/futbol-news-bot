@@ -1,10 +1,11 @@
 name: Threads read-only auth check
 on:
-  push:
-    branches: [codex/threads-readonly-1212]
+  pull_request:
+    types: [opened]
 permissions: {}
 jobs:
   auth:
+    if: github.head_ref == 'codex/threads-readonly-1212' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
