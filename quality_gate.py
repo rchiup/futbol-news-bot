@@ -158,6 +158,21 @@ def identity_error(item):
     aliases={"alexander":{"alejandro","alexandre","alessandro"},"arthur":{"arturo"},"john":{"juan"},"james":{"jaime","santiago"},"michael":{"miguel"},"william":{"guillermo"},"charles":{"carlos"},"george":{"jorge"},"peter":{"pedro"},"louis":{"luis"},"harry":{"enrique"},"robert":{"roberto"},"thomas":{"tomas"}}
     source=norm(raw)
     output=norm(copy)
+    # Merely appearing as an opponent is not evidence of club membership.
+    people = {norm(n) for n in (item.get("visual_entities") or {}).get("personas", []) or [] if n}
+    people.update({"di maria", "messi", "vidal", "riquelme", "neymar", "mbappe"})
+    clubs = {"river", "boca", "rosario central", "colo colo", "universidad de chile",
+             "real madrid", "barcelona", "psg", "inter miami", "manchester united"}
+    clubs.update(norm(n) for n in (item.get("visual_entities") or {}).get("clubes", []) or [] if n)
+    for person in people:
+        if not person or person not in output:
+            continue
+        for club in clubs:
+            if not club or club not in output:
+                continue
+            claim = rf"\b{re.escape(person)} (?:juega (?:en|para)|es (?:jugador|futbolista) de|milita en|del?|ficha por) (?:el |la )?{re.escape(club)}\b"
+            if re.search(claim, output) and not re.search(claim, source):
+                return "unsupported_player_club"
     for given,translations in aliases.items():
         for surname in re.findall(r"\b"+given+r" ([a-z]{3,})\b",source):
             if any(re.search(r"\b"+a+" "+surname+r"\b",output) and not re.search(r"\b"+a+" "+surname+r"\b",source) for a in translations):

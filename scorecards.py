@@ -4,7 +4,7 @@ from io import BytesIO
 from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageOps
-from graphics import font, _original_background
+from graphics import fit_lines, font, _original_background
 
 import json
 from datetime import datetime, timezone
@@ -61,29 +61,34 @@ def snapshot(reference, session=requests, calendar_path=None):
                         continue
                     a,b=rows
                     title=f"{a['name']} {a['score']}-{b['score']} {b['name']}"
-                    caption=f"Resultado final de {label}: {title}."
+                    caption=f"{title}. Final de partido en {label}."
                     if status.get("name")=="STATUS_FINAL_PEN":
-                        caption+= " Se definió por penales. ¿Qué equipo merecía ganar?"
+                        caption+=" Se definió por penales."
+                        question="¿A quién le habrías dado el primer penal?"
                     elif a["score"]==b["score"]:
-                        caption+=" ¿Punto ganado o dos puntos regalados? Que se pronuncien las hinchadas."
+                        question="¿A cuál de los dos le queda peor el empate?"
                     else:
                         winner,loser=(a,b) if a["score"]>b["score"] else (b,a)
                         margin=abs(a["score"]-b["score"])
-                        if margin>=3:
-                            caption=f"Goleada de {winner['name']} ante {loser['name']}: {title}. ¿Exhibición del ganador o papelón del derrotado?"
-                        elif margin==1:
-                            caption+=f" {winner['name']} ganó por la mínima. ¿Triunfo merecido o una derrota que {loser['name']} pudo evitar?"
+                        if margin >= 3:
+                            question=f"¿Qué falló en la defensa de {loser['name']}?"
+                        elif margin == 1:
+                            question=f"¿Qué le faltó a {loser['name']} para empatar?"
                         else:
-                            caption+=f" {winner['name']} ganó por dos goles. ¿Mérito del ganador o fracaso deportivo de {loser['name']}?"
+                            question=f"¿Quién fue la figura de {winner['name']}?"
                     scorers=[]
-                    for detail in comp.get("details", []):
-                        if detail.get("scoringPlay"):
-                            for athlete in detail.get("athletesInvolved", []):
-                                if athlete.get("displayName"):
-                                    scorers.append(athlete["displayName"]+" "+detail.get("clock",{}).get("displayValue",""))
-                    if scorers:
-                        caption+=" Goles informados: "+", ".join(scorers)+"."
-                    cards.append({"id":key,"title":title,"headline":title,"description":caption,"caption":caption+" Datos: ESPN.","score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"competition_label":label,"fixture_final":True,"kickoff":kickoff.isoformat()})
+                    for detail in comp.get("details") or []:
+                        # Omit ambiguous scorer attribution and shootout attempts.
+                        if not detail.get("scoringPlay") or detail.get("ownGoal") or status.get("name")=="STATUS_FINAL_PEN":
+                            continue
+                        players=detail.get("athletesInvolved") or []
+                        if len(players)==1 and players[0].get("displayName"):
+                            minute=(detail.get("clock") or {}).get("displayValue") or ""
+                            scorers.append((players[0]["displayName"]+" "+minute).strip())
+                    if 0 < len(scorers) == a["score"]+b["score"] <= 4:
+                        caption+=" Goles: "+", ".join(scorers)+"."
+                    caption+=" "+question
+                    cards.append({"id":key,"title":title,"headline":title,"description":caption,"match_question":question,"caption":caption+" Datos: ESPN.","score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"competition_label":label,"fixture_final":True,"kickoff":kickoff.isoformat()})
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             failures.append(league)
     if calendar_path:
@@ -121,9 +126,15 @@ def render(item, destination, brand):
             im.paste(pic,(x-pic.width//2,490-pic.height//2),pic)
         except (requests.RequestException,ValueError,OSError):
             d.text((x,490),t["abbr"],font=font(70),fill="white",anchor="mm")
-        d.text((x,800),t["abbr"],font=font(48),fill="white",anchor="mm")
+        face, lines = fit_lines(d, t["name"], 445, top_size=46, max_lines=2)
+        for j, line in enumerate(lines):
+            d.text((x,795+j*56),line,font=face,fill="white",anchor="mm")
     a,b=item["match_result"]
     d.text((540,665),f"{a['score']} - {b['score']}",font=font(150),fill="white",anchor="mm")
+    if item.get("match_question"):
+        face, lines = fit_lines(d, item["match_question"], 940, top_size=50, max_lines=2)
+        for j, line in enumerate(lines):
+            d.text((540,962+j*66),line,font=face,fill=(88,212,234),anchor="mm")
     d.line((60,1120,1020,1120),fill=(88,212,234),width=3)
     d.text((60,1170),"INFORMACIÓN DEPORTIVA  /  ESPN",font=font(26),fill="white")
     destination=Path(destination)

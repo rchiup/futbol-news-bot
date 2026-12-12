@@ -45,7 +45,10 @@ FONTS_NORMAL = (
 def font(size: int, bold: bool = True):
     for candidate in (FONTS_BOLD if bold else FONTS_NORMAL):
         try:
-            return ImageFont.truetype(candidate, size)
+            face = ImageFont.truetype(candidate, size)
+            if not bold and "[wght]" in candidate:
+                face.set_variation_by_axes([600])
+            return face
         except OSError:
             continue
     return ImageFont.load_default()
@@ -78,6 +81,11 @@ def fit_lines(draw, value: str, limit: int, top_size=92, max_lines=4):
             draw.textbbox((0, 0), line, font=candidate)[2] <= limit
             for line in lines
         ):
+            # Avoid leaving a single short word isolated on the last line.
+            if len(lines) > 1 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 3:
+                prev, last = lines[-2].rsplit(" ", 1)
+                if draw.textlength(last + " " + lines[-1], font=candidate) <= limit:
+                    lines[-2:] = [prev, last + " " + lines[-1]]
             return candidate, lines
     # Preview-only fallback. Publishing checks headline length upstream.
     candidate = font(44)
@@ -93,7 +101,8 @@ def fit_lines(draw, value: str, limit: int, top_size=92, max_lines=4):
 def _original_background(accent):
     """Original editorial pattern for previews AND automatic publication."""
     canvas = Image.new("RGBA", (WIDTH, HEIGHT), (*BASE, 255))
-    layer = ImageDraw.Draw(canvas, "RGBA")
+    overlay = Image.new("RGBA", canvas.size)
+    layer = ImageDraw.Draw(overlay)
     # A restrained spotlight and diagonal facets — NOT a random fake photo.
     for r in range(470, 40, -12):
         k = 470 - r
@@ -102,7 +111,7 @@ def _original_background(accent):
     layer.polygon([(650, 0), (1080, 0), (1080, 980), (935, 750)],
                   fill=(*accent, 27))
     layer.line((750, 0, 1080, 330), fill=(*accent, 65), width=6)
-    return canvas
+    return Image.alpha_composite(canvas, overlay)
 
 
 def _photo_background(path: Path):
@@ -221,8 +230,8 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         headline = str(item.get("headline") or item.get("title") or "").strip()
         face, lines = fit_lines(d, headline, 920, top_size=112, max_lines=5)
         y = 335
-        for line in lines:
-            d.text((64,y),line,font=face,fill=(249,250,252))
+        for n, line in enumerate(lines):
+            d.text((64,y),line,font=face,fill=accent if n == len(lines)-1 else (249,250,252))
             y += getattr(face,"size",70)+13
         d.rectangle((64,y+32,180,y+40),fill=accent)
         d.line((64,1190,1016,1190),fill=(65,83,98),width=2)
@@ -267,7 +276,11 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
                   stroke_width=1, stroke_fill=(2, 6, 11, 135))
         y += line_h
 
-    # One restrained accent mark, no decorative footer boilerplate.
+    if item.get("source"):
+        source = str(item["source"]).strip()
+        face = font(26, False)
+        if draw.textlength(source, font=face) <= 790:
+            draw.text((198,1259),source,font=face,anchor="lm",fill=(220,229,236,255))
     draw.rounded_rectangle((64, 1256, 175, 1263), radius=3, fill=(*accent, 245))
     # AI-origin disclosure is handled in the caption, not burned into the image.
 
