@@ -1,207 +1,20 @@
 {
-  "date_utc": "2026-12-11",
+  "date_utc": "2026-12-12",
   "providers": {
-    "groq": {
-      "attempts": 62,
-      "success": 34,
-      "failures": 3,
-      "latencies_ms": [
-        2459,
-        2409,
-        2050,
-        3539,
-        2031,
-        2438,
-        5473,
-        4206,
-        3826,
-        2332,
-        5269,
-        2946,
-        2936,
-        3249,
-        1499,
-        2692,
-        2607,
-        3174,
-        1941,
-        2521,
-        4147,
-        6159,
-        3517,
-        2622,
-        2643,
-        2755,
-        3682,
-        2075,
-        2078,
-        3212
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        70,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85
-      ],
-      "rejections": 25,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
     "cloudflare": {
-      "attempts": 60,
-      "success": 37,
-      "failures": 0,
-      "latencies_ms": [
-        3445,
-        17827,
-        3201,
-        2776,
-        3402,
-        4536,
-        8017,
-        2314,
-        3277,
-        3847,
-        2879,
-        3401,
-        3419,
-        4498,
-        3558,
-        2843,
-        2182,
-        2526,
-        7819,
-        3449,
-        5511,
-        2250,
-        2847,
-        4039,
-        2062,
-        2501,
-        2589,
-        2472,
-        2809,
-        3188
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        85,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85
-      ],
-      "rejections": 23,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 10,
-      "success": 4,
-      "failures": 1,
-      "latencies_ms": [
-        2055,
-        938,
-        958,
-        5226
-      ],
-      "quality": [
-        100,
-        85,
-        85,
-        85
-      ],
-      "rejections": 5,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 2,
-      "success": 2,
-      "failures": 0,
-      "latencies_ms": [
-        36747,
-        61608
-      ],
-      "quality": [
-        85,
-        85
-      ],
-      "rejections": 0
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1796994701
-    },
-    "zai": {
       "attempts": 1,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
-        29085
+        2799
       ],
       "quality": [
-        85
+        100
       ],
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -298,7 +111,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -336,6 +148,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -415,26 +228,6 @@
     }
   },
   "cache": {
-    "122a85d0d6d7d5a4f63c36d4": {
-      "at": 1796807402,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Destiny Udogie es objetivo de Manchester United y Liverpool",
-        "caption": "Destiny Udogie, defensor de Tottenham Hotspur, es seguido por Liverpool y Manchester United para reforzar su lateral izquierdo. Según ESPN, ambos equipos están alerta sobre una posible transferencia. Udogie podría ser una opción para aumentar la profundidad en la posición de left-back. La noticia surge de rumores de transferencia.",
-        "visual_subject": "Destiny Udogie",
-        "personas": [
-          "Destiny Udogie"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Manchester United",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "00f78ea6729219c07bf9c7d2": {
       "at": 1796807993,
       "provider": "cloudflare",
@@ -5083,6 +4876,29 @@
           "Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "c211633b935aeea9bec99de4": {
+      "at": 1797036264,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca empató y se coronó campeón",
+        "caption": "Las Gladiadoras de Boca, dirigidas por Flor Quiñones, empataron 1-1 con Talleres en Córdoba y se consagraron campeonas en el fútbol femenino. Con este resultado, el equipo amplió su supremacía en la competición. El empate les permitió a Las Gladiadoras coronarse como campeonas.",
+        "visual_subject": "Flor Quiñones",
+        "personas": [
+          "Flor Quiñones"
+        ],
+        "clubes": [
+          "Boca",
+          "Talleres"
+        ],
+        "competicion": [
+          "fútbol femenino"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
