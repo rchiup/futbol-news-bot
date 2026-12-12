@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 12,
+      "attempts": 21,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -17,7 +17,8 @@
         3278,
         2963,
         2278,
-        3045
+        3045,
+        2692
       ],
       "quality": [
         100,
@@ -29,6 +30,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -148,7 +150,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -187,7 +188,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -266,25 +268,6 @@
     }
   },
   "cache": {
-    "8ddc74e49ca723d31e3ff3eb": {
-      "at": 1796818333,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal y Man Utd pelean por el título con menor cantidad de goles",
-        "caption": "Arsenal y Manchester United están en la disputa por el título de Premier League, pero también podrían establecer un récord no deseado: el de campeones con menor cantidad de goles anotados. El equipo que logre este título podría convertirse en el campeón con menos goles en la historia de la Premier League. La prensa cuestiona si este récord puede ser considerado 'no deseado' si incluye el título de campeón.",
-        "visual_subject": "Arsenal",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "0fcd66348ecc4cd116679b9d": {
       "at": 1796818621,
       "provider": "groq",
@@ -4951,6 +4934,29 @@
           "Premier League",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "7b9b6bb11cd1450ba38860c6": {
+      "at": 1797068358,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal hace segunda oferta por Breno Sales",
+        "caption": "Arsenal ha realizado una segunda oferta para fichar al defensor brasileño Breno Sales, según informes. La oferta inicial de 10 millones de euros fue rechazada por Vasco da Gama, pero la segunda oferta, que podría alcanzar los 15 millones de euros, ha hecho que el club brasileño considere la propuesta.",
+        "visual_subject": "Breno Sales",
+        "personas": [
+          "Breno Sales",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Vasco da Gama",
+          "Manchester United",
+          "Bournemouth",
+          "Palmeiras"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
