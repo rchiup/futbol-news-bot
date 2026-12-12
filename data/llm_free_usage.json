@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
-      "success": 16,
+      "attempts": 34,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -21,7 +21,8 @@
         2692,
         2061,
         2932,
-        1834
+        1834,
+        2486
       ],
       "quality": [
         100,
@@ -33,6 +34,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -204,7 +206,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -240,7 +241,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -321,41 +323,6 @@
     }
   },
   "cache": {
-    "3424b07930ddbc96c980e921": {
-      "at": 1796823668,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "England admite transición y apuesta a nuevos talentos",
-        "caption": "England, la selección femenina de fútbol, admite estar en transición de cara al Mundial 2027. El cuerpo técnico, liderado por Sarina Wiegman, ha integrado a cinco debutantes durante la fase de clasificación, como Lexi Potter y Freya Godfrey, mezclándolos con veteranas como Leah Williamson y Beth Mead. Esta decisión genera debate entre las aficionadas, que temen perder la experiencia de las jugadoras clave mientras buscan renovar el plantel. El sorteo se realizará el viernes en Río de Janeiro, donde Inglaterra figura en el Pot 1 junto a Brasil, España y Alemania.",
-        "visual_subject": "",
-        "personas": [
-          "Sarina Wiegman",
-          "Lexi Potter",
-          "Freya Godfrey",
-          "Leah Williamson",
-          "Lucy Bronze",
-          "Beth Mead",
-          "Alexia Putellas",
-          "Klara Buhl",
-          "Lindsey Heaps",
-          "Rose Lavelle",
-          "Trinity Rodman",
-          "Emma Hayes"
-        ],
-        "clubes": [
-          "Chelsea",
-          "London City Lionesses",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Women's World Cup 2027"
-        ],
-        "ciudad": [
-          "Rio de Janeiro"
-        ]
-      }
-    },
     "c01b8bfc1f59604d9d909dd7": {
       "at": 1796823672,
       "provider": "cloudflare",
@@ -4964,6 +4931,25 @@
           "Boca"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0966fb1a2f2bdfaf13a872b5": {
+      "at": 1797081923,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas de River eligen equipo para enfrentar a Central",
+        "caption": "Los fanáticos de River Plate eligieron su equipo ideal para enfrentar a Central en la final del Clausura. La selección se realizó a través de una votación en Olé, donde los hinchas propusieron sus equipos para disputar el partido decisivo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
         "ciudad": []
       }
     }
