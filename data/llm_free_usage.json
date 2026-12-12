@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
+      "attempts": 7,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -19,15 +19,27 @@
         100,
         85
       ],
-      "rejections": 0
+      "rejections": 2,
+      "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        2550
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -64,6 +76,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -118,8 +132,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -157,7 +169,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -236,25 +250,6 @@
     }
   },
   "cache": {
-    "c6c54127eba94056ed6310ad": {
-      "at": 1796810638,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Miami apunta a ser como la Super Bowl de la F1",
-        "caption": "El Gran Premio de Miami busca destacar en el calendario de Fórmula 1. Con 24 citas en el calendario, los promotores de Miami buscan superar a otras pruebas. El evento quiere ser comparable a la Super Bowl en términos de importancia y espectacularidad. El Gran Premio de Miami se convirtió en la segunda prueba estadounidense en 2022, junto a Austin.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Miami",
-          "Austin"
-        ]
-      }
-    },
     "30c5e68e8487292888fd622a": {
       "at": 1796811477,
       "provider": "cloudflare",
@@ -4891,6 +4886,28 @@
         "ciudad": [
           "Al Khobar",
           "Al-Ahsa"
+        ]
+      }
+    },
+    "3e29fa163bcee74e91e95be8": {
+      "at": 1797056601,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Tottenham supera a Charlton y empata con Lionesses en la tabla",
+        "caption": "Tottenham venció por la mínima a Charlton en casa y se coloca a la par de London City Lionesses en la lucha por la clasificación a la Champions League. El estrecho triunfo mantiene al conjunto en los puestos de acceso, aunque la escasa diferencia del marcador genera dudas sobre su poder ofensivo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Tottenham",
+          "Charlton",
+          "London City Lionesses"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
