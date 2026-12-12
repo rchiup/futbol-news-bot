@@ -2,7 +2,7 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
+      "attempts": 51,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -65,23 +65,25 @@
         100,
         85
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 5,
+      "attempts": 24,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2550,
         2325,
         2463,
         2299,
-        3171
+        3171,
+        2383
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100
@@ -131,11 +133,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -174,6 +175,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -228,7 +230,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -266,7 +267,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -347,29 +349,6 @@
     }
   },
   "cache": {
-    "03d9b3d5760cf13b7a9a76b4": {
-      "at": 1796837631,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern Munich arriesga quedarse fuera de la Champions por lesiones",
-        "caption": "Bayern Munich está en una situación crítica al ver amenazada su clasificación directa a los octavos de final de la Champions League. El gigante bávaro juega sin varias de sus figuras, entre ellas los problemas en el arco que debilitan su defensa. La delicada situación de Musiala y la renovación pendiente de Olise aumentan la incertidumbre interna. Estos problemas alimentan rumores de conflictos internos y ponen en riesgo el semestre del club.",
-        "visual_subject": "",
-        "personas": [
-          "Musiala",
-          "Olise"
-        ],
-        "clubes": [
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Múnich"
-        ]
-      }
-    },
     "37235e3174d069c5becec79e": {
       "at": 1796837929,
       "provider": "cloudflare",
@@ -4998,6 +4977,45 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "df3496b771e4aa70e5c0c7a9": {
+      "at": 1797097278,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool bajo la lupa tras empatar 0-0 con Leeds",
+        "caption": "Andoni Iraola vio a Liverpool empatar 0-0 con Leeds en Anfield, dejando al conjunto sin la victoria esperada. El empate mantiene a los Reds a dos puntos del Leeds en la tabla y reaviva las críticas sobre la inconsistencia del equipo tras la derrota ante el Chelsea y la caída en la Champions contra el Porto.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Dominic Calvert-Lewin",
+          "Jayden Bogle",
+          "James Trafford",
+          "Alexander Isak",
+          "Florian Wirtz"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Leeds United",
+          "Manchester United",
+          "Sunderland",
+          "Porto",
+          "Chelsea",
+          "Everton",
+          "Bournemouth",
+          "Tottenham Hotspur",
+          "Arsenal",
+          "Brighton & Hove Albion"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup",
+          "Champions League"
         ],
         "ciudad": [
           "Liverpool"
