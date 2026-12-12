@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
+      "attempts": 41,
       "success": 18,
       "failures": 0,
       "latencies_ms": [
@@ -116,20 +116,22 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         960,
         2053,
         1004,
-        960
+        960,
+        2150
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -169,11 +171,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -212,14 +213,14 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -257,6 +258,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -385,27 +387,6 @@
     }
   },
   "cache": {
-    "e639c8d9aae8900e9df5168f": {
-      "at": 1796861379,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Los Leones vencen a Francia en penales y debutan triunfantes",
-        "caption": "Los Leones, selección argentina, superaron a Francia en su debut de la Pro League al imponerse 2‑1 en los penales tras empatar 0‑0 en tiempo regular, en Córdoba. Con la victoria obtuvieron el punto bonus que les coloca en una posición favorable. En el mismo día, Las Leonas, campeonas del mundo, iniciaron su participación frente a China.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Los Leones",
-          "Francia"
-        ],
-        "competicion": [
-          "Pro League"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "a23fa8d612704dc76e7878a5": {
       "at": 1796861386,
       "provider": "cloudflare",
@@ -5019,6 +5000,27 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "a3e4eb5c31f23471ea3f4034": {
+      "at": 1797118405,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Austin MacPhee potencia el juego aéreo de Chelsea ante Manchester City",
+        "caption": "El trabajo táctico de Austin MacPhee en las jugadas de pelota parada fue clave para que Chelsea lograra igualar 3-3 ante Manchester City. Conor Coady y Thomas Hitzlsperger destacaron en Match of the Day la efectividad de las rutinas diseñadas por el entrenador especialista.",
+        "visual_subject": "Austin MacPhee",
+        "personas": [
+          "Austin MacPhee",
+          "Conor Coady",
+          "Thomas Hitzlsperger"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Manchester City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
