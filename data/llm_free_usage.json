@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 9,
       "failures": 0,
       "latencies_ms": [
@@ -98,17 +98,19 @@
         100,
         100
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        960
+        960,
+        2053
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -143,11 +145,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "err",
@@ -186,7 +187,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -195,7 +197,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -232,6 +233,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -359,25 +361,6 @@
     }
   },
   "cache": {
-    "0889c2d9855a5be513f83142": {
-      "at": 1796858755,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Palmeiras vence 2-1 a Toluca y avanza a final",
-        "caption": "Palmeiras, club brasileño, venció 2-1 a Toluca de México en la Copa Intercontinental, asegurando el título del \"Derby of the Americas\". El gol de la victoria llegó en la segunda mitad, dejando al conjunto mexicano sin posibilidad de respuesta y permitiendo al equipo paulista avanzar un paso más hacia la final del torneo. Con este triunfo, Palmeiras se posiciona entre los favoritos para disputar la final, mientras Toluca deberá revaluar su desempeño en la fase de grupos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Toluca"
-        ],
-        "competicion": [
-          "Copa Intercontinental"
-        ],
-        "ciudad": []
-      }
-    },
     "489cbfe789e34f42e88e82ae": {
       "at": 1796858777,
       "provider": "gemini",
@@ -4995,6 +4978,38 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "a2d94648bce43938e54de435": {
+      "at": 1797106159,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester City y Chelsea exponen la crisis de nivel en Premier League",
+        "caption": "El duelo entre Manchester City y Chelsea dejó en evidencia la falta de jerarquía del fútbol inglés tras una semana sin triunfos europeos. Pese a la inversión millonaria en ambos planteles, el desarrollo del partido reflejó dudas sobre el presente competitivo de la liga.",
+        "visual_subject": "Erling Haaland",
+        "personas": [
+          "Erling Haaland",
+          "Enzo Maresca",
+          "Danny Welbeck",
+          "Pedro Neto",
+          "Levi Colwill",
+          "Morgan Rogers",
+          "Cole Palmer",
+          "Gary Neville",
+          "Emmanuel Emegha",
+          "Iliman Ndiaye",
+          "Marc Guehi",
+          "Emi Martinez"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Chelsea",
+          "Liverpool",
+          "Crystal Palace"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
