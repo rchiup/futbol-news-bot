@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
-      "success": 9,
+      "attempts": 29,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2550,
@@ -85,11 +85,13 @@
         2383,
         2913,
         2682,
-        1762
+        1762,
+        2934
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -145,11 +147,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "ok",
@@ -188,7 +189,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -361,27 +363,6 @@
     }
   },
   "cache": {
-    "489cbfe789e34f42e88e82ae": {
-      "at": 1796858777,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Porto derrota a Liverpool y complica el futuro de Mac Allister",
-        "caption": "Porto venció a Liverpool en una jornada marcada por el homenaje a Diogo Jota, sumando su tercera victoria consecutiva en la Champions League. Este resultado frena las aspiraciones del equipo inglés de clasificar directamente a los octavos de final. Alexis Mac Allister fue titular en la caída de su escuadra, que ahora deberá ajustar piezas para asegurar su lugar en la siguiente fase del torneo continental.",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Diogo Jota",
-          "Alexis Mac Allister",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Porto",
-          "Liverpool"
-        ],
-        "competicion": "Champions League",
-        "ciudad": ""
-      }
-    },
     "d7e421947580f5b83c0e90e0": {
       "at": 1796858784,
       "provider": "gemini",
@@ -5010,6 +4991,33 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "8344c5bb5d2b65e7827fc27d": {
+      "at": 1797107015,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona humilla a Málaga con 6-0 y 10ª victoria",
+        "caption": "Gabriel Jesus y Fermín López anotaron dos goles cada uno en la goleada 6-0 de Barcelona sobre Málaga. El triunfo marcó la décima victoria consecutiva del club en todas las competiciones y amplió su ventaja a 11 puntos en la tabla, mientras Málaga sigue sin ganar en sus 16 partidos.",
+        "visual_subject": "Gabriel Jesus",
+        "personas": [
+          "Gabriel Jesus",
+          "Fermín López",
+          "Raphinha",
+          "Karim Adeyemi",
+          "Alfonso Herrero"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Málaga"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Málaga"
+        ]
       }
     }
   }
