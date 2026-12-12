@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T11:50:53.379162+00:00",
+  "checked_at_utc": "2026-12-12T12:02:12.006070+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -14,14 +14,20 @@
     {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 2315,
+      "headline": "Haaland rechaza jugar en la Championship si el City desciende",
+      "caption": "Erling Haaland, delantero del Manchester City, ha dejado claro que no quiere permanecer en el Etihad si el club desciende a la Championship. Según informes, su entorno ya negociaría su salida con el Barcelona, considerando adelantar su fichaje ante la posible sanción.",
+      "readability_score": 100
     },
     {
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 974,
+      "headline": "Erling Haaland buscaría salir del Manchester City ante posible descenso",
+      "caption": "Erling Haaland no tendría intenciones de permanecer en el Manchester City si el club pierde la categoría por las sanciones financieras. Según reportes, el delantero noruego habría solicitado a sus agentes gestionar su salida hacia el Barcelona ante la posibilidad de jugar en la Championship.",
+      "readability_score": 100
     },
     {
       "provider": "cerebras",
@@ -31,20 +37,17 @@
     {
       "provider": "openrouter",
       "model": "openrouter/free",
-      "status": "ok",
-      "latency_ms": 36763,
-      "headline": "Vasco da Gama exige 20 millones a Arsenal por Breno Sales",
-      "caption": "Breno Sales, defensor de 17 años de Vasco da Gama, es el objetivo de Arsenal para el futuro, según Fabrizio Romano. Los Gunners hicieron una oferta verbal de unos 12 millones de euros, pero el club brasileño respondió de inmediato exigiendo al menos 20 millones y descartó la cifra inicial. Romano aclaró que el traspaso no se cerraría en enero, sino posiblemente en 2028. La movida ocurre mientras Arsenal suma seis partidos sin ganar y enfrenta críticas por su ataque.",
-      "readability_score": 85
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "status": "ok",
-      "latency_ms": 3596,
-      "headline": "Arsenal ofrece por Breno Sales",
-      "caption": "El experto en transferencias Fabrizio Romano reveló que Arsenal hizo una oferta por el defensor juvenil Breno Sales, considerado el próximo Gabriel Magalhaes. Según Romano, el club brasileño Vasco da Gama respondió de inmediato, solicitando más dinero por el jugador. La oferta inicial de Arsenal fue de alrededor de 12 millones de euros, pero Vasco da Gama busca un valor de al menos 20 millones de euros. La negociación se encuentra en curso, con Arsenal hablando con los agentes del jugador y representantes de Vasco da Gama.",
-      "readability_score": 85
+      "latency_ms": 2946,
+      "headline": "Erling Haaland acepta salida de Man City",
+      "caption": "Erling Haaland no desea quedarse en el Etihad Stadium si Man City es relegado a la Championship, según informes. El delantero noruego ha sido vinculado con un traspaso a Real Madrid o Barcelona, y según reportes en España, Haaland ya ha elegido su destino si City pierde su apelación, con Barcelona como su próximo club.",
+      "readability_score": 100
     },
     {
       "provider": "nvidia",
@@ -55,65 +58,62 @@
     {
       "provider": "zai",
       "model": "glm-4.5-flash",
-      "status": "ok",
-      "latency_ms": 29099,
-      "headline": "Arsenal ofrece por 'próximo Gabriel' pero Vasco pide más dinero",
-      "caption": "Fabrizio Romano confirmó que Arsenal hizo una oferta verbal por Breno Sales, defensa de 17 años de Vasco da Gama, quien es considerado la 'próxima Gabriel Magalhaes'. Los Gunners ofrecieron inicialmente 12 millones de euros, pero el club brasileño rechazó la propuesta y exige al menos 20 millones por el joven defensor. Esta sería una operación para el futuro, con posible llegada en 2028, no para el próximo mercado de enero.",
-      "readability_score": 85
+      "status": "failed",
+      "reason": "invalid_output"
     }
   ],
-  "source_title": "Fabrizio Romano reveals Arsenal offer to sign ‘next Gabriel’ as Gunners receive immediate response",
+  "source_title": "Erling Haaland ‘accepts Man City relegation’ as he reacts to Championship football",
   "sport": "FUTBOL",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-11",
-    "last_success": "zai",
+    "date_utc": "2026-12-12",
+    "last_success": "cloudflare",
     "providers": {
-      "groq": {
-        "attempts": 22,
-        "success": 14,
-        "failures": 1,
-        "avg_latency_ms": 3042,
-        "avg_readability": 87.1,
-        "rejections": 7,
+      "cloudflare": {
+        "attempts": 31,
+        "success": 15,
+        "failures": 0,
+        "avg_latency_ms": 2913,
+        "avg_readability": 97.0,
+        "rejections": 16,
         "last_error": "content_rejected",
-        "recent_availability": 0.93,
+        "recent_availability": 0.96,
         "circuit_open": false,
         "demoted": false
       },
-      "cloudflare": {
+      "groq": {
         "attempts": 17,
-        "success": 7,
+        "success": 4,
         "failures": 0,
-        "avg_latency_ms": 4489,
-        "avg_readability": 93.6,
-        "rejections": 10,
+        "avg_latency_ms": 2409,
+        "avg_readability": 96.2,
+        "rejections": 13,
         "last_error": "content_rejected",
-        "recent_availability": 0.95,
+        "recent_availability": 0.88,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 3,
+        "attempts": 1,
         "success": 1,
         "failures": 0,
-        "avg_latency_ms": 2055,
+        "avg_latency_ms": 960,
         "avg_readability": 100.0,
-        "rejections": 2,
-        "last_error": "content_rejected",
-        "recent_availability": 0.64,
+        "rejections": 0,
+        "last_error": null,
+        "recent_availability": 0.63,
         "circuit_open": false,
         "demoted": false
       },
       "openrouter": {
         "attempts": 1,
-        "success": 1,
+        "success": 0,
         "failures": 0,
-        "avg_latency_ms": 36747,
-        "avg_readability": 85.0,
-        "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.62,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
+        "recent_availability": 0.61,
         "circuit_open": false,
         "demoted": false
       },
@@ -125,19 +125,19 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "http_410",
-        "recent_availability": 0.11,
+        "recent_availability": 0.1,
         "circuit_open": true,
         "demoted": false
       },
       "zai": {
         "attempts": 1,
-        "success": 1,
-        "failures": 0,
-        "avg_latency_ms": 29085,
-        "avg_readability": 85.0,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
         "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.38,
+        "last_error": "invalid_output",
+        "recent_availability": 0.33,
         "circuit_open": false,
         "demoted": false
       }

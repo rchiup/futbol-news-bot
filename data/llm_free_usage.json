@@ -2,8 +2,8 @@
   "date_utc": "2026-12-12",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 14,
+      "attempts": 31,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2799,
@@ -19,7 +19,8 @@
         2278,
         3045,
         2692,
-        2061
+        2061,
+        2932
       ],
       "quality": [
         100,
@@ -31,6 +32,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -41,28 +43,70 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
-      "success": 3,
+      "attempts": 17,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2550,
         2325,
-        2463
+        2463,
+        2299
       ],
       "quality": [
         100,
         85,
+        100,
         100
       ],
       "rejections": 13,
       "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        960
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797086572
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -101,6 +145,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -111,7 +156,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -147,14 +191,14 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -193,7 +237,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -205,7 +250,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -239,7 +283,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -252,10 +297,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1796994701
+      "consecutive_errors": 8,
+      "open_until_utc": 1797086572
     },
     "zai": {
       "recent": [
@@ -265,9 +311,10 @@
         "ok",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
@@ -4925,30 +4972,27 @@
       }
     },
     "37d0d10d66455a58c6ddd424": {
-      "at": 1797076041,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
+      "at": 1797076972,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
-        "headline": "Erling Haaland rechaza jugar en Championship si el City desciende",
-        "caption": "Erling Haaland, delantero del Manchester City, habría declarado que no quiere permanecer en el Etihad si el club cae al Championship, según varios reportes. Los informes indican que su entorno ya contempla un posible traspaso al Barcelona, pues el noruego considera que jugar fuera de la Premier League sería un retroceso en su carrera.",
+        "headline": "Erling Haaland acepta salida de Man City",
+        "caption": "Erling Haaland no desea quedarse en el Etihad Stadium si Man City es relegado a la Championship, según informes. El delantero noruego ha sido vinculado con un traspaso a Real Madrid o Barcelona, y según reportes en España, Haaland ya ha elegido su destino si City pierde su apelación, con Barcelona como su próximo club.",
         "visual_subject": "Erling Haaland",
         "personas": [
           "Erling Haaland",
           "Raphinha"
         ],
         "clubes": [
-          "Manchester City",
-          "Barcelona"
+          "Man City",
+          "Barcelona",
+          "Real Madrid"
         ],
         "competicion": [
           "Premier League",
-          "Championship",
           "Champions League"
         ],
-        "ciudad": [
-          "Manchester",
-          "Barcelona"
-        ]
+        "ciudad": []
       }
     }
   }

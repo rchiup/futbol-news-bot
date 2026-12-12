@@ -1436,5 +1436,151 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-12T12:02:12.006070+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "ok",
+        "latency_ms": 2315,
+        "headline": "Haaland rechaza jugar en la Championship si el City desciende",
+        "caption": "Erling Haaland, delantero del Manchester City, ha dejado claro que no quiere permanecer en el Etihad si el club desciende a la Championship. Según informes, su entorno ya negociaría su salida con el Barcelona, considerando adelantar su fichaje ante la posible sanción.",
+        "readability_score": 100
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "ok",
+        "latency_ms": 974,
+        "headline": "Erling Haaland buscaría salir del Manchester City ante posible descenso",
+        "caption": "Erling Haaland no tendría intenciones de permanecer en el Manchester City si el club pierde la categoría por las sanciones financieras. Según reportes, el delantero noruego habría solicitado a sus agentes gestionar su salida hacia el Barcelona ante la posibilidad de jugar en la Championship.",
+        "readability_score": 100
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 2946,
+        "headline": "Erling Haaland acepta salida de Man City",
+        "caption": "Erling Haaland no desea quedarse en el Etihad Stadium si Man City es relegado a la Championship, según informes. El delantero noruego ha sido vinculado con un traspaso a Real Madrid o Barcelona, y según reportes en España, Haaland ya ha elegido su destino si City pierde su apelación, con Barcelona como su próximo club.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "invalid_output"
+      }
+    ],
+    "source_title": "Erling Haaland ‘accepts Man City relegation’ as he reacts to Championship football",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-12",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 31,
+          "success": 15,
+          "failures": 0,
+          "avg_latency_ms": 2913,
+          "avg_readability": 97.0,
+          "rejections": 16,
+          "last_error": "content_rejected",
+          "recent_availability": 0.96,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 17,
+          "success": 4,
+          "failures": 0,
+          "avg_latency_ms": 2409,
+          "avg_readability": 96.2,
+          "rejections": 13,
+          "last_error": "content_rejected",
+          "recent_availability": 0.88,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 1,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 960,
+          "avg_readability": 100.0,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.63,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.61,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.1,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.33,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
