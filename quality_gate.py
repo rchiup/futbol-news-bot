@@ -213,6 +213,11 @@ def certainty_error(item):
     headline=norm(item.get("headline",""))
     body=norm(item.get("caption",""))
     raw=norm(" ".join(str(item.get(k) or "") for k in ("title","description","article_context")))
+    reported = re.search(r"\b(?:according to reports|reportedly|segun reportes|segun trascendidos)\b",
+                         source+" "+norm(item.get("description","")))
+    if reported and re.search(r"\b(?:rechaza|rechazo|acepta|acepto|decide|decidio|exige|exigio|se niega|confirma|confirmo)\b", headline):
+        if not re.search(r"\b(?:segun|reportan|trascendio|habria|podria|version|rumor)\b", headline):
+            return "reported_decision_as_fact"
     almost=r"\b(?:a un paso de|a un triunfo de|a una victoria de|a las puertas de|one win away from|one step away from|on the brink of)\b"
     qualified=r"\b(?:clasifica(?:do|da|dos|das)?|clasifico|clasifican|avanza|avanzo|asegura|aseguro|sella|sello|consigue|consiguio|logra|logro)\b.{0,65}\b(?:mundial|world cup|clasificacion|boleto|cupo|plaza)\b"
     if re.search(almost,source) and re.search(qualified,headline) and not re.search(almost,headline):
