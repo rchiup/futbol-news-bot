@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 43,
+      "attempts": 44,
       "success": 22,
       "failures": 1,
       "latencies_ms": [
@@ -124,18 +124,20 @@
         100,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 4,
-      "success": 1,
+      "attempts": 5,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1137
+        1137,
+        971
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 3,
@@ -170,7 +172,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -178,7 +180,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -213,7 +214,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -221,7 +223,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "ok",
@@ -259,7 +260,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -388,27 +390,6 @@
     }
   },
   "cache": {
-    "2f3702e3efc1f3752f7467a9": {
-      "at": 1796937835,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca persigue a ex River y busca historia en Clausura",
-        "caption": "El jugador, que tuvo paso por River Plate, recibió la oferta del Xeneize y ahora buscará gritar campeón con Boca Juniors en el Clausura, enfrentándose al Millonario en La Plata. Según Olé Argentina, el intento de Boca de incorporarlo reaviva la rivalidad y pone al club de la zona sur contra su histórico rival en un duelo decisivo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "1cefc19a0b7f1726d4af5144": {
       "at": 1796938588,
       "provider": "groq",
@@ -5056,6 +5037,27 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "df2ec32f5e1236e2a48dce9a": {
+      "at": 1797199160,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Thomas Muller supera a Lionel Messi en la carrera por la MLS",
+        "caption": "Thomas Muller disputará una nueva final del fútbol estadounidense tras consolidar su rendimiento con su equipo. El alemán logra esta instancia mientras Lionel Messi y el Inter Miami quedaron fuera de la definición por el título en esta temporada.",
+        "visual_subject": "Thomas Muller",
+        "personas": [
+          "Thomas Muller",
+          "Lionel Messi"
+        ],
+        "clubes": [
+          "Inter Miami"
+        ],
+        "competicion": [
+          "MLS"
         ],
         "ciudad": []
       }
