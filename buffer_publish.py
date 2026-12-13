@@ -159,7 +159,7 @@ def buffer_youtube(item, video_url, caption, session=requests, persist=None):
     query = """mutation { createPost(input: {
       text: %s channelId: %s schedulingType: automatic mode: shareNow
       aiAssisted: true needsApproval: false
-      metadata: { youtube: { title: %s categoryId: "17" madeForKids: false } }
+      metadata: { youtube: { type: short privacy: public notifySubscribers: false title: %s categoryId: "17" madeForKids: false } }
       assets: [{video: {url: %s}}]
     }) { ... on PostActionSuccess { post { id status externalLink error { message } } } ... on MutationError { message } } }""" % (
         literal(caption[:4900]),literal(channel),literal(title),literal(video_url))
@@ -185,7 +185,11 @@ def buffer_youtube(item, video_url, caption, session=requests, persist=None):
             item["buffer_youtube_error"]="rate_limit"
             return
         item["buffer_youtube_status"] = "check_required"
-        print("[BUFFER] YouTube unconfirmed: " + type(exc).__name__)
+        reason = classify_error(str(exc))
+        if reason == "provider_failure" and "Buffer GraphQL:" in str(exc):
+            reason = "graphql_error"
+        item["buffer_youtube_error"] = reason
+        print("[BUFFER] YouTube unconfirmed:", type(exc).__name__, reason)
 
 def crosspost(item, video_url, caption, session=requests, persist=None, platforms=("tiktok","youtube")):
     # Keep each platform and provider independent; never retry an ambiguous POST.
@@ -237,7 +241,7 @@ def refresh(item,platform,session=requests):
     except Exception as exc:
         print("[BUFFER] Status lookup unavailable: "+type(exc).__name__)
 
-def network_has_capacity(platform,session=requests):
+def network_has_capacity(platform,session=requests,strict=False):
     """Check the network daily limit before attempting a new submission."""
     if not configured():
         return True
@@ -245,11 +249,14 @@ def network_has_capacity(platform,session=requests):
         channel=os.getenv("BUFFER_YOUTUBE_CHANNEL_ID","").strip() if platform=="youtube" else resolve_channel(session)
         if not channel:
             return True
-        data=graphql("query { dailyPostingLimits(input:{channelIds:[%s]}) { channelId isAtLimit limit scheduled sent } }"%json.dumps(channel),session)
+        data=graphql("query { dailyPostingLimits(input:{channelIds:[%s]}) { channelId isAtLimit limit scheduled } }"%json.dumps(channel),session)
         match=next((r for r in data.get("dailyPostingLimits",[]) if r.get("channelId")==channel),{})
+        if strict and not isinstance(match.get("isAtLimit"), bool):
+            return False
         if match.get("isAtLimit") is True:
             print("[BUFFER] "+platform+" daily network limit reached; defer")
             return False
     except Exception as exc:
         print("[BUFFER] Quota lookup unavailable: "+type(exc).__name__)
+        return not strict
     return True
