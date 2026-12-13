@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 9,
+      "attempts": 15,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -14,7 +14,8 @@
         3429,
         2031,
         3471,
-        2182
+        2182,
+        4014
       ],
       "quality": [
         100,
@@ -25,7 +26,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -145,7 +147,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -179,6 +180,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -260,46 +262,6 @@
     }
   },
   "cache": {
-    "32e1dc8f3e0a5e4b7cac80ee": {
-      "at": 1796886693,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bruno Guimaraes se siente solo un número en Arsenal",
-        "caption": "Bruno Guimaraes, el héroe de Newcastle United, se unió a Arsenal pero ahora se siente como solo un número en el equipo. Después de ser el capitán y levantar el primer trofeo en 56 años con Newcastle, Guimaraes se mudó a Arsenal y ha sido recibido con frialdad por los fanáticos de su antiguo equipo. Aunque probablemente obtendrá una medalla de campeón de la Premier League esta temporada, ha estado en la periferia del equipo y no ha empezado partidos importantes como el contra Real Madrid.",
-        "visual_subject": "Bruno Guimaraes",
-        "personas": [
-          "Bruno Guimaraes",
-          "Joelinton",
-          "Jack Grealish",
-          "Jack Rodwell",
-          "Scott Sinclair",
-          "Eberechi Eze"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Newcastle United",
-          "Manchester City",
-          "Liverpool",
-          "Crystal Palace",
-          "Aston Villa",
-          "Everton",
-          "Swansea",
-          "Sunderland",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Newcastle",
-          "Manchester",
-          "Liverpool"
-        ]
-      }
-    },
     "3c1edb9f11219a8e7fb7d087": {
       "at": 1796887775,
       "provider": "cloudflare",
@@ -4869,6 +4831,27 @@
         "ciudad": [
           "Faenza"
         ]
+      }
+    },
+    "13e9bab763bd974dc94054f7": {
+      "at": 1797151754,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinicius Junior descarta salir de Real Madrid en enero",
+        "caption": "Según Fabrizio Romano, Vinicius Junior no dejará Real Madrid en enero pese a los rumores de una posible salida. El jugador brasileño había dado a sus agentes la orden de negociar con otros clubes, pero parece que seguirá en el equipo madrileño. Romano afirma que el Real Madrid no planea la salida de Vinicius Junior a mitad de temporada y que el jugador está dispuesto a seguir luchando por su lugar en el equipo.",
+        "visual_subject": "Vinicius Junior",
+        "personas": [
+          "Vinicius Junior",
+          "Fabrizio Romano",
+          "Jose Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
