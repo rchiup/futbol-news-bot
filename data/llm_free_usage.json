@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 24,
+      "attempts": 35,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -29,7 +29,8 @@
         2813,
         8110,
         3599,
-        2178
+        2178,
+        9515
       ],
       "quality": [
         100,
@@ -42,6 +43,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -130,7 +132,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -230,7 +232,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -265,7 +266,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -348,39 +350,6 @@
     }
   },
   "cache": {
-    "504afbeb524de11cd18c8573": {
-      "at": 1796907889,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United no nombrará sustituto de Wilcox antes del cierre del mercado",
-        "caption": "Manchester United confirmó que no nombrará un nuevo director de fútbol para sustituir a Jason Wilcox antes de que cierre el mercado de fichajes el 1 de febrero. El club iniciará conversaciones con posibles candidatos en los próximos días, pero la búsqueda no se limitará a personas desempleadas y el director de reclutamiento Christopher Vivell seguirá liderando la operativa de enero junto al cuerpo técnico, incluido el entrenador Mauricio Pochettino. Esta ausencia de un director de fútbol permanente genera dudas entre la afición sobre la capacidad del club para cerrar acuerdos estratégicos en la ventana de transferencias.",
-        "visual_subject": "Jason Wilcox",
-        "personas": [
-          "Jason Wilcox",
-          "Christopher Vivell",
-          "Mauricio Pochettino",
-          "Matt Hargreaves",
-          "Michael Sansoni",
-          "Kyle Macaulay",
-          "Johann Plenge"
-        ],
-        "clubes": [
-          "Manchester United",
-          "RB Leipzig",
-          "Red Bull",
-          "Chelsea",
-          "Al-Ittihad",
-          "Espanyol"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Manchester",
-          "Leipzig",
-          "Salzburg"
-        ]
-      }
-    },
     "27023053cfc2405a05dcc043": {
       "at": 1796909375,
       "provider": "cloudflare",
@@ -4979,6 +4948,42 @@
         "ciudad": [
           "London"
         ]
+      }
+    },
+    "4d7bb43200bcde617d913e00": {
+      "at": 1797179004,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gabriel cuestiona a Saliba por defensa floja",
+        "caption": "Gabriel Magalhaes le hizo un gesto a William Saliba después de que el defensor francés permitiera que James Hill anotara un gol para Bournemouth. Saliba perdió a Hill en un tiro libre de Justin Kluivert, lo que permitió al delantero anotar con una espectacular cabezada. El gesto de Gabriel sugiere que Saliba debió haber estado más atento.",
+        "visual_subject": "Gabriel Magalhaes",
+        "personas": [
+          "Gabriel Magalhaes",
+          "William Saliba",
+          "James Hill",
+          "Justin Kluivert",
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Christos Tzolis",
+          "Tyler Adams",
+          "Martin Odegaard",
+          "Bruno Guimaraes",
+          "Djordje Petrovic",
+          "Riccardo Calafiori",
+          "Perry Groves",
+          "Alex Crook"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
