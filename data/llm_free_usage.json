@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
-      "success": 36,
+      "attempts": 56,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        2031,
         3471,
         2182,
         4014,
@@ -35,12 +34,12 @@
         3083,
         4447,
         2114,
-        1910
+        1910,
+        2780
       ],
       "quality": [
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -150,7 +150,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -247,7 +247,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -285,7 +284,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,29 +368,6 @@
     }
   },
   "cache": {
-    "7f715066d9ba76b0cba975a1": {
-      "at": 1796926542,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Haití enfrenta a Ghana en último intento de clasificación al Mundial femenino",
-        "caption": "Haití y Ghana se enfrentarán en la fase de última oportunidad para clasificar al Mundial femenino 2027, según informó ESPN. El sorteo también dejó a Austria contra El Salvador y a Sudáfrica contra Venezuela. Los encuentros decidirán quién avanza a la ronda final de clasificación, generando una presión extra para ambas selecciones en su camino al torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Haiti",
-          "Ghana",
-          "Austria",
-          "El Salvador",
-          "South Africa",
-          "Venezuela"
-        ],
-        "competicion": [
-          "Women's World Cup 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "0d3b711230199ecf6a0b26c7": {
       "at": 1796926657,
       "provider": "groq",
@@ -5003,6 +4980,28 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "e4a63e41d8a261189b992d44": {
+      "at": 1797191870,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Villeneuve cree que Hamilton supera a Leclerc",
+        "caption": "Jacques Villeneuve afirma que Lewis Hamilton ha aprovechado las últimas carreras para arrebatarle el control de Ferrari a Charles Leclerc. El siete veces campeón del mundo ha terminado por delante de Leclerc en la general de pilotos por primera vez desde que se incorporó a Ferrari en 2025. Villeneuve comenta que es divertido ver cómo Hamilton coloca a Leclerc debajo de él y Leclerc no sabe reaccionar.",
+        "visual_subject": "Jacques Villeneuve",
+        "personas": [
+          "Jacques Villeneuve",
+          "Lewis Hamilton",
+          "Charles Leclerc"
+        ],
+        "clubes": [
+          "Ferrari"
+        ],
+        "competicion": [
+          "Fórmula 1"
         ],
         "ciudad": []
       }
