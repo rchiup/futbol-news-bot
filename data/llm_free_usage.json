@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
+      "attempts": 36,
       "success": 17,
       "failures": 1,
       "latencies_ms": [
@@ -114,16 +114,20 @@
         100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1137
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 1,
       "last_error": "content_rejected"
     },
@@ -156,11 +160,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -199,7 +202,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -207,7 +211,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -245,7 +248,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -374,27 +378,6 @@
     }
   },
   "cache": {
-    "5d121b1f781e7365e294257b": {
-      "at": 1796931211,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Dibu Martínez revela el calvario físico que ocultó en Argentina",
-        "caption": "Emiliano Martínez confesó haber atravesado momentos críticos por lesiones antes del Mundial y en la última fecha FIFA de noviembre. El arquero de la Selección Argentina admitió que la pasó mal durante estos procesos de recuperación, los cuales mantuvo bajo reserva hasta ahora. Sus declaraciones exponen la exigencia extrema a la que se sometió para estar presente en los compromisos clave del equipo nacional.",
-        "visual_subject": "Emiliano Martínez",
-        "personas": [
-          "Emiliano Martínez"
-        ],
-        "clubes": [
-          "Selección Argentina"
-        ],
-        "competicion": [
-          "Mundial",
-          "Fecha FIFA"
-        ],
-        "ciudad": []
-      }
-    },
     "d3e536d5ae5e147fc190e4d7": {
       "at": 1796933646,
       "provider": "groq",
@@ -5019,6 +5002,31 @@
           "final"
         ],
         "ciudad": []
+      }
+    },
+    "f2dfc4c6bcafc41ab0c81af8": {
+      "at": 1797194846,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Palmeiras fracasa en la Intercontinental tras caer ante Mamelodi Sundowns",
+        "caption": "El campeón de la Copa Libertadores quedó eliminado en semifinales y perdió la oportunidad de disputar el título ante el PSG. Tras el regreso a Brasil, el delantero José Manuel López pidió disculpas a los hinchas que recibieron al plantel con fuertes críticas en el predio del club.",
+        "visual_subject": "José Manuel López",
+        "personas": [
+          "José Manuel López"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "Mamelodi Sundowns",
+          "PSG"
+        ],
+        "competicion": [
+          "Copa Intercontinental",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Brasil"
+        ]
       }
     }
   }
