@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
-      "success": 37,
+      "attempts": 59,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        3471,
         2182,
         4014,
         2304,
@@ -35,11 +34,11 @@
         4447,
         2114,
         1910,
-        2780
+        2780,
+        2354
       ],
       "quality": [
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -251,7 +251,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -285,7 +284,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,25 +368,6 @@
     }
   },
   "cache": {
-    "0d3b711230199ecf6a0b26c7": {
-      "at": 1796926657,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern Munich en aprieto tras sorpresiva derrota ante Slavia Prague",
-        "caption": "Bayern Munich sufrió una sorpresiva derrota ante Slavia Prague, lo que pone en jaque su campaña. El equipo alemán, que había sido señalado como favorito, cayó en un partido que dejó dudas sobre su capacidad para competir en la temporada. Al mismo tiempo, Arsenal fue humillado por el Real Madrid, evidenciando problemas similares en el club inglés. Bill Connelly resume la semana señalando que ambos equipos podrían enfrentar un año mucho más complicado de lo esperado.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Bayern Munich",
-          "Slavia Prague",
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ea28e30132868094f33c94ce": {
       "at": 1796928833,
       "provider": "groq",
@@ -5002,6 +4983,27 @@
         ],
         "competicion": [
           "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "f22223a073a853c6a4d9fd49": {
+      "at": 1797192200,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Olsson anota cuatro goles en 16 minutos",
+        "caption": "Beata Olsson marcó cuatro goles en 16 minutos en la primera mitad, llevando a Liverpool a una victoria contundente sobre Birmingham City. El equipo ganó con un marcador de 4-2 en el partido de la WSL.",
+        "visual_subject": "Beata Olsson",
+        "personas": [
+          "Beata Olsson"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Birmingham City"
+        ],
+        "competicion": [
+          "WSL"
         ],
         "ciudad": []
       }
