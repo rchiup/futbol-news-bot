@@ -2,13 +2,17 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        3206
+        3206,
+        3078,
+        3019
       ],
       "quality": [
+        100,
+        100,
         100
       ],
       "rejections": 0
@@ -110,8 +114,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -149,6 +151,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -230,58 +234,6 @@
     }
   },
   "cache": {
-    "eb97acee5edcb47191c46f16": {
-      "at": 1796861656,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wirtz brilla, pero Liverpool sigue con problemas en ataque",
-        "caption": "Florian Wirtz ha demostrado buena forma, pero la improductividad de Liverpool en ataque y su pobre gestión de partido generan preocupación antes de una serie crucial de partidos. La falta de eficacia en el ataque es un tema que preocupa a los Reds. La próxima serie de partidos será clave para su temporada.",
-        "visual_subject": "Florian Wirtz",
-        "personas": [
-          "Florian Wirtz"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "6f9e6b1e3123450dae79804b": {
-      "at": 1796862102,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool pierde liderazgo y cae ante Porto",
-        "caption": "Andoni Iraola, entrenador de Liverpool, vio cómo su equipo lideraba con 10 minutos por jugarse, pero finalmente perdió ante Porto. Según Owen Hargreaves, Liverpool debería haber ganado el partido. Iraola no considera que el equipo cambie su forma de jugar después de anotar, pero reconoce que el resultado es difícil de aceptar. Esta es la segunda vez en cinco semanas que Liverpool pierde un partido en la Champions League después de liderar.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Owen Hargreaves",
-          "Francesco Farioli",
-          "Kostas Tsimikas"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto",
-          "Fenerbahce",
-          "Everton",
-          "Sunderland",
-          "Arsenal",
-          "Crystal Palace",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Champions League",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Istanbul",
-          "Anfield"
-        ]
-      }
-    },
     "b9d1713b32ab65d44197e98b": {
       "at": 1796862350,
       "provider": "groq",
@@ -4864,6 +4816,44 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "0f491134b4e01ee9cd9e34a3": {
+      "at": 1797124639,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se clasifica a la Libertadores 2027",
+        "caption": "River Plate ganó el torneo Clausura y se aseguró un lugar en la Copa Libertadores 2027. El equipo va al bombo 1 junto con Boca.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Libertadores 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "11befbfb7210e470b9f07904": {
+      "at": 1797124642,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se medirá ante Belgrano",
+        "caption": "Tras consagrarse en el Torneo Clausura, River jugará la final del Trofeo de Campeones 2026 ante Belgrano, campeón del Apertura. La final se jugará para definir al campeón del trofeo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones 2026"
         ],
         "ciudad": []
       }
