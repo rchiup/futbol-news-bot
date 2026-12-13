@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 10,
+      "attempts": 16,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -15,7 +15,8 @@
         2031,
         3471,
         2182,
-        4014
+        4014,
+        2304
       ],
       "quality": [
         100,
@@ -27,7 +28,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -146,7 +148,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -180,6 +181,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -262,31 +264,6 @@
     }
   },
   "cache": {
-    "3c1edb9f11219a8e7fb7d087": {
-      "at": 1796887775,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "McManaman cuestiona a Iraola y cuatro jugadores de Liverpool",
-        "caption": "Steve McManaman criticó duramente la derrota de Liverpool ante Porto y culpó al entrenador Andoni Iraola y a cuatro jugadores del equipo, Alexander Isak, Dominik Szoboszlai, Victor Munoz y Milos Kerkez, por no haber aprovechado la ventaja inicial. McManaman destacó que los cambios realizados por Iraola empeoraron el rendimiento del equipo. La derrota ha generado preocupación en Liverpool antes de enfrentar a Leeds.",
-        "visual_subject": "Steve McManaman",
-        "personas": [
-          "Steve McManaman",
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Dominik Szoboszlai",
-          "Victor Munoz",
-          "Milos Kerkez"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto",
-          "Leeds"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "db5162217e79b77b7908f25b": {
       "at": 1796889087,
       "provider": "groq",
@@ -4849,6 +4826,25 @@
         "clubes": [
           "Real Madrid",
           "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "aa3a6bcb76184b4a69299e01": {
+      "at": 1797154997,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Montiel revela lesión en final",
+        "caption": "El lateral derecho de River, Montiel, jugó la final con una lesión desgarradora. A pesar de esto, el equipo logró el campeonato y Montiel valoró la fortaleza del plantel para sobreponerse en un semestre lleno de cambios.",
+        "visual_subject": "Montiel",
+        "personas": [
+          "Montiel",
+          "Leo"
+        ],
+        "clubes": [
+          "River"
         ],
         "competicion": [],
         "ciudad": []
