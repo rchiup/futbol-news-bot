@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 11,
+      "attempts": 17,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -16,7 +16,8 @@
         3471,
         2182,
         4014,
-        2304
+        2304,
+        6335
       ],
       "quality": [
         100,
@@ -29,13 +30,14 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 5,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -44,7 +46,44 @@
       "quality": [
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
+      "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797174631
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
       "last_error": "content_rejected"
     }
   },
@@ -57,7 +96,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -87,6 +125,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -98,7 +137,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "ok",
@@ -137,7 +175,8 @@
         "err",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -147,7 +186,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -181,6 +219,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -193,7 +232,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -228,6 +266,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -243,10 +282,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1797086572
+      "consecutive_errors": 9,
+      "open_until_utc": 1797174631
     },
     "zai": {
       "recent": [
@@ -257,51 +297,14 @@
         "err",
         "err",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "db5162217e79b77b7908f25b": {
-      "at": 1796889087,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Antonio Nusa lidera la lista de fichajes del Arsenal",
-        "caption": "Antonio Nusa, extremo izquierdo del Benfica, es señalado como el fichaje más probable del Arsenal para el mercado de enero. La venta de Leandro Trossard y Gabriel Martinelli dejó al club londinense con escasez en la banda izquierda, y según Football365 el portugués encabeza una lista de siete opciones. Arteta tendría que decidir entre Nusa y otros nombres como Christos Tzolis o Kenan Yildiz, aunque ninguno está garantizado.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Leandro Trossard",
-          "Gabriel Martinelli",
-          "Christos Tzolis",
-          "Kenan Yildiz",
-          "Eli Junior Kroupi",
-          "Endrick",
-          "Alex Baena"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Benfica",
-          "Chelsea",
-          "Juventus",
-          "Bournemouth",
-          "Real Madrid",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga"
-        ],
-        "ciudad": [
-          "London",
-          "Madrid"
-        ]
-      }
-    },
     "6e4802f027c4b5abdca36889": {
       "at": 1796890242,
       "provider": "cloudflare",
@@ -4847,6 +4850,25 @@
           "River"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "be6d0a92143ae1c6269b02b7": {
+      "at": 1797155430,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man Utd busca remontada en Selhurst Park",
+        "caption": "El equipo de Manchester United intentará completar una remontada en su visita a Crystal Palace en la Premier League. La prensa especializada como Football365 anticipa un partido intenso en Selhurst Park. ",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Crystal Palace",
+          "Man Utd"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }

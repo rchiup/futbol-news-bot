@@ -1582,5 +1582,145 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-13T09:50:11.411485+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 6356,
+        "headline": "Man Utd busca remontada en Selhurst Park",
+        "caption": "El equipo de Manchester United intentará completar una remontada en su visita a Crystal Palace en la Premier League. La prensa especializada como Football365 anticipa un partido intenso en Selhurst Park.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "invalid_output"
+      }
+    ],
+    "source_title": "Crystal Palace vs Man Utd prediction: Visitors to complete comeback win at Selhurst Park",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-13",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 17,
+          "success": 12,
+          "failures": 0,
+          "avg_latency_ms": 3110,
+          "avg_readability": 98.8,
+          "rejections": 5,
+          "last_error": "content_rejected",
+          "recent_availability": 0.97,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 8,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 3240,
+          "avg_readability": 100.0,
+          "rejections": 7,
+          "last_error": "content_rejected",
+          "recent_availability": 0.95,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.66,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.58,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.09,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.33,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
