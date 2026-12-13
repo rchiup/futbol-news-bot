@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 14,
+      "attempts": 33,
+      "success": 15,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -90,7 +90,8 @@
         2567,
         5849,
         2383,
-        2718
+        2718,
+        1988
       ],
       "quality": [
         100,
@@ -98,6 +99,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -150,11 +152,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -193,7 +194,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,25 +370,6 @@
     }
   },
   "cache": {
-    "4d03062f8a45296355e9e8b5": {
-      "at": 1796928837,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arruabarrena corta renovación de Marchesin en Boca",
-        "caption": "Agustín Marchesin quería renovar su contrato con Boca Juniors y buscaba una revancha deportiva, pero el técnico Sebastián Arruabarrena puso punto final a la negociación. El entrenador informó que el portero no continuará en el plantel, cerrando la opción de extensión. Con la decisión, Boca pierde a su refuerzo top y Marchesin deberá buscar nuevo destino.",
-        "visual_subject": "Arruabarrena",
-        "personas": [
-          "Agustín Marchesin",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b893e4fe28564548a3695c0b": {
       "at": 1796929389,
       "provider": "gemini",
@@ -5006,6 +4989,26 @@
           "Daytona",
           "Dakar",
           "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "c4cfc326f3f84118dc5cddc3": {
+      "at": 1797192728,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern Munich pierde ante Hoffenheim y se aleja de la cima",
+        "caption": "Bayern Munich cayó ante el Hoffenheim, sumando su segunda derrota consecutiva en la Bundesliga. El revés aleja al conjunto bávaro de la cima del campeonato, mientras el Borussia Dortmund también se distancia del liderato.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Bayern Munich",
+          "Hoffenheim",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Bundesliga"
         ],
         "ciudad": []
       }
