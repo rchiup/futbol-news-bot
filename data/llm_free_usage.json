@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 24,
       "failures": 1,
       "latencies_ms": [
@@ -128,25 +128,27 @@
         100,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 7,
-      "success": 4,
+      "attempts": 8,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1137,
         971,
         2122,
-        915
+        915,
+        1901
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 3,
       "last_error": "content_rejected"
@@ -180,11 +182,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -223,14 +224,14 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -267,6 +268,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -398,44 +400,6 @@
     }
   },
   "cache": {
-    "d7f1b6fcc54154bf90b00d2d": {
-      "at": 1796942760,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chelsea busca a Antonio Nusa y Leipzig se niega a venderlo",
-        "caption": "Antonio Nusa, extremo noruego de 21 años, está en el centro de la carrera de fichajes de Chelsea, que lo valora en unos £85 millones. RB Leipzig, sin embargo, ha declarado que no venderá al jugador en enero y solo consideraría ofertas superiores a £100 millones, según ESPN. La postura del club alemán frena los planes londinenses y genera debate entre los seguidores de ambos equipos sobre la viabilidad de la operación. Mientras tanto, otros rumores como el deseo de Richarlison de pasar al Manchester United y el interés de Liverpool por Lamine Camara de Mónaco complican aún más el mercado invernal.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Richarlison",
-          "Lamine Camara",
-          "Kevin de Bruyne",
-          "Antonio Rudiger",
-          "Roberto Martinez",
-          "Didier Deschamps",
-          "Abde Ezzalzouli",
-          "Samu Aghehowa"
-        ],
-        "clubes": [
-          "Chelsea",
-          "RB Leipzig",
-          "Tottenham",
-          "Manchester United",
-          "Liverpool",
-          "Monaco",
-          "Arsenal",
-          "Real Betis",
-          "Real Madrid",
-          "Napoli",
-          "PSV Eindhoven"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "e847b6ff9381fc82d69ac452": {
       "at": 1796944174,
       "provider": "gemini",
@@ -5047,6 +5011,22 @@
           "Milan",
           "Napoli"
         ]
+      }
+    },
+    "29fe4a7ac803aca1ef713820": {
+      "at": 1797202308,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester United enfrenta riesgo real de descenso tras su pésimo rendimiento",
+        "caption": "La fragilidad defensiva de Manchester United tiene al equipo en los puestos bajos de la tabla de la Premier League. Según ESPN, el nivel mostrado por la línea de fondo es tan deficiente que la permanencia en la máxima categoría corre peligro inminente.",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
