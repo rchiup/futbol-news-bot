@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 55,
-      "success": 25,
+      "attempts": 56,
+      "success": 26,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -101,7 +101,8 @@
         3429,
         2394,
         2813,
-        1933
+        1933,
+        2495
       ],
       "quality": [
         100,
@@ -109,6 +110,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -188,11 +190,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "ok",
@@ -231,7 +232,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -406,29 +408,6 @@
     }
   },
   "cache": {
-    "ab3f807c9a8398b5787d5a6a": {
-      "at": 1796954425,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Diego Gigliani comenta influencia de Messi en St. Louis City",
-        "caption": "Diego Gigliani, gerente general de St. Louis City, habló con Olé sobre su carrera y el impacto de la llegada de Lionel Messi en la gestión de la franquicia. Gigliani destacó cómo su experiencia en el City Group lo ayudó a asumir su cargo actual. La llegada de Messi ha generado un gran interés en la MLS y St. Louis City busca aprovechar esta oportunidad para crecer como franquicia.",
-        "visual_subject": "Diego Gigliani",
-        "personas": [
-          "Diego Gigliani",
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "St. Louis City"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": [
-          "St. Louis"
-        ]
-      }
-    },
     "a81b14ed10edc1213f2839d6": {
       "at": 1796959792,
       "provider": "cloudflare",
@@ -5020,6 +4999,26 @@
         ],
         "competicion": "Golf",
         "ciudad": ""
+      }
+    },
+    "4bfa35a783be7a044f108fa7": {
+      "at": 1797205053,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Definición del Mundial de Clubes 2029 favoreció a Estudiantes",
+        "caption": "Estudiantes fue beneficiado por la definición del Mundial de Clubes 2029 en Ecuador, según Olé Argentina. El artículo señala que la estructura del torneo favoreció al club argentino, mientras que equipos como El Pincha ya no disputan la Libertadores 2027, lo que alimenta el debate sobre la equidad del formato.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Estudiantes",
+          "El Pincha"
+        ],
+        "competicion": [
+          "Mundial de Clubes 2029",
+          "Libertadores 2027"
+        ],
+        "ciudad": []
       }
     }
   }
