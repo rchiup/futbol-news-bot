@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
-      "success": 33,
+      "attempts": 50,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        2197,
         2049,
         3429,
         2031,
@@ -35,7 +34,8 @@
         2690,
         2317,
         3970,
-        3083
+        3083,
+        4447
       ],
       "quality": [
         100,
@@ -43,7 +43,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,6 +66,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 16,
@@ -246,7 +246,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -283,6 +282,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -366,30 +366,6 @@
     }
   },
   "cache": {
-    "e277cd525347a32a6c3c4bb3": {
-      "at": 1796922073,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool da luz verde a la salida de Wataru Endu",
-        "caption": "Wataru Endu, mediocampista del Liverpool, tiene luz verde para abandonar el club en el mercado de enero, según informa Football365. El informe indica que el técnico Andoni Iraola no confía en él y que el jugador prefiere seguir en Europa, descartando por ahora un regreso a Asia. Entre los posibles destinos se menciona la Bundesliga, mientras que Al‑Nassr muestra interés pero tendría que superar sus preferencias y exigencias salariales. La salida permitiría al Liverpool liberar una plaza y recuperar una modesta cuota antes de que finalice su contrato.",
-        "visual_subject": "Wataru Endu",
-        "personas": [
-          "Wataru Endu",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "VfB Stuttgart",
-          "Al-Nassr"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "8544ea0b1db10f3f9d03c8c5": {
       "at": 1796922378,
       "provider": "groq",
@@ -4990,6 +4966,40 @@
         "competicion": [],
         "ciudad": [
           "Chile"
+        ]
+      }
+    },
+    "65b578e27448c0be3932180a": {
+      "at": 1797188739,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Bayern Munich cae 3-1 ante Hoffenheim",
+        "caption": "Bayern Munich sigue sumando derrotas, esta vez cayó 3-1 ante Hoffenheim en la Bundesliga. La derrota deja al equipo en tercer lugar, un punto detrás de Freiburg y cuatro puntos detrás de los líderes Borussia Dortmund. La victoria de Hoffenheim se decidió con goles de Adam Hlozek y Fisnik Asllani.",
+        "visual_subject": "Ninguno",
+        "personas": [
+          "Vincent Kompany",
+          "Adam Hlozek",
+          "Nathaniel Brown",
+          "Sven Ulreich",
+          "Fisnik Asllani"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Hoffenheim",
+          "Slavia Prague",
+          "Anderlecht",
+          "Freiburg",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Bundesliga",
+          "Champions League",
+          "Europa League"
+        ],
+        "ciudad": [
+          "Munich",
+          "Hoffenheim"
         ]
       }
     }
