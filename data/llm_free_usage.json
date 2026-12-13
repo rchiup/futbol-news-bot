@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 19,
       "failures": 0,
       "latencies_ms": [
@@ -47,12 +47,12 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
-      "success": 7,
+      "attempts": 19,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -61,7 +61,8 @@
         1779,
         2250,
         3113,
-        2505
+        2505,
+        3300
       ],
       "quality": [
         100,
@@ -69,6 +70,7 @@
         85,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -114,11 +116,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -157,9 +158,10 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -211,7 +213,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -249,7 +250,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -332,30 +334,6 @@
     }
   },
   "cache": {
-    "9a8aefe8e805e1da4bb349f9": {
-      "at": 1796903981,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool inicia conversaciones para fichar a Lamine Camara",
-        "caption": "Lamine Camara, mediocampista de Monaco, ha aprobado un contrato hasta 2032. Según el periodista Nicolo Schira, Liverpool ha iniciado conversaciones para su fichaje. El equipo inglés busca reforzar su mediocampo después de una debacle en su partido contra Porto. Camara había estado cerca de fichar por Chelsea en el pasado, pero el traspaso no se concretó.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Lamine Camara",
-          "Andoni Iraola",
-          "Pete O'Rourke",
-          "Nicolo Schira"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Monaco",
-          "Chelsea",
-          "Everton"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7fd8f4b3b9f7147c8cafe3ae": {
       "at": 1796903984,
       "provider": "cloudflare",
@@ -4924,6 +4902,34 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "7740e7392f6487fa11a3ea12": {
+      "at": 1797173230,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Abbie Larkin hunde a Manchester City y deja a cuatro de Chelsea",
+        "caption": "Abbie Larkin anotó dos goles para el Crystal Palace femenino, incluido uno tras una polémica jugada donde Carlotta Wamser usó el brazo, y obligó a Manchester City a empatar 2-2. El resultado deja al campeón defensor a cuatro puntos de Chelsea y alimenta las críticas al cuerpo técnico.",
+        "visual_subject": "Abbie Larkin",
+        "personas": [
+          "Abbie Larkin",
+          "Laura Blindkilde Brown",
+          "Mary Fowler",
+          "Carlotta Wamser",
+          "Ayaka Yamashita"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Crystal Palace",
+          "Chelsea",
+          "Manchester United",
+          "Brighton"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": ""
       }
     }
   }
