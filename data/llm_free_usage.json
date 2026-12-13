@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
-      "success": 21,
+      "attempts": 43,
+      "success": 22,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -97,7 +97,8 @@
         1886,
         1911,
         1873,
-        2048
+        2048,
+        3429
       ],
       "quality": [
         100,
@@ -105,6 +106,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -177,7 +179,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -211,7 +212,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -386,22 +388,6 @@
     }
   },
   "cache": {
-    "f8b33dee7a687e419d035f63": {
-      "at": 1796936996,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Se sortea el Mundial Femenino 2027 y se definen zonas",
-        "caption": "El sorteo del Mundial Femenino 2027 se realizará este viernes 11 de diciembre a las 13:30, según informó Olé Argentina. En la transmisión se definirán las zonas del torneo que se disputará el próximo año en Brasil, determinando los posibles rivales de la selección argentina. El proceso de sorteo será clave para los grupos y generará expectativas entre los seguidores del fútbol femenino en Chile y la región.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenino 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "2f3702e3efc1f3752f7467a9": {
       "at": 1796937835,
       "provider": "groq",
@@ -5044,6 +5030,34 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "b5dcdd883cd4b678a58c3cd2": {
+      "at": 1797198562,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester City niega irregularidades y apela sanción",
+        "caption": "Manchester City niega cualquier irregularidad y ha presentado un recurso contra la sanción que se decidirá esta semana. El club asegura que las acusaciones de manipulación financiera son infundadas, mientras la Premier League sigue bajo críticas por su gestión.",
+        "visual_subject": "",
+        "personas": [
+          "Mikel Arteta",
+          "Cole Palmer",
+          "Morgan Rogers",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Chelsea",
+          "Arsenal",
+          "Bournemouth",
+          "Liverpool",
+          "Brighton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
