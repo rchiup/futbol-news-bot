@@ -7,7 +7,7 @@ import requests
 import buffer_publish
 import delivery_scheduler
 import publish_cooldowns
-from platform_strategy import headline, hot_hook
+from platform_strategy import social_text
 
 # Public channel identifier, verified against Buffer. Never fall back to another profile.
 CHANNEL = "6b1ccbf05ead0a865da2d5e1"
@@ -20,26 +20,9 @@ def due(queue, now):
 
 
 def compose(row):
-    title = headline(row)
-    if not row.get("headline") or not title or re.search(r"https?://|@\w", row["headline"]):
+    if not row.get("headline") or re.search(r"https?://|@\w", row["headline"]):
         return ""
-    if row.get("fixture_final"):
-        title = "FINAL · " + title
-        if row.get("competition_label"):
-            title += " | " + row["competition_label"]
-        if "Se definió por penales" in row.get("caption", ""):
-            title += " (penales)"
-    source = " ".join(str(row.get("source") or "").split())
-    if re.search(r"@|https?://", source):
-        return ""
-    base = title + ("\n\nFuente: " + source if source else "")
-    question = hot_hook(row) if "?" not in title else ""
-    # Conservative weighted length for Spanish and non-Latin alphabets.
-    def fits(text):
-        return sum(1 if ord(c) <= 0x10ff else 2 for c in text) <= 280
-    if question and fits(question + "\n\n" + base):
-        return question + "\n\n" + base
-    return base if fits(base) else ""
+    return social_text(row, twitter=True)
 
 
 def submit(row, text, now, persist, session=requests):

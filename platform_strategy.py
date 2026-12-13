@@ -186,24 +186,85 @@ def tiktok_script(item):
     return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
 
 
+def social_text(item, twitter=False):
+    """Prefer complete, attributed sentences from the approved copy."""
+    title = headline(item)
+    source = " ".join(str(item.get("source") or "").split())
+    body = clean(item.get("caption"))
+    if not title or re.search(r"@|https?://", source) or (not twitter and not body):
+        return ""
+    if item.get("fixture_final"):
+        title = "FINAL · " + title
+        if item.get("competition_label"):
+            title += " | " + clean(item["competition_label"])
+        if "Se definió por penales" in body:
+            title += " (penales)"
+    if not twitter and len(body) > 415:
+        return ""
+    if item.get("match_question"):
+        body = body.replace(item["match_question"], "").strip()
+    context = title + " " + body
+    question = hot_hook(item)
+    if not SENSITIVE.search(context) and not re.search(
+            r"acus|sanción|racismo|delito|violencia|menor|salud|investig|víctima|suicid|suspensi", context, re.I):
+        for pattern, prompt in (
+            (r"fallido fichaje|fichaje frustrado", "¿Error histórico o se salvaron de pagar de más?"),
+            (r"critica a |cuestiona a ", "¿Crítica justa o se equivocó de culpable?"),
+            (r"renovación|renovó", "¿Se ganó el contrato o vive del nombre?"),
+            (r"suplente|al banco", "¿Decisión futbolística o castigo injusto?"),
+            (r"récord|campeón", "¿Equipo histórico o memoria corta?"),
+            (r"refuerzo|fichaje|traspaso", "¿Lo traes de titular o es puro cartel?"),
+            (r"empate|empató", "¿Punto ganado o dos regalados?"),
+        ):
+            if re.search(pattern, title, re.I):
+                question = prompt
+                break
+
+    tags = promotion(dict(item, title=title, description=body), registry={})["hashtags"]
+    topics = re.findall(r"\b(?:River Plate|River|Boca Juniors|Boca|Colo Colo|Real Madrid|Barcelona|Arsenal|Manchester United|Messi|Premier League|Champions League|Libertadores|VAR)\b", context, re.I)
+    specific = list(tags[1:])
+    for topic in topics:
+        tag = topic.replace(" ", "")
+        if not any(t.casefold().startswith(tag.casefold()) for t in specific):
+            specific.append(tag)
+    labels = ["#"+t for t in (specific or tags)[:2]]
+    if twitter:
+        options = [title]
+        if not item.get("fixture_final"):
+            parts = facts(item)
+            for size in (2, 1):
+                detail = " ".join(parts[:size])
+                if (detail.endswith((".", "!")) and not detail.endswith("...")
+                        and not detail.count('"') % 2 and detail.count("“") == detail.count("”")
+                        and not re.search(r"Fuente:|Datos:|[¿?]", detail)
+                        and SequenceMatcher(None, title.casefold(), detail.casefold()).ratio() < .78):
+                    options.insert(0, title + "\n\n" + detail)
+    else:
+        options = [body]
+        if (not item.get("fixture_final") and title.casefold() not in body.casefold()
+                and SequenceMatcher(None, title.casefold(), facts(item)[0].casefold()).ratio() < .65):
+            options.insert(0, title + "\n\n" + body)
+    for text in options:
+        for with_question in (True, False):
+            credit = "Fuente: " + source if source and not re.search(r"(Fuente|Datos):", text) else ""
+            hook = question if with_question and "?" not in text else ""
+            for n in range(len(labels), 0, -1):
+                result = "\n\n".join(filter(None, (text, hook, credit, " ".join(labels[:n]))))
+                if twitter:
+                    if sum(1 if ord(c) <= 0x10ff else 2 for c in result) <= 280:
+                        return result
+                elif len(result) <= 500:
+                    return result
+    return ""
+
+
 def discussion_text(item, caption=None):
-    """One grounded question. Keep full credits on Facebook, use standalone text on Threads."""
-    body = str(caption if caption is not None else item.get("caption") or "").strip()
+    if caption is None:
+        return social_text(item)
+    body = str(caption).strip()
     if not body:
         return ""
-    if caption is None and len(body) > 415:
-        # Don't truncate a qualification or quote to fit a short post.
-        return ""
     question = hot_hook(item)
-    original = item.get("match_question")
-    if original and question and original in body:
-        body = body.replace(original, "").strip()
-    if "?" in body:
-        question = ""
-    if caption is None:
-        source = clean(item.get("source"))
-        credit = "\n\nFuente: " + source if source and "Datos: " not in body else ""
-        base = body + credit
-        result = body + ("\n\n" + question if question else "") + credit
-        return result if len(result) <= 500 else base if len(base) <= 500 else ""
-    return (question + "\n\n" if question else "") + body
+    if item.get("match_question") and question:
+        body = body.replace(item["match_question"], "").strip()
+    return (question + "\n\n" if question and "?" not in body else "") + body
