@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 32,
+      "attempts": 49,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3019,
         2197,
         2049,
         3429,
@@ -35,7 +34,8 @@
         2774,
         2690,
         2317,
-        3970
+        3970,
+        3083
       ],
       "quality": [
         100,
@@ -44,7 +44,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -244,7 +244,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -283,7 +282,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -366,33 +366,6 @@
     }
   },
   "cache": {
-    "3a5538841111a69ef1927885": {
-      "at": 1796919967,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Gus Poyet asegura que Arsenal vendería a Gyokeres por Alvarez",
-        "caption": "Gus Poyet afirmó a BetBrothers que Arsenal vendería a Viktor Gyokeres si ficha a Julian Alvarez, en una posible operación de enero. Gyokeres llegó a Arsenal en el verano de 2025 por unos 64 millones de libras y no rindió como se esperaba. Poyet sostuvo que Viktor Gyokeres necesita centros desde los costados y que en el club adecuado puede volver a marcar muchos goles. Djibril Cisse, en cambio, cuestionó el nivel de Viktor Gyokeres en Arsenal, aunque recordó que un goleador nunca pierde esa capacidad.",
-        "visual_subject": "Viktor Gyokeres",
-        "personas": [
-          "Viktor Gyokeres",
-          "Julian Alvarez",
-          "Gus Poyet",
-          "Mikel Arteta",
-          "Djibril Cisse"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Chelsea",
-          "Liverpool",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "e277cd525347a32a6c3c4bb3": {
       "at": 1796922073,
       "provider": "groq",
@@ -4998,6 +4971,26 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "905cba4e65db4e6d9a6badae": {
+      "at": 1797187502,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Racing Sub 17 enfrenta a Argentina",
+        "caption": "La Sub 17 de Racing jugará la final en Chile contra la selección argentina, que cuenta con Román González, goleador del semillero de Racing. Román González es una de las joyas de Inferiores de Racing y ahora se enfrentará a su equipo formativo.",
+        "visual_subject": "Román González",
+        "personas": [
+          "Román González"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Chile"
+        ]
       }
     }
   }
