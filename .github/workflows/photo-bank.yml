@@ -1,17 +1,17 @@
 name: Warm photo bank
 on:
   schedule:
-    - cron: '3 */4 * * *'
+    - cron: '3 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: football-news-engine
+  group: photo-bank
   cancel-in-progress: false
 jobs:
   warm:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,12 +25,26 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f data/photo_bank.json ] || [ -f data/photo_bank_cursor.json ]; then
-            if [ -f data/photo_bank.json ]; then git add data/photo_bank.json; fi
-            if [ -f data/photo_bank_cursor.json ]; then git add data/photo_bank_cursor.json; fi
-            if ! git diff --cached --quiet; then
-              git commit -m "Warm verified photo bank"
-              git pull --rebase origin main
-              git push
-            fi
-          fi
+          cp data/photo_bank.json /tmp/bank_ours.json
+          cp data/photo_bank_cursor.json /tmp/cursor_ours.json 2>/dev/null || true
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            # The news engine also writes the bank: merge both, never drop entries.
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          theirs = json.loads(Path("data/photo_bank.json").read_text()) if Path("data/photo_bank.json").exists() else {}
+          ours = json.loads(Path("/tmp/bank_ours.json").read_text())
+          merged = {**ours, **{k: v for k, v in theirs.items() if k not in ours}}
+          Path("data/photo_bank.json").write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n")
+          print("[BANK] merged entries:", len(merged))
+          PY
+            cp /tmp/cursor_ours.json data/photo_bank_cursor.json 2>/dev/null || true
+            git add data/photo_bank.json data/photo_bank_cursor.json 2>/dev/null || git add data/photo_bank.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Warm verified photo bank"
+            git push -q origin HEAD:main && exit 0
+            sleep $((attempt * 7))
+          done
+          exit 1

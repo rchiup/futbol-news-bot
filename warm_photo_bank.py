@@ -9,8 +9,12 @@ from openverse_photos import find_openverse_photo
 from portraits import normalize, _check_commons_file, USER_AGENT
 
 # League IDs resolved by exact labels through Wikidata, not guessed identifiers.
-LEAGUES = ("Premier League", "La Liga", "Serie A", "Primera División de Chile",
-           "Argentine Primera División", "Bundesliga", "Ligue 1", "Campeonato Brasileiro Série A")
+LEAGUES = ("Argentine Primera División", "Primera División de Chile", "Premier League", "La Liga",
+           "Serie A", "Bundesliga", "Ligue 1", "Campeonato Brasileiro Série A", "Major League Soccer",
+           "Liga MX", "Eredivisie", "Primeira Liga", "Saudi Pro League", "Categoría Primera A",
+           "Uruguayan Primera División", "Liga Profesional de Fútbol Paraguayo", "Liga 1 (Peru)",
+           "EFL Championship", "Primera Nacional", "Primera B de Chile")
+ROSTER_PAGE = 120
 SPORTS = ("Formula One", "tennis")
 CURSOR = Path("data/photo_bank_cursor.json")
 
@@ -41,21 +45,32 @@ def discover_roster(league, offset=0, session=requests):
       ?membership ps:P54 ?team.
       FILTER NOT EXISTS { ?membership pq:P582 ?end. FILTER(?end <= NOW()) }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-    } ORDER BY ?person ?photo LIMIT 40 OFFSET %d""" % (qid,offset)
+    } ORDER BY ?person ?photo LIMIT %d OFFSET %d""" % (qid,ROSTER_PAGE,offset)
     response=session.get("https://query.wikidata.org/sparql",params={"query":query,"format":"json"},headers={"User-Agent":USER_AGENT,"Accept":"application/sparql-results+json"},timeout=40)
     response.raise_for_status()
     return response.json().get("results",{}).get("bindings",[])
 
-def warm_rosters(bank):
+def warm_rosters(bank, budget_seconds=900):
+    """Sweep every league each run (one page each) until the time budget ends."""
+    deadline=time.monotonic()+budget_seconds
+    for _ in range(len(LEAGUES)):
+        if time.monotonic()>=deadline:
+            break
+        warm_one_league(bank, deadline)
+
+def warm_one_league(bank, deadline):
     try:
         cursor=json.loads(CURSOR.read_text())
     except (OSError,ValueError):
         cursor={}
     league=LEAGUES[int(cursor.get("league",0))%len(LEAGUES)]
     offset=int(cursor.get(league,0))
+    added=0
     try:
         rows=discover_roster(league,offset)
         for row in rows:
+            if time.monotonic()>=deadline:
+                break
             name=row["personLabel"]["value"]
             qid=row["person"]["value"].rsplit("/",1)[-1]
             filename=unquote(urlsplit(row["photo"]["value"]).path.rsplit("/",1)[-1])
@@ -67,11 +82,15 @@ def warm_rosters(bank):
                 if photo:
                     photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikidata roster")
                     bank[key]=photo
-                    save_bank(bank)
+                    added+=1
+                    if added%10==0:
+                        save_bank(bank)
             except (requests.RequestException,ValueError,KeyError,TypeError):
                 pass
-            time.sleep(0.5)
-        cursor[league]=offset+40 if len(rows)==40 else 0
+            time.sleep(0.25)
+        save_bank(bank)
+        print(f"[BANK] {league} offset {offset}: {len(rows)} rows, +{added} photos, bank={len(bank)}")
+        cursor[league]=offset+ROSTER_PAGE if len(rows)==ROSTER_PAGE else 0
     except (requests.RequestException,ValueError,KeyError,TypeError) as exc:
         print("[BANK] Roster discovery unavailable:",type(exc).__name__)
     cursor["league"]=(int(cursor.get("league",0))+1)%len(LEAGUES)
