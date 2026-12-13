@@ -3,10 +3,14 @@ import os
 from urllib.parse import urlsplit
 import requests
 
-PAGE_ID = "1610063538850706"
+ORIGINAL_PAGE = "1610063538850706"
+DIFUNDAMOS = "232722234875"
+# Only switch after the owner supplies the dedicated token. /me below also
+# requires Meta to have approved the new page name before any upload.
+PAGE_ID = DIFUNDAMOS if os.getenv("FB_DIFUNDAMOS_TOKEN", "").strip() else ORIGINAL_PAGE
 
 def settings():
-    token = os.getenv("FB_PAGE_ACCESS_TOKEN", "").strip()
+    token = os.getenv("FB_DIFUNDAMOS_TOKEN" if PAGE_ID == DIFUNDAMOS else "FB_PAGE_ACCESS_TOKEN", "").strip()
     user = os.getenv("IG_ACCESS_TOKEN", "").strip()
     version = os.getenv("META_GRAPH_VERSION", "v27.0")
     if not version.startswith("v") or not version[1:].replace(".", "").isdigit():
@@ -31,7 +35,7 @@ def checked(response):
 
 def page_access(session=requests):
     token, user, root = settings()
-    if not token and user:
+    if not token and user and PAGE_ID == ORIGINAL_PAGE:
         # Resolve only the intended page. Never log the returned token.
         result = checked(session.get(root + "/" + PAGE_ID,
             params={"fields": "id,name,access_token"},
