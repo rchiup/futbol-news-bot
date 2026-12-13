@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 52,
-      "success": 24,
+      "attempts": 54,
+      "success": 25,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -100,7 +100,8 @@
         2048,
         3429,
         2394,
-        2813
+        2813,
+        1933
       ],
       "quality": [
         100,
@@ -126,14 +127,15 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -152,7 +154,7 @@
         85,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -184,12 +186,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "ok",
         "ok",
         "err",
@@ -227,6 +227,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -238,7 +240,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -272,6 +273,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -402,28 +404,6 @@
     }
   },
   "cache": {
-    "dd59d119af6a532dcf96d35e": {
-      "at": 1796947410,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rosario Central necesita vencer a River para entrar al grupo",
-        "caption": "Rosario Central, dirigido por Jorge Almirón, busca vencer a River en la gran final del Torneo Clausura para ingresar al selecto grupo del campeonato. El conjunto ya eliminó a Boca en semifinales, lo que eleva la expectativa de los hinchas. Un triunfo contra River abriría la puerta a la élite del torneo y reavivaría el debate sobre la capacidad del técnico para superar a los grandes.",
-        "visual_subject": "Jorge Almirón",
-        "personas": [
-          "Jorge Almirón"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "4cc5ef7862daba39588eb3e6": {
       "at": 1796947648,
       "provider": "groq",
@@ -5027,6 +5007,26 @@
         ],
         "ciudad": [
           "Villa Soldati"
+        ]
+      }
+    },
+    "6e8c31930a978ad471802f10": {
+      "at": 1797203970,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fausto Arnaudo, 16, se corona campeón de Fórmula 4 Brasil",
+        "caption": "Fausto Arnaudo, de 16 años, ganó el campeonato de Fórmula 4 Brasil en Interlagos. El joven argentino se impuso en la última ronda, consolidando su título en la categoría de monoplazas de base.",
+        "visual_subject": "Fausto Arnaudo",
+        "personas": [
+          "Fausto Arnaudo"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 4 Brasil"
+        ],
+        "ciudad": [
+          "Interlagos"
         ]
       }
     }
