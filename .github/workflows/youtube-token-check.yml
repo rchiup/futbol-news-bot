@@ -1,0 +1,47 @@
+name: YouTube OAuth check
+on:
+  push:
+    paths:
+      - '.github/workflows/youtube-token-check.yml'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Validate Google OAuth and channel without uploading
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,urllib.parse,urllib.error,sys
+          def request(url, data=None, headers=None):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,data=data,headers=headers or {}),timeout=20) as r:
+                      return r.status,json.load(r)
+              except urllib.error.HTTPError as e:
+                  return e.code,json.load(e)
+          try:
+              c=json.loads(os.environ['YOUTUBE_TOKEN_JSON'])
+              data=urllib.parse.urlencode({k:c[k] for k in ('client_id','client_secret','refresh_token')}|{'grant_type':'refresh_token'}).encode()
+              code,r=request('https://oauth2.googleapis.com/token',data)
+              print('OAuth refresh HTTP:',code)
+              if code!=200:
+                  print('OAuth rejected:',r.get('error') if r.get('error') in ('invalid_grant','invalid_client','unauthorized_client','invalid_request') else 'other')
+                  sys.exit(1)
+              print('OAuth refresh valid')
+              scope=r.get('scope','').split()
+              print('Upload scope:',any(s in scope for s in ('https://www.googleapis.com/auth/youtube.upload','https://www.googleapis.com/auth/youtube','https://www.googleapis.com/auth/youtube.force-ssl')))
+              code,r=request('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true',headers={'Authorization':'Bearer '+r['access_token']})
+              print('Channel lookup HTTP:',code)
+              if code!=200:
+                  print('Channel identity not verified; check read scope')
+                  sys.exit(1)
+              for item in r.get('items',[]):
+                  print('Channel:',json.dumps({'id':item['id'],'title':item['snippet']['title'],'handle':item['snippet'].get('customUrl')},ensure_ascii=True))
+              if not r.get('items'): sys.exit(1)
+          except (ValueError,KeyError, OSError) as e:
+              print('Validation failed:',type(e).__name__)
+              sys.exit(1)
+          PY
