@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
+      "attempts": 55,
       "success": 25,
       "failures": 1,
       "latencies_ms": [
@@ -130,13 +130,13 @@
         100,
         100
       ],
-      "rejections": 28,
+      "rejections": 29,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         1137,
@@ -144,7 +144,8 @@
         2122,
         915,
         1901,
-        1233
+        1233,
+        2358
       ],
       "quality": [
         100,
@@ -152,6 +153,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 6,
@@ -186,11 +188,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "err",
         "rej",
@@ -229,6 +230,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -239,7 +241,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -275,7 +276,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -404,36 +406,6 @@
     }
   },
   "cache": {
-    "4cc5ef7862daba39588eb3e6": {
-      "at": 1796947648,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Andoni Iraola critica la falta de chispa de Liverpool",
-        "caption": "Andoni Iraola, entrenador de Liverpool, asegura que su equipo debería haber ganado tres de sus últimos cuatro partidos y que le falta el impulso necesario. Señala que, pese a la victoria en la Champions contra el Club Brugge, el conjunto no ha convencido en la Premier. El técnico busca recuperar la energía antes del próximo duelo contra Leeds. La presión sobre el plantel crece entre los seguidores, que exigen respuestas inmediatas.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Álvaro Arbeloa",
-          "Harry Wilson",
-          "Oscar Bobb",
-          "Josh King",
-          "Kevin"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle United",
-          "Sunderland",
-          "Fulham",
-          "Brentford",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "ab3f807c9a8398b5787d5a6a": {
       "at": 1796954425,
       "provider": "cloudflare",
@@ -5028,6 +5000,26 @@
         "ciudad": [
           "Interlagos"
         ]
+      }
+    },
+    "5d8509879e72b33062124e48": {
+      "at": 1797204336,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "LeBron James logra su primer hoyo en uno en una cancha",
+        "caption": "LeBron James compartió en sus redes sociales el registro de su primer hoyo en uno en el golf. La hazaña del jugador de los 76ers generó reacciones inmediatas de figuras como Stephen Curry y Jamie Foxx, además de la marca Callaway Golf.",
+        "visual_subject": "LeBron James",
+        "personas": [
+          "LeBron James",
+          "Stephen Curry",
+          "Jamie Foxx"
+        ],
+        "clubes": [
+          "76ers"
+        ],
+        "competicion": "Golf",
+        "ciudad": ""
       }
     }
   }
