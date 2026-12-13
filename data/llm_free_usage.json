@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 12,
+      "attempts": 19,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -17,7 +17,8 @@
         2182,
         4014,
         2304,
-        6335
+        6335,
+        11353
       ],
       "quality": [
         100,
@@ -31,13 +32,14 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -48,7 +50,7 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -89,14 +91,13 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -132,7 +133,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -186,7 +188,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -224,7 +225,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -307,27 +309,6 @@
     }
   },
   "cache": {
-    "30faa69d1fd822c2bb29faa7": {
-      "at": 1796893519,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal se enfoca en Nusa",
-        "caption": "Arsenal se encuentra a la cabeza en la carrera por el extremo de RB Leipzig, Antonio Nusa, después de que su persecución de Vinicius Jr terminara. Según ESPN, el equipo londinense supera a Manchester United en la disputa por el jugador. La noticia surge en el marco de los rumores de transferencia en el fútbol europeo.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Vinicius Jr"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "RB Leipzig"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "bdcd44cafb1af1ca69c77329": {
       "at": 1796893897,
       "provider": "cloudflare",
@@ -4869,6 +4850,32 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a6ea2f8eaabbecb9017fe9c4": {
+      "at": 1797156684,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea defiende mal pese a £1.5bn invertidos",
+        "caption": "Un detalle 'absolutamente asombroso' sobre la defensa de Chelsea ha sido identificado después del partido contra Manchester City. El equipo londinense ha invertido alrededor de £1.5bn en jugadores en los últimos años, pero no ha logrado fichar un solo defensor central competente. Esto ha generado críticas y debate sobre la gestión del equipo.",
+        "visual_subject": "Chelsea",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Manchester City",
+          "Arsenal",
+          "Liverpool",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
