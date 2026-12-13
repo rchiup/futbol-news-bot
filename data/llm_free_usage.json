@@ -39,16 +39,18 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 2,
+      "attempts": 11,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3240,
-        1922
+        1922,
+        2406
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -91,13 +93,12 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -134,7 +135,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -309,26 +311,6 @@
     }
   },
   "cache": {
-    "bdcd44cafb1af1ca69c77329": {
-      "at": 1796893897,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liam Lawson cuestiona demora en renovación",
-        "caption": "Liam Lawson, piloto de Red Bull Racing, expresó su frustración por la demora en la renovación de su contrato para 2027. Mencionó que cuanto mejor iba su temporada, menos sentido le encontraba a la espera y admitió sentir que estaban esperando a que fallara. Estas declaraciones fueron realizadas en el podcast oficial de la Fórmula 1, F1 Beyond the Grid. La renovación de su contrato seguía sin concretarse a pesar de sumar puntos constantemente.",
-        "visual_subject": "Liam Lawson",
-        "personas": [
-          "Liam Lawson"
-        ],
-        "clubes": [
-          "Red Bull Racing"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "1284dac17755e054d8f14bfb": {
       "at": 1796895952,
       "provider": "cloudflare",
@@ -4876,6 +4858,32 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "30d640da2d88380b44871715": {
+      "at": 1797158715,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool presionado para comprar a Araujo antes de marzo",
+        "caption": "Ronald Araujo, defensa uruguayo del Liverpool, está bajo la lupa de la afición que exige que el club active la cláusula de compra antes del plazo de fin de marzo. El presidente del Barcelona, Deco, confirmó que existe un deadline para ejercer la cláusula y que, pasado ese momento, se abriría la negociación, lo que alimenta el debate entre seguidores y directiva sobre la urgencia de la decisión.",
+        "visual_subject": "Ronald Araujo",
+        "personas": [
+          "Ronald Araujo",
+          "Deco",
+          "Gus Poyet",
+          "Jürgen Klopp",
+          "Virgil van Dijk",
+          "Andoni Iraloa"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
