@@ -41,16 +41,20 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 3,
+      "attempts": 14,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3240,
         1922,
-        2406
+        2406,
+        1779,
+        2250
       ],
       "quality": [
         100,
+        100,
+        85,
         100,
         85
       ],
@@ -95,12 +99,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -138,7 +140,9 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,52 +317,6 @@
     }
   },
   "cache": {
-    "f810da097c62df9adcbdd95e": {
-      "at": 1796896909,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Newey elige suspensión delantera para Aston Martin",
-        "caption": "Adrian Newey apuesta por la suspensión delantera 'pull rod' para el Aston Martin de la F1 2027. Esto se da luego de que Esteban Ocon no pudo pilotar el Aston Martin AMR26 en las pruebas de Abu Dhabi debido a su estatura. Ocon había sido contactado por el equipo de Silverstone para ocupar el puesto de tercer piloto en el año que viene.",
-        "visual_subject": "Adrian Newey",
-        "personas": [
-          "Adrian Newey",
-          "Esteban Ocon"
-        ],
-        "clubes": [
-          "Aston Martin",
-          "Haas"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
-    "d241bf08612d37dbd0179a7b": {
-      "at": 1796897144,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mikel Arteta cuestiona su sistema",
-        "caption": "Mikel Arteta ha sido criticado por su enfoque sistemático después de la derrota de Arsenal ante el Real Madrid. El equipo de Arteta fue goleado 4-0 en el primer tiempo, lo que ha generado dudas sobre su capacidad para ganar la Champions League. El sistema de Arteta se basa en la idea de que el equipo es más importante que el individual, pero el Madrid ha demostrado que la individualidad puede ser clave para el éxito. Kylian Mbappe fue el protagonista de la victoria del Madrid, anotando dos goles y demostrando su habilidad individual.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Kylian Mbappe"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "e5a04dbddf5c103217986c61": {
       "at": 1796899781,
       "provider": "cloudflare",
@@ -4893,6 +4851,55 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "eadb916522ef2fc51c961a50": {
+      "at": 1797163631,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Central extiende racha sin vencer a River y Boca en finales",
+        "caption": "Central volvió a caer en la definición del Torneo Clausura, perdiendo por penales ante River Plate, conocido como el Millonario. El resultado mantiene la sequía del club rosarino, que nunca ha superado a River ni a Boca Juniors en una final.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Central",
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "da5db1d3f6e18170626487e2": {
+      "at": 1797163633,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal avanza con Nusa pese a críticas por su precio",
+        "caption": "Antonio Nusa, delantero del RB Leipzig, está a punto de recibir una oferta de £83.5 millones del Arsenal, que avanza con la contratación pese a la escasa producción ofensiva del equipo. El fichaje genera polémica, ya que Tottenham, Liverpool y Chelsea también lo persiguen y la afición cuestiona la inversión millonaria en un club que lleva seis partidos sin ganar.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham Hotspur",
+          "Liverpool",
+          "Chelsea",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "London",
+          "Leipzig"
+        ]
       }
     }
   }
