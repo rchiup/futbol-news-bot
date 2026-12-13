@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 14,
+      "attempts": 21,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -19,7 +19,8 @@
         2304,
         6335,
         11353,
-        3292
+        3292,
+        3141
       ],
       "quality": [
         100,
@@ -35,15 +36,16 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 7,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         3240,
         1922,
@@ -63,7 +65,8 @@
         100
       ],
       "rejections": 9,
-      "last_error": "content_rejected"
+      "last_error": "http_400",
+      "blocked_until_utc": 0
     },
     "gemini": {
       "attempts": 1,
@@ -103,14 +106,13 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -146,9 +148,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
@@ -202,7 +205,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -237,6 +239,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -321,25 +324,6 @@
     }
   },
   "cache": {
-    "4d1b63dc9246beeca80d8cca": {
-      "at": 1796900095,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Audi reconoce que Red Bull tiene mejor motor",
-        "caption": "Red Bull ha construido el mejor motor de combustión interna de la temporada 2026 de Fórmula 1, según la valoración de la FIA. Esto es sorprendente, ya que es el primer año que Red Bull compite con un motor de fabricación propia. La FIA ha situado al motor de Red Bull-Ford como referencia en la clasificación del ADUO. Audi explica por qué Red Bull ha logrado esto.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Red Bull",
-          "Audi"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "2b23a251d14227c09154e17d": {
       "at": 1796900307,
       "provider": "cloudflare",
@@ -4919,6 +4903,34 @@
           "Leipzig",
           "Madrid",
           "Bilbao"
+        ]
+      }
+    },
+    "118f2425647a9820404e3641": {
+      "at": 1797166040,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta exige más de Arsenal",
+        "caption": "Mikel Arteta busca mejorar el rendimiento de Arsenal después de seis partidos sin victoria. El entrenador critica la falta de urgencia defensiva y pide a Martin Ødegaard que opere en posiciones más avanzadas. Arsenal recibe a Bournemouth el domingo.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Martin Ødegaard",
+          "Kylian Mbappé",
+          "Bukayo Saka"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Real Madrid",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
