@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 12,
       "failures": 0,
       "latencies_ms": [
@@ -33,17 +33,19 @@
         100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
-      "success": 1,
+      "attempts": 9,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3240
+        3240,
+        1922
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 7,
@@ -87,7 +89,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -95,7 +97,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -130,7 +131,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -185,7 +187,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -222,7 +223,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -305,29 +307,6 @@
     }
   },
   "cache": {
-    "6e4802f027c4b5abdca36889": {
-      "at": 1796890242,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Carragher critica a Jover por set pieces",
-        "caption": "Jamie Carragher criticó duramente al entrenador de set pieces de Arsenal, Nicolas Jover, después de la derrota 4-2 ante Real Madrid. Carragher consideró que la estrategia de Jover fue 'absoluta locura' al permitir que Kylian Mbappe se enfrentara a Ezri Konsa en un uno contra uno. 'No se trata de Konsa, se trata de la estrategia', dijo Carragher. La derrota de Arsenal fue su primera vez en recibir cuatro goles en el primer tiempo de un partido en casa desde 1963.",
-        "visual_subject": "Jamie Carragher",
-        "personas": [
-          "Jamie Carragher",
-          "Nicolas Jover",
-          "Kylian Mbappe",
-          "Ezri Konsa",
-          "Thierry Henry"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "30faa69d1fd822c2bb29faa7": {
       "at": 1796893519,
       "provider": "cloudflare",
@@ -4869,6 +4848,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "ad308326a9d51b0bba07d063": {
+      "at": 1797155549,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United apunta a Bart Verbruggen como sustituto de Lammens",
+        "caption": "Manchester United ha identificado al guardameta de Brighton & Hove Albion, Bart Verbruggen, como posible reemplazo de Senne Lammens. Según reportes, el club inglés estaría negociando su fichaje, aunque aún no hay confirmación oficial.",
+        "visual_subject": "Bart Verbruggen",
+        "personas": [
+          "Bart Verbruggen",
+          "Senne Lammens"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brighton & Hove Albion"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
