@@ -1206,9 +1206,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
             from youtube_recovery import reconcile
             reconcile(queue, reference, approval_synced, lambda: save_queue(queue))
         due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
-        if not publish_cooldowns.available("youtube_capacity", reference) and "youtube" in due_platforms:
+        direct_youtube_ready = direct_enabled and publish_cooldowns.available("youtube_direct")
+        if not direct_youtube_ready and not publish_cooldowns.available("youtube_capacity", reference) and "youtube" in due_platforms:
             due_platforms.remove("youtube")
-        if "youtube" in due_platforms and buffer_publish.configured() and publish_cooldowns.available("buffer"):
+        if "youtube" in due_platforms and not direct_youtube_ready and buffer_publish.configured() and publish_cooldowns.available("buffer"):
             if not buffer_publish.network_has_capacity("youtube"):
                 publish_cooldowns.defer("youtube_capacity", minutes=60)
                 due_platforms.remove("youtube")
