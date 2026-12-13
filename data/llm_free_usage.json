@@ -2,17 +2,19 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 10,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3206,
         3078,
         3019,
         2197,
-        2049
+        2049,
+        3429
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -132,7 +134,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -171,7 +172,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -252,30 +254,6 @@
     }
   },
   "cache": {
-    "b3e144c9a46e304fcde724f9": {
-      "at": 1796865867,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bayern Munich sufre una derrota inesperada",
-        "caption": "Bayern Munich perdió sorpresivamente ante Slavia Prague. Gab Marcotti, Sam Tighe, Beth Lindop y James Olley analizan esta derrota y otros momentos destacados de la jornada 6. La temporada de Bayern Munich parece estar en problemas después de este resultado. La derrota ha generado debate sobre el rendimiento del equipo.",
-        "visual_subject": "Bayern Munich",
-        "personas": [
-          "Gab Marcotti",
-          "Sam Tighe",
-          "Beth Lindop",
-          "James Olley"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Slavia Prague"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "4f5b5afe45db41924c7cafb9": {
       "at": 1796875420,
       "provider": "cloudflare",
@@ -4862,6 +4840,26 @@
         "competicion": [
           "Copa Libertadores"
         ],
+        "ciudad": []
+      }
+    },
+    "781939132b7c75d086b7c535": {
+      "at": 1797128834,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Almada define con penal y responde a críticas",
+        "caption": "Almada anotó el penal decisivo para River ante Rosario Central. El jugador respondió a críticas sobre su motivación para unirse al club, asegurando que no se trata solo de dinero.",
+        "visual_subject": "Almada",
+        "personas": [
+          "Almada",
+          "Nico Otamendi"
+        ],
+        "clubes": [
+          "River",
+          "Rosario Central"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
