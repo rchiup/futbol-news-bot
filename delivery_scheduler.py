@@ -79,5 +79,11 @@ def tiktok_due(queue, reference):
             stamp = row.get("crosspost_attempt_at")
         when = timestamp(stamp)
         if when and reference - timedelta(days=1) < when <= reference:
+            # Older records collapsed TikTok's explicit 24h ban into provider_failure.
+            if (row.get("buffer_tiktok_id") == "6b1eb18dcc218f1d97af5265"
+                    and reference < timestamp("2026-12-14T14:56:00Z")):
+                return False
+            if any(row.get(p + "_tiktok_error") == "daily_limit" for p in PROVIDERS):
+                return False
             recent += 1
     return recent < 6 and due(queue, "tiktok", reference, 210)
