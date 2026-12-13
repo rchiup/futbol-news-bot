@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 26,
+      "attempts": 38,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -31,7 +31,8 @@
         3599,
         2178,
         9515,
-        9298
+        9298,
+        3857
       ],
       "quality": [
         100,
@@ -44,6 +45,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -136,7 +138,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -233,7 +235,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -271,7 +272,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -354,27 +356,6 @@
     }
   },
   "cache": {
-    "9ca2675f10dbbb0090f0d1fa": {
-      "at": 1796910220,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinícius pierde protagonismo en Real Madrid",
-        "caption": "Vinícius, delantero del Real Madrid, pasó de ser una figura intocable a ser un suplente sin minutos en los planes del técnico. Sus números han disminuido, mientras que Diomandé y Güler han aumentado su protagonismo. La situación de Vinícius ha generado un duro presente en el equipo.",
-        "visual_subject": "Vinícius",
-        "personas": [
-          "Vinícius",
-          "Mourinho",
-          "Diomandé",
-          "Güler"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e07484a73e45cd217314d198": {
       "at": 1796910332,
       "provider": "cloudflare",
@@ -4978,6 +4959,37 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b02943cc79d69b19388f7a39": {
+      "at": 1797179946,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal puede dormir en enero antes de título",
+        "caption": "Arsenal puede permitirse no hacer movimientos en enero y aún así ganar el título. Sin embargo, la Champions League es un desafío diferente. El equipo de Mikel Arteta tiene seis puntos de ventaja en la Premier League, pero su estilo de juego aún requiere ajustes, especialmente en el ataque.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Declan Rice",
+          "Christos Tzolis",
+          "Riccardo Calafiori",
+          "Kai Havertz",
+          "Noni Madueke",
+          "Ben White",
+          "Bruno Guimaraes"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
         ],
         "ciudad": []
       }
