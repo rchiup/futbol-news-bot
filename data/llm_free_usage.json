@@ -2,16 +2,18 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 7,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3206,
         3078,
         3019,
-        2197
+        2197,
+        2049
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -21,7 +23,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -30,7 +32,7 @@
       "quality": [
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     }
   },
@@ -38,7 +40,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -77,6 +78,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -133,7 +135,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -169,6 +170,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -250,25 +252,6 @@
     }
   },
   "cache": {
-    "be7b252838caedb375c2dfb2": {
-      "at": 1796862687,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tsimikas critica a Liverpool por mismo error",
-        "caption": "Kostas Tsimikas, defensor de Liverpool, culpa a su equipo por cometer el mismo error en la derrota 2-1 ante Porto. Según Tsimikas, el equipo debe entrenar más duro para mejorar sus actuaciones. La derrota pone en evidencia la necesidad de correcciones en el equipo. Tsimikas habla después de que Liverpool dejara escapar una ventaja inicial.",
-        "visual_subject": "Kostas Tsimikas",
-        "personas": [
-          "Kostas Tsimikas"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b3e144c9a46e304fcde724f9": {
       "at": 1796865867,
       "provider": "cloudflare",
@@ -4862,6 +4845,24 @@
         "ciudad": [
           "La Plata"
         ]
+      }
+    },
+    "079037f2f664dc50ccee7dd1": {
+      "at": 1797127293,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River vuelve a la Libertadores",
+        "caption": "River Plate se coronó campeón y aseguró su participación en la Copa Libertadores después de un año de ausencia. El Millonario volverá a jugar el máximo torneo continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
