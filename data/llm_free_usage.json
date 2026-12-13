@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 24,
       "failures": 1,
       "latencies_ms": [
@@ -128,27 +128,29 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 9,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         1137,
         971,
         2122,
         915,
-        1901
+        1901,
+        1233
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 3,
       "last_error": "content_rejected"
@@ -186,7 +188,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -225,6 +226,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -233,7 +235,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "err",
         "err",
@@ -268,6 +269,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -400,28 +402,6 @@
     }
   },
   "cache": {
-    "e847b6ff9381fc82d69ac452": {
-      "at": 1796944174,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca Juniors define su calendario oficial para la temporada 2027",
-        "caption": "Boca Juniors ya tiene establecida la programación para su debut oficial en la temporada 2027. El equipo dirigido por el Vasco Arruabarrena comienza a organizar sus compromisos anuales, donde la Copa Libertadores aparece como el objetivo principal del club. La planificación busca optimizar el rendimiento del plantel de cara a los desafíos internacionales que afrontará el conjunto argentino.",
-        "visual_subject": "Vasco Arruabarrena",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "dd59d119af6a532dcf96d35e": {
       "at": 1796947410,
       "provider": "groq",
@@ -5027,6 +5007,27 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "970bc45f883d0038cdb85dd6": {
+      "at": 1797202390,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Sacachispas clasifica a Copa Argentina 2027 tras ascenso de Berazategui",
+        "caption": "Sacachispas aseguró su cupo en la próxima edición de la Copa Argentina gracias al ascenso de Berazategui en la categoría. El club de Villa Soldati celebró la noticia en sus redes sociales tras verse beneficiado por la reestructuración de los cupos del torneo federal.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Sacachispas",
+          "Berazategui"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Villa Soldati"
+        ]
       }
     }
   }
