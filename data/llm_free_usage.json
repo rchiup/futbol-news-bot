@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 16,
+      "attempts": 35,
+      "success": 17,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -92,7 +92,8 @@
         2383,
         2718,
         1988,
-        2023
+        2023,
+        2643
       ],
       "quality": [
         100,
@@ -100,6 +101,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -158,7 +160,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -196,6 +197,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -372,25 +374,6 @@
     }
   },
   "cache": {
-    "dd8d41c59c8fe58b6e8e8262": {
-      "at": 1796930596,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina Sub 16 gana 2-0 a Independiente del Valle",
-        "caption": "La Selección Sub 16 de Argentina se impuso 2-0 ante Independiente del Valle en la Copa UC. Los dos goles fueron anotados por futbolistas formados en Boca, lo que subraya la influencia del club en la cantera nacional. Con la victoria, Argentina abre su campaña en el torneo juvenil con buen ritmo y genera expectativas sobre el desempeño de los talentos emergentes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Independiente del Valle"
-        ],
-        "competicion": [
-          "Copa UC"
-        ],
-        "ciudad": []
-      }
-    },
     "5d121b1f781e7365e294257b": {
       "at": 1796931211,
       "provider": "gemini",
@@ -5013,6 +4996,27 @@
         ],
         "competicion": [
           "mata‑mata"
+        ],
+        "ciudad": []
+      }
+    },
+    "f83dc674d8b5c23bd48449fb": {
+      "at": 1797194603,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Copetti ve anulado su gol en final contra River por regla FIFA",
+        "caption": "Copetti, delantero de Rosario Central, vio anulado su gol en la final contra River Plate tras la intervención del árbitro. El reglamento FIFA indica que si el balón roza el cabello del jugador se considera fuera de juego, lo que avivó la polémica entre ambas instituciones.",
+        "visual_subject": "Copetti",
+        "personas": [
+          "Copetti"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": [
+          "final"
         ],
         "ciudad": []
       }
