@@ -2,15 +2,17 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 6,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3206,
         3078,
-        3019
+        3019,
+        2197
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -19,7 +21,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -28,15 +30,14 @@
       "quality": [
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -75,7 +76,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -132,7 +134,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -167,7 +168,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -248,38 +250,6 @@
     }
   },
   "cache": {
-    "f4384e167446802ea1a02b7d": {
-      "at": 1796862353,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Konsa cuestionado tras derrota de Arsenal",
-        "caption": "Ezri Konsa podría perder su lugar en el once inicial de Arsenal después de la derrota 4-2 contra Real Madrid. El técnico Mikel Arteta podría optar por William Saliba. La derrota pone en duda la clasificación de Arsenal en el Top 8 de la Champions League. El equipo de Mark Chapman analiza la situación junto a John Murray, Matt Upson y Pat Nevin.",
-        "visual_subject": "Ezri Konsa",
-        "personas": [
-          "Ezri Konsa",
-          "William Saliba",
-          "Mikel Arteta",
-          "Mark Chapman",
-          "John Murray",
-          "Matt Upson",
-          "Pat Nevin",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid",
-          "Liverpool",
-          "Porto"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "be7b252838caedb375c2dfb2": {
       "at": 1796862687,
       "provider": "cloudflare",
@@ -4869,6 +4839,29 @@
           "CARP"
         ],
         "ciudad": []
+      }
+    },
+    "5752cd43799bea5b46634c8e": {
+      "at": 1797126075,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River derrota a Rosario Central",
+        "caption": "River Plate, dirigido por Leo Ponzio, se coronó campeón del Clausura al vencer a Rosario Central en penales. La victoria se dio en La Plata, según informa Olé Argentina.",
+        "visual_subject": "Leo Ponzio",
+        "personas": [
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
