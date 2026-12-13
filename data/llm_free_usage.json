@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
+      "attempts": 52,
       "success": 24,
       "failures": 1,
       "latencies_ms": [
@@ -128,12 +128,12 @@
         100,
         100
       ],
-      "rejections": 25,
+      "rejections": 27,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 9,
+      "attempts": 11,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -152,7 +152,7 @@
         85,
         100
       ],
-      "rejections": 3,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -189,8 +189,6 @@
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -226,6 +224,8 @@
         "rej",
         "rej",
         "ok",
+        "rej",
+        "rej",
         "rej",
         "rej"
       ],
@@ -234,8 +234,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "err",
         "err",
@@ -273,7 +271,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
