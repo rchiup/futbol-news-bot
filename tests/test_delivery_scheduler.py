@@ -32,3 +32,19 @@ class DeliveryTests(unittest.TestCase):
         rows[1]["buffer_twitter_checked_at"]=(now-timedelta(hours=2)).isoformat()
         self.assertEqual(d.verification_due(rows,now,lambda _:True),[(rows[2],"buffer","twitter")])
         self.assertFalse(d.pending_platform(rows[0],"twitter"))
+
+    def test_tiktok_api_limit(self):
+        now = datetime.now(timezone.utc)
+        reason = b.classify_error("TikTok has detected a large number of posts published through the API for this channel.")
+        self.assertEqual(reason, "daily_limit")
+        rows = [{"tiktok_attempt_at":now.isoformat(), "buffer_tiktok_error":reason}]
+        self.assertFalse(d.tiktok_due(rows, now + timedelta(hours=23)))
+        self.assertTrue(d.tiktok_due(rows, now + timedelta(hours=25)))
+        self.assertTrue(d.due(rows, "youtube", now))
+
+    def test_explicit_youtube_rejection(self):
+        row = {"headline":"Boca gana"}
+        with patch.object(b,"configured",return_value=True), patch.dict("os.environ",{"BUFFER_YOUTUBE_CHANNEL_ID":"channel"}), patch.object(b.cooldown,"available",return_value=True), patch.object(b,"graphql",return_value={"createPost":{"message":"daily posting limit"}}):
+            b.buffer_youtube(row,"https://example.org/video.mp4","Boca gana")
+        self.assertEqual(row["buffer_youtube_status"],"rejected")
+        self.assertEqual(row["buffer_youtube_error"],"daily_limit")
