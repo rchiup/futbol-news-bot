@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 22,
       "failures": 0,
       "latencies_ms": [
@@ -53,12 +53,12 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 8,
+      "attempts": 20,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -68,7 +68,8 @@
         2250,
         3113,
         2505,
-        3300
+        3300,
+        3114
       ],
       "quality": [
         100,
@@ -76,6 +77,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -122,11 +124,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -165,6 +166,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -219,7 +221,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -257,7 +258,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -340,40 +342,6 @@
     }
   },
   "cache": {
-    "3009fe90f90582b67469fa22": {
-      "at": 1796905905,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "The Sun cuestiona ausencia de Liverpool en cálculo de clasificación automática",
-        "caption": "Liverpool quedó fuera del cálculo de clasificación automática a la Champions según The Sun. El diario argumenta que, pese a estar séptimo y a un punto del Sporting de Lisboa, el club podría perder el puesto automático mientras los cinco equipos de Premier League enfrentan riesgo similar. Sin embargo, la propia tabla muestra que la probabilidad de que ninguna escuadra inglesa acceda directamente es mínima. El debate se intensifica tras la derrota de Arsenal ante el Real Madrid, que alimenta la crítica a la forma europea de los clubes ingleses.",
-        "visual_subject": "",
-        "personas": [
-          "Dean Huijsen",
-          "Kylian Mbappe",
-          "Erling Haaland",
-          "Oliver Holt",
-          "Jamie Carragher"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Arsenal",
-          "Real Madrid",
-          "Sporting Lisbon",
-          "Aston Villa",
-          "Manchester City",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Champions League",
-          "Premier League"
-        ],
-        "ciudad": [
-          "London",
-          "Lisbon"
-        ]
-      }
-    },
     "e6d20be0efe12d707d3a9828": {
       "at": 1796906078,
       "provider": "cloudflare",
@@ -4955,6 +4923,44 @@
           "Champions League"
         ],
         "ciudad": []
+      }
+    },
+    "8a7bb0131cec2d70077a4ed1": {
+      "at": 1797175887,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United descarta a Jobe Bellingham y prioriza defensas",
+        "caption": "Manchester United ha decidido no fichar a Jobe Bellingham, pese al interés de Liverpool, y centra su agenda en reforzar la defensa. El club, bajo Mauricio Pochettino, sigue en zona de descenso y busca centrales como Calvin Bassey, mientras el mediocampista sigue en el radar de otros equipos.",
+        "visual_subject": "Jobe Bellingham",
+        "personas": [
+          "Jobe Bellingham",
+          "Mauricio Pochettino",
+          "Mick Brown",
+          "Calvin Bassey",
+          "Youri Tielemans",
+          "Andrey Santos",
+          "Carlos Baleba",
+          "Benjamin Sesko",
+          "Alejandro Balde",
+          "Luke Shaw"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Borussia Dortmund",
+          "Liverpool",
+          "Fulham",
+          "Everton",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Dortmund",
+          "Liverpool"
+        ]
       }
     }
   }
