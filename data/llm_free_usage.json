@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
+      "attempts": 55,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         100
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 13,
+      "attempts": 30,
+      "success": 14,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -89,7 +89,8 @@
         2073,
         2567,
         5849,
-        2383
+        2383,
+        2718
       ],
       "quality": [
         100,
@@ -97,6 +98,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -148,11 +150,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -191,7 +192,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -246,7 +248,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -283,7 +284,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -366,26 +368,6 @@
     }
   },
   "cache": {
-    "3a9c7e90818c25b72adac72a": {
-      "at": 1796925916,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Riquelme critica mercado y apunta a Libertadores 2027",
-        "caption": "Riquelme, presidente de Boca Juniors, señaló que el mercado actual del club presenta grietas y recordó errores del pasado mientras reafirma su objetivo de conquistar la Libertadores en 2027. En la rueda de prensa también abordó las salidas y los refuerzos recientes, así como los títulos obtenidos bajo su gestión. El dirigente enfatizó que su única meta es ver a la hinchada festejar, una frase que ha dividido a los seguidores entre quienes confían en su proyecto y quienes cuestionan la falta de claridad en la política de fichajes. El debate se intensifica mientras el club se prepara para la próxima temporada, con la presión de cumplir la promesa libertadores.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "7f715066d9ba76b0cba975a1": {
       "at": 1796926542,
       "provider": "groq",
@@ -4987,6 +4969,42 @@
         "ciudad": [
           "Avellaneda"
         ]
+      }
+    },
+    "1718c9bd8299ae11f1e7d8ec": {
+      "at": 1797191061,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ray Parlour critica la decisión de penales de Arsenal",
+        "caption": "Ray Parlour, exmediocampista del Arsenal, quedó perplejo por la decisión de que Martin Odegaard ejecutara el segundo penal en la victoria 4-1 sobre Bournemouth. El legendario jugador aseguró que en su época ni Ian Wright ni Thierry Henry habrían cedido el tiro, reavivando el debate sobre la gestión de penales en el club.",
+        "visual_subject": "Ray Parlour",
+        "personas": [
+          "Ray Parlour",
+          "Kai Havertz",
+          "Martin Odegaard",
+          "Paul Merson",
+          "Tyler Adams",
+          "Christos Tzolis",
+          "James Hill",
+          "Justin Kluivert",
+          "Riccardo Calafiori",
+          "Mikel Arteta",
+          "Ian Wright",
+          "Thierry Henry",
+          "Bruno Guimaraes",
+          "Djordje Petrovic"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
