@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 36,
-      "success": 17,
+      "attempts": 37,
+      "success": 18,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -93,7 +93,8 @@
         2718,
         1988,
         2023,
-        2643
+        2643,
+        1886
       ],
       "quality": [
         100,
@@ -101,6 +102,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -160,11 +162,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -203,7 +204,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -378,26 +380,6 @@
     }
   },
   "cache": {
-    "d3e536d5ae5e147fc190e4d7": {
-      "at": 1796933646,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Huracán rescinde contrato de Marcelo Pérez tras gastar 1,8 M",
-        "caption": "Marcelo Pérez, delantero paraguayo del Huracán, tuvo su contrato rescindido de forma sorpresiva. El club había invertido 1,8 millones de dólares en su fichaje, comparándolo con Mbappé, pero la relación se terminó a mediados de año, generando alarma en la afición de Parque Patricios. La decisión, anunciada por el propio club, ha reavivado el debate sobre la gestión financiera y la política de fichajes del Globo.",
-        "visual_subject": "Marcelo Pérez",
-        "personas": [
-          "Marcelo Pérez"
-        ],
-        "clubes": [
-          "Huracán"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Parque Patricios"
-        ]
-      }
-    },
     "e5a58db7e28adce36a1d9e26": {
       "at": 1796934350,
       "provider": "groq",
@@ -5027,6 +5009,27 @@
         "ciudad": [
           "Brasil"
         ]
+      }
+    },
+    "1543fdd9bd94bf86b7f75d04": {
+      "at": 1797196462,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River y Boca se disputan la clasificación al Mundial de Clubes 2029",
+        "caption": "River Plate y Boca Juniors compiten por el puesto que les permitirá jugar el Mundial de Clubes 2029. Según Olé, el CARP y el Xeneize estarán en la lucha en 2027, pero el ranking de la Conmebol sitúa a uno mejor posicionado, lo que aviva la polémica entre ambas hinchadas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Mundial de Clubes 2029",
+          "Libertadores",
+          "CONMEBOL ranking"
+        ],
+        "ciudad": ""
       }
     }
   }
