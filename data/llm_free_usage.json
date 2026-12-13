@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 38,
+      "attempts": 60,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        2182,
         4014,
         2304,
         6335,
@@ -35,10 +34,10 @@
         2114,
         1910,
         2780,
-        2354
+        2354,
+        3071
       ],
       "quality": [
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -250,7 +250,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -285,6 +284,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -368,25 +368,6 @@
     }
   },
   "cache": {
-    "ea28e30132868094f33c94ce": {
-      "at": 1796928833,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River agota entradas para la final contra Rosario Central",
-        "caption": "River agotó en menos de una hora todas las entradas disponibles para la final contra Rosario Central. El sector del Estadio Único de La Plata quedará completamente lleno de hinchas millonarios que buscarán alentar al equipo en la disputa del título. El partido también definirá la clasificación a la Copa Libertadores, lo que eleva la presión sobre ambos clubes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Rosario Central"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "4d03062f8a45296355e9e8b5": {
       "at": 1796928837,
       "provider": "groq",
@@ -5004,6 +4985,27 @@
         ],
         "competicion": [
           "WSL"
+        ],
+        "ciudad": []
+      }
+    },
+    "027642bbc881d25b0adaddeb": {
+      "at": 1797192651,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen y Alonso recuperan tradición",
+        "caption": "Max Verstappen y Fernando Alonso participan en eventos fuera de la F1, como Daytona y el Dakar, recuperando una antigua tradición de la categoría. Esto ha generado interés en la comunidad automovilística, ya que estos pilotos de F1 buscan nuevos desafíos y experiencias en diferentes disciplinas. La participación de estos pilotos en eventos como Daytona y el Dakar muestra la versatilidad y la pasión por el automovilismo que caracteriza a estos deportistas.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Fernando Alonso"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Daytona",
+          "Dakar",
+          "F1"
         ],
         "ciudad": []
       }
