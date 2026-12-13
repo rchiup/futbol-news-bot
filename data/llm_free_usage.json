@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 32,
-      "success": 23,
+      "attempts": 34,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -28,7 +28,8 @@
         2655,
         2813,
         8110,
-        3599
+        3599,
+        2178
       ],
       "quality": [
         100,
@@ -41,6 +42,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -55,12 +57,12 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 9,
+      "attempts": 21,
+      "success": 10,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -71,7 +73,8 @@
         3113,
         2505,
         3300,
-        3114
+        3114,
+        2073
       ],
       "quality": [
         100,
@@ -79,6 +82,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -126,11 +130,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -168,6 +171,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -227,8 +231,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -261,7 +263,9 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -344,45 +348,6 @@
     }
   },
   "cache": {
-    "6da2561757af9e8eef508de6": {
-      "at": 1796906367,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Opta no cree en Real Madrid",
-        "caption": "A pesar de liderar la Fase de Liga con puntaje ideal, la supercomputadora de Opta no considera al Real Madrid como favorito para ganar la Champions League. La herramienta estadística posiciona a otros equipos por delante del Merengue en la lista de candidatos. Según Olé Argentina, la supercomputadora de Opta tiene sus propios candidatos para llevarse el título.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "6f626de142e1977f2858e20c": {
-      "at": 1796906752,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Flick supera a Guardiola y Luis Enrique",
-        "caption": "Hans-Dieter Flick alcanzó un récord en Barcelona al superar los números de Guardiola y Luis Enrique. El conjunto catalán llegó a los 400 goles bajo su conducción, rompiendo la marca que habían logrado dos de los técnicos más importantes en la historia del club. Flick logró este récord tras vencer al Manchester City.",
-        "visual_subject": "Hans-Dieter Flick",
-        "personas": [
-          "Hans-Dieter Flick",
-          "Guardiola",
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "504afbeb524de11cd18c8573": {
       "at": 1796907889,
       "provider": "groq",
@@ -4964,6 +4929,56 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "22864b68c48b369470feccbe": {
+      "at": 1797178414,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Simeone es una institución para Atlético",
+        "caption": "Mateu Alemany, director de fútbol del Atlético de Madrid, se refirió a la continuidad de Diego Simeone y explicó que se resolverá de forma natural cuando las dos partes se sientan. El director destacó que Simeone es algo más que un entrenador para el club.",
+        "visual_subject": "Diego Simeone",
+        "personas": [
+          "Diego Simeone",
+          "Mateu Alemany"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5b2ab83da55e920e913698d8": {
+      "at": 1797178420,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mikel Arteta defiende penal polémico en victoria 4-1",
+        "caption": "Mikel Arteta y el Arsenal superaron a Bournemouth 4-1, rompiendo una racha de cuatro empates y adelantándose seis puntos en la Premier League. Sin embargo, el segundo penal, concedido tras una revisión de VAR, fue calificado de blando por los visitantes, avivando la polémica arbitral.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Martin Ødegaard",
+          "James Hill",
+          "Tyler Adams",
+          "Christos Tzolis",
+          "Djordje Petrovic",
+          "Riccardo Calafiori",
+          "Bruno Guimarães"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "London"
+        ]
       }
     }
   }
