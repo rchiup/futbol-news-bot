@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -65,12 +65,12 @@
         100,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 11,
+      "attempts": 23,
+      "success": 12,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -83,7 +83,8 @@
         3300,
         3114,
         2073,
-        2567
+        2567,
+        5849
       ],
       "quality": [
         100,
@@ -91,6 +92,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -140,11 +142,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -180,6 +181,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -236,7 +238,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -275,7 +276,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -358,28 +360,6 @@
     }
   },
   "cache": {
-    "4bee3c18d588ab525c337b82": {
-      "at": 1796912268,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca pierde la final del Torneo Proyección contra Talleres",
-        "caption": "Boca Juniors quedó subcampeón del Torneo Proyección Clausura tras perder ante Talleres de Córdoba. El Xeneize había destacado durante el año por la transformación de su reserva, que forjó varias figuras que hoy son pilares en el primer equipo. Sin embargo, el tropiezo en la final reaviva el debate sobre si la apuesta en la cantera está rindiendo frutos a nivel senior. El resultado deja al plantel a la espera de la próxima fase y a la dirigencia bajo presión para traducir el trabajo de la reserva en títulos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Talleres de Córdoba",
-          "Vasco"
-        ],
-        "competicion": [
-          "Torneo Proyección Clausura"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "f845300f160b4808170355d3": {
       "at": 1796912843,
       "provider": "cloudflare",
@@ -4984,6 +4964,32 @@
           "Fortín"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "29bfd5c51f92055c135fe7e5": {
+      "at": 1797182138,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rangers vencen a Hibs 3-1 y la expulsión de Chaiwa enciende polémica",
+        "caption": "Ryan Naderi y Kim Min‑su sellaron la victoria de Rangers 3‑1 sobre Hibernian en la final de la Scottish League Cup. La doble amonestación a Miguel Chaiwa en el minuto 78, que dejó a Hibs con diez, ha desatado críticas al árbitro y aviva la polémica entre los seguidores.",
+        "visual_subject": "Miguel Chaiwa",
+        "personas": [
+          "Ryan Naderi",
+          "Kim Min‑su",
+          "Derek McInnes",
+          "Djeidi Gassama",
+          "Callum Wright",
+          "Miguel Chaiwa"
+        ],
+        "clubes": [
+          "Rangers",
+          "Hibernian"
+        ],
+        "competicion": [
+          "Scottish League Cup"
+        ],
         "ciudad": []
       }
     }
