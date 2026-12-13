@@ -2,7 +2,7 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
+      "attempts": 37,
       "success": 26,
       "failures": 0,
       "latencies_ms": [
@@ -61,12 +61,12 @@
         100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 10,
+      "attempts": 22,
+      "success": 11,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -78,7 +78,8 @@
         2505,
         3300,
         3114,
-        2073
+        2073,
+        2567
       ],
       "quality": [
         100,
@@ -86,6 +87,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -134,11 +136,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -175,6 +176,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -232,7 +234,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -269,7 +270,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -352,37 +354,6 @@
     }
   },
   "cache": {
-    "53b4fbcb4d23cc21ca6537c1": {
-      "at": 1796909497,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hinchas del Manchester United piden la salida de los Glazers",
-        "caption": "Los hinchas del Manchester United están desesperados por ver la salida de los dueños actuales, los Glazers. La familia Glazer adquirió el club en 2005 mediante una compra apalancada, lo que ha generado una deuda de más de 500 millones de libras. Desde entonces, el club ha pagado más de 800 millones de libras en intereses y dividendos, lo que ha generado críticas por la gestión de los recursos. Los hinchas también critican la falta de inversión en el equipo y la priorización de los intereses de los accionistas sobre el éxito deportivo.",
-        "visual_subject": "Glazers",
-        "personas": [
-          "Glazers",
-          "Sir Alex Ferguson",
-          "David Gill",
-          "Joel Glazer",
-          "Bryan Glazer",
-          "Avram Glazer",
-          "Malcolm Glazer",
-          "Ed Woodward",
-          "Omar Berrada",
-          "Jason Wilcox"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "9ca2675f10dbbb0090f0d1fa": {
       "at": 1796910220,
       "provider": "cloudflare",
@@ -4986,6 +4957,29 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "fe043a0d0b81edea772b1884": {
+      "at": 1797179843,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal vence 4-1 a Bournemouth y amplía ventaja a seis sobre City",
+        "caption": "Arsenal, bajo la dirección de Mikel Arteta, derrotó 4-1 al Bournemouth, con goles que reactivaron al equipo tras una racha de seis partidos sin victorias. Con los tres puntos, el conjunto londinense se aleja seis de ventaja del Manchester City en la Premier.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Soler"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
