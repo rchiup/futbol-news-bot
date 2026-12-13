@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 19,
+      "attempts": 28,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -24,7 +24,8 @@
         2713,
         2679,
         2405,
-        4053
+        4053,
+        2655
       ],
       "quality": [
         100,
@@ -37,6 +38,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -116,7 +118,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -212,7 +214,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -251,7 +252,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,23 +336,6 @@
     }
   },
   "cache": {
-    "7fd8f4b3b9f7147c8cafe3ae": {
-      "at": 1796903984,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barcelona gana y suma millones",
-        "caption": "El Barcelona se aseguró su lugar entre los mejores 16 de la fase de liga al vencer al Manchester City. Según Olé Argentina, esta victoria generó una importante entrada de dinero para el club. El triunfo frente a los Citizens significó un gran ingreso para las arcas del Barcelona.",
-        "visual_subject": "Barcelona",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "00874ecaa7ea206d1a68c1a6": {
       "at": 1796904577,
       "provider": "cloudflare",
@@ -4930,6 +4915,30 @@
           "Women's Super League"
         ],
         "ciudad": ""
+      }
+    },
+    "63db04641c497c3303a4d400": {
+      "at": 1797173727,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool descarta vender a Gravenberch en enero",
+        "caption": "Ryan Gravenberch seguirá en Liverpool pese a los rumores de traspaso. El equipo está dispuesto a fichar a Lamine Camara, pero Gravenberch no tiene intención de dejar el club según el periodista Florian Plettenberg.",
+        "visual_subject": "Ryan Gravenberch",
+        "personas": [
+          "Ryan Gravenberch",
+          "Lamine Camara",
+          "Pete O’Rourke",
+          "Florian Plettenberg"
+        ],
+        "clubes": [
+          "Liverpool",
+          "AS Monaco",
+          "Chelsea",
+          "RB Leipzig"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
