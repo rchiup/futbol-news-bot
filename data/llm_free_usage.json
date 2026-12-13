@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 30,
+      "attempts": 46,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        3206,
         3078,
         3019,
         2197,
@@ -35,7 +34,8 @@
         3857,
         2702,
         2774,
-        2690
+        2690,
+        2317
       ],
       "quality": [
         100,
@@ -46,7 +46,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,6 +66,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 15,
@@ -148,7 +148,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -245,7 +245,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -283,7 +282,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -366,27 +366,6 @@
     }
   },
   "cache": {
-    "2f829e51dfa6f6d5110b12e7": {
-      "at": 1796917978,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liga aplaza Recopa de Campeones entre Boca, Estudiantes y Rosario Central",
-        "caption": "El Comité Ejecutivo de la Liga Profesional anunció que aplazó la Recopa de Campeones, torneo que reuniría a Boca, Estudiantes y Rosario Central. El encuentro, previsto inicialmente para enero, quedó pospuesto sin definir una nueva fecha, generando incertidumbre en los clubes y sus hinchas. Según la entidad, la postergación responde a ajustes de calendario y a la necesidad de garantizar la logística adecuada para los tres equipos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Estudiantes",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Recopa de Campeones",
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
     "c613c7e0c7a9839290f82bba": {
       "at": 1796917998,
       "provider": "groq",
@@ -4994,6 +4973,24 @@
           "Mundial Sub 17"
         ],
         "ciudad": []
+      }
+    },
+    "7cdb4029d3b5de255be86c03": {
+      "at": 1797185846,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Italia se corona en el Mundial Sub 17",
+        "caption": "La Azzurra derrotó a España por 3-1 en la final en Qatar. Con este título, Italia se suma al listado de campeones del Mundial Sub 17, mientras que Argentina busca mejorar su participación en el torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub 17"
+        ],
+        "ciudad": [
+          "Qatar"
+        ]
       }
     }
   }
