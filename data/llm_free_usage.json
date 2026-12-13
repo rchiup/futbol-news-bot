@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 46,
+      "attempts": 47,
       "success": 23,
       "failures": 1,
       "latencies_ms": [
@@ -126,20 +126,22 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 6,
-      "success": 3,
+      "attempts": 7,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         1137,
         971,
-        2122
+        2122,
+        915
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -181,7 +183,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -219,6 +220,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -226,7 +228,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "ok",
@@ -264,6 +265,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -394,64 +396,6 @@
     }
   },
   "cache": {
-    "c090d83e86f2cf3f2a1dcd9c": {
-      "at": 1796942263,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bournemouth pierde su racha perfecta y cae 3-2 ante Viktoria Plzen",
-        "caption": "Bournemouth sufrió su primera derrota en la Europa League al caer 3-2 frente a Viktoria Plzen. Los Cherries, que buscaban ser el primer equipo en ganar sus seis primeros partidos europeos, habían liderado dos veces con goles de Eli Junior Kroupi y Amine Adli antes de ser superados por los goles de Christophe Kabongo, Filip Prebsl y Tobias Paliscak. El revés los descoloca del primer puesto, descendiendo al cuarto lugar a un punto del nuevo líder Juventus, y genera un intenso debate entre la afición sobre la capacidad del técnico para mantener la racha tras una serie ganadora de 11 partidos.",
-        "visual_subject": "",
-        "personas": [
-          "Eli Junior Kroupi",
-          "Amine Adli",
-          "Christophe Kabongo",
-          "Filip Prebsl",
-          "Tobias Paliscak",
-          "Jeff Ekhator",
-          "Nicolás González",
-          "Randal Kolo Muani",
-          "João Victor",
-          "Kasper Høgh",
-          "Camilo Durán",
-          "Muamer Tankovic",
-          "Yang Hyun-jun",
-          "Sam Johnstone",
-          "Henning Berg",
-          "Ewandro",
-          "Eddie Nketiah",
-          "Jørgen Strand Larsen",
-          "Ousmane Sow",
-          "Kajetan Szmyt",
-          "Jean‑Philippe Mateta",
-          "Thomas Frank",
-          "Axel Disasi",
-          "Honest Ahanor",
-          "Yuki Kobayashi",
-          "Quinten Timber",
-          "Kamil Jozwiak",
-          "Dean Henderson",
-          "Daichi Kamada",
-          "Chris Richards"
-        ],
-        "clubes": [
-          "Bournemouth",
-          "Viktoria Plzen",
-          "Juventus",
-          "Hapoel Be’er Sheva",
-          "Celtic",
-          "Omonia",
-          "Crystal Palace",
-          "Jagiellonia Bialystok"
-        ],
-        "competicion": [
-          "Europa League"
-        ],
-        "ciudad": [
-          "Bucharest"
-        ]
-      }
-    },
     "a2b969191c06242f8740d920": {
       "at": 1796942619,
       "provider": "gemini",
@@ -5064,6 +5008,27 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "143c1c87a71c8acdc7beca5c": {
+      "at": 1797200841,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Real Madrid golea a Osasuna y recorta distancia con Barcelona",
+        "caption": "Real Madrid superó 5-0 a Osasuna con un gol de Vinícius, quien volvió a la titularidad tras ser suplente en Champions League. Con este resultado, el equipo de Carlo Ancelotti se mantiene a ocho puntos del líder del torneo español.",
+        "visual_subject": "Vinícius",
+        "personas": [
+          "Vinícius",
+          "Carlo Ancelotti"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Osasuna",
+          "Barcelona"
+        ],
+        "competicion": "La Liga",
+        "ciudad": ""
       }
     }
   }
