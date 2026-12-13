@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 44,
-      "success": 22,
+      "attempts": 45,
+      "success": 23,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -98,7 +98,8 @@
         1911,
         1873,
         2048,
-        3429
+        3429,
+        2394
       ],
       "quality": [
         100,
@@ -106,6 +107,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -172,11 +174,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -215,7 +216,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -390,26 +392,6 @@
     }
   },
   "cache": {
-    "1cefc19a0b7f1726d4af5144": {
-      "at": 1796938588,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Brad Stevens califica su regreso a Hinkle Fieldhouse como surreal",
-        "caption": "Brad Stevens, presidente de los Celtics, describió como surreal su regreso a Hinkle Fieldhouse de Butler para la NBA Cup Final. El dirigente recordó que el recinto sigue apareciendo de forma destacada en momentos importantes del baloncesto. Su comentario subraya la importancia simbólica del escenario para la franquicia, aunque el evento no forma parte del calendario regular de la NBA.",
-        "visual_subject": "Brad Stevens",
-        "personas": [
-          "Brad Stevens"
-        ],
-        "clubes": [
-          "Celtics"
-        ],
-        "competicion": [
-          "NBA Cup Final"
-        ],
-        "ciudad": ""
-      }
-    },
     "b9da7d2a6414eddfa95a6af0": {
       "at": 1796941361,
       "provider": "groq",
@@ -5058,6 +5040,24 @@
         ],
         "competicion": [
           "MLS"
+        ],
+        "ciudad": []
+      }
+    },
+    "18e1350dd8de0bd3b5a1ae29": {
+      "at": 1797199378,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Copetti critica anulación de gol tras caso Croacia-Portugal",
+        "caption": "Copetti denunció la anulación de su tanto, señalando una posible inconsistencia arbitral. El polémico episodio recuerda la invalidación del gol croata contra Portugal en el Mundial, que según Olé Argentina reaviva el debate sobre los criterios de revisión.",
+        "visual_subject": "Copetti",
+        "personas": [
+          "Copetti"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial"
         ],
         "ciudad": []
       }
