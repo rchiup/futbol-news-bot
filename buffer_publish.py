@@ -165,9 +165,15 @@ def buffer_youtube(item, video_url, caption, session=requests, persist=None):
         literal(caption[:4900]),literal(channel),literal(title),literal(video_url))
     try:
         data = graphql(query, session)
-        post = (data.get("createPost") or {}).get("post") or {}
+        result = data.get("createPost") or {}
+        post = result.get("post") or {}
+        if not post.get("id") and result.get("message"):
+            item.update(buffer_youtube_status="rejected",
+                        buffer_youtube_error=classify_error(result["message"]))
+            print("[BUFFER] YouTube rejected:", item["buffer_youtube_error"])
+            return
         if not post.get("id"):
-            raise RuntimeError("Buffer rejected YouTube post")
+            raise RuntimeError("Missing YouTube confirmation")
         item["buffer_youtube_id"] = str(post["id"])
         item["buffer_youtube_status"] = str(post.get("status") or "accepted")
         if post.get("externalLink"): item["buffer_youtube_url"]=post["externalLink"]
@@ -208,7 +214,7 @@ def crosspost(item, video_url, caption, session=requests, persist=None, platform
 
 def classify_error(message):
     value=str(message).lower()
-    if "daily posting limit" in value or "upload limit" in value or "quota" in value:
+    if "large number of posts published through the api" in value or "daily posting limit" in value or "upload limit" in value or "quota" in value:
         return "daily_limit"
     if "rate limit" in value or "too many requests" in value:
         return "rate_limit"
