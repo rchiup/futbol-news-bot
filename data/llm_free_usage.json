@@ -1,179 +1,20 @@
 {
-  "date_utc": "2026-12-12",
+  "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 35,
-      "failures": 0,
-      "latencies_ms": [
-        5472,
-        2813,
-        2288,
-        3278,
-        2963,
-        2278,
-        3045,
-        2692,
-        2061,
-        2932,
-        1834,
-        2486,
-        4247,
-        3166,
-        2121,
-        3747,
-        4397,
-        3845,
-        2585,
-        3164,
-        3472,
-        4034,
-        4580,
-        2711,
-        2577,
-        2435,
-        4319,
-        2772,
-        7199,
-        2218
-      ],
-      "quality": [
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100
-      ],
-      "rejections": 25,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 42,
-      "success": 19,
-      "failures": 0,
-      "latencies_ms": [
-        2550,
-        2325,
-        2463,
-        2299,
-        3171,
-        2383,
-        2913,
-        2682,
-        1762,
-        2934,
-        2680,
-        2881,
-        1938,
-        2998,
-        2577,
-        2849,
-        1909,
-        3027,
-        1843
-      ],
-      "quality": [
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 23,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 6,
-      "success": 5,
-      "failures": 1,
-      "latencies_ms": [
-        960,
-        2053,
-        1004,
-        960,
-        2150
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 2,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 2,
-      "last_error": "content_rejected"
-    },
-    "nvidia": {
       "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797086572
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        3206
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -270,7 +111,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -308,7 +148,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -389,25 +230,6 @@
     }
   },
   "cache": {
-    "2680ac6f45ca0a9af9e9735e": {
-      "at": 1796861648,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arteta critica falta de disciplina de Arsenal",
-        "caption": "Mikel Arteta, entrenador de Arsenal, criticó la falta de disciplina de sus jugadores en el inicio de partido contra Real Madrid. Según Arteta, este comienzo históricamente malo fue clave en la derrota. El técnico expresó su frustración por el rendimiento de su equipo.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "eb97acee5edcb47191c46f16": {
       "at": 1796861656,
       "provider": "cloudflare",
@@ -5021,6 +4843,27 @@
         ],
         "competicion": [
           "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "f06d6baba131739b649ede96": {
+      "at": 1797120677,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hitzlsperger cuestiona forma de Liverpool en casa",
+        "caption": "Thomas Hitzlsperger analiza la preocupante sequía goleadora de Liverpool en su estadio, después de empatar 0-0 con Leeds United. El exfutbolista habló sobre este tema en Match of the Day.",
+        "visual_subject": "Thomas Hitzlsperger",
+        "personas": [
+          "Thomas Hitzlsperger"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
