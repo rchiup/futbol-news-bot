@@ -2,8 +2,8 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 13,
+      "attempts": 20,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3206,
@@ -18,7 +18,8 @@
         4014,
         2304,
         6335,
-        11353
+        11353,
+        3292
       ],
       "quality": [
         100,
@@ -33,13 +34,14 @@
         85,
         100,
         100,
+        100,
         100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -52,7 +54,7 @@
         100,
         85
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -93,12 +95,11 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -136,7 +137,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -189,7 +191,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -228,6 +229,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -311,26 +313,6 @@
     }
   },
   "cache": {
-    "1284dac17755e054d8f14bfb": {
-      "at": 1796895952,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Klopp explica ausencia de Van Dijk contra Porto",
-        "caption": "Virgil van Dijk no jugó contra Porto debido a que el entrenador de Liverpool no quiso arriesgar su lesión. Van Dijk será evaluado para el próximo partido del equipo. La decisión se tomó después de la derrota 2-1 ante Porto.",
-        "visual_subject": "Virgil van Dijk",
-        "personas": [
-          "Virgil van Dijk",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Porto"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f810da097c62df9adcbdd95e": {
       "at": 1796896909,
       "provider": "cloudflare",
@@ -4884,6 +4866,33 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "ceb2b48ea05b1a877cda8005": {
+      "at": 1797160881,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Osimhen no tiene intención de dejar Galatasaray en enero",
+        "caption": "Victor Osimhen ha sido vinculado con Manchester United, pero el periodista Metin Karabaş asegura que el jugador no tiene intención de dejar Galatasaray en enero. Sin embargo, otro periodista, Kaya Temel, cree que una transferencia es más probable en el verano. La situación del jugador sigue siendo incierta.",
+        "visual_subject": "Victor Osimhen",
+        "personas": [
+          "Victor Osimhen",
+          "Mauricio Pochettino",
+          "Serhat Ulueren",
+          "Metin Karabaş",
+          "Kaya Temel",
+          "Dursun Özbek"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Galatasaray",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
