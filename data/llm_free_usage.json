@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 23,
       "failures": 1,
       "latencies_ms": [
@@ -126,19 +126,21 @@
         100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 5,
-      "success": 2,
+      "attempts": 6,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1137,
-        971
+        971,
+        2122
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -174,11 +176,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -217,14 +218,14 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "ok",
@@ -263,6 +264,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -392,26 +394,6 @@
     }
   },
   "cache": {
-    "b9da7d2a6414eddfa95a6af0": {
-      "at": 1796941361,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Agente de Merentiel critica a Boca por no llamarlo",
-        "caption": "El representante de Merentiel criticó a Boca Juniors por no haberlo llamado a entrenar pese a que al delantero le queda un año de contrato. Según el agente, Merentiel, apodado “La Bestia”, firmó su último vínculo que se extiende hasta 2027 y aún no recibió una propuesta de renovación. El reclamo, publicado por Olé Argentina, incluye la frase del agente: “¿Qué más tiene que demostrar?” y pone en evidencia la tensión entre el jugador y la dirigencia del club.",
-        "visual_subject": "",
-        "personas": [
-          "Merentiel"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Fútbol"
-        ],
-        "ciudad": []
-      }
-    },
     "c090d83e86f2cf3f2a1dcd9c": {
       "at": 1796942263,
       "provider": "groq",
@@ -5060,6 +5042,28 @@
           "Mundial"
         ],
         "ciudad": []
+      }
+    },
+    "ea5c3c31bad72f4c5cbae4a0": {
+      "at": 1797200262,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Adam Bareiro hace balance de su primer año en Boca Juniors",
+        "caption": "Adam Bareiro compartió un registro con los hitos de su temporada inicial en Boca Juniors, destacando la obtención de tres títulos y su gol en la final de la Copa Argentina. El delantero paraguayo cerró el ciclo tras superar una extensa recuperación física que marcó gran parte de su 2026.",
+        "visual_subject": "Adam Bareiro",
+        "personas": [
+          "Adam Bareiro"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
