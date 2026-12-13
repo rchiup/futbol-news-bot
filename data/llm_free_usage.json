@@ -2,11 +2,10 @@
   "date_utc": "2026-12-13",
   "providers": {
     "cloudflare": {
-      "attempts": 46,
-      "success": 31,
+      "attempts": 47,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        3078,
         3019,
         2197,
         2049,
@@ -35,7 +34,8 @@
         2702,
         2774,
         2690,
-        2317
+        2317,
+        3970
       ],
       "quality": [
         100,
@@ -45,7 +45,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -244,7 +244,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -283,6 +282,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -366,24 +366,6 @@
     }
   },
   "cache": {
-    "c613c7e0c7a9839290f82bba": {
-      "at": 1796917998,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lewis Hamilton revela su truco de descanso para seguir joven",
-        "caption": "Lewis Hamilton, siete veces campeón de Fórmula 1, anunció que el descanso es la clave para mantenerse “dos años y medio más joven” de lo que es. El piloto británico, que cumplirá 42 años en enero, confesó que nunca había sido su punto fuerte y que ahora lo prioriza para preservar su estado físico. Según el propio Hamilton, esta estrategia le permite competir al máximo nivel pese al paso de los años.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "3a5538841111a69ef1927885": {
       "at": 1796919967,
       "provider": "openrouter",
@@ -4991,6 +4973,31 @@
         "ciudad": [
           "Qatar"
         ]
+      }
+    },
+    "702ac147dd9ddb43e46c7338": {
+      "at": 1797186547,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal lidera con seis puntos de ventaja",
+        "caption": "A pesar de no haber encontrado su mejor forma, Arsenal se mantiene seis puntos por encima de sus rivales en la Premier League. El equipo de Mikel Arteta ha logrado una ventaja considerable, lo que ha llevado a algunos a cuestionar si la liga se ha convertido en una carrera de un solo caballo. La falta de calidad en los equipos que los siguen ha sido destacada como un factor clave en su dominio.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Paul Robinson",
+          "Nedum Onuoha",
+          "Julien Laurens"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
