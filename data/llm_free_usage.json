@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 47,
-      "success": 23,
+      "attempts": 48,
+      "success": 24,
       "failures": 1,
       "latencies_ms": [
         3240,
@@ -99,7 +99,8 @@
         1873,
         2048,
         3429,
-        2394
+        2394,
+        2813
       ],
       "quality": [
         100,
@@ -107,6 +108,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -178,11 +180,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -221,7 +222,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -396,29 +398,6 @@
     }
   },
   "cache": {
-    "a2b969191c06242f8740d920": {
-      "at": 1796942619,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River Plate se juega el año y su futuro internacional ante la final",
-        "caption": "Leonardo Ponzio confirmó la logística de River Plate para las horas previas a la definición del torneo Clausura. El equipo millonario encara este encuentro bajo una presión máxima, ya que el resultado no solo determinará al campeón local, sino que también definirá su clasificación a la Copa Libertadores 2027. La dirigencia busca mantener la concentración del plantel ante un compromiso que marcará el balance de toda la temporada.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "d7f1b6fcc54154bf90b00d2d": {
       "at": 1796942760,
       "provider": "groq",
@@ -5029,6 +5008,45 @@
         ],
         "competicion": "La Liga",
         "ciudad": ""
+      }
+    },
+    "8cae3669fc1310b559a81d2a": {
+      "at": 1797201460,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Napoli sanciona a su cuerpo técnico por lanzar pelota a Gonçalo Ramos",
+        "caption": "Gonçalo Ramos recibió una pelota lanzada por un miembro del cuerpo técnico de Napoli, lo que le valió una tarjeta roja al responsable y desató una pelea en los minutos finales. El incidente ocurrió en el empate 1‑1 contra el AC Milan, que dejó al conjunto italiano sin avanzar en la tabla.",
+        "visual_subject": "Gonçalo Ramos",
+        "personas": [
+          "Gonçalo Ramos",
+          "Christian Pulisic",
+          "Scott McTominay",
+          "Kevin De Bruyne",
+          "Mike Maignan",
+          "Ruben Amorim",
+          "Fikayo Tomori",
+          "Benoît Badiashile",
+          "Mario Gila",
+          "Rasmus Hojlund",
+          "Billy Gilmour",
+          "Yunus Musah",
+          "Vanja Milinkovic‑Savic"
+        ],
+        "clubes": [
+          "AC Milan",
+          "Napoli",
+          "Inter",
+          "Lazio",
+          "Torino"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": [
+          "Milan",
+          "Napoli"
+        ]
       }
     }
   }
