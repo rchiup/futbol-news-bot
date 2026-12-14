@@ -2,7 +2,7 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 15,
       "failures": 0,
       "latencies_ms": [
@@ -39,20 +39,22 @@
         100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 4,
+      "attempts": 13,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         3675,
         3278,
         4886,
-        2175
+        2175,
+        4123
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -108,11 +110,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -151,7 +152,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -205,7 +207,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -242,6 +243,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -328,26 +330,6 @@
     }
   },
   "cache": {
-    "7a02454202fbd8b4228be9fe": {
-      "at": 1796991616,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se prepara para la final",
-        "caption": "El equipo de Ponzio realizará su último entrenamiento antes de la final del Clausura. Luego, se llevará a cabo una conferencia de prensa con representantes de ambos clubes. El equipo busca estar listo para el partido decisivo.",
-        "visual_subject": "Ponzio",
-        "personas": [
-          "Ponzio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "90b130a5f94909cc4e520a3c": {
       "at": 1796993704,
       "provider": "groq",
@@ -4968,6 +4950,22 @@
           "Manchester City"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "2a8b1461218263d801df3b5d": {
+      "at": 1797250757,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Italia Sub‑17 celebra Mundial y presiona a la mayor",
+        "caption": "El equipo sub‑17 de Italia ganó el Mundial, rompiendo una sequía de participaciones en los últimos tres torneos mayores. La hazaña, señalada por Olé como base de un futuro prometedor, eleva la presión sobre la selección mayor, que lleva años sin clasificar.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub‑17"
+        ],
         "ciudad": []
       }
     }
