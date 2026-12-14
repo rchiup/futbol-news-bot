@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 12,
+      "attempts": 32,
+      "success": 13,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -88,9 +88,11 @@
         2381,
         3489,
         3896,
-        2721
+        2721,
+        5914
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -162,11 +164,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -205,7 +206,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -382,26 +384,6 @@
     }
   },
   "cache": {
-    "5df05803f184e208d2b82c40": {
-      "at": 1797017128,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zunino dirigirá la final del Mundial Sub 17",
-        "caption": "Sebastián Zunino, árbitro argentino, será el encargado de dirigir la final del Mundial Sub 17 entre España e Italia, el domingo en Qatar. Lo acompañarán dos compatriotas en el duelo. La designación fue confirmada oficialmente.",
-        "visual_subject": "Sebastián Zunino",
-        "personas": [
-          "Sebastián Zunino"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Sub 17"
-        ],
-        "ciudad": [
-          "Qatar"
-        ]
-      }
-    },
     "25dedf70b831d1525cb553e0": {
       "at": 1797017274,
       "provider": "cloudflare",
@@ -5091,6 +5073,25 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "e440a759af7257c4a4ad0837": {
+      "at": 1797287974,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y River disputarán el Fans' Historic Club Award",
+        "caption": "Boca Juniors (Xeneize) y River Plate (Millo) competirán en el Fans' Historic Club Award, un premio internacional que los enfrenta a las grandes potencias europeas. El galardón, decidido por la afición, aviva la rivalidad y la expectativa de ambos hinchas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [
+          "Fans' Historic Club Award"
+        ],
+        "ciudad": []
       }
     }
   }
