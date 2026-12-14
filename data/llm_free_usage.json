@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 25,
+      "attempts": 42,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -30,7 +30,8 @@
         2262,
         3552,
         3655,
-        6937
+        6937,
+        8816
       ],
       "quality": [
         100,
@@ -44,6 +45,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -228,7 +230,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -265,6 +266,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -350,25 +352,6 @@
     }
   },
   "cache": {
-    "b3053688de6bdaf494839704": {
-      "at": 1797002482,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Postergan la Recopa Boca vs River y deja vacío el calendario",
-        "caption": "Boca Juniors y River Plate ven aplazado el partido de la Recopa de Campeones que debía disputarse en enero. El aplazamiento deja un nuevo vacío en el calendario del fútbol argentino, que ya acumula dos finales superclásicas del 2020 sin definir. Los organizadores no han anunciado una nueva fecha, lo que genera incertidumbre entre los hinchas sobre si esas definiciones se jugarán alguna vez.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Recopa de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "f2cc770856ab2c02d8e8ebdf": {
       "at": 1797002489,
       "provider": "cloudflare",
@@ -5025,6 +5008,22 @@
           "Chelsea"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "892680fbbcf0d498548c1a02": {
+      "at": 1797265053,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Campeones de F1 unidos por trofeo",
+        "caption": "El trofeo de campeón del mundo de F1 es el símbolo del logro más ansiado por cualquier piloto, y en él están grabados los nombres de los campeones de diferentes épocas. Esto lo convierte en un punto de encuentro entre leyendas del deporte, según Motorsport F1. El trofeo es un recordatorio tangible de la historia y la tradición de la Fórmula 1.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
         "ciudad": []
       }
     }
