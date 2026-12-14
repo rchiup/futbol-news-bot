@@ -2,11 +2,10 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 36,
+      "attempts": 57,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        4985,
         4066,
         2166,
         7952,
@@ -35,10 +34,10 @@
         7152,
         4331,
         6154,
-        3989
+        3989,
+        2774
       ],
       "quality": [
-        100,
         85,
         100,
         100,
@@ -67,14 +66,15 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 18,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 7,
+      "attempts": 22,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -83,7 +83,8 @@
         2175,
         4123,
         1821,
-        2668
+        2668,
+        1788
       ],
       "quality": [
         100,
@@ -92,9 +93,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
@@ -150,8 +152,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -187,6 +187,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -240,9 +242,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -278,6 +277,9 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "rej",
         "ok",
         "rej"
       ],
@@ -364,40 +366,6 @@
     }
   },
   "cache": {
-    "fea6c91be79a891b0d580ad8": {
-      "at": 1797011385,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Inglaterra empatado con Colombia en el Mundial 2027",
-        "caption": "La selección de Inglaterra fue sorteada con Dinamarca, Colombia y Marruecos en su grupo para el Mundial Femenino 2027. El equipo dirigido por Sarina Wiegman debutará el 25 de junio contra Marruecos y luego enfrentará a Colombia el 30 de junio y a Dinamarca el 5 de julio. Según la BBC, este grupo se considera complicado para las inglesas, ya que se enfrentarán a los colombianos, a quienes ya habían enfrentado en los cuartos de final del Mundial 2023.",
-        "visual_subject": "Sarina Wiegman",
-        "personas": [
-          "Sarina Wiegman"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenino 2027"
-        ],
-        "ciudad": []
-      }
-    },
-    "bf21c38043f7c4b853fea2bb": {
-      "at": 1797012877,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Argentina enfrenta a España en Mundial Femenino 2027",
-        "caption": "La selección argentina de fútbol femenino cayó en un grupo complicado en el Mundial Femenino 2027, donde se enfrentará a la vigente campeona, España. Tras mejorar su posición en el ranking FIFA, la Albiceleste deberá medirse contra el mejor seleccionado femenino del mundo. El sorteo determinó que Argentina compartirá zona con España en el torneo.",
-        "visual_subject": "Argentina",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenino 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "d81f52f5252b2c5e1fec2c83": {
       "at": 1797012975,
       "provider": "cloudflare",
@@ -5040,6 +5008,44 @@
         "ciudad": [
           "Moscú"
         ]
+      }
+    },
+    "6c1afb2282054b065f1778cc": {
+      "at": 1797278603,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Davide Ancelotti sanciona a Ethan Mbappé",
+        "caption": "Davide, hijo de Carletto, dejó afuera del banco de suplentes a Ethan en el partido ante Lorient. Según Davide, la actitud y el compromiso son innegociables, lo que motivó su decisión. Esto genera debate sobre la gestión disciplinaria en el Lille.",
+        "visual_subject": "Davide Ancelotti",
+        "personas": [
+          "Davide Ancelotti",
+          "Ethan Mbappé",
+          "Carletto Ancelotti"
+        ],
+        "clubes": [
+          "Lille",
+          "Lorient"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a3196f25f93a280e081b440d": {
+      "at": 1797278609,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United enfrenta posible descenso tras derrota a Crystal Palace",
+        "caption": "Manchester United cayó ante Crystal Palace y un informe estadístico lo equipara a equipos que descendieron, según Olé Argentina. El análisis indica que el club está en riesgo de descenso si la tendencia persiste.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Crystal Palace"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
