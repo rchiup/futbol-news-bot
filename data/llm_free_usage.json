@@ -2,7 +2,7 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
+      "attempts": 54,
       "success": 36,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 6,
+      "attempts": 20,
+      "success": 7,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -82,9 +82,11 @@
         4886,
         2175,
         4123,
-        1821
+        1821,
+        2668
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -142,11 +144,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -185,6 +186,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -239,7 +241,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -277,7 +278,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -362,27 +364,6 @@
     }
   },
   "cache": {
-    "fd2990102443491da3fe3949": {
-      "at": 1797010630,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea y Manchester United se enfrentarán en FA Cup",
-        "caption": "El sorteo de la tercera ronda de la FA Cup determinó que Chelsea y Manchester United se enfrentarán en un partido destacado. Este duelo incluirá un choque de argentinos y es uno de los 32 partidos que se disputarán entre equipos de la Premier y el Championship. El encuentro promete ser emocionante debido a la rivalidad entre ambos equipos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Manchester United"
-        ],
-        "competicion": [
-          "FA Cup",
-          "Premier",
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
     "fea6c91be79a891b0d580ad8": {
       "at": 1797011385,
       "provider": "cloudflare",
@@ -5038,6 +5019,27 @@
           "FA Cup"
         ],
         "ciudad": []
+      }
+    },
+    "964f75cceac4997b39bac41f": {
+      "at": 1797276939,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Palmeiras rechaza oferta millonaria del CSKA por Flaco López",
+        "caption": "Palmeiras desestimó la propuesta del CSKA Moscú por el delantero argentino Flaco López. Según Olé Argentina, la dirigencia del Verdao exige una cifra superior, lo que mantiene la negociación abierta y complica una posible salida del Verdao antes del cierre del mercado.",
+        "visual_subject": "Flaco López",
+        "personas": [
+          "Flaco López"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "CSKA Moscú"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Moscú"
+        ]
       }
     }
   }
