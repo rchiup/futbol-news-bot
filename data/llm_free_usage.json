@@ -2,11 +2,10 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 37,
+      "attempts": 60,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        4066,
         2166,
         7952,
         4245,
@@ -35,10 +34,10 @@
         4331,
         6154,
         3989,
-        2774
+        2774,
+        3859
       ],
       "quality": [
-        85,
         100,
         100,
         85,
@@ -67,6 +66,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 22,
@@ -148,7 +148,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -244,7 +244,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -283,7 +282,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,31 +368,6 @@
     }
   },
   "cache": {
-    "072c47bd8081824df9e01b4a": {
-      "at": 1797013526,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal busca romper racha sin victorias",
-        "caption": "Arsenal intenta acabar con su racha sin victorias en casa ante Bournemouth el domingo. El equipo de Arsenal busca mejorar su rendimiento después de una serie de partidos sin victorias. Mientras tanto, Manchester City recibirá a Chelsea el sábado. La lesión de Smith Rowe es una de las preocupaciones para Arsenal.",
-        "visual_subject": "Arsenal",
-        "personas": [
-          "Smith Rowe"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "9f453a0ba0deaa078443e738": {
       "at": 1797013795,
       "provider": "cloudflare",
@@ -5037,6 +5012,26 @@
         "ciudad": [
           "Morón"
         ]
+      }
+    },
+    "b9d3e9df7ece6c3ade59493e": {
+      "at": 1797281628,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zaragoza busca milagro ante Barcelona",
+        "caption": "Un ex jugador de Boca busca el batacazo con Zaragoza ante Barcelona en la Copa del Rey, según Olé Argentina. El partido tiene un gran peso histórico en el fútbol español.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Zaragoza",
+          "Barcelona",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": []
       }
     }
   }
