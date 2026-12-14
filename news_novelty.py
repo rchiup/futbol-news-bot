@@ -144,6 +144,13 @@ def same_story(candidate: dict, existing: dict, reference: datetime | None = Non
     first, second = story_time(candidate), story_time(existing)
     if first and second and abs((first - second).total_seconds()) > COOLDOWN_HOURS * 3600:
         return False
+    # A historical feature and current news about the same club are distinct.
+    for archive, other in ((candidate, existing), (existing, candidate)):
+        if archive.get("archive_era"):
+            year = str(archive["archive_era"])[-4:]
+            other_text = " ".join(str(other.get(k) or "") for k in ("title","headline","description","caption"))
+            if year.isdigit() and year not in other_text:
+                return False
     # A completed elimination is distinct from a pre-match preview or a testimonial.
     # Keep ordinary deduplication for other reports of the same elimination.
     def mls_elimination(item):
