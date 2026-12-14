@@ -31,6 +31,7 @@ from photo_bank import entities, choose_photo, cached_options, load_bank, save_b
 from curated_portraits import pick_curated
 import free_llm
 import scorecards
+import football_features
 import tennis_scorecards
 import reels
 import format_mix
@@ -183,6 +184,8 @@ def audience_focus(item):
     if item.get("fixture_final"):
         label = item.get("competition_label", "")
         return 100 if label in {"Liga Argentina", "Copa Argentina"} else 90 if label == "Liga Chilena" else 80
+    if item.get("archive_era"):
+        return 90
     if not meaningful and not item.get("match_result"):
         return 0
     if argentina:
@@ -221,16 +224,22 @@ def audience_order(item, reference):
 
 
 def editorial_angle(item):
+    if item.get("archive_era"):
+        return "historia"
+    if item.get("fixture_final"):
+        return "actualidad"
     text = norm(str(item.get("headline") or item.get("title") or ""))
     if re.search(r"\b(?:record\w*|racha\w*|estadistica\w*|primera vez|desde hace|historia|aniversario)\b", text):
         return "dato"
     if story_weight(item) > 0 or re.search(r"\b(?:fichaje|traspaso|crisis|despid\w*|clasico|descenso|polemica|renovacion)\b", text):
         return "debate"
-    return "exploracion"
+    if re.search(r"\b(?:ranking|mejores|comparaci[oó]n|supera|mas que|menos que|lidera)\b", text):
+        return "comparacion"
+    return "actualidad"
 
 
 def publishing_order(queue, reference, platforms):
-    """Soft 7/2/1 mix across recent distinct stories. Keep finals and approvals first."""
+    """Soft 30/25/20/15/10 mix across recent distinct stories. Keep finals and approvals first."""
     def last_delivery(row):
         stamps = [parse_iso(row.get("posted_at" if p == "instagram" else p + "_attempt_at"))
                   for p in platforms if (row.get("instagram_media_id") if p == "instagram"
@@ -238,8 +247,8 @@ def publishing_order(queue, reference, platforms):
         return max((s for s in stamps if s and s <= reference), default=None)
 
     recent = [(s, row) for row in queue if (s := last_delivery(row))]
-    remaining = {"debate": 7, "dato": 2, "exploracion": 1}
-    for _, row in sorted(recent, key=lambda pair: pair[0], reverse=True)[:9]:
+    remaining = {"debate": 6, "dato": 5, "actualidad": 4, "historia": 3, "comparacion": 2}
+    for _, row in sorted(recent, key=lambda pair: pair[0], reverse=True)[:19]:
         remaining[editorial_angle(row)] -= 1
 
     def rank(row):
@@ -780,9 +789,19 @@ def usable_photo(info, item):
     return reusable_rights(info) and photo_safe(info, item)
 
 
+def video_caption(row, caption):
+    credits = (row.get("reel_quality") or {}).get("extra_credits") or []
+    result = "\n\n".join([caption, *credits])
+    if row.get("archive_era") and "Fuente: " + row["source"] not in caption:
+        result += "\n\nFuente: " + row["source"]
+    if len(result) > 1820:
+        raise ValueError("Video attribution would be truncated")
+    return result
+
+
 def video_signature(item):
     photo = (item.get("portrait_info") or {}) if item.get("photo_used") else {}
-    inputs = [BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
+    inputs = ["scene-photos-v1", BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
               item.get("sport"), item.get("match_result"), photo.get("image_url"), photo.get("license")]
     return hashlib.sha256(json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
@@ -990,7 +1009,7 @@ def deliver_tiktok(candidate, queue, reference):
     cover = make_card(cut, lookup=True, network_lookup=True)
     portrait = ROOT / "output" / "portraits" / (cut["id"] + ".jpg")
     photo = cut.get("photo_used") and portrait.exists()
-    if not photo and not cut.get("fixture_final") and not story_weight(cut):
+    if not photo and not cut.get("fixture_final") and not cut.get("archive_era") and not story_weight(cut):
         return False
     video = reels.render(cut, portrait if photo else cover,
                          ROOT / "output" / "reels" / (cut["id"] + "-tt.mp4"), BRAND)
@@ -1005,7 +1024,7 @@ def deliver_tiktok(candidate, queue, reference):
                      tiktok_hook=platform_strategy.hot_hook(cut), tiktok_photo_used=bool(photo),
                      tiktok_attempt_at=iso(reference))
     save_queue(queue)
-    buffer_publish.crosspost(candidate, url, caption, persist=lambda: save_queue(queue),
+    buffer_publish.crosspost(candidate, url, video_caption(cut, caption), persist=lambda: save_queue(queue),
                              platforms=["tiktok"])
     save_queue(queue)
     return True
@@ -1088,6 +1107,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 providers[provider].refresh(previous, platform)
         save_queue(queue)
     if session is None:
+        football_features.enqueue(queue, reference.astimezone(PUBLISH_TZ))
         known = {x.get("id") for x in queue}
         for feed in (scorecards, tennis_scorecards):
             try:
@@ -1237,7 +1257,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         if video_enabled:
             from youtube_recovery import reconcile
             reconcile(queue, reference, approval_synced, lambda: save_queue(queue))
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("YOUTUBE_GAP_MINUTES", "240")) if p == "youtube" else int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference, daily_cap=5) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("YOUTUBE_GAP_MINUTES", "240")) if p == "youtube" else int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         direct_youtube_ready = direct_enabled and publish_cooldowns.available("youtube_direct")
         if not direct_youtube_ready and not publish_cooldowns.available("youtube_capacity", reference) and "youtube" in due_platforms:
             due_platforms.remove("youtube")
@@ -1297,7 +1317,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             destinations = [p for p in destinations if candidate.get("match_result") or sufficient_delivery_score(candidate, (p,))]
             if not destinations:
                 continue
-            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider")!="manual_verified") or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
+            if not candidate.get("match_result") and ((not candidate.get("ai_generated_at") and candidate.get("llm_provider") not in {"manual_verified","verified_archive"}) or is_low_interest(candidate) or news_missing_critical_details(candidate) or not on_topic(candidate,candidate.get("headline",""),candidate.get("caption",""))):
                 continue
             if score_error(candidate,queue) or copy_error(candidate) or identity_error(candidate) or certainty_error(candidate) or not sports_topic(candidate):
                 continue
@@ -1350,6 +1370,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 credit=photo_attribution(candidate.get("portrait_info")) if candidate.get("photo_used") else ""
                 if credit:
                     caption+="\n\n"+credit
+                caption=video_caption(candidate,caption)
                 if "facebook" in destinations:
                     facebook_direct.submit(candidate, candidate["reel_video_url"], platform_strategy.discussion_text(candidate, caption), fb_access, persist=lambda:save_queue(queue))
                 buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
@@ -1518,6 +1539,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 chosen_format, format_reason = format_mix.choose(item, queue, reference, len(reels.narration(item)))
                 if chosen_format == "reel" and format_mix.rolling_mix(queue, reference)[0] >= 8:
                     chosen_format, format_reason = "image", "daily_reel_cap"
+                if item.get("stat_panels") and os.getenv("ENABLE_IG_CAROUSEL","true").lower()=="true":
+                    chosen_format, format_reason = "image", "archive_carousel"
                 item["format_reason"] = format_reason
                 obs.event("classify", chosen_format, story_id=item["id"], platform="instagram", block_reason=format_reason)
                 if chosen_format == "wait":
@@ -1554,21 +1577,24 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     sending = True
                     item["instagram_delivery"] = "sending"
                     save_queue(queue)
-                    media_id = publish_reel(video_path, caption, item["id"], public_url=item["reel_video_url"])
+                    media_id = publish_reel(video_path, video_caption(item, caption), item["id"], public_url=item["reel_video_url"])
                     print(f"[REELS] Published {item['id']}")
                 else:
                     item["publish_format"] = "image"
                     detail = platform_strategy.carousel_detail(item)
-                    if detail and os.getenv("ENABLE_IG_CAROUSEL", "true").lower()=="true" and not any(x.get("ig_variant")=="carousel" and (parse_iso(x.get("posted_at","")) or reference-timedelta(days=2)) > reference-timedelta(hours=2) for x in queue):
+                    stats = football_features.panels(item)
+                    if (stats or detail) and os.getenv("ENABLE_IG_CAROUSEL", "true").lower()=="true" and (stats or not any(x.get("ig_variant")=="carousel" and (parse_iso(x.get("posted_at","")) or reference-timedelta(days=2)) > reference-timedelta(hours=2) for x in queue)):
                         from publisher import publish_carousel, CarouselPreparationError
                         from graphics import render_card
-                        detail_path = render_card({**item, "headline": detail}, brand=BRAND, destination=ROOT/"output"/"carousel"/(item["id"]+"-2.jpg"))
+                        pages = football_features.slides(item, ROOT/"output"/"carousel", BRAND) if stats else [
+                            render_card({**item, "headline": detail}, brand=BRAND, destination=ROOT/"output"/"carousel"/(item["id"]+"-2.jpg"))]
                         sending = True
                         item["instagram_delivery"] = "sending"
                         save_queue(queue)
                         try:
-                            media_id = publish_carousel([path, detail_path], caption, item["id"])
+                            media_id = publish_carousel([path, *pages], caption, item["id"])
                             item["ig_variant"] = "carousel"
+                            item["slide_count"] = 1 + len(pages)
                         except CarouselPreparationError:
                             media_id = publish_image(path, caption, item["id"])
                             item["ig_variant"] = "single"
@@ -1611,6 +1637,13 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 print(f"[META] ERROR item={item['id']}: {diagnostic}")
                 obs.event("publish", "error", story_id=item["id"], platform="instagram", provider="meta",
                           error_code=diagnostic, next_action="verify_before_retry")
+    reply_state = "disabled"
+    if session is None and publish_requested and not missing:
+        import community_replies
+        try:
+            reply_state = community_replies.run(queue, reference, lambda: save_queue(queue))
+        except Exception as exc:
+            reply_state = "unavailable_" + type(exc).__name__
     save_queue(queue)
     stats = {"fresh_candidates": len(fresh), "queued_new": added, "ai_generated": generated,
              "preview_images": rendered, "published": published_count,
@@ -1628,6 +1661,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
     telemetry = {
         "checked_at_utc": iso(reference),
         "local_hour": reference.astimezone(PUBLISH_TZ).hour,
+        "community_replies": reply_state,
         "statuses": {status: sum(1 for row in queue if row.get("status") == status)
                      for status in ("published", "draft", "awaiting_ai", "needs_review", "publish_error", "duplicate")},
         **stats,
