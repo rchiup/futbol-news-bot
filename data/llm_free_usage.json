@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
-      "success": 16,
+      "attempts": 38,
+      "success": 17,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -92,9 +92,11 @@
         5914,
         2915,
         3003,
-        1812
+        1812,
+        2367
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -182,7 +184,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -218,6 +219,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -397,27 +399,6 @@
     }
   },
   "cache": {
-    "277e1fabb94f69c786e8d306": {
-      "at": 1797022172,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Rosario Central cuestionan estado del césped",
-        "caption": "A 24 horas de la final del Clausura, el estado del campo de juego del Único de La Plata generó preocupación tanto en River como en Rosario Central. Según Olé Argentina, el césped encendió las alarmas en ambos equipos. La condición del campo podría influir en el desarrollo del partido. La final entre River y Rosario Central es uno de los encuentros más esperados del torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "afd0fc6f1201df0e9745ced9": {
       "at": 1797022780,
       "provider": "cloudflare",
@@ -5123,6 +5104,24 @@
           "River"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "078059ee09bd251566491387": {
+      "at": 1797292415,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cameron Indoor de Duke lidera lista para NBA Cup 2027",
+        "caption": "El Cameron Indoor Stadium de Duke encabeza la lista de sedes para la final de la NBA Cup 2027, según informaron fuentes a Shams Charania de ESPN NBA. El recinto, famoso por su atmósfera vibrante, compite ahora por albergar el evento y podría ofrecer a la liga un escenario con gran energía de los aficionados.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Duke"
+        ],
+        "competicion": [
+          "NBA Cup"
+        ],
         "ciudad": []
       }
     }
