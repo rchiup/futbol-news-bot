@@ -198,6 +198,13 @@ def build(root=ROOT, now=None):
     perf = (f"<p>Shorts con lectura: {len(views)} · Mediana de visualizaciones: "
             f"{na(statistics.median(views) if views else None)} · Última lectura: {e(shorts.get('observed_at') or 'sin datos')}</p>")
 
+    recovered = [x["recovery"] for x in metrics.get("media",{}).values()
+                 if (x.get("recovery") or {}).get("status") == "ok"
+                 and x["recovery"].get("views") is not None]
+    if recovered:
+        zeros = sum(x["views"] == 0 for x in recovered)
+        perf += (f"<p>Reels recuperados fuera de la ventana de comparación · {len(recovered)} "
+                 f"con lectura, {zeros} sin vistas. No se incluyen en las medianas.</p>")
     groups = growth.get("groups") or {}
     if growth.get("posts_with_metrics"):
         perf += "<h3>Instagram · lecturas entre 24 y 30 horas</h3>"
