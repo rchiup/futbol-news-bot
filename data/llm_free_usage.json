@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 12,
+      "attempts": 21,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -17,7 +17,8 @@
         2166,
         7952,
         4245,
-        4607
+        4607,
+        3461
       ],
       "quality": [
         100,
@@ -31,6 +32,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 8,
@@ -199,7 +201,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -237,7 +238,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -322,27 +324,6 @@
     }
   },
   "cache": {
-    "cbe415619cc043b915443166": {
-      "at": 1796989930,
-      "provider": "zai",
-      "model": "glm-4.5-flash",
-      "data": {
-        "headline": "Arsenal ofrece por 'próximo Gabriel' pero Vasco pide más dinero",
-        "caption": "Fabrizio Romano confirmó que Arsenal hizo una oferta verbal por Breno Sales, defensa de 17 años de Vasco da Gama, quien es considerado la 'próxima Gabriel Magalhaes'. Los Gunners ofrecieron inicialmente 12 millones de euros, pero el club brasileño rechazó la propuesta y exige al menos 20 millones por el joven defensor. Esta sería una operación para el futuro, con posible llegada en 2028, no para el próximo mercado de enero.",
-        "visual_subject": "Breno Sales",
-        "personas": [
-          "Breno Sales",
-          "Fabrizio Romano",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Vasco da Gama"
-        ],
-        "competicion": "",
-        "ciudad": ""
-      }
-    },
     "845b555262d451b386cd0dc1": {
       "at": 1796990025,
       "provider": "groq",
@@ -4964,6 +4945,35 @@
         ],
         "ciudad": [
           "Hull"
+        ]
+      }
+    },
+    "93784cc78f3e27b906789496": {
+      "at": 1797247166,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool considera fichaje si Ekitike no se recupera",
+        "caption": "Hugo Ekitike podría regresar en enero, pero Liverpool tiene un plan de contingencia si su recuperación se retrasa, según un reporte de TEAMtalk, que indica que el equipo podría buscar refuerzos en el mercado de invierno para aliviar la carga sobre Alexander Isak",
+        "visual_subject": "Hugo Ekitike",
+        "personas": [
+          "Hugo Ekitike",
+          "Alexander Isak",
+          "Andoni Iraola",
+          "Lewis Koumas",
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "California"
         ]
       }
     }
