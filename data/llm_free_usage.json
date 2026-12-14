@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 40,
-      "success": 24,
+      "attempts": 41,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -29,7 +29,8 @@
         5704,
         2262,
         3552,
-        3655
+        3655,
+        6937
       ],
       "quality": [
         100,
@@ -43,6 +44,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -227,7 +229,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -263,7 +264,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -348,27 +350,6 @@
     }
   },
   "cache": {
-    "8d5c07bf4a6c74e2f2e1b1b3": {
-      "at": 1797001932,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arteta confirma regreso de Bukayo Saka a entrenamiento",
-        "caption": "Bukayo Saka, delantero del Arsenal, volverá a entrenar a jornada completa dentro de dos semanas, según indicó Mikel Arteta. El jugador se perdió varias semanas por una lesión en el cuádriceps, y el técnico espera que regrese antes de Navidad para reforzar al equipo en la recta final de la Premier League. Arteta subrayó que el progreso es positivo y que el club está gestionando su recuperación con cautela.",
-        "visual_subject": "Bukayo Saka",
-        "personas": [
-          "Bukayo Saka",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b3053688de6bdaf494839704": {
       "at": 1797002482,
       "provider": "groq",
@@ -5024,6 +5005,24 @@
           "Nottingham Forest",
           "Manchester City",
           "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b87ecd4f6667eb7ed02250a5": {
+      "at": 1797264185,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Sonia Bompastor lleva a Chelsea a tener la mejor defensa de Europa",
+        "caption": "En su tercer año al mando, Sonia Bompastor ha llevado al equipo en una nueva dirección con resultados impresionantes, según ESPN. La estrategia defensiva ha sido clave en este éxito.",
+        "visual_subject": "Sonia Bompastor",
+        "personas": [
+          "Sonia Bompastor"
+        ],
+        "clubes": [
+          "Chelsea"
         ],
         "competicion": [],
         "ciudad": []
