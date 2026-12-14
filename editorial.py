@@ -55,7 +55,7 @@ MAX_AGE_HOURS = int(os.getenv("MAX_AGE_HOURS", "36"))
 MAX_POST_AGE_HOURS = max(1, min(24, int(os.getenv("MAX_POST_AGE_HOURS", "12"))))
 DRAFTS_PER_RUN = max(0, min(12, int(os.getenv("MAX_DRAFTS_PER_RUN", "8"))))
 DRAFTS_PER_DAY = max(0, min(240, int(os.getenv("MAX_DRAFTS_PER_DAY", "180"))))
-POSTS_PER_DAY = max(0, min(80, int(os.getenv("MAX_POSTS_PER_DAY", "72"))))
+POSTS_PER_DAY = max(0, min(12, int(os.getenv("MAX_POSTS_PER_DAY", "12"))))
 MORNING_POSTS_PER_RUN = max(1, min(3, int(os.getenv("MORNING_POSTS_PER_RUN", "3"))))
 MORNING_MAX_POSTS = max(1, min(12, int(os.getenv("MORNING_MAX_POSTS", "10"))))
 POST_SPACING_SECONDS = max(0, min(30, int(os.getenv("POST_SPACING_SECONDS", "12"))))
@@ -179,7 +179,7 @@ def audience_focus(item):
     argentina = re.search(r"\b(?:boca(?: juniors)?|river plate|river|racing club|san lorenzo|velez|estudiantes de la plata|rosario central|newell s|seleccion argentina|futbol argentino|scaloni|messi|di maria|julian alvarez|lautaro martinez|dibu martinez|carlos tevez|barros schelotto|riquelme|gallardo)\b", t)
     global_team = re.search(r"\b(?:real madrid|barcelona|barca|manchester united|manchester city|liverpool|arsenal|chelsea|tottenham|bayern|psg|paris saint germain|juventus|inter milan|ac milan|atletico de madrid|atletico madrid|flamengo|palmeiras|corinthians|santos|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|jorginho|kimmich)\b", t)
     tournament = re.search(r"\b(?:libertadores|champions league|mundial|world cup|copa america|sudamericana|premier league|clasico|superclasico)\b", t)
-    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|cuestion\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol(?:es|azo|azos)?|gan(?:a|an|o|aron|ador|adora)|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record\w*|vence\w*|venci\w*|golea\w*|aplast\w*|humill\w*|rompe\w*|descart\w*|sal(?:e|ir|ida)|dej(?:a|ar)|vend\w*|compr(?:a|ar)|refuerz\w*|exig\w*|lamenta\w*|apunta\w*|lidera\w*|ventaja|titulo|corona\w*|polemic\w*|bombazo|escandal\w*|furia|explot\w*|estall\w*|rompe|rompio|pelea\w*|insult\w*|apunta|bronca)\b", t)
+    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|cuestion\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol(?:es|azo|azos)?|gan(?:a|an|o|aron|ador|adora)|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record\w*|racha\w*|primera vez|vence\w*|venci\w*|golea\w*|aplast\w*|humill\w*|rompe\w*|descart\w*|sal(?:e|ir|ida)|dej(?:a|ar)|vend\w*|compr(?:a|ar)|refuerz\w*|exig\w*|lamenta\w*|apunta\w*|lidera\w*|ventaja|titulo|corona\w*|polemic\w*|bombazo|escandal\w*|furia|explot\w*|estall\w*|rompe|rompio|pelea\w*|insult\w*|apunta|bronca)\b", t)
     if item.get("fixture_final"):
         label = item.get("competition_label", "")
         return 100 if label in {"Liga Argentina", "Copa Argentina"} else 90 if label == "Liga Chilena" else 80
@@ -218,6 +218,35 @@ def story_weight(item):
 def audience_order(item, reference):
     return (editor_approval.approved(item), story_weight(item), audience_focus(item),
             audience_priority(item), novelty_priority(item, reference))
+
+
+def editorial_angle(item):
+    text = norm(str(item.get("headline") or item.get("title") or ""))
+    if re.search(r"\b(?:record\w*|racha\w*|estadistica\w*|primera vez|desde hace|historia|aniversario)\b", text):
+        return "dato"
+    if story_weight(item) > 0 or re.search(r"\b(?:fichaje|traspaso|crisis|despid\w*|clasico|descenso|polemica|renovacion)\b", text):
+        return "debate"
+    return "exploracion"
+
+
+def publishing_order(queue, reference, platforms):
+    """Soft 7/2/1 mix across recent distinct stories. Keep finals and approvals first."""
+    def last_delivery(row):
+        stamps = [parse_iso(row.get("posted_at" if p == "instagram" else p + "_attempt_at"))
+                  for p in platforms if (row.get("instagram_media_id") if p == "instagram"
+                                         else not delivery_scheduler.pending_platform(row, p))]
+        return max((s for s in stamps if s and s <= reference), default=None)
+
+    recent = [(s, row) for row in queue if (s := last_delivery(row))]
+    remaining = {"debate": 7, "dato": 2, "exploracion": 1}
+    for _, row in sorted(recent, key=lambda pair: pair[0], reverse=True)[:9]:
+        remaining[editorial_angle(row)] -= 1
+
+    def rank(row):
+        return (editor_approval.approved(row, platforms) or bool(row.get("manual_requested")),
+                bool(row.get("fixture_final")), remaining[editorial_angle(row)],
+                audience_order(row, reference))
+    return sorted(queue, key=rank, reverse=True)
 
 
 def sufficient_delivery_score(item, platforms):
@@ -519,7 +548,7 @@ def enrich_article(item: dict, session=requests) -> None:
 def ai_messages(item: dict) -> list[dict]:
     """The same factual-accuracy instructions go to every FREE model."""
     instructions = (
-        "Eres editor de CHAO FELICEVICH, cuenta de Instagram de deportes (fútbol, tenis, golf, F1, NBA) para público chileno. "
+        "Eres editor de CHAO FELICEVICH, medio de fútbol para hinchas chilenos y argentinos. "
         "Escribes como periodista deportivo chileno: claro, directo, español natural. Nunca suenas a traducción ni a IA. "
         "Responde SOLO JSON con claves headline, caption, visual_subject, personas, clubes, competicion, ciudad.\n"
         "RESULTADOS: un empate nunca es derrota ni victoria; 2-2 significa igualó o empató. No inventes marcadores ni cambies el ganador. "
@@ -532,7 +561,10 @@ def ai_messages(item: dict) -> list[dict]:
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
         "Incluye nombre y apellido o club. Nada telegráfico ('Pep rechaza selección italiana' está MAL; "
         "'Guardiola descarta dirigir a Italia, pero no cierra la puerta' está BIEN). Sin mayúsculas sostenidas, sin emojis, sin signos de exclamación.\n"
-        "CAPTION: 2 o 3 frases, idealmente 160 a 300 caracteres. Una sola noticia por pieza. En la segunda frase aporta el dato que cambia la lectura del titular. Conserva atribución y contexto aunque requieran más espacio, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
+        "CAPTION: relato oral continuo de 2 o 3 frases, idealmente 160 a 260 caracteres. "
+        "Abre con una frase de hasta 14 palabras si la precisión lo permite. Usa una cifra, una decisión o una jugada concreta. "
+        "Explica por qué importa con un dato adicional de la fuente. Si hay un récord, incluye la comparación disponible. "
+        "Evita partir con la fecha o el nombre del medio, salvo atribución necesaria.  Una sola noticia por pieza. En la segunda frase aporta el dato que cambia la lectura del titular. Conserva atribución y contexto aunque requieran más espacio, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
@@ -1235,7 +1267,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                         facebook_direct.refresh(previous, fb_access)
                         save_queue(queue)
                         break
-                if delivery_scheduler.due(queue, "facebook", reference, 60):
+                if delivery_scheduler.due(queue, "facebook", reference, 180):
                     due_platforms.append("facebook")
         if threads_direct.enabled():
             for row in reversed(queue):
@@ -1251,7 +1283,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             due_platforms.append("twitter")
         print("[CROSSPOST] Available destinations: "+str(due_platforms))
         short_renders = 0
-        for candidate in sorted(queue,key=lambda x:(editor_approval.approved(x,due_platforms),audience_order(x,reference)),reverse=True):
+        for candidate in publishing_order(queue, reference, due_platforms) if due_platforms else []:
             if not due_platforms:
                 break
             if not audience_allowed(candidate):
@@ -1358,7 +1390,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         # Novelty and recency outrank a saved portrait; never publish the
         # same protagonist again just because their news came via another feed.
         already_posted = [x for x in queue if x.get("status") == "published"]
-        for item in sorted(queue, key=lambda x: (editor_approval.approved(x,("instagram",)), audience_order(x, reference)), reverse=True):
+        for item in publishing_order(queue, reference, ("instagram",)):
             if published_count >= allowed_this_run:
                 break
             if item.get("instagram_media_id") or item.get("instagram_delivery") == "sending":
@@ -1369,7 +1401,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not editor_approval.allowed(item,"instagram",reference,approval_synced) or not audience_allowed(item,("instagram",)):
                 continue
             if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
-                if not format_due(queue, reference, "image", 12) or not format_due(queue, reference, "reel", 12):
+                if not format_due(queue, reference, "image", 75) or not format_due(queue, reference, "reel", 75):
                     continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):
@@ -1484,6 +1516,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 caption = append_promotion(platform_strategy.instagram_caption(item, caption), item)
                 video_path = None
                 chosen_format, format_reason = format_mix.choose(item, queue, reference, len(reels.narration(item)))
+                if chosen_format == "reel" and format_mix.rolling_mix(queue, reference)[0] >= 8:
+                    chosen_format, format_reason = "image", "daily_reel_cap"
                 item["format_reason"] = format_reason
                 obs.event("classify", chosen_format, story_id=item["id"], platform="instagram", block_reason=format_reason)
                 if chosen_format == "wait":
