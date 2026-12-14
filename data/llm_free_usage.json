@@ -2,7 +2,7 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
+      "attempts": 59,
       "success": 37,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         85,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 8,
+      "attempts": 24,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -84,9 +84,11 @@
         4123,
         1821,
         2668,
-        1788
+        1788,
+        2381
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -150,7 +152,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -189,7 +190,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -243,7 +245,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -280,6 +281,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -366,38 +368,6 @@
     }
   },
   "cache": {
-    "d81f52f5252b2c5e1fec2c83": {
-      "at": 1797012975,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal busca romper racha de empates contra Bournemouth",
-        "caption": "Arsenal, líder de la Premier League, busca romper su racha de cuatro empates consecutivos cuando reciba a Bournemouth el domingo. Los Gunners han tenido un rendimiento irregular en las últimas semanas, mientras que Bournemouth ha demostrado ser un rival difícil en sus visitas al Emirates. El equipo de Mikel Arteta está sin Bukayo Saka por lesión y tiene dudas sobre la disponibilidad de Martin Zubimendi. Por su parte, Bournemouth tiene varias bajas, incluyendo a Alex Toth, Julian Araujo y Juanlu Sanchez.",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "Bukayo Saka",
-          "Martin Zubimendi",
-          "Alex Toth",
-          "Julian Araujo",
-          "Juanlu Sanchez"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Real Madrid",
-          "Hull",
-          "Viktoria Plzen"
-        ],
-        "competicion": [
-          "Premier League",
-          "Europa League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "072c47bd8081824df9e01b4a": {
       "at": 1797013526,
       "provider": "cloudflare",
@@ -5046,6 +5016,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "76530102271b7ec8f77396f5": {
+      "at": 1797280475,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River elimina a Boca en la Copa ACLAV, fuera del fútbol",
+        "caption": "River, conocido como el Millonario, remontó un inicio perdedor y venció 3-1 a su eterno rival Boca, asegurando su pase a la semifinal de la Copa ACLAV. El triunfo, disputado en Morón, sitúa al club entre los cuatro mejores y genera polémica al tratarse de una disciplina distinta al fútbol tradicional.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa ACLAV"
+        ],
+        "ciudad": [
+          "Morón"
+        ]
       }
     }
   }
