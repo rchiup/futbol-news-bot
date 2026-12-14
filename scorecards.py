@@ -32,18 +32,44 @@ def snapshot(reference, session=requests, calendar_path=None):
     """Refresh upcoming matches and recent finals; isolate unavailable leagues."""
     if reference.tzinfo is None:
         reference = reference.replace(tzinfo=timezone.utc)
-    day = reference.strftime("%Y%m%d")
-    yesterday = (reference-timedelta(days=1)).strftime("%Y%m%d")
-    horizon = (reference+timedelta(days=7)).strftime("%Y%m%d")
+    # ESPN returns HTTP 400 for date ranges on soccer scoreboards.
+    # Refresh today on each tick, yesterday at night and one rotating future day.
+    dates = [reference.strftime("%Y%m%d")]
+    if reference.hour < 10:
+        dates.append((reference-timedelta(days=1)).strftime("%Y%m%d"))
+    if calendar_path:
+        offset = 1 + (int(reference.timestamp()) // 600) % 7
+        dates.append((reference+timedelta(days=offset)).strftime("%Y%m%d"))
     cards, fixtures = [], []
     failures = []
-    for league, label in LEAGUES.items():
+    from concurrent.futures import ThreadPoolExecutor
+    def daily_events(pair):
+        league, day = pair
         try:
             response = session.get("https://site.api.espn.com/apis/site/v2/sports/soccer/"+league+"/scoreboard",
-                params={"dates":yesterday+"-"+horizon,"limit":200}, timeout=5)
+                                   params={"dates":day}, timeout=12)
             response.raise_for_status()
-            events = response.json().get("events", [])
-            for event in events:
+            events = response.json()["events"]
+            return pair, events if isinstance(events,list) else None
+        except (requests.RequestException, ValueError, KeyError, TypeError):
+            return pair, None
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = dict(pool.map(daily_events, [(league,day) for day in dates for league in LEAGUES]))
+    refreshed = set()
+    for league, label in LEAGUES.items():
+        try:
+            events = {}
+            for day in dates:
+                daily = results[league,day]
+                if daily is None:
+                    if day == dates[0]:
+                        failures.append(league)
+                    continue
+                for event in daily:
+                    events[event["id"]] = event
+                refreshed.add((label,day))
+            for event in events.values():
                 for comp in event.get("competitions", []):
                     teams = sorted(comp.get("competitors", []), key=lambda x:x.get("homeAway")!="home")
                     if len(teams)!=2:
@@ -52,7 +78,7 @@ def snapshot(reference, session=requests, calendar_path=None):
                     if not important(league, rows):
                         continue
                     kickoff = datetime.fromisoformat(str(comp.get("date") or event["date"]).replace("Z","+00:00"))
-                    status = comp.get("status", {}).get("type", {})
+                    status = (comp.get("status") or event.get("status") or {}).get("type", {})
                     key = ("ucl-final-" if league=="uefa.champions" else "football-final-"+league+"-")+str(event["id"])
                     fixtures.append({"id":key,"league":label,"kickoff":kickoff.isoformat(),"state":status.get("name"),"teams":rows})
                     if status.get("name") not in FINALS or status.get("completed") is False or any(t["score"] is None for t in rows):
@@ -98,8 +124,16 @@ def snapshot(reference, session=requests, calendar_path=None):
             previous=json.loads(path.read_text(encoding="utf-8"))
         except (OSError,ValueError):
             pass
-        failed_labels={LEAGUES[k] for k in failures}
-        fixtures.extend(x for x in previous.get("fixtures",[]) if x.get("league") in failed_labels and x.get("kickoff","") >= (reference-timedelta(days=1)).isoformat())
+        # Stale calendar entries are for display only, never a publishing source.
+        current = {x["id"] for x in fixtures}
+        for old in previous.get("fixtures",[]):
+            try:
+                start = datetime.fromisoformat(old["kickoff"]).astimezone(reference.tzinfo)
+                if (old["id"] not in current and reference-timedelta(days=1) <= start <= reference+timedelta(days=8)
+                        and (old["league"],start.strftime("%Y%m%d")) not in refreshed):
+                    fixtures.append(old)
+            except (ValueError, KeyError, TypeError):
+                continue
         data={"updated_at":reference.isoformat(),"unavailable_leagues":failures,"fixtures":sorted({x["id"]:x for x in fixtures}.values(),key=lambda x:x["kickoff"])}
         path.parent.mkdir(parents=True,exist_ok=True)
         tmp=path.with_suffix(".tmp")
