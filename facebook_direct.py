@@ -150,3 +150,49 @@ def submit(item, url, caption, access, persist, session=requests):
         print("[FACEBOOK]", stage, status, reason)
     finally:
         persist()
+
+
+def next_format(queue):
+    # Old reels predate this experiment. Keep the sequence across workflow runs.
+    sequence = ("photo", "album", "photo", "photo", "reel",
+                "photo", "photo", "album", "photo", "photo")
+    count = sum(row.get("direct_facebook_page_id") == DIFUNDAMOS
+                and bool(row.get("facebook_format"))
+                and row.get("direct_facebook_status") in {"published", "processing", "accepted"}
+                for row in queue)
+    return sequence[count % len(sequence)]
+
+
+def publish_cards(row, paths, caption, access, stamp, persist, session=requests):
+    import json
+    from delivery_scheduler import pending_platform
+    if not access or access[2:] != (DIFUNDAMOS,) or not 1 <= len(paths) <= 10 or not pending_platform(row, "facebook"):
+        return
+    root, headers, target = access
+    base = root + "/" + target
+    row.update(direct_facebook_page_id=target, facebook_attempt_at=stamp,
+               facebook_format="album" if len(paths)>1 else "photo",
+               direct_facebook_status="submitting")
+    persist()
+    try:
+        attachments = []
+        for path in paths:
+            with path.open("rb") as image:
+                result = checked(session.post(base + "/photos", headers=headers, timeout=45,
+                    data={"published":"false"}, files={"source":(path.name, image, "image/jpeg")}))
+            key = str(result.get("id", ""))
+            if not key.isdigit():
+                raise ValueError("Missing attachment")
+            attachments.append({"media_fbid":key})
+        post = checked(session.post(base + "/feed", headers=headers, timeout=30,
+            data={"message":caption, "attached_media":json.dumps(attachments)}))
+        key = str(post.get("id", ""))
+        if not key.removeprefix(target + "_").isdigit():
+            raise ValueError("Missing post")
+        row.update(direct_facebook_id=key, direct_facebook_status="published",
+                   direct_facebook_url="https://www.facebook.com/"+target+"/posts/"+key.split("_")[-1])
+    except GraphError as exc:
+        row.update(direct_facebook_status="failed", direct_facebook_error=str(exc))
+    except (OSError, ValueError, AttributeError, requests.RequestException) as exc:
+        row.update(direct_facebook_status="check_required", direct_facebook_error=type(exc).__name__)
+    persist()
