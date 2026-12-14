@@ -88,9 +88,11 @@ def submit_tiktok(video_url, caption, session=requests, channel=None):
     cooldown.observe("buffer",response)
     response.raise_for_status()
     payload = response.json()
+    result = (payload.get("data") or {}).get("createPost") or {}
+    if classify_error(payload.get("errors") or result.get("message")) == "daily_limit":
+        raise RuntimeError("daily posting limit")
     if payload.get("errors"):
         raise RuntimeError("Buffer GraphQL rejected request")
-    result = (payload.get("data") or {}).get("createPost") or {}
     post = result.get("post") or {}
     if not post.get("id"):
         raise RuntimeError("Buffer did not accept the TikTok post")
@@ -119,6 +121,9 @@ def buffer_tiktok(item, video_url, caption, session=requests, persist=None):
         if result.get("error"): item["buffer_tiktok_error"]=classify_error(result["error"])
         print("[BUFFER] TikTok "+item["buffer_tiktok_status"]+" "+result["id"])
     except Exception as exc:
+        if classify_error(exc) == "daily_limit":
+            item.update(buffer_tiktok_status="rejected", buffer_tiktok_error="daily_limit")
+            return
         if cooldown.observe_exception("buffer",exc):
             item.pop("buffer_tiktok_status",None)
             item["buffer_tiktok_error"]="rate_limit"
