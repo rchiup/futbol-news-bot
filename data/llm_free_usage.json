@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 13,
+      "attempts": 36,
+      "success": 15,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -89,9 +89,13 @@
         3489,
         3896,
         2721,
-        5914
+        5914,
+        2915,
+        3003
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -171,12 +175,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -214,7 +216,9 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -391,47 +395,6 @@
     }
   },
   "cache": {
-    "4c891b3aa1424c3790c7d823": {
-      "at": 1797020736,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Enzo Maresca enfrenta a Chelsea después de su 'divorcio'",
-        "caption": "Enzo Maresca, entrenador de Manchester City, se prepara para enfrentar a Chelsea, el club que dejó de manera acrimoniosa hace un año. Maresca había ganado la Europa Conference League y el Mundial de Clubes con Chelsea, pero su relación con la jerarquía del club se deterioró completamente, lo que llevó a su partida. Ahora, Maresca dice que está contento con su vida en Manchester City y con la jerarquía del club. El partido de sábado será su primer enfrentamiento contra Chelsea desde su renuncia en enero.",
-        "visual_subject": "Enzo Maresca",
-        "personas": [
-          "Enzo Maresca",
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Londres"
-        ]
-      }
-    },
-    "d1de0642069d72dcbc764d88": {
-      "at": 1797021300,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Futbolista de Boca decide no renovar contrato",
-        "caption": "Un futbolista de Boca confirmó que no continuará en el club a partir de 2027. Explicó que vivió momentos muy lindos en el equipo, pero decidió no renovar su contrato. La decisión del jugador pone fin a su ciclo en el club.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c4cd910c2c9a0d423260f019": {
       "at": 1797021303,
       "provider": "cloudflare",
@@ -5119,6 +5082,47 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "687f3c48e30a4440b1f9317e": {
+      "at": 1797291538,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Camioneros denuncia arbitraje tras penal polémico contra Arsenal",
+        "caption": "Camioneros explotó contra el arbitraje tras el penal de Ariel Cruz en la final. El gol anuló la ventaja y la lesión del goleador dejó al equipo sin su referencia ofensiva, mientras la dirigencia de Arsenal defendió la decisión, avivando la polémica entre hinchas.",
+        "visual_subject": "Ariel Cruz",
+        "personas": [
+          "Ariel Cruz"
+        ],
+        "clubes": [
+          "Camioneros",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "22b2a8e98d7b4f0ad1513e69": {
+      "at": 1797291541,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca supera a River y lo saca del podio del ranking CONMEBOL",
+        "caption": "Boca, campeón de la Copa Sudamericana, desplazó a River del podio del ranking CONMEBOL. El ascenso sitúa al Xeneize como el mejor club argentino según la Conmebol, generando polémica entre hinchas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Copa Sudamericana",
+          "CONMEBOL"
         ],
         "ciudad": []
       }
