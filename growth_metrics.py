@@ -102,6 +102,7 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
     posted = sorted((r for r in queue if r.get("instagram_media_id") and _dt(r.get("posted_at"))),
                     key=lambda r: r["posted_at"])
     newest_first = list(reversed(posted))
+    repairs = 0
     for row in newest_first:
         if calls >= MAX_CALLS_PER_RUN:
             break
@@ -110,19 +111,37 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
             continue
         existing = data["media"].get(str(row["instagram_media_id"]), {"story_id": row.get("id"), "checkpoints": {}})
         todo = due_checkpoints(when, existing["checkpoints"], now)
-        if not todo:
+        reel = row.get("publish_format") == "reel"
+        cps = existing["checkpoints"]
+        repair = (not todo and reel and repairs < 2 and "recovery" not in existing
+                  and any(v.get("status") == "denied" for v in cps.values())
+                  and not any(v.get("status") == "ok" for v in cps.values()))
+        if not todo and not repair:
             continue
         entry = data["media"].setdefault(str(row["instagram_media_id"]), existing)
-        reply = safe_get(session, root, f"{row['instagram_media_id']}/insights", token,
-                         {"metric": ",".join(MEDIA_FIELDS)})
-        calls += 1
+        # An unsupported field invalidates the entire Graph request.
+        queries = ["views,reach,shares,saved,likes,comments", "views,reach", "views"] if reel else [",".join(MEDIA_FIELDS)]
+        for fields in queries:
+            reply = safe_get(session, root, f"{row['instagram_media_id']}/insights", token,
+                             {"metric": fields})
+            calls += 1
+            if reply.get("ok") or reply.get("meta_code") != 100 or calls >= MAX_CALLS_PER_RUN:
+                break
         values, status = parse_media_insights(reply)
+        if status == "ok" and values["views"] is None:
+            status = "unavailable"
         age = round((now - when).total_seconds() / 3600, 2)
+        snap = {"at": now.isoformat(), "age_h": age, "status": status, **values,
+                "fields": fields, "meta_code": reply.get("meta_code")}
+        if repair:
+            repairs += 1
+            entry["recovery"] = snap
+            continue
         # Only the latest due checkpoint gets the reading; earlier ones that
         # were not observed in time are marked missed, never back-filled.
         for c in todo[:-1]:
             entry["checkpoints"][f"{c}h"] = {"at": now.isoformat(), "age_h": age, "status": "missed"}
-        entry["checkpoints"][f"{todo[-1]}h"] = {"at": now.isoformat(), "age_h": age, "status": status, **values}
+        entry["checkpoints"][f"{todo[-1]}h"] = snap
     data["last_run"] = {"at": now.isoformat(), "status": "ok", "api_calls": calls}
     save(data, path)
     return data
@@ -177,6 +196,9 @@ def features(row):
     when = _dt(row.get("posted_at"))
     return {
         "format": row.get("publish_format") or "image",
+        "team": next((club for club in ("Boca", "River", "Colo Colo", "Universidad de Chile", "Universidad Católica", "Barcelona", "Real Madrid", "Manchester United", "Manchester City", "Arsenal", "Liverpool", "PSG") if re.search(r"\b" + club.replace(" ", "[ -]") + r"\b", text, re.I)), "otros"),
+        "headline_style": "pregunta" if "?" in str(row.get("headline")) else ("cifra" if re.search(r"\d", str(row.get("headline"))) else "declarativo"),
+        "layout": row.get("ig_variant") or row.get("publish_format") or "image",
         "subject": row.get("visual_subject") or "sin identificar",
         "category": row.get("category") or "sin categoría",
         "duration": str(int((row.get("reel_quality") or {}).get("duration") or 0) // 10 * 10) + "s" if row.get("reel_quality") else "sin datos",
@@ -203,13 +225,14 @@ def report(queue, metrics, now=None):
     rows = []
     for media_id, entry in metrics.get("media", {}).items():
         story = by_story.get(entry.get("story_id"))
-        snap = best_snapshot(entry)
-        if not story or not snap:
+        snap = entry.get("checkpoints", {}).get("24h", {})
+        if (not story or snap.get("status") != "ok" or snap.get("views") is None
+                or not 24 <= snap.get("age_h", 0) <= 30):
             continue
         rows.append({"media_id": media_id, "story_id": story.get("id"), "headline": story.get("headline") or story.get("title"),
                      **features(story), **{k: snap.get(k) for k in MEDIA_FIELDS}})
     groups = {}
-    for dim in ("format", "sport", "hook", "visual", "hour_block", "chile", "subject", "category", "duration"):
+    for dim in ("headline_style", "team", "layout", "format", "sport", "hook", "visual", "hour_block", "chile", "subject", "category", "duration"):
         buckets = {}
         for r in rows:
             buckets.setdefault(r[dim], []).append(r)
@@ -217,12 +240,12 @@ def report(queue, metrics, now=None):
             k: {"n": len(v),
                 "views_median": statistics.median([x["views"] for x in v if x["views"] is not None]) if any(x["views"] is not None for x in v) else None,
                 "reach_median": statistics.median([x["reach"] for x in v if x["reach"] is not None]) if any(x["reach"] is not None for x in v) else None,
-                "shares_total": sum(x["shares"] or 0 for x in v),
-                "saved_total": sum(x["saved"] or 0 for x in v),
-                "follows_total": sum(x["follows"] or 0 for x in v),
-                "conclusive": len(v) >= MIN_SAMPLE}
+                "shares_total": sum(x["shares"] or 0 for x in v) if any(x["shares"] is not None for x in v) else None,
+                "saved_total": sum(x["saved"] or 0 for x in v) if any(x["saved"] is not None for x in v) else None,
+                "follows_total": sum(x["follows"] or 0 for x in v) if any(x["follows"] is not None for x in v) else None,
+                "conclusive": sum(x["reach"] is not None for x in v) >= MIN_SAMPLE}
             for k, v in buckets.items()}
-    out = {"generated_at": now.isoformat(), "posts_with_metrics": len(rows), "min_sample": MIN_SAMPLE,
+    out = {"generated_at": now.isoformat(), "window": "24-30h", "posts_with_metrics": len(rows), "min_sample": MIN_SAMPLE,
            "groups": groups,
            "top": sorted(rows, key=lambda r: r["views"] or 0, reverse=True)[:10],
            "bottom": sorted(rows, key=lambda r: r["views"] or 0)[:10],
