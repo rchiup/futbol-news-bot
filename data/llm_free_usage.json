@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 13,
+      "attempts": 22,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -18,7 +18,8 @@
         7952,
         4245,
         4607,
-        3461
+        3461,
+        3122
       ],
       "quality": [
         100,
@@ -32,6 +33,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -200,7 +202,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -239,6 +240,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -324,33 +326,6 @@
     }
   },
   "cache": {
-    "845b555262d451b386cd0dc1": {
-      "at": 1796990025,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lisandro Martínez apunta a Liverpool y United se niega a bloquearlo",
-        "caption": "Lisandro Martínez, defensa del Manchester United, ha manifestado su intención de fichar por el Liverpool. Fuentes de Football365 indican que, con un año restante y la opción de prórroga, Martínez quiere acelerar su salida antes de que United active la cláusula que evitaría su libre transferencia. United ha dicho que no bloqueará el posible traspaso, aunque mantiene la opción de prorrogar su contrato hasta 2028, lo que ha generado debate entre los seguidores de ambos clubes.",
-        "visual_subject": "Lisandro Martinez",
-        "personas": [
-          "Lisandro Martinez",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Atletico Madrid",
-          "FC Barcelona",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga",
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "77b7c8b56526fb1adcd9c48d": {
       "at": 1796991292,
       "provider": "openrouter",
@@ -4975,6 +4950,24 @@
           "Liverpool",
           "California"
         ]
+      }
+    },
+    "f7587dfff4610302c6bae8d0": {
+      "at": 1797247433,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelo Díaz se retira campeón con U de Chile",
+        "caption": "El volante chileno Chelo Díaz cerró su carrera siendo campeón con la U de Chile, después de más de dos décadas en el fútbol sudamericano. Dejó una huella imborrable en la región, según Olé Argentina.",
+        "visual_subject": "Chelo Díaz",
+        "personas": [
+          "Chelo Díaz"
+        ],
+        "clubes": [
+          "U de Chile"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
