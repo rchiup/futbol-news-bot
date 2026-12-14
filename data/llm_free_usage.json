@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 8,
+      "attempts": 13,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -13,7 +13,8 @@
         2243,
         4537,
         4985,
-        4066
+        4066,
+        2166
       ],
       "quality": [
         100,
@@ -23,7 +24,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -159,7 +161,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -197,6 +198,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -281,26 +283,6 @@
     }
   },
   "cache": {
-    "b44b18411be76f12ca570c1e": {
-      "at": 1796983916,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool lanza camiseta 'secret' de 45 libras y divide a hinchas",
-        "caption": "Liverpool ha presentado la camiseta 'Supporter' de 45 libras, una versión más económica del uniforme titular. La prenda replica el diseño del kit local, con escudo, logo de Adidas y patrocinador, y está oficialmente licenciada. A 45 libras para adultos y 35 para niños, busca una alternativa al kit oficial de 85 libras y frena la venta de falsificaciones. Al no haberla anunciado antes, el lanzamiento ha generado debate entre los hinchas sobre su real intención.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Liverpool",
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a04a2d53c84ae0c88321cb1d": {
       "at": 1796985925,
       "provider": "groq",
@@ -4912,6 +4894,25 @@
           "Chelsea",
           "Everton",
           "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4864cdd442b4df01926cff19": {
+      "at": 1797237790,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Juventus busca a Balogun en préstamo",
+        "caption": "Folarin Balogun fue vinculado con Manchester United, pero Juventus ahora busca un acuerdo de préstamo. La noticia surge según Transfer Talk de ESPN. El jugador podría cambiar de equipo en un movimiento inesperado.",
+        "visual_subject": "Folarin Balogun",
+        "personas": [
+          "Folarin Balogun"
+        ],
+        "clubes": [
+          "Juventus",
+          "Manchester United"
         ],
         "competicion": [],
         "ciudad": []
