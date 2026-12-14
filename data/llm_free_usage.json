@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 11,
       "failures": 1,
       "latencies_ms": [
@@ -102,19 +102,21 @@
         100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
     "gemini": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1693,
-        1008
+        1008,
+        6250
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -152,11 +154,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -195,7 +196,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -203,7 +205,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -241,7 +242,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -372,24 +374,6 @@
     }
   },
   "cache": {
-    "c92b534aada17e345970b53b": {
-      "at": 1797013909,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "EEUU se medirá con Suecia en el Mundial femenino 2027",
-        "caption": "Estados Unidos (USWNT) se medirá con Suecia en la fase de grupos del Mundial femenino 2027 tras recibir un sorteo complicado en Río de Janeiro. El duelo reaviva la rivalidad de la última Copa, donde ambas selecciones se enfrentaron en la fase de grupos. El cruce definirá quién avanza con ventaja al siguiente tramo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial femenino 2027"
-        ],
-        "ciudad": [
-          "Río de Janeiro"
-        ]
-      }
-    },
     "1b9ca28d5aebb9e988cc79b5": {
       "at": 1797014359,
       "provider": "cloudflare",
@@ -5064,6 +5048,23 @@
           "Leeds",
           "Plzen"
         ]
+      }
+    },
+    "c9c3781de3a0ba90bd2c9b79": {
+      "at": 1797283857,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Conmebol actualiza ranking de clubes y define cabezas de serie para 2027",
+        "caption": "La nueva clasificación de la Conmebol determina qué equipos argentinos partirán como cabezas de serie en los sorteos de la Copa Libertadores y Sudamericana 2027. Este escalafón es clave para evitar cruces tempranos entre los favoritos y asegurar un camino más accesible en la fase de grupos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
       }
     }
   }
