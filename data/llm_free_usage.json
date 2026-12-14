@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 27,
+      "attempts": 45,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -32,7 +32,9 @@
         3655,
         6937,
         8816,
-        5616
+        5616,
+        2146,
+        3398
       ],
       "quality": [
         100,
@@ -46,6 +48,8 @@
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -232,8 +236,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -267,6 +269,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -354,64 +358,6 @@
     }
   },
   "cache": {
-    "19c491896a156fb7de0bd875": {
-      "at": 1797003021,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United compite por Archie Brown con cláusula de 20 m",
-        "caption": "Manchester United ha sido señalado como uno de los principales candidatos para fichar al lateral izquierdo de 23 años, Archie Brown, del Fenerbahçe, gracias a la cláusula de rescisión de 20 millones de libras. El club inglés busca reforzar la posición tras un inicio desastroso en la campaña 2026/27, con Pochettino y su equipo en zona de descenso después de 14 partidos. Sin embargo, compite con Arsenal, Tottenham, Liverpool, Chelsea, Newcastle, Aston Villa, Brighton y Everton, que también han mostrado interés según TEAMtalk. Brown, que se siente a gusto en Estambul y está jugando su mejor fútbol, podría estar tentado por volver a Inglaterra.",
-        "visual_subject": "Archie Brown",
-        "personas": [
-          "Archie Brown",
-          "Mauricio Pochettino",
-          "Jason Wilcox",
-          "Lewis Hall",
-          "Adrien Truffert",
-          "Alejandro Balde"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Fenerbahçe",
-          "Arsenal",
-          "Tottenham Hotspur",
-          "Liverpool",
-          "Chelsea",
-          "Newcastle United",
-          "Aston Villa",
-          "Brighton",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Estambul"
-        ]
-      }
-    },
-    "696205385c411e50031e1521": {
-      "at": 1797003634,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ledesma, escaso bajo Gallardo, busca título contra River",
-        "caption": "Ledesma, quien llegó al plantel bajo la dirección de Eduardo Demichelis, tuvo escasas oportunidades cuando Marcelo Gallardo lo dirigió. Ahora el delantero se prepara para una final contra River Plate, lo que reaviva el debate entre hinchas sobre su rol en el equipo. El encuentro definirá si logra el título que persigue.",
-        "visual_subject": "Ledesma",
-        "personas": [
-          "Ledesma",
-          "Eduardo Demichelis",
-          "Marcelo Gallardo",
-          "Micho"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": ""
-      }
-    },
     "6a118343eb2700f6ee6c30df": {
       "at": 1797003642,
       "provider": "groq",
@@ -5033,6 +4979,46 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "ac72c4cfb7e43e6663795bba": {
+      "at": 1797267327,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Di Carlo elogia año de River",
+        "caption": "Di Carlo destacó el buen desempeño de River en el año. El equipo ganó el Clausura hace dos días, según Olé Argentina.",
+        "visual_subject": "Di Carlo",
+        "personas": [
+          "Di Carlo"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "31ba2c337f740a0f0539d170": {
+      "at": 1797267330,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen se ausenta de la Gala de Premios de la FIA",
+        "caption": "Max Verstappen no asistió a la Gala de Premios de la FIA 2026 en Shanghái, segundo año consecutivo que se salta la ceremonia. Su indiferencia hacia las galas de fin de temporada es conocida, ya que solo se enfoca en terminar en la primera posición. Esta ausencia genera debate sobre la importancia de estas ceremonias para los pilotos.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "FIA"
+        ],
+        "ciudad": [
+          "Shanghái"
+        ]
       }
     }
   }
