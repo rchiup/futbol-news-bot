@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
-      "success": 17,
+      "attempts": 30,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -22,7 +22,8 @@
         3122,
         2699,
         4068,
-        3071
+        3071,
+        3942
       ],
       "quality": [
         100,
@@ -36,6 +37,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -211,7 +213,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -248,6 +249,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -334,26 +336,6 @@
     }
   },
   "cache": {
-    "af0300cbef9b1a62322518f0": {
-      "at": 1796995920,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Confusión: Bruno Cabrera, ¿refuerzo de Riestra o de Lanús?",
-        "caption": "Bruno Cabrera, delantero proveniente de San Martín de Tucumán, aparece en dos informes contradictorios: el título de Olé indica que el club Riestra lo fichó como refuerzo proveniente de Lanús, mientras que el resumen del RSS señala su llegada al Malevo, Lanús. Esta discrepancia genera dudas entre hinchas y analistas sobre el verdadero destino del jugador y su impacto en la lucha contra el descenso de Riestra o en la plantilla de Lanús. Hasta el momento no se ha confirmado oficialmente el traspaso y ambos clubes no emitieron declaraciones.",
-        "visual_subject": "Bruno Cabrera",
-        "personas": [
-          "Bruno Cabrera"
-        ],
-        "clubes": [
-          "Riestra",
-          "Lanús",
-          "San Martín de Tucumán"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ffbe2253def406baa8890902": {
       "at": 1796996624,
       "provider": "groq",
@@ -4961,6 +4943,37 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "19626244d4035106c021bdc9": {
+      "at": 1797254727,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lord Pannick confía en ganar apelación de Manchester City",
+        "caption": "Lord Pannick, abogado de Manchester City, expresó confianza en ganar la apelación contra el veredicto que encontró al club culpable de más de 100 cargos por incumplir reglas financieras de la Premier League. El entrenador Enzo Maresca no se preocupa por el resultado, ya que se centra en reconstruir el equipo después de la era de Pep Guardiola.",
+        "visual_subject": "Lord Pannick",
+        "personas": [
+          "Lord Pannick",
+          "Enzo Maresca",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Chelsea",
+          "Barcelona",
+          "Brentford",
+          "Arsenal",
+          "Bradford",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
