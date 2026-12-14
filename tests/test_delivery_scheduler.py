@@ -42,6 +42,20 @@ class DeliveryTests(unittest.TestCase):
         self.assertTrue(d.tiktok_due(rows, now + timedelta(hours=25)))
         self.assertTrue(d.due(rows, "youtube", now))
 
+    def test_tiktok_limit_survives_attempt_expiry(self):
+        release = d.timestamp("2026-12-14T14:56:00Z")
+        row = {"tiktok_attempt_at":"2026-12-13T14:53:00Z",
+               "buffer_tiktok_id":"6b1eb18dcc218f1d97af5265"}
+        self.assertFalse(d.tiktok_due([row], release - timedelta(seconds=1)))
+        self.assertTrue(d.tiktok_due([row], release))
+        row = {"tiktok_attempt_at":"2026-12-13T14:53:00Z",
+               "zernio_tiktok_error":"daily_limit"}
+        self.assertFalse(d.tiktok_due([row], release))
+        self.assertTrue(d.tiktok_due([row], release + timedelta(minutes=2)))
+        row["zernio_tiktok_checked_at"] = "2026-12-13T15:56:00Z"
+        self.assertFalse(d.tiktok_due([row], release + timedelta(minutes=59)))
+        self.assertTrue(d.tiktok_due([row], release + timedelta(hours=1)))
+
     def test_explicit_youtube_rejection(self):
         row = {"headline":"Boca gana"}
         with patch.object(b,"configured",return_value=True), patch.dict("os.environ",{"BUFFER_YOUTUBE_CHANNEL_ID":"channel"}), patch.object(b.cooldown,"available",return_value=True), patch.object(b,"graphql",return_value={"createPost":{"message":"daily posting limit"}}):
