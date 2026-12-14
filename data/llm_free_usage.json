@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 32,
-      "success": 20,
+      "attempts": 33,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -25,7 +25,8 @@
         3071,
         3942,
         8424,
-        4395
+        4395,
+        5704
       ],
       "quality": [
         100,
@@ -39,6 +40,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -216,7 +218,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -251,6 +252,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -340,29 +342,6 @@
     }
   },
   "cache": {
-    "0635433ffd1fa51b5afb861f": {
-      "at": 1796998305,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mikel Arteta es cuestionado por la sequía de victorias de Arsenal",
-        "caption": "Mikel Arteta, entrenador del Arsenal, es cuestionado por la escasa producción ofensiva del equipo. A pesar de liderar la Premier League, los Gunners no han ganado un partido de liga desde principios de noviembre, según el análisis de Football365. El artículo señala la falta de opciones por las bandas, la dependencia de jugadores como Bukayo Saka, quien sufre molestias, y los intentos de Arteta de invertir a sus laterales y a los defensores Riccardo Calafiori y Jurrien Timber sin resultados. Esta situación genera debate entre los hinchas, que exigen ajustes tácticos antes de que la carrera por el título se complique.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Bukayo Saka",
-          "Riccardo Calafiori",
-          "Jurrien Timber"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "cb77fa51a0d245c2100fc892": {
       "at": 1796999727,
       "provider": "groq",
@@ -5022,6 +5001,24 @@
         "competicion": [
           "Bundesliga"
         ],
+        "ciudad": []
+      }
+    },
+    "259deb20fea3b3f04884f570": {
+      "at": 1797256651,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pochettino considera dobles sesiones de entrenamiento",
+        "caption": "Mauricio Pochettino busca una solución para sacar a Manchester United de la zona de descenso. El entrenador considera dobles sesiones de entrenamiento para mejorar el rendimiento del equipo, según ESPN. La situación del equipo es crítica y Pochettino busca una forma de revertir la tendencia.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
