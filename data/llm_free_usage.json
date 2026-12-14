@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 11,
       "failures": 1,
       "latencies_ms": [
@@ -102,25 +102,27 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
     "gemini": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1693,
         1008,
         6250,
-        1390
+        1390,
+        3280
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -160,7 +162,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -198,6 +199,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -209,7 +211,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -244,6 +245,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -376,31 +378,6 @@
     }
   },
   "cache": {
-    "fa7b70ed1a5dd75916ad3644": {
-      "at": 1797015288,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Abde Ezzalzouli es objetivo de Arsenal",
-        "caption": "El extremo de Real Betis, Abde Ezzalzouli, es un objetivo para Arsenal en la ventana de transferencia de enero. Según el ex internacional marroquí Nordin Amrabat, Abde está aprendiendo inglés porque quiere jugar en Inglaterra. El presidente de Real Betis, Ángel Haro, ha dicho que no consideran vender a Abde en este momento, pero admitió que hay conversaciones con varios clubes. La cláusula de rescisión de Abde es considerada 'asequible' para los grandes clubes del fútbol mundial.",
-        "visual_subject": "Abde Ezzalzouli",
-        "personas": [
-          "Abde Ezzalzouli",
-          "Nordin Amrabat",
-          "Ángel Haro"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Betis"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "5102e2982b2a8e49f8c871ef": {
       "at": 1797015292,
       "provider": "cloudflare",
@@ -5069,6 +5046,29 @@
         "ciudad": [
           "Melbourne"
         ]
+      }
+    },
+    "2ad762b1fde0a5bdd37a350a": {
+      "at": 1797284381,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Referentes del fútbol cuestionan polémicas arbitrales en River contra Central",
+        "caption": "Figuras como Castrilli, Closs y Azzaro analizaron las decisiones arbitrales que marcaron el duelo entre River y Central. El debate se centra en la validez de los goles anulados a Copetti y Thiago Almada, generando posturas divididas sobre el desempeño del juez.",
+        "visual_subject": "Javier Castrilli",
+        "personas": [
+          "Javier Castrilli",
+          "Mariano Closs",
+          "Flavio Azzaro",
+          "Enzo Copetti",
+          "Thiago Almada"
+        ],
+        "clubes": [
+          "River Plate",
+          "Rosario Central"
+        ],
+        "competicion": "Clausura",
+        "ciudad": "Buenos Aires"
       }
     }
   }
