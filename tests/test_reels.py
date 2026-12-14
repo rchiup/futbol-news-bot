@@ -53,9 +53,12 @@ class ReelTests(unittest.TestCase):
                 output=reels.render(item,cover,Path(tmp)/"reel.mp4","CHAO FELICEVICH")
             self.assertGreater(output.stat().st_size,1000)
         q=item["reel_quality"]
-        self.assertEqual(q["version"],4)
+        self.assertEqual(q["version"],5)
         self.assertGreater(q["mean_db"],-40)
-        self.assertEqual(" ".join(spoken)," ".join(reels.narration(item)))  # one TTS call per caption beat
+        self.assertEqual(spoken, [" ".join(reels.narration(item))])
+        self.assertTrue(q["continuous_voice"])
+        self.assertEqual(q["longest_pause_s"], 0)
+        self.assertEqual(q["caption_timing"], "estimated")
         self.assertEqual(len(q["caption_bounds_s"]),len(reels.narration(item))+1)
         self.assertAlmostEqual(q["caption_bounds_s"][-1],q["duration"],delta=0.25)  # captions end with the voice
         self.assertTrue(all(q["platforms"].values()))
@@ -79,6 +82,31 @@ class ReelTests(unittest.TestCase):
         self.assertTrue(all(reels.platform_compatibility(info).values()))
         info["format"]["duration"]="75"
         self.assertFalse(reels.platform_compatibility(info)["youtube_shorts"])
+
+    def test_offsets_follow_spoken_score_and_names(self):
+        import json
+        chunks = ["River ganó 2-1", "con el VAR."]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"times.jsonl"
+            path.write_text("\n".join(json.dumps(dict(type="WordBoundary", text=w, offset=t))
+                            for w,t in zip("River ganó 2 a 1 con el var".split(),
+                            (3000000,6200000,9000000,11000000,12500000,20000000,24000000,26000000))))
+            cuts = reels.word_cuts(chunks,path)
+            self.assertAlmostEqual(cuts[0],1.72)
+            self.assertEqual(reels.caption_durations(chunks,3,cuts)[1],"words")
+            self.assertEqual(reels.word_cuts(["Mala alineación", "otro texto"],path),[])
+            self.assertEqual(reels.caption_durations(chunks,3,[4])[1],"estimated")
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"),"FFmpeg not installed")
+    def test_short_paces_one_track(self):
+        chunks = ["¿Era penal?", "El VAR revisó la jugada", "durante dos minutos."]
+        def fake(text, path):
+            reels.command(["ffmpeg","-v","error","-f","lavfi","-i","sine=frequency=500:duration=6.5",str(path)])
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(reels.ENGINES,{"fake":fake}), patch.dict(os.environ,{"REEL_TTS_ORDER":"fake"}):
+            track, durations, engine, alignment = reels.narrate_track(chunks,Path(tmp),True)
+            self.assertEqual(len(durations),3)
+            self.assertAlmostEqual(sum(durations),7.2,delta=.1)
+            self.assertAlmostEqual(reels.duration_of(track),sum(durations))
 
     def test_keywords_highlighted(self):
         self.assertEqual(reels.highlights("El Barcelona ganó 3-1 al Madrid"),[False,True,False,True,False,True])
