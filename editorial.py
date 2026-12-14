@@ -1301,6 +1301,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 due_platforms.append("threads")
         if twitter_buffer.due(queue, reference):
             due_platforms.append("twitter")
+        fb_kind = (facebook_direct.next_format(queue) if "facebook" in due_platforms
+                   and fb_access and fb_access[2:] == (facebook_direct.DIFUNDAMOS,) else "reel")
         print("[CROSSPOST] Available destinations: "+str(due_platforms))
         short_renders = 0
         for candidate in publishing_order(queue, reference, due_platforms) if due_platforms else []:
@@ -1354,6 +1356,36 @@ def run(reference: datetime | None = None, session=None) -> dict:
                             due_platforms.remove("tiktok")
                 if short_renders >= 3 and "tiktok" in due_platforms:
                     due_platforms.remove("tiktok")
+            if "facebook" in destinations and fb_kind != "reel":
+                destinations.remove("facebook")
+                try:
+                    from graphics import render_card as render_fb_detail
+                    card = dict(candidate)
+                    cover = make_card(card, lookup=True, network_lookup=True)
+                    paths = [cover]
+                    if fb_kind == "album":
+                        folder = ROOT / "output" / "fb_album"
+                        folder.mkdir(parents=True, exist_ok=True)
+                        if football_features.panels(card):
+                            paths.extend(football_features.slides(card, folder, BRAND)[:9])
+                        else:
+                            detail = platform_strategy.carousel_detail(card)
+                            if not detail:
+                                detail = next((f for f in platform_strategy.facts(card)[1:]
+                                               if 30 <= len(f) <= 115 and f.endswith((".", "!"))
+                                               and f != card.get("headline")), "")
+                            if detail:
+                                paths.append(render_fb_detail({**card, "headline":detail},
+                                             brand=BRAND, destination=folder/(card["id"]+"-2.jpg")))
+                    copy = clean_public_caption(strip_filler(card["caption"]))
+                    credit = photo_attribution(card.get("portrait_info")) if card.get("photo_used") else ""
+                    if credit:
+                        copy += "\n\n" + credit
+                    due_platforms.remove("facebook")
+                    facebook_direct.publish_cards(candidate, paths, platform_strategy.discussion_text(card, copy),
+                                                  fb_access, iso(reference), lambda: save_queue(queue))
+                except Exception as exc:
+                    print("[FACEBOOK] Card delivery:", type(exc).__name__)
             if not destinations or len(reels.narration(candidate))<2:
                 continue
             try:
@@ -1372,6 +1404,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     caption+="\n\n"+credit
                 caption=video_caption(candidate,caption)
                 if "facebook" in destinations:
+                    candidate["facebook_format"] = "reel"
                     facebook_direct.submit(candidate, candidate["reel_video_url"], platform_strategy.discussion_text(candidate, caption), fb_access, persist=lambda:save_queue(queue))
                 buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
                 for platform in destinations:
