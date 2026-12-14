@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 11,
       "failures": 1,
       "latencies_ms": [
@@ -102,20 +102,22 @@
         100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         1693,
         1008,
-        6250
+        6250,
+        1390
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -158,7 +160,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -197,6 +198,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -204,7 +206,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -243,6 +244,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -374,25 +376,6 @@
     }
   },
   "cache": {
-    "1b9ca28d5aebb9e988cc79b5": {
-      "at": 1797014359,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Palmeiras suma fortuna antes de semifinal",
-        "caption": "Palmeiras acumula más de 53 millones de dólares en premios deportivos. El equipo suma un patrocinador principal que puede aportarle hasta 20 millones por temporada. Este sábado, Palmeiras enfrentará al Mamelodi Sundowns en Doha.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Mamelodi Sundowns"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Doha"
-        ]
-      }
-    },
     "fa7b70ed1a5dd75916ad3644": {
       "at": 1797015288,
       "provider": "cloudflare",
@@ -5065,6 +5048,27 @@
           "Copa Sudamericana"
         ],
         "ciudad": []
+      }
+    },
+    "22c7876611ba6e68188ad709": {
+      "at": 1797284249,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Cruz Hewitt recibe wild card para el Australian Open y genera debate",
+        "caption": "La organización del Australian Open otorgó una invitación especial a Cruz Hewitt para el cuadro principal del torneo. La decisión de incluir al hijo de Lleyton Hewitt, de 18 años, ha despertado cuestionamientos sobre los criterios para repartir estos cupos directos.",
+        "visual_subject": "Cruz Hewitt",
+        "personas": [
+          "Cruz Hewitt",
+          "Lleyton Hewitt"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open"
+        ],
+        "ciudad": [
+          "Melbourne"
+        ]
       }
     }
   }
