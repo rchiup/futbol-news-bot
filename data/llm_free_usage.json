@@ -1,196 +1,20 @@
 {
-  "date_utc": "2026-12-13",
+  "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 39,
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        4014,
-        2304,
-        6335,
-        11353,
-        3292,
-        3141,
-        2713,
-        2679,
-        2405,
-        4053,
-        2655,
-        2813,
-        8110,
-        3599,
-        2178,
-        9515,
-        9298,
-        3857,
-        2702,
-        2774,
-        2690,
-        2317,
-        3970,
-        3083,
-        4447,
-        2114,
-        1910,
-        2780,
-        2354,
-        3071
+        3353
       ],
       "quality": [
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85
-      ],
-      "rejections": 21,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 56,
-      "success": 26,
-      "failures": 1,
-      "latencies_ms": [
-        3240,
-        1922,
-        2406,
-        1779,
-        2250,
-        3113,
-        2505,
-        3300,
-        3114,
-        2073,
-        2567,
-        5849,
-        2383,
-        2718,
-        1988,
-        2023,
-        2643,
-        1886,
-        1911,
-        1873,
-        2048,
-        3429,
-        2394,
-        2813,
-        1933,
-        2495
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 29,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "gemini": {
-      "attempts": 13,
-      "success": 7,
-      "failures": 0,
-      "latencies_ms": [
-        1137,
-        971,
-        2122,
-        915,
-        1901,
-        1233,
-        2358
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100
-      ],
-      "rejections": 6,
-      "last_error": "content_rejected"
-    },
-    "openrouter": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 1,
-      "last_error": "content_rejected"
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797174631
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 1,
-      "last_error": "content_rejected"
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -289,7 +113,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -324,6 +147,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -408,25 +232,6 @@
     }
   },
   "cache": {
-    "a81b14ed10edc1213f2839d6": {
-      "at": 1796959792,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barcelona supera a Manchester City",
-        "caption": "El Barcelona se impuso en un duelo de alto nivel contra el Manchester City, consolidando su posición en la lucha por la Champions League. El equipo Blaugrana demostró su solidez en el encuentro, lo que les permite mantenerse en lo más alto de la competencia. La victoria es un importante paso para el Barcelona en su búsqueda del título.",
-        "visual_subject": "Ninguno",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "539f6d76ba0b64cb61da9b46": {
       "at": 1796959796,
       "provider": "groq",
@@ -5017,6 +4822,33 @@
         "competicion": [
           "Mundial de Clubes 2029",
           "Libertadores 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "3c2ee804c4995835716234ec": {
+      "at": 1797207737,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alejandro Balde dejará Barcelona en enero con una condición",
+        "caption": "Alejandro Balde está dispuesto a dejar Barcelona en enero si recibe una oferta de un equipo de la Premier League o del Bayern Munich. El jugador ha sido vinculado con el Manchester United, que busca un lateral izquierdo. Según el experto en transferencias Fabrizio Romano, el Manchester United tiene una 'seria oportunidad' de fichar a Balde en enero.",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Fabrizio Romano",
+          "Jorge Mendes"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Barcelona",
+          "Newcastle United",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga",
+          "Bundesliga"
         ],
         "ciudad": []
       }
