@@ -42,3 +42,24 @@ class Recovery(unittest.TestCase):
                 fb.page_access(client)
         reply.json.return_value = {"id":fb.DIFUNDAMOS,"name":"Chao Felicevich"}
         self.assertEqual(fb.page_access(client)[1]["Authorization"],"Bearer new")
+
+    @patch.dict(os.environ, {"FB_DIFUNDAMOS_TOKEN":"new","FB_PAGE_ACCESS_TOKEN":"old"})
+    @patch.object(fb,"PAGE_ID",fb.DIFUNDAMOS)
+    def test_pending_and_approved(self):
+        def response(pid, name):
+            result = Mock(status_code=200)
+            result.json.return_value = {"id":pid, "name":name}
+            return result
+        session = Mock()
+        session.get.side_effect = [response(fb.DIFUNDAMOS,"Difundamos"),
+                                   response(fb.ORIGINAL_PAGE,"Chaofelicevich"),
+                                   response(fb.DIFUNDAMOS,"Chaofelicevich"),
+                                   response("999","Chaofelicevich")]
+        for target, token in [(fb.ORIGINAL_PAGE, "old"), (fb.DIFUNDAMOS, "new")]:
+            access = fb.probe(session)
+            self.assertEqual(access[2], target)
+            self.assertEqual(access[1]["Authorization"], "Bearer " + token)
+            session.post.return_value = Mock(status_code=400)
+            fb.submit({}, "https://res.cloudinary.com/movie.mp4", "Gol", access, Mock(), session)
+            self.assertTrue(session.post.call_args.args[0].endswith("/"+target+"/video_reels"))
+        self.assertIsNone(fb.probe(session))
