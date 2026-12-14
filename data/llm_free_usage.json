@@ -2,12 +2,51 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
+      "attempts": 8,
+      "success": 5,
+      "failures": 0,
+      "latencies_ms": [
+        3353,
+        2207,
+        2462,
+        3718,
+        2243
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 4,
+      "success": 3,
+      "failures": 1,
+      "latencies_ms": [
+        3675,
+        3278,
+        4886
+      ],
+      "quality": [
+        100,
+        100,
+        100
+      ],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1797217921
+    },
+    "gemini": {
       "attempts": 2,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3353,
-        2207
+        1693,
+        1008
       ],
       "quality": [
         100,
@@ -16,14 +55,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -59,16 +94,18 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797217921
     },
     "gemini": {
       "recent": [
         "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -105,6 +142,8 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -116,12 +155,6 @@
         "ok",
         "rej",
         "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -151,7 +184,13 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -234,169 +273,6 @@
     }
   },
   "cache": {
-    "0a1aed12bd8b83e1b29362c6": {
-      "at": 1796959807,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Roma y Sporting empatan sin goles",
-        "caption": "La Roma y el Sporting de Portugal igualaron sin anotaciones en la sexta fecha de la fase de grupos de la Champions League. El partido se disputó en la capital italiana y ninguna de las dos escuadras pudo abrir el marcador. Con este resultado, ambas equipos quedan con opciones de clasificación, aunque dependerán de otros resultados. La igualdad a cero goles refleja la igualdad en el juego entre ambos equipos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Roma",
-          "Sporting de Portugal"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Roma"
-        ]
-      }
-    },
-    "8742d8a56548c952330178e2": {
-      "at": 1796959821,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Medellín derrota a Atlético Nacional",
-        "caption": "JuanFer Quintero y Simarra anotaron para Medellín, que venció a Atlético Nacional en el clásico. Con este resultado, Medellín se convierte en líder del Grupo A de los cuadrangulares. La victoria se dio gracias a los goles de sus jugadores, lo que les permite avanzar en la competencia.",
-        "visual_subject": "JuanFer Quintero",
-        "personas": [
-          "JuanFer Quintero",
-          "Simarra"
-        ],
-        "clubes": [
-          "Medellín",
-          "Atlético Nacional"
-        ],
-        "competicion": [
-          "Grupo A de los cuadrangulares"
-        ],
-        "ciudad": []
-      }
-    },
-    "df9d43a858634726f49cb346": {
-      "at": 1796959826,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "España derrota a Senegal y clasifica a la final del Mundial Sub 17",
-        "caption": "España superó a Senegal en la semifinal del Mundial Sub 17 disputado en Qatar. El equipo español aseguró su lugar en el partido decisivo que se jugará este domingo. Su rival en la final saldrá del enfrentamiento entre Italia y Francia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Selección de España",
-          "Selección de Senegal",
-          "Selección de Italia",
-          "Selección de Francia"
-        ],
-        "competicion": "Mundial Sub 17",
-        "ciudad": "Qatar"
-      }
-    },
-    "968df8afd685716d2bcad8eb": {
-      "at": 1796959828,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Enzo Fernández lamenta derrota del City",
-        "caption": "Enzo Fernández expresó su frustración después de la caída del Manchester City ante el Barcelona por 2-1. El argentino destacó las ocasiones que su equipo no pudo aprovechar. Fernández analizó la derrota y admitió que se van con un sabor amargo.",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "f18228cfba3ceb4333e60f59": {
-      "at": 1796959934,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Napoli avanza a playoffs tras penal de De Bruyne",
-        "caption": "Napoli venció a Brujas y se metió en los playoffs de la Champions League. El gol decisivo llegó en el minuto 81, cuando Kevin De Bruyne ejecutó un penal que dio los tres puntos al conjunto italiano. Con la victoria, Napoli suma los puntos necesarios para avanzar a la fase de playoffs, mientras Brujas queda fuera de la contienda.",
-        "visual_subject": "Kevin De Bruyne",
-        "personas": [
-          "Kevin De Bruyne"
-        ],
-        "clubes": [
-          "Napoli",
-          "Brujas"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "fae4d2a1ced7ad1b08574021": {
-      "at": 1796959941,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "AEK empata 1-1 con Galatasaray en la Champions League",
-        "caption": "Zini, delantero de AEK, anotó el gol del empate contra Galatasaray en la fase de grupos de la Champions League. El tanto llegó en el tiempo de descuento, tras una jugada de contraataque que sorprendió al equipo turco. Con el 1-1, AEK suma un punto y Galatasaray también obtiene su primer punto, dejando la tabla muy reñida. El resultado obliga a ambos conjuntos a buscar la victoria en los próximos partidos para asegurar la clasificación.",
-        "visual_subject": "Zini",
-        "personas": [
-          "Zini"
-        ],
-        "clubes": [
-          "AEK",
-          "Galatasaray"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "849f5dab617d58fea2a08bf3": {
-      "at": 1796969852,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal bajo en ranking de minutos de jugadores Sub 21",
-        "caption": "Arsenal ocupa un lugar bajo en el ranking de minutos jugados por futbolistas Sub 21 en la Premier League. Max Dowman, uno de sus principales prospectos, solo ha jugado 49 minutos en la temporada. En cambio, Lewis-Skelly ha jugado más de 500 minutos. El equipo londinense ha sido criticado por no dar suficientes oportunidades a sus jóvenes jugadores.",
-        "visual_subject": "Max Dowman",
-        "personas": [
-          "Max Dowman",
-          "Lewis-Skelly"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "1042270bcc555d0ded1ea803": {
-      "at": 1796979230,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal descarta a Vinícius Júnior y busca extremo izquierdo",
-        "caption": "Vinícius Júnior, delantero del Real Madrid, parece fuera del radar de Arsenal para el mercado de enero. Según ESPN ScoutCenter, el club londinense está buscando un extremo izquierdo que refuerce su ataque. La imposibilidad de fichar a Vinícius Júnior, quien había sido mencionado como posible objetivo, obliga a los gunners a explorar otras opciones. El informe no indica a qué jugador apuntará Arsenal, solo señala la necesidad de cubrir la banda izquierda.",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f0a996110815bc69370108c4": {
       "at": 1796979340,
       "provider": "groq",
@@ -4855,6 +4731,166 @@
           "Copa Chile"
         ],
         "ciudad": []
+      }
+    },
+    "6167b139a3845db7d14718d0": {
+      "at": 1797217781,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinícius brilla en goleada del Real Madrid",
+        "caption": "Vinícius anotó un golazo en la victoria 5-0 del Real Madrid sobre Osasuna, mostrando una gran exhibición ofensiva. La afición del Bernabéu celebró su actuación",
+        "visual_subject": "Vinícius",
+        "personas": [
+          "Vinícius"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Osasuna"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "a6e2a0fbf2dfa0011018ac94": {
+      "at": 1797217785,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool igualó sin goles ante Leeds",
+        "caption": "Liverpool no pasó del empate ante Leeds en Anfield, un partido para el olvido sin goles por la Premier League, según ESPN. El equipo de Arne Slot y el de Daniel Farke no se dieron ventaja en el marcador.",
+        "visual_subject": "",
+        "personas": [
+          "Arne Slot",
+          "Daniel Farke"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Leeds"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "9d69e2101b7e071830f8b2cf": {
+      "at": 1797217792,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Slot opina sobre salida de Luis Díaz del Liverpool",
+        "caption": "Slot opina sobre la salida de Luis Díaz del Liverpool, tras ganar la Premier League y fichar por el Bayern Munich. Su valoración ha encendido la polémica entre seguidores, que cuestionan si el colombiano dejó el club en el mejor momento.",
+        "visual_subject": "Slot",
+        "personas": [
+          "Slot",
+          "Luis Díaz"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "156aa098c6695f39b0b2bdd9": {
+      "at": 1797217796,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Italia vence 3-1 a España y rompe su maldición",
+        "caption": "Italia venció 3-1 a España en la final del Mundial Sub‑17 en Doha. Con ese triunfo, los italianos alzaron su primer título mundial mientras la selección española sumó su quinta derrota en una final del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Sub-17"
+        ],
+        "ciudad": [
+          "Doha"
+        ]
+      }
+    },
+    "f357a631f4778bb5db5ddd0e": {
+      "at": 1797217801,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "México vuelve al Mundial Femenil contra Japón, Países Bajos y Argelia",
+        "caption": "México regresa al Mundial Femenil después de 12 años y se medirá con Japón, Países Bajos y Argelia en la fase de grupos. La afición espera que el equipo supere la ausencia y logre su primera clasificación.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial Femenil"
+        ],
+        "ciudad": []
+      }
+    },
+    "f021102fc7528693c2d59580": {
+      "at": 1797217803,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City y Chelsea empatan 3-3",
+        "caption": "Manchester City y Chelsea igualaron 3-3 en un partido polémico con golazos y errores. El encuentro tuvo un blooper del arquero que generó debate.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier"
+        ],
+        "ciudad": []
+      }
+    },
+    "6eae21ae3f12e4fffa408b80": {
+      "at": 1797217807,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Barcelona mantiene su racha ganadora tras golear al Málaga",
+        "caption": "Barcelona consolidó su buen momento en LaLiga al superar con claridad al Málaga en condición de visitante. Con este resultado, el equipo dirigido por Hansi Flick extiende su seguidilla de victorias y se mantiene en la parte alta de la tabla de posiciones.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Málaga"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Málaga"
+        ]
+      }
+    },
+    "64b2ba8d8c401f23132a6896": {
+      "at": 1797217810,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jose Mourinho defiende a Vinicius tras los silbidos en el Bernabeu",
+        "caption": "Jose Mourinho pidió terminar con el hostigamiento hacia Vinicius luego de que el brasileño fuera abucheado por su propia hinchada. El entrenador destacó la madurez y el compromiso profesional del delantero, instando a los aficionados a dejarlo en paz.",
+        "visual_subject": "Jose Mourinho",
+        "personas": [
+          "Jose Mourinho",
+          "Vinicius"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": "La Liga",
+        "ciudad": "Madrid"
       }
     }
   }
