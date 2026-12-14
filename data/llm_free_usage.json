@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 12,
       "failures": 1,
       "latencies_ms": [
@@ -104,27 +104,29 @@
         100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
     "gemini": {
-      "attempts": 6,
-      "success": 5,
+      "attempts": 7,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         1693,
         1008,
         6250,
         1390,
-        3280
+        3280,
+        1535
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -160,11 +162,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -203,7 +204,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -212,7 +214,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -247,6 +248,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -380,31 +382,6 @@
     }
   },
   "cache": {
-    "14997b9e310e8c5fb8f11d06": {
-      "at": 1797016304,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Andy Burnham se reunió 54 veces con directivos de Manchester City",
-        "caption": "Andy Burnham, como alcalde de Greater Manchester, se reunió 54 veces con directivos de Manchester City, incluyendo dos reuniones con el presidente Khaldoon al-Mubarak. Estas reuniones incluyeron eventos como cenas de negocios, partidos de fútbol y viajes oficiales al extranjero. La revelación de estos encuentros ha generado preguntas sobre la relación de Burnham con los dueños del club, especialmente en medio del escándalo financiero que afecta a Manchester City. El club fue encontrado culpable de más de 100 infracciones a las reglas financieras en septiembre.",
-        "visual_subject": "Andy Burnham",
-        "personas": [
-          "Andy Burnham",
-          "Khaldoon al-Mubarak",
-          "Sheikh Mansour",
-          "Kemi Badenoch"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "5df05803f184e208d2b82c40": {
       "at": 1797017128,
       "provider": "cloudflare",
@@ -5089,6 +5066,30 @@
         ],
         "ciudad": [
           "Hull"
+        ]
+      }
+    },
+    "f674c0355676396fe756f224": {
+      "at": 1797287353,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Argentina busca organizar el Mundial de rugby 2035 con apoyo estatal",
+        "caption": "La UAR se reunió con Karina Milei, Diego Santilli y Daniel Scioli para formalizar la candidatura ante World Rugby. El encuentro marca el inicio de las gestiones oficiales para traer el torneo al país, buscando asegurar el respaldo político necesario.",
+        "visual_subject": "Karina Milei",
+        "personas": [
+          "Karina Milei",
+          "Diego Santilli",
+          "Daniel Scioli"
+        ],
+        "clubes": [
+          "UAR"
+        ],
+        "competicion": [
+          "Copa del Mundo de Rugby"
+        ],
+        "ciudad": [
+          "Buenos Aires"
         ]
       }
     }
