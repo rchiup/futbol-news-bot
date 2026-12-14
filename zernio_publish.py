@@ -88,6 +88,11 @@ def refresh(item, platform, session=requests):
         status = result.get("status") or post.get("status")
         if status:
             item[field+"_status"] = str(status)
+        if status in {"failed", "error", "rejected"}:
+            from buffer_publish import classify_error
+            detail = result.get("error") or result.get("errorMessage") or post.get("error")
+            if detail:
+                item[field+"_error"] = classify_error(detail)
         if result.get("platformPostUrl"):
             item[field+"_url"] = result["platformPostUrl"]
     except Exception as exc:
