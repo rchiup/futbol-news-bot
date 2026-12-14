@@ -75,13 +75,14 @@ def warm_one_league(bank, deadline):
             qid=row["person"]["value"].rsplit("/",1)[-1]
             filename=unquote(urlsplit(row["photo"]["value"]).path.rsplit("/",1)[-1])
             key="person:"+normalize(name)
-            if key in bank or not name or name==qid:
+            if not name or name==qid or len(bank.get(key,{}).get("alternatives",[])) >= 3:
                 continue
             try:
                 photo=_check_commons_file(name,qid,filename)
                 if photo:
                     photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikidata roster")
-                    bank[key]=photo
+                    if not remember(bank,photo):
+                        continue
                     added+=1
                     if added%10==0:
                         save_bank(bank)
@@ -117,7 +118,7 @@ def main():
         for kind,names in (("person",groups["personas"]),("club",groups["clubes"])):
             for name in names:
                 key=kind+":"+normalize(name)
-                if key in seen or (key in bank and (kind=="club" or bank[key].get("alternatives"))):
+                if key in seen or (key in bank and (kind=="club" or len(bank[key].get("alternatives",[])) >= 3)):
                     continue
                 if kind == "person" and len(normalize(name).split()) < 2:
                     continue
