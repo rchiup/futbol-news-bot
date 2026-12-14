@@ -2,11 +2,10 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 32,
+      "attempts": 49,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        2462,
         3718,
         2243,
         4537,
@@ -35,14 +34,14 @@
         3398,
         2209,
         2285,
-        3676
+        3676,
+        7152
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "content_rejected"
@@ -236,7 +236,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -268,6 +267,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -360,26 +360,6 @@
     }
   },
   "cache": {
-    "411f4dae749f171173e269c1": {
-      "at": 1797005501,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "FRC investiga a auditores de Manchester City",
-        "caption": "La Financial Reporting Council (FRC) abrió una investigación sobre los auditores de los estados financieros de Manchester City, específicamente sobre la auditoría realizada por BDO entre 2010 y 2018. Esto sigue a la comisión independiente que encontró que el club había creado contratos ficticios para disfrazar la financiación del dueño como patrocinios, inflando los ingresos en más de £900m. El FRC también investiga a cuatro contadores individuales. Manchester City ha apelado contra el veredicto, argumentando que el gobierno de Abu Dhabi, y no el dueño Sheikh Mansour, había cofinanciado los acuerdos de patrocinio, lo que es permitido por las reglas de la Premier League.",
-        "visual_subject": "",
-        "personas": [
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "afb2615c9c83d56507a1f37c": {
       "at": 1797008741,
       "provider": "cloudflare",
@@ -5025,6 +5005,27 @@
           "Bayern Munich"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "fd8b8bac30518698cfa194b9": {
+      "at": 1797270270,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jorge Fossati deja Liverpool por operación",
+        "caption": "Jorge Fossati, técnico de Liverpool de Uruguay, se irá del cargo debido a una operación de cadera, a pesar de haberse coronado campeón y clasificado a su equipo para la Libertadores. Llegó al equipo en abril de 2026 y logró importantes éxitos en su corto período al mando.",
+        "visual_subject": "Jorge Fossati",
+        "personas": [
+          "Jorge Fossati"
+        ],
+        "clubes": [
+          "Liverpool de Uruguay"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Libertadores"
+        ],
         "ciudad": []
       }
     }
