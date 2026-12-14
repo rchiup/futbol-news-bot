@@ -58,6 +58,9 @@ def video_script(item):
         use_headline = True
     if SequenceMatcher(None,h.casefold(),first.casefold()).ratio() >= .80:
         use_headline = False
+    # Avoid narrating the same opening twice when the lead expands the headline.
+    if h and first.casefold().startswith(h.rstrip(".!?").casefold() + " "):
+        use_headline = False
     return " ".join(([h.rstrip(".!?") + "."] if use_headline else []) + fs)
 
 
@@ -104,9 +107,7 @@ def youtube_title(item):
     league = clean(item.get("competition_label"))
     if item.get("fixture_final") and league and len(title + league) <= 97:
         title += " | " + league
-    hook = hot_hook(item)
-    if hook and len(hook + " " + title) <= 100:
-        title = hook + " " + title
+    # Keep the searchable name and result visible before mobile truncation.
     if len(title) > 100:
         title = title[:99].rsplit(" ", 1)[0] + "…"
     return title
@@ -136,6 +137,14 @@ def hot_hook(item):
         return "¿Quién se lleva la culpa?" if margin == 1 else "¿Baile o puro resultado?"
     if re.search(r"\b(?:podría|sería|rumor\w*|habría|posible|interés|negocia\w*)\b", text, re.I):
         return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso", h, re.I) else ""
+    if re.search(r"\b(?:suplente|al banco)\b", h, re.I):
+        return "¿A quién sacarías del once para darle la titularidad?"
+    if re.search(r"\bracha de (?:\w+ )?victorias\b", h, re.I):
+        return "¿Qué pesa más en esta racha, el técnico o los jugadores?"
+    if re.search(r"\b(?:leyendas|ídolos)\b", h, re.I):
+        club = re.search(r"\b(?:River|Boca|Colo Colo|Universidad de Chile)\b", h, re.I)
+        if club:
+            return f"¿Qué ídolo de {club.group()} te habría gustado ver en cancha?"
     if re.search(r"día (?:mundial )?del hincha de boca", text, re.I):
         return "¿Qué partido te hizo hincha de Boca?"
     if re.search(r"hinchas de River", text, re.I) and re.search(r"equipo ideal|once ideal|11 más votado", text, re.I):
@@ -182,7 +191,8 @@ def tiktok_script(item):
         qualifier = r"\b(?:podría|sería|rumor\w*|habría|posible|según|negocia\w*)\b"
         if re.search(qualifier, headline(item)+" "+sentences[0], re.I) and not re.search(qualifier, fact, re.I):
             return ""
-    script = hook + " " + fact
+    # Show the protagonist before asking for an opinion on multi-sentence cuts.
+    script = fact + " " + hook if item.get("fixture_final") or ". " in fact else hook + " " + fact
     return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
 
 
@@ -212,7 +222,7 @@ def social_text(item, twitter=False):
             (r"critica a |cuestiona a ", "¿Crítica justa o se equivocó de culpable?"),
             (r"renovación|renovó", "¿Se ganó el contrato o vive del nombre?"),
             (r"suplente|al banco", "¿Decisión futbolística o castigo injusto?"),
-            (r"récord|campeón", "¿Equipo histórico o memoria corta?"),
+            (r"récord", "¿Qué otro récord te parece más difícil de romper?"),
             (r"refuerzo|fichaje|traspaso", "¿Lo traes de titular o es puro cartel?"),
             (r"empate|empató", "¿Punto ganado o dos regalados?"),
         ):
@@ -227,7 +237,10 @@ def social_text(item, twitter=False):
         tag = topic.replace(" ", "")
         if not any(t.casefold().startswith(tag.casefold()) for t in specific):
             specific.append(tag)
-    labels = ["#"+t for t in (specific or tags)[:2]]
+    # Prefer the club named in the headline over an incidental entity.
+    lead_topic = next((topic for topic in topics if topic.lower() != "var"
+                       and topic.casefold() in title.casefold()), "")
+    label = "#" + (lead_topic.replace(" ", "") or (specific or tags)[0])
     if twitter:
         options = [title]
         if not item.get("fixture_final"):
@@ -244,17 +257,17 @@ def social_text(item, twitter=False):
         if (not item.get("fixture_final") and title.casefold() not in body.casefold()
                 and SequenceMatcher(None, title.casefold(), facts(item)[0].casefold()).ratio() < .65):
             options.insert(0, title + "\n\n" + body)
-    for text in options:
-        for with_question in (True, False):
+    # Prefer a complete detail plus debate over a second sentence that crowds it out.
+    for with_question in (True, False):
+        for text in options:
+            if twitter and with_question and question and len(options) > 1 and text == title:
+                continue
             credit = "Fuente: " + source if source and not re.search(r"(Fuente|Datos):", text) else ""
             hook = question if with_question and "?" not in text else ""
-            for n in range(len(labels), 0, -1):
-                result = "\n\n".join(filter(None, (text, hook, credit, " ".join(labels[:n]))))
-                if twitter:
-                    if sum(1 if ord(c) <= 0x10ff else 2 for c in result) <= 280:
-                        return result
-                elif len(result) <= 500:
-                    return result
+            result = "\n\n".join(filter(None, (text, hook, credit, label)))
+            size = sum(1 if ord(c) <= 0x10ff else 2 for c in result) if twitter else len(result)
+            if size <= (280 if twitter else 500):
+                return result
     return ""
 
 
@@ -267,4 +280,8 @@ def discussion_text(item, caption=None):
     question = hot_hook(item)
     if item.get("match_question") and question:
         body = body.replace(item["match_question"], "").strip()
-    return (question + "\n\n" if question and "?" not in body else "") + body
+    # Facebook shows the story first. Keep attribution as the final paragraph.
+    if question and "?" not in body:
+        parts = re.split(r"\s+(?=Foto:|Foto de archivo|Crédito:|Fuente:|Datos:)|\n\n", body, maxsplit=1)
+        return "\n\n".join([parts[0], question, *parts[1:]])
+    return body
