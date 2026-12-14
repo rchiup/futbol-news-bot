@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 22,
+      "attempts": 37,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -27,7 +27,8 @@
         8424,
         4395,
         5704,
-        2262
+        2262,
+        3552
       ],
       "quality": [
         100,
@@ -41,6 +42,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -221,7 +223,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -259,6 +260,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -344,35 +346,6 @@
     }
   },
   "cache": {
-    "d90918b77ddfd3b3d5ad8a8b": {
-      "at": 1797000977,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool condiciona cancelación del préstamo de Harvey Elliott",
-        "caption": "Harvey Elliott, del Liverpool, está en el centro de una posible cancelación de su préstamo con el Valencia. Según el periodista Matteo Moretto, el club español quiere devolver al inglés en enero por la escasa minutos y la carga financiera que representa. Liverpool, sin embargo, ha dejado claro que solo aprobará la rescisión si otro equipo asume al jugador, pues no figura en los planes de Andoni Iraola. El caso reaviva la polémica sobre la falta de oportunidades del mediocampista, que ya había fracasado en su paso por Aston Villa y es cuestionado por su antiguo entrenador Arne Slot.",
-        "visual_subject": "Harvey Elliott",
-        "personas": [
-          "Harvey Elliott",
-          "Matteo Moretto",
-          "Andoni Iraola",
-          "Arne Slot",
-          "Andy Brassell",
-          "Jurgen Klopp"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Valencia",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": [
-          "Valencia"
-        ]
-      }
-    },
     "ecbfc1d5920f2f09456b7e77": {
       "at": 1797001930,
       "provider": "groq",
@@ -5014,6 +4987,24 @@
           "Bella Italia"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a6ec7d7233eaf07980b34804": {
+      "at": 1797259183,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Don Garber se despide como comisionado de la MLS",
+        "caption": "Don Garber hablará sobre el estado de la liga y el posible sistema de ascenso y descenso antes de dejar su cargo al final del año, según ESPN. En su última MLS Cup como comisionado, Garber se sienta a conversar con ESPN sobre el futuro de la liga.",
+        "visual_subject": "Don Garber",
+        "personas": [
+          "Don Garber"
+        ],
+        "clubes": [],
+        "competicion": [
+          "MLS"
+        ],
         "ciudad": []
       }
     }
