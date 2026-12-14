@@ -1722,5 +1722,145 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-14T10:18:31.995408+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 4257,
+        "headline": "Arsenal prepara oferta por Marcus Thuram",
+        "caption": "Marcus Thuram podría ser el refuerzo que busca Arsenal, el equipo está preparando una oferta para el delantero de Inter Milan, quien ha marcado 9 goles en 13 partidos de Serie A esta temporada, según el periodista Sébastien Vidal. La oferta podría superar los 60 millones de euros, ya que Inter Milan está abierto a una transferencia siempre y cuando reciba una cantidad mínima de 60 millones de euros.",
+        "readability_score": 85
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "source_title": "Arsenal transfer approved as Gunners ‘prepare bid’ for Serie A superstar in January",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-14",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 17,
+          "success": 11,
+          "failures": 0,
+          "avg_latency_ms": 3812,
+          "avg_readability": 97.3,
+          "rejections": 6,
+          "last_error": "content_rejected",
+          "recent_availability": 0.96,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 8,
+          "success": 4,
+          "failures": 1,
+          "avg_latency_ms": 3504,
+          "avg_readability": 100.0,
+          "rejections": 3,
+          "last_error": "content_rejected",
+          "recent_availability": 0.9,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 3,
+          "success": 2,
+          "failures": 0,
+          "avg_latency_ms": 1350,
+          "avg_readability": 100.0,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.88,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.54,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.08,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "timeout",
+          "recent_availability": 0.3,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]

@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 10,
+      "attempts": 17,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -15,7 +15,8 @@
         4985,
         4066,
         2166,
-        7952
+        7952,
+        4245
       ],
       "quality": [
         100,
@@ -27,13 +28,14 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 4,
       "failures": 1,
       "latencies_ms": [
@@ -48,12 +50,12 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797217921
     },
     "gemini": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -64,14 +66,44 @@
         100,
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797265573
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -109,6 +141,7 @@
         "ok",
         "err",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -117,7 +150,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -156,14 +188,14 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -202,6 +234,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -211,7 +244,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -248,9 +280,10 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -263,10 +296,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1797174631
+      "consecutive_errors": 10,
+      "open_until_utc": 1797265573
     },
     "zai": {
       "recent": [
@@ -278,9 +312,10 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     }
   },
@@ -4885,17 +4920,17 @@
       }
     },
     "22fc6d60d0098a88c5e25e74": {
-      "at": 1797242729,
+      "at": 1797243973,
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
         "headline": "Arsenal prepara oferta por Marcus Thuram",
-        "caption": "Marcus Thuram podría ser el refuerzo que busca Arsenal, el delantero de Inter Milan ha anotado 9 goles en 13 partidos de Serie A, según reportes, el club italiano está abierto a una transferencia por al menos 60 millones de euros. La noticia surge después de que Fabrizio Romano revelara que RB Leipzig pediría una oferta 'loca' por Antonio Nusa.",
+        "caption": "Marcus Thuram podría ser el refuerzo que busca Arsenal, el equipo está preparando una oferta para el delantero de Inter Milan, quien ha marcado 9 goles en 13 partidos de Serie A esta temporada, según el periodista Sébastien Vidal. La oferta podría superar los 60 millones de euros, ya que Inter Milan está abierto a una transferencia siempre y cuando reciba una cantidad mínima de 60 millones de euros.",
         "visual_subject": "Marcus Thuram",
         "personas": [
           "Marcus Thuram",
-          "Antonio Nusa",
-          "Fabrizio Romano"
+          "Sébastien Vidal",
+          "Antonio Nusa"
         ],
         "clubes": [
           "Arsenal",
@@ -4904,7 +4939,8 @@
         ],
         "competicion": [
           "Serie A",
-          "Premier League"
+          "Premier League",
+          "Bundesliga"
         ],
         "ciudad": []
       }
