@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 11,
+      "attempts": 30,
+      "success": 12,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -87,9 +87,11 @@
         1788,
         2381,
         3489,
-        3896
+        3896,
+        2721
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -158,11 +160,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -201,7 +202,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -378,27 +380,6 @@
     }
   },
   "cache": {
-    "5102e2982b2a8e49f8c871ef": {
-      "at": 1797015292,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Burnham publica lista de 54 eventos con Manchester City",
-        "caption": "Andy Burnham, ex alcalde de Greater Manchester, ha publicado una lista de 54 eventos y reuniones con figuras del Manchester City, tras presión de partidos opositores. La lista incluye desde asistir a cenas hasta dar discursos en lanzamientos de programas de aprendizaje. Burnham asegura que actuó de manera correcta en sus tratos con el club. La publicación de la lista busca mostrar transparencia en sus relaciones con el equipo, cuyos dueños eran importantes inversores inmobiliarios en la ciudad durante su mandato.",
-        "visual_subject": "Andy Burnham",
-        "personas": [
-          "Andy Burnham",
-          "Khaldoon Al Mubarak"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "14997b9e310e8c5fb8f11d06": {
       "at": 1797016304,
       "provider": "cloudflare",
@@ -5069,6 +5050,46 @@
         ],
         "competicion": "Clausura",
         "ciudad": "Buenos Aires"
+      }
+    },
+    "ae78ad9ce8ac119335c2b301": {
+      "at": 1797286988,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Hull aprovecha error de Kinsky y penal, tumba a Tottenham",
+        "caption": "Antonín Kinsky, portero del Tottenham, erró y entregó el primer gol a Hull. Luego, Mohammed Kudus manejó dentro del área y Oli McBurnie convirtió el penal que selló el 2-0, dejando al conjunto londinense sin respuestas y provocando críticas entre sus hinchas.",
+        "visual_subject": "Antonín Kinsky",
+        "personas": [
+          "Matt Crooks",
+          "Antonín Kinsky",
+          "Mohammed Kudus",
+          "Oli McBurnie",
+          "Konstantinos Tzolakis",
+          "Micky van de Ven",
+          "John Egan",
+          "Tosin Adarabioyo",
+          "Regan Slater",
+          "Luca Williams-Barnett",
+          "Marcos Senesi",
+          "Rodrigo Bentancur",
+          "Ilyas Ansah",
+          "James Maddison",
+          "Lucas Gourna-Douth",
+          "Pedro Porro",
+          "Dominic Solanke",
+          "Mathys Tel"
+        ],
+        "clubes": [
+          "Hull City",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Hull"
+        ]
       }
     }
   }
