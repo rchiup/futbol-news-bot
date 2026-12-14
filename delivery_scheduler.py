@@ -78,12 +78,19 @@ def tiktok_due(queue, reference):
         if not stamp and not pending_platform(row, "tiktok"):
             stamp = row.get("crosspost_attempt_at")
         when = timestamp(stamp)
+        # A provider can report a rejection after the render started. The
+        # cooldown must survive expiry of the rolling attempt counter.
+        if (row.get("buffer_tiktok_id") == "6b1eb18dcc218f1d97af5265"
+                and reference < timestamp("2026-12-14T14:56:00Z")):
+            return False
+        for provider in PROVIDERS:
+            if row.get(provider + "_tiktok_error") != "daily_limit":
+                continue
+            checked = timestamp(row.get(provider + "_tiktok_checked_at"))
+            # Immediate rejections only have the pre-render attempt timestamp.
+            bounds = [t for t in (checked, when + timedelta(minutes=5) if when else None) if t]
+            if bounds and reference < max(bounds) + timedelta(days=1):
+                return False
         if when and reference - timedelta(days=1) < when <= reference:
-            # Older records collapsed TikTok's explicit 24h ban into provider_failure.
-            if (row.get("buffer_tiktok_id") == "6b1eb18dcc218f1d97af5265"
-                    and reference < timestamp("2026-12-14T14:56:00Z")):
-                return False
-            if any(row.get(p + "_tiktok_error") == "daily_limit" for p in PROVIDERS):
-                return False
             recent += 1
     return recent < 6 and due(queue, "tiktok", reference, 210)
