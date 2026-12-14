@@ -2,11 +2,10 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 33,
+      "attempts": 51,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        3718,
         2243,
         4537,
         4985,
@@ -35,13 +34,13 @@
         2209,
         2285,
         3676,
-        7152
+        7152,
+        4331
       ],
       "quality": [
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,6 +66,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 17,
@@ -142,7 +142,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -240,7 +240,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -277,7 +276,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -362,24 +362,6 @@
     }
   },
   "cache": {
-    "3b87c547b665cea22af0733e": {
-      "at": 1797009326,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Joven de Boca quiere quedarse",
-        "caption": "Un futbolista formado en Boca, con contrato hasta 2028, busca pelear por un lugar en el plantel después de un paso por la Primera Nacional. El jugador ya expresó su deseo de quedarse en el club. Su contrato vigente hasta 2028 le da oportunidad de luchar por un puesto.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": []
-      }
-    },
     "79ea84796b32368d7ea8cb1c": {
       "at": 1797009705,
       "provider": "cloudflare",
@@ -5029,6 +5011,30 @@
         "competicion": [
           "Libertadores",
           "Brasileirão"
+        ],
+        "ciudad": []
+      }
+    },
+    "7e1707b2299c5b5a923db677": {
+      "at": 1797274298,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Sergej Jakirovic lleva a Hull City a la Premier",
+        "caption": "Sergej Jakirovic implementó un plan con una estrategia defensiva y rápidos contragolpes, lo que ha llevado a Hull City a la Premier League, donde ahora enfrentan a Tottenham, un equipo que tradicionalmente ha tenido dificultades contra equipos físicos y organizados como Hull",
+        "visual_subject": "Sergej Jakirovic",
+        "personas": [
+          "Sergej Jakirovic",
+          "Roberto de Zerbi",
+          "Sandro Tonali",
+          "Mateus Fernandes"
+        ],
+        "clubes": [
+          "Hull City",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
