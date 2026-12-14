@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
-      "success": 7,
+      "attempts": 12,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -12,7 +12,8 @@
         3718,
         2243,
         4537,
-        4985
+        4985,
+        4066
       ],
       "quality": [
         100,
@@ -21,7 +22,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -158,7 +160,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -196,6 +197,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -279,27 +281,6 @@
     }
   },
   "cache": {
-    "e136bc2e082846c2639ee55e": {
-      "at": 1796983663,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alejandro Garnacho vetoa traslado a Arabia Saudí y complica salida en enero",
-        "caption": "Alejandro Garnacho, extremo argentino del Aston Villa, ha decidido vetar el posible traspaso a un club de la Saudi Pro League en la ventana de enero. El jugador llegó al Villa este verano procedente del Chelsea con una opción de compra condicionada a sus minutos, pero apenas ha jugado y no figura en los planes de Unai Emery. Villa busca evitar activar la cláusula y venderlo, mientras Chelsea tampoco lo quiere reincorporar; la oferta saudí, aunque lucrativa, choca con la preferencia de Garnacho por un destino europeo, complicando la negociación.",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Unai Emery",
-          "Nicolo Schira"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b44b18411be76f12ca570c1e": {
       "at": 1796983916,
       "provider": "groq",
@@ -4907,6 +4888,33 @@
           "Dumbarton",
           "Umbria"
         ]
+      }
+    },
+    "8eda3de88dff23ccf99a6e78": {
+      "at": 1797236714,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rio Ngumoha cerca de renovar con Liverpool",
+        "caption": "Rio Ngumoha está cerca de extender su contrato con Liverpool hasta 2031 o 2032 con un aumento salarial importante, según el periodista Nicolo Schira. El extremo de 18 años ha sido objeto de interés de Bayern Munich, pero parece que Liverpool está a punto de asegurar su futuro. El ex director ejecutivo del Everton, Keith Wyness, había criticado a Liverpool por la lentitud en las negociaciones contractuales de Ngumoha.",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Rio Ngumoha",
+          "Keith Wyness",
+          "Nicolo Schira",
+          "Arne Slot",
+          "Andoni Iraola",
+          "Joe Cole"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich",
+          "Chelsea",
+          "Everton",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
