@@ -2,7 +2,7 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 33,
       "failures": 0,
       "latencies_ms": [
@@ -69,21 +69,23 @@
         85,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
-      "success": 5,
+      "attempts": 19,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         3675,
         3278,
         4886,
         2175,
-        4123
+        4123,
+        1821
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -140,11 +142,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -183,7 +184,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -236,7 +238,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -275,7 +276,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -360,26 +362,6 @@
     }
   },
   "cache": {
-    "afb2615c9c83d56507a1f37c": {
-      "at": 1797008741,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Retegui anota el primer gol",
-        "caption": "El delantero ítalo-argentino Retegui marcó el primer gol en el primer estadio inaugurado para el Mundial 2034 en Arabia Saudita. El estadio se estrenó a ocho años de la disputa del torneo. Retegui fue el encargado de abrir el marcador en este nuevo escenario deportivo.",
-        "visual_subject": "Retegui",
-        "personas": [
-          "Retegui"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2034"
-        ],
-        "ciudad": [
-          "Arabia Saudita"
-        ]
-      }
-    },
     "3b87c547b665cea22af0733e": {
       "at": 1797009326,
       "provider": "cloudflare",
@@ -5025,6 +5007,28 @@
         "competicion": [
           "Torneo Clausura",
           "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "3d427490c124a58c618a1267": {
+      "at": 1797272371,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Santos confirma a Cuca y persigue renovar a Neymar",
+        "caption": "Santos anunció que Cuca seguirá al frente del equipo en la Libertadores y que el club trabaja para renovar el contrato de Neymar. El Peixe busca mantener la continuidad tras la remontada en el Brasileirão y asegurar a su emblema para la próxima temporada.",
+        "visual_subject": "Cuca",
+        "personas": [
+          "Cuca",
+          "Neymar"
+        ],
+        "clubes": [
+          "Santos"
+        ],
+        "competicion": [
+          "Libertadores",
+          "Brasileirão"
         ],
         "ciudad": []
       }
