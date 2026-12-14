@@ -2,7 +2,7 @@
 import hashlib
 import re
 from difflib import SequenceMatcher
-from growth import promotion
+from growth import norm, promotion
 from quality_gate import lead_person, names_person
 
 DEBATE = re.compile(r"\b(?:VAR|árbitr\w*|penal\w*|polémic\w*|expuls\w*|tarjeta roja|sanci[oó]n|fichaje|traspaso|renovaci[oó]n|derrota|empate|rivalidad)\b", re.I)
@@ -207,6 +207,48 @@ def tiktok_script(item):
     return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
 
 
+# Canonicalize aliases before ranking so e.g. Messi and Lionel Messi share a slot.
+_SOCIAL_TOPICS = {
+    "LamineYamal": "lamine yamal|yamal", "Messi": "lionel messi|leo messi|messi",
+    "CristianoRonaldo": "cristiano ronaldo|cr7", "Mbappe": "kylian mbappe|mbappe",
+    "Vinicius": "vinicius junior|vinicius jr|vinicius", "Haaland": "erling haaland|haaland",
+    "ColoColo": "colo[ -]colo", "UdeChile": "universidad de chile|u de chile",
+    "Cruzados": "universidad catolica de chile", "LaRoja": "la roja|seleccion chilena",
+    "BocaJuniors": "boca juniors|boca", "RiverPlate": "river plate|river",
+    "RealMadrid": "real madrid", "FCBarcelona": "fc barcelona|barcelona|barca",
+    "ManUnited": "manchester united|man united", "ManCity": "manchester city|man city",
+    "Liverpool": "liverpool", "Arsenal": "arsenal", "Chelsea": "chelsea",
+    "PSG": "paris saint-germain|psg", "InterMiami": "inter miami",
+    "CopaAmerica": "copa america", "CopaChile": "copa chile",
+    "Libertadores": "copa libertadores|libertadores", "Sudamericana": "copa sudamericana",
+    "ChampionsLeague": "champions league|uefa champions league",
+    "PremierLeague": "premier league", "LaLiga": "laliga", "MLS": "mls",
+}
+
+
+def social_labels(item, title, body):
+    tags = promotion(dict(item, title=title, description=body), registry={})["hashtags"]
+    topics = dict(_SOCIAL_TOPICS)
+    if re.search(r"\b(?:copa america|mundial)\b", norm(title)) and "copa chile" not in norm(title):
+        topics["Chile"] = "chile"
+    aliases = {alias.replace(" ", "").replace("-", ""): tag
+               for tag, pattern in topics.items() for alias in pattern.split("|") if "[" not in alias}
+    ranked = []
+    for text in (title, body):
+        story = norm(text)
+        hits = []
+        for tag, pattern in topics.items():
+            match = re.search(r"\b(?:" + pattern + r")\b", story)
+            if match:
+                hits.append((match.start(), tag))
+        ranked.extend(tag for _, tag in sorted(hits))
+    for tag in tags[1:]:
+        canonical = aliases.get(tag.lower(), tag)
+        if canonical.lower() not in {t.lower() for t in ranked}:
+            ranked.append(canonical)
+    return list(dict.fromkeys(ranked)) or tags[:1]
+
+
 def social_text(item, twitter=False):
     """Prefer complete, attributed sentences from the approved copy."""
     title = headline(item)
@@ -241,17 +283,7 @@ def social_text(item, twitter=False):
                 question = prompt
                 break
 
-    tags = promotion(dict(item, title=title, description=body), registry={})["hashtags"]
-    topics = re.findall(r"\b(?:River Plate|River|Boca Juniors|Boca|Colo Colo|Real Madrid|Barcelona|Arsenal|Manchester United|Messi|Premier League|Champions League|Libertadores|VAR)\b", context, re.I)
-    specific = list(tags[1:])
-    for topic in topics:
-        tag = topic.replace(" ", "")
-        if not any(t.casefold().startswith(tag.casefold()) for t in specific):
-            specific.append(tag)
-    # Prefer the club named in the headline over an incidental entity.
-    lead_topic = next((topic for topic in topics if topic.lower() != "var"
-                       and topic.casefold() in title.casefold()), "")
-    label = "#" + (lead_topic.replace(" ", "") or (specific or tags)[0])
+    labels = social_labels(item, title, body)
     if twitter:
         options = [title]
         if not item.get("fixture_final"):
@@ -275,10 +307,12 @@ def social_text(item, twitter=False):
                 continue
             credit = "Fuente: " + source if source and not re.search(r"(Fuente|Datos):", text) else ""
             hook = question if with_question and "?" not in text else ""
-            result = "\n\n".join(filter(None, (text, hook, credit, label)))
-            size = sum(1 if ord(c) <= 0x10ff else 2 for c in result) if twitter else len(result)
-            if size <= (280 if twitter else 500):
-                return result
+            for count in range(min(len(labels), 2 if twitter else 1), 0, -1):
+                suffix = " ".join("#" + tag for tag in labels[:count])
+                result = "\n\n".join(filter(None, (text, hook, credit, suffix)))
+                size = sum(1 if ord(c) <= 0x10ff else 2 for c in result) if twitter else len(result)
+                if size <= (280 if twitter else 500):
+                    return result
     return ""
 
 
