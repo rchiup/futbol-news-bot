@@ -229,6 +229,8 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     if hook:
         tag = tag_for(item)
         opinion = hot_hook(item).upper() if not item.get("short_script") else ""
+        if item.get("archive_era"):
+            opinion = "ARCHIVO  /  " + item["archive_era"].upper()
         if opinion and d.textlength(opinion, font=ui_font(34)) <= limit - 48:
             tag = opinion
         tw = d.textlength(tag, font=ui_font(34))
@@ -248,7 +250,7 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_RIGHT, bar_y + 8), radius=4, fill=(255, 255, 255, 70))
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_LEFT + (SAFE_RIGHT - SAFE_LEFT) * (index + 1) / count, bar_y + 8), radius=4, fill=ACCENT)
     if index == count - 1:
-        question = "" if item.get("short_script") else debate_question(item)
+        question = "" if item.get("short_script") or item.get("archive_era") else debate_question(item)
         if question:
             for size in range(36, 19, -2):
                 face = ui_font(size)
@@ -440,6 +442,37 @@ def narrate_track(chunks, root, short):
 
 # -------------------------------------------------------------- render ----
 
+def scene_photos(item, root, count):
+    """Use only additional verified photos of the same subject. Keep credits with the asset."""
+    from photo_bank import cached_options, load_bank
+    from portraits import photo_attribution, download_portrait, normalize
+    import requests
+    primary = item.get("portrait_info") or {}
+    subject = normalize(primary.get("subject", ""))
+    if not item.get("photo_used") or not subject or count < 2:
+        return []
+    seen = {primary.get("image_url")}
+    selected = []
+    for info in cached_options(item, load_bank()):
+        url = info.get("image_url")
+        if normalize(info.get("subject","")) != subject or not url or url in seen:
+            continue
+        if not url.startswith("https://upload.wikimedia.org/wikipedia/commons/"):
+            continue
+        seen.add(url)
+        try:
+            credit = photo_attribution(info)
+            if len(credit) + sum(len(c) for _,c in selected) > 680:
+                continue
+            path = download_portrait(info, root / f"alternate-{len(seen)}.jpg")
+            selected.append((path, credit))
+        except (requests.RequestException, OSError, ValueError):
+            pass
+        if len(selected) >= min(3,count-1) or len(seen) >= 5:
+            break
+    return selected
+
+
 def render(item, cover, destination, brand):
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
         raise RuntimeError("FFmpeg unavailable")
@@ -457,6 +490,12 @@ def render(item, cover, destination, brand):
             raise ValueError("Unexpected voice duration")
         bg_path = root / "bg.png"
         background(cover, item).save(bg_path)
+        backgrounds = [bg_path]
+        extras = scene_photos(item, root, len(chunks))
+        for idx, (photo, _) in enumerate(extras):
+            path = root / f"bg-{idx}.png"
+            background(photo, item).save(path)
+            backgrounds.append(path)
         clips = []
         elapsed = 0.0
         rendered_frames = 0
@@ -473,7 +512,7 @@ def render(item, cover, destination, brand):
             graph = (f"[0:v]{motion_filter(mode, frames)},setsar=1[bg];"
                      f"[1:v]format=rgba{transition}[fg];"
                      f"[bg][fg]overlay=x=0:y='{offset}':format=auto,format=yuv420p[v]")
-            command(["ffmpeg", "-y", "-v", "error", "-i", str(bg_path), "-loop", "1", "-i", str(fg),
+            command(["ffmpeg", "-y", "-v", "error", "-i", str(backgrounds[i % len(backgrounds)]), "-loop", "1", "-i", str(fg),
                      "-filter_complex", graph, "-map", "[v]", "-frames:v", str(frames), "-r", str(FPS),
                      "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-threads", "2", str(mp4)],
                     timeout=180)
@@ -490,6 +529,8 @@ def render(item, cover, destination, brand):
     quality = validate_video(destination)
     quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": True, "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
+    quality["background_count"] = len(backgrounds)
+    quality["extra_credits"] = [credit for _,credit in extras if credit]
     item["reel_quality"] = quality
     return destination
 

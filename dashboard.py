@@ -200,12 +200,13 @@ def build(root=ROOT, now=None):
 
     groups = growth.get("groups") or {}
     if growth.get("posts_with_metrics"):
-        for dim, label in (("format", "Formato"), ("visual", "Visual"), ("hour_block", "Horario (Chile)"), ("chile", "Ángulo"), ("sport", "Deporte")):
+        perf += "<h3>Instagram · lecturas entre 24 y 30 horas</h3>"
+        for dim, label in (("team", "Equipo"), ("layout", "Formato detallado"), ("headline_style", "Titular"), ("hook", "Inicio del video"), ("format", "Formato"), ("visual", "Visual"), ("hour_block", "Horario (Chile)"), ("chile", "Ángulo"), ("sport", "Deporte")):
             rows = "".join(f"<tr><td>{e(k)}</td><td>{v['n']}</td><td>{na(v['views_median'])}</td><td>{na(v['reach_median'])}</td>"
-                           f"<td>{v['shares_total']}</td><td>{v['saved_total']}</td><td>{v['follows_total']}</td>"
+                           f"<td>{na(v['shares_total'])}</td><td>{na(v['saved_total'])}</td><td>{na(v['follows_total'])}</td>"
                            f"<td>{'sí' if v['conclusive'] else 'muestra chica'}</td></tr>"
                            for k, v in sorted(groups.get(dim, {}).items()))
-            perf += f"<h3>{label}</h3><table><tr><th></th><th>n</th><th>Views med.</th><th>Alcance med.</th><th>Compartidos</th><th>Guardados</th><th>Follows</th><th>Concluyente</th></tr>{rows}</table>"
+            perf += f"<h3>{label}</h3><table><tr><th></th><th>n</th><th>Views med.</th><th>Alcance med.</th><th>Compartidos</th><th>Guardados</th><th>Follows</th><th>Muestra suficiente</th></tr>{rows}</table>"
     else:
         perf += '<p class="na">Todavía no hay métricas por publicación. El recolector toma lecturas a 1, 6, 24 y 72 h; las comparaciones aparecen con al menos 20 posts por grupo.</p>'
 

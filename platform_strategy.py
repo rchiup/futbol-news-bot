@@ -44,6 +44,8 @@ def variant(item):
 
 def video_script(item):
     # The hook is sourced from the validated headline or first factual sentence.
+    if item.get("archive_era"):
+        return clean(item["caption"]) + " " + item["archive_question"]
     h=headline(item)
     fs=facts(item)
     if item.get("fixture_final") and item.get("match_result"):
@@ -68,6 +70,8 @@ def instagram_caption(item, caption):
     hook = hot_hook(item)
     if hook and item.get("match_question") and item["match_question"] in caption:
         caption = caption.replace(item["match_question"], "").strip()
+    if item.get("archive_era") and hook and "?" not in caption:
+        return caption + "\n\n" + hook + "\n\nFuente: " + item["source"]
     if hook and "?" not in caption:
         return hook + "\n\n" + caption
     question=debate_question(item)
@@ -81,12 +85,15 @@ def crosspost_caption(item, caption, platform):
     h=headline(item)
     # Search-friendly entities rather than generic #FYP. Preserve attribution.
     tags=" ".join("#"+t for t in promotion(item)["hashtags"][:3] if "#"+t not in caption)
+    # Keep the searchable fact and all photo credits, without repeating the headline.
     first = clean(caption).split(". ", 1)[0]
     overlap = SequenceMatcher(None, h.casefold(), first.casefold()).ratio()
     prefix=h.rstrip(".!?")+".\n\n" if not item.get("match_result") and overlap < .60 and len(caption.split()) < 45 and h.casefold() not in caption[:len(h)+8].casefold() else ""
     hook = hot_hook(item)
     if hook and item.get("match_question") and item["match_question"] in caption:
         caption = caption.replace(item["match_question"], "").strip()
+    if item.get("archive_era"):
+        return caption.rstrip() + "\n\n" + hook + ("\n\n" + tags if tags else "")
     if hook and "?" not in caption:
         return hook + "\n\n" + caption.rstrip() + ("\n\n" + tags if tags else "")
     question=debate_question(item)
@@ -115,6 +122,8 @@ def youtube_title(item):
 
 def hot_hook(item):
     """Editorial opinion only. Never invent a score, culprit or outcome."""
+    if item.get("archive_era"):
+        return item.get("archive_question","")
     h = headline(item)
     text = h + " " + clean(item.get("caption"))
     if SENSITIVE.search(text) or re.search(
@@ -173,6 +182,8 @@ def hot_hook(item):
 def tiktok_script(item):
     """Use complete sentences. Keep qualifications, avoid cut-off quotes."""
     hook = hot_hook(item)
+    if item.get("archive_era"):
+        return clean(item["caption"])
     if not hook:
         return ""
     if item.get("fixture_final"):
@@ -215,7 +226,7 @@ def social_text(item, twitter=False):
         body = body.replace(item["match_question"], "").strip()
     context = title + " " + body
     question = hot_hook(item)
-    if not SENSITIVE.search(context) and not re.search(
+    if not item.get("archive_era") and not SENSITIVE.search(context) and not re.search(
             r"acus|sanción|racismo|delito|violencia|menor|salud|investig|víctima|suicid|suspensi", context, re.I):
         for pattern, prompt in (
             (r"fallido fichaje|fichaje frustrado", "¿Error histórico o se salvaron de pagar de más?"),

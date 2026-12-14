@@ -70,7 +70,7 @@ def safe_existing_video(item):
     return bool(item.get("reel_video_url") and int((item.get("reel_quality") or {}).get("version") or 0)>=2)
 
 
-def tiktok_due(queue, reference):
+def tiktok_due(queue, reference, daily_cap=6):
     """Six attempts per rolling day, including unconfirmed submissions."""
     recent = 0
     for row in queue:
@@ -93,4 +93,4 @@ def tiktok_due(queue, reference):
                 return False
         if when and reference - timedelta(days=1) < when <= reference:
             recent += 1
-    return recent < 6 and due(queue, "tiktok", reference, 210)
+    return recent < daily_cap and due(queue, "tiktok", reference, 270 if daily_cap <= 5 else 210)
