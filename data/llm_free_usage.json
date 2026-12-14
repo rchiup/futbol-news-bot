@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 15,
+      "attempts": 28,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -20,7 +20,8 @@
         4607,
         3461,
         3122,
-        2699
+        2699,
+        4068
       ],
       "quality": [
         100,
@@ -34,6 +35,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -110,7 +112,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -206,7 +208,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -245,7 +246,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -330,32 +332,6 @@
     }
   },
   "cache": {
-    "90b130a5f94909cc4e520a3c": {
-      "at": 1796993704,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Carragher exige retirar a Wirtz, Gerrard lo defiende",
-        "caption": "Florian Wirtz, del Liverpool, fue nombrado Jugador del Mes de la Premier League en noviembre. Tras la derrota 3-0 ante Manchester City, el exdefensor Jamie Carragher pidió que se le retirara del once, mientras Steven Gerrard, leyenda del club, elogió su reciente explosión ofensiva. Wirtz participó en cinco goles (dos marcados y tres asistidos) en sus cuatro partidos de liga del mes, liderando la tabla de involucraciones. El entrenador Andoni Iraola le dio mayor libertad y, según Gerrard, la combinación con jugadores como Alexander Isak y Cody Gakpo ha potenciado su rendimiento, avivando el debate entre aficionados.",
-        "visual_subject": "Florian Wirtz",
-        "personas": [
-          "Florian Wirtz",
-          "Jamie Carragher",
-          "Steven Gerrard",
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Cody Gakpo"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayer Leverkusen"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "e745e1be6ad302315c38bc27": {
       "at": 1796993944,
       "provider": "groq",
@@ -4965,6 +4941,36 @@
         "clubes": [],
         "competicion": [
           "Mundial Sub‑17"
+        ],
+        "ciudad": []
+      }
+    },
+    "ec67343546b04392d880fe11": {
+      "at": 1797252689,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nicolas Jackson responde a Chelsea y Bayern",
+        "caption": "Nicolas Jackson anotó su segundo hat-trick en la Premier League, demostrando su mejora constante y actitud ejemplar, después de que Chelsea y Bayern Munich lo descartaran, el primero con un proyecto abandonado y el segundo con un comentario de Uli Hoeness sobre que no tenía chance de jugar",
+        "visual_subject": "Nicolas Jackson",
+        "personas": [
+          "Nicolas Jackson",
+          "Unai Emery",
+          "Paul Merson",
+          "Uli Hoeness",
+          "Laurence Stewart",
+          "Paul Winstanley",
+          "Ange Postecoglou",
+          "Erling Haaland"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea",
+          "Bayern Munich",
+          "Villarreal"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
