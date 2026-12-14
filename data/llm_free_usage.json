@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 18,
+      "attempts": 31,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -23,7 +23,8 @@
         2699,
         4068,
         3071,
-        3942
+        3942,
+        8424
       ],
       "quality": [
         100,
@@ -37,6 +38,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -212,7 +214,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -249,6 +250,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -336,22 +338,6 @@
     }
   },
   "cache": {
-    "ffbe2253def406baa8890902": {
-      "at": 1796996624,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca lidera mercado y negocia dos refuerzos",
-        "caption": "Boca Juniors se posicionó como el primero en el mercado de pases, según informa Olé Argentina. El club ya está negociando la llegada de dos refuerzos para reforzar al plantel tricampeón de cara a los desafíos que le esperan en 2027. La movida busca potenciar al equipo y responder a los pedidos de la dirigencia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "0521adea68b5c91b29fa9647": {
       "at": 1796996643,
       "provider": "cloudflare",
@@ -4973,6 +4959,56 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "b93abc555d1ae667fa0450d8": {
+      "at": 1797256038,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Luis Enrique gana con suplentes",
+        "caption": "Luis Enrique no se preocupó por la derrota ante Aston Villa y dejó a varios titulares en el banquillo. PSG ganó 2-0 contra Paris FC con goles de Vitinha y Quentin Ndjantou, extendiendo la ventaja a 11 puntos.",
+        "visual_subject": "Luis Enrique",
+        "personas": [
+          "Luis Enrique",
+          "Vitinha",
+          "Quentin Ndjantou",
+          "Diego Coppola",
+          "Pablo Pagis",
+          "Rudy Matondo",
+          "Ousmane Dembélé",
+          "João Neves",
+          "Nuno Mendes",
+          "Fabián Ruiz",
+          "Thiago Silva",
+          "Antoine Arnault",
+          "Hamari Traoré",
+          "Nasser al-Khelaifi",
+          "Liam Rosenior"
+        ],
+        "clubes": [
+          "PSG",
+          "Paris FC",
+          "Aston Villa",
+          "Roma",
+          "Barcelona",
+          "Manchester City",
+          "Villarreal",
+          "Slovan Bratislava",
+          "Brest",
+          "Le Mans",
+          "Mamelodi Sundowns",
+          "Lens"
+        ],
+        "competicion": [
+          "Ligue 1",
+          "Champions League",
+          "Coupe de France",
+          "Interncontinental Cup"
+        ],
+        "ciudad": [
+          "París"
         ]
       }
     }
