@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 21,
+      "attempts": 36,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -26,7 +26,8 @@
         3942,
         8424,
         4395,
-        5704
+        5704,
+        2262
       ],
       "quality": [
         100,
@@ -40,6 +41,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -218,7 +220,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -257,7 +258,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -342,31 +344,6 @@
     }
   },
   "cache": {
-    "cb77fa51a0d245c2100fc892": {
-      "at": 1796999727,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "David Ornstein descarta traspaso invernal de Lamine Camara",
-        "caption": "Lamine Camara, mediocampista del Mónaco, no se moverá en el mercado de enero, según el periodista David Ornstein de The Athletic. Ornstein asegura que, pese al interés de Liverpool y Chelsea, los clubes están negociando para el verano y no ven una salida invernal. El informe también recuerda que Chelsea se mostró furioso por la retirada de Mónaco y se alejó del caso, mientras Liverpool sigue siguiendo al jugador para una posible incorporación futura. La polémica sobre quién logrará ficharlo alimenta el debate entre hinchas de ambos equipos.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Lamine Camara",
-          "David Ornstein",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Monaco",
-          "Liverpool",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "Ligue 1"
-        ],
-        "ciudad": ""
-      }
-    },
     "d90918b77ddfd3b3d5ad8a8b": {
       "at": 1797000977,
       "provider": "groq",
@@ -5017,6 +4994,24 @@
         ],
         "clubes": [
           "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "597f03ccbc42fc0971b71cc4": {
+      "at": 1797257965,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Muslera logra ascenso en Uruguay",
+        "caption": "Muslera vivió un momento especial con Bella Italia, apenas dos semanas después de dejar el fútbol profesional. El club del que es propietario consiguió el ascenso en Uruguay.",
+        "visual_subject": "Muslera",
+        "personas": [
+          "Muslera"
+        ],
+        "clubes": [
+          "Bella Italia"
         ],
         "competicion": [],
         "ciudad": []
