@@ -2,17 +2,19 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 9,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3353,
         2207,
         2462,
         3718,
-        2243
+        2243,
+        4537
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -55,7 +57,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -152,7 +154,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -190,7 +191,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -273,27 +275,6 @@
     }
   },
   "cache": {
-    "f0a996110815bc69370108c4": {
-      "at": 1796979340,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Sydney Watts anota hat trick y Vanderbilt vence 3-0 a Notre Dame",
-        "caption": "Sydney Watts, del equipo femenino de Vanderbilt, logró su primer hat trick en la semifinal del NCAA College Cup al anotar tres goles contra Notre Dame. El marcador final fue 3-0 a favor de Vanderbilt, que con esa victoria asegura su lugar en la final del torneo. El desempeño de Watts destaca en un torneo donde la defensa de Notre Dame no pudo contenerla, y abre la expectativa para el duelo final contra el otro clasificado.",
-        "visual_subject": "Sydney Watts",
-        "personas": [
-          "Sydney Watts"
-        ],
-        "clubes": [
-          "Vanderbilt",
-          "Notre Dame"
-        ],
-        "competicion": [
-          "NCAA College Cup"
-        ],
-        "ciudad": ""
-      }
-    },
     "2cbe96fa36facca6cd6c2ae9": {
       "at": 1796980407,
       "provider": "groq",
@@ -4891,6 +4872,22 @@
         ],
         "competicion": "La Liga",
         "ciudad": "Madrid"
+      }
+    },
+    "a9ae8351778abfc3b958e793": {
+      "at": 1797233857,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cristiano Ronaldo busca llegar a 1,000 goles",
+        "caption": "Cristiano Ronaldo sigue en la búsqueda de alcanzar los 1,000 goles en su carrera, con 989 tantos anotados hasta ahora, según ESPN. Su próximo gol lo acercará a este hito histórico en el fútbol.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
