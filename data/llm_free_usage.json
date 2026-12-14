@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 6,
+      "attempts": 11,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -11,9 +11,11 @@
         2462,
         3718,
         2243,
-        4537
+        4537,
+        4985
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -21,19 +23,21 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         3675,
         3278,
-        4886
+        4886,
+        2175
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -63,7 +67,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -100,10 +103,11 @@
         "ok",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797217921
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -154,8 +158,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -191,6 +193,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -275,52 +279,6 @@
     }
   },
   "cache": {
-    "2cbe96fa36facca6cd6c2ae9": {
-      "at": 1796980407,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arteta es cuestionado por la derrota 4-2 del Arsenal ante Real Madrid",
-        "caption": "Mikel Arteta, entrenador del Arsenal, recibió críticas tras la derrota 4-2 ante el Real Madrid en la fase de grupos de la Champions League. Columnistas como Jeremy y otros señalaron que el planteamiento táctico del técnico fue insuficiente y que la falta de ajustes permitió al conjunto español dominar el encuentro. Además, se cuestionó la ausencia de un delantero de élite para romper la defensa rival, mientras Arteta defendió su enfoque evolutivo.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Mbappe",
-          "Konsa",
-          "Timber"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "e8e5f570bee91be978442781": {
-      "at": 1796981139,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River y Central muestran brecha de 14 goles a favor del Canalla",
-        "caption": "Di María, jugador de River, es citado como uno de los pesos clave en la radiografía de la final del Clausura entre River y Central. El análisis de Olé Argentina contabiliza 118 goles entre los dos finalistas y destaca una diferencia estadística de 14 a 0 a favor del Canalla. Correa, jugador de River, también aparece como factor determinante en la comparación de los tres enfrentamientos del año. El contraste entre la producción ofensiva de River y la eficiencia del Canalla alimenta el debate entre hinchas sobre cuál de los dos equipos mostró mayor contundencia en la campaña.",
-        "visual_subject": "Di María",
-        "personas": [
-          "Di María",
-          "Correa"
-        ],
-        "clubes": [
-          "River",
-          "Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "e136bc2e082846c2639ee55e": {
       "at": 1796983663,
       "provider": "groq",
@@ -4888,6 +4846,67 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "cd5e29c40e1988432b8b117b": {
+      "at": 1797235514,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bruno Guimarães responde a críticas tras gol de Arsenal",
+        "caption": "Bruno Guimarães celebró su tercer gol en la victoria 4-1 de Arsenal. Tras la anotación, el mediocampista brasileño replicó a los críticos de su fichaje desde Newcastle diciendo “they speak, I won”, mientras Mikel Arteta elogió su personalidad y rendimiento en la entrevista posterior.",
+        "visual_subject": "Bruno Guimarães",
+        "personas": [
+          "Bruno Guimarães",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "fbf0e24d7b2ed388bed72b49": {
+      "at": 1797235519,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Charlie Nicholas recuerda su salida de Celtic",
+        "caption": "Charlie Nicholas cuenta que sabía que sus días en Celtic estaban contados cuando George Graham se hizo cargo de Arsenal, aunque inicialmente consideró unirse a Liverpool, un movimiento que finalmente no se concretó debido a la presencia de figuras como Kenny Dalglish e Ian Rush en el equipo",
+        "visual_subject": "Charlie Nicholas",
+        "personas": [
+          "Charlie Nicholas",
+          "George Graham",
+          "Danny McGrain",
+          "Kenny Dalglish",
+          "Ian Rush",
+          "Frank McGarvey",
+          "Don Howe",
+          "Terry Neill",
+          "Liam Brady",
+          "Ray Wilkins"
+        ],
+        "clubes": [
+          "Celtic",
+          "Arsenal",
+          "Liverpool",
+          "Tottenham",
+          "Manchester United",
+          "Inter Milan"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Maryhill",
+          "Glasgow",
+          "London",
+          "Edinburgh",
+          "Dumbarton",
+          "Umbria"
+        ]
       }
     }
   }
