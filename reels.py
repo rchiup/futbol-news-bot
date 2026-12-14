@@ -1,10 +1,6 @@
-"""Vertical sports Reels v3: per-beat TTS, layered motion, synced captions, QA.
+"""Vertical sports Reels with a single continuous voice track.
 
-Design decisions (2026-12-01):
-- Captions are synced by construction: every caption beat is synthesised
-  separately and its real audio duration becomes the scene length. The old
-  renderer spoke one long clip and split it proportionally by word count,
-  which drifted on long names and numbers.
+- Caption boundaries follow speech. Scene changes never edit the audio.
 - Background and text are separate layers. Only the photo/background moves
   (zoom in/out, pans, varied per scene), captions stay rock-steady and
   pop in, so the video never looks like a static slide or a zoomed screenshot.
@@ -42,7 +38,7 @@ ACCENT = (205, 255, 75)
 INK = (8, 13, 22)
 ASSETS = Path(__file__).resolve().parent / "assets" / "fonts"
 HANDLE = os.getenv("BRAND_HANDLE", "@chaofelicevich")
-QUALITY_VERSION = 4
+QUALITY_VERSION = 5
 
 
 # ---------------------------------------------------------------- text ----
@@ -308,7 +304,13 @@ def _edge(text, destination):
 
     async def run():
         mp3 = destination.with_suffix(".mp3")
-        await edge_tts.Communicate(text, os.getenv("REEL_VOICE", "es-MX-JorgeNeural"), rate=os.getenv("REEL_VOICE_RATE", "+27%")).save(str(mp3))
+        settings = dict(rate=os.getenv("REEL_VOICE_RATE", "+27%"))
+        speaker = os.getenv("REEL_VOICE", "es-MX-JorgeNeural")
+        try:
+            stream = edge_tts.Communicate(text, speaker, boundary="WordBoundary", **settings)
+        except TypeError:  # Earlier edge-tts releases defaulted to word timing.
+            stream = edge_tts.Communicate(text, speaker, **settings)
+        await stream.save(str(mp3), str(destination.with_suffix(".jsonl")))
         return mp3
     mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
     command(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(destination)])
@@ -345,7 +347,7 @@ def tts_order():
 
 
 def tighten(src: Path, dst: Path):
-    """Trim leading/trailing silence of one beat, remove beat-edge silence aggressively."""
+    """Trim only the outer edges of the complete narration."""
     command(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af",
              "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.02,"
              "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.025,areverse,"
@@ -358,7 +360,7 @@ def duration_of(path: Path) -> float:
 
 
 def voice(text, destination):
-    """Synthesize one beat with the first working engine (same engine per Reel)."""
+    """Retry the entire narration if an engine fails."""
     errors = []
     preferred = getattr(voice, "engine", None)
     for name in ([preferred] if preferred else []) + [n for n in tts_order() if n != preferred]:
@@ -371,20 +373,69 @@ def voice(text, destination):
     raise RuntimeError("No TTS engine available: " + ", ".join(errors))
 
 
-def synth_beats(chunks, root: Path):
-    """Per-beat audio => exact caption timing. One engine for the whole Reel."""
+def word_cuts(chunks, metadata):
+    """Map speech offsets to caption starts despite punctuation and score expansion."""
+    def letters(value):
+        return "".join(c for c in value.casefold() if c.isalnum())
+
+    try:
+        words = [json.loads(line) for line in metadata.read_text(encoding="utf-8").splitlines() if line]
+        starts, tokens, size = {}, [], 0
+        for word in words:
+            if word["type"] != "WordBoundary":
+                continue
+            token = letters(word["text"])
+            if token:
+                starts[size] = int(word["offset"]) / 10_000_000
+                tokens.append(token)
+                size += len(token)
+        expected = [letters(spoken_text(chunk)) for chunk in chunks]
+        if not tokens or "".join(tokens) != "".join(expected):
+            return []
+        # The outer silence trim retains 20 ms before the first word.
+        offset = starts[0] - .02
+        cuts, pos = [], 0
+        for part in expected[:-1]:
+            pos += len(part)
+            cuts.append(starts[pos] - offset)
+        return cuts
+    except (OSError, ValueError, TypeError, KeyError, OverflowError):
+        return []
+
+
+def caption_durations(chunks, seconds, cuts):
+    bounds = [0., *cuts, seconds]
+    if len(cuts) == len(chunks)-1 and all(b-a >= .10 for a,b in zip(bounds, bounds[1:])):
+        return [b-a for a,b in zip(bounds, bounds[1:])], "words"
+    # Offline voices lack timestamps. Estimate reading cost without breaking speech.
+    weights = []
+    for chunk in chunks:
+        words = spoken_text(chunk).split()
+        cost = sum(2 + len(w.strip(".,;:!?¿¡")) for w in words)
+        weights.append(cost + (5 if chunk.endswith((".", "?", "!")) else 0))
+    return [seconds * w / sum(weights) for w in weights], "estimated"
+
+
+def narrate_track(chunks, root, short):
+    raw, track = root / "raw.wav", root / "voice.wav"
     voice.engine = None
-    paths, durations = [], []
-    for i, chunk in enumerate(chunks):
-        raw = root / f"beat{i}-raw.wav"
-        out = root / f"beat{i}.wav"
-        voice(chunk, raw)
-        if not raw.exists():
-            raise RuntimeError("TTS produced no audio")
-        tighten(raw, out)
-        paths.append(out)
-        durations.append(max(0.10, duration_of(out)))
-    return paths, durations, getattr(voice, "engine", None)
+    engine = voice(" ".join(chunks), raw)
+    tighten(raw, track)
+    total = duration_of(track)
+    cuts = word_cuts(chunks, raw.with_suffix(".jsonl")) if engine == "edge" else []
+    if short:
+        tempo = max(.80, min(1.22, total / max(7.2, min(11.8, total))))
+        if abs(tempo - 1) > .001:
+            paced = root / "paced.wav"
+            command(["ffmpeg", "-y", "-v", "error", "-i", str(track),
+                     "-af", f"atempo={tempo}", str(paced)])
+            actual = duration_of(paced)
+            cuts = [t * actual / total for t in cuts]
+            total, track = actual, paced
+        if not 7 <= total <= 12:
+            raise ValueError("Short outside target length")
+    durations, alignment = caption_durations(chunks, total, cuts)
+    return track, durations, engine, alignment
 
 
 # -------------------------------------------------------------- render ----
@@ -400,21 +451,8 @@ def render(item, cover, destination, brand):
     seed = int(hashlib.sha256(str(item.get("id", "")).encode()).hexdigest()[:4], 16)
     with tempfile.TemporaryDirectory() as temp:
         root = Path(temp)
-        beats, durations, engine = synth_beats(chunks, root)
+        track, durations, engine, alignment = narrate_track(chunks, root, bool(item.get("short_script")))
         total = sum(durations)
-        if item.get("short_script"):
-            # Adjust narration before generating frames to preserve sync.
-            tempo = max(.80, min(1.22, total / max(7.2, min(11.8, total))))
-            if abs(tempo - 1) > .001:
-                for j, src in enumerate(beats):
-                    dst = root / f"paced{j}.wav"
-                    command(["ffmpeg", "-y", "-v", "error", "-i", str(src),
-                             "-af", f"atempo={tempo}", str(dst)])
-                    beats[j] = dst
-                    durations[j] = duration_of(dst)
-                total = sum(durations)
-            if not 7 <= total <= 12:
-                raise ValueError("Short outside target length")
         if not 3 <= total <= 90:
             raise ValueError("Unexpected voice duration")
         bg_path = root / "bg.png"
@@ -441,11 +479,8 @@ def render(item, cover, destination, brand):
                     timeout=180)
             clips.append(mp4)
         (root / "clips.txt").write_text("".join(f"file '{p.name}'\n" for p in clips))
-        (root / "beats.txt").write_text("".join(f"file '{p.name}'\n" for p in beats))
-        command(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(root / "beats.txt"),
-                 "-c:a", "pcm_s16le", str(root / "voice.wav")])
         command(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(root / "clips.txt"),
-                 "-i", str(root / "voice.wav"), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
+                 "-i", str(track), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
                  "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "160k",
                  "-shortest", "-movflags", "+faststart", str(destination)], timeout=180)
     duration = duration_of(destination)
@@ -453,7 +488,7 @@ def render(item, cover, destination, brand):
         destination.unlink(missing_ok=True)
         raise ValueError("Video outside publishing constraints")
     quality = validate_video(destination)
-    quality.update({"tts_engine": engine, "scenes": len(chunks),
+    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": True, "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
     item["reel_quality"] = quality
     return destination
@@ -475,7 +510,7 @@ def probe(path):
 
 def audio_levels(path):
     result = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-vn", "-af",
-                             "volumedetect,silencedetect=n=-42dB:d=0.7", "-f", "null", "-"],
+                             "volumedetect,silencedetect=n=-42dB:d=0.15", "-f", "null", "-"],
                             capture_output=True, text=True, check=True, timeout=90)
     mean = re.search(r"mean_volume:\s*(-?\d+(?:\.\d+)?) dB", result.stderr)
     peak = re.search(r"max_volume:\s*(-?\d+(?:\.\d+)?) dB", result.stderr)
