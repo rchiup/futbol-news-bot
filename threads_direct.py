@@ -26,7 +26,7 @@ def request(session, method, path, **kwargs):
 
 
 def ready(queue, now, session=requests):
-    if not enabled() or not due(queue, "threads", now, 30):
+    if not enabled() or not due(queue, "threads", now, 120):
         return False
     try:
         profile = request(session, "GET", "/me", params={"fields":"id,username"})
