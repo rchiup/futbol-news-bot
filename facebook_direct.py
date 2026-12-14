@@ -33,6 +33,23 @@ def checked(response):
         raise GraphError(error.get("code"))
     return response.json()
 
+class AwaitingRename(RuntimeError):
+    pass
+
+
+def verify_page(session, root, token, target):
+    headers = {"Authorization": "Bearer " + token}
+    page = checked(session.get(root + "/me", params={"fields": "id,name"}, headers=headers, timeout=15))
+    if str(page.get("id")) != target:
+        raise RuntimeError("Facebook page identity mismatch")
+    name = "".join(str(page.get("name", "")).lower().split())
+    if target == DIFUNDAMOS and name == "difundamos":
+        raise AwaitingRename("Facebook page name still pending")
+    if name != "chaofelicevich":
+        raise RuntimeError("Facebook page name mismatch")
+    return root, headers
+
+
 def page_access(session=requests):
     token, user, root = settings()
     if not token and user and PAGE_ID == ORIGINAL_PAGE:
@@ -45,17 +62,23 @@ def page_access(session=requests):
         token = result.get("access_token", "")
     if not token:
         raise RuntimeError("Facebook page token unavailable")
-    headers = {"Authorization": "Bearer " + token}
-    page = checked(session.get(root + "/me", params={"fields": "id,name"}, headers=headers, timeout=15))
-    if str(page.get("id")) != PAGE_ID or "".join(str(page.get("name","")).lower().split()) != "chaofelicevich":
-        raise RuntimeError("Facebook page identity mismatch")
-    return root, headers
+    return verify_page(session, root, token, PAGE_ID)
+
 
 def probe(session=requests):
     try:
-        root, headers = page_access(session)
-        print("[FACEBOOK] Target page identity verified; publishing permission still requires a successful publish")
-        return root, headers
+        target = PAGE_ID
+        try:
+            root, headers = page_access(session)
+        except AwaitingRename:
+            token = os.getenv("FB_PAGE_ACCESS_TOKEN", "").strip()
+            if not token:
+                return None
+            target = ORIGINAL_PAGE
+            root, headers = verify_page(session, settings()[2], token, target)
+            print("[FACEBOOK] Difundamos pending name approval, original page verified")
+        print("[FACEBOOK] Verified target page", target)
+        return root, headers, target
     except (requests.RequestException, ValueError, TypeError, RuntimeError):
         print("[FACEBOOK] Page access unavailable; check Meta permissions or FB_PAGE_ACCESS_TOKEN")
         return None
@@ -64,7 +87,7 @@ def refresh(item, access, session=requests):
     video_id = str(item.get("direct_facebook_id") or "")
     if not video_id.isdigit() or not access:
         return
-    root, headers = access
+    root, headers = access[:2]
     try:
         video = checked(session.get(root + "/" + video_id,
             params={"fields": "status,permalink_url"}, headers=headers, timeout=15))
@@ -89,12 +112,16 @@ def submit(item, url, caption, access, persist, session=requests):
     if urlsplit(url).hostname != "res.cloudinary.com" or urlsplit(url).scheme != "https":
         print("[FACEBOOK] Invalid hosted video URL")
         return
-    root, headers = access
+    root, headers = access[:2]
+    target = access[2] if len(access) == 3 else PAGE_ID
+    if target not in (ORIGINAL_PAGE, DIFUNDAMOS):
+        raise RuntimeError("Unknown page")
+    item["direct_facebook_page_id"] = target
     stage = "start"
     item["direct_facebook_status"] = "submitting"
     persist()
     try:
-        start = checked(session.post(root + "/" + PAGE_ID + "/video_reels",
+        start = checked(session.post(root + "/" + target + "/video_reels",
             data={"upload_phase": "start"}, headers=headers, timeout=20))
         video_id = str(start.get("video_id") or "")
         upload = start.get("upload_url") or ""
@@ -107,7 +134,7 @@ def submit(item, url, caption, access, persist, session=requests):
         if uploaded.get("success") is not True:
             raise RuntimeError("Upload not confirmed")
         stage = "finish"
-        finish = checked(session.post(root + "/" + PAGE_ID + "/video_reels",
+        finish = checked(session.post(root + "/" + target + "/video_reels",
             data={"upload_phase":"finish","video_id":video_id,"video_state":"PUBLISHED","description":caption[:2000]},
             headers=headers, timeout=30))
         if finish.get("success") is not True:
