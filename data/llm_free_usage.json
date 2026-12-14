@@ -2,8 +2,8 @@
   "date_utc": "2026-12-14",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 9,
+      "attempts": 16,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3353,
@@ -14,7 +14,8 @@
         4537,
         4985,
         4066,
-        2166
+        2166,
+        7952
       ],
       "quality": [
         100,
@@ -25,6 +26,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 6,
@@ -161,7 +163,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -200,7 +201,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -283,42 +285,6 @@
     }
   },
   "cache": {
-    "a04a2d53c84ae0c88321cb1d": {
-      "at": 1796985925,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tottenham acelera fichaje de Gustavo Varela y cuestiona prioridades",
-        "caption": "Gustavo Varela, delantero del Monza, está en la mira de Tottenham Hotspur, que ha acelerado sus planes para ficharlo en el mercado de enero, según informó Football365. A pesar de haber invertido más de £300 millones en el verano, el club sigue sin cubrir la posición de centro delantero, y el periodista Pete O'Rourke resaltó que Varela lleva 12 goles en 13 partidos, la segunda mayor marca de la Serie A. Esta movida reaviva el debate entre los hinchas sobre si el gasto excesivo del verano se justifica o si el equipo debe esperar a que los recientes fichajes generen química.",
-        "visual_subject": "Gustavo Varela",
-        "personas": [
-          "Gustavo Varela",
-          "Roberto De Zerbi",
-          "Ben Jacobs",
-          "Andy Robertson",
-          "Destiny Udogie",
-          "Pete O'Rourke",
-          "Sandro Tonali",
-          "Matheus Fernandes",
-          "Omar Marmoush",
-          "Savinho",
-          "Jan Paul van Hecke",
-          "Junior Kroupi"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Monza",
-          "Arsenal",
-          "Bournemouth",
-          "Porto"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": ""
-      }
-    },
     "cbe415619cc043b915443166": {
       "at": 1796989930,
       "provider": "zai",
@@ -4915,6 +4881,31 @@
           "Manchester United"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "22fc6d60d0098a88c5e25e74": {
+      "at": 1797242729,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal prepara oferta por Marcus Thuram",
+        "caption": "Marcus Thuram podría ser el refuerzo que busca Arsenal, el delantero de Inter Milan ha anotado 9 goles en 13 partidos de Serie A, según reportes, el club italiano está abierto a una transferencia por al menos 60 millones de euros. La noticia surge después de que Fabrizio Romano revelara que RB Leipzig pediría una oferta 'loca' por Antonio Nusa.",
+        "visual_subject": "Marcus Thuram",
+        "personas": [
+          "Marcus Thuram",
+          "Antonio Nusa",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Inter Milan",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Serie A",
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
