@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
-      "success": 9,
+      "attempts": 26,
+      "success": 11,
       "failures": 1,
       "latencies_ms": [
         3675,
@@ -85,9 +85,13 @@
         1821,
         2668,
         1788,
-        2381
+        2381,
+        3489,
+        3896
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -148,12 +152,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -191,6 +193,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -368,40 +372,6 @@
     }
   },
   "cache": {
-    "9f453a0ba0deaa078443e738": {
-      "at": 1797013795,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Netflix obtiene derechos de transmisión de la Copa Mundial",
-        "caption": "Netflix ha ganado los derechos para transmitir la Copa Mundial de 2030 y 2034 en Estados Unidos, según tres personas con conocimiento de las negociaciones. La noticia fue confirmada por fuentes a The Associated Press. Esto marca un cambio significativo en la forma en que se transmitirán los partidos de la Copa Mundial en el país. La plataforma de streaming se ha convertido en una opción cada vez más popular para ver eventos deportivos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial"
-        ],
-        "ciudad": [
-          "Estados Unidos"
-        ]
-      }
-    },
-    "4c9286dbfeda4e63a929a16f": {
-      "at": 1797013801,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "USWNT se enfrenta a rivales en grupo",
-        "caption": "La selección femenina de Estados Unidos tiene su grupo definido para el Mundial. El equipo necesita superar a sus oponentes para avanzar. La USWNT se prepara para enfrentar a sus rivales en la fase de grupos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenino"
-        ],
-        "ciudad": []
-      }
-    },
     "c92b534aada17e345970b53b": {
       "at": 1797013909,
       "provider": "groq",
@@ -5032,6 +5002,68 @@
           "Copa del Rey"
         ],
         "ciudad": []
+      }
+    },
+    "1d255338123d67c68145f52b": {
+      "at": 1797282832,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ex Xeneize triunfa con Alianza Lima y lo llama su mejor título",
+        "caption": "El ex jugador del Xeneize, que ganó cuatro campeonatos con Boca, se coronó en Perú con Alianza Lima. Aseguró que ese logro supera a sus triunfos en Argentina, según informó Olé Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Alianza Lima"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Lima"
+        ]
+      }
+    },
+    "b38dcfe4d7d7dd3d2cd29a79": {
+      "at": 1797282836,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG compite con Arsenal por Antonio Nusa",
+        "caption": "Antonio Nusa, delantero noruego del RB Leipzig, interesa al Arsenal y ahora también al Paris Saint‑Germain en enero. La llegada del francés complica la puja del Gunners y aviva el debate entre los hinchas.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Paris Saint-Germain",
+          "RB Leipzig",
+          "Manchester United",
+          "Al-Hilal",
+          "Galatasaray",
+          "Inter Milan",
+          "Chelsea",
+          "Leeds",
+          "Oxford United",
+          "Villarreal",
+          "Aston Villa",
+          "Coventry City",
+          "Everton",
+          "Viktoria Plzen",
+          "AC Milan"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Paris",
+          "Leipzig",
+          "Manchester",
+          "Oxford",
+          "Coventry",
+          "Leeds",
+          "Plzen"
+        ]
       }
     }
   }
