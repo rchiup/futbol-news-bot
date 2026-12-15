@@ -2,17 +2,19 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 5,
+      "attempts": 15,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2359,
         2572,
         3635,
         2491,
-        3288
+        3288,
+        4117
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -51,7 +53,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -147,7 +149,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -186,7 +187,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -271,32 +273,6 @@
     }
   },
   "cache": {
-    "5323e067b4298bfb26826e57": {
-      "at": 1797032742,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ponzio busca ratificar el nivel de River ante Rosario Central",
-        "caption": "Leonardo Ponzio declaró que River tiene la obligación de ratificar su rendimiento en la final frente a Rosario Central. Por el lado del equipo rosarino, Pablo Javier Ricchetti confirmó los regresos de Ávila, Ovando y Campaz para el encuentro decisivo. Santiago Beltrán y Agustín Sández también comparecieron ante la prensa para palpitar el duelo que definirá el título.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio",
-          "Pablo Javier Ricchetti",
-          "Jorge Almirón",
-          "Ávila",
-          "Ovando",
-          "Campaz",
-          "Santiago Beltrán",
-          "Agustín Sández"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": "Final",
-        "ciudad": ""
-      }
-    },
     "2753dd641205ff95262d555a": {
       "at": 1797033299,
       "provider": "groq",
@@ -5043,6 +5019,32 @@
           "Premier League",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "5f7c4bb6340b3f680d5b5b7f": {
+      "at": 1797324784,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Araujo duda sobre quedarse en Liverpool",
+        "caption": "Ronald Araujo tiene dudas sobre unirse a Liverpool de forma permanente, según informes. El defensor uruguayo ha atraído la atención de gigantes como Bayern Munich, Paris Saint-Germain y Inter Milan.",
+        "visual_subject": "Ronald Araujo",
+        "personas": [
+          "Ronald Araujo",
+          "Fabrizio Romano",
+          "Andoni Iraola",
+          "Joan Laporta",
+          "Deco"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona",
+          "Bayern Munich",
+          "Paris Saint-Germain",
+          "Inter Milan"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
