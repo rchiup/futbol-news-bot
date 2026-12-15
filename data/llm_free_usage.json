@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 22,
+      "attempts": 55,
+      "success": 23,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -98,11 +98,13 @@
         3337,
         2908,
         3359,
-        5164
+        5164,
+        1904
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -192,7 +194,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -226,6 +227,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -406,27 +408,6 @@
     }
   },
   "cache": {
-    "f07107af6850a5ce6b9b0717": {
-      "at": 1797112628,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Leyendas de River se reúnen en un palco para la final",
-        "caption": "Ubaldo Fillol, Norberto Alonso y Enzo Pérez encabezaron la comitiva de figuras históricas que viajó a La Plata para alentar al equipo ante Rosario Central. La presencia de los ídolos en el estadio Único buscó respaldar al plantel en la definición por el título.",
-        "visual_subject": "Enzo Pérez",
-        "personas": [
-          "Ubaldo Fillol",
-          "Norberto Alonso",
-          "Enzo Pérez"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": "Final de torneo",
-        "ciudad": "La Plata"
-      }
-    },
     "767166abb8b5c73f744b8701": {
       "at": 1797112630,
       "provider": "groq",
@@ -5195,6 +5176,22 @@
           "Bundesliga",
           "Premier League",
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "e04bd1413b1c6431f1f1e490": {
+      "at": 1797375813,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Se define último clasificado y argentinos suman seis cupos",
+        "caption": "La Sudamericana 2027 completa sus 44 clasificados y queda sin definir un cupo colombiano. Con seis equipos argentinos ya en fase de grupos, la distribución genera polémica entre hinchas que reclaman mayor equilibrio regional.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Sudamericana 2027"
         ],
         "ciudad": []
       }
