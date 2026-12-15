@@ -2,15 +2,17 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 3,
+      "attempts": 10,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2359,
         2572,
-        3635
+        3635,
+        2491
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -45,7 +47,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -144,7 +146,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -180,7 +181,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -265,26 +267,6 @@
     }
   },
   "cache": {
-    "1bb53070f63c8febd92e8a37": {
-      "at": 1797032365,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Leonardo Ponzio admite nerviosismo previo a su primera final con River",
-        "caption": "Leonardo Ponzio enfrenta el desafío de consolidar el funcionamiento de River tras los últimos compromisos ante Independiente e Instituto. El entrenador reconoció que la preparación del encuentro decisivo por el título le ha restado horas de sueño. La dirigencia y los hinchas esperan que el equipo mantenga la regularidad mostrada recientemente para asegurar el trofeo en juego.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Independiente",
-          "Instituto"
-        ],
-        "competicion": "Final",
-        "ciudad": ""
-      }
-    },
     "76f2c57e311b727f60b68c91": {
       "at": 1797032370,
       "provider": "gemini",
@@ -5026,6 +5008,24 @@
           "Liverpool",
           "Molde"
         ]
+      }
+    },
+    "be155714f7ed9dedb18270cf": {
+      "at": 1797321707,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Max Verstappen logra 19 victorias",
+        "caption": "Max Verstappen consiguió 19 victorias en la temporada 2023, la más dominante en la historia de F1. Su porcentaje de triunfos también fue el mejor, según Motorsport F1. Esta temporada de Verstappen se destaca por su alto rendimiento",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
       }
     }
   }
