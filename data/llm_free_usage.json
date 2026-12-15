@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,13 +15,13 @@
         100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 1,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         2396
       ],
@@ -29,14 +29,26 @@
         100
       ],
       "rejections": 4,
-      "last_error": "content_rejected"
+      "last_error": "http_400",
+      "blocked_until_utc": 0
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        1439
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -75,15 +87,15 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -121,9 +133,10 @@
         "ok",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -132,7 +145,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -166,6 +178,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -252,29 +265,6 @@
     }
   },
   "cache": {
-    "f7fca0d7bdaf17ec1128c6c8": {
-      "at": 1797029858,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Fabrizio Romano descarta interés de PSG por Marcus Rashford",
-        "caption": "Marcus Rashford, delantero de Manchester United, fue descartado como objetivo de fichaje por Paris Saint‑Germain según el informe de Fabrizio Romano. Romano declaró en DAZN que el club francés no planea incorporarlo en la ventana de enero, pese a los rumores que circulaban sobre su interés. El entrenador de United, Mauricio Pochettino, mostró su entusiasmo por el jugador tras tres semanas de entrenamiento, señalando su calidad y versatilidad. La contradicción entre el optimismo del técnico y la ausencia de una oferta oficial de PSG alimenta la incertidumbre sobre el futuro del internacional inglés.",
-        "visual_subject": "Marcus Rashford",
-        "personas": [
-          "Marcus Rashford",
-          "Fabrizio Romano",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1bb53070f63c8febd92e8a37": {
       "at": 1797032365,
       "provider": "gemini",
@@ -4998,6 +4988,44 @@
           "Bundesliga"
         ],
         "ciudad": []
+      }
+    },
+    "dc8d9a1acf591f195f607427": {
+      "at": 1797321330,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Trent Kone-Doherty abandona Liverpool buscando minutos y brilla en Noruega",
+        "caption": "Tras rechazar la renovación con Liverpool, Trent Kone-Doherty se consolidó en Molde FK con siete goles en su primera temporada. El extremo irlandés priorizó el fútbol profesional sobre la academia, logrando una participación de gol cada 100 minutos.",
+        "visual_subject": "Trent Kone-Doherty",
+        "personas": [
+          "Trent Kone-Doherty",
+          "Arne Slot",
+          "Mohamed Salah",
+          "Florian Wirtz",
+          "Cody Gakpo",
+          "Rio Ngumoha",
+          "Federico Chiesa",
+          "Victor Munoz",
+          "Bradley Barcola",
+          "Erling Haaland",
+          "Ole Gunnar Solskjaer"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Molde FK",
+          "Red Bull Salzburg",
+          "Manchester United"
+        ],
+        "competicion": [
+          "FA Cup",
+          "Eliteserien"
+        ],
+        "ciudad": [
+          "Derry",
+          "Liverpool",
+          "Molde"
+        ]
       }
     }
   }
