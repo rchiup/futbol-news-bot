@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 12,
+      "attempts": 39,
+      "success": 13,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -88,11 +88,13 @@
         2191,
         2912,
         3435,
-        4929
+        4929,
+        3004
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -165,7 +167,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -203,6 +204,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -382,25 +384,6 @@
     }
   },
   "cache": {
-    "bf71f20d5cd398b2f3b84b23": {
-      "at": 1797104261,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca derrota a San Lorenzo",
-        "caption": "Boca se impuso por 2 goles a 1 en el estadio de San Lorenzo, complicando la situación del Ciclón. San Lorenzo sigue último con siete derrotas consecutivas.",
-        "visual_subject": "Boca",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "San Lorenzo"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": []
-      }
-    },
     "6ffc166e4047d26e5af4427d": {
       "at": 1797104972,
       "provider": "cloudflare",
@@ -5191,6 +5174,28 @@
         "competicion": [
           "Trofeo de Campeones"
         ],
+        "ciudad": []
+      }
+    },
+    "ac6301a256819058dae7b241": {
+      "at": 1797361754,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG busca a Antonio Nusa para reemplazar a Doué y Kvaratskhelia",
+        "caption": "Demichelis, director del PSG, tiene la mira puesta en Antonio Nusa, extremo noruego del Leipzig, para cubrir las bajas de Doué y Kvaratskhelia. El jugador está tasado en 100 millones de euros, lo que genera debate sobre la inversión del club.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Demichelis",
+          "Doué",
+          "Kvaratskhelia"
+        ],
+        "clubes": [
+          "PSG",
+          "Leipzig"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
