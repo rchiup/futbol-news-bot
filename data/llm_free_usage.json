@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 20,
+      "attempts": 44,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -25,7 +25,8 @@
         4186,
         2400,
         9278,
-        3844
+        3844,
+        3920
       ],
       "quality": [
         100,
@@ -42,6 +43,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -49,22 +51,24 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 4,
+      "attempts": 24,
+      "success": 5,
       "failures": 2,
       "latencies_ms": [
         2396,
         2356,
         1087,
-        3734
+        3734,
+        7925
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100
       ],
@@ -89,7 +93,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -128,7 +131,8 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -182,8 +186,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -220,7 +222,9 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -305,49 +309,6 @@
     }
   },
   "cache": {
-    "288c8520165e4183735d0969": {
-      "at": 1797068853,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Haaland considera Barcelona si sale de Manchester City",
-        "caption": "Erling Haaland estaría interesado en unirse a Barcelona si decide dejar Manchester City. Según ESPN, Haaland tendría al club catalán como destino preferido en caso de una salida. La noticia surge en medio de rumores sobre su posible partida de Manchester City.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "37d0d10d66455a58c6ddd424": {
-      "at": 1797076972,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Erling Haaland acepta salida de Man City",
-        "caption": "Erling Haaland no desea quedarse en el Etihad Stadium si Man City es relegado a la Championship, según informes. El delantero noruego ha sido vinculado con un traspaso a Real Madrid o Barcelona, y según reportes en España, Haaland ya ha elegido su destino si City pierde su apelación, con Barcelona como su próximo club.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Raphinha"
-        ],
-        "clubes": [
-          "Man City",
-          "Barcelona",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "261f4751262eeb3f9b6b8495": {
       "at": 1797081073,
       "provider": "cloudflare",
@@ -5127,6 +5088,73 @@
           "Premier League",
           "Europa League",
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a60f00684ab762fb591cd62f": {
+      "at": 1797344405,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Antonio Nusa pone a prueba a Arsenal con precio de 100 millones",
+        "caption": "Antonio Nusa, joven del RB Leipzig, prefiere el Arsenal pero el club alemán pide 100 millones para cederlo en enero. El Gunners busca reforzar su ataque tras varias bajas y la cifra podría bloquear la operación, abriendo la puerta a PSG.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Leandro Trossard",
+          "Gabriel Martinelli",
+          "Ethan Nwaneri",
+          "Christos Tzolis",
+          "Morgan Rogers",
+          "Vinicius Junior",
+          "Bradley Barcola",
+          "Endrick",
+          "Nico Williams",
+          "Alex Baena",
+          "Mika Godts",
+          "Kvicha Kvaratshkelia",
+          "Desire Doue"
+        ],
+        "clubes": [
+          "RB Leipzig",
+          "Arsenal",
+          "PSG",
+          "Real Madrid",
+          "Athletic Club",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Bundesliga",
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "2d648bc38c1754adab40edd3": {
+      "at": 1797344409,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Joe Shields contacta a representantes de Phil Foden",
+        "caption": "El director de Chelsea se comunica con los representantes de Foden y Nico O'Reilly para sondear un posible traspaso, según Si Phillips, ya que el jugador ha jugado solo 58 minutos en los últimos seis partidos de City. Enzo Maresca considera que Foden debe demostrar su valía en partidos menos importantes",
+        "visual_subject": "Phil Foden",
+        "personas": [
+          "Phil Foden",
+          "Joe Shields",
+          "Si Phillips",
+          "Xabi Alonso",
+          "Enzo Maresca",
+          "Nico O'Reilly"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
