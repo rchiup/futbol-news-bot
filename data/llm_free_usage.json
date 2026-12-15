@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
-      "success": 14,
+      "attempts": 42,
+      "success": 15,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -90,11 +90,13 @@
         3435,
         4929,
         3004,
-        1778
+        1778,
+        3996
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -170,7 +172,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -209,6 +210,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -388,32 +390,6 @@
     }
   },
   "cache": {
-    "60ca5dda39c4a39bd6eea8ef": {
-      "at": 1797105928,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Szoboszlai en la cuerda floja tras desastre contra Leeds",
-        "caption": "Dominik Szoboszlai, mediocampista del Liverpool, admitió su descontento tras el empate 0‑0 con Leeds United en Anfield. Sus pobres números – perdió siete de ocho duelos y fue sustituido – reavivan el debate sobre si el técnico Andoni Iraola debe dejarlo en el banquillo.",
-        "visual_subject": "Dominik Szoboszlai",
-        "personas": [
-          "Dominik Szoboszlai",
-          "Andoni Iraola",
-          "Trey Nyoni",
-          "Florian Wirtz"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "a2d94648bce43938e54de435": {
       "at": 1797106159,
       "provider": "gemini",
@@ -5200,6 +5176,26 @@
         "clubes": [
           "Boca Juniors",
           "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7ed0cc33e4da76d906730079": {
+      "at": 1797366556,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nahuel Molina lesionado: baja 2‑4 semanas y Olé asegura regreso en 2027",
+        "caption": "El lateral derecho Nahuel Molina fue sustituido en el derbi Roma‑Lazio y los estudios indican baja de dos a cuatro semanas, sin jugar contra la Juventus. El titular de Olé, sin embargo, asegura que no volverá al campo hasta 2027, lo que genera controversia.",
+        "visual_subject": "Nahuel Molina",
+        "personas": [
+          "Nahuel Molina"
+        ],
+        "clubes": [
+          "Juventus",
+          "Roma",
+          "Lazio"
         ],
         "competicion": [],
         "ciudad": []
