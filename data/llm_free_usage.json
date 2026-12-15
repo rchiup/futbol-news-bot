@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
+      "attempts": 37,
       "success": 17,
       "failures": 0,
       "latencies_ms": [
@@ -43,21 +43,23 @@
         100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 3,
+      "attempts": 21,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         2396,
         2356,
-        1087
+        1087,
+        3734
       ],
       "quality": [
         100,
         85,
+        100,
         100
       ],
       "rejections": 15,
@@ -77,11 +79,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -120,9 +121,10 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -175,7 +177,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -212,7 +213,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -297,26 +299,6 @@
     }
   },
   "cache": {
-    "680746020995c12fae9932bc": {
-      "at": 1797065492,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rüdiger es objetivo de Manchester United y Chelsea",
-        "caption": "Antonio Rüdiger, defensor del Real Madrid, es buscado por Manchester United y Chelsea, según informes de transferencia. La lucha por su fichaje podría ser intensa entre estos dos clubes ingleses. ESPN reporta que ambos equipos están interesados en el jugador.",
-        "visual_subject": "Antonio Rüdiger",
-        "personas": [
-          "Antonio Rüdiger"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Chelsea",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f242ff329c7ad2d9ce32b05c": {
       "at": 1797065955,
       "provider": "cloudflare",
@@ -5107,6 +5089,39 @@
           "Subway Players’ Cup",
           "WSL",
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "72ed10872c44b38fccc827c8": {
+      "at": 1797340063,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Amad Diallo pide salida de Manchester United y apunta al Atlético",
+        "caption": "Amad Diallo, extremo del Manchester United, quiere salir en enero y apunta al Atlético. El entrenador de la selección de Costa de Marfil, Hervé Renard, admite que aún no hay ofertas concretas y que el jugador busca jugar la Copa África, mientras críticos advierten del riesgo de cambiar de equipo a mitad de temporada.",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Amad Diallo",
+          "Mauricio Pochettino",
+          "Hervé Renard",
+          "Samuel Lobé"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Atlético Madrid",
+          "Rangers",
+          "Sunderland",
+          "Besiktas",
+          "Napoli",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Premier League",
+          "Scottish Premiership",
+          "Championship",
+          "La Liga",
+          "Africa Cup of Nations"
         ],
         "ciudad": []
       }
