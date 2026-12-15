@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 16,
+      "attempts": 36,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -21,7 +21,8 @@
         3578,
         3930,
         5296,
-        3740
+        3740,
+        4186
       ],
       "quality": [
         100,
@@ -39,15 +40,16 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 19,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 3,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         2396,
         2356,
@@ -59,7 +61,7 @@
         100
       ],
       "rejections": 15,
-      "last_error": "content_rejected",
+      "last_error": "http_400",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -79,7 +81,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -118,9 +119,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
@@ -171,7 +173,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -210,7 +211,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -295,29 +297,6 @@
     }
   },
   "cache": {
-    "11c2066cfcf0fc107faf65fc": {
-      "at": 1797064510,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lamine Yamal sufre lesiones frecuentes",
-        "caption": "Lamine Yamal, el joven talento de Barcelona y España, enfrenta una creciente lista de problemas de fitness y una carga de trabajo enorme, lo que genera preguntas sobre la gestión de su carrera. El técnico de Barcelona, Hansi Flick, ha reconocido la dificultad de manejar el tiempo de juego del extremo, quien ya ha acumulado 185 apariciones y 14.662 minutos para su club y selección antes de cumplir 19 años.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal",
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Barcelona",
-          "España"
-        ],
-        "competicion": [
-          "La Liga",
-          " Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "680746020995c12fae9932bc": {
       "at": 1797065492,
       "provider": "cloudflare",
@@ -5086,6 +5065,50 @@
           "Londres",
           "Milán"
         ]
+      }
+    },
+    "fd9ea1fe5ba538abe97b6fd7": {
+      "at": 1797339103,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United ya clasificó a cuartos",
+        "caption": "Manchester United lidera la Subway Players’ Cup, Brighton, Everton, Liverpool, London City Lionesses, Tottenham y Aston Villa buscan un punto para unirse a ellos en cuartos. La nueva fase de liga ha aumentado los minutos de juego para los equipos fuera del top tres",
+        "visual_subject": "Mared Griffiths",
+        "personas": [
+          "Mared Griffiths",
+          "Katie Scott",
+          "Sude Öztaş",
+          "Megan Finnigan",
+          "Janina Leitzig",
+          "Emily Ramsey",
+          "Rita Guarino",
+          "Karen Hills"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brighton",
+          "Everton",
+          "Liverpool",
+          "London City Lionesses",
+          "Tottenham",
+          "Aston Villa",
+          "Arsenal",
+          "Chelsea",
+          "Manchester City",
+          "West Ham",
+          "Charlton",
+          "Crystal Palace",
+          "Birmingham City",
+          "Southampton",
+          "Wolves"
+        ],
+        "competicion": [
+          "Subway Players’ Cup",
+          "WSL",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
