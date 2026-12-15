@@ -2,14 +2,16 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 2,
+      "attempts": 6,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         2359,
-        2572
+        2572,
+        3635
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -30,7 +32,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -127,7 +129,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -165,7 +166,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -250,24 +252,6 @@
     }
   },
   "cache": {
-    "375ac59b8668cc0893b63259": {
-      "at": 1797029127,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Premier League sufre récord negativo en Europa",
-        "caption": "Los equipos de la Premier League sufrieron una semana negra en las copas internacionales, con nueve de ellos sin victorias. En total, hubo cuatro empates y cinco derrotas en los torneos continentales de la UEFA, lo que dejó un saldo muy preocupante. Según Olé Argentina, esta fecha histórica pone en evidencia la difícil situación de los clubes ingleses en el ámbito internacional.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Premier League"
-        ],
-        "competicion": [
-          "UEFA"
-        ],
-        "ciudad": []
-      }
-    },
     "f7fca0d7bdaf17ec1128c6c8": {
       "at": 1797029858,
       "provider": "groq",
@@ -4982,6 +4966,38 @@
           "Sunderland",
           "Chelsea"
         ]
+      }
+    },
+    "a587b4bf451d16078c3f0b66": {
+      "at": 1797320353,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal considera vender a Kai Havertz a Bayern Munich",
+        "caption": "Kai Havertz podría dejar Arsenal si se recauda £65m, según informes. El equipo busca reforzar su ataque en enero después de no fichar a un delantero estelar en verano.",
+        "visual_subject": "Kai Havertz",
+        "personas": [
+          "Kai Havertz",
+          "Harry Kane",
+          "Mikel Arteta",
+          "Jürgen Klopp",
+          "Ray Parlour",
+          "Martin Odegaard",
+          "Ian Wright",
+          "Thierry Henry"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bayern Munich",
+          "Chelsea",
+          "Slavia Prague",
+          "Hoffenheim"
+        ],
+        "competicion": [
+          "Champions League",
+          "Bundesliga"
+        ],
+        "ciudad": []
       }
     }
   }
