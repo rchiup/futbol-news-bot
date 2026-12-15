@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 17,
+      "attempts": 38,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -22,7 +22,8 @@
         3930,
         5296,
         3740,
-        4186
+        4186,
+        2400
       ],
       "quality": [
         100,
@@ -39,6 +40,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -79,7 +81,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -176,7 +178,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -214,7 +215,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -299,29 +301,6 @@
     }
   },
   "cache": {
-    "f242ff329c7ad2d9ce32b05c": {
-      "at": 1797065955,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "FIA rechaza petición de McLaren",
-        "caption": "La FIA ha rechazado la petición de derecho de revisión de McLaren por la sanción de cinco segundos a Lando Norris. Con esta decisión, Red Bull conserva la tercera posición del Mundial. La resolución pone fin a la disputa entre ambos equipos.",
-        "visual_subject": "Lando Norris",
-        "personas": [
-          "Lando Norris"
-        ],
-        "clubes": [
-          "McLaren",
-          "Red Bull"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "142915e9a40c596ec93b5e31": {
       "at": 1797066232,
       "provider": "cloudflare",
@@ -5123,6 +5102,26 @@
           "La Liga",
           "Africa Cup of Nations"
         ],
+        "ciudad": []
+      }
+    },
+    "14291cccb1a7894ccf8a20e8": {
+      "at": 1797343313,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena y Riquelme definen refuerzos para Vasco",
+        "caption": "Arruabarrena y Riquelme sentaron las bases del equipo con altas y bajas, y juveniles que prometen. El plantel del Vasco se renovará en 2027 con estos cambios.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Riquelme"
+        ],
+        "clubes": [
+          "Boca",
+          "Vasco"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
