@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -13,24 +13,27 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
-      "success": 0,
+      "attempts": 3,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        2396
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 2,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "ok",
         "err",
@@ -69,7 +72,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -124,7 +128,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -160,6 +163,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -246,39 +250,6 @@
     }
   },
   "cache": {
-    "12f863206149fdd73e553622": {
-      "at": 1797026383,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal triunfa 4-1 y la presión sobre Clarke‑Reed aumenta",
-        "caption": "Melissa Clarke‑Reed dirigió a Arsenal a una victoria 4‑1 sobre Everton en su debut como entrenadora interina, pero la presión sobre su mandato se intensifica tras la reciente destitución de Renée Slegers y el asistente Aaron D’Antino. El Gunners necesitaba los tres puntos en un encuentro que se volvió imprescindible tras el empate sin goles contra West Ham antes del receso internacional. Los seguidores aplauden la mejora, aunque algunos critican la falta de dominio en la primera mitad y exigen mayor consistencia. Con el triunfo, Arsenal se mantiene sexto, a cinco puntos del tercer puesto.",
-        "visual_subject": "Melissa Clarke-Reed",
-        "personas": [
-          "Melissa Clarke-Reed",
-          "Renée Slegers",
-          "Aaron D’Antino",
-          "Alessia Russo",
-          "Taylor Hinds",
-          "Caitlin Foord",
-          "Chloe Kelly",
-          "Kirsty Hanson",
-          "Martin Ho"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Everton",
-          "Tottenham",
-          "Charlton",
-          "West Ham",
-          "London City Lionesses"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": []
-      }
-    },
     "375ac59b8668cc0893b63259": {
       "at": 1797029127,
       "provider": "cloudflare",
@@ -4974,6 +4945,43 @@
           "Mundial 2026"
         ],
         "ciudad": []
+      }
+    },
+    "33b96adeaa872e9f5b0fa632": {
+      "at": 1797318919,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Isak bajo la lupa: Liverpool paga £125m y sigue sin marcar",
+        "caption": "Alexander Isak lleva 409 minutos sin anotar en Premier League y los aficionados del Liverpool ya cuestionan su inversión de £125 millones. El delantero ha empezado 14 de 15 partidos, pero ha jugado menos minutos que cinco compañeros y sus ocasiones contra Leeds y Chelsea fueron en vano.",
+        "visual_subject": "Alexander Isak",
+        "personas": [
+          "Alexander Isak",
+          "Andoni Iraola",
+          "Arne Slot",
+          "Micky van de Ven"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Newcastle United",
+          "Leeds United",
+          "Chelsea",
+          "Manchester United",
+          "Everton",
+          "Sunderland"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Newcastle",
+          "Leeds",
+          "Manchester",
+          "Everton",
+          "Sunderland",
+          "Chelsea"
+        ]
       }
     }
   }
