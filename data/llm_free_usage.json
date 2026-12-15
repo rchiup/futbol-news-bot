@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 9,
+      "attempts": 21,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -14,9 +14,11 @@
         4117,
         2217,
         3181,
-        3319
+        3319,
+        2985
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -163,7 +165,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -194,7 +195,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -279,28 +281,6 @@
     }
   },
   "cache": {
-    "80e63796b522011e543ecc8d": {
-      "at": 1797038636,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wembanyama lidera a Spurs contra Tatum y Celtics",
-        "caption": "Wembanyama lidera a los Spurs en la final de la NBA Cup contra los Celtics, donde también juega Tatum. La final se disputa en vivo. Wembanyama y Tatum son dos de los jugadores más destacados de la liga. La NBA Cup es uno de los torneos más importantes de la temporada.",
-        "visual_subject": "Wembanyama",
-        "personas": [
-          "Wembanyama",
-          "Tatum"
-        ],
-        "clubes": [
-          "Spurs",
-          "Celtics"
-        ],
-        "competicion": [
-          "NBA Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "b507f444f90717cc18c73f70": {
       "at": 1797052893,
       "provider": "cloudflare",
@@ -5061,6 +5041,30 @@
           "Bundesliga"
         ],
         "ciudad": []
+      }
+    },
+    "1e6518c383be32fdc51e53b5": {
+      "at": 1797332616,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Kimi Antonelli supera a Vettel como pole más joven",
+        "caption": "Andrea Kimi Antonelli logra la pole en el GP de China a los 19 años, superando el récord anterior de Sebastian Vettel, quien lo logró a los 21 años. Este récord es solo uno de los varios que Kimi Antonelli ha batido en su camino hacia su primer título de Fórmula 1.",
+        "visual_subject": "Kimi Antonelli",
+        "personas": [
+          "Kimi Antonelli",
+          "Sebastian Vettel"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1",
+          "GP de China",
+          "GP de Italia"
+        ],
+        "ciudad": [
+          "China",
+          "Italia"
+        ]
       }
     }
   }
