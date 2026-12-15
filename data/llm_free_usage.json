@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 56,
-      "success": 29,
+      "attempts": 57,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -34,7 +34,8 @@
         3805,
         2931,
         2784,
-        2389
+        2389,
+        2919
       ],
       "quality": [
         100,
@@ -65,13 +66,14 @@
         85,
         100,
         100,
+        100,
         100
       ],
       "rejections": 27,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 6,
       "failures": 3,
       "latencies_ms": [
@@ -90,23 +92,54 @@
         100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1439,
-        10661
+        10661,
+        1287
       ],
       "quality": [
+        100,
         100,
         100
       ],
       "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797373081
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1797351961
     }
   },
   "last_success": "cloudflare",
@@ -115,7 +148,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -152,14 +184,14 @@
         "err",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "err",
@@ -197,6 +229,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -206,7 +239,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -243,6 +275,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -253,7 +286,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -290,7 +322,8 @@
         "rej",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -306,10 +339,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 10,
-      "open_until_utc": 1797265573
+      "consecutive_errors": 11,
+      "open_until_utc": 1797373081
     },
     "zai": {
       "recent": [
@@ -322,10 +356,11 @@
         "ok",
         "err",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1797351961
     }
   },
   "cache": {
@@ -5158,22 +5193,26 @@
       }
     },
     "5f6d6c57a6ed8bbede6152b4": {
-      "at": 1797351210,
+      "at": 1797351481,
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
-        "headline": "Norris mejora confianza tras título",
-        "caption": "Lando Norris conquistó el título mundial de F1 en 2025 y afirma que sus dudas sobre sí mismo disminuyeron. Norris ganó el campeonato del mundo por solo dos puntos de diferencia con Max Verstappen.",
+        "headline": "Norris atribuye su mejora a título mundial",
+        "caption": "Lando Norris afirma que ganar el Mundial de F1 en 2025 le ayudó a superar dudas sobre sí mismo, asegurando que sus bajones ya no son tan grandes. Norris conquistó el título en la última carrera de la temporada en Abu Dhabi, superando a Max Verstappen por solo dos puntos.",
         "visual_subject": "Lando Norris",
         "personas": [
           "Lando Norris",
           "Max Verstappen"
         ],
-        "clubes": [],
+        "clubes": [
+          "McLaren"
+        ],
         "competicion": [
           "Fórmula 1"
         ],
-        "ciudad": []
+        "ciudad": [
+          "Abu Dhabi"
+        ]
       }
     }
   }
