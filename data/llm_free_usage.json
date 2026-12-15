@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 12,
+      "attempts": 26,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -17,7 +17,8 @@
         3319,
         2985,
         4838,
-        4444
+        4444,
+        3578
       ],
       "quality": [
         100,
@@ -31,7 +32,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected"
@@ -164,7 +166,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -200,6 +201,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -285,28 +287,6 @@
     }
   },
   "cache": {
-    "3e29fa163bcee74e91e95be8": {
-      "at": 1797056601,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tottenham supera a Charlton y empata con Lionesses en la tabla",
-        "caption": "Tottenham venció por la mínima a Charlton en casa y se coloca a la par de London City Lionesses en la lucha por la clasificación a la Champions League. El estrecho triunfo mantiene al conjunto en los puestos de acceso, aunque la escasa diferencia del marcador genera dudas sobre su poder ofensivo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Tottenham",
-          "Charlton",
-          "London City Lionesses"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "b9e9d6291bac3bded3949dad": {
       "at": 1797061166,
       "provider": "cloudflare",
@@ -5090,6 +5070,24 @@
         "competicion": [
           "Premier League",
           "La Liga"
+        ],
+        "ciudad": []
+      }
+    },
+    "b0d63840d1a7e5d27abf2f42": {
+      "at": 1797334782,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Djokovic se prepara para Australia",
+        "caption": "Novak Djokovic busca conquistar otro Grand Slam a los 39 años, después de una temporada marcada por lesiones y ausencias, según Olé. Su cuerpo será clave para lograrlo.",
+        "visual_subject": "Novak Djokovic",
+        "personas": [
+          "Novak Djokovic"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Abierto de Australia"
         ],
         "ciudad": []
       }
