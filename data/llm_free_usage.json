@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 45,
-      "success": 17,
+      "attempts": 47,
+      "success": 18,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -93,7 +93,8 @@
         1778,
         3996,
         2860,
-        2784
+        2784,
+        2888
       ],
       "quality": [
         100,
@@ -112,14 +113,15 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 6,
       "failures": 2,
       "latencies_ms": [
@@ -138,7 +140,7 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -176,8 +178,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -214,6 +214,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -222,7 +224,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -261,6 +262,7 @@
         "rej",
         "ok",
         "err",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 1,
@@ -394,35 +396,6 @@
     }
   },
   "cache": {
-    "b28f057f7230553aaf4b019b": {
-      "at": 1797107720,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United descarta a Rayan Ait‑Nouri y apunta a Alejandro Balde",
-        "caption": "Manchester United ha decidido no fichar a Rayan Ait‑Nouri y mantiene abiertas las conversaciones con el Barcelona para adquirir a Alejandro Balde. Según Football365, el club catalán exigiría unos €40 millones por el lateral español, mientras United busca reforzar su defensa tras una temporada que los dejó en zona de descenso.",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Rayan Ait‑Nouri",
-          "Dean Jones",
-          "Jorge Mendes",
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Barcelona"
-        ]
-      }
-    },
     "9b88805f92485700e43b2f7d": {
       "at": 1797108692,
       "provider": "groq",
@@ -5181,6 +5154,24 @@
         "personas": [
           "Valencia",
           "Plata"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7d9a30d0f7340ec0d66e7ae3": {
+      "at": 1797370427,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Benedetto critica la vida en Boca y rechaza propuesta de Angelici",
+        "caption": "Pipa Benedetto aseguró que lo que se vive en Boca no tiene comparación. En la entrevista recordó su esfuerzo para llegar, la rotura de ligamentos, la final en Madrid y la oferta de Angelici para que termine su carrera allí, lo que aviva la polémica entre la hinchada.",
+        "visual_subject": "Pipa Benedetto",
+        "personas": [
+          "Pipa Benedetto"
         ],
         "clubes": [
           "Boca Juniors"
