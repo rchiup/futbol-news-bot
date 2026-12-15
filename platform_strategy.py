@@ -136,7 +136,7 @@ def hot_hook(item):
             return ""
         a, b = teams
         if "penales" in text.lower():
-            return "¿Quién aguanta esa presión?"
+            return "¿Quién se banca esa presión?"
         margin = abs(a["score"] - b["score"])
         if margin >= 3:
             loser = (a if a["score"] < b["score"] else b).get("name")
@@ -145,9 +145,11 @@ def hot_hook(item):
             return "¿Quién regaló el partido?" if a["score"] >= 2 else "¿A quién le sirve esto?"
         return "¿Quién se lleva la culpa?" if margin == 1 else "¿Baile o puro resultado?"
     if re.search(r"\b(?:podría|sería|rumor\w*|habría|posible|interés|negocia\w*)\b", text, re.I):
-        return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso", h, re.I) else ""
+        if re.search(r"vend\w+|venta", h, re.I):
+            return "¿Bien vendido o error grosero?"
+        return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso|refuerzo|negocia\w*|delantero|defensor|volante|arquero|lateral|central|extremo", h, re.I) else ""
     if re.search(r"\b(?:suplente|al banco)\b", h, re.I):
-        return "¿A quién sacarías del once para darle la titularidad?"
+        return "¿Castigo justo o error del DT?"
     if re.search(r"\bracha de (?:\w+ )?victorias\b", h, re.I):
         return "¿Qué pesa más en esta racha, el técnico o los jugadores?"
     if re.search(r"\b(?:leyendas|ídolos)\b", h, re.I):
@@ -159,6 +161,13 @@ def hot_hook(item):
     if re.search(r"hinchas de River", text, re.I) and re.search(r"equipo ideal|once ideal|11 más votado", text, re.I):
         return "¿A quién pondrías sí o sí de titular en River?"
     for pattern, question in (
+        (r"papel[oó]n", "¿Papelón o exageran?"),
+        (r"batacazo", "¿Batacazo o el grande regaló?"),
+        (r"esc[aá]ndalo", "¿Escándalo o exageración?"),
+        (r"bombazo", "¿Bombazo o puro humo?"),
+        (r"crisis", "¿Crisis real o se apuran?"),
+        (r"bronca|furia|furioso|se calent[oó]|explot[oó]", "¿Tiene razón o armó un show?"),
+        (r"apunt[oó] contra|apunta contra|le respondi[oó]|cruce|cruz[oó]", "¿De qué lado estás?"),
         (r"penal(?:ti)? (?:polémico|discutido|cuestionado)", "¿Penal o regalo del año?"),
         (r"arbitraje|árbitro|var polémico|polémica con el var", "¿Error arbitral o excusa barata?"),
         (r"remontada|remontó", "¿Hazaña o regalo monumental?"),
@@ -168,15 +177,23 @@ def hot_hook(item):
         (r"expulsado|expulsión|tarjeta roja", "¿Roja clarísima o puro teatro?"),
         (r"golazo|chilena espectacular", "¿Gol del año o exageramos?"),
         (r"clásico|superclásico", "¿Quién llega con más miedo?"),
-        (r"fichaje|fichó|traspaso", "¿Bombazo o plata a la basura?"),
+        (r"fichaje|fichó|traspaso", "¿Bombazo o plata tirada?"),
+        (r"vend\w+|venta", "¿Bien vendido o error grosero?"),
         (r"despide|destituye|destitución", "¿Era él o la dirigencia?"),
-        (r"critica|cuestiona|arremete", "¿Dijo la verdad o se pasó?"),
-        (r"derrota|perdió (?:ante|contra|en)|pierde (?:ante|contra|en)", "¿Quién da la cara ahora?"),
+        (r"critica|cuestiona|arremete", "¿Dijo la verdad o se pasó de rosca?"),
+        (r"derrota|perdió (?:ante|contra|en)|pierde (?:ante|contra|en)|cay[oó] (?:ante|contra|en)", "¿Quién pone la cara ahora?"),
         (r"se corona|sale campeón|gana el título", "¿Ya entra en la historia?"),
+        (r"renov\w+", "¿Se ganó el contrato o vive del nombre?"),
+        (r"capit[aá]n", "¿Merece la cinta o había otro?"),
+        (r"titular|convocad\w*|lista", "¿Lo bancás o no va?"),
+        (r"declar\w+|afirm\w+|asegur\w+|reconoci\w+|admiti\w+|confes\w+", "¿Le creés o es puro verso?"),
+        (r"lleg\w+|refuerzo|incorpor\w+|negocia\w*|suma a", "¿Refuerzo de verdad o puro cartel?"),
+        (r"se va|deja (?:el|la|a)|salida|parte de", "¿Pérdida grande o mejor así?"),
     ):
         if re.search(r"\b(?:" + pattern + r")\b", h, re.I):
             return question
-    return ""
+    # Every non-sensitive story still asks for a take: comments carry reach.
+    return debate_question(item) or ("¿Acierto o error?" if len(h.split()) >= 5 else "")
 
 
 def tiktok_script(item):

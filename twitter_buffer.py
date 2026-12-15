@@ -16,7 +16,7 @@ CHANNEL = "6b1ccbf05ead0a865da2d5e1"
 def due(queue, now):
     return (os.getenv("ENABLE_TWITTER", "").lower() == "true"
             and buffer_publish.configured() and publish_cooldowns.available("buffer", now)
-            and delivery_scheduler.due(queue, "twitter", now, 120))
+            and delivery_scheduler.due(queue, "twitter", now, int(os.getenv("TWITTER_GAP_MINUTES", "90"))))
 
 
 def compose(row):
