@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 6,
+      "attempts": 16,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -11,9 +11,11 @@
         3635,
         2491,
         3288,
-        4117
+        4117,
+        2217
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -151,7 +153,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -188,6 +189,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -273,28 +275,6 @@
     }
   },
   "cache": {
-    "2753dd641205ff95262d555a": {
-      "at": 1797033299,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Santiago Beltrán comenta su año en River y el incentivo final",
-        "caption": "Santiago Beltrán, arquero de River, definió su 2026 en la antesala del Clausura y recordó que jugar en el club ni siquiera estaba en sus mejores sueños. El guardameta destacó el papel de Ponzio en el equipo y señaló que el posible boleto a la Libertadores funciona como un incentivo extra para la final. Sus declaraciones llegan cuando el club se prepara para la definición del torneo y generan expectativas sobre el desempeño del conjunto en la fase decisiva.",
-        "visual_subject": "Santiago Beltrán",
-        "personas": [
-          "Santiago Beltrán",
-          "Ponzio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [
-          "Clausura",
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "c211633b935aeea9bec99de4": {
       "at": 1797036264,
       "provider": "cloudflare",
@@ -5046,6 +5026,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "fbc3ae258a460e684927f2ac": {
+      "at": 1797326371,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Toronto FC contrata a Brian Priske",
+        "caption": "Brian Priske sería el próximo entrenador de Toronto FC, según una fuente de ESPN. El equipo busca revertir su mala racha de seis temporadas sin clasificar a los playoffs de la MLS.",
+        "visual_subject": "Brian Priske",
+        "personas": [
+          "Brian Priske"
+        ],
+        "clubes": [
+          "Toronto FC"
+        ],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": [
+          "Toronto"
+        ]
       }
     }
   }
