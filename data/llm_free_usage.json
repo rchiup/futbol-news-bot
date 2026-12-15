@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 9,
+      "attempts": 35,
+      "success": 10,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -85,11 +85,13 @@
         2310,
         1686,
         4593,
-        2191
+        2191,
+        2912
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -103,9 +105,9 @@
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 4,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         1439,
         10661,
@@ -119,7 +121,8 @@
         100
       ],
       "rejections": 1,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "openrouter": {
       "attempts": 1,
@@ -151,12 +154,11 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -193,56 +195,57 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "err",
+        "ok"
+      ],
+      "consecutive_errors": 0,
+      "open_until_utc": 0
+    },
+    "gemini": {
+      "recent": [
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "err",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797358318
-    },
-    "gemini": {
-      "recent": [
-        "err",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok"
-      ],
-      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -373,27 +376,6 @@
     }
   },
   "cache": {
-    "002e64b5f3d39605f2ead48b": {
-      "at": 1797099432,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo anota gol 989",
-        "caption": "Cristiano Ronaldo marcó su gol 989 en la victoria de Al Nassr 2-1 sobre Al Shabab. El encuentro también tuvo un momento destacado cuando CR7 tuvo un cruce con un rival durante el saludo protocolar de los equipos.",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [
-          "Al Nassr",
-          "Al Shabab"
-        ],
-        "competicion": [
-          "Liga árabe"
-        ],
-        "ciudad": []
-      }
-    },
     "1cfb67fd47ef857e47dd9f9f": {
       "at": 1797100404,
       "provider": "cloudflare",
@@ -5182,6 +5164,26 @@
         ],
         "competicion": "Carabao Cup",
         "ciudad": "Liverpool"
+      }
+    },
+    "6a3d7fb8712009f1d7e01e88": {
+      "at": 1797359363,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mamelodi Sundowns elimina a Palmeiras y enfrenta al PSG",
+        "caption": "Mamelodi Sundowns superó a Palmeiras en penales y se prepara para la final contra el Paris Saint‑Germain. El duelo, que se jugará en un estadio histórico de Sudáfrica, ofrece al club la oportunidad de coronarse supercampeón intercontinental, según Olé Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Mamelodi",
+          "Palmeiras",
+          "PSG"
+        ],
+        "competicion": [
+          "Intercontinental"
+        ],
+        "ciudad": []
       }
     }
   }
