@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 56,
-      "success": 23,
+      "attempts": 59,
+      "success": 26,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -99,11 +99,17 @@
         2908,
         3359,
         5164,
-        1904
+        1904,
+        1686,
+        2791,
+        3800
       ],
       "quality": [
         100,
         85,
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -188,13 +194,10 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -231,7 +234,10 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -410,80 +416,6 @@
     }
   },
   "cache": {
-    "8b18f746bb238f9494d4076b": {
-      "at": 1797113252,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mamelodi Sundowns sorprende a Palmeiras y avanza a final contra PSG",
-        "caption": "Mamelodi Sundowns, campeón africano, eliminó a Palmeiras en la tanda de penales y se clasificó para la final de la Intercontinental Cup. El triunfo, considerado una gran sorpresa, coloca al equipo sudafricano frente a Paris Saint‑Germain en la gran final.",
-        "visual_subject": "Mamelodi Sundowns",
-        "personas": [],
-        "clubes": [
-          "Mamelodi Sundowns",
-          "Palmeiras",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Intercontinental Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "517cdffca2902fb6fd0a4029": {
-      "at": 1797115282,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Gary Neville critica a Chelsea y se equivoca tras 3-3",
-        "caption": "Gary Neville, comentarista de Sky Sports, tachó a Chelsea de \"dead and buried\" cuando el equipo iba perdiendo 2-1 contra Manchester City. El partido terminó 3-3, dejando en evidencia la prematura valoración de Neville y reavivando el debate sobre la capacidad de reacción del conjunto londinense.",
-        "visual_subject": "Gary Neville",
-        "personas": [
-          "Gary Neville",
-          "Cole Palmer",
-          "Morgan Rogers",
-          "Daniel Sturridge",
-          "Michael Carrick"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Chelsea",
-          "Arsenal",
-          "Newcastle",
-          "Ipswich",
-          "Brentford",
-          "Fulham",
-          "Liverpool",
-          "Manchester United",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "a3e4eb5c31f23471ea3f4034": {
-      "at": 1797118405,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Austin MacPhee potencia el juego aéreo de Chelsea ante Manchester City",
-        "caption": "El trabajo táctico de Austin MacPhee en las jugadas de pelota parada fue clave para que Chelsea lograra igualar 3-3 ante Manchester City. Conor Coady y Thomas Hitzlsperger destacaron en Match of the Day la efectividad de las rutinas diseñadas por el entrenador especialista.",
-        "visual_subject": "Austin MacPhee",
-        "personas": [
-          "Austin MacPhee",
-          "Conor Coady",
-          "Thomas Hitzlsperger"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Manchester City"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
     "1f83fa5bb646a7da9aa9f6c7": {
       "at": 1797118878,
       "provider": "groq",
@@ -5196,6 +5128,65 @@
         ],
         "competicion": [
           "Euroliga"
+        ],
+        "ciudad": []
+      }
+    },
+    "2363e59f768122bdbc9b01e1": {
+      "at": 1797378859,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal y Manchester United compiten por Alex Freeman",
+        "caption": "Arsenal y Manchester United siguen de cerca al defensa Alex Freeman, según informes de ESPN. El lateral de la selección estadounidense estaría en la mira de ambos clubes de la Premier League, lo que intensifica la carrera por reforzar sus defensas antes del próximo mercado.",
+        "visual_subject": "Alex Freeman",
+        "personas": [
+          "Alex Freeman"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7a6d5f9461d5b06591c06b5d": {
+      "at": 1797378862,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Zaragoza vandaliza bus del Barça antes de la Copa del Rey",
+        "caption": "Aficionados del Real Zaragoza destrozaron los cristales del autobús del Barcelona antes del partido. A pesar del acto, el conjunto catalán se impuso 3-0 en la Copa del Rey en el Ibercaja Estadio, lo que aviva el debate sobre la seguridad en encuentros de alta tensión.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Real Zaragoza"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": [
+          "Zaragoza"
+        ]
+      }
+    },
+    "98fe457ff52c2f05c812acb3": {
+      "at": 1797378866,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Man City prioriza la Carabao Cup sobre la Premier League",
+        "caption": "Manchester City aseguró su pase a semifinales de la Carabao Cup y afirmó que levantar el trofeo podría valer más que cualquier título de Premier League. La declaración ha encendido la polémica entre hinchas, que cuestionan si el club está relegando la liga.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Carabao Cup",
+          "Premier League"
         ],
         "ciudad": []
       }
