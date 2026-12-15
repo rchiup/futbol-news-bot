@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 19,
       "failures": 4,
       "latencies_ms": [
@@ -118,13 +118,13 @@
         100,
         100
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 2,
       "latencies_ms": [
         1439,
@@ -132,9 +132,11 @@
         1287,
         8654,
         4189,
-        3805
+        3805,
+        1435
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -176,11 +178,10 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -219,7 +220,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -227,7 +229,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -265,9 +266,10 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -398,23 +400,6 @@
     }
   },
   "cache": {
-    "0743fd1616a382cd7a347d82": {
-      "at": 1797110227,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "VAR vuelve a ser el centro del debate en el empate City-Chelsea",
-        "caption": "El VAR volvió a ser protagonista en el frenético empate entre Manchester City y Chelsea. Los cinco goles del segundo tiempo pusieron a prueba la revisión de decisiones, reavivando la polémica sobre su aplicación.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1b06d59fbac80b40f0a04325": {
       "at": 1797111080,
       "provider": "gemini",
@@ -5179,6 +5164,24 @@
         "ciudad": [
           "Florencio Sola"
         ]
+      }
+    },
+    "3ab38ac133a136923aef16d2": {
+      "at": 1797371001,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River celebra su título en La Plata con un inesperado tema folclórico",
+        "caption": "El plantel liderado por Ponzio sorprendió durante los festejos íntimos al entonar una melodía de folclore ajena a los cánticos habituales de la hinchada. La elección musical generó curiosidad inmediata entre los seguidores, quienes ya planean adaptar la letra para trasladarla a las tribunas del Monumental.",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": "Torneo local",
+        "ciudad": "La Plata"
       }
     }
   }
