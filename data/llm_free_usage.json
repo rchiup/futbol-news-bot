@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
-      "success": 14,
+      "attempts": 30,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -19,7 +19,8 @@
         4838,
         4444,
         3578,
-        3930
+        3930,
+        5296
       ],
       "quality": [
         100,
@@ -35,13 +36,14 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 3,
       "failures": 1,
       "latencies_ms": [
@@ -54,7 +56,7 @@
         85,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -75,7 +77,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -114,7 +115,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -168,8 +170,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -204,6 +204,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok"
@@ -291,26 +293,6 @@
     }
   },
   "cache": {
-    "4dedee554a015a88c04bb3a0": {
-      "at": 1797062265,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mercedes domina la era híbrida",
-        "caption": "La introducción de los motores híbridos en 2014 no tuvo una gran acogida entre los aficionados. Sin embargo, Mercedes supo entender a la perfección el reglamento y consiguió fabricar un propulsor que les dio una gran ventaja. El final de la temporada 2021 en Abu Dhabi es considerado uno de los más épicos de la era híbrida.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Mercedes"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Abu Dhabi"
-        ]
-      }
-    },
     "3fdbe836631b1bfdf0564651": {
       "at": 1797063201,
       "provider": "cloudflare",
@@ -5064,6 +5046,27 @@
         "ciudad": [
           "Anfield",
           "Merseyside"
+        ]
+      }
+    },
+    "29d66ae8dac4a8796621a9ab": {
+      "at": 1797337545,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena sigue a Boca desde España",
+        "caption": "El técnico Vasco Arruabarrena sigue de cerca los movimientos de Boca desde España, mientras en Buenos Aires se avanzan en la conformación del plantel para 2027. Olé Argentina informa sobre los detalles del equipo.",
+        "visual_subject": "Vasco Arruabarrena",
+        "personas": [
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires",
+          "España"
         ]
       }
     }
