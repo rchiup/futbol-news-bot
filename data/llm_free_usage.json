@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
-      "success": 13,
+      "attempts": 41,
+      "success": 14,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -89,11 +89,13 @@
         2912,
         3435,
         4929,
-        3004
+        3004,
+        1778
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -111,9 +113,9 @@
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 6,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1439,
         10661,
@@ -131,7 +133,7 @@
         100
       ],
       "rejections": 2,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "openrouter": {
@@ -164,12 +166,11 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -207,14 +208,14 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -253,9 +254,10 @@
         "err",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -386,27 +388,6 @@
     }
   },
   "cache": {
-    "1be3fa4bfcbc13a6b06ab81f": {
-      "at": 1797105816,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool frustrado ante Leeds y se queda sin gol",
-        "caption": "Liverpool y Leeds United empataron 0-0 en Anfield, dejando al equipo inglés sin goles. El empate prolonga la forma indiferente de Liverpool en la Premier League, que sigue sin concretar oportunidades y genera dudas sobre su ataque.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Liverpool",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "60ca5dda39c4a39bd6eea8ef": {
       "at": 1797105928,
       "provider": "groq",
@@ -5205,6 +5186,23 @@
         "ciudad": [
           "Abu Dabi"
         ]
+      }
+    },
+    "b03f21aaeb7532585ce60e11": {
+      "at": 1797365976,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca supera a River y se vuelve el plantel más caro",
+        "caption": "Boca Juniors superó a River en el cierre de 2026 y quedó como el plantel más caro del fútbol argentino, según Transfermarkt. El dato se desprende del análisis de los valores de mercado al término de la temporada, lo que aviva el debate sobre la política de inversiones de los clubes.",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
