@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 27,
+      "attempts": 55,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -32,7 +32,8 @@
         2576,
         3479,
         3805,
-        2931
+        2931,
+        2784
       ],
       "quality": [
         100,
@@ -61,6 +62,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 27,
@@ -105,7 +107,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -204,7 +206,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -240,7 +241,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -325,26 +327,6 @@
     }
   },
   "cache": {
-    "7aad9836f5e7d10819df5ba1": {
-      "at": 1797091055,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ayudante de Almirón en Rosario Central",
-        "caption": "El ex jugador surgido en River debutó con La Banda, jugó solo seis partidos y ahora busca levantar el Torneo Clausura con el Canalla. Su carrera tomó un giro inesperado hacia el banco de Rosario Central.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Rosario Central",
-          "Colón"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "caa27290d276278e71a57013": {
       "at": 1797092480,
       "provider": "cloudflare",
@@ -5171,6 +5153,27 @@
         ],
         "competicion": [
           "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "b3e944690fede530584b8756": {
+      "at": 1797350960,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liga Profesional se pronuncia sobre gol anulado a Central",
+        "caption": "La Liga Profesional se refirió al gol anulado a Central en la final contra River, específicamente al tanto de Enzo Copetti que fue invalidado por fuera de juego. Según Olé Argentina, la entidad se pronunció sobre la utilización del VAR en ese incidente.",
+        "visual_subject": "Enzo Copetti",
+        "personas": [
+          "Enzo Copetti"
+        ],
+        "clubes": [
+          "Central",
+          "River"
+        ],
+        "competicion": [
+          "Liga Profesional"
         ],
         "ciudad": []
       }
