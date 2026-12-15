@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
-      "success": 10,
+      "attempts": 36,
+      "success": 11,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -86,11 +86,13 @@
         1686,
         4593,
         2191,
-        2912
+        2912,
+        3435
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -158,7 +160,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -197,6 +198,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -376,28 +378,6 @@
     }
   },
   "cache": {
-    "1cfb67fd47ef857e47dd9f9f": {
-      "at": 1797100404,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hamilton no seguirá a Alonso y Verstappen",
-        "caption": "Lewis Hamilton explica por qué no quiere seguir los pasos de Fernando Alonso y Max Verstappen fuera de la F1. Mientras Alonso disputará el Rally Dakar y Verstappen participará en las 24 Horas de Daytona, Hamilton se mantiene enfocado en la máxima categoría del automovilismo.",
-        "visual_subject": "Lewis Hamilton",
-        "personas": [
-          "Lewis Hamilton",
-          "Fernando Alonso",
-          "Max Verstappen"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1",
-          "Rally Dakar",
-          "24 Horas de Daytona"
-        ],
-        "ciudad": []
-      }
-    },
     "5283e8b5c01c2ce0b7795593": {
       "at": 1797102588,
       "provider": "cloudflare",
@@ -5184,6 +5164,27 @@
           "Intercontinental"
         ],
         "ciudad": []
+      }
+    },
+    "f61afd9c98490f9efd4d4b9b": {
+      "at": 1797359969,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Belgrano mantiene plantilla que venció a River y genera polémica",
+        "caption": "Belgrano conserva casi todo el plantel que le dio la victoria ante River en el Apertura, según Olé. El equipo mantiene la misma estructura a seis meses del triunfo, lo que aviva la expectativa de volver a arrebatarle un título al conjunto de Núñez.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Apertura"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
