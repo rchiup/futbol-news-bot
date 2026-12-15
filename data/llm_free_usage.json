@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 36,
+      "attempts": 37,
       "success": 11,
       "failures": 4,
       "latencies_ms": [
@@ -102,21 +102,23 @@
         100,
         100
       ],
-      "rejections": 21,
-      "last_error": "http_429",
+      "rejections": 22,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 7,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         1439,
         10661,
         1287,
-        8654
+        8654,
+        4189
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -156,14 +158,13 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -199,14 +200,14 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -245,9 +246,10 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -378,29 +380,6 @@
     }
   },
   "cache": {
-    "5283e8b5c01c2ce0b7795593": {
-      "at": 1797102588,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal prepara oferta de 80 millones por Alex Baena",
-        "caption": "Arsenal planea hacer una oferta de 80 millones de euros por el extremo izquierdo del Atlético de Madrid, Alex Baena, según un reporte. El jugador español tiene una cláusula de rescisión de 80 millones de euros en su contrato con el Atlético, que vence en 2030. Juventus también ha mostrado interés en Baena, pero no puede pagar la tarifa de transferencia que Arsenal está dispuesto a pagar.",
-        "visual_subject": "Alex Baena",
-        "personas": [
-          "Alex Baena",
-          "Mikel Arteta",
-          "Andrea Berta",
-          "Ian Wright"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Atlético de Madrid",
-          "Juventus"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "03467fcf324a186c45cc49ba": {
       "at": 1797103271,
       "provider": "cloudflare",
@@ -5184,6 +5163,34 @@
         ],
         "ciudad": [
           "Córdoba"
+        ]
+      }
+    },
+    "106a69a1cc70bd18b4521e63": {
+      "at": 1797360688,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Thomas Frank critica el formato de semifinales de la Carabao Cup",
+        "caption": "Thomas Frank calificó como horrendas las semifinales a doble partido en la Carabao Cup. El técnico del Brentford cuestionó la estructura del torneo mientras Manchester City se prepara para enfrentar a Bradford City en los cuartos de final.",
+        "visual_subject": "Thomas Frank",
+        "personas": [
+          "Thomas Frank",
+          "Kevin Keegan",
+          "Darren Huckerby",
+          "Jon Macken"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Bradford City",
+          "Brentford"
+        ],
+        "competicion": [
+          "Carabao Cup",
+          "Championship"
+        ],
+        "ciudad": [
+          "Manchester"
         ]
       }
     }
