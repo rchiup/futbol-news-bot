@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 49,
-      "success": 19,
+      "attempts": 50,
+      "success": 20,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -95,11 +95,13 @@
         2860,
         2784,
         2888,
-        3337
+        3337,
+        2908
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -178,14 +180,13 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -221,7 +222,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -400,26 +402,6 @@
     }
   },
   "cache": {
-    "1b06d59fbac80b40f0a04325": {
-      "at": 1797111080,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Reglamento de AFA clasifica a Boca a un torneo de 2028",
-        "caption": "Boca Juniors aseguró su participación en una competencia internacional programada para 2028 debido a una particular interpretación de las bases de la AFA. El club ya contaba con cuatro clasificaciones confirmadas para copas de 2027 tras los títulos obtenidos durante esta temporada.",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "AFA"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "8de0fd0feb54a6877a1035cb": {
       "at": 1797111083,
       "provider": "groq",
@@ -5182,6 +5164,28 @@
         ],
         "competicion": "Torneo local",
         "ciudad": "La Plata"
+      }
+    },
+    "390815d8d063557e110d7a6f": {
+      "at": 1797372331,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester City humilla a Bradford 5-0 con Rulli titular",
+        "caption": "Rulli titular, Manchester City aplastó 5-0 a Bradford y avanza a semifinales. La ausencia de Enzo generó críticas por la rotación de la plantilla en la Carabao Cup, aunque la goleada subraya la brecha de nivel entre la Premier y la Tercera División inglesa.",
+        "visual_subject": "Rulli",
+        "personas": [
+          "Rulli",
+          "Enzo"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Bradford City"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": []
       }
     }
   }
