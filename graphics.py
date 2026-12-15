@@ -453,8 +453,14 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         d.rounded_rectangle((64, 186, 64 + kick_w, 238), radius=10, fill=(*HOT, 255))
         d.text((86, 212), kicker, font=kick_face, fill=(12, 14, 18, 255), anchor="lm")
         panel = bool(question)
-        face, lines = fit_lines(d, headline, 952, top_size=150 if not panel else 136, max_lines=5)
-        line_h = getattr(face, "size", 70) + 12
+        room = 1188 - 272 - (_debate_layout(d, question.upper())[3] + 40 if panel else 160)
+        top_size = 150 if not panel else 136
+        while True:
+            face, lines = fit_lines(d, headline, 952, top_size=top_size, max_lines=5)
+            line_h = getattr(face, "size", 70) + 12
+            if len(lines) * line_h <= room or top_size <= 60:
+                break
+            top_size = getattr(face, "size", top_size) - 4
         y = 272
         for line in lines:
             _rich_line(d, (64, y), line, face, (250, 251, 253, 255), (*highlight_colour(accent), 255), marks)
