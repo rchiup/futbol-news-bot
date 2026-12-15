@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
-      "success": 15,
+      "attempts": 43,
+      "success": 16,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -91,11 +91,13 @@
         4929,
         3004,
         1778,
-        3996
+        3996,
+        2860
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -172,7 +174,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "err",
@@ -210,6 +211,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -390,38 +392,6 @@
     }
   },
   "cache": {
-    "a2d94648bce43938e54de435": {
-      "at": 1797106159,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester City y Chelsea exponen la crisis de nivel en Premier League",
-        "caption": "El duelo entre Manchester City y Chelsea dejó en evidencia la falta de jerarquía del fútbol inglés tras una semana sin triunfos europeos. Pese a la inversión millonaria en ambos planteles, el desarrollo del partido reflejó dudas sobre el presente competitivo de la liga.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Enzo Maresca",
-          "Danny Welbeck",
-          "Pedro Neto",
-          "Levi Colwill",
-          "Morgan Rogers",
-          "Cole Palmer",
-          "Gary Neville",
-          "Emmanuel Emegha",
-          "Iliman Ndiaye",
-          "Marc Guehi",
-          "Emi Martinez"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Chelsea",
-          "Liverpool",
-          "Crystal Palace"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
     "8344c5bb5d2b65e7827fc27d": {
       "at": 1797107015,
       "provider": "groq",
@@ -5199,6 +5169,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "6060e264918f08535e14ab83": {
+      "at": 1797368380,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Maresca no cita a Enzo Fernández para el Carabao Cup",
+        "caption": "Enzo Fernández quedó al margen del Manchester City porque el entrenador Enzo Maresca no lo incluyó en la lista contra el Bradford City en la Carabao Cup. La decisión sorprende a la afición, que esperaba ver al volante argentino aportar su visión de juego tras su llegada al club.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández",
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Bradford City"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
