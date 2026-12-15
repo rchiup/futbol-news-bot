@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 13,
       "failures": 0,
       "latencies_ms": [
@@ -35,20 +35,22 @@
         85,
         100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 13,
-      "success": 2,
+      "attempts": 14,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
         2396,
-        2356
+        2356,
+        1087
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 10,
       "last_error": "content_rejected",
@@ -67,11 +69,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -110,7 +111,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -165,7 +167,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -202,7 +203,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -287,54 +289,6 @@
     }
   },
   "cache": {
-    "b9e9d6291bac3bded3949dad": {
-      "at": 1797061166,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola admite debilidades en el plantel de Liverpool",
-        "caption": "Andoni Iraola reconoce que el calendario apretado ha expuesto las debilidades de su equipo, especialmente en la posición de lateral. El técnico ha utilizado 20 jugadores en la Premier League y la Champions League, y ha admitido que la lesión de varios jugadores ha afectado la profundidad del plantel. La situación en el lateral izquierdo es particularmente preocupante, con Milos Kerkez y Kostas Tsimikas cometiendo errores costosos en los últimos partidos.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Jeremy Jacquet",
-          "Alisson",
-          "Giorgi Mamardashvili",
-          "Ibrahima Konate",
-          "Joe Gomez",
-          "Ronald Araujo",
-          "Virgil van Dijk",
-          "Milos Kerkez",
-          "Kostas Tsimikas",
-          "Steve McManaman",
-          "Luke Chambers",
-          "Julian Ward",
-          "Lewis Hall",
-          "Archie Brown",
-          "Conor Bradley",
-          "Jeremie Frimpong",
-          "Ryan Gravenberch",
-          "Trey Nyoni"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Manchester United",
-          "Club Brugge",
-          "Chelsea",
-          "Porto",
-          "Everton",
-          "Sunderland",
-          "Barcelona",
-          "Newcastle",
-          "Fenerbahce"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "6f84ea6535ca89d908890348": {
       "at": 1797061520,
       "provider": "groq",
@@ -5088,6 +5042,26 @@
         "clubes": [],
         "competicion": [
           "Abierto de Australia"
+        ],
+        "ciudad": []
+      }
+    },
+    "4ea8bcd21e78b2d6e52598c1": {
+      "at": 1797335727,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Betinho pierde todo por alcohol y cae en la indigencia",
+        "caption": "Betinho, exdelantero del Palmeiras que anotó el gol histórico de la Copa de Brasil 2012, vive en la calle sin poder pagar alquiler ni servicios básicos. Según Olé Argentina, el exjugador culpa su adicción al alcohol y asegura no sentir lástima por los demás, solo por sí mismo, lo que ha generado polémica entre hinchas que recuerdan su gloria.",
+        "visual_subject": "Betinho",
+        "personas": [
+          "Betinho"
+        ],
+        "clubes": [
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa de Brasil"
         ],
         "ciudad": []
       }
