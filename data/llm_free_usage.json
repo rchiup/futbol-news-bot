@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 15,
+      "attempts": 33,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -20,7 +20,8 @@
         4444,
         3578,
         3930,
-        5296
+        5296,
+        3740
       ],
       "quality": [
         100,
@@ -37,13 +38,14 @@
         85,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 3,
       "failures": 1,
       "latencies_ms": [
@@ -56,7 +58,7 @@
         85,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -77,7 +79,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -115,6 +116,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -169,8 +171,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -203,6 +203,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -293,27 +295,6 @@
     }
   },
   "cache": {
-    "3fdbe836631b1bfdf0564651": {
-      "at": 1797063201,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool enfrenta a Leeds y Manchester City se enfrenta a Chelsea",
-        "caption": "El Liverpool se enfrenta a un Leeds en forma este sábado. Mientras, el Manchester City busca superar a un Chelsea que intenta mejorar su posición en la tabla. Los partidos prometen ser emocionantes con alineaciones interesantes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Liverpool",
-          "Leeds",
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "11c2066cfcf0fc107faf65fc": {
       "at": 1797064510,
       "provider": "cloudflare",
@@ -5067,6 +5048,43 @@
         "ciudad": [
           "Buenos Aires",
           "España"
+        ]
+      }
+    },
+    "09aa49f4e25aacd06b5d5807": {
+      "at": 1797337904,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nick Cushing sería el próximo entrenador de Arsenal Women",
+        "caption": "Nick Cushing es el principal candidato para el puesto de entrenador de Arsenal Women, equipo que busca reemplazar a Renee Slegers. Cushing ya dirigió a Manchester City en la WSL y tiene experiencia en la NWSL con Denver Summit. Su nombramiento podría producirse antes del Año Nuevo.",
+        "visual_subject": "Nick Cushing",
+        "personas": [
+          "Nick Cushing",
+          "Renee Slegers",
+          "Melissa Clarke-Reed",
+          "Karen Bardsley",
+          "Jonas Eidevall"
+        ],
+        "clubes": [
+          "Arsenal Women",
+          "Manchester City",
+          "Denver Summit",
+          "Chelsea",
+          "Inter Milan",
+          "Charlton Athletic",
+          "New York City FC"
+        ],
+        "competicion": [
+          "Women's Super League",
+          "NWSL",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Denver",
+          "Manchester",
+          "Londres",
+          "Milán"
         ]
       }
     }
