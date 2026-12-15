@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
-      "success": 11,
+      "attempts": 38,
+      "success": 12,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -87,11 +87,13 @@
         4593,
         2191,
         2912,
-        3435
+        3435,
+        4929
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -158,13 +160,12 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -201,7 +202,8 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -380,29 +382,6 @@
     }
   },
   "cache": {
-    "03467fcf324a186c45cc49ba": {
-      "at": 1797103271,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tapia y Coello remontan en Premier Padel Finals",
-        "caption": "Tapia y Coello salvaron tres match points para avanzar a la final del Premier Padel Finals. Los N°1 remontaron un partidazo ante Franco Stupaczuk y Jon Sanz por 7-5, 3-6 y 7-5. Buscarán conquistar su 15° título de la temporada en Barcelona.",
-        "visual_subject": "Tapia y Coello",
-        "personas": [
-          "Tapia",
-          "Coello",
-          "Franco Stupaczuk",
-          "Jon Sanz"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Premier Padel Finals"
-        ],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "bf71f20d5cd398b2f3b84b23": {
       "at": 1797104261,
       "provider": "cloudflare",
@@ -5192,6 +5171,27 @@
         "ciudad": [
           "Manchester"
         ]
+      }
+    },
+    "d7146ce1d36bd26efe4f64ec": {
+      "at": 1797361152,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Montiel insiste en jugar pese a desgarro y River entrena",
+        "caption": "Montiel, delantero de River, se niega a bajar del Trofeo de Campeones pese al desgarro que lo deja fuera del partido contra Belgrano. River entrenó y el jugador sigue sin ser descartado, según Olé Argentina, avivando la polémica entre hinchas.",
+        "visual_subject": "Montiel",
+        "personas": [
+          "Montiel"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
       }
     }
   }
