@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 47,
-      "success": 18,
+      "attempts": 48,
+      "success": 19,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -94,11 +94,13 @@
         3996,
         2860,
         2784,
-        2888
+        2888,
+        3337
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -178,7 +180,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -217,7 +218,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -396,31 +398,6 @@
     }
   },
   "cache": {
-    "9b88805f92485700e43b2f7d": {
-      "at": 1797108692,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Luis Enrique impulsa al PSG a victoria 2-0 sobre Paris FC",
-        "caption": "Luis Enrique dirigió al PSG a una victoria por 2-0 sobre el Paris FC en el Parque de los Príncipes, consolidando su impulso antes de la final de la Copa Intercontinental. El conjunto parisino llega envalentonado al duelo decisivo contra Mamelodi Sundowns, que eliminó a Palmeiras.",
-        "visual_subject": "Luis Enrique",
-        "personas": [
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "PSG",
-          "Paris FC",
-          "Mamelodi Sundowns",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa Intercontinental"
-        ],
-        "ciudad": [
-          "París"
-        ]
-      }
-    },
     "0743fd1616a382cd7a347d82": {
       "at": 1797110227,
       "provider": "groq",
@@ -5178,6 +5155,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "12a64bc78facfde4547796e4": {
+      "at": 1797370752,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Racing y Talleres se enfrentan por el Trofeo de Reserva",
+        "caption": "Racing, campeón del Apertura, y Talleres, que venció a Boca en la final del Clausura, se medirán a las 19 h en el Florencio Sola por el Trofeo de Reserva. El vencedor se alzará campeón de la categoría, avivando la rivalidad entre ambas academias.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Racing",
+          "Talleres",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeones de Reserva",
+          "Torneo Apertura",
+          "Clausura"
+        ],
+        "ciudad": [
+          "Florencio Sola"
+        ]
       }
     }
   }
