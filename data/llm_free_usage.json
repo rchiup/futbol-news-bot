@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -19,18 +19,20 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
-      "success": 1,
+      "attempts": 9,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        2396
+        2396,
+        2356
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected",
@@ -49,11 +51,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -92,9 +93,10 @@
         "rej",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -146,7 +148,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -183,6 +184,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -269,29 +271,6 @@
     }
   },
   "cache": {
-    "aaa4bf21195d8c6bd1a95f7e": {
-      "at": 1797032634,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "NBA reconoce error arbitral que le costó la derrota a los Lakers",
-        "caption": "La NBA admitió que el árbitro omitió una llamada crucial al final del partido del jueves entre los Lakers y los Jazz. El error se dio cuando Utah anotó un triple antes del pitido final, sellando la victoria. Con la confesión, la liga reconoce que la decisión influyó directamente en la derrota de los Lakers. El comunicado no indica sanciones al árbitro, pero abre la discusión sobre la revisión de jugadas al final de los encuentros.",
-        "visual_subject": "",
-        "personas": [
-          "NBA",
-          "Lakers",
-          "Jazz"
-        ],
-        "clubes": [
-          "Los Lakers",
-          "Jazz"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "5323e067b4298bfb26826e57": {
       "at": 1797032742,
       "provider": "gemini",
@@ -5038,6 +5017,33 @@
           "Naples",
           "Manchester"
         ]
+      }
+    },
+    "0780227e937b0b22ec5fce0b": {
+      "at": 1797323126,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal condiciona venta de Gyokeres a fichar a Watkins",
+        "caption": "Arsenal escuchará ofertas por Viktor Gyokeres si cierra el fichaje de Ollie Watkins. Según informes, los gunners buscan reforzar la delantera en enero y el delantero sueco, escasamente usado en liga, ha sido elogiado por Mikel Arteta por su rendimiento en la Champions, mientras que el exjugador Gus Poyet asegura que el club vendería a Gyokeres si incorpora a Julián Álvarez.",
+        "visual_subject": "Viktor Gyokeres",
+        "personas": [
+          "Viktor Gyokeres",
+          "Ollie Watkins",
+          "Mikel Arteta",
+          "Gus Poyet"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Al-Hilal",
+          "Aston Villa",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
