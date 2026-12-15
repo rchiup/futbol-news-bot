@@ -2,16 +2,18 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 10,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2359,
         2572,
         3635,
-        2491
+        2491,
+        3288
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -145,7 +147,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -182,6 +183,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -267,25 +269,6 @@
     }
   },
   "cache": {
-    "76f2c57e311b727f60b68c91": {
-      "at": 1797032370,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Juan Pablo Nehin interpretará el himno en la final de River",
-        "caption": "Juan Pablo Nehin, quien nació con hipoacusia bilateral y representó a la selección argentina de fútbol, será el encargado de realizar la interpretación del himno nacional en lenguaje de señas durante la ceremonia previa a la final. El encuentro definitorio enfrentará a River Plate y Rosario Central. Esta participación destaca la trayectoria del exjugador en el deporte adaptado y su rol en la visibilización de la inclusión en eventos masivos del fútbol argentino.",
-        "visual_subject": "Juan Pablo Nehin",
-        "personas": [
-          "Juan Pablo Nehin"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": "Final de la Copa",
-        "ciudad": ""
-      }
-    },
     "aaa4bf21195d8c6bd1a95f7e": {
       "at": 1797032634,
       "provider": "groq",
@@ -5026,6 +5009,35 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "8e8b6d70644317b845b7896f": {
+      "at": 1797322149,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Romano descarta venta de McTominay en enero",
+        "caption": "Scott McTominay no dejará Napoli en enero, según Fabrizio Romano. El medio italiano asegura que Napoli ofrecerá un nuevo contrato al jugador escocés, que está bajo contrato hasta 2028. Manchester United y otros clubes han mostrado interés en el jugador, pero Napoli quiere retenerlo.",
+        "visual_subject": "Scott McTominay",
+        "personas": [
+          "Scott McTominay",
+          "Fabrizio Romano",
+          "Giovanni Scotto"
+        ],
+        "clubes": [
+          "Napoli",
+          "Manchester United",
+          "Aston Villa",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Serie A",
+          "Premier League"
+        ],
+        "ciudad": [
+          "Naples",
+          "Manchester"
+        ]
       }
     }
   }
