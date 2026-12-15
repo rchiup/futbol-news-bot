@@ -1,185 +1,20 @@
 {
-  "date_utc": "2026-12-14",
+  "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 38,
+      "attempts": 1,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        2166,
-        7952,
-        4245,
-        4607,
-        3461,
-        3122,
-        2699,
-        4068,
-        3071,
-        3942,
-        8424,
-        4395,
-        5704,
-        2262,
-        3552,
-        3655,
-        6937,
-        8816,
-        5616,
-        2146,
-        3398,
-        2209,
-        2285,
-        3676,
-        7152,
-        4331,
-        6154,
-        3989,
-        2774,
-        3859
+        2359
       ],
       "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
         100
       ],
-      "rejections": 22,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 38,
-      "success": 17,
-      "failures": 1,
-      "latencies_ms": [
-        3675,
-        3278,
-        4886,
-        2175,
-        4123,
-        1821,
-        2668,
-        1788,
-        2381,
-        3489,
-        3896,
-        2721,
-        5914,
-        2915,
-        3003,
-        1812,
-        2367
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 20,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797217921
-    },
-    "gemini": {
-      "attempts": 9,
-      "success": 6,
-      "failures": 2,
-      "latencies_ms": [
-        1693,
-        1008,
-        6250,
-        1390,
-        3280,
-        1535
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        85,
-        100
-      ],
-      "rejections": 1,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 3,
-      "success": 2,
-      "failures": 1,
-      "latencies_ms": [
-        40774,
-        22788
-      ],
-      "quality": [
-        100,
-        100
-      ],
-      "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797265573
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -277,7 +112,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -314,6 +148,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -399,25 +234,6 @@
     }
   },
   "cache": {
-    "afd0fc6f1201df0e9745ced9": {
-      "at": 1797022780,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jugador de Colón busca ascenso",
-        "caption": "El jugador que estuvo en el Manchester City, debutó a los 16 años con Gaby Milito y fue vendido al Viejo Continente por seis millones de dólares, busca el ascenso con Colón este domingo. Su carrera se vio afectada por lesiones, pero ahora busca meterse en el corazón de los hinchas sabaleros.",
-        "visual_subject": "",
-        "personas": [
-          "Gaby Milito"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Colón"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "dcc5f632ca22fda6bed9362f": {
       "at": 1797024336,
       "provider": "cloudflare",
@@ -5121,6 +4937,27 @@
         ],
         "competicion": [
           "NBA Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "5c95c7ee2aef81a6eb10d2a0": {
+      "at": 1797294936,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zielinski avanza en renovación con Belgrano",
+        "caption": "Zielinski, delantero de Belgrano, avanzó en la renovación de su contrato a días de enfrentar a River en el Trofeo de Campeones, según Olé Argentina. Su vínculo actual termina a fin de año.",
+        "visual_subject": "Zielinski",
+        "personas": [
+          "Zielinski"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
