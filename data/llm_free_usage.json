@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
+      "attempts": 51,
       "success": 27,
       "failures": 0,
       "latencies_ms": [
@@ -63,13 +63,13 @@
         85,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
+      "attempts": 25,
       "success": 5,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         2396,
         2356,
@@ -85,27 +85,28 @@
         100
       ],
       "rejections": 17,
-      "last_error": "content_rejected",
+      "last_error": "http_400",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1439
+        1439,
+        10661
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -144,14 +145,14 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -190,6 +191,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -197,7 +199,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -236,7 +237,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -321,34 +323,6 @@
     }
   },
   "cache": {
-    "a949bc39884ebb215fd3b455": {
-      "at": 1797087551,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City evitó pagar hasta 58 millones de libras en impuestos",
-        "caption": "El club de fútbol inglés Manchester City habría evitado pagar entre 47 y 58 millones de libras en impuestos durante ocho temporadas, según un análisis de la thinktank Tax Policy Associates. Los pagos anuales de 10 millones de libras a los jugadores por 'derechos de imagen' fueron considerados como salarios disfrazados, lo que permitió al club ahorrar millones de libras en impuestos. La investigación se suma a las ya existentes sobre las finanzas del club, que enfrenta una apelación contra la decisión de la Premier League de sancionarlo por incumplir las reglas financieras.",
-        "visual_subject": "Manchester City",
-        "personas": [
-          "Andy Burnham",
-          "Dan Neidle",
-          "Roberto Mancini",
-          "Yaya Touré",
-          "Garry Cook",
-          "Khaldoon al-Mubarak",
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "4775c61e418a4d0e5c8a34d1": {
       "at": 1797088523,
       "provider": "cloudflare",
@@ -5164,6 +5138,39 @@
           "Liga argentina"
         ],
         "ciudad": []
+      }
+    },
+    "51dc64f5e00aece632ac2db1": {
+      "at": 1797348570,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Tottenham busca fichar a Estevao pese a la negativa de Chelsea",
+        "caption": "Tottenham planea intentar el fichaje de Estevao en enero ante su falta de gol, aunque Chelsea considera al brasileño una pieza intocable de su proyecto. Fabrizio Romano confirmó que el jugador no saldrá y el club londinense busca renovar su contrato.",
+        "visual_subject": "Estevao",
+        "personas": [
+          "Estevao",
+          "Omar Marmoush",
+          "Savio",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Chelsea",
+          "Leeds",
+          "Hull",
+          "Barcelona",
+          "Bayern Munich",
+          "Paris Saint-Germain",
+          "Crystal Palace",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
