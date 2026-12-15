@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 55,
+      "attempts": 56,
       "success": 23,
       "failures": 4,
       "latencies_ms": [
@@ -126,13 +126,13 @@
         100,
         100
       ],
-      "rejections": 28,
+      "rejections": 29,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 16,
+      "success": 8,
       "failures": 2,
       "latencies_ms": [
         1439,
@@ -141,9 +141,11 @@
         8654,
         4189,
         3805,
-        1435
+        1435,
+        1531
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -186,14 +188,13 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -229,7 +230,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -238,7 +240,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -275,7 +276,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -408,27 +410,6 @@
     }
   },
   "cache": {
-    "767166abb8b5c73f744b8701": {
-      "at": 1797112630,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River y Central critican el césped en la final del Clausura",
-        "caption": "River Plate y Central Córdoba criticaron el pésimo estado del césped del Estadio Único de La Plata antes de la final del Clausura. El deteriorado terreno de juego llamó la atención de todos en la previa, según informó Olé Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Central Córdoba"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "8b18f746bb238f9494d4076b": {
       "at": 1797113252,
       "provider": "groq",
@@ -5192,6 +5173,29 @@
         "clubes": [],
         "competicion": [
           "Sudamericana 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "5b5b0ef39b0360a94175290a": {
+      "at": 1797376771,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Facundo Campazzo falla el triple decisivo en derrota del Real Madrid",
+        "caption": "Facundo Campazzo lideró la remontada del Real Madrid ante Bayern Múnich, pero erró el lanzamiento final que sentenció la caída por un punto. Pese a su destacada actuación individual, el base argentino no pudo evitar el traspié del equipo merengue en la Euroliga.",
+        "visual_subject": "Facundo Campazzo",
+        "personas": [
+          "Facundo Campazzo",
+          "Gonzalo Corbalán"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Bayern Múnich",
+          "Valencia"
+        ],
+        "competicion": [
+          "Euroliga"
         ],
         "ciudad": []
       }
