@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 11,
+      "attempts": 25,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -16,7 +16,8 @@
         3181,
         3319,
         2985,
-        4838
+        4838,
+        4444
       ],
       "quality": [
         100,
@@ -29,7 +30,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "content_rejected"
@@ -163,7 +165,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -198,7 +199,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -283,27 +285,6 @@
     }
   },
   "cache": {
-    "d5d16d835d886f70f26eb7c2": {
-      "at": 1797055889,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Saudi Arabia rechaza críticas sobre su papel en la COP31",
-        "caption": "El ministro de Energía de Arabia Saudita, Prince Abdulaziz bin Salman, ha rechazado las acusaciones de que el reino intentó sabotear las conversaciones sobre el cambio climático en la COP31. Los informes sugieren que una coalición liderada por Arabia Saudita rechazó un borrador inicial en favor de un texto revisado con referencias más suaves a la eliminación de los combustibles fósiles y menos énfasis en el objetivo de calentamiento global de 1,5°C.",
-        "visual_subject": "Prince Abdulaziz bin Salman",
-        "personas": [
-          "Prince Abdulaziz bin Salman"
-        ],
-        "clubes": [],
-        "competicion": [
-          "COP31"
-        ],
-        "ciudad": [
-          "Al Khobar",
-          "Al-Ahsa"
-        ]
-      }
-    },
     "3e29fa163bcee74e91e95be8": {
       "at": 1797056601,
       "provider": "groq",
@@ -5067,6 +5048,48 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c7a80aca1e8ae9e2d95eb98d": {
+      "at": 1797334313,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Andrea Berta facilita conversaciones por Alex Baena",
+        "caption": "Andrea Berta, director deportivo de Arsenal, ha facilitado conversaciones directas con Atletico Madrid por Alex Baena, quien tiene una cláusula de rescisión de 67 millones de libras. Baena ha anotado siete goles y cuatro asistencias en 16 partidos de La Liga esta temporada. Arsenal busca refuerzos en el mercado de invierno y Baena es una de las opciones consideradas",
+        "visual_subject": "Andrea Berta",
+        "personas": [
+          "Andrea Berta",
+          "Alex Baena",
+          "Mikel Arteta",
+          "Gabriel Martinelli",
+          "Leandro Trossard",
+          "Christos Tzolis",
+          "Julian Alvarez",
+          "Antonio Nusa",
+          "Endrick",
+          "Vinicius Junior",
+          "Nico Williams",
+          "Kevin Schade",
+          "Abde Ezzalzouli",
+          "Darren Bent"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Atletico Madrid",
+          "RB Leipzig",
+          "Real Madrid",
+          "Athletic Club",
+          "Brentford",
+          "Real Betis",
+          "Tottenham",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga"
         ],
         "ciudad": []
       }
