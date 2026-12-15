@@ -2,8 +2,8 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 13,
+      "attempts": 28,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         2359,
@@ -18,7 +18,8 @@
         2985,
         4838,
         4444,
-        3578
+        3578,
+        3930
       ],
       "quality": [
         100,
@@ -33,7 +34,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -69,7 +71,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -166,7 +168,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -204,7 +205,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -289,39 +291,6 @@
     }
   },
   "cache": {
-    "6f84ea6535ca89d908890348": {
-      "at": 1797061520,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mac Allister y Liverpool enfrentan estancamiento contractual",
-        "caption": "Alexis Mac Allister, mediocampista del Liverpool, informó que las negociaciones para una nueva extensión contractual apenas inician. Según su agente, Carlos Mac Allister, los primeros ofrecimientos no fueron satisfactorios y el club debe presentar una propuesta sólida, mientras el jugador ya contempla retirarse en Argentina y jugar en Argentinos Juniors al final de su carrera.",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "Carlos Mac Allister",
-          "Martin Arevalo",
-          "Ismael Mahmoud",
-          "Kevin Mac Allister",
-          "Arne Slot",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Brighton",
-          "Argentinos Juniors",
-          "Union Saint-Gilloise"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Brighton",
-          "Argentina"
-        ]
-      }
-    },
     "4dedee554a015a88c04bb3a0": {
       "at": 1797062265,
       "provider": "cloudflare",
@@ -5064,6 +5033,38 @@
           "Copa de Brasil"
         ],
         "ciudad": []
+      }
+    },
+    "6f629794a05152ae5573ef09": {
+      "at": 1797337430,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool busca a Balde para reemplazar a Kerkez",
+        "caption": "Liverpool mantiene conversaciones para traer al lateral izquierdo del Barcelona Alejandro Balde en enero, según informes. El equipo busca refuerzos en esa posición debido a las dificultades de Milos Kerkez, quien costó 40 millones de libras en el verano de 2025. Kostas Tsimikas ya ha sido informado de que puede dejar el equipo en enero si surge una oferta adecuada.",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Milos Kerkez",
+          "Andy Robertson",
+          "Kostas Tsimikas",
+          "Jorge Mendes",
+          "Araujo",
+          "Jamie Carragher",
+          "Jeremie Frimpong",
+          "Gary Neville",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona",
+          "Tottenham"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Anfield",
+          "Merseyside"
+        ]
       }
     }
   }
