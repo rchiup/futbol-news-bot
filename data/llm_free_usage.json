@@ -2,13 +2,15 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2359
+        2359,
+        2572
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -111,7 +113,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -148,6 +149,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -234,22 +236,6 @@
     }
   },
   "cache": {
-    "dcc5f632ca22fda6bed9362f": {
-      "at": 1797024336,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Fox pierde derechos de la Copa Mundial",
-        "caption": "El broadcaster estadounidense Fox ha perdido los derechos para transmitir las próximas dos Copas Mundiales de la FIFA en Estados Unidos y Canadá, según informes que sugieren que la FIFA ha acordado un trato con el servicio de streaming Netflix. Fox había atraído audiencias récord para el torneo de 2026, con alrededor de 40 millones de espectadores en Estados Unidos viendo la final. La empresa expresó su decepción por la decisión de la FIFA.",
-        "visual_subject": "Fox",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "12f863206149fdd73e553622": {
       "at": 1797026383,
       "provider": "groq",
@@ -4958,6 +4944,24 @@
         ],
         "competicion": [
           "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "5678950beb714c39bb6ae51e": {
+      "at": 1797299113,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Guillermo Francella narra documental sobre Mundial 2026",
+        "caption": "Guillermo Francella es el narrador de 'Cuando el mundo se detiene', un documental que repasa el Mundial 2026 con testimonios de fanáticos de distintos países. Se estrena el 18 de diciembre en Disney+ y muestra el impacto de la competencia más allá de lo deportivo.",
+        "visual_subject": "Guillermo Francella",
+        "personas": [
+          "Guillermo Francella"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2026"
         ],
         "ciudad": []
       }
