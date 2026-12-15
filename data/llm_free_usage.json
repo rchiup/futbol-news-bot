@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
-      "success": 6,
+      "attempts": 31,
+      "success": 7,
       "failures": 3,
       "latencies_ms": [
         2396,
@@ -82,11 +82,13 @@
         1087,
         3734,
         7925,
-        2310
+        2310,
+        1686
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -143,11 +145,10 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -186,7 +187,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -365,49 +367,6 @@
     }
   },
   "cache": {
-    "1133ccc858a13c9d1c3687e6": {
-      "at": 1797096560,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool y Leeds empatan sin goles",
-        "caption": "Liverpool y Leeds igualaron sin goles en Anfield, con James Trafford realizando varias paradas clave para evitar la victoria de los locales. El portero de Leeds fue fundamental en la segunda mitad, cuando Liverpool mejoró su juego y tuvo varias oportunidades de marcar. La falta de efectividad en el ataque y la solidez defensiva de Leeds permitieron a los visitantes llevarse un punto de Anfield.",
-        "visual_subject": "James Trafford",
-        "personas": [
-          "James Trafford",
-          "Andoni Iraola",
-          "Daniel Farke",
-          "Stuart Attwell",
-          "Dominic Calvert-Lewin",
-          "Jayden Bogle",
-          "Ethan Ampadu",
-          "Ao Tanaka",
-          "Alexander Isak",
-          "Virgil van Dijk",
-          "Alexis Mac Allister",
-          "Bradley Barcola",
-          "Ronald Araujo",
-          "Jeremy Jacquet",
-          "Florian Wirtz",
-          "Tarik Muharemovic",
-          "Harry Wilson",
-          "Alisson",
-          "Joe Gomez",
-          "Victor Muñoz",
-          "Cody Gakpo"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "df3496b771e4aa70e5c0c7a9": {
       "at": 1797097278,
       "provider": "groq",
@@ -5203,6 +5162,27 @@
           "Los Ángeles",
           "Ezeiza"
         ]
+      }
+    },
+    "2faee001c99d444698ae0685": {
+      "at": 1797356615,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Howard Webb asegura que árbitros fallaron penal a Manchester City",
+        "caption": "Howard Webb, jefe de árbitros de la Premier League, declaró que los oficiales que no concedieron el penal a Manchester City contra Arsenal saben que se equivocaron. El fallo, que dejó sin oportunidad de gol al City en un partido que terminó 2-2, ha encendido la polémica entre entrenadores y aficionados, que exigen revisión de los protocolos arbitrales.",
+        "visual_subject": "Howard Webb",
+        "personas": [
+          "Howard Webb"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
