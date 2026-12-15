@@ -111,17 +111,19 @@
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 9,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         1439,
         10661,
         1287,
         8654,
-        4189
+        4189,
+        3805
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -162,7 +164,7 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -212,7 +214,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -251,7 +252,8 @@
         "ok",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -384,23 +386,6 @@
     }
   },
   "cache": {
-    "6ffc166e4047d26e5af4427d": {
-      "at": 1797104972,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City y Chelsea empatan 3-3",
-        "caption": "Manchester City y Chelsea jugaron un emocionante partido que terminó 3-3, con múltiples revisiones del VAR y cambios de liderato. El partido estuvo marcado por un autogol inusual y varias decisiones polémicas del árbitro.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1be3fa4bfcbc13a6b06ab81f": {
       "at": 1797105816,
       "provider": "groq",
@@ -5197,6 +5182,29 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "c952fd1780aa3d5330de0003": {
+      "at": 1797363055,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Andrea Stella destaca el resurgimiento de Oscar Piastri en McLaren",
+        "caption": "Andrea Stella calificó como un trabajo magnífico el cierre de temporada de Oscar Piastri tras un año complejo bajo el reglamento de 2026. El director de McLaren valoró el rendimiento del australiano en Abu Dabi como un impulso clave para el futuro.",
+        "visual_subject": "Oscar Piastri",
+        "personas": [
+          "Andrea Stella",
+          "Oscar Piastri"
+        ],
+        "clubes": [
+          "McLaren"
+        ],
+        "competicion": [
+          "Formula 1"
+        ],
+        "ciudad": [
+          "Abu Dabi"
+        ]
       }
     }
   }
