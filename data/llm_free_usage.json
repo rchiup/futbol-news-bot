@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
+      "attempts": 54,
       "success": 27,
       "failures": 0,
       "latencies_ms": [
@@ -63,23 +63,25 @@
         85,
         100
       ],
-      "rejections": 26,
+      "rejections": 27,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 5,
+      "attempts": 28,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         2396,
         2356,
         1087,
         3734,
-        7925
+        7925,
+        2310
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100
@@ -103,11 +105,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -146,9 +147,10 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -199,7 +201,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -236,6 +237,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -323,27 +325,6 @@
     }
   },
   "cache": {
-    "4775c61e418a4d0e5c8a34d1": {
-      "at": 1797088523,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Van Dijk se pierde partido de Premier League",
-        "caption": "El capitán del Liverpool, Virgil van Dijk, será baja para el partido contra Leeds United, poniendo fin a su racha de 53 partidos consecutivos. La lesión lo deja fuera de la convocatoria para el sábado. Van Dijk no se perdía un partido de Premier League en 19 meses.",
-        "visual_subject": "Virgil van Dijk",
-        "personas": [
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "7aad9836f5e7d10819df5ba1": {
       "at": 1797091055,
       "provider": "cloudflare",
@@ -5171,6 +5152,27 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "34ed121fb361a581fa88a1b0": {
+      "at": 1797349404,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Luciano Lollo se retira y revive polémica por River",
+        "caption": "Luciano Lollo, defensor de 39 años, anunció su retiro en redes sociales, dejando la actividad profesional. El exjugador, recordado por la polémica que lo acusa de mandar a River a la B y por haber ganado una Libertadores con el Millonario, vuelve a ser tema de debate entre hinchas, según informó Olé Argentina.",
+        "visual_subject": "Luciano Lollo",
+        "personas": [
+          "Luciano Lollo"
+        ],
+        "clubes": [
+          "Los Andes de Alejo Ledesma",
+          "River"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
