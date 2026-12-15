@@ -23,6 +23,7 @@ import feedparser
 import requests
 from PIL import Image, ImageDraw, ImageFont
 from graphics import render_card
+import copy_lint
 from ai_art import generate_illustration, ai_image_provider_configured, resolve_athlete
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
@@ -131,6 +132,28 @@ def normalize_title(value: str) -> str:
     return " ".join(w for w in words if w not in STOP)
 
 
+SPORT_HINTS = (
+    ("F1", r"\b(?:f[oó]rmula 1|formula one|\bf1\b|gran premio|grand prix|colapinto|verstappen|hamilton|alpine|ferrari de f1|piastri|norris|checo p[eé]rez|yas marina|interlagos)\b"),
+    ("TENIS", r"\b(?:tenis|tennis|atp|wta|copa davis|davis cup|grand slam|wimbledon|roland garros|us open|australian open|cer[uú]ndolo|etcheverry|navone|tabilo|jarry|alcaraz|sinner|djokovic)\b"),
+    ("NBA", r"\b(?:nba|lakers|celtics|warriors|lebron|curry|doncic|campazzo)\b"),
+    ("GOLF", r"\b(?:golf|pga|masters de augusta|ryder cup)\b"),
+)
+NON_FOOTBALL = r"\b(?:ajedrez|chess|rugby|los pumas|hockey|las leonas|voley|v[oó]leibol|handball|b[aá]squet de|nataci[oó]n|boxeo|turismo carretera|\btc\b|rally|dakar|pesca|polo|atletismo|ciclismo|golf)\b"
+
+
+def infer_sport(title: str, description: str = "") -> str:
+    """Multi-sport Argentine feeds (Perfil, La Nación) mix football with F1, tennis and others."""
+    import unicodedata
+    text = "".join(c for c in unicodedata.normalize("NFKD", (title + " " + description[:200]).lower())
+                   if not unicodedata.combining(c))
+    for sport, pattern in SPORT_HINTS:
+        if re.search(pattern, text):
+            return sport
+    if re.search(NON_FOOTBALL, text) and not re.search(r"\b(?:futbol|gol|river|boca|seleccion argentina|scaloni|messi|liga profesional)\b", text):
+        return "OTRO"
+    return "FUTBOL"
+
+
 def category_for(title: str, sport: str = "FUTBOL") -> str:
     if sport in {"TENIS", "GOLF", "F1", "NBA"}:
         return sport
@@ -167,6 +190,18 @@ def audience_priority(item):
     decisive = bool(re.search(r"\b(?:grand prix|super bowl|world series|stanley cup|nba finals|nocaut|knockout|playoffs?|titulo mundial|world title)\b", t))
     return min(100, 25*decisive + 35*local + 25*star + 25*event + 20*impact + (35 if conflict and (local or star or event) else 0))
 
+ARGENTINA = re.compile(
+    r"\b(?:boca(?: juniors)?|xeneize\w*|bostero\w*|river plate|river|millonario\w*|gallina\w*|racing(?: club)?|independiente|san lorenzo|cuervo\w*|"
+    r"huracan|velez|fortin|estudiantes(?: de la plata)?|pincha\w*|gimnasia(?: y esgrima)?|lobo platense|rosario central|canalla\w*|newell s|newells|leproso\w*|lepra|"
+    r"talleres|belgrano|instituto de cordoba|godoy cruz|lanus|banfield|argentinos juniors|tigre|platense|defensa y justicia|union de santa fe|colon de santa fe|sarmiento|"
+    r"atletico tucuman|central cordoba|aldosivi|barracas central|riestra|independiente rivadavia|san martin de san juan|"
+    r"liga profesional|lpf|primera nacional|copa argentina|copa de la liga|torneo clausura|torneo apertura|trofeo de campeones|superclasico|afa|chiqui tapia|claudio tapia|"
+    r"seleccion argentina|albiceleste|scaloneta|futbol argentino|scaloni|messi|di maria|julian alvarez|lautaro martinez|dibu martinez|emiliano martinez|enzo fernandez|"
+    r"mac allister|de paul|paredes|otamendi|cuti romero|lisandro martinez|garnacho|nico paz|mastantuono|echeverri|giuliano simeone|thiago almada|nico gonzalez|"
+    r"carlos tevez|barros schelotto|riquelme|gallardo|coudet|demichelis|fernando gago|miguel angel russo|martin palermo|cavani|miguel borja|driussi|armani|marcos rojo|merentiel|zeballos|"
+    r"pochettino|simeone|bielsa|almeyda|gabriel milito|gaby milito|heinze|beccacece|colapinto)\b")
+
+
 def audience_focus(item):
     """Growth focus: recognisable senior men's football, especially Chile and Argentina.
     Use headline/title rather than incidental names buried in long source articles.
@@ -174,13 +209,15 @@ def audience_focus(item):
     t = norm(" ".join(str(item.get(k) or "") for k in ("title", "headline")))
     female = re.search(r"\b(?:futbol femenino|seleccion femenina|femenin[oa]s?|women|womens|women s|wsl|nwsl|liga f|femeni|feminino)\b", t)
     youth = re.search(r"\b(?:sub ?(?:15|17|19|20|21|23)|under ?(?:17|19|20|21|23)|u(?:17|19|20|21|23)|juvenil|reservas?|torneo proyeccion)\b", t)
+    if not (female or youth) and str(item.get("sport") or "").upper() == "F1" and re.search(r"\bcolapinto\b", t):
+        return 95  # Argentina's F1 driver moves the same audience as football.
     if female or youth or str(item.get("sport") or "FUTBOL").upper() not in {"FUTBOL", "FOOTBALL", "SOCCER"}:
         return 0
     chile = re.search(r"\b(?:colo colo|universidad de chile|universidad catolica|la roja|seleccion chilena|futbol chileno|campeonato nacional|cobreloa|coquimbo unido|ohiggins|o higgins|huachipato|palestino|union espanola|alexis sanchez|arturo vidal|pellegrini|felicevich|dario osorio|erick pulgar|marcelino nunez|ben brereton|gary medel|eduardo vargas|claudio bravo)\b", t)
-    argentina = re.search(r"\b(?:boca(?: juniors)?|river plate|river|racing club|san lorenzo|velez|estudiantes de la plata|rosario central|newell s|seleccion argentina|futbol argentino|scaloni|messi|di maria|julian alvarez|lautaro martinez|dibu martinez|carlos tevez|barros schelotto|riquelme|gallardo)\b", t)
+    argentina = ARGENTINA.search(t)
     global_team = re.search(r"\b(?:real madrid|barcelona|barca|manchester united|manchester city|liverpool|arsenal|chelsea|tottenham|bayern|psg|paris saint germain|juventus|inter milan|ac milan|atletico de madrid|atletico madrid|flamengo|palmeiras|corinthians|santos|cristiano ronaldo|mbappe|haaland|lamine yamal|neymar|vinicius|jorginho|kimmich)\b", t)
     tournament = re.search(r"\b(?:libertadores|champions league|mundial|world cup|copa america|sudamericana|premier league|clasico|superclasico)\b", t)
-    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|cuestion\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol(?:es|azo|azos)?|gan(?:a|an|o|aron|ador|adora)|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record\w*|racha\w*|primera vez|vence\w*|venci\w*|golea\w*|aplast\w*|humill\w*|rompe\w*|descart\w*|sal(?:e|ir|ida)|dej(?:a|ar)|vend\w*|compr(?:a|ar)|refuerz\w*|exig\w*|lamenta\w*|apunta\w*|lidera\w*|ventaja|titulo|corona\w*|polemic\w*|bombazo|escandal\w*|furia|explot\w*|estall\w*|rompe|rompio|pelea\w*|insult\w*|apunta|bronca)\b", t)
+    meaningful = re.search(r"\b(?:fichaj\w*|traspas\w*|transfer\w*|ofert\w*|renov\w*|sancion\w*|suspension|dopaje|doping|pol[eé]mic\w*|controvers\w*|cuestion\w*|critic\w*|arbitr\w*|penal\w*|expuls\w*|denunc\w*|acus\w*|despid\w*|desped\w*|destitu\w*|sacked|lesion\w*|injur\w*|elimin\w*|descens\w*|relegat\w*|campeon\w*|champion\w*|final|clasific\w*|qualif\w*|gole\w*|derrot\w*|victoria|empate|remont\w*|crisis|abandona|debuta|gol(?:es|azo|azos)?|gan(?:a|an|o|aron|ador|adora)|pierde|perdio|wins?|loses?|defeat\w*|draw|signs?|ban\w*|record\w*|racha\w*|primera vez|vence\w*|venci\w*|golea\w*|aplast\w*|humill\w*|rompe\w*|descart\w*|sal(?:e|ir|ida)|dej(?:a|ar)|vend\w*|compr(?:a|ar)|refuerz\w*|exig\w*|lamenta\w*|apunta\w*|lidera\w*|ventaja|titulo|corona\w*|polemic\w*|bombazo|escandal\w*|furia|explot\w*|estall\w*|rompe|rompio|pelea\w*|insult\w*|apunta|bronca|se va|se iria|se fue|llega\w*|firm\w*|vuelve|regres\w*|ofrec\w*|rechaz\w*|cruce|cruza\w*|reclam\w*|picant\w*|papelon|baile|batacazo)\b", t)
     if item.get("fixture_final"):
         label = item.get("competition_label", "")
         return 100 if label in {"Liga Argentina", "Copa Argentina"} else 90 if label == "Liga Chilena" else 80
@@ -214,8 +251,10 @@ def story_weight(item):
     text = norm(str(item.get("headline") or item.get("title") or ""))
     if re.search(r"\b(?:donde ver|a que hora|minuto a minuto|en vivo|horarios|watch live)\b", text):
         return -1
-    stakes = bool(re.search(r"\b(?:arbitraje|var|expulsion|penal|remontada|elimina\w*|clasifica\w*|campeon|superclasico|goleada|cuestiona|critica)\b", text))
-    return int(stakes) + int(bool(item.get("fixture_final")))
+    stakes = bool(re.search(r"\b(?:arbitraje|arbitro|var|expulsion|expulsado|penal|remontada|elimina\w*|clasifica\w*|campeon|superclasico|clasico|goleada|cuestiona|critica|apunta contra|polemica|escandalo|bronca|papelon|crisis|despid\w*|renuncia\w*)\b", text))
+    # Argentine stories lead the queue: they are what this audience shares.
+    local = bool(ARGENTINA.search(text))
+    return int(stakes) + int(bool(item.get("fixture_final"))) + int(local)
 
 
 def audience_order(item, reference):
@@ -312,13 +351,16 @@ def fetch_candidates(reference: datetime | None = None, session=None) -> list[di
                 identifier = hashlib.sha256(link.encode()).hexdigest()[:20]
                 if identifier in discovered:
                     continue
+                item_sport = infer_sport(title, clean_html(entry.get("summary", ""))) if sport == "AUTO" else sport
+                if item_sport == "OTRO":
+                    continue
                 discovered[identifier] = {
                     "id": identifier, "title": title, "source_url": link,
                     "source": label or parsed.feed.get("title", url),
                     "description": clean_html(entry.get("summary", ""))[:550],
                     "published_at": iso(published_at),
-                    "category": category_for(title, sport), "sport": sport,
-                    "score": score_for(title, published_at, reference, sport),
+                    "category": category_for(title, item_sport), "sport": item_sport,
+                    "score": score_for(title, published_at, reference, item_sport),
                 }
                 accepted += 1
             print(f"[RSS] {label}: {accepted} fresh items")
@@ -557,8 +599,9 @@ def enrich_article(item: dict, session=requests) -> None:
 def ai_messages(item: dict) -> list[dict]:
     """The same factual-accuracy instructions go to every FREE model."""
     instructions = (
-        "Eres editor de CHAO FELICEVICH, medio de fútbol para hinchas chilenos y argentinos. "
-        "Escribes como periodista deportivo chileno: claro, directo, español natural. Nunca suenas a traducción ni a IA. "
+        "Eres editor de CHAO FELICEVICH, medio de fútbol para hinchas argentinos y chilenos. "
+        "Escribes como periodista deportivo rioplatense de redes: frontal, picante y claro, español natural de Argentina. Nunca suenas a traducción ni a IA. "
+        "Vocabulario rioplatense: arquero (no portero), DT o entrenador, cancha (no campo), hinchas o hinchada (no afición), plantel (no plantilla), pelota (no balón), camiseta (no equipación), mercado de pases, la roja y la amarilla. "
         "Responde SOLO JSON con claves headline, caption, visual_subject, personas, clubes, competicion, ciudad.\n"
         "RESULTADOS: un empate nunca es derrota ni victoria; 2-2 significa igualó o empató. No inventes marcadores ni cambies el ganador. "
         "HECHOS: usa exclusivamente el titular, el resumen RSS y el contexto del artículo. No inventes resultados, cifras, "
@@ -577,7 +620,13 @@ def ai_messages(item: dict) -> list[dict]:
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
-        "ESTILO EDITORIAL PICANTE: escribe como un panel deportivo argentino-chileno que abre debate entre hinchas. El titular debe vender el conflicto deportivo concreto desde la primera palabra, no esconderlo al final. Prioriza papelones deportivos cuando el resultado lo justifique, clásicos, decisiones discutibles, promesas incumplidas verificadas, presión sobre entrenadores, declaraciones cruzadas y fichajes que dividen opiniones. Se permiten expresiones como golpe durísimo, paliza (goleada clara), contra las cuerdas (situación deportiva demostrable), y fracaso (objetivo explícitamente incumplido). No uses estas expresiones automáticamente ni inventes consecuencias. Si existe conflicto real, hazlo el centro del titular: identifica quién cuestiona a quién, cuál fue la decisión y qué pierde o gana cada lado. Usa verbos fuertes pero exactos (cuestiona, rechaza, exige, critica, apunta contra, queda fuera). No uses verbos como estalla, humilla, roba o traiciona salvo que el hecho o una cita atribuida realmente lo sustente. En el caption contrasta dos posturas documentadas si existen; si no, explica la consecuencia concreta que genera debate. No inventes una segunda postura ni atribuyas reacciones de hinchas inexistentes. Ejemplo hipotético de enfoque: si un entrenador critica públicamente un penal, titula con su crítica y el penal, no con un resumen del partido. No copies este ejemplo como noticia. Sin insultos, acusaciones sin evidencia ni citas inventadas. Distingue opinión de hechos. En lesiones, muertes y tragedias, tono sobrio.\n"
+        "ESTILO EDITORIAL MUY POLÉMICO: escribe como un programa de debate futbolero argentino que prende la discusión entre hinchas. El titular arranca con el conflicto y el protagonista: quién le apunta a quién, qué decisión se discute, qué papelón, qué bronca o qué batacazo. "
+        "Usa la palabra más fuerte que los HECHOS soporten: papelón (derrota clara o error grosero documentado), baile (goleada de 3 o más), batacazo (gana el no favorito), escándalo (hecho irregular documentado), bronca o furia (enojo documentado o citado), golpe durísimo, se calentó, apuntó contra, lo liquidó (crítica dura citada), crisis (malos resultados o conflicto interno documentado). "
+        "Estructuras que funcionan: 'Papelón de River: cayó 0-3 en el Monumental ante Tigre'; 'Riquelme apuntó contra el arbitraje tras la derrota de Boca'; 'Batacazo de Riestra: le ganó 2-1 a Racing en Avellaneda'. Son ejemplos de forma, no noticias. "
+        "Nunca inventes enojo, silbidos, crisis, renuncias, reacciones de hinchas, consecuencias ni citas: si la fuente no lo dice, no existe. Si no hay conflicto real, titula con el dato más fuerte y concreto. "
+        "En el caption contrasta las dos posturas documentadas o cierra con la consecuencia concreta que abre el debate. Prohibido insultar, burlarse de lesiones, muertes o tragedias, usar apodos discriminatorios, cantos racistas, xenófobos u homofóbicos, o atacar nacionalidades; en lesiones, muertes y tragedias, tono sobrio. Distingue opinión de hechos.\n"
+        "PROTAGONISTA: nombra SIEMPRE con nombre y apellido a la persona o club central en titular y caption. Prohibido 'Ex Xeneize', 'un exjugador', 'el delantero' o 'el DT' sin su nombre. Si comparas cifras, que sean coherentes: nadie supera a otro con la misma cifra.\n"
+        "GLOSARIO (traducciones correctas): handball = mano (nunca 'manejó'); set pieces = pelota parada; clean sheet = valla invicta; equaliser = empate; stoppage time = descuento; own goal = gol en contra; shoot-out = definición por penales; booking = amarilla; sent off = expulsado; sacked = despedido; manager o head coach = DT; goalkeeper = arquero; pitch = cancha; transfer window = mercado de pases; loan = préstamo; relegation = descenso; promoted = ascendido; Big Six = los seis grandes de la Premier; fixture = partido; squad = plantel; to bench = mandar al banco.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
         "visual_subject: SOLO nombre y apellido de la persona protagonista mencionada textualmente en el titular o resumen ORIGINAL, o cadena vacía. "
@@ -665,8 +714,12 @@ def recent_from_source(queue: list[dict], source: str, reference: datetime, hour
 
 def validate_llm_copy(result: dict, item: dict) -> dict:
     """Reject unclear free-model output before it reaches the publishing queue."""
-    headline = clean_html(str(result.get("headline", ""))).strip().rstrip(".")
-    caption = fit_caption(strip_filler(str(result.get("caption", ""))), max_len=650)
+    source_text = " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))
+    headline = copy_lint.tidy(clean_html(str(result.get("headline", ""))).strip(), source_text).rstrip(".")
+    caption = copy_lint.tidy(fit_caption(strip_filler(str(result.get("caption", ""))), max_len=650), source_text)
+    lint = copy_lint.lint_error(headline, caption, source_text, people=result.get("personas") or [])
+    if lint:
+        raise ValueError(lint)
     if not 25 <= len(headline) <= 80 or not 60 <= len(caption) <= 650:
         raise ValueError("Invalid headline/caption length")
     if len(headline.split()) < 5:
@@ -1287,7 +1340,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                         facebook_direct.refresh(previous, fb_access)
                         save_queue(queue)
                         break
-                if delivery_scheduler.due(queue, "facebook", reference, 180):
+                if delivery_scheduler.due(queue, "facebook", reference, int(os.getenv("FACEBOOK_GAP_MINUTES", "60"))):
                     due_platforms.append("facebook")
         if threads_direct.enabled():
             for row in reversed(queue):
@@ -1455,7 +1508,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not editor_approval.allowed(item,"instagram",reference,approval_synced) or not audience_allowed(item,("instagram",)):
                 continue
             if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
-                if not format_due(queue, reference, "image", 75) or not format_due(queue, reference, "reel", 75):
+                gap = int(os.getenv("IG_FORMAT_GAP_MINUTES", "45"))
+                if not format_due(queue, reference, "image", gap) or not format_due(queue, reference, "reel", gap):
                     continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
             if not item.get("match_result") and editorial_cap_reached and not (os.getenv("ENABLE_REELS", "").lower() == "true" and reel_slot_open(queue, reference)):

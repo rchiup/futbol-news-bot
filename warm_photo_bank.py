@@ -39,14 +39,36 @@ def discover_roster(league, offset=0, session=requests):
     import re
     if not re.fullmatch(r"Q\d+",qid):
         return []
+    # Current squads only: open-ended memberships of players born after 1975.
+    # The old query also walked every historical player without an end date,
+    # which made the endpoint time out (HTTP 500/429) for big leagues.
     query="""SELECT DISTINCT ?person ?personLabel ?photo WHERE {
-      ?team wdt:P118 wd:%s.
-      ?person wdt:P31 wd:Q5; p:P54 ?membership; wdt:P18 ?photo.
-      ?membership ps:P54 ?team.
-      FILTER NOT EXISTS { ?membership pq:P582 ?end. FILTER(?end <= NOW()) }
-      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-    } ORDER BY ?person ?photo LIMIT %d OFFSET %d""" % (qid,ROSTER_PAGE,offset)
-    response=session.get("https://query.wikidata.org/sparql",params={"query":query,"format":"json"},headers={"User-Agent":USER_AGENT,"Accept":"application/sparql-results+json"},timeout=40)
+      { SELECT DISTINCT ?team WHERE { ?team wdt:P118 wd:%s. } }
+      ?person p:P54 ?membership. ?membership ps:P54 ?team.
+      FILTER NOT EXISTS { ?membership pq:P582 ?end. }
+      ?person wdt:P18 ?photo; wdt:P31 wd:Q5; wdt:P569 ?born.
+      FILTER(YEAR(?born) >= 1975)
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+    } LIMIT %d OFFSET %d""" % (qid,ROSTER_PAGE,offset)
+    return sparql(query, session)
+
+
+def sparql(query, session=requests, attempts=3):
+    """Wikidata asks bots to back off on 429/5xx and honour Retry-After."""
+    response=None
+    for attempt in range(attempts):
+        response=session.get("https://query.wikidata.org/sparql",params={"query":query,"format":"json"},
+                             headers={"User-Agent":USER_AGENT,"Accept":"application/sparql-results+json"},timeout=65)
+        if getattr(response,"status_code",200) in (429,500,502,503,504) and attempt < attempts-1:
+            try:
+                wait=int(response.headers.get("Retry-After") or 0)
+            except (TypeError,ValueError):
+                wait=0
+            wait=min(60,wait or 10*(attempt+1))
+            print(f"[BANK] SPARQL HTTP {response.status_code}, retrying in {wait}s")
+            time.sleep(wait)
+            continue
+        break
     response.raise_for_status()
     return response.json().get("results",{}).get("bindings",[])
 
@@ -93,7 +115,8 @@ def warm_one_league(bank, deadline):
         print(f"[BANK] {league} offset {offset}: {len(rows)} rows, +{added} photos, bank={len(bank)}")
         cursor[league]=offset+ROSTER_PAGE if len(rows)==ROSTER_PAGE else 0
     except (requests.RequestException,ValueError,KeyError,TypeError) as exc:
-        print("[BANK] Roster discovery unavailable:",type(exc).__name__)
+        status=getattr(getattr(exc,"response",None),"status_code","")
+        print("[BANK] Roster discovery unavailable:",league,type(exc).__name__,status)
     cursor["league"]=(int(cursor.get("league",0))+1)%len(LEAGUES)
     CURSOR.parent.mkdir(parents=True,exist_ok=True)
     CURSOR.write_text(json.dumps(cursor,indent=2)+"\n")
