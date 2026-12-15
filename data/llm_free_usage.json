@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 52,
-      "success": 20,
+      "attempts": 53,
+      "success": 21,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -96,11 +96,13 @@
         2784,
         2888,
         3337,
-        2908
+        2908,
+        3359
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -184,7 +186,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -223,7 +224,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -402,25 +404,6 @@
     }
   },
   "cache": {
-    "8de0fd0feb54a6877a1035cb": {
-      "at": 1797111083,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Camioneros y Arsenal abren final del reducido de Primera B Metro",
-        "caption": "Camioneros recibirá a Arsenal este domingo en la final del reducido de la Primera B Metro, disputada por un cupo a la Primera Nacional. El encuentro definirá quién avanza al ascenso y genera gran expectativa entre los seguidores de ambos clubes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Camioneros",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Primera B Metro"
-        ],
-        "ciudad": []
-      }
-    },
     "ac457a36cb387b1d85d19b88": {
       "at": 1797111086,
       "provider": "groq",
@@ -5184,6 +5167,29 @@
         ],
         "competicion": [
           "Carabao Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "370b71cc6452da64a14ab022": {
+      "at": 1797375105,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Prince William critica normas financieras de la Premier League",
+        "caption": "Prince William, fan de Aston Villa, tildó ‘no aptas’ normas de la Premier. El príncipe explicó que la normativa obliga a Villa a vender a Jacob Ramsey a Newcastle por £40 millones, una ‘píldora amarga’ que, según él, margina a clubes fuera de la élite.",
+        "visual_subject": "Prince William",
+        "personas": [
+          "Prince William",
+          "Unai Emery",
+          "Jacob Ramsey"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Newcastle United"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
