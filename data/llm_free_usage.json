@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 7,
-      "failures": 3,
+      "attempts": 34,
+      "success": 9,
+      "failures": 4,
       "latencies_ms": [
         2396,
         2356,
@@ -83,7 +83,9 @@
         3734,
         7925,
         2310,
-        1686
+        1686,
+        4593,
+        2191
       ],
       "quality": [
         100,
@@ -92,22 +94,26 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
       "rejections": 21,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         1439,
         10661,
-        1287
+        1287,
+        8654
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -145,13 +151,10 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -188,14 +191,16 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797358318
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "ok",
@@ -234,7 +239,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -367,101 +373,6 @@
     }
   },
   "cache": {
-    "df3496b771e4aa70e5c0c7a9": {
-      "at": 1797097278,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool bajo la lupa tras empatar 0-0 con Leeds",
-        "caption": "Andoni Iraola vio a Liverpool empatar 0-0 con Leeds en Anfield, dejando al conjunto sin la victoria esperada. El empate mantiene a los Reds a dos puntos del Leeds en la tabla y reaviva las críticas sobre la inconsistencia del equipo tras la derrota ante el Chelsea y la caída en la Champions contra el Porto.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Dominic Calvert-Lewin",
-          "Jayden Bogle",
-          "James Trafford",
-          "Alexander Isak",
-          "Florian Wirtz"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds United",
-          "Manchester United",
-          "Sunderland",
-          "Porto",
-          "Chelsea",
-          "Everton",
-          "Bournemouth",
-          "Tottenham Hotspur",
-          "Arsenal",
-          "Brighton & Hove Albion"
-        ],
-        "competicion": [
-          "Premier League",
-          "Carabao Cup",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
-    "5194f0a5a75cb10eb5389ede": {
-      "at": 1797098508,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Andoni Iraola es cuestionado por la falta de presión en Liverpool",
-        "caption": "Andoni Iraola, entrenador de Liverpool, se llevó el 0‑0 ante Leeds en Anfield sin generar presión ofensiva. El empate, pese a la ausencia de Virgil van Dijk por una rodilla hinchada y la sequía de Alexander Isak, provocó abucheos y aviva la discusión sobre la falta de gol de su equipo.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Virgil van Dijk",
-          "Ronald Araujo",
-          "Florian Wirtz",
-          "Ethan Ampadu",
-          "Alexis Mac Allister",
-          "Bradley Barcola",
-          "Dominic Calvert-Lewin"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Leeds"
-        ]
-      }
-    },
-    "f0747e1c1a17441e70a6bbc7": {
-      "at": 1797098511,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea gana con jugada preparada",
-        "caption": "Colwill anotó tras una pelota parada en la victoria de Chelsea sobre Manchester City. Xabi Alonso había preparado la jugada, que dio resultado. Enzo Fernández y Dibu Martínez fueron titulares en el partido.",
-        "visual_subject": "Colwill",
-        "personas": [
-          "Xabi Alonso",
-          "Colwill",
-          "Enzo Fernández",
-          "Dibu Martínez"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "002e64b5f3d39605f2ead48b": {
       "at": 1797099432,
       "provider": "cloudflare",
@@ -5183,6 +5094,94 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "0aeb6d5615f6546aa4fa21e9": {
+      "at": 1797358196,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool niega fichar a Joe Willock pese a rumores",
+        "caption": "Joe Willock es el objetivo de Liverpool según Andoni Iraola, que confirmó que el club trabaja en el mercado de enero. Ben Jacobs asegura que no hay planes de fichaje y que el contacto es solo cortesía, avivando el debate sobre la política de fichajes de Iraola.",
+        "visual_subject": "Joe Willock",
+        "personas": [
+          "Joe Willock",
+          "Andoni Iraola",
+          "Ben Jacobs",
+          "Jamie Carragher"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Newcastle United",
+          "Monaco"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b3f76814807840a27d54b29e": {
+      "at": 1797358198,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Talleres cuestiona condena millonaria a Boca y niega embargo",
+        "caption": "Talleres rechazó la condena millonaria impuesta por la justicia a favor de Boca. En su comunicado, el club cordobés relativiza la causa y el alcance del fallo y niega que se haya decretado un embargo sobre sus cuentas horas antes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Talleres",
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Córdoba"
+        ]
+      }
+    },
+    "19b4a69e7db676a97e6603a9": {
+      "at": 1797358207,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Liverpool enfrenta a Bournemouth con bajas clave en defensa y mediocampo",
+        "caption": "Liverpool recibe a Bournemouth en Anfield por los cuartos de final de la Carabao Cup con la ausencia confirmada de Virgil van Dijk por lesión. El técnico debe reestructurar su zaga central con Ronald Araujo y Jeremy Jacquet ante un rival que eliminó a Aston Villa.",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Andoni Iraola",
+          "Giorgi Mamardashvili",
+          "Emmanuel Emegha",
+          "Jeremie Frimpong",
+          "Kostas Tsimikas",
+          "Lewis Koumas",
+          "Alexander Isak",
+          "Alexis Mac Allister",
+          "Bradley Barcola",
+          "Virgil van Dijk",
+          "Ronald Araujo",
+          "Jeremy Jacquet",
+          "Ryan Gravenberch",
+          "Hugo Ekitike",
+          "Conor Bradley",
+          "Giovanni Leoni",
+          "Alvaro Rodriguez",
+          "Eli Junior Kroupi",
+          "Ben Gannon-Doak",
+          "Julian Araujo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bournemouth",
+          "Tottenham",
+          "Chelsea",
+          "Lincoln",
+          "Aston Villa",
+          "Leeds",
+          "Arsenal"
+        ],
+        "competicion": "Carabao Cup",
+        "ciudad": "Liverpool"
       }
     }
   }
