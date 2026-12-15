@@ -2,7 +2,7 @@
   "date_utc": "2026-12-15",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,11 +15,11 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -28,7 +28,7 @@
       "quality": [
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     }
   },
@@ -36,7 +36,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "err",
         "ok",
@@ -75,7 +74,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -128,7 +128,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -167,7 +166,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
