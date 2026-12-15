@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 53,
-      "success": 21,
+      "attempts": 54,
+      "success": 22,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -97,11 +97,13 @@
         2888,
         3337,
         2908,
-        3359
+        3359,
+        5164
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -186,7 +188,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -225,6 +226,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -404,28 +406,6 @@
     }
   },
   "cache": {
-    "ac457a36cb387b1d85d19b88": {
-      "at": 1797111086,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona aplasta a Málaga 6-0 y amplía ventaja sobre el Real Madrid",
-        "caption": "Barcelona, bajo la dirección de Hansi Flick, goleó 6-0 a Málaga en la jornada final de la tabla. El triunfo mantiene al club catalán en la cima de LaLiga con una amplia ventaja sobre el Real Madrid, avivando el debate sobre la distancia que separa a ambos gigantes.",
-        "visual_subject": "Hansi Flick",
-        "personas": [
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Málaga",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "f07107af6850a5ce6b9b0717": {
       "at": 1797112628,
       "provider": "gemini",
@@ -5190,6 +5170,31 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9ffa13191f179160d2db577a": {
+      "at": 1797375314,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Antonio Nusa elige al Arsenal y descarta al Chelsea",
+        "caption": "Antonio Nusa ha decidido que su próximo destino será el Arsenal, descartando al Chelsea. El extremo noruego, con 19 participaciones en goles en 21 partidos para el RB Leipzig, tiene un precio de 84 millones de libras que el club exige para enero, y el PSG también le sigue.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "RB Leipzig",
+          "Arsenal",
+          "Chelsea",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Bundesliga",
+          "Premier League",
+          "Champions League"
         ],
         "ciudad": []
       }
