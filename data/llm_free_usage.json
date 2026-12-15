@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 43,
-      "success": 16,
+      "attempts": 45,
+      "success": 17,
       "failures": 4,
       "latencies_ms": [
         2396,
@@ -92,7 +92,8 @@
         3004,
         1778,
         3996,
-        2860
+        2860,
+        2784
       ],
       "quality": [
         100,
@@ -110,14 +111,15 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 6,
       "failures": 2,
       "latencies_ms": [
@@ -136,8 +138,8 @@
         100,
         100
       ],
-      "rejections": 2,
-      "last_error": "invalid_output",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
@@ -174,8 +176,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -213,14 +213,15 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -259,7 +260,8 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -392,33 +394,6 @@
     }
   },
   "cache": {
-    "8344c5bb5d2b65e7827fc27d": {
-      "at": 1797107015,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona humilla a Málaga con 6-0 y 10ª victoria",
-        "caption": "Gabriel Jesus y Fermín López anotaron dos goles cada uno en la goleada 6-0 de Barcelona sobre Málaga. El triunfo marcó la décima victoria consecutiva del club en todas las competiciones y amplió su ventaja a 11 puntos en la tabla, mientras Málaga sigue sin ganar en sus 16 partidos.",
-        "visual_subject": "Gabriel Jesus",
-        "personas": [
-          "Gabriel Jesus",
-          "Fermín López",
-          "Raphinha",
-          "Karim Adeyemi",
-          "Alfonso Herrero"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Málaga"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Málaga"
-        ]
-      }
-    },
     "b28f057f7230553aaf4b019b": {
       "at": 1797107720,
       "provider": "groq",
@@ -5193,6 +5168,25 @@
         "ciudad": [
           "Manchester"
         ]
+      }
+    },
+    "d79d8150199ae97116a9d788": {
+      "at": 1797370323,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Valencia pide que Boca fiché a su compatriota Plata",
+        "caption": "Valencia, delantero ecuatoriano de Boca, mostró ilusión por la posible llegada de Plata. Olé Argentina indica que el rumor aviva la expectativa de reforzar el ataque xeneize con otro ecuatoriano, generando debate entre hinchas que apoyan el fichaje y quienes temen desequilibrar al equipo.",
+        "visual_subject": "Valencia",
+        "personas": [
+          "Valencia",
+          "Plata"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
