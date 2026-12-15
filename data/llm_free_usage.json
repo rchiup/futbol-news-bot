@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 26,
       "failures": 4,
       "latencies_ms": [
@@ -132,13 +132,13 @@
         100,
         100
       ],
-      "rejections": 29,
+      "rejections": 30,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797358318
     },
     "gemini": {
-      "attempts": 16,
-      "success": 8,
+      "attempts": 17,
+      "success": 9,
       "failures": 2,
       "latencies_ms": [
         1439,
@@ -148,9 +148,11 @@
         4189,
         3805,
         1435,
-        1531
+        1531,
+        924
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -194,11 +196,10 @@
       "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -237,7 +238,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -245,7 +247,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -283,6 +284,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -416,26 +418,6 @@
     }
   },
   "cache": {
-    "1f83fa5bb646a7da9aa9f6c7": {
-      "at": 1797118878,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Copetti ve anulado su gol por offside en la final del Clausura",
-        "caption": "Copetti, delantero de Rosario Central, vio anulado su gol de 1‑0 en la final del Clausura. El VAR tardó seis minutos en revisar y determinó que un leve desvío previo había puesto a su compañero en offside, decisión que generó polémica.",
-        "visual_subject": "Copetti",
-        "personas": [
-          "Copetti"
-        ],
-        "clubes": [
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "f06d6baba131739b649ede96": {
       "at": 1797120677,
       "provider": "cloudflare",
@@ -5187,6 +5169,25 @@
         "competicion": [
           "Carabao Cup",
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "331c26ca2465ca666a97e64f": {
+      "at": 1797379156,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River y Belgrano definen el Trofeo de Campeones 2026 en la final",
+        "caption": "River Plate y Belgrano se enfrentarán para decidir al campeón de la temporada tras conquistar el Torneo Clausura y el Apertura respectivamente. El encuentro reúne a los dos monarcas del año en una definición que pone en juego el título anual.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
