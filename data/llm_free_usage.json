@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 26,
+      "attempts": 44,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -31,7 +31,8 @@
         3496,
         3794,
         3169,
-        2452
+        2452,
+        4606
       ],
       "quality": [
         100,
@@ -54,6 +55,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -206,7 +208,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -242,7 +243,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -329,44 +331,6 @@
     }
   },
   "cache": {
-    "8a7bb0131cec2d70077a4ed1": {
-      "at": 1797175887,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United descarta a Jobe Bellingham y prioriza defensas",
-        "caption": "Manchester United ha decidido no fichar a Jobe Bellingham, pese al interés de Liverpool, y centra su agenda en reforzar la defensa. El club, bajo Mauricio Pochettino, sigue en zona de descenso y busca centrales como Calvin Bassey, mientras el mediocampista sigue en el radar de otros equipos.",
-        "visual_subject": "Jobe Bellingham",
-        "personas": [
-          "Jobe Bellingham",
-          "Mauricio Pochettino",
-          "Mick Brown",
-          "Calvin Bassey",
-          "Youri Tielemans",
-          "Andrey Santos",
-          "Carlos Baleba",
-          "Benjamin Sesko",
-          "Alejandro Balde",
-          "Luke Shaw"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Borussia Dortmund",
-          "Liverpool",
-          "Fulham",
-          "Everton",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Dortmund",
-          "Liverpool"
-        ]
-      }
-    },
     "7d85be799d07d43457bfaadd": {
       "at": 1797175993,
       "provider": "cloudflare",
@@ -5119,6 +5083,43 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "b5405d83424bf7144f81e998": {
+      "at": 1797420191,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Unai Emery cerca de renovar por £9.5m",
+        "caption": "Unai Emery está cerca de renovar su contrato con Aston Villa por £9.5m al año, una cifra que lo coloca entre los mejores pagados de la Premier League. Su salario actual es solo inferior al de Mikel Arteta y otros entrenadores de alto perfil.",
+        "visual_subject": "Unai Emery",
+        "personas": [
+          "Unai Emery",
+          "Mikel Arteta",
+          "Pep Guardiola",
+          "Arne Slot",
+          "Eddie Howe",
+          "Roberto De Zerbi",
+          "Mauricio Pochettino",
+          "Michael Carrick",
+          "Andoni Iraola",
+          "Glasner"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Newcastle",
+          "Everton",
+          "Nottingham Forest",
+          "Manchester City",
+          "Manchester United",
+          "Chelsea",
+          "Liverpool",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
