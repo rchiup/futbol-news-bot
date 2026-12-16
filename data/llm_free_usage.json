@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 14,
+      "attempts": 24,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -19,9 +19,11 @@
         2669,
         2160,
         7165,
-        8163
+        8163,
+        2490
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -156,7 +158,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -187,6 +188,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -276,32 +278,6 @@
     }
   },
   "cache": {
-    "30d640da2d88380b44871715": {
-      "at": 1797158715,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool presionado para comprar a Araujo antes de marzo",
-        "caption": "Ronald Araujo, defensa uruguayo del Liverpool, está bajo la lupa de la afición que exige que el club active la cláusula de compra antes del plazo de fin de marzo. El presidente del Barcelona, Deco, confirmó que existe un deadline para ejercer la cláusula y que, pasado ese momento, se abriría la negociación, lo que alimenta el debate entre seguidores y directiva sobre la urgencia de la decisión.",
-        "visual_subject": "Ronald Araujo",
-        "personas": [
-          "Ronald Araujo",
-          "Deco",
-          "Gus Poyet",
-          "Jürgen Klopp",
-          "Virgil van Dijk",
-          "Andoni Iraloa"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "ceb2b48ea05b1a877cda8005": {
       "at": 1797160881,
       "provider": "cloudflare",
@@ -5044,6 +5020,27 @@
           "Boca"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8579d7dcfcadde87a76393bf": {
+      "at": 1797382919,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Colapinto recibe ayuda de Maini",
+        "caption": "Kush Maini, piloto de simulador de Alpine, hace ajustes técnicos para que Franco Colapinto tenga alternativas ante problemas de equilibrio y falta de tiempo para ensayarlas en pista. Maini prueba cosas para Colapinto durante los Grandes Premios.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto",
+          "Kush Maini"
+        ],
+        "clubes": [
+          "Alpine"
+        ],
+        "competicion": [
+          "F1"
+        ],
         "ciudad": []
       }
     }
