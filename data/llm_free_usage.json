@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
-      "success": 19,
+      "attempts": 30,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -24,7 +24,8 @@
         3031,
         3364,
         2289,
-        2334
+        2334,
+        4169
       ],
       "quality": [
         100,
@@ -45,7 +46,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected"
@@ -160,7 +162,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -199,7 +200,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -286,38 +288,6 @@
     }
   },
   "cache": {
-    "ab4df6556ba7a8f4aadcd562": {
-      "at": 1797164497,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal aprueba fichaje millonario de Antonio Nusa pese a mala racha",
-        "caption": "Arsenal recibió el visto bueno de su directiva para invertir cerca de £83 millones en Antonio Nusa, el extremo del RB Leipzig, mientras atraviesa una sequía de seis partidos sin victoria. El club, que sigue liderando la Premier League, busca reforzar el ataque para revertir la crisis y evitar críticas a la gestión de Mikel Arteta.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Josh Kroenke",
-          "Andrea Berta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig",
-          "Real Madrid",
-          "Athletic Club",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Leipzig",
-          "Madrid",
-          "Bilbao"
-        ]
-      }
-    },
     "118f2425647a9820404e3641": {
       "at": 1797166040,
       "provider": "cloudflare",
@@ -5036,6 +5006,39 @@
         "ciudad": [
           "Los Angeles"
         ]
+      }
+    },
+    "87a94af503726ea56461c72c": {
+      "at": 1797405459,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Foden y Gyokeres necesitan escapar de la Premier",
+        "caption": "Phil Foden jugó solo 58 minutos en los últimos cuatro partidos de la Premier League y Viktor Gyokeres no ha funcionado en Arsenal, por lo que un cambio de aire en el extranjero podría beneficiar a ambos jugadores, según Football365. La publicación sugiere que varios jugadores de la Premier League, incluidos Kobbie Mainoo y Richarlison, deberían considerar un traslado al continente para revitalizar sus carreras.",
+        "visual_subject": "Phil Foden",
+        "personas": [
+          "Phil Foden",
+          "Viktor Gyokeres",
+          "Kobbie Mainoo",
+          "Richarlison",
+          "Federico Chiesa",
+          "Martin Zubimendi",
+          "Rayan Ait-Nouri",
+          "Emile Smith Rowe"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Arsenal",
+          "Manchester United",
+          "Tottenham",
+          "Liverpool",
+          "Chelsea",
+          "Fulham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
