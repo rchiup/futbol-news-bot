@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 51,
+      "attempts": 54,
       "success": 17,
       "failures": 3,
       "latencies_ms": [
@@ -114,13 +114,13 @@
         100,
         100
       ],
-      "rejections": 31,
+      "rejections": 34,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 18,
-      "success": 7,
+      "attempts": 20,
+      "success": 8,
       "failures": 7,
       "latencies_ms": [
         1488,
@@ -129,7 +129,8 @@
         34706,
         1378,
         3920,
-        1280
+        1280,
+        1566
       ],
       "quality": [
         85,
@@ -138,16 +139,17 @@
         100,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 4,
-      "last_error": "timeout",
+      "rejections": 5,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 2,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         853119,
         303190
@@ -158,16 +160,13 @@
       ],
       "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1797444728
+      "blocked_until_utc": 1797447474
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -204,7 +203,10 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -212,8 +214,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "err",
         "err",
         "ok",
@@ -250,9 +250,11 @@
         "err",
         "ok",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -303,7 +305,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "err",
@@ -340,12 +341,13 @@
         "ok",
         "err",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797444728
+      "consecutive_errors": 4,
+      "open_until_utc": 1797447474
     },
     "nvidia": {
       "recent": [
@@ -383,27 +385,6 @@
     }
   },
   "cache": {
-    "143c1c87a71c8acdc7beca5c": {
-      "at": 1797200841,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Real Madrid golea a Osasuna y recorta distancia con Barcelona",
-        "caption": "Real Madrid superó 5-0 a Osasuna con un gol de Vinícius, quien volvió a la titularidad tras ser suplente en Champions League. Con este resultado, el equipo de Carlo Ancelotti se mantiene a ocho puntos del líder del torneo español.",
-        "visual_subject": "Vinícius",
-        "personas": [
-          "Vinícius",
-          "Carlo Ancelotti"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Osasuna",
-          "Barcelona"
-        ],
-        "competicion": "La Liga",
-        "ciudad": ""
-      }
-    },
     "8cae3669fc1310b559a81d2a": {
       "at": 1797201460,
       "provider": "groq",
@@ -5139,6 +5120,41 @@
         "ciudad": [
           "Doha"
         ]
+      }
+    },
+    "7af3a463103adb909b8dac67": {
+      "at": 1797446512,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "La Champions League femenina define su fase de grupos esta tarde",
+        "caption": "La fase de grupos de la Champions League femenina llega a su cierre con nueve partidos decisivos. Equipos como Barcelona, Chelsea y Arsenal buscan consolidar sus posiciones en la tabla para avanzar a la siguiente instancia del torneo continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Bayern Munich",
+          "Barcelona",
+          "HB Køge",
+          "Benfica",
+          "Inter",
+          "Arsenal",
+          "Leuven",
+          "Chelsea",
+          "Manchester City",
+          "Austria Wien",
+          "OL Lyonnes",
+          "Häcken",
+          "Paris Saint-Germain",
+          "Juventus",
+          "Roma",
+          "Real Madrid",
+          "Servette",
+          "Paris FC"
+        ],
+        "competicion": [
+          "Women's Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
