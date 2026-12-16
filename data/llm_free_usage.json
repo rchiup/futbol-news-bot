@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 49,
-      "success": 15,
+      "attempts": 50,
+      "success": 16,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -91,7 +91,8 @@
         3740,
         2022,
         1910,
-        2953
+        2953,
+        2459
       ],
       "quality": [
         100,
@@ -108,6 +109,7 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 31,
@@ -161,7 +163,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "ok",
@@ -200,6 +201,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -379,24 +381,6 @@
     }
   },
   "cache": {
-    "18e1350dd8de0bd3b5a1ae29": {
-      "at": 1797199378,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Copetti critica anulación de gol tras caso Croacia-Portugal",
-        "caption": "Copetti denunció la anulación de su tanto, señalando una posible inconsistencia arbitral. El polémico episodio recuerda la invalidación del gol croata contra Portugal en el Mundial, que según Olé Argentina reaviva el debate sobre los criterios de revisión.",
-        "visual_subject": "Copetti",
-        "personas": [
-          "Copetti"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "ea5c3c31bad72f4c5cbae4a0": {
       "at": 1797200262,
       "provider": "gemini",
@@ -5130,6 +5114,27 @@
         ],
         "ciudad": [
           "Córdoba"
+        ]
+      }
+    },
+    "cc0dd3adb19f93c9cbdb2424": {
+      "at": 1797444632,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG repite título intercontinental tras vencer a Mamelodi Sundowns",
+        "caption": "Paris Saint‑Germain se alzó campeón intercontinental por segunda vez seguida al derrotar a Mamelodi Sundowns en Qatar. El triunfo consolida al PSG como líder del ranking mundial de clubes, superando al campeón sudafricano y revalidando su dominio en la competición.",
+        "visual_subject": "Paris Saint-Germain",
+        "personas": [],
+        "clubes": [
+          "Paris Saint-Germain",
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": [
+          "Qatar"
         ]
       }
     }
