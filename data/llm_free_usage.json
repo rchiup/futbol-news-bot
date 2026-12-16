@@ -73,15 +73,17 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 3,
+      "attempts": 23,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         3295,
         4406,
-        1910
+        1910,
+        5388
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -117,12 +119,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -160,9 +161,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -339,31 +341,6 @@
     }
   },
   "cache": {
-    "702ac147dd9ddb43e46c7338": {
-      "at": 1797186547,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal lidera con seis puntos de ventaja",
-        "caption": "A pesar de no haber encontrado su mejor forma, Arsenal se mantiene seis puntos por encima de sus rivales en la Premier League. El equipo de Mikel Arteta ha logrado una ventaja considerable, lo que ha llevado a algunos a cuestionar si la liga se ha convertido en una carrera de un solo caballo. La falta de calidad en los equipos que los siguen ha sido destacada como un factor clave en su dominio.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Paul Robinson",
-          "Nedum Onuoha",
-          "Julien Laurens"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "905cba4e65db4e6d9a6badae": {
       "at": 1797187502,
       "provider": "cloudflare",
@@ -5079,6 +5056,38 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a6b6d15af3f3c6d99adbabc1": {
+      "at": 1797429602,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fabrizio Romano descarta el intercambio de Martínez por Balde",
+        "caption": "Fabrizio Romano confirmó que no hay conversaciones para un intercambio de Lisandro Martínez por Alejandro Balde. Laporta y Balde reiteraron su deseo de seguir en el Barça, mientras United sigue sin un lateral izquierdo barato.",
+        "visual_subject": "Fabrizio Romano",
+        "personas": [
+          "Fabrizio Romano",
+          "Lisandro Martínez",
+          "Alejandro Balde",
+          "Joan Laporta",
+          "Bojan Krkic",
+          "Jorge Mendes",
+          "Deco",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "Copa del Rey"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Barcelona"
+        ]
       }
     }
   }
