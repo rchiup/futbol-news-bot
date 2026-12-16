@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 69,
-      "success": 21,
+      "attempts": 71,
+      "success": 23,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -97,7 +97,9 @@
         3414,
         2732,
         2390,
-        2241
+        2241,
+        3336,
+        3397
       ],
       "quality": [
         100,
@@ -114,6 +116,8 @@
         85,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -176,8 +180,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -214,7 +216,9 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -393,46 +397,6 @@
     }
   },
   "cache": {
-    "5d8509879e72b33062124e48": {
-      "at": 1797204336,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "LeBron James logra su primer hoyo en uno en una cancha",
-        "caption": "LeBron James compartió en sus redes sociales el registro de su primer hoyo en uno en el golf. La hazaña del jugador de los 76ers generó reacciones inmediatas de figuras como Stephen Curry y Jamie Foxx, además de la marca Callaway Golf.",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James",
-          "Stephen Curry",
-          "Jamie Foxx"
-        ],
-        "clubes": [
-          "76ers"
-        ],
-        "competicion": "Golf",
-        "ciudad": ""
-      }
-    },
-    "4bfa35a783be7a044f108fa7": {
-      "at": 1797205053,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Definición del Mundial de Clubes 2029 favoreció a Estudiantes",
-        "caption": "Estudiantes fue beneficiado por la definición del Mundial de Clubes 2029 en Ecuador, según Olé Argentina. El artículo señala que la estructura del torneo favoreció al club argentino, mientras que equipos como El Pincha ya no disputan la Libertadores 2027, lo que alimenta el debate sobre la equidad del formato.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Estudiantes",
-          "El Pincha"
-        ],
-        "competicion": [
-          "Mundial de Clubes 2029",
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "3c2ee804c4995835716234ec": {
       "at": 1797207737,
       "provider": "cloudflare",
@@ -5143,6 +5107,41 @@
           "Banfield"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "6d2c9ed4105af46ec3c243db": {
+      "at": 1797450012,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Tevez respalda a posible refuerzo de Boca",
+        "caption": "Carlos Tevez dio el visto bueno a uno de los nombres que Boca tiene en la lista de refuerzos, calificándolo de “calidad y personalidad”. El exdelantero, que se metió en el mercado de pases xeneiza, avala al jugador que podría sumar al plantel de Arruabarrena, lo que aviva la discusión entre la hinchada sobre la necesidad de reforzar la delantera.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Tevez",
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "50ea2dbe55aeb43704744125": {
+      "at": 1797450015,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mundial M20 2027 define nuevo formato y camino para Los Pumitas",
+        "caption": "Los Pumitas iniciarán el Mundial M20 2027 bajo el nuevo formato de eliminación directa desde octavos, con la primera fecha el 25 de junio en Georgia. El calendario les obliga a enfrentar a Irlanda en el debut, definiendo su ruta en la competición.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial M20 2027"
+        ],
         "ciudad": []
       }
     }
