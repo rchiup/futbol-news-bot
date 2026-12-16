@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 23,
+      "attempts": 36,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -28,7 +28,8 @@
         4169,
         5679,
         4353,
-        3496
+        3496,
+        3794
       ],
       "quality": [
         100,
@@ -51,6 +52,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -97,7 +99,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -198,7 +200,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -232,7 +233,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -319,34 +321,6 @@
     }
   },
   "cache": {
-    "7740e7392f6487fa11a3ea12": {
-      "at": 1797173230,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Abbie Larkin hunde a Manchester City y deja a cuatro de Chelsea",
-        "caption": "Abbie Larkin anotó dos goles para el Crystal Palace femenino, incluido uno tras una polémica jugada donde Carlotta Wamser usó el brazo, y obligó a Manchester City a empatar 2-2. El resultado deja al campeón defensor a cuatro puntos de Chelsea y alimenta las críticas al cuerpo técnico.",
-        "visual_subject": "Abbie Larkin",
-        "personas": [
-          "Abbie Larkin",
-          "Laura Blindkilde Brown",
-          "Mary Fowler",
-          "Carlotta Wamser",
-          "Ayaka Yamashita"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Crystal Palace",
-          "Chelsea",
-          "Manchester United",
-          "Brighton"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": ""
-      }
-    },
     "63db04641c497c3303a4d400": {
       "at": 1797173727,
       "provider": "cloudflare",
@@ -5119,6 +5093,35 @@
         "ciudad": [
           "Nueva York"
         ]
+      }
+    },
+    "c84c0ed4ff2b4b511ba4b667": {
+      "at": 1797415180,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal y PSG se disputan a Antonio Nusa",
+        "caption": "Antonio Nusa es el objetivo de Arsenal para enero, pese a que el PSG también busca al extremo noruego. El Arsenal cree que puede ofrecerle una ruta atractiva para el próximo paso en su carrera, según el periodista Dean Jones.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Ian Wright",
+          "Dean Jones",
+          "Martin Odegaard",
+          "Khvicha Kvaratskhelia",
+          "Desire Doue"
+        ],
+        "clubes": [
+          "Arsenal",
+          "PSG",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Ligue 1",
+          "UEFA Champions League",
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
