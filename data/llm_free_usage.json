@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 72,
-      "success": 23,
+      "attempts": 73,
+      "success": 24,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -99,7 +99,8 @@
         2390,
         2241,
         3336,
-        3397
+        3397,
+        2575
       ],
       "quality": [
         100,
@@ -116,6 +117,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -179,7 +181,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -218,7 +219,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -397,33 +399,6 @@
     }
   },
   "cache": {
-    "3c2ee804c4995835716234ec": {
-      "at": 1797207737,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alejandro Balde dejará Barcelona en enero con una condición",
-        "caption": "Alejandro Balde está dispuesto a dejar Barcelona en enero si recibe una oferta de un equipo de la Premier League o del Bayern Munich. El jugador ha sido vinculado con el Manchester United, que busca un lateral izquierdo. Según el experto en transferencias Fabrizio Romano, el Manchester United tiene una 'seria oportunidad' de fichar a Balde en enero.",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Fabrizio Romano",
-          "Jorge Mendes"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Barcelona",
-          "Newcastle United",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga",
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "bc8d8beb7961571f1151b95c": {
       "at": 1797207812,
       "provider": "cloudflare",
@@ -5141,6 +5116,27 @@
         "clubes": [],
         "competicion": [
           "Mundial M20 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "61a0a4dd2de4de2044a0423e": {
+      "at": 1797451306,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG supera a River y deja atrás a Independiente en ranking mundial",
+        "caption": "El Paris Saint‑Germain alcanzó su segundo título mundial tras vencer a Mamelodi Sundowns y, con ello, superó a River Plate en el ranking de clubes campeones del mundo, quedando detrás solo de Independiente. El club francés ahora comparte la segunda posición con el Rojo, mientras el Millonario mantiene un solo campeonato.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "PSG",
+          "Independiente",
+          "River",
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [
+          "Copa Intercontinental 2026"
         ],
         "ciudad": []
       }
