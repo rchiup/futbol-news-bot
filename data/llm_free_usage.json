@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 48,
-      "success": 14,
+      "attempts": 49,
+      "success": 15,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -90,7 +90,8 @@
         2465,
         3740,
         2022,
-        1910
+        1910,
+        2953
       ],
       "quality": [
         100,
@@ -106,7 +107,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 31,
       "last_error": "content_rejected",
@@ -160,7 +162,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "ok",
         "ok",
@@ -198,9 +199,10 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -377,27 +379,6 @@
     }
   },
   "cache": {
-    "df2ec32f5e1236e2a48dce9a": {
-      "at": 1797199160,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Thomas Muller supera a Lionel Messi en la carrera por la MLS",
-        "caption": "Thomas Muller disputará una nueva final del fútbol estadounidense tras consolidar su rendimiento con su equipo. El alemán logra esta instancia mientras Lionel Messi y el Inter Miami quedaron fuera de la definición por el título en esta temporada.",
-        "visual_subject": "Thomas Muller",
-        "personas": [
-          "Thomas Muller",
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "Inter Miami"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
     "18e1350dd8de0bd3b5a1ae29": {
       "at": 1797199378,
       "provider": "groq",
@@ -5126,6 +5107,30 @@
         ],
         "competicion": "Trofeo de Campeones",
         "ciudad": ""
+      }
+    },
+    "2fb947b0f8e824cd4444e1e9": {
+      "at": 1797444508,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Zielinski persigue el Trofeo pese a la eliminación ante Vélez",
+        "caption": "Ricardo Zielinski asegura que Belgrano sigue vivo al Trofeo de Campeones pese a la derrota ante Vélez. El plantel entrenó en Villa Esquiú con jornadas de doble turno y tareas con pelota para llegar con ritmo al duelo del sábado en el Mario Alberto Kempes, donde esperan retomar la ilusión de ganarle a River.",
+        "visual_subject": "Ricardo Zielinski",
+        "personas": [
+          "Ricardo Zielinski"
+        ],
+        "clubes": [
+          "Belgrano",
+          "Vélez"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
