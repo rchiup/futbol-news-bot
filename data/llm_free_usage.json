@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 13,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -11,7 +11,11 @@
         3154,
         6148,
         2500,
-        2233
+        2233,
+        6976,
+        3066,
+        2678,
+        2046
       ],
       "quality": [
         100,
@@ -19,13 +23,17 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -34,7 +42,7 @@
       "quality": [
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     }
   },
@@ -42,7 +50,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "rej",
@@ -81,6 +88,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -135,11 +143,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -173,7 +176,12 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -260,92 +268,6 @@
     }
   },
   "cache": {
-    "2fc5d4158e2de3c30d9144e9": {
-      "at": 1797131486,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ángel Correa festeja con respeto",
-        "caption": "Ángel Correa jugó los 120 minutos contra Rosario Central y pateó el primer penal de la tanda definitoria. El delantero mostró gran respeto hacia su club de origen.",
-        "visual_subject": "Ángel Correa",
-        "personas": [
-          "Ángel Correa"
-        ],
-        "clubes": [
-          "Rosario Central"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4cdb58a9189e8803bf8e0935": {
-      "at": 1797148178,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gary Neville considera a Arsenal no tan especial",
-        "caption": "Gary Neville afirmó que Arsenal no es 'masivamente especial' en este momento, a pesar de que siguen siendo los favoritos para ganar el título de la Premier League. Neville cree que el título está 'al alcance de cualquiera' en los próximos años, ya que los rivales de Arsenal no han podido aprovechar su mala racha.",
-        "visual_subject": "Gary Neville",
-        "personas": [
-          "Gary Neville",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Liverpool",
-          "Chelsea",
-          "AFC Bournemouth",
-          "Tottenham",
-          "United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "d8b6e97922606acba6ca9219": {
-      "at": 1797150681,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Racing Bulls logra quinto puesto",
-        "caption": "Racing Bulls ha conseguido su mejor resultado en la clasificación de constructores. El quinto puesto es el reflejo de un equipo que ha sabido hacer funcionar a la perfección tres pilares fundamentales. La temporada 2026 será recordada en Faenza por este logro histórico.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Racing Bulls"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": [
-          "Faenza"
-        ]
-      }
-    },
-    "13e9bab763bd974dc94054f7": {
-      "at": 1797151754,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius Junior descarta salir de Real Madrid en enero",
-        "caption": "Según Fabrizio Romano, Vinicius Junior no dejará Real Madrid en enero pese a los rumores de una posible salida. El jugador brasileño había dado a sus agentes la orden de negociar con otros clubes, pero parece que seguirá en el equipo madrileño. Romano afirma que el Real Madrid no planea la salida de Vinicius Junior a mitad de temporada y que el jugador está dispuesto a seguir luchando por su lugar en el equipo.",
-        "visual_subject": "Vinicius Junior",
-        "personas": [
-          "Vinicius Junior",
-          "Fabrizio Romano",
-          "Jose Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "aa3a6bcb76184b4a69299e01": {
       "at": 1797154997,
       "provider": "cloudflare",
@@ -5029,6 +4951,81 @@
           "River Plate"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "327c23bcbe9b93ac2fa92085": {
+      "at": 1797379455,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y River enfrentan calendario cargado en 2027",
+        "caption": "Boca y River preparan un año con desafíos locales e internacionales, la Copa Libertadores es el objetivo y podrían cruzarse en dos finales, según Perfil Deportes. Ambos equipos buscan sumar estrellas en la temporada venidera.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "a4e8d847fed6e252cba4429d": {
+      "at": 1797379458,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tomás Aranda supera a Thiago Almada",
+        "caption": "Tomás Aranda se consolidó como el jugador más valioso de la liga y alcanzó los 20 millones de euros, desplazando a Thiago Almada, de River, según Perfil Deportes. Esto lo convierte en la figura más cara del fútbol argentino actualmente.",
+        "visual_subject": "Tomás Aranda",
+        "personas": [
+          "Tomás Aranda",
+          "Thiago Almada"
+        ],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a2842eb0f52a9c73d35732fd": {
+      "at": 1797379461,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Carlitos Tevez se despide con estrellas",
+        "caption": "Carlitos Tevez jugó en la selección argentina y en los mejores clubes del mundo, por lo que su partido de despedida en la Bombonera contará con grandes figuras del fútbol. El evento reunirá a varias estrellas que lo acompañaron en su carrera, según La Nación Deportes. ",
+        "visual_subject": "Carlitos Tevez",
+        "personas": [
+          "Carlitos Tevez"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f88681eeca7a92e079f46a00": {
+      "at": 1797379463,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mamelodi Sundowns busca lo imposible ante el PSG",
+        "caption": "Mamelodi Sundowns enfrenta a París Saint-Germain este miércoles en la Copa Intercontinental de FIFA, tras dar el golpe ante Palmeiras. El equipo sudafricano busca romper la hegemonía europea en el torneo.",
+        "visual_subject": "Mamelodi Sundowns",
+        "personas": [],
+        "clubes": [
+          "Mamelodi Sundowns",
+          "París Saint-Germain",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Intercontinental de FIFA"
+        ],
         "ciudad": []
       }
     }
