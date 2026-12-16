@@ -38,7 +38,7 @@ ACCENT = (205, 255, 75)
 INK = (8, 13, 22)
 ASSETS = Path(__file__).resolve().parent / "assets" / "fonts"
 HANDLE = os.getenv("BRAND_HANDLE", "@chaofelicevich")
-QUALITY_VERSION = 5
+QUALITY_VERSION = 6
 
 
 # ---------------------------------------------------------------- text ----
@@ -185,10 +185,51 @@ def background(cover, item) -> Image.Image:
     return Image.alpha_composite(im.convert("RGBA"), shade).convert("RGB")
 
 
+def accent_for(item):
+    """Same club colours as the feed cards, so the account reads as one brand."""
+    from graphics import club_palette, highlight_colour
+    story = " ".join(str(item.get(k) or "") for k in ("headline", "title"))
+    return tuple(highlight_colour(club_palette(story, ACCENT)[0]))
+
+
+def closing_question(item):
+    if item.get("short_script") or item.get("archive_era") or item.get("match_result"):
+        return ""
+    return hot_hook(item) or debate_question(item)
+
+
+def debate_panel(d, question, bottom, accent):
+    """Last scene: a vote, because comments and replays decide distribution."""
+    from graphics import debate_options, _pill, _text_on
+    width = SAFE_RIGHT - SAFE_LEFT
+    text = question.upper()
+    for size in range(64, 34, -2):
+        face = display_font(size)
+        lines = layout_words(d, text.split(), face, width - 56)
+        if len(lines) <= 2:
+            break
+    options = debate_options(question)
+    line_h = int(size * 1.15)
+    height = 64 + len(lines) * line_h + (96 if options else 0) + 30
+    top = bottom - height
+    d.rounded_rectangle((SAFE_LEFT, top, SAFE_RIGHT, bottom), radius=26, fill=(248, 249, 251, 245))
+    d.text((SAFE_LEFT + 28, top + 22), "COMENTÁ TU VOTO", font=ui_font(24, "Bold"), fill=(90, 100, 112))
+    y = top + 58
+    for line in lines:
+        d.text((SAFE_LEFT + 28, y), " ".join(w for w, _ in line), font=face, fill=INK)
+        y += line_h
+    if options:
+        mid = SAFE_LEFT + width // 2
+        _pill(d, (SAFE_LEFT + 28, y + 12, mid - 6, y + 84), options[0], accent, _text_on(accent), 36)
+        _pill(d, (mid + 6, y + 12, SAFE_RIGHT - 28, y + 84), options[1], INK, (255, 255, 255), 36)
+    return top
+
+
 def text_layer(chunk, item, index, count, brand) -> Image.Image:
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     hook = index == 0
+    ACCENT = accent_for(item)  # noqa: N806 - per-story accent shadows the default
     # Brand bug: small, top-left, never an intro card.
     d.rounded_rectangle((SAFE_LEFT, SAFE_TOP, SAFE_LEFT + 58, SAFE_TOP + 58), radius=12, fill=ACCENT)
     d.text((SAFE_LEFT + 29, SAFE_TOP + 30), "CF", font=ui_font(28), fill=INK, anchor="mm")
@@ -226,6 +267,11 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     block_h = line_h * len(lines)
     y = int((SAFE_BOTTOM + 760) / 2 - block_h / 2) if not hook else 820
     y = min(y, SAFE_BOTTOM - 142 - block_h)
+    question = closing_question(item) if index == count - 1 and count > 1 else ""
+    panel_top = None
+    if question:
+        panel_top = debate_panel(d, question, SAFE_BOTTOM - 48, ACCENT)
+        y = max(SAFE_TOP + 110, min(y, panel_top - 36 - block_h))
     if hook:
         tag = tag_for(item)
         opinion = hot_hook(item).upper() if not item.get("short_script") else ""
@@ -249,14 +295,6 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     bar_y = SAFE_BOTTOM - 20
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_RIGHT, bar_y + 8), radius=4, fill=(255, 255, 255, 70))
     d.rounded_rectangle((SAFE_LEFT, bar_y, SAFE_LEFT + (SAFE_RIGHT - SAFE_LEFT) * (index + 1) / count, bar_y + 8), radius=4, fill=ACCENT)
-    if index == count - 1:
-        question = "" if item.get("short_script") or item.get("archive_era") else debate_question(item)
-        if question:
-            for size in range(36, 19, -2):
-                face = ui_font(size)
-                if d.textlength(question, font=face) <= limit - 10:
-                    d.text((SAFE_LEFT, bar_y - 72), question, font=face, fill=ACCENT)
-                    break
     return layer
 
 

@@ -53,7 +53,7 @@ class ReelTests(unittest.TestCase):
                 output=reels.render(item,cover,Path(tmp)/"reel.mp4","CHAO FELICEVICH")
             self.assertGreater(output.stat().st_size,1000)
         q=item["reel_quality"]
-        self.assertEqual(q["version"],5)
+        self.assertEqual(q["version"],reels.QUALITY_VERSION)
         self.assertGreater(q["mean_db"],-40)
         self.assertEqual(spoken, [" ".join(reels.narration(item))])
         self.assertTrue(q["continuous_voice"])
