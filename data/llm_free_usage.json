@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 8,
+      "attempts": 36,
+      "success": 9,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -84,9 +84,11 @@
         2547,
         3031,
         3515,
-        2891
+        2891,
+        2136
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -96,21 +98,23 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 10,
-      "success": 3,
+      "attempts": 11,
+      "success": 4,
       "failures": 4,
       "latencies_ms": [
         1488,
         1924,
-        1652
+        1652,
+        34706
       ],
       "quality": [
         85,
+        100,
         100,
         100
       ],
@@ -140,8 +144,6 @@
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -178,7 +180,9 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -187,7 +191,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -224,9 +227,10 @@
         "ok",
         "ok",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -357,47 +361,6 @@
     }
   },
   "cache": {
-    "027642bbc881d25b0adaddeb": {
-      "at": 1797192651,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Verstappen y Alonso recuperan tradición",
-        "caption": "Max Verstappen y Fernando Alonso participan en eventos fuera de la F1, como Daytona y el Dakar, recuperando una antigua tradición de la categoría. Esto ha generado interés en la comunidad automovilística, ya que estos pilotos de F1 buscan nuevos desafíos y experiencias en diferentes disciplinas. La participación de estos pilotos en eventos como Daytona y el Dakar muestra la versatilidad y la pasión por el automovilismo que caracteriza a estos deportistas.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Fernando Alonso"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Daytona",
-          "Dakar",
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "c4cfc326f3f84118dc5cddc3": {
-      "at": 1797192728,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern Munich pierde ante Hoffenheim y se aleja de la cima",
-        "caption": "Bayern Munich cayó ante el Hoffenheim, sumando su segunda derrota consecutiva en la Bundesliga. El revés aleja al conjunto bávaro de la cima del campeonato, mientras el Borussia Dortmund también se distancia del liderato.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Bayern Munich",
-          "Hoffenheim",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "7245203b00a0df6ded37155a": {
       "at": 1797193394,
       "provider": "groq",
@@ -5106,6 +5069,43 @@
         ],
         "competicion": [
           "Copa del Rey"
+        ],
+        "ciudad": []
+      }
+    },
+    "e45a08fa3de640bbcda8b6c7": {
+      "at": 1797435606,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Escándalo en San Lorenzo: delantero intima al club por deuda salarial",
+        "caption": "El jugador presentó una intimación formal exigiendo el pago de salarios atrasados y le dio a San Lorenzo un plazo de 48 horas para regularizar la situación. De no recibir el dinero, el atacante podría rescindir su contrato y volver a Estudiantes.",
+        "visual_subject": "San Lorenzo",
+        "personas": [
+          "delantero"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Estudiantes"
+        ],
+        "competicion": null,
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "25940921b0870080debf1e27": {
+      "at": 1797435608,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papellón de Franco Colapinto: The Race lo nombra peor de 2026",
+        "caption": "Franco Colapinto fue señalado por The Race como peor piloto de 2026. El ranking, publicado en el sitio especializado The Race, lo coloca entre los cinco últimos del listado, lo que alimenta la polémica entre la hinchada argentina que exige mejores resultados y pone en duda su futuro en la máxima categoría.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto"
+        ],
+        "clubes": [],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
