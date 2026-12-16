@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 33,
+      "attempts": 34,
       "success": 8,
       "failures": 2,
       "latencies_ms": [
@@ -96,14 +96,14 @@
         100,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 3,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         1488,
         1924,
@@ -115,13 +115,13 @@
         100
       ],
       "rejections": 3,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797429417
+      "last_error": "http_503",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 2,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         853119,
         303190
@@ -131,8 +131,8 @@
         100
       ],
       "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1797435575
     }
   },
   "last_success": "groq",
@@ -140,7 +140,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -178,14 +177,14 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -224,9 +223,10 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -280,7 +280,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -316,10 +315,11 @@
         "rej",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797435575
     },
     "nvidia": {
       "recent": [
