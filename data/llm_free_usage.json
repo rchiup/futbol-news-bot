@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 76,
-      "success": 25,
+      "attempts": 77,
+      "success": 26,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -101,7 +101,8 @@
         3336,
         3397,
         2575,
-        4860
+        4860,
+        2543
       ],
       "quality": [
         100,
@@ -118,6 +119,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -183,7 +185,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -222,6 +223,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -401,27 +403,6 @@
     }
   },
   "cache": {
-    "6167b139a3845db7d14718d0": {
-      "at": 1797217781,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinícius brilla en goleada del Real Madrid",
-        "caption": "Vinícius anotó un golazo en la victoria 5-0 del Real Madrid sobre Osasuna, mostrando una gran exhibición ofensiva. La afición del Bernabéu celebró su actuación",
-        "visual_subject": "Vinícius",
-        "personas": [
-          "Vinícius"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Osasuna"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "a6e2a0fbf2dfa0011018ac94": {
       "at": 1797217785,
       "provider": "cloudflare",
@@ -5136,6 +5117,26 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "b34b8b4bf3590d3bb1b73422": {
+      "at": 1797452403,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cuti encabeza el avance del Atlético en la Copa del Rey",
+        "caption": "Cuti, central del Atlético, marcó de cabeza y dio la ventaja al Cholo. Era su segundo partido tras volver de la lesión y el gol abrió la puerta al avance del conjunto en la Copa del Rey.",
+        "visual_subject": "Cuti",
+        "personas": [
+          "Cuti"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [
+          "Copa del Rey"
         ],
         "ciudad": ""
       }
