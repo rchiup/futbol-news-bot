@@ -2,7 +2,7 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 23,
       "failures": 0,
       "latencies_ms": [
@@ -55,17 +55,19 @@
         100,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
-      "success": 1,
+      "attempts": 12,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        3295
+        3295,
+        4406
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 9,
@@ -95,11 +97,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "ok",
         "err",
         "ok",
@@ -138,9 +139,10 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -197,7 +199,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -230,7 +231,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -317,36 +319,6 @@
     }
   },
   "cache": {
-    "38f591b66ebfcaa1dddd77bb": {
-      "at": 1797172880,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Redknapp critica a Madueke y Tzolis",
-        "caption": "Jamie Redknapp considera que Noni Madueke y Christol Tzolis han sido muy pobres esta temporada. El exfutbolista destaca que la ausencia de Bukayo Saka es un problema fundamental para el equipo. Redknapp cree que Arsenal necesita mejorar en los laterales y que la posible incorporación de Antonio Nusa en enero sería un gran refuerzo.",
-        "visual_subject": "Jamie Redknapp",
-        "personas": [
-          "Jamie Redknapp",
-          "Noni Madueke",
-          "Christol Tzolis",
-          "Bukayo Saka",
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Real Madrid",
-          "Manchester City",
-          "Chelsea",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "7740e7392f6487fa11a3ea12": {
       "at": 1797173230,
       "provider": "groq",
@@ -5121,6 +5093,32 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "ff7a8dee2e46b3502b7e802a": {
+      "at": 1797411704,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Dolán provoca polémica al frenar extensiones y negar anillos a asistentes",
+        "caption": "James Dolán, dueño de los Knicks, detuvo las negociaciones de contrato de Karl‑Anthony Towns y Josh Hart y negó anillos a varios asistentes. La medida, sumada al precio récord de $1,894 por entrada y al phishing que obligó a entrenar ciberseguridad, desató la bronca de la hinchada y cuestiona la gestión del club.",
+        "visual_subject": "James Dolán",
+        "personas": [
+          "James Dolán",
+          "Karl‑Anthony Towns",
+          "Josh Hart",
+          "Jalen Brunson",
+          "Andre Drummond"
+        ],
+        "clubes": [
+          "New York Knicks"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "Nueva York"
+        ]
       }
     }
   }
