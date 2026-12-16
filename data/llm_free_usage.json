@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 43,
+      "attempts": 44,
       "success": 12,
       "failures": 2,
       "latencies_ms": [
@@ -104,13 +104,13 @@
         100,
         85
       ],
-      "rejections": 29,
+      "rejections": 30,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 15,
-      "success": 6,
+      "attempts": 16,
+      "success": 7,
       "failures": 6,
       "latencies_ms": [
         1488,
@@ -118,7 +118,8 @@
         1652,
         34706,
         1378,
-        3920
+        3920,
+        1280
       ],
       "quality": [
         85,
@@ -126,6 +127,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 3,
@@ -159,7 +161,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "ok",
@@ -190,6 +191,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -199,7 +201,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -238,9 +239,10 @@
         "ok",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -371,27 +373,6 @@
     }
   },
   "cache": {
-    "d98b6649e0f1df3e9338e835": {
-      "at": 1797197490,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Luke O'Nien marca su primer gol y empata a Sunderland",
-        "caption": "Luke O'Nien, defensa del Sunderland, anotó su primer gol en la Premier League para sellar un 2-2 contra Nottingham Forest. El empate mantiene a los dos equipos en la zona de descenso y deja la presión sobre sus entrenadores.",
-        "visual_subject": "Luke O'Nien",
-        "personas": [
-          "Luke O'Nien"
-        ],
-        "clubes": [
-          "Sunderland",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "cd5e46005cb7ca5cc9d0ba68": {
       "at": 1797197492,
       "provider": "groq",
@@ -5126,6 +5107,34 @@
         ],
         "competicion": "Liga ecuatoriana",
         "ciudad": "Guayaquil"
+      }
+    },
+    "09becf0cdbf12afb956345f0": {
+      "at": 1797439560,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Scottie Scheffler iguala el récord histórico de Tiger Woods en el PGA",
+        "caption": "Scottie Scheffler fue elegido jugador del año por quinta vez consecutiva, alcanzando la marca que Tiger Woods estableció entre 1999 y 2003. El estadounidense lideró el promedio de golpes con 68.62 y superó en la votación a Wyndham Clark y Matt Fitzpatrick.",
+        "visual_subject": "Scottie Scheffler",
+        "personas": [
+          "Scottie Scheffler",
+          "Tiger Woods",
+          "Tom Watson",
+          "Jack Nicklaus",
+          "Wyndham Clark",
+          "Matt Fitzpatrick",
+          "Chris Gotterup",
+          "Cameron Young",
+          "Rory McIlroy",
+          "Brian Rolapp",
+          "Kristoffer Reitan"
+        ],
+        "clubes": [],
+        "competicion": [
+          "PGA Tour"
+        ],
+        "ciudad": []
       }
     }
   }
