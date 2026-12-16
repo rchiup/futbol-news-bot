@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 57,
-      "success": 18,
+      "attempts": 59,
+      "success": 19,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -94,7 +94,8 @@
         2953,
         2459,
         2179,
-        3414
+        3414,
+        2732
       ],
       "quality": [
         100,
@@ -114,9 +115,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 36,
+      "rejections": 37,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -172,8 +174,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -208,6 +208,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -387,22 +389,6 @@
     }
   },
   "cache": {
-    "29fe4a7ac803aca1ef713820": {
-      "at": 1797202308,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester United enfrenta riesgo real de descenso tras su pésimo rendimiento",
-        "caption": "La fragilidad defensiva de Manchester United tiene al equipo en los puestos bajos de la tabla de la Premier League. Según ESPN, el nivel mostrado por la línea de fondo es tan deficiente que la permanencia en la máxima categoría corre peligro inminente.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
     "970bc45f883d0038cdb85dd6": {
       "at": 1797202390,
       "provider": "gemini",
@@ -5137,6 +5123,22 @@
         ],
         "competicion": [
           "Europa"
+        ],
+        "ciudad": []
+      }
+    },
+    "1383f49e3c52b6a8498ab97e": {
+      "at": 1797448407,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "FIFA confirma fondo de solidaridad de $880 mil para clubes no clasificados",
+        "caption": "La FIFA anunció un fondo de 880.000 dólares para cada club que quedó fuera de la Copa Mundial de Clubes 2025, para compensar la pérdida de ingresos. El anuncio, 18 meses después del torneo, pretende equilibrar el reparto económico entre los clasificados y los no clasificados.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Mundial de Clubes"
         ],
         "ciudad": []
       }
