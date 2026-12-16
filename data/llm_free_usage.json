@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
-      "success": 11,
+      "attempts": 40,
+      "success": 12,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -87,7 +87,8 @@
         2891,
         2136,
         3365,
-        2465
+        2465,
+        3740
       ],
       "quality": [
         100,
@@ -100,7 +101,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 26,
       "last_error": "content_rejected",
@@ -149,7 +151,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -188,6 +189,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -367,27 +369,6 @@
     }
   },
   "cache": {
-    "1543fdd9bd94bf86b7f75d04": {
-      "at": 1797196462,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River y Boca se disputan la clasificación al Mundial de Clubes 2029",
-        "caption": "River Plate y Boca Juniors compiten por el puesto que les permitirá jugar el Mundial de Clubes 2029. Según Olé, el CARP y el Xeneize estarán en la lucha en 2027, pero el ranking de la Conmebol sitúa a uno mejor posicionado, lo que aviva la polémica entre ambas hinchadas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Mundial de Clubes 2029",
-          "Libertadores",
-          "CONMEBOL ranking"
-        ],
-        "ciudad": ""
-      }
-    },
     "2ea125d845d5c86ecdd7bac4": {
       "at": 1797196673,
       "provider": "groq",
@@ -5111,6 +5092,44 @@
           "Scottish Premiership"
         ],
         "ciudad": []
+      }
+    },
+    "2d7017b2d0a5ba8afcbb8047": {
+      "at": 1797437856,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino apunta a Nico Schlotterbeck, el £60m que United necesita",
+        "caption": "Mauricio Pochettino declaró que United debe reforzar la defensa y mostró interés en Nico Schlotterbeck, el defensa alemán que, según informes, está interesado en mudarse a Old Trafford. El jugador, vinculado a Liverpool por £60 millones, sería una solución a corto plazo mientras el plantel sigue sin lograr una valla invicta tras 32 goles encajados en 15 partidos.",
+        "visual_subject": "Nico Schlotterbeck",
+        "personas": [
+          "Mauricio Pochettino",
+          "Nico Schlotterbeck",
+          "Jarrad Branthwaite",
+          "Calvin Bassey",
+          "Nathan Collins",
+          "Joachim Andersen",
+          "Ben Jacobs",
+          "Sir Jim Ratcliffe"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Everton",
+          "Fulham",
+          "Brentford",
+          "Sunderland",
+          "Crystal Palace",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Liverpool",
+          "Dortmund"
+        ]
       }
     }
   }
