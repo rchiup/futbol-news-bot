@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 63,
-      "success": 19,
+      "attempts": 64,
+      "success": 20,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -95,7 +95,8 @@
         2459,
         2179,
         3414,
-        2732
+        2732,
+        2390
       ],
       "quality": [
         100,
@@ -112,6 +113,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -172,7 +174,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -210,7 +211,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -389,27 +391,6 @@
     }
   },
   "cache": {
-    "970bc45f883d0038cdb85dd6": {
-      "at": 1797202390,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Sacachispas clasifica a Copa Argentina 2027 tras ascenso de Berazategui",
-        "caption": "Sacachispas aseguró su cupo en la próxima edición de la Copa Argentina gracias al ascenso de Berazategui en la categoría. El club de Villa Soldati celebró la noticia en sus redes sociales tras verse beneficiado por la reestructuración de los cupos del torneo federal.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Sacachispas",
-          "Berazategui"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Villa Soldati"
-        ]
-      }
-    },
     "6e8c31930a978ad471802f10": {
       "at": 1797203970,
       "provider": "groq",
@@ -5139,6 +5120,27 @@
         "clubes": [],
         "competicion": [
           "Copa Mundial de Clubes"
+        ],
+        "ciudad": []
+      }
+    },
+    "41d2a2a1b36d3baf571b6aeb": {
+      "at": 1797449006,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mac Allister titular en Liverpool ante Bournemouth",
+        "caption": "El argentino Mac Allister fue alineado como titular por los Reds en el duelo de la Carabao Cup contra el Bournemouth. Con su presencia, Liverpool persigue el boleto a las semifinales del torneo, según informó Olé.",
+        "visual_subject": "Mac Allister",
+        "personas": [
+          "Mac Allister"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Carabao Cup"
         ],
         "ciudad": []
       }
