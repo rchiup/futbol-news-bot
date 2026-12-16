@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
-      "success": 6,
+      "attempts": 29,
+      "success": 7,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -82,9 +82,11 @@
         1910,
         5388,
         2547,
-        3031
+        3031,
+        3515
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -127,11 +129,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -170,7 +171,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -349,24 +351,6 @@
     }
   },
   "cache": {
-    "4dfcb3d194772fd7ce74a9ba": {
-      "at": 1797190623,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Independiente supera récord de votantes",
-        "caption": "Independiente registró una cantidad récord de votantes en sus elecciones, con 16.686 sufragios emitidos a tres horas del cierre. La comisión directiva decidió extender el horario de votación una hora debido a la alta participación.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
     "1718c9bd8299ae11f1e7d8ec": {
       "at": 1797191061,
       "provider": "groq",
@@ -5089,6 +5073,29 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "610cc19cb83d17b60574bcfb": {
+      "at": 1797432950,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de D'Onofrio: tildó de mamarracho al Clausura de River",
+        "caption": "Marcelo D'Onofrio, de River, tildó de mamarracho al Clausura tras la polémica de Di Carlo. Di Carlo había colocado el título local por encima de la Copa Sudamericana ganada por Boca, lo que encendió la discusión sobre la relevancia del torneo.",
+        "visual_subject": "Marcelo D'Onofrio",
+        "personas": [
+          "Marcelo D'Onofrio",
+          "Diego Di Carlo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Clausura",
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
       }
     }
   }
