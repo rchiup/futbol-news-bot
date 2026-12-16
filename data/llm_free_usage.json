@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 18,
+      "attempts": 28,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -23,9 +23,11 @@
         2490,
         3031,
         3364,
-        2289
+        2289,
+        2334
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -160,7 +162,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -191,6 +192,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -284,30 +286,6 @@
     }
   },
   "cache": {
-    "f5664221c33fcfbc87cc4f51": {
-      "at": 1797164257,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Donyell Malen empata a Roma con cabeza ante Lazio",
-        "caption": "Donyell Malen anotó el gol de empate para la Lazio con un cabezazo letal, dejando el marcador 1-1 contra la Roma. El equipo dirigido por Gian Piero Gasperini alineó a Dybala, Soulé, Molina y Balerdi, y el empate mantiene la lucha por los primeros puestos en la Serie A.",
-        "visual_subject": "Donyell Malen",
-        "personas": [
-          "Donyell Malen",
-          "Dybala",
-          "Soulé",
-          "Molina",
-          "Balerdi",
-          "Gian Piero Gasperini"
-        ],
-        "clubes": [
-          "Roma",
-          "Lazio"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ab4df6556ba7a8f4aadcd562": {
       "at": 1797164497,
       "provider": "groq",
@@ -5034,6 +5012,30 @@
           "Mundial 2030"
         ],
         "ciudad": []
+      }
+    },
+    "3ce420890dee5a117155bc75": {
+      "at": 1797391786,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Damon Jones vendió información de lesiones de Ty Lue",
+        "caption": "Damon Jones, ex asistente de los Lakers, obtuvo información de lesiones del entrenador Ty Lue y la vendió a apostadores sin conocimiento de Lue, según un documento judicial. La noticia surge de una investigación y podría tener consecuencias legales para Jones.",
+        "visual_subject": "Damon Jones",
+        "personas": [
+          "Damon Jones",
+          "Ty Lue"
+        ],
+        "clubes": [
+          "Los Angeles Lakers",
+          "Los Angeles Clippers"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "Los Angeles"
+        ]
       }
     }
   }
