@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 12,
+      "attempts": 22,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -17,9 +17,11 @@
         2678,
         2046,
         2669,
-        2160
+        2160,
+        7165
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -147,7 +149,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -185,6 +186,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -272,26 +274,6 @@
     }
   },
   "cache": {
-    "ad308326a9d51b0bba07d063": {
-      "at": 1797155549,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United apunta a Bart Verbruggen como sustituto de Lammens",
-        "caption": "Manchester United ha identificado al guardameta de Brighton & Hove Albion, Bart Verbruggen, como posible reemplazo de Senne Lammens. Según reportes, el club inglés estaría negociando su fichaje, aunque aún no hay confirmación oficial.",
-        "visual_subject": "Bart Verbruggen",
-        "personas": [
-          "Bart Verbruggen",
-          "Senne Lammens"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Brighton & Hove Albion"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a6ea2f8eaabbecb9017fe9c4": {
       "at": 1797156684,
       "provider": "cloudflare",
@@ -5035,6 +5017,40 @@
           "Clausura"
         ],
         "ciudad": []
+      }
+    },
+    "6d816e3762512194bdc5cbf7": {
+      "at": 1797380772,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas de Zaragoza atacan bus de Barcelona",
+        "caption": "Hinchas de Zaragoza lanzaron piedras y rompieron ventanas del bus de Barcelona antes del partido de Copa del Rey, pero el equipo catalán ganó 3-0 y avanzó a la siguiente ronda. La federación española condenó el incidente y Zaragoza se disculpó por el comportamiento de sus hinchas.",
+        "visual_subject": "Gabriel Jesus",
+        "personas": [
+          "Gabriel Jesus",
+          "Karim Adeyemi",
+          "João Cancelo"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Real Zaragoza",
+          "Real Betis",
+          "Sevilla",
+          "Villarreal",
+          "Málaga",
+          "Europa",
+          "Real Sociedad",
+          "Atlético Madrid",
+          "Real Madrid",
+          "Athletic Club"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": [
+          "Zaragoza"
+        ]
       }
     }
   }
