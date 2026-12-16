@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 7,
       "failures": 2,
       "latencies_ms": [
@@ -94,20 +94,22 @@
         100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 7,
-      "success": 2,
+      "attempts": 8,
+      "success": 3,
       "failures": 3,
       "latencies_ms": [
         1488,
-        1924
+        1924,
+        1652
       ],
       "quality": [
         85,
+        100,
         100
       ],
       "rejections": 2,
@@ -136,7 +138,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -174,6 +175,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -183,7 +185,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -219,6 +220,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -353,28 +355,6 @@
     }
   },
   "cache": {
-    "e4a63e41d8a261189b992d44": {
-      "at": 1797191870,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Villeneuve cree que Hamilton supera a Leclerc",
-        "caption": "Jacques Villeneuve afirma que Lewis Hamilton ha aprovechado las últimas carreras para arrebatarle el control de Ferrari a Charles Leclerc. El siete veces campeón del mundo ha terminado por delante de Leclerc en la general de pilotos por primera vez desde que se incorporó a Ferrari en 2025. Villeneuve comenta que es divertido ver cómo Hamilton coloca a Leclerc debajo de él y Leclerc no sabe reaccionar.",
-        "visual_subject": "Jacques Villeneuve",
-        "personas": [
-          "Jacques Villeneuve",
-          "Lewis Hamilton",
-          "Charles Leclerc"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "f22223a073a853c6a4d9fd49": {
       "at": 1797192200,
       "provider": "cloudflare",
@@ -5091,6 +5071,39 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a6384e09b7e2ed1cd457784b": {
+      "at": 1797434875,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal ganó la Premier League pese a sufrir 102 lesiones en 2026",
+        "caption": "El equipo de Mikel Arteta lideró la tabla de lesionados de la liga inglesa con 31 bajas más que Chelsea. La cifra récord de 102 problemas físicos pone bajo la lupa la gestión del plantel, que disputó 63 partidos oficiales durante la temporada.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Ed Anton",
+          "James Burrows"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Chelsea",
+          "Liverpool",
+          "Newcastle",
+          "Leeds",
+          "Manchester City",
+          "Manchester United",
+          "Atlético Madrid",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup",
+          "Champions League",
+          "Club World Cup"
         ],
         "ciudad": []
       }
