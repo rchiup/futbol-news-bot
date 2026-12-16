@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
-      "success": 17,
+      "attempts": 27,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -22,9 +22,11 @@
         8163,
         2490,
         3031,
-        3364
+        3364,
+        2289
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -159,7 +161,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -190,6 +191,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -282,33 +284,6 @@
     }
   },
   "cache": {
-    "da5db1d3f6e18170626487e2": {
-      "at": 1797163633,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal avanza con Nusa pese a críticas por su precio",
-        "caption": "Antonio Nusa, delantero del RB Leipzig, está a punto de recibir una oferta de £83.5 millones del Arsenal, que avanza con la contratación pese a la escasa producción ofensiva del equipo. El fichaje genera polémica, ya que Tottenham, Liverpool y Chelsea también lo persiguen y la afición cuestiona la inversión millonaria en un club que lleva seis partidos sin ganar.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham Hotspur",
-          "Liverpool",
-          "Chelsea",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "London",
-          "Leipzig"
-        ]
-      }
-    },
     "f5664221c33fcfbc87cc4f51": {
       "at": 1797164257,
       "provider": "groq",
@@ -5043,6 +5018,22 @@
           "La Plata",
           "Ezeiza"
         ]
+      }
+    },
+    "e59c44012765e3fe47d7f3a1": {
+      "at": 1797388536,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "España pierde terreno en la carrera por el Mundial 2030",
+        "caption": "La candidatura española suma dudas con sus estadios y problemas de financiación, mientras que Marruecos gana margen y fortalece su posición. La incertidumbre española se debe a las bajas de varias sedes y los problemas económicos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2030"
+        ],
+        "ciudad": []
       }
     }
   }
