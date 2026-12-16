@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 75,
-      "success": 24,
+      "attempts": 76,
+      "success": 25,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -100,7 +100,8 @@
         2241,
         3336,
         3397,
-        2575
+        2575,
+        4860
       ],
       "quality": [
         100,
@@ -117,6 +118,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -182,7 +184,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -220,7 +221,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -399,27 +401,6 @@
     }
   },
   "cache": {
-    "bc8d8beb7961571f1151b95c": {
-      "at": 1797207812,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Fernando Gago gana Copa Chile con Universidad de Chile",
-        "caption": "El director técnico argentino Fernando Gago festejó la Copa Chile después de que su equipo, Universidad de Chile, derrotara a Colo Colo por penales. Esta es la tercera conquista en su carrera como director técnico. La victoria se logró en una emocionante definición por penales.",
-        "visual_subject": "Fernando Gago",
-        "personas": [
-          "Fernando Gago"
-        ],
-        "clubes": [
-          "Universidad de Chile",
-          "Colo Colo"
-        ],
-        "competicion": [
-          "Copa Chile"
-        ],
-        "ciudad": []
-      }
-    },
     "6167b139a3845db7d14718d0": {
       "at": 1797217781,
       "provider": "cloudflare",
@@ -5139,6 +5120,24 @@
           "Copa Intercontinental 2026"
         ],
         "ciudad": []
+      }
+    },
+    "7f9068bee04264266556d7ae": {
+      "at": 1797452282,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Clubes Premier protestan contra Manchester City por fichaje en enero",
+        "caption": "Los directivos de varios equipos de la Premier League protestaron porque el Manchester City podría fichar en enero tras ser hallado culpable de violar reglas financieras. Según Olé, lo calificaron de 'sinsentido' que amenaza la competitividad del torneo y obliga a la liga a revisar el control financiero.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
