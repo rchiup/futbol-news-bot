@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 10,
+      "attempts": 17,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -15,7 +15,8 @@
         6976,
         3066,
         2678,
-        2046
+        2046,
+        2669
       ],
       "quality": [
         100,
@@ -27,13 +28,14 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 6,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -42,7 +44,7 @@
       "quality": [
         100
       ],
-      "rejections": 2,
+      "rejections": 5,
       "last_error": "content_rejected"
     }
   },
@@ -50,9 +52,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -88,6 +87,9 @@
         "ok",
         "rej",
         "ok",
+        "rej",
+        "rej",
+        "rej",
         "rej",
         "rej"
       ],
@@ -142,10 +144,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -181,7 +179,11 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -268,25 +270,6 @@
     }
   },
   "cache": {
-    "aa3a6bcb76184b4a69299e01": {
-      "at": 1797154997,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Montiel revela lesión en final",
-        "caption": "El lateral derecho de River, Montiel, jugó la final con una lesión desgarradora. A pesar de esto, el equipo logró el campeonato y Montiel valoró la fortaleza del plantel para sobreponerse en un semestre lleno de cambios.",
-        "visual_subject": "Montiel",
-        "personas": [
-          "Montiel",
-          "Leo"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "be6d0a92143ae1c6269b02b7": {
       "at": 1797155430,
       "provider": "cloudflare",
@@ -5025,6 +5008,26 @@
         ],
         "competicion": [
           "Copa Intercontinental de FIFA"
+        ],
+        "ciudad": []
+      }
+    },
+    "ac467e3fb22ec21739a888d3": {
+      "at": 1797379655,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Santiago Espíndola revela su festejo con River",
+        "caption": "Santiago Espíndola contó que nadie lo reconoció en su festejo con River Plate. El volante de 18 años celebró el título del Torneo Clausura con el Millonario de una manera inesperada.",
+        "visual_subject": "Santiago Espíndola",
+        "personas": [
+          "Santiago Espíndola"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Torneo Clausura"
         ],
         "ciudad": []
       }
