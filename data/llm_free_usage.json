@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 10,
+      "attempts": 39,
+      "success": 11,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -86,9 +86,11 @@
         3515,
         2891,
         2136,
-        3365
+        3365,
+        2465
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -143,11 +145,10 @@
       "blocked_until_utc": 1797435575
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -186,7 +187,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -365,31 +367,6 @@
     }
   },
   "cache": {
-    "f2dfc4c6bcafc41ab0c81af8": {
-      "at": 1797194846,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Palmeiras fracasa en la Intercontinental tras caer ante Mamelodi Sundowns",
-        "caption": "El campeón de la Copa Libertadores quedó eliminado en semifinales y perdió la oportunidad de disputar el título ante el PSG. Tras el regreso a Brasil, el delantero José Manuel López pidió disculpas a los hinchas que recibieron al plantel con fuertes críticas en el predio del club.",
-        "visual_subject": "José Manuel López",
-        "personas": [
-          "José Manuel López"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "Mamelodi Sundowns",
-          "PSG"
-        ],
-        "competicion": [
-          "Copa Intercontinental",
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Brasil"
-        ]
-      }
-    },
     "1543fdd9bd94bf86b7f75d04": {
       "at": 1797196462,
       "provider": "groq",
@@ -5112,6 +5089,28 @@
         "ciudad": [
           "Mendoza"
         ]
+      }
+    },
+    "a9ad311291831d669e601496": {
+      "at": 1797437263,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de O'Neill (Celtic): la SFA lo cita por criticar al árbitro",
+        "caption": "Martin O'Neill, DT de Celtic, fue citado por la SFA tras calificar de \"pésima\" la actuación del árbitro Nick Walsh tras la derrota 3-1 ante Hearts en Tynecastle. La sanción podría implicar una suspensión de un partido en la banca, según el reglamento 72 que prohíbe críticas que atenten contra la integridad del árbitro.",
+        "visual_subject": "Martin O'Neill",
+        "personas": [
+          "Martin O'Neill",
+          "Nick Walsh"
+        ],
+        "clubes": [
+          "Celtic",
+          "Hearts"
+        ],
+        "competicion": [
+          "Scottish Premiership"
+        ],
+        "ciudad": []
       }
     }
   }
