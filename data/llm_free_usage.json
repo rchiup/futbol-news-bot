@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 67,
-      "success": 20,
+      "attempts": 69,
+      "success": 21,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -96,7 +96,8 @@
         2179,
         3414,
         2732,
-        2390
+        2390,
+        2241
       ],
       "quality": [
         100,
@@ -118,9 +119,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 44,
+      "rejections": 45,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -174,8 +176,6 @@
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -212,6 +212,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -391,26 +393,6 @@
     }
   },
   "cache": {
-    "6e8c31930a978ad471802f10": {
-      "at": 1797203970,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Fausto Arnaudo, 16, se corona campeón de Fórmula 4 Brasil",
-        "caption": "Fausto Arnaudo, de 16 años, ganó el campeonato de Fórmula 4 Brasil en Interlagos. El joven argentino se impuso en la última ronda, consolidando su título en la categoría de monoplazas de base.",
-        "visual_subject": "Fausto Arnaudo",
-        "personas": [
-          "Fausto Arnaudo"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 4 Brasil"
-        ],
-        "ciudad": [
-          "Interlagos"
-        ]
-      }
-    },
     "5d8509879e72b33062124e48": {
       "at": 1797204336,
       "provider": "gemini",
@@ -5142,6 +5124,25 @@
         "competicion": [
           "Carabao Cup"
         ],
+        "ciudad": []
+      }
+    },
+    "3dbebcc3a2b07ff2a6ead6a4": {
+      "at": 1797449865,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Independiente apunta a histórico volante como DT",
+        "caption": "Independiente baraja a un histórico volante como DT tras la salida anunciada de Carlos Matheu a Banfield. La nueva directiva cree que su experiencia en la cancha podría revitalizar al plantel, aunque todavía no se ha definido quién será el técnico.",
+        "visual_subject": "Carlos Matheu",
+        "personas": [
+          "Carlos Matheu"
+        ],
+        "clubes": [
+          "Independiente",
+          "Banfield"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
