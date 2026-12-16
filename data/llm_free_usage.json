@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 11,
+      "attempts": 21,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -16,9 +16,11 @@
         3066,
         2678,
         2046,
-        2669
+        2669,
+        2160
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -146,7 +148,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -183,7 +184,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -270,25 +272,6 @@
     }
   },
   "cache": {
-    "be6d0a92143ae1c6269b02b7": {
-      "at": 1797155430,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Man Utd busca remontada en Selhurst Park",
-        "caption": "El equipo de Manchester United intentará completar una remontada en su visita a Crystal Palace en la Premier League. La prensa especializada como Football365 anticipa un partido intenso en Selhurst Park. ",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Crystal Palace",
-          "Man Utd"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ad308326a9d51b0bba07d063": {
       "at": 1797155549,
       "provider": "groq",
@@ -5028,6 +5011,28 @@
         ],
         "competicion": [
           "Torneo Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "c14cc8a7376a68f77910fe10": {
+      "at": 1797380620,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Belgrano prepara final sin partidos oficiales",
+        "caption": "Belgrano no jugó desde su eliminación ante Vélez, el Ruso Zielinski trazó un plan para la final ante River, su último partido fue hace un mes",
+        "visual_subject": "Ruso Zielinski",
+        "personas": [
+          "Ruso Zielinski"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River",
+          "Vélez"
+        ],
+        "competicion": [
+          "Clausura"
         ],
         "ciudad": []
       }
