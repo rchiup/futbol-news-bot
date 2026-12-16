@@ -2,11 +2,10 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 51,
-      "success": 32,
+      "attempts": 53,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3154,
         6148,
         2500,
         2233,
@@ -35,10 +34,10 @@
         2782,
         5010,
         2535,
-        4916
+        4916,
+        3034
       ],
       "quality": [
-        100,
         100,
         100,
         100,
@@ -67,13 +66,14 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 3,
       "failures": 2,
       "latencies_ms": [
@@ -86,7 +86,7 @@
         100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -119,7 +119,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -156,6 +155,7 @@
         "rej",
         "rej",
         "err",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -211,8 +211,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -250,6 +248,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -337,29 +337,6 @@
     }
   },
   "cache": {
-    "fe043a0d0b81edea772b1884": {
-      "at": 1797179843,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal vence 4-1 a Bournemouth y amplía ventaja a seis sobre City",
-        "caption": "Arsenal, bajo la dirección de Mikel Arteta, derrotó 4-1 al Bournemouth, con goles que reactivaron al equipo tras una racha de seis partidos sin victorias. Con los tres puntos, el conjunto londinense se aleja seis de ventaja del Manchester City en la Premier.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Soler"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b02943cc79d69b19388f7a39": {
       "at": 1797179946,
       "provider": "cloudflare",
@@ -5100,6 +5077,27 @@
           "Crystal Palace"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1058b9e620750ed8640dd437": {
+      "at": 1797425735,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River puede chocar con Boca",
+        "caption": "Si River vence a Belgrano, jugará dos definiciones oficiales contra Boca, que ya aseguró su presencia en ambos certámenes tras consagrarse en la Copa Argentina y liderar la tabla anual, según Clarín Deportes. La chance de River se decide este sábado.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Copa Argentina"
+        ],
         "ciudad": []
       }
     }
