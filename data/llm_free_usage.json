@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 7,
+      "attempts": 33,
+      "success": 8,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -83,9 +83,11 @@
         5388,
         2547,
         3031,
-        3515
+        3515,
+        2891
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -133,13 +135,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -176,7 +177,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -355,27 +357,6 @@
     }
   },
   "cache": {
-    "f22223a073a853c6a4d9fd49": {
-      "at": 1797192200,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Olsson anota cuatro goles en 16 minutos",
-        "caption": "Beata Olsson marcó cuatro goles en 16 minutos en la primera mitad, llevando a Liverpool a una victoria contundente sobre Birmingham City. El equipo ganó con un marcador de 4-2 en el partido de la WSL.",
-        "visual_subject": "Beata Olsson",
-        "personas": [
-          "Beata Olsson"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Birmingham City"
-        ],
-        "competicion": [
-          "WSL"
-        ],
-        "ciudad": []
-      }
-    },
     "027642bbc881d25b0adaddeb": {
       "at": 1797192651,
       "provider": "cloudflare",
@@ -5104,6 +5085,27 @@
           "Carabao Cup",
           "Champions League",
           "Club World Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "680aaff71e3d28e7ac3d0d03": {
+      "at": 1797435125,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho teme otro Alcorconazo y quiere evitar sorpresas con el Real Madrid",
+        "caption": "Mourinho advirtió que el Real Madrid no puede repetir el Alcorconazo. El merengue debutará este jueves contra el Real Ávila y, según Olé, en las últimas 20 ediciones del torneo sufrió cinco caídas ante rivales de categorías menores.",
+        "visual_subject": "Mourinho",
+        "personas": [
+          "Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Real Ávila"
+        ],
+        "competicion": [
+          "Copa del Rey"
         ],
         "ciudad": []
       }
