@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 16,
+      "attempts": 26,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -21,9 +21,11 @@
         7165,
         8163,
         2490,
-        3031
+        3031,
+        3364
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -158,7 +160,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -189,6 +190,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -280,28 +282,6 @@
     }
   },
   "cache": {
-    "eadb916522ef2fc51c961a50": {
-      "at": 1797163631,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Central extiende racha sin vencer a River y Boca en finales",
-        "caption": "Central volvió a caer en la definición del Torneo Clausura, perdiendo por penales ante River Plate, conocido como el Millonario. El resultado mantiene la sequía del club rosarino, que nunca ha superado a River ni a Boca Juniors en una final.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Central",
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "da5db1d3f6e18170626487e2": {
       "at": 1797163633,
       "provider": "groq",
@@ -5039,6 +5019,30 @@
           "Copa Libertadores 2027"
         ],
         "ciudad": []
+      }
+    },
+    "46064b3a062a5cb8d1abd323": {
+      "at": 1797387921,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ponzio planea un cambio para el Trofeo de Campeones",
+        "caption": "River regresa a los entrenamientos en Ezeiza con la mira puesta en la final del sábado en Córdoba, Ponzio busca revancha ante el Pirata con casi los mismos once, el León ratificado en el banco",
+        "visual_subject": "Ponzio",
+        "personas": [
+          "Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Córdoba",
+          "La Plata",
+          "Ezeiza"
+        ]
       }
     }
   }
