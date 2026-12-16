@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 44,
-      "success": 12,
+      "attempts": 45,
+      "success": 13,
       "failures": 2,
       "latencies_ms": [
         3295,
@@ -88,7 +88,8 @@
         2136,
         3365,
         2465,
-        3740
+        3740,
+        2022
       ],
       "quality": [
         100,
@@ -102,7 +103,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 30,
       "last_error": "content_rejected",
@@ -151,7 +153,7 @@
       "blocked_until_utc": 1797439573
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -160,7 +162,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "ok",
@@ -194,7 +195,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -373,29 +375,6 @@
     }
   },
   "cache": {
-    "cd5e46005cb7ca5cc9d0ba68": {
-      "at": 1797197492,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal aplasta a Bournemouth y amplía su ventaja en la Premier",
-        "caption": "Martin Odegaard anotó dos goles en la victoria 4-1 de Arsenal sobre Bournemouth en el Emirates Stadium, consolidando la defensa del título y ampliando la ventaja en la tabla. El triunfo refuerza la posición de los gunners en la Premier League.",
-        "visual_subject": "Martin Odegaard",
-        "personas": [
-          "Martin Odegaard"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "b5dcdd883cd4b678a58c3cd2": {
       "at": 1797198562,
       "provider": "groq",
@@ -5134,6 +5113,24 @@
         "competicion": [
           "PGA Tour"
         ],
+        "ciudad": []
+      }
+    },
+    "54acc58d8b0dac9ab42e7f63": {
+      "at": 1797441331,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "D'Onofrio califica de mamarracho el formato del fútbol argentino",
+        "caption": "El ex presidente de River, D'Onofrio, tachó de mamarracho el formato del fútbol argentino tras el título del club. Su declaración reaviva la polémica sobre la estructura del torneo, que según él merma la competitividad y alimenta la bronca entre dirigentes y la hinchada.",
+        "visual_subject": "D'Onofrio",
+        "personas": [
+          "D'Onofrio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
