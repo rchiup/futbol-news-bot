@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 6,
       "failures": 2,
       "latencies_ms": [
@@ -92,16 +92,20 @@
         100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 5,
-      "success": 0,
+      "attempts": 6,
+      "success": 1,
       "failures": 3,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1488
+      ],
+      "quality": [
+        85
+      ],
       "rejections": 2,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797429417
@@ -123,11 +127,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -166,7 +169,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -177,7 +181,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -212,10 +215,11 @@
         "err",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797429417
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -345,23 +349,6 @@
     }
   },
   "cache": {
-    "d34dd22f2315324add8389ac": {
-      "at": 1797189203,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca publica posteo sugerente tras título de River",
-        "caption": "El club de la Bombonera compartió postales de los festejos en su estadio, horas después de la consagración de su clásico rival. La publicación llegó en un momento de celebración para River, pero también de reflexión para los hinchas de Boca.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4dfcb3d194772fd7ce74a9ba": {
       "at": 1797190623,
       "provider": "cloudflare",
@@ -5081,6 +5068,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "e990c7fbf8ae7e6f6bae9f87": {
+      "at": 1797432461,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Juan Román Riquelme y Rodolfo Arruabarrena definen el plantel de Boca Juniors",
+        "caption": "Juan Román Riquelme y Rodolfo Arruabarrena trabajan en la conformación del plantel de Boca Juniors para la temporada 2027. La dirigencia evalúa el futuro de los futbolistas que regresan de sus respectivos préstamos en otros clubes.",
+        "visual_subject": "Juan Román Riquelme",
+        "personas": [
+          "Juan Román Riquelme",
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
