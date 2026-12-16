@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
-      "success": 16,
+      "attempts": 51,
+      "success": 17,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -92,7 +92,8 @@
         2022,
         1910,
         2953,
-        2459
+        2459,
+        2179
       ],
       "quality": [
         100,
@@ -109,6 +110,7 @@
         85,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -163,7 +165,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -201,6 +202,7 @@
         "ok",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -381,28 +383,6 @@
     }
   },
   "cache": {
-    "ea5c3c31bad72f4c5cbae4a0": {
-      "at": 1797200262,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Adam Bareiro hace balance de su primer año en Boca Juniors",
-        "caption": "Adam Bareiro compartió un registro con los hitos de su temporada inicial en Boca Juniors, destacando la obtención de tres títulos y su gol en la final de la Copa Argentina. El delantero paraguayo cerró el ciclo tras superar una extensa recuperación física que marcó gran parte de su 2026.",
-        "visual_subject": "Adam Bareiro",
-        "personas": [
-          "Adam Bareiro"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "143c1c87a71c8acdc7beca5c": {
       "at": 1797200841,
       "provider": "gemini",
@@ -5135,6 +5115,29 @@
         ],
         "ciudad": [
           "Qatar"
+        ]
+      }
+    },
+    "a15df3f49b80b952988564bf": {
+      "at": 1797445973,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ferran Torres repite con PSG la Intercontinental en Doha",
+        "caption": "Ferran Torres volvió a brillar y llevó al PSG a retener la Intercontinental Cup tras vencer a Mamelodi Sundowns en Doha. El triunfo, conseguido en la última jornada del torneo, consolida al plantel parisino como favorito y aviva la discusión entre hinchas sobre el nivel del fútbol sudafricano frente a la élite europea.",
+        "visual_subject": "Ferran Torres",
+        "personas": [
+          "Ferran Torres"
+        ],
+        "clubes": [
+          "Paris Saint-Germain",
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [
+          "Intercontinental Cup"
+        ],
+        "ciudad": [
+          "Doha"
         ]
       }
     }
