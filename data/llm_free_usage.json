@@ -2,7 +2,7 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,18 +59,20 @@
         100,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 2,
+      "attempts": 13,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
         3295,
-        4406
+        4406,
+        1910
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -101,11 +103,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -144,6 +145,7 @@
         "rej",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -200,7 +202,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -236,7 +237,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -323,27 +325,6 @@
     }
   },
   "cache": {
-    "9c66dc6891232753b6548910": {
-      "at": 1797174181,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme busca sostener base de Boca",
-        "caption": "Riquelme y Arruabarrena trazaron los lineamientos para el 2027. El desafío es sostener la base del equipo tricampeón y jerarquizarlo de cara a la Libertadores. Deben decidir sobre posibles ventas millonarias y la limpieza del plantel.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "6bc85e5bc63dcec133585457": {
       "at": 1797174905,
       "provider": "cloudflare",
@@ -5123,6 +5104,27 @@
         "competicion": [
           "Premier League",
           "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "9acbc46e085739eea45f2872": {
+      "at": 1797415543,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Leclerc despide a Vasseur sin autocrítica tras dimisión",
+        "caption": "Charles Leclerc publicó en redes un emotivo mensaje de despedida a Fred Vasseur tras la dimisión del director de Ferrari. El piloto monegasco resaltó la aportación del francés a su carrera, sin mencionar críticas a la gestión actual.",
+        "visual_subject": "Charles Leclerc",
+        "personas": [
+          "Charles Leclerc",
+          "Fred Vasseur"
+        ],
+        "clubes": [
+          "Ferrari"
+        ],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
