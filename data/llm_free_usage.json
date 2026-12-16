@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 17,
+      "attempts": 55,
+      "success": 18,
       "failures": 3,
       "latencies_ms": [
         3295,
@@ -93,7 +93,8 @@
         1910,
         2953,
         2459,
-        2179
+        2179,
+        3414
       ],
       "quality": [
         100,
@@ -110,6 +111,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -163,11 +165,10 @@
       "blocked_until_utc": 1797447474
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -206,7 +207,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -385,45 +387,6 @@
     }
   },
   "cache": {
-    "8cae3669fc1310b559a81d2a": {
-      "at": 1797201460,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Napoli sanciona a su cuerpo técnico por lanzar pelota a Gonçalo Ramos",
-        "caption": "Gonçalo Ramos recibió una pelota lanzada por un miembro del cuerpo técnico de Napoli, lo que le valió una tarjeta roja al responsable y desató una pelea en los minutos finales. El incidente ocurrió en el empate 1‑1 contra el AC Milan, que dejó al conjunto italiano sin avanzar en la tabla.",
-        "visual_subject": "Gonçalo Ramos",
-        "personas": [
-          "Gonçalo Ramos",
-          "Christian Pulisic",
-          "Scott McTominay",
-          "Kevin De Bruyne",
-          "Mike Maignan",
-          "Ruben Amorim",
-          "Fikayo Tomori",
-          "Benoît Badiashile",
-          "Mario Gila",
-          "Rasmus Hojlund",
-          "Billy Gilmour",
-          "Yunus Musah",
-          "Vanja Milinkovic‑Savic"
-        ],
-        "clubes": [
-          "AC Milan",
-          "Napoli",
-          "Inter",
-          "Lazio",
-          "Torino"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": [
-          "Milan",
-          "Napoli"
-        ]
-      }
-    },
     "29fe4a7ac803aca1ef713820": {
       "at": 1797202308,
       "provider": "gemini",
@@ -5153,6 +5116,27 @@
         ],
         "competicion": [
           "Women's Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "70e1f91274115fef54461c10": {
+      "at": 1797446609,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Acerbi cuelga las botas a los 38 tras lucha contra cáncer",
+        "caption": "Acerbi, ex defensa del Inter, anunció su retiro a los 38 años tras superar dos episodios de cáncer testicular. El campeón de Europa con Italia y autor de seis títulos en el plantel de Lautaro Martínez se despide del fútbol, dejando una historia de superación que enciende el debate sobre la continuidad de jugadores veteranos.",
+        "visual_subject": "Acerbi",
+        "personas": [
+          "Acerbi",
+          "Lautaro Martínez"
+        ],
+        "clubes": [
+          "Inter"
+        ],
+        "competicion": [
+          "Europa"
         ],
         "ciudad": []
       }
