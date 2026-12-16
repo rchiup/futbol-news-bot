@@ -73,16 +73,20 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 4,
+      "attempts": 27,
+      "success": 6,
       "failures": 2,
       "latencies_ms": [
         3295,
         4406,
         1910,
-        5388
+        5388,
+        2547,
+        3031
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -127,8 +131,6 @@
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -162,7 +164,9 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -341,60 +345,6 @@
     }
   },
   "cache": {
-    "905cba4e65db4e6d9a6badae": {
-      "at": 1797187502,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Racing Sub 17 enfrenta a Argentina",
-        "caption": "La Sub 17 de Racing jugará la final en Chile contra la selección argentina, que cuenta con Román González, goleador del semillero de Racing. Román González es una de las joyas de Inferiores de Racing y ahora se enfrentará a su equipo formativo.",
-        "visual_subject": "Román González",
-        "personas": [
-          "Román González"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Chile"
-        ]
-      }
-    },
-    "65b578e27448c0be3932180a": {
-      "at": 1797188739,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bayern Munich cae 3-1 ante Hoffenheim",
-        "caption": "Bayern Munich sigue sumando derrotas, esta vez cayó 3-1 ante Hoffenheim en la Bundesliga. La derrota deja al equipo en tercer lugar, un punto detrás de Freiburg y cuatro puntos detrás de los líderes Borussia Dortmund. La victoria de Hoffenheim se decidió con goles de Adam Hlozek y Fisnik Asllani.",
-        "visual_subject": "Ninguno",
-        "personas": [
-          "Vincent Kompany",
-          "Adam Hlozek",
-          "Nathaniel Brown",
-          "Sven Ulreich",
-          "Fisnik Asllani"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Hoffenheim",
-          "Slavia Prague",
-          "Anderlecht",
-          "Freiburg",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Bundesliga",
-          "Champions League",
-          "Europa League"
-        ],
-        "ciudad": [
-          "Munich",
-          "Hoffenheim"
-        ]
-      }
-    },
     "d34dd22f2315324add8389ac": {
       "at": 1797189203,
       "provider": "cloudflare",
@@ -5088,6 +5038,49 @@
           "Manchester",
           "Barcelona"
         ]
+      }
+    },
+    "59ebb97a59a86ee9a3871051": {
+      "at": 1797431981,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Flick apunta contra Raphinha: obstáculo de Gabriel Jesus en Barça",
+        "caption": "Hansi Flick señaló que Raphinha es el mayor obstáculo de Gabriel Jesus en el Barcelona tras el doblete que le dejó con nueve goles en la temporada. El delantero brasileño brilló en la victoria 3-0 de la Copa del Rey ante el Real Zaragoza, pero Flick advierte que la presencia de Raphinha complica su protagonismo.",
+        "visual_subject": "Hansi Flick",
+        "personas": [
+          "Hansi Flick",
+          "Gabriel Jesus",
+          "Raphinha"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Real Zaragoza",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": ""
+      }
+    },
+    "04b2dcafea0da7aeb515f45f": {
+      "at": 1797431984,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mirwan Suwarso dice que futuro de Nico Paz depende del Real Madrid",
+        "caption": "Nico Paz, el joven mediocampista de River, tiene su futuro en manos del Real Madrid, según declaró el presidente Mirwan Suwarso. La afirmación aviva el mercado de pases y deja a la hinchada expectante, que busca una salida clara del plantel.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Mirwan Suwarso",
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
