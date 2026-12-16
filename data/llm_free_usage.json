@@ -1,41 +1,17 @@
 {
-  "date_utc": "2026-12-15",
+  "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 33,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
-        2491,
-        3288,
-        4117,
-        2217,
-        3181,
-        3319,
-        2985,
-        4838,
-        4444,
-        3578,
-        3930,
-        5296,
-        3740,
-        4186,
-        2400,
-        9278,
-        3844,
-        3920,
-        3804,
-        3825,
-        2576,
-        3479,
-        3805,
-        2931,
-        2784,
-        2389,
-        2919,
-        2988,
-        2062,
-        3759
+        2974,
+        6883,
+        3154,
+        6148,
+        2500,
+        2233
       ],
       "quality": [
         100,
@@ -43,165 +19,29 @@
         100,
         100,
         100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 27,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 60,
-      "success": 26,
-      "failures": 4,
-      "latencies_ms": [
-        2396,
-        2356,
-        1087,
-        3734,
-        7925,
-        2310,
-        1686,
-        4593,
-        2191,
-        2912,
-        3435,
-        4929,
-        3004,
-        1778,
-        3996,
-        2860,
-        2784,
-        2888,
-        3337,
-        2908,
-        3359,
-        5164,
-        1904,
-        1686,
-        2791,
-        3800
-      ],
-      "quality": [
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 30,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797358318
-    },
-    "gemini": {
-      "attempts": 17,
-      "success": 9,
-      "failures": 2,
-      "latencies_ms": [
-        1439,
-        10661,
-        1287,
-        8654,
-        4189,
-        3805,
-        1435,
-        1531,
-        924
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 6,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        3295
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 1,
       "last_error": "content_rejected"
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797373081
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797351961
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "err",
@@ -238,6 +78,8 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -292,14 +134,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -331,7 +165,15 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -418,151 +260,6 @@
     }
   },
   "cache": {
-    "f06d6baba131739b649ede96": {
-      "at": 1797120677,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hitzlsperger cuestiona forma de Liverpool en casa",
-        "caption": "Thomas Hitzlsperger analiza la preocupante sequía goleadora de Liverpool en su estadio, después de empatar 0-0 con Leeds United. El exfutbolista habló sobre este tema en Match of the Day.",
-        "visual_subject": "Thomas Hitzlsperger",
-        "personas": [
-          "Thomas Hitzlsperger"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "0f491134b4e01ee9cd9e34a3": {
-      "at": 1797124639,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se clasifica a la Libertadores 2027",
-        "caption": "River Plate ganó el torneo Clausura y se aseguró un lugar en la Copa Libertadores 2027. El equipo va al bombo 1 junto con Boca.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
-    "11befbfb7210e470b9f07904": {
-      "at": 1797124642,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se medirá ante Belgrano",
-        "caption": "Tras consagrarse en el Torneo Clausura, River jugará la final del Trofeo de Campeones 2026 ante Belgrano, campeón del Apertura. La final se jugará para definir al campeón del trofeo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": [
-          "Trofeo de Campeones 2026"
-        ],
-        "ciudad": []
-      }
-    },
-    "df9735f6c8a258183fd2eb84": {
-      "at": 1797124910,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River se corona y 41 equipos ya están clasificados a la Sudamericana 2027",
-        "caption": "River ganó el título que define el mapa de la Sudamericana 2027, asegurando su plaza directa en la fase de grupos. Tras el campeonato del CARP en el Clausura, seis clubes argentinos — Vélez, Gimnasia, Lanús, Estudiantes, Instituto y Barracas — también confirmaron su participación en la competición continental.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Vélez",
-          "Gimnasia",
-          "Lanús",
-          "Estudiantes",
-          "Instituto",
-          "Barracas"
-        ],
-        "competicion": [
-          "Sudamericana 2027",
-          "CARP"
-        ],
-        "ciudad": []
-      }
-    },
-    "5752cd43799bea5b46634c8e": {
-      "at": 1797126075,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River derrota a Rosario Central",
-        "caption": "River Plate, dirigido por Leo Ponzio, se coronó campeón del Clausura al vencer a Rosario Central en penales. La victoria se dio en La Plata, según informa Olé Argentina.",
-        "visual_subject": "Leo Ponzio",
-        "personas": [
-          "Leo Ponzio"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
-    "079037f2f664dc50ccee7dd1": {
-      "at": 1797127293,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River vuelve a la Libertadores",
-        "caption": "River Plate se coronó campeón y aseguró su participación en la Copa Libertadores después de un año de ausencia. El Millonario volverá a jugar el máximo torneo continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "781939132b7c75d086b7c535": {
-      "at": 1797128834,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Almada define con penal y responde a críticas",
-        "caption": "Almada anotó el penal decisivo para River ante Rosario Central. El jugador respondió a críticas sobre su motivación para unirse al club, asegurando que no se trata solo de dinero.",
-        "visual_subject": "Almada",
-        "personas": [
-          "Almada",
-          "Nico Otamendi"
-        ],
-        "clubes": [
-          "River",
-          "Rosario Central"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "2fc5d4158e2de3c30d9144e9": {
       "at": 1797131486,
       "provider": "cloudflare",
@@ -5189,6 +4886,149 @@
         "competicion": [
           "Trofeo de Campeones"
         ],
+        "ciudad": []
+      }
+    },
+    "44b87f4f48bfbfb6bd215e45": {
+      "at": 1797379304,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y River se disputan a Francisco Álvarez",
+        "caption": "Francisco Álvarez es el defensor que busca Boca, ya presentó una oferta y busca quedarse con su ficha. River también lo había buscado, pero su propuesta anterior no prosperó, y ahora la situación económica del Bicho puede definir su futuro.",
+        "visual_subject": "Francisco Álvarez",
+        "personas": [
+          "Francisco Álvarez"
+        ],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Libertadores 2027"
+        ],
+        "ciudad": []
+      }
+    },
+    "293beb62241ae8325b1ea1e6": {
+      "at": 1797379311,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River debe vencer a Belgrano para cruzar a Boca",
+        "caption": "River, dirigido por Ponzio, necesita vencer a Belgrano para enfrentar a Boca. Si triunfa, los de Núñez podrían cruzarse en dos finales, el Trofeo de Campeones y la Copa, reavivando el clásico entre los dos millonarios.",
+        "visual_subject": "Ponzio",
+        "personas": [
+          "Ponzio",
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "River",
+          "Boca",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Núñez"
+        ]
+      }
+    },
+    "fd761a3954de8eca91b6114e": {
+      "at": 1797379318,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca supera a River con plantel más cotizado",
+        "caption": "Boca tiene el plantel más cotizado del fútbol argentino, según Transfermarkt, gracias al mayor protagonismo de los juveniles del Xeneize, superando a River. Esto se debe a la valorización de sus jugadores jóvenes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "fútbol argentino"
+        ],
+        "ciudad": []
+      }
+    },
+    "5c5f7ce9ad4b2eb3d2a300c5": {
+      "at": 1797379321,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City golea y avanza",
+        "caption": "Manchester City se metió en semifinales con una goleada, sin necesidad de alinear a sus titulares, y se convirtió en el primer semifinalista de la Copa de la liga, según La Nación Deportes. La victoria los coloca entre los cuatro mejores del trofeo inglés.",
+        "visual_subject": "Manchester City",
+        "personas": [],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Copa de la liga"
+        ],
+        "ciudad": []
+      }
+    },
+    "473050876100d1fddab558ab": {
+      "at": 1797379327,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River respondió a Bianco por incidentes en la final",
+        "caption": "Bianco criticó a las peñas de River por llevar gente sin entrada, pero el club alega que nunca antes enfrentó algo similar a lo sucedido en el Estadio Único de La Plata, según La Nación Deportes. River argumenta que la situación fue inédita.",
+        "visual_subject": "Bianco",
+        "personas": [
+          "Bianco"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "341cbf37b13037a1c1c3479a": {
+      "at": 1797379330,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zunino dirigirá el Trofeo de Campeones",
+        "caption": "Sebastián Zunino arbitrará el Trofeo de Campeones entre River y Belgrano, tras su experiencia en la final del Mundial Sub-17. Fue juez principal en el partido que Italia ganó a España. La designación es oficial según Perfil Deportes",
+        "visual_subject": "Sebastián Zunino",
+        "personas": [
+          "Sebastián Zunino"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Mundial Sub-17"
+        ],
+        "ciudad": []
+      }
+    },
+    "684055086cd7769b3baf619a": {
+      "at": 1797379332,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River Plate se prepara para el Mercado de Pases",
+        "caption": "River Plate, reciente campeón del Clausura 2026, comienza a trabajar en su plantel para la próxima temporada con el objetivo de refuerzos. El Trofeo de Campeones es su último objetivo del año, según Perfil Deportes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
