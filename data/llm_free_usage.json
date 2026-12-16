@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 10,
       "failures": 2,
       "latencies_ms": [
@@ -100,25 +100,27 @@
         100,
         100
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 11,
-      "success": 4,
+      "attempts": 12,
+      "success": 5,
       "failures": 4,
       "latencies_ms": [
         1488,
         1924,
         1652,
-        34706
+        34706,
+        1378
       ],
       "quality": [
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 3,
       "last_error": "http_503",
@@ -141,12 +143,11 @@
       "blocked_until_utc": 1797435575
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -184,7 +185,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -192,7 +194,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -230,6 +231,7 @@
         "ok",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -363,27 +365,6 @@
     }
   },
   "cache": {
-    "f83dc674d8b5c23bd48449fb": {
-      "at": 1797194603,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Copetti ve anulado su gol en final contra River por regla FIFA",
-        "caption": "Copetti, delantero de Rosario Central, vio anulado su gol en la final contra River Plate tras la intervención del árbitro. El reglamento FIFA indica que si el balón roza el cabello del jugador se considera fuera de juego, lo que avivó la polémica entre ambas instituciones.",
-        "visual_subject": "Copetti",
-        "personas": [
-          "Copetti"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": [
-          "final"
-        ],
-        "ciudad": []
-      }
-    },
     "f2dfc4c6bcafc41ab0c81af8": {
       "at": 1797194846,
       "provider": "gemini",
@@ -5110,6 +5091,26 @@
         ],
         "ciudad": [
           "UK"
+        ]
+      }
+    },
+    "08f222258124e0bfab92ed6b": {
+      "at": 1797437065,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Independiente Rivadavia espera rivales para el sorteo de la Libertadores 2027",
+        "caption": "Independiente Rivadavia se prepara para conocer su camino en la fase previa de la Copa Libertadores 2027. La Lepra Mendocina es el único equipo argentino que participará en las instancias iniciales del torneo continental este jueves.",
+        "visual_subject": "Independiente Rivadavia",
+        "personas": [],
+        "clubes": [
+          "Independiente Rivadavia"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Mendoza"
         ]
       }
     }
