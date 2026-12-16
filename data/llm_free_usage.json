@@ -2,8 +2,8 @@
   "date_utc": "2026-12-16",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 20,
+      "attempts": 33,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         2974,
@@ -25,7 +25,9 @@
         3364,
         2289,
         2334,
-        4169
+        4169,
+        5679,
+        4353
       ],
       "quality": [
         100,
@@ -47,7 +49,9 @@
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 11,
       "last_error": "content_rejected"
@@ -89,7 +93,7 @@
       "rejections": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -186,8 +190,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -224,7 +226,9 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -311,48 +315,6 @@
     }
   },
   "cache": {
-    "0d06e27415a7bf22b15dbbfc": {
-      "at": 1797169622,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Laporta lamenta fallido fichaje de Lautaro Martínez",
-        "caption": "Joan Laporta recordó el intento del Barcelona por Lautaro Martínez y lamentó que las autoridades del Inter no hayan querido negociar por él. El presidente catalán considera una pena que la llamada durara tan poco.",
-        "visual_subject": "Joan Laporta",
-        "personas": [
-          "Joan Laporta",
-          "Lautaro Martínez"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Inter"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "8eb189f967f5f6dfef0ed661": {
-      "at": 1797170247,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Roca reaparece en la final del Clausura",
-        "caption": "La Roca, ex seguridad de River, reapareció en la final del Clausura contra Central. Acompañó al ciclo de Marcelo Gallardo durante doce temporadas y debió marcharse en marzo por una reestructuración en el club. Lleva tatuajes coperos en la piel.",
-        "visual_subject": "La Roca",
-        "personas": [
-          "La Roca",
-          "Marcelo Gallardo"
-        ],
-        "clubes": [
-          "River",
-          "Central"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "2900d1352aa21bd4527b2570": {
       "at": 1797172657,
       "provider": "cloudflare",
@@ -5077,6 +5039,78 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "d8404eaefa0de7e30c560785": {
+      "at": 1797409521,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Iraola se debate entre la falta de profundidad en el plantel de Liverpool",
+        "caption": "Andoni Iraola se apoya en un grupo reducido de jugadores para competir en la Premier League, Europa y copas nacionales. El empate 0-0 con Leeds en Anfield pone en evidencia la falta de opciones en el banquillo, con solo 1028 minutos de Premier League entre los suplentes.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Bradley Barcola",
+          "Alexis Mac Allister",
+          "Ryan Gravenberch",
+          "Virgil van Dijk",
+          "Dominic Calvert-Lewin",
+          "Jérémy Jacquet",
+          "Ronald Araújo",
+          "Rio Ngumoha",
+          "Jeremie Frimpong",
+          "Lewis Koumas",
+          "Giorgi Mamardashvili",
+          "Luke Chambers",
+          "Mor Talla Ndiaye",
+          "Federico Chiesa",
+          "James McConnell",
+          "Hugo Ekitiké",
+          "Conor Bradley",
+          "Giovanni Leoni",
+          "Wataru Endo",
+          "Ibrahima Konaté",
+          "Alexander Isak"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Leeds",
+          "Chelsea",
+          "Porto",
+          "Barcelona",
+          "Real Madrid",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "f9113ead3b5335cb2a7f93a3": {
+      "at": 1797409525,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Eva Olid defiende igualdad de oportunidades",
+        "caption": "Eva Olid, entrenadora de Manchester United, habla sobre su experiencia en un mundo dominado por hombres y su lucha por la igualdad de oportunidades para las mujeres en el fútbol. Con una racha de 15 partidos invictos, Olid se destaca por sus resultados en la cancha y su pasión por el fútbol.",
+        "visual_subject": "Eva Olid",
+        "personas": [
+          "Eva Olid"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
