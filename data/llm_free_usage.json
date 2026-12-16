@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
+      "attempts": 30,
       "success": 7,
       "failures": 2,
       "latencies_ms": [
@@ -94,19 +94,21 @@
         100,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 6,
-      "success": 1,
+      "attempts": 7,
+      "success": 2,
       "failures": 3,
       "latencies_ms": [
-        1488
+        1488,
+        1924
       ],
       "quality": [
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "content_rejected",
@@ -129,11 +131,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -172,7 +173,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -182,7 +184,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -218,6 +219,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -351,42 +353,6 @@
     }
   },
   "cache": {
-    "1718c9bd8299ae11f1e7d8ec": {
-      "at": 1797191061,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ray Parlour critica la decisión de penales de Arsenal",
-        "caption": "Ray Parlour, exmediocampista del Arsenal, quedó perplejo por la decisión de que Martin Odegaard ejecutara el segundo penal en la victoria 4-1 sobre Bournemouth. El legendario jugador aseguró que en su época ni Ian Wright ni Thierry Henry habrían cedido el tiro, reavivando el debate sobre la gestión de penales en el club.",
-        "visual_subject": "Ray Parlour",
-        "personas": [
-          "Ray Parlour",
-          "Kai Havertz",
-          "Martin Odegaard",
-          "Paul Merson",
-          "Tyler Adams",
-          "Christos Tzolis",
-          "James Hill",
-          "Justin Kluivert",
-          "Riccardo Calafiori",
-          "Mikel Arteta",
-          "Ian Wright",
-          "Thierry Henry",
-          "Bruno Guimaraes",
-          "Djordje Petrovic"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth",
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "e4a63e41d8a261189b992d44": {
       "at": 1797191870,
       "provider": "cloudflare",
@@ -5094,6 +5060,37 @@
         "competicion": [
           "Clausura",
           "Copa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "df7bea4e9c6b4299ba7b49d0": {
+      "at": 1797433333,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal ganó la Premier League pese a sufrir 102 lesiones",
+        "caption": "El plantel de Arsenal lideró el índice europeo de lesiones con 102 bajas durante la última temporada. A pesar de superar ampliamente las 50 lesiones de Manchester City, el equipo de Mikel Arteta logró consagrarse campeón de la liga inglesa.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Martin Odegaard",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Chelsea",
+          "Liverpool",
+          "Real Madrid",
+          "Atletico Madrid",
+          "Tottenham",
+          "Manchester United",
+          "West Ham United",
+          "Burnley"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
