@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 28,
+      "attempts": 56,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -33,7 +33,8 @@
         2913,
         4772,
         2951,
-        3861
+        3861,
+        2232
       ],
       "quality": [
         100,
@@ -63,9 +64,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 26,
+      "rejections": 27,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -83,7 +85,7 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 3,
       "failures": 1,
       "latencies_ms": [
@@ -96,7 +98,7 @@
         85,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797467595
     },
@@ -125,7 +127,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -164,6 +165,7 @@
         "ok",
         "err",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -222,8 +224,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -256,6 +256,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -345,26 +347,6 @@
     }
   },
   "cache": {
-    "31ba2c337f740a0f0539d170": {
-      "at": 1797267330,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Verstappen se ausenta de la Gala de Premios de la FIA",
-        "caption": "Max Verstappen no asistió a la Gala de Premios de la FIA 2026 en Shanghái, segundo año consecutivo que se salta la ceremonia. Su indiferencia hacia las galas de fin de temporada es conocida, ya que solo se enfoca en terminar en la primera posición. Esta ausencia genera debate sobre la importancia de estas ceremonias para los pilotos.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen"
-        ],
-        "clubes": [],
-        "competicion": [
-          "FIA"
-        ],
-        "ciudad": [
-          "Shanghái"
-        ]
-      }
-    },
     "18baa86e6ba835980cdd18b9": {
       "at": 1797267589,
       "provider": "cloudflare",
@@ -5045,6 +5027,25 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "fe64101c8e5dc91f805814d4": {
+      "at": 1797497625,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United sigue a Nico Schlotterbeck",
+        "caption": "Nico Schlotterbeck, defensor de Borussia Dortmund, está en la mira de Manchester United, según Transfer Talk. La noticia surge en el mercado de pases.",
+        "visual_subject": "Nico Schlotterbeck",
+        "personas": [
+          "Nico Schlotterbeck"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Borussia Dortmund"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
