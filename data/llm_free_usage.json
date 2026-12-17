@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 22,
+      "attempts": 49,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -27,7 +27,8 @@
         3429,
         2984,
         3948,
-        4028
+        4028,
+        4646
       ],
       "quality": [
         100,
@@ -51,9 +52,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -71,7 +73,7 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 3,
       "failures": 1,
       "latencies_ms": [
@@ -84,8 +86,8 @@
         85,
         100
       ],
-      "rejections": 2,
-      "last_error": "http_429",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797467595
     },
     "nvidia": {
@@ -114,7 +116,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -152,7 +153,8 @@
         "rej",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -207,8 +209,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -244,6 +244,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -333,24 +335,6 @@
     }
   },
   "cache": {
-    "a6ec7d7233eaf07980b34804": {
-      "at": 1797259183,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Don Garber se despide como comisionado de la MLS",
-        "caption": "Don Garber hablará sobre el estado de la liga y el posible sistema de ascenso y descenso antes de dejar su cargo al final del año, según ESPN. En su última MLS Cup como comisionado, Garber se sienta a conversar con ESPN sobre el futuro de la liga.",
-        "visual_subject": "Don Garber",
-        "personas": [
-          "Don Garber"
-        ],
-        "clubes": [],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
     "d18b5fe71f68aa347013c45c": {
       "at": 1797261344,
       "provider": "cloudflare",
@@ -5019,6 +5003,38 @@
           "Serie A",
           "Champions League",
           "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "614a3b04784f6b4f2ba6bba0": {
+      "at": 1797492565,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Bruno Fernandes cae al quinto lugar",
+        "caption": "Bruno Fernandes, de Manchester United, cayó al quinto lugar en la lista de los mejores número 10 de la Premier League, según Football365, debido a su declive en el rendimiento esta temporada. Su estadísticas siguen siendo decentes, pero su falta de aportación defensiva lo hace un lujo que United no puede permitirse.",
+        "visual_subject": "Bruno Fernandes",
+        "personas": [
+          "Bruno Fernandes",
+          "Mikkel Damsgaard",
+          "Cole Palmer",
+          "James Maddison",
+          "Kiernan Dewsbury-Hall",
+          "Rayan Cherki",
+          "Morgan Gibbs-White"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brentford",
+          "Chelsea",
+          "Tottenham Hotspur",
+          "Everton",
+          "Manchester City",
+          "Nottingham Forest"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
