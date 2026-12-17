@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 18,
-      "success": 7,
+      "attempts": 20,
+      "success": 8,
       "failures": 3,
       "latencies_ms": [
         2669,
@@ -103,7 +103,8 @@
         3137,
         4232,
         4371,
-        4087
+        4087,
+        4407
       ],
       "quality": [
         100,
@@ -112,10 +113,11 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 8,
-      "last_error": "http_400",
+      "rejections": 9,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "nvidia": {
@@ -162,8 +164,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -192,9 +192,11 @@
         "err",
         "ok",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -373,27 +375,6 @@
     }
   },
   "cache": {
-    "964f75cceac4997b39bac41f": {
-      "at": 1797276939,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Palmeiras rechaza oferta millonaria del CSKA por Flaco López",
-        "caption": "Palmeiras desestimó la propuesta del CSKA Moscú por el delantero argentino Flaco López. Según Olé Argentina, la dirigencia del Verdao exige una cifra superior, lo que mantiene la negociación abierta y complica una posible salida del Verdao antes del cierre del mercado.",
-        "visual_subject": "Flaco López",
-        "personas": [
-          "Flaco López"
-        ],
-        "clubes": [
-          "Palmeiras",
-          "CSKA Moscú"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Moscú"
-        ]
-      }
-    },
     "6c1afb2282054b065f1778cc": {
       "at": 1797278603,
       "provider": "cloudflare",
@@ -5121,6 +5102,37 @@
         "ciudad": [
           "Manchester",
           "Hull"
+        ]
+      }
+    },
+    "85f8985efeada40023b0f584": {
+      "at": 1797504190,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Balde apunta a Liverpool, el Reds se prepara para el golpe",
+        "caption": "Alejandro Balde, lateral del Barcelona, dijo que quiere jugar en Liverpool en enero. El periodista Juan Jesús informó que Liverpool ya está negociando con su agente Jorge Mendes, aunque el Barça prefiere una venta definitiva.",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Jorge Mendes",
+          "Juan Jesús",
+          "Andoni Iraola",
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "LaLiga",
+          "UEFA Champions League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Barcelona",
+          "Turin"
         ]
       }
     }
