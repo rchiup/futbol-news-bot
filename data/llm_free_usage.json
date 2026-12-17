@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 6,
+      "attempts": 27,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -11,7 +11,10 @@
         3711,
         3346,
         2443,
-        2729
+        2729,
+        3780,
+        3243,
+        3512
       ],
       "quality": [
         100,
@@ -19,20 +22,27 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 14,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 0,
-      "failures": 4,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 2,
+      "attempts": 10,
+      "success": 1,
+      "failures": 5,
+      "latencies_ms": [
+        1043
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 4,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1797466906
+      "blocked_until_utc": 0
     },
     "groq": {
       "attempts": 5,
@@ -51,7 +61,7 @@
       "blocked_until_utc": 1797467595
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -104,10 +114,6 @@
         "rej",
         "ok",
         "err",
-        "ok",
-        "rej",
-        "ok",
-        "err",
         "rej",
         "rej",
         "ok",
@@ -140,21 +146,18 @@
         "rej",
         "err",
         "err",
+        "err",
+        "rej",
+        "ok",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797466906
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -186,6 +189,13 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -273,113 +283,6 @@
     }
   },
   "cache": {
-    "cd5e29c40e1988432b8b117b": {
-      "at": 1797235514,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bruno Guimarães responde a críticas tras gol de Arsenal",
-        "caption": "Bruno Guimarães celebró su tercer gol en la victoria 4-1 de Arsenal. Tras la anotación, el mediocampista brasileño replicó a los críticos de su fichaje desde Newcastle diciendo “they speak, I won”, mientras Mikel Arteta elogió su personalidad y rendimiento en la entrevista posterior.",
-        "visual_subject": "Bruno Guimarães",
-        "personas": [
-          "Bruno Guimarães",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "fbf0e24d7b2ed388bed72b49": {
-      "at": 1797235519,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Charlie Nicholas recuerda su salida de Celtic",
-        "caption": "Charlie Nicholas cuenta que sabía que sus días en Celtic estaban contados cuando George Graham se hizo cargo de Arsenal, aunque inicialmente consideró unirse a Liverpool, un movimiento que finalmente no se concretó debido a la presencia de figuras como Kenny Dalglish e Ian Rush en el equipo",
-        "visual_subject": "Charlie Nicholas",
-        "personas": [
-          "Charlie Nicholas",
-          "George Graham",
-          "Danny McGrain",
-          "Kenny Dalglish",
-          "Ian Rush",
-          "Frank McGarvey",
-          "Don Howe",
-          "Terry Neill",
-          "Liam Brady",
-          "Ray Wilkins"
-        ],
-        "clubes": [
-          "Celtic",
-          "Arsenal",
-          "Liverpool",
-          "Tottenham",
-          "Manchester United",
-          "Inter Milan"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Maryhill",
-          "Glasgow",
-          "London",
-          "Edinburgh",
-          "Dumbarton",
-          "Umbria"
-        ]
-      }
-    },
-    "8eda3de88dff23ccf99a6e78": {
-      "at": 1797236714,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rio Ngumoha cerca de renovar con Liverpool",
-        "caption": "Rio Ngumoha está cerca de extender su contrato con Liverpool hasta 2031 o 2032 con un aumento salarial importante, según el periodista Nicolo Schira. El extremo de 18 años ha sido objeto de interés de Bayern Munich, pero parece que Liverpool está a punto de asegurar su futuro. El ex director ejecutivo del Everton, Keith Wyness, había criticado a Liverpool por la lentitud en las negociaciones contractuales de Ngumoha.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "Keith Wyness",
-          "Nicolo Schira",
-          "Arne Slot",
-          "Andoni Iraola",
-          "Joe Cole"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich",
-          "Chelsea",
-          "Everton",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4864cdd442b4df01926cff19": {
-      "at": 1797237790,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Juventus busca a Balogun en préstamo",
-        "caption": "Folarin Balogun fue vinculado con Manchester United, pero Juventus ahora busca un acuerdo de préstamo. La noticia surge según Transfer Talk de ESPN. El jugador podría cambiar de equipo en un movimiento inesperado.",
-        "visual_subject": "Folarin Balogun",
-        "personas": [
-          "Folarin Balogun"
-        ],
-        "clubes": [
-          "Juventus",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "22fc6d60d0098a88c5e25e74": {
       "at": 1797243973,
       "provider": "cloudflare",
@@ -5018,6 +4921,73 @@
           "Liga Profesional"
         ],
         "ciudad": []
+      }
+    },
+    "8430c8eceda9828cbd0d20fa": {
+      "at": 1797466932,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Defensor de Boca pasó por el quirófano",
+        "caption": "Un futbolista de Boca Juniors se sometió a una cirugía por pubalgia y su presencia en los primeros partidos de 2027 está en duda, según Infobae Deportes. La lesión lo aquejó durante meses y ahora su recuperación es clave para el arranque de temporada. ",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "86c7b5c92a73624583bf8273": {
+      "at": 1797466936,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Bayern Munich humilla a Barcelona con un 4-1 en Champions League",
+        "caption": "Bayern Munich le propinó un baile histórico al Barcelona en el cierre de la fase de liga de la Champions League femenina. Con este contundente 4-1, las alemanas se llevaron la nota más alta del certamen mientras las blaugranas sufrieron una derrota inesperada.",
+        "visual_subject": "Bayern Munich",
+        "personas": [],
+        "clubes": [
+          "Bayern Munich",
+          "Barcelona"
+        ],
+        "competicion": "UEFA Women's Champions League",
+        "ciudad": ""
+      }
+    },
+    "54e2bdf3d99c7e107136bed0": {
+      "at": 1797466950,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool muestra profundidad de plantel",
+        "caption": "Liverpool necesitará que sus jugadores suplentes den un paso al frente durante la temporada de vacaciones, y la victoria en los cuartos de final de la Carabao Cup del miércoles mostró de qué son capaces. La victoria fue un ejemplo de la profundidad del plantel de Liverpool, que será crucial en el período festivo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "c107f63cbfa3a6a39e00b06d": {
+      "at": 1797466953,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Buenos Aires sede del Sports Summit 2027",
+        "caption": "El Sports Summit 2027 se realizará el 17 y 18 de marzo, Infobae Deportes informa que seis figuras del deporte mundial participarán del evento en la ciudad de Buenos Aires, según se confirmó para el encuentro que reúne a la industria deportiva desde 2019",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
