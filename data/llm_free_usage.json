@@ -2,27 +2,50 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 1,
+      "attempts": 15,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
-        4115
+        4115,
+        7857,
+        3711,
+        3346,
+        2443,
+        2729
       ],
       "quality": [
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [],
       "quality": [],
       "rejections": 2,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1797466278
+      "blocked_until_utc": 1797466906
+    },
+    "groq": {
+      "attempts": 3,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        2669
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 2,
+      "last_error": "content_rejected"
     }
   },
   "last_success": "cloudflare",
@@ -30,9 +53,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -68,14 +88,16 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1797466178
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "err",
@@ -113,23 +135,16 @@
         "rej",
         "err",
         "rej",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797466278
+      "consecutive_errors": 4,
+      "open_until_utc": 1797466906
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -160,6 +175,14 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -247,121 +270,6 @@
     }
   },
   "cache": {
-    "9d69e2101b7e071830f8b2cf": {
-      "at": 1797217792,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Slot opina sobre salida de Luis Díaz del Liverpool",
-        "caption": "Slot opina sobre la salida de Luis Díaz del Liverpool, tras ganar la Premier League y fichar por el Bayern Munich. Su valoración ha encendido la polémica entre seguidores, que cuestionan si el colombiano dejó el club en el mejor momento.",
-        "visual_subject": "Slot",
-        "personas": [
-          "Slot",
-          "Luis Díaz"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "156aa098c6695f39b0b2bdd9": {
-      "at": 1797217796,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Italia vence 3-1 a España y rompe su maldición",
-        "caption": "Italia venció 3-1 a España en la final del Mundial Sub‑17 en Doha. Con ese triunfo, los italianos alzaron su primer título mundial mientras la selección española sumó su quinta derrota en una final del torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial Sub-17"
-        ],
-        "ciudad": [
-          "Doha"
-        ]
-      }
-    },
-    "f357a631f4778bb5db5ddd0e": {
-      "at": 1797217801,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "México vuelve al Mundial Femenil contra Japón, Países Bajos y Argelia",
-        "caption": "México regresa al Mundial Femenil después de 12 años y se medirá con Japón, Países Bajos y Argelia en la fase de grupos. La afición espera que el equipo supere la ausencia y logre su primera clasificación.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial Femenil"
-        ],
-        "ciudad": []
-      }
-    },
-    "f021102fc7528693c2d59580": {
-      "at": 1797217803,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City y Chelsea empatan 3-3",
-        "caption": "Manchester City y Chelsea igualaron 3-3 en un partido polémico con golazos y errores. El encuentro tuvo un blooper del arquero que generó debate.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier"
-        ],
-        "ciudad": []
-      }
-    },
-    "6eae21ae3f12e4fffa408b80": {
-      "at": 1797217807,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Barcelona mantiene su racha ganadora tras golear al Málaga",
-        "caption": "Barcelona consolidó su buen momento en LaLiga al superar con claridad al Málaga en condición de visitante. Con este resultado, el equipo dirigido por Hansi Flick extiende su seguidilla de victorias y se mantiene en la parte alta de la tabla de posiciones.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Málaga"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Málaga"
-        ]
-      }
-    },
-    "64b2ba8d8c401f23132a6896": {
-      "at": 1797217810,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jose Mourinho defiende a Vinicius tras los silbidos en el Bernabeu",
-        "caption": "Jose Mourinho pidió terminar con el hostigamiento hacia Vinicius luego de que el brasileño fuera abucheado por su propia hinchada. El entrenador destacó la madurez y el compromiso profesional del delantero, instando a los aficionados a dejarlo en paz.",
-        "visual_subject": "Jose Mourinho",
-        "personas": [
-          "Jose Mourinho",
-          "Vinicius"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": "La Liga",
-        "ciudad": "Madrid"
-      }
-    },
     "a9ae8351778abfc3b958e793": {
       "at": 1797233857,
       "provider": "cloudflare",
@@ -4981,6 +4889,127 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4e4086ed5c4de71a0b2b1f26": {
+      "at": 1797466318,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Belgrano, final cancelada",
+        "caption": "En 1986, la AFA canceló la final entre River y Belgrano, decisión que privó a los cordobeses de disputar la Libertadores, según Olé Argentina. La insólita medida afectó a ambos equipos en su oportunidad de clasificar al torneo continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "b87567670566f51455891b92": {
+      "at": 1797466323,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Estudiantes renueva a Sosa a los 41 años",
+        "caption": "Sosa firmó una nueva temporada con Estudiantes a los 41 años, según informó Olé. El arquero, apodado “El Principito”, pasa a ser uno de los escasos jugadores mayores de 40 que siguen activos en la Liga Profesional, lo que reaviva el debate sobre la edad y el rendimiento.",
+        "visual_subject": "Sosa",
+        "personas": [
+          "Sosa"
+        ],
+        "clubes": [
+          "Estudiantes"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": []
+      }
+    },
+    "c12cfbca4b138b4b00298980": {
+      "at": 1797466327,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Atlético de Madrid golea con póker de Arnau Ortiz",
+        "caption": "Arnau Ortiz anotó cuatro goles para Atlético de Madrid, Cuti Romero también marcó, y el equipo logró una victoria contundente. La destacada actuación de Arnau Ortiz fue clave para el resultado, según La Nación Deportes.",
+        "visual_subject": "Arnau Ortiz",
+        "personas": [
+          "Arnau Ortiz",
+          "Cuti Romero"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "6d510f77e2d34de170770778": {
+      "at": 1797466330,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cuti Romero marcó en la goleada de Atlético de Madrid",
+        "caption": "Cuti Romero volvió al gol en la victoria de su equipo, mientras que Franco Mastantuono celebró desde el banco la clasificación de Fiorentina. La goleada de Atlético de Madrid destacó en la jornada de copas nacionales en Europa.",
+        "visual_subject": "Cuti Romero",
+        "personas": [
+          "Cuti Romero",
+          "Franco Mastantuono"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Fiorentina"
+        ],
+        "competicion": [
+          "copas nacionales en Europa"
+        ],
+        "ciudad": []
+      }
+    },
+    "2f5a07923c6902412912abcb": {
+      "at": 1797466333,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Banfield admite deuda de 30 millones",
+        "caption": "El Taladro reconoció un déficit de casi 30 millones de dólares y la dirigencia de Matías Mariotto negocia para levantar la sanción de FIFA, Matías Mariotto busca soluciones urgentes para el club.",
+        "visual_subject": "Matías Mariotto",
+        "personas": [
+          "Matías Mariotto"
+        ],
+        "clubes": [
+          "Banfield"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "cb7c00a737d085f17500034e": {
+      "at": 1797466335,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Luis Enrique gana la Copa Intercontinental",
+        "caption": "Luis Enrique llevó al PSG a coronarse campeón del mundo al vencer 2-0 a Mamelodi Sundowns, sumando su decimocuarto trofeo como entrenador, según La Nación Deportes. El equipo francés revalidó su dominio internacional con esta victoria en Qatar.",
+        "visual_subject": "Luis Enrique",
+        "personas": [
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "PSG",
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": [
+          "Qatar"
+        ]
       }
     }
   }
