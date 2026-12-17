@@ -151,14 +151,14 @@
       "blocked_until_utc": 1797476715
     },
     "openrouter": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "rejections": 2,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1797518900
+      "last_error": "http_429",
+      "blocked_until_utc": 1797540690
     }
   },
   "last_success": "groq",
@@ -305,7 +305,6 @@
       "recent": [
         "err",
         "err",
-        "err",
         "ok",
         "err",
         "ok",
@@ -342,10 +341,11 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1797518900
+      "consecutive_errors": 10,
+      "open_until_utc": 1797540690
     },
     "nvidia": {
       "recent": [
