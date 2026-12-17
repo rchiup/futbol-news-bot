@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 17,
+      "attempts": 43,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -22,9 +22,11 @@
         7214,
         3562,
         2641,
-        2370
+        2370,
+        2829
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -99,7 +101,7 @@
       "blocked_until_utc": 1797476715
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -200,7 +202,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -234,7 +235,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -323,37 +325,6 @@
     }
   },
   "cache": {
-    "19626244d4035106c021bdc9": {
-      "at": 1797254727,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lord Pannick confía en ganar apelación de Manchester City",
-        "caption": "Lord Pannick, abogado de Manchester City, expresó confianza en ganar la apelación contra el veredicto que encontró al club culpable de más de 100 cargos por incumplir reglas financieras de la Premier League. El entrenador Enzo Maresca no se preocupa por el resultado, ya que se centra en reconstruir el equipo después de la era de Pep Guardiola.",
-        "visual_subject": "Lord Pannick",
-        "personas": [
-          "Lord Pannick",
-          "Enzo Maresca",
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Chelsea",
-          "Barcelona",
-          "Brentford",
-          "Arsenal",
-          "Bradford",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "b93abc555d1ae667fa0450d8": {
       "at": 1797256038,
       "provider": "cloudflare",
@@ -5034,6 +5005,27 @@
           "Colo Colo"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0db3999c47f08b4ae8cc606d": {
+      "at": 1797476199,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Boca lideran el bombo 1 de la Libertadores",
+        "caption": "River y Boca están en el bombo 1 de la Libertadores, América de Cali es el último clasificado tras el título de Independiente Santa Fe en Colombia, ya hay 28 clubes en fase de grupos. La Copa Libertadores definirá a sus participantes, con River y Boca como principales candidatos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca",
+          "América de Cali",
+          "Independiente Santa Fe"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
         "ciudad": []
       }
     }
