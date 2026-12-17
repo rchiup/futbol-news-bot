@@ -93,19 +93,21 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 13,
-      "success": 5,
+      "attempts": 14,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         2669,
         2503,
         2347,
         3137,
-        4232
+        4232,
+        4371
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100
@@ -164,7 +166,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -188,6 +189,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -369,39 +371,6 @@
     }
   },
   "cache": {
-    "8f92d9b29b3d1a426df2074b": {
-      "at": 1797275484,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hewitt y Montagliani, los únicos que leyeron documentos de Fifa",
-        "caption": "De los 35 miembros del consejo de Fifa, solo Debbie Hewitt y Victor Montagliani accedieron a los documentos confidenciales sobre la venta de la Copa Mundial. La UEFA había pedido acceso a estos documentos desde julio y finalmente se les dio acceso en Zurich, pero con la condición de firmar un acuerdo de no divulgación.",
-        "visual_subject": "Debbie Hewitt",
-        "personas": [
-          "Debbie Hewitt",
-          "Victor Montagliani",
-          "Gianni Infantino",
-          "Mattias Grafström",
-          "Cindy Parlow Cone",
-          "Kozo Tashima",
-          "Aleksander Ceferin",
-          "Bernd Neuendorf",
-          "Dejan Savicevic",
-          "Razvan Burleanu",
-          "Pascale Van Damme",
-          "Sandor Csanyi",
-          "Georgios Koumas"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial",
-          "Fifa"
-        ],
-        "ciudad": [
-          "Zurich"
-        ]
-      }
-    },
     "cf0a0390466220939326f55d": {
       "at": 1797276685,
       "provider": "cloudflare",
@@ -5115,6 +5084,35 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Liverpool"
+      }
+    },
+    "0f5917c055042fe7dbfa0114": {
+      "at": 1797503253,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de Chelsea: reabre negociaciones por Manu Kone y Roma lo niega",
+        "caption": "Chelsea volvió a intentar fichar al mediocampista de la Roma, Manu Kone, pese a que el club italiano dijo que no está en venta. La prensa italiana indica que la charla se reactivó mientras Roma baraja vender al mediocentro checo Wiktor Nowak por 20 millones, avivando la bronca de la hinchada azul.",
+        "visual_subject": "Manu Kone",
+        "personas": [
+          "Manu Kone",
+          "Fabrizio Romano",
+          "Dean Jones",
+          "Alex Scott",
+          "Wiktor Nowak"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Roma",
+          "Monaco",
+          "Manchester City",
+          "Bournemouth",
+          "Slavia Prague"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": ""
       }
     }
   }
