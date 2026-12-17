@@ -2,7 +2,7 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
+      "attempts": 42,
       "success": 17,
       "failures": 0,
       "latencies_ms": [
@@ -43,11 +43,11 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 1,
       "failures": 7,
       "latencies_ms": [
@@ -56,32 +56,53 @@
       "quality": [
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 5,
-      "success": 2,
+      "attempts": 6,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
         2669,
-        2503
+        2503,
+        2347
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "http_429",
       "blocked_until_utc": 1797467595
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797497676
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 1797476715
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -120,15 +141,15 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797467595
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -164,6 +185,7 @@
         "rej",
         "err",
         "err",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -173,7 +195,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -212,7 +233,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -275,10 +297,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 11,
-      "open_until_utc": 1797373081
+      "consecutive_errors": 12,
+      "open_until_utc": 1797497676
     },
     "zai": {
       "recent": [
@@ -292,10 +315,11 @@
         "err",
         "rej",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797351961
+      "consecutive_errors": 4,
+      "open_until_utc": 1797476715
     }
   },
   "cache": {
@@ -4996,12 +5020,12 @@
       }
     },
     "75195b703e0b1b261e980aed": {
-      "at": 1797474192,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "at": 1797476073,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
       "data": {
-        "headline": "Vozinha extendió su contrato con Colo Colo",
-        "caption": "Vozinha, el arquero de Cabo Verde, renovó su vínculo con el Cacique hasta diciembre del 2027, poniendo fin a las dudas sobre su futuro. El contrato anterior vencía a fin de año, pero ahora se extiende por dos años más.",
+        "headline": "Golpe durísimo de Vozinha: firma con Colo Colo hasta 2027",
+        "caption": "Vozinha, arquero de Cabo Verde, firmó hasta diciembre de 2027 con Colo Colo. El vínculo, que antes vencía a fin de año, se prolongó cinco años más, lo que tranquiliza a la hinchada ante la incertidumbre que generó su posible salida.",
         "visual_subject": "Vozinha",
         "personas": [
           "Vozinha"

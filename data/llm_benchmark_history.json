@@ -2005,5 +2005,141 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-17T02:54:31.096739+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "ok",
+        "latency_ms": 2370,
+        "headline": "Golpe durísimo de Vozinha: firma con Colo Colo hasta 2027",
+        "caption": "Vozinha, arquero de Cabo Verde, firmó hasta diciembre de 2027 con Colo Colo. El vínculo, que antes vencía a fin de año, se prolongó cinco años más, lo que tranquiliza a la hinchada ante la incertidumbre que generó su posible salida.",
+        "readability_score": 100
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "source_title": "Tras poner su futuro en duda, Vozinha extendió su contrato con Colo Colo",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-17",
+      "last_success": "groq",
+      "providers": {
+        "cloudflare": {
+          "attempts": 42,
+          "success": 17,
+          "failures": 0,
+          "avg_latency_ms": 3849,
+          "avg_readability": 100.0,
+          "rejections": 25,
+          "last_error": "content_rejected",
+          "recent_availability": 0.94,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 17,
+          "success": 1,
+          "failures": 7,
+          "avg_latency_ms": 1043,
+          "avg_readability": 100.0,
+          "rejections": 9,
+          "last_error": "content_rejected",
+          "recent_availability": 0.44,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 6,
+          "success": 3,
+          "failures": 1,
+          "avg_latency_ms": 2506,
+          "avg_readability": 95.0,
+          "rejections": 2,
+          "last_error": "http_429",
+          "recent_availability": 0.43,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.07,
+          "circuit_open": true,
+          "demoted": true
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "timeout",
+          "recent_availability": 0.25,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 0,
+          "success": 0,
+          "failures": 0,
+          "recent_availability": 0.44,
+          "circuit_open": true,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
