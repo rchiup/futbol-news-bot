@@ -2,7 +2,7 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
+      "attempts": 59,
       "success": 29,
       "failures": 0,
       "latencies_ms": [
@@ -67,17 +67,19 @@
         100,
         100
       ],
-      "rejections": 29,
+      "rejections": 30,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
-      "success": 1,
+      "attempts": 18,
+      "success": 2,
       "failures": 7,
       "latencies_ms": [
-        1043
+        1043,
+        2822
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 9,
@@ -123,16 +125,17 @@
       "blocked_until_utc": 1797476715
     },
     "openrouter": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 0,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [],
       "quality": [],
       "rejections": 2,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1797518900
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -182,7 +185,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -221,16 +223,16 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797467479
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -266,6 +268,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -277,7 +280,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "err",
         "ok",
@@ -313,10 +315,11 @@
         "err",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1797478070
+      "consecutive_errors": 9,
+      "open_until_utc": 1797518900
     },
     "nvidia": {
       "recent": [
@@ -356,26 +359,6 @@
     }
   },
   "cache": {
-    "18baa86e6ba835980cdd18b9": {
-      "at": 1797267589,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vozinha cuestionado por su actuación",
-        "caption": "Vozinha recibió críticas por su rendimiento en la final de la Copa Chile contra U. de Chile. El arquero caboverdiano no tuvo una buena actuación y fue objeto de críticas en el partido",
-        "visual_subject": "Vozinha",
-        "personas": [
-          "Vozinha"
-        ],
-        "clubes": [
-          "U. de Chile"
-        ],
-        "competicion": [
-          "Copa Chile"
-        ],
-        "ciudad": []
-      }
-    },
     "7981f0f3d28ac92859e24bca": {
       "at": 1797267937,
       "provider": "cloudflare",
@@ -5055,6 +5038,35 @@
           "Borussia Dortmund"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "985498c3b04069252dffa6c0": {
+      "at": 1797499703,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Lucas Chevalier rechaza a Tottenham y prefiere fichar por Inter Milan",
+        "caption": "Lucas Chevalier busca una salida de Paris Saint-Germain ante la falta de minutos esta temporada. Según reportes, el arquero francés prioriza una transferencia a Inter Milan por sobre el interés de Tottenham, que busca un reemplazo para Antonin Kinsky.",
+        "visual_subject": "Lucas Chevalier",
+        "personas": [
+          "Lucas Chevalier",
+          "Antonin Kinsky",
+          "Roberto De Zerbi",
+          "Pete O'Rourke",
+          "Graeme Bailey",
+          "Bart Verbruggen"
+        ],
+        "clubes": [
+          "Paris Saint-Germain",
+          "Tottenham",
+          "Inter Milan",
+          "Hull",
+          "Brighton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }

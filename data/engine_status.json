@@ -1,18 +1,18 @@
 {
-  "checked_at_utc": "2026-12-17T09:24:57.849321+00:00",
+  "checked_at_utc": "2026-12-17T09:27:35.559395+00:00",
   "local_hour": 6,
   "community_replies": "waiting",
   "statuses": {
     "published": 920,
-    "draft": 256,
+    "draft": 257,
     "awaiting_ai": 12,
-    "needs_review": 647,
+    "needs_review": 646,
     "publish_error": 38,
     "duplicate": 195
   },
   "fresh_candidates": 258,
-  "queued_new": 1,
-  "ai_generated": 0,
+  "queued_new": 0,
+  "ai_generated": 1,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 0,
@@ -34,29 +34,29 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-12-17",
-    "last_success": "cloudflare",
+    "last_success": "gemini",
     "providers": {
       "cloudflare": {
-        "attempts": 58,
+        "attempts": 59,
         "success": 29,
         "failures": 0,
         "avg_latency_ms": 3710,
         "avg_readability": 99.5,
-        "rejections": 29,
+        "rejections": 30,
         "last_error": "content_rejected",
         "recent_availability": 0.96,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 17,
-        "success": 1,
+        "attempts": 18,
+        "success": 2,
         "failures": 7,
-        "avg_latency_ms": 1043,
+        "avg_latency_ms": 1932,
         "avg_readability": 100.0,
         "rejections": 9,
         "last_error": "content_rejected",
-        "recent_availability": 0.44,
+        "recent_availability": 0.46,
         "circuit_open": false,
         "demoted": false
       },
@@ -97,15 +97,15 @@
         "demoted": false
       },
       "openrouter": {
-        "attempts": 2,
+        "attempts": 3,
         "success": 0,
-        "failures": 0,
+        "failures": 1,
         "avg_latency_ms": null,
         "avg_readability": null,
         "rejections": 2,
-        "last_error": "content_rejected",
+        "last_error": "invalid_output",
         "recent_availability": 0.47,
-        "circuit_open": false,
+        "circuit_open": true,
         "demoted": false
       }
     }
