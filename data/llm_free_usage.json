@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 31,
-      "success": 11,
+      "attempts": 33,
+      "success": 12,
       "failures": 3,
       "latencies_ms": [
         2669,
@@ -107,7 +107,8 @@
         4407,
         2388,
         3145,
-        2336
+        2336,
+        3146
       ],
       "quality": [
         100,
@@ -120,9 +121,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -162,8 +164,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "rej",
         "rej",
@@ -200,6 +200,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -381,26 +383,6 @@
     }
   },
   "cache": {
-    "b9d3e9df7ece6c3ade59493e": {
-      "at": 1797281628,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zaragoza busca milagro ante Barcelona",
-        "caption": "Un ex jugador de Boca busca el batacazo con Zaragoza ante Barcelona en la Copa del Rey, según Olé Argentina. El partido tiene un gran peso histórico en el fútbol español.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Zaragoza",
-          "Barcelona",
-          "Boca"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "1d255338123d67c68145f52b": {
       "at": 1797282832,
       "provider": "groq",
@@ -5144,6 +5126,28 @@
         ],
         "ciudad": [
           "Valencia"
+        ]
+      }
+    },
+    "5b2443fe910d0c8274a8448f": {
+      "at": 1797507441,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Remontada de Santa Fe: superó 3 goles y ganó por penales",
+        "caption": "Nahuel Bustos impulsó a Santa Fe a remontar tres goles y ganar por penales. El conjunto bogotano superó al Atlético Bucaramanga en la final, una hazaña que reaviva la rivalidad y deja a la hinchada de Bucaramanga frustrada.",
+        "visual_subject": "Nahuel Bustos",
+        "personas": [
+          "Nahuel Bustos",
+          "Andrés Mosquera Marmolejo"
+        ],
+        "clubes": [
+          "Independiente Santa Fe",
+          "Atlético Bucaramanga"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Bogotá"
         ]
       }
     }
