@@ -2,7 +2,7 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
+      "attempts": 17,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -21,7 +21,7 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -35,25 +35,26 @@
       "blocked_until_utc": 1797466906
     },
     "groq": {
-      "attempts": 3,
-      "success": 1,
-      "failures": 0,
+      "attempts": 5,
+      "success": 2,
+      "failures": 1,
       "latencies_ms": [
-        2669
+        2669,
+        2503
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 2,
-      "last_error": "content_rejected"
+      "last_error": "http_429",
+      "blocked_until_utc": 1797467595
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -91,10 +92,12 @@
         "err",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797467595
     },
     "gemini": {
       "recent": [
@@ -144,8 +147,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -183,6 +184,8 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -270,22 +273,6 @@
     }
   },
   "cache": {
-    "a9ae8351778abfc3b958e793": {
-      "at": 1797233857,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo busca llegar a 1,000 goles",
-        "caption": "Cristiano Ronaldo sigue en la búsqueda de alcanzar los 1,000 goles en su carrera, con 989 tantos anotados hasta ahora, según ESPN. Su próximo gol lo acercará a este hito histórico en el fútbol.",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "cd5e29c40e1988432b8b117b": {
       "at": 1797235514,
       "provider": "groq",
@@ -5010,6 +4997,27 @@
         "ciudad": [
           "Qatar"
         ]
+      }
+    },
+    "340a06f714523371716d3c58": {
+      "at": 1797466442,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y Barracas Central evitan expulsados, Lanús e Instituto acumulan castigos",
+        "caption": "Boca y Barracas Central son los únicos equipos sin expulsados en la Liga Profesional. El análisis de Apertura y Clausura sitúa a Lanús e Instituto, vinculados al presidente Chiqui Tapia, entre los clubes con menos castigos, avivando la polémica sobre posibles favores institucionales.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barracas Central",
+          "Boca",
+          "Lanús",
+          "Instituto"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": []
       }
     }
   }
