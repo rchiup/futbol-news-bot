@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 21,
-      "success": 8,
+      "attempts": 22,
+      "success": 9,
       "failures": 3,
       "latencies_ms": [
         2669,
@@ -104,11 +104,13 @@
         4232,
         4371,
         4087,
-        4407
+        4407,
+        2388
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -162,7 +164,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -194,7 +195,8 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -375,27 +377,6 @@
     }
   },
   "cache": {
-    "6c1afb2282054b065f1778cc": {
-      "at": 1797278603,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Davide Ancelotti sanciona a Ethan Mbappé",
-        "caption": "Davide, hijo de Carletto, dejó afuera del banco de suplentes a Ethan en el partido ante Lorient. Según Davide, la actitud y el compromiso son innegociables, lo que motivó su decisión. Esto genera debate sobre la gestión disciplinaria en el Lille.",
-        "visual_subject": "Davide Ancelotti",
-        "personas": [
-          "Davide Ancelotti",
-          "Ethan Mbappé",
-          "Carletto Ancelotti"
-        ],
-        "clubes": [
-          "Lille",
-          "Lorient"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a3196f25f93a280e081b440d": {
       "at": 1797278609,
       "provider": "groq",
@@ -5134,6 +5115,27 @@
           "Barcelona",
           "Turin"
         ]
+      }
+    },
+    "482bfbde31b950c4f57b95f9": {
+      "at": 1797504446,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Haaland se burla de la hinchada del United como Santa",
+        "caption": "Erling Haaland, vestido de Santa, lanzó una picardía a los seguidores del United. El gesto avivó la rivalidad entre City y United, generando reacciones entre la hinchada y en redes.",
+        "visual_subject": "Erling Haaland",
+        "personas": [
+          "Erling Haaland"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
