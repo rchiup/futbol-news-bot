@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 27,
-      "success": 10,
+      "attempts": 28,
+      "success": 11,
       "failures": 3,
       "latencies_ms": [
         2669,
@@ -106,11 +106,13 @@
         4087,
         4407,
         2388,
-        3145
+        3145,
+        2336
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -160,7 +162,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -198,7 +199,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -379,27 +381,6 @@
     }
   },
   "cache": {
-    "76530102271b7ec8f77396f5": {
-      "at": 1797280475,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River elimina a Boca en la Copa ACLAV, fuera del fútbol",
-        "caption": "River, conocido como el Millonario, remontó un inicio perdedor y venció 3-1 a su eterno rival Boca, asegurando su pase a la semifinal de la Copa ACLAV. El triunfo, disputado en Morón, sitúa al club entre los cuatro mejores y genera polémica al tratarse de una disciplina distinta al fútbol tradicional.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Copa ACLAV"
-        ],
-        "ciudad": [
-          "Morón"
-        ]
-      }
-    },
     "b9d3e9df7ece6c3ade59493e": {
       "at": 1797281628,
       "provider": "cloudflare",
@@ -5139,6 +5120,31 @@
           "Mundial de Dardos"
         ],
         "ciudad": []
+      }
+    },
+    "b0847c25279c7ceab5087076": {
+      "at": 1797506599,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arruabarrena desata polémica con River al valorar la Sudamericana",
+        "caption": "Arruabarrena, técnico de Boca, dijo que la Sudamericana paga mejor que el Clausura. Desde sus vacaciones en Valencia explicó su postura y felicitó a Leonardo Ponzio, avivando la discusión con River sobre la jerarquía de los títulos.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Sudamericana",
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Valencia"
+        ]
       }
     }
   }
