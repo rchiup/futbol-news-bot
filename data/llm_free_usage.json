@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 24,
-      "success": 9,
+      "attempts": 25,
+      "success": 10,
       "failures": 3,
       "latencies_ms": [
         2669,
@@ -105,11 +105,13 @@
         4371,
         4087,
         4407,
-        2388
+        2388,
+        3145
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -161,7 +163,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -196,7 +197,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -377,23 +379,6 @@
     }
   },
   "cache": {
-    "a3196f25f93a280e081b440d": {
-      "at": 1797278609,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United enfrenta posible descenso tras derrota a Crystal Palace",
-        "caption": "Manchester United cayó ante Crystal Palace y un informe estadístico lo equipara a equipos que descendieron, según Olé Argentina. El análisis indica que el club está en riesgo de descenso si la tendencia persiste.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Crystal Palace"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "76530102271b7ec8f77396f5": {
       "at": 1797280475,
       "provider": "groq",
@@ -5134,6 +5119,24 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "dc321d42805ac91d441eef3e": {
+      "at": 1797505685,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jesús Salate debuta como único argentino en el Mundial de Dardos",
+        "caption": "Jesús Salate, viviendo en Málaga, debutó en el Mundial de Dardos en Inglaterra. Es el único argentino en la 24ª edición, donde el campeón se lleva un millón de libras esterlinas.",
+        "visual_subject": "Jesús Salate",
+        "personas": [
+          "Jesús Salate"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de Dardos"
         ],
         "ciudad": []
       }
