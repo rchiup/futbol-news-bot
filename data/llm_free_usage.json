@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 24,
+      "attempts": 51,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -29,7 +29,8 @@
         3948,
         4028,
         4646,
-        3560
+        3560,
+        2913
       ],
       "quality": [
         100,
@@ -55,7 +56,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 26,
       "last_error": "content_rejected"
@@ -212,7 +214,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -247,6 +248,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -337,24 +339,6 @@
     }
   },
   "cache": {
-    "b87ecd4f6667eb7ed02250a5": {
-      "at": 1797264185,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Sonia Bompastor lleva a Chelsea a tener la mejor defensa de Europa",
-        "caption": "En su tercer año al mando, Sonia Bompastor ha llevado al equipo en una nueva dirección con resultados impresionantes, según ESPN. La estrategia defensiva ha sido clave en este éxito.",
-        "visual_subject": "Sonia Bompastor",
-        "personas": [
-          "Sonia Bompastor"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "892680fbbcf0d498548c1a02": {
       "at": 1797265053,
       "provider": "cloudflare",
@@ -5027,6 +5011,30 @@
         "competicion": [
           "Serie A",
           "UEFA Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f5cf56f9d6441892cdbd597e": {
+      "at": 1797493159,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rooney cree que Tarkowski puede salvar a Man Utd",
+        "caption": "Wayne Rooney insiste en que la firma del capitán de Everton James Tarkowski ayudaría a mantener a los Red Devils en la Premier League. Rooney critica las decisiones de reclutamiento de Man Utd en años recientes, incluyendo las incorporaciones de Bryan Mbeumo y Matheus Cunha.",
+        "visual_subject": "Wayne Rooney",
+        "personas": [
+          "Wayne Rooney",
+          "James Tarkowski",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Man Utd",
+          "Everton",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
