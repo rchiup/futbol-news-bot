@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 54,
-      "success": 13,
+      "attempts": 56,
+      "success": 14,
       "failures": 13,
       "latencies_ms": [
         2669,
@@ -109,7 +109,8 @@
         3145,
         2336,
         3146,
-        3771
+        3771,
+        1940
       ],
       "quality": [
         100,
@@ -124,10 +125,11 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 28,
-      "last_error": "http_429",
+      "rejections": 29,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797521253
     },
     "nvidia": {
@@ -165,8 +167,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "ok",
         "rej",
         "err",
         "ok",
@@ -204,10 +204,12 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1797521253
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -385,49 +387,6 @@
     }
   },
   "cache": {
-    "b38dcfe4d7d7dd3d2cd29a79": {
-      "at": 1797282836,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG compite con Arsenal por Antonio Nusa",
-        "caption": "Antonio Nusa, delantero noruego del RB Leipzig, interesa al Arsenal y ahora también al Paris Saint‑Germain en enero. La llegada del francés complica la puja del Gunners y aviva el debate entre los hinchas.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Paris Saint-Germain",
-          "RB Leipzig",
-          "Manchester United",
-          "Al-Hilal",
-          "Galatasaray",
-          "Inter Milan",
-          "Chelsea",
-          "Leeds",
-          "Oxford United",
-          "Villarreal",
-          "Aston Villa",
-          "Coventry City",
-          "Everton",
-          "Viktoria Plzen",
-          "AC Milan"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Paris",
-          "Leipzig",
-          "Manchester",
-          "Oxford",
-          "Coventry",
-          "Leeds",
-          "Plzen"
-        ]
-      }
-    },
     "c9c3781de3a0ba90bd2c9b79": {
       "at": 1797283857,
       "provider": "gemini",
@@ -5148,6 +5107,23 @@
         "clubes": [
           "Barcelona",
           "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "263c83b3eda7756b527bc112": {
+      "at": 1797521375,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River y Belgrano chocan en debate: ritmo o frescura en el Kempes",
+        "caption": "River acumuló 390 minutos de exigencia en apenas tres semanas, mientras que Belgrano lleva casi un mes sin duelos oficiales. El contraste alimenta la polémica sobre si el ritmo de campeón o la frescura de las piernas decidirá en el clásico del Estadio Mario Alberto Kempes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano"
         ],
         "competicion": [],
         "ciudad": []
