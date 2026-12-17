@@ -1,187 +1,31 @@
 {
-  "date_utc": "2026-12-16",
+  "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 39,
+      "attempts": 3,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        2046,
-        2669,
-        2160,
-        7165,
-        8163,
-        2490,
-        3031,
-        3364,
-        2289,
-        2334,
-        4169,
-        5679,
-        4353,
-        3496,
-        3794,
-        3169,
-        2452,
-        4606,
-        2766,
-        2782,
-        5010,
-        2535,
-        4916,
-        3034,
-        3297,
-        5223,
-        2659,
-        2983,
-        3720,
-        2651
+        4115
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 21,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
-    "groq": {
-      "attempts": 109,
-      "success": 26,
-      "failures": 9,
-      "latencies_ms": [
-        3295,
-        4406,
-        1910,
-        5388,
-        2547,
-        3031,
-        3515,
-        2891,
-        2136,
-        3365,
-        2465,
-        3740,
-        2022,
-        1910,
-        2953,
-        2459,
-        2179,
-        3414,
-        2732,
-        2390,
-        2241,
-        3336,
-        3397,
-        2575,
-        4860,
-        2543
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 74,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797466178
-    },
     "gemini": {
-      "attempts": 20,
-      "success": 8,
-      "failures": 7,
-      "latencies_ms": [
-        1488,
-        1924,
-        1652,
-        34706,
-        1378,
-        3920,
-        1280,
-        1566
-      ],
-      "quality": [
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100
-      ],
-      "rejections": 5,
-      "last_error": "content_rejected",
+      "attempts": 2,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 11,
-      "success": 2,
-      "failures": 9,
-      "latencies_ms": [
-        853119,
-        303190
-      ],
-      "quality": [
-        100,
-        100
-      ],
-      "rejections": 0,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797478070
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -231,8 +75,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "ok",
         "ok",
@@ -270,9 +112,11 @@
         "rej",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -282,9 +126,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -316,7 +157,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -403,30 +247,6 @@
     }
   },
   "cache": {
-    "a6e2a0fbf2dfa0011018ac94": {
-      "at": 1797217785,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool igualó sin goles ante Leeds",
-        "caption": "Liverpool no pasó del empate ante Leeds en Anfield, un partido para el olvido sin goles por la Premier League, según ESPN. El equipo de Arne Slot y el de Daniel Farke no se dieron ventaja en el marcador.",
-        "visual_subject": "",
-        "personas": [
-          "Arne Slot",
-          "Daniel Farke"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Leeds"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Anfield"
-        ]
-      }
-    },
     "9d69e2101b7e071830f8b2cf": {
       "at": 1797217792,
       "provider": "groq",
@@ -5139,6 +4959,28 @@
           "Copa del Rey"
         ],
         "ciudad": ""
+      }
+    },
+    "269b536f12fb6c506fa7b0c2": {
+      "at": 1797465744,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zuqui se despidió de la Católica",
+        "caption": "Zuqui se despidió de la Católica y habló con Oldrá para analizar su posible incorporación a Godoy Cruz, tras superar una grave lesión en el exterior. El ex Boca y Estudiantes podría jerarquizar el plantel del Bodeguero en la elite nacional.",
+        "visual_subject": "Zuqui",
+        "personas": [
+          "Zuqui",
+          "Oldrá"
+        ],
+        "clubes": [
+          "Católica",
+          "Godoy Cruz",
+          "Boca",
+          "Estudiantes"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }

@@ -130153,9 +130153,10 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-16T20:25:09.680567+00:00",
-    "status": "awaiting_ai",
+    "status": "needs_review",
     "article_checked_at": "2026-12-16T20:25:30.855501+00:00",
-    "editor_audience_score": 100
+    "editor_audience_score": 100,
+    "review_reason": "llm_copy_failed_validation"
   },
   {
     "id": "f007d9e853c07dd5f3c9",
@@ -130392,8 +130393,30 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-16T22:44:26.927117+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 20
+    "status": "draft",
+    "editor_audience_score": 20,
+    "article_checked_at": "2026-12-17T00:02:20.091625+00:00",
+    "visual_subject": "",
+    "visual_entities": {
+      "personas": [
+        "Zuqui",
+        "Oldrá"
+      ],
+      "clubes": [
+        "Católica",
+        "Godoy Cruz",
+        "Boca",
+        "Estudiantes"
+      ],
+      "competicion": [],
+      "ciudad": []
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Zuqui se despidió de la Católica",
+    "caption": "Zuqui se despidió de la Católica y habló con Oldrá para analizar su posible incorporación a Godoy Cruz, tras superar una grave lesión en el exterior. El ex Boca y Estudiantes podría jerarquizar el plantel del Bodeguero en la elite nacional.",
+    "ai_generated_at": "2026-12-17T00:01:57.174551+00:00",
+    "editor_ready_at": "2026-12-17T00:01:57.174551+00:00"
   },
   {
     "id": "c1bdf752a61c35a78086",
@@ -130506,5 +130529,19 @@
     "queued_at": "2026-12-16T23:51:15.525035+00:00",
     "status": "awaiting_ai",
     "editor_audience_score": 45
+  },
+  {
+    "id": "663130dc4626a09509b4",
+    "title": "UWCL grades for all 18 teams: Bayern get A+ after surprise 4-1 win vs. Barça",
+    "source_url": "https://www.espn.com/soccer/story/_/id/50789758/women-champions-league-uwcl-barcelona-bayern-arsenal",
+    "source": "ESPN",
+    "description": "The 2026-27 UEFA Women's Champions League league phase is over. Here are the grades for all 18 teams.",
+    "published_at": "2026-12-16T23:37:54+00:00",
+    "category": "PARTIDOS",
+    "sport": "FUTBOL",
+    "score": 34,
+    "queued_at": "2026-12-17T00:01:57.174551+00:00",
+    "status": "awaiting_ai",
+    "editor_audience_score": 0
   }
 ]
