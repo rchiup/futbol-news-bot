@@ -93,8 +93,8 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 15,
-      "success": 6,
+      "attempts": 16,
+      "success": 7,
       "failures": 2,
       "latencies_ms": [
         2669,
@@ -102,11 +102,13 @@
         2347,
         3137,
         4232,
-        4371
+        4371,
+        4087
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -164,7 +166,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -190,9 +191,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -371,34 +373,6 @@
     }
   },
   "cache": {
-    "cf0a0390466220939326f55d": {
-      "at": 1797276685,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gerrard le pide a Arne Slot que se calle",
-        "caption": "Steven Gerrard critica a Arne Slot por quejarse de su despido de Liverpool, después de que Slot liderara al equipo a la victoria en la Premier League en su primera temporada, pero produjera un fútbol 'aburrido, lento y predecible' en la segunda. Gerrard considera que Slot debería asumir la responsabilidad por el rendimiento de su equipo en la segunda temporada.",
-        "visual_subject": "Steven Gerrard",
-        "personas": [
-          "Steven Gerrard",
-          "Arne Slot",
-          "Jurgen Klopp",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bournemouth",
-          "Paris Saint-Germain",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League",
-          "FA Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "964f75cceac4997b39bac41f": {
       "at": 1797276939,
       "provider": "groq",
@@ -5113,6 +5087,41 @@
           "Serie A"
         ],
         "ciudad": ""
+      }
+    },
+    "d20202e7af84398708bebbc9": {
+      "at": 1797503612,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papelón de Manchester United: encabeza el peor Mood Ranking de la Premier",
+        "caption": "Manchester United lidera el ranking de peor humor de la Premier, según Football365. El descenso de la moral se refleja en la falta de victorias y la creciente presión de la hinchada, que ya muestra signos de descontento.",
+        "visual_subject": "Manchester United",
+        "personas": [
+          "Michael Carrick",
+          "James Tarkowski",
+          "Gary O’Neil",
+          "Vitor Pereira"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Manchester City",
+          "Ipswich",
+          "Newcastle",
+          "Chelsea",
+          "Arsenal",
+          "Brighton",
+          "Brentford",
+          "Crystal Palace",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Hull"
+        ]
       }
     }
   }
