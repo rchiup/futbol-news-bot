@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 29,
+      "attempts": 60,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -34,7 +34,8 @@
         4772,
         2951,
         3861,
-        2232
+        2232,
+        3055
       ],
       "quality": [
         100,
@@ -65,20 +66,23 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 30,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
-      "success": 2,
+      "attempts": 19,
+      "success": 3,
       "failures": 7,
       "latencies_ms": [
         1043,
-        2822
+        2822,
+        1365
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -186,7 +190,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "err",
         "err",
@@ -224,6 +227,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -232,7 +236,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -270,7 +273,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -359,49 +363,6 @@
     }
   },
   "cache": {
-    "7981f0f3d28ac92859e24bca": {
-      "at": 1797267937,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y River enfrentan rivales difíciles",
-        "caption": "Con 45 de 47 clasificados, el mapa de la Libertadores 2027 se define. Olé Argentina destaca los sorteos que se vienen para los argentinos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
-    "87c61c2d33ca71ca28a9bfe4": {
-      "at": 1797270179,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius Junior y Real Madrid hacia divorcio amistoso",
-        "caption": "Vinicius Junior y Real Madrid están cerca de un divorcio amistoso según el experto en fútbol europeo Andy Brassell. El brasileño firmó una extensión de seis años con el club en verano, pero con solo cuatro goles y tres asistencias en 18 partidos, se habla de su posible salida. El precio de transferencia podría estar entre 100 y 108 millones de libras, lo que podría interesar a Arsenal.",
-        "visual_subject": "Vinicius Junior",
-        "personas": [
-          "Vinicius Junior",
-          "Andy Brassell",
-          "Jose Mourinho",
-          "Kylian Mbappe"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "Paris Saint-Germain",
-          "Bayern Munich"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "fd8b8bac30518698cfa194b9": {
       "at": 1797270270,
       "provider": "cloudflare",
@@ -5068,6 +5029,62 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "958c33271c8ad2def68624d5": {
+      "at": 1797501094,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea goleó 4-0 a OH Leuven",
+        "caption": "Nelly Las y Lola Brown anotaron para Chelsea, que venció 4-0 a OH Leuven y avanzó a cuartos de final de la Champions League femenina. La victoria aseguró su lugar en la próxima ronda del torneo.",
+        "visual_subject": "Nelly Las",
+        "personas": [
+          "Nelly Las",
+          "Lola Brown"
+        ],
+        "clubes": [
+          "Chelsea",
+          "OH Leuven"
+        ],
+        "competicion": [
+          "Champions League femenina"
+        ],
+        "ciudad": []
+      }
+    },
+    "940d642cb0a077a6e15a16d8": {
+      "at": 1797501095,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Trey Nyoni se consolida en Liverpool y recibe elogios de leyendas",
+        "caption": "Trey Nyoni deslumbró con un golazo en el triunfo 4-2 ante Bournemouth, ganándose el respeto de Steven Gerrard y Jamie Redknapp. El juvenil de 19 años suma cinco partidos en Champions League y ya lo señalan como una pieza indispensable del mediocampo.",
+        "visual_subject": "Trey Nyoni",
+        "personas": [
+          "Trey Nyoni",
+          "Steven Gerrard",
+          "Jamie Redknapp",
+          "Victor Munoz",
+          "James McConnell",
+          "Alexis Mac Allister",
+          "Dominik Szoboszlai",
+          "Ryan Gravenberch",
+          "Florian Wirtz",
+          "Pat Nevin"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "League Cup",
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
