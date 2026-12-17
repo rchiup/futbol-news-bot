@@ -93,18 +93,20 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 12,
-      "success": 4,
+      "attempts": 13,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         2669,
         2503,
         2347,
-        3137
+        3137,
+        4232
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100
       ],
@@ -163,7 +165,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -186,7 +187,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -367,30 +369,6 @@
     }
   },
   "cache": {
-    "7e1707b2299c5b5a923db677": {
-      "at": 1797274298,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Sergej Jakirovic lleva a Hull City a la Premier",
-        "caption": "Sergej Jakirovic implementó un plan con una estrategia defensiva y rápidos contragolpes, lo que ha llevado a Hull City a la Premier League, donde ahora enfrentan a Tottenham, un equipo que tradicionalmente ha tenido dificultades contra equipos físicos y organizados como Hull",
-        "visual_subject": "Sergej Jakirovic",
-        "personas": [
-          "Sergej Jakirovic",
-          "Roberto de Zerbi",
-          "Sandro Tonali",
-          "Mateus Fernandes"
-        ],
-        "clubes": [
-          "Hull City",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "8f92d9b29b3d1a426df2074b": {
       "at": 1797275484,
       "provider": "cloudflare",
@@ -5106,6 +5084,37 @@
           "Leipzig",
           "Manchester"
         ]
+      }
+    },
+    "2f62e6a9d22fe50c1f8a5836": {
+      "at": 1797502523,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nyoni y Redknapp piden axar a los cinco más caros del Liverpool",
+        "caption": "Trey Nyoni, el mediocampista que Redknapp nombra futuro número 6 del Liverpool, impulsa la idea de recortar a los cinco jugadores mejor pagados. Football365 calcula que axar a Szoboszlai, Van Dijk, Gakpo, Isak y Gravenberch ahorraría £107 millones al año, avivando la bronca entre la hinchada.",
+        "visual_subject": "Trey Nyoni",
+        "personas": [
+          "Trey Nyoni",
+          "Jamie Redknapp",
+          "Dominik Szoboszlai",
+          "Virgil van Dijk",
+          "Cody Gakpo",
+          "Alexander Isak",
+          "Ryan Gravenberch",
+          "Florian Wirtz",
+          "Andoni Iraola",
+          "Bafodé Diakité",
+          "James McConnell",
+          "Victor Munoz"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bournemouth",
+          "Newcastle United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Liverpool"
       }
     }
   }
