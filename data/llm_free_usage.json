@@ -73,15 +73,17 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 19,
-      "success": 3,
+      "attempts": 20,
+      "success": 4,
       "failures": 7,
       "latencies_ms": [
         1043,
         2822,
-        1365
+        1365,
+        1118
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -91,17 +93,19 @@
       "blocked_until_utc": 1797467479
     },
     "groq": {
-      "attempts": 8,
-      "success": 3,
+      "attempts": 9,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         2669,
         2503,
-        2347
+        2347,
+        3137
       ],
       "quality": [
         100,
         85,
+        100,
         100
       ],
       "rejections": 4,
@@ -139,7 +143,7 @@
       "blocked_until_utc": 1797518900
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -163,7 +167,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -182,14 +185,14 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
@@ -227,6 +230,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -363,49 +367,6 @@
     }
   },
   "cache": {
-    "fd8b8bac30518698cfa194b9": {
-      "at": 1797270270,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jorge Fossati deja Liverpool por operación",
-        "caption": "Jorge Fossati, técnico de Liverpool de Uruguay, se irá del cargo debido a una operación de cadera, a pesar de haberse coronado campeón y clasificado a su equipo para la Libertadores. Llegó al equipo en abril de 2026 y logró importantes éxitos en su corto período al mando.",
-        "visual_subject": "Jorge Fossati",
-        "personas": [
-          "Jorge Fossati"
-        ],
-        "clubes": [
-          "Liverpool de Uruguay"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "3d427490c124a58c618a1267": {
-      "at": 1797272371,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Santos confirma a Cuca y persigue renovar a Neymar",
-        "caption": "Santos anunció que Cuca seguirá al frente del equipo en la Libertadores y que el club trabaja para renovar el contrato de Neymar. El Peixe busca mantener la continuidad tras la remontada en el Brasileirão y asegurar a su emblema para la próxima temporada.",
-        "visual_subject": "Cuca",
-        "personas": [
-          "Cuca",
-          "Neymar"
-        ],
-        "clubes": [
-          "Santos"
-        ],
-        "competicion": [
-          "Libertadores",
-          "Brasileirão"
-        ],
-        "ciudad": []
-      }
-    },
     "7e1707b2299c5b5a923db677": {
       "at": 1797274298,
       "provider": "cloudflare",
@@ -5084,6 +5045,66 @@
         ],
         "ciudad": [
           "Liverpool"
+        ]
+      }
+    },
+    "750dde3c3634992fb35b80e3": {
+      "at": 1797501344,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Virgil van Dijk prioriza renovar con Liverpool pese al interés externo",
+        "caption": "Virgil van Dijk tiene como primera opción extender su vínculo con Liverpool, descartando cualquier salida en el mercado de enero. Fabrizio Romano confirmó que no existen contactos con Barcelona y que el defensor busca seguir en la élite europea.",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Virgil van Dijk",
+          "Fabrizio Romano",
+          "Fabio Cannavaro"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona",
+          "AC Milan",
+          "Trabzonspor"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Barcelona",
+          "Milán"
+        ]
+      }
+    },
+    "d5f0a932ec156784074f4f6a": {
+      "at": 1797501347,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Romano advierte: Arsenal y PSG pelean a 100 M por Nusa",
+        "caption": "Fabrizio Romano dice que Antonio Nusa, agente de Arteta, atrae a Arsenal y PSG. Leipzig pide más de 100 millones de euros y asegura que venderlo en enero será muy difícil, lo que aviva la pugna entre los clubes ingleses.",
+        "visual_subject": "Fabrizio Romano",
+        "personas": [
+          "Fabrizio Romano",
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Paris Saint-Germain",
+          "Red Bull Leipzig",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
+        ],
+        "ciudad": [
+          "Leipzig",
+          "Manchester"
         ]
       }
     }
