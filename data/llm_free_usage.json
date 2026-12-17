@@ -2,8 +2,8 @@
   "date_utc": "2026-12-17",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
-      "success": 23,
+      "attempts": 50,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         4115,
@@ -28,7 +28,8 @@
         2984,
         3948,
         4028,
-        4646
+        4646,
+        3560
       ],
       "quality": [
         100,
@@ -53,7 +54,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 26,
       "last_error": "content_rejected"
@@ -207,7 +209,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -246,6 +247,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -335,43 +337,6 @@
     }
   },
   "cache": {
-    "d18b5fe71f68aa347013c45c": {
-      "at": 1797261344,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool intentó fichar a Jacob Murphy",
-        "caption": "Liverpool buscaba reforzar su ataque con Jacob Murphy, quien ya jugó con Alexander Isak en Newcastle. El equipo nunca formalizó una oferta, pero su interés se debió a la relación entre Murphy e Isak.",
-        "visual_subject": "Jacob Murphy",
-        "personas": [
-          "Jacob Murphy",
-          "Alexander Isak",
-          "Mohamed Salah",
-          "Bradley Barcola",
-          "Victor Munoz",
-          "Cody Gakpo",
-          "Yankuba Minteh",
-          "Ismaila Sarr",
-          "Matthias Jaissle",
-          "Angelina Kelly",
-          "Andoni Iraola",
-          "Arne Slot"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle United",
-          "Trabzonspor",
-          "Brighton",
-          "Crystal Palace",
-          "Paris Saint-Germain",
-          "Nottingham Forest",
-          "Manchester City",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b87ecd4f6667eb7ed02250a5": {
       "at": 1797264185,
       "provider": "cloudflare",
@@ -5035,6 +5000,33 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "4b611b27f2c9cd6382435652": {
+      "at": 1797492704,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "John Stones podría dejar Inter",
+        "caption": "John Stones tiene un contrato por dos años con Inter, pero según Fabrizio Romano, el jugador podría estar abierto a un traspaso en enero si recibe una buena oferta, con Chelsea y Everton como posibles destinos. El defensor inglés ha tenido un difícil comienzo en el club italiano, con solo tres titularidades en la Serie A y 45 minutos jugados en la Champions League.",
+        "visual_subject": "John Stones",
+        "personas": [
+          "John Stones",
+          "Fabrizio Romano",
+          "Dean Jones",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Inter",
+          "Chelsea",
+          "Everton",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Serie A",
+          "UEFA Champions League"
         ],
         "ciudad": []
       }
