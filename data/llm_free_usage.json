@@ -99,16 +99,20 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 6,
-      "success": 1,
+      "attempts": 9,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        4021
+        4021,
+        2594,
+        2433
       ],
       "quality": [
+        100,
+        100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     }
   },
@@ -116,9 +120,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
-        "rej",
         "rej",
         "rej",
         "err",
@@ -155,6 +156,9 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -336,57 +340,6 @@
     }
   },
   "cache": {
-    "2d648bc38c1754adab40edd3": {
-      "at": 1797344409,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Joe Shields contacta a representantes de Phil Foden",
-        "caption": "El director de Chelsea se comunica con los representantes de Foden y Nico O'Reilly para sondear un posible traspaso, según Si Phillips, ya que el jugador ha jugado solo 58 minutos en los últimos seis partidos de City. Enzo Maresca considera que Foden debe demostrar su valía en partidos menos importantes",
-        "visual_subject": "Phil Foden",
-        "personas": [
-          "Phil Foden",
-          "Joe Shields",
-          "Si Phillips",
-          "Xabi Alonso",
-          "Enzo Maresca",
-          "Nico O'Reilly"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "e90d4acc043bcd1473f5abe7": {
-      "at": 1797344599,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal lidera Premier League con descontento",
-        "caption": "A pesar de su ventaja en la tabla, los hinchas de Arsenal se muestran descontentos con su equipo, criticando las decisiones arbitrales y las actuaciones de algunos jugadores, como Bruno Guimaraes, quien fue criticado por su rendimiento después de su costoso traspaso desde Newcastle, lo que genera un ambiente tenso en torno al equipo",
-        "visual_subject": "",
-        "personas": [
-          "Bruno Guimaraes"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Manchester United",
-          "Tottenham",
-          "Hull",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "cf1e0de597c3a57fe2dc4819": {
       "at": 1797344718,
       "provider": "cloudflare",
@@ -4859,6 +4812,48 @@
           "Londres",
           "Barcelona",
           "Bournemouth"
+        ]
+      }
+    },
+    "83162da9c86ab641ac963ddd": {
+      "at": 1797557511,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River incorpora exjugador al cuerpo técnico de Ponzio",
+        "caption": "Ponzio sumará a un exjugador del club como ayudante de campo en enero. La medida, anunciada tras confirmar su continuidad hasta 2027, busca reforzar la dirección técnica con sangre riverplatense.",
+        "visual_subject": "Ponzio",
+        "personas": [
+          "Ponzio"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a17dc82b012f04a566c4f653": {
+      "at": 1797557513,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona vapuleó a Málaga con dobletes de Fermín y Gabriel Jesús",
+        "caption": "Barcelona arrasó a Málaga en La Rosaleda con dos goles de Fermín y Jesús. El triunfo amplió la racha positiva del culé a cinco partidos y dejó al blanquiazul sin puntos en casa.",
+        "visual_subject": "Gabriel Jesús",
+        "personas": [
+          "Fermín",
+          "Gabriel Jesús"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Málaga"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Málaga"
         ]
       }
     }
