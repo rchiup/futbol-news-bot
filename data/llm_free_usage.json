@@ -2,8 +2,8 @@
   "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 44,
-      "success": 20,
+      "attempts": 52,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3770,
@@ -25,7 +25,13 @@
         2050,
         3260,
         2215,
-        2791
+        2791,
+        3009,
+        2861,
+        3134,
+        5519,
+        3731,
+        4097
       ],
       "quality": [
         100,
@@ -47,30 +53,38 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85,
         100
       ],
-      "rejections": 24,
+      "rejections": 26,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
-      "success": 5,
+      "attempts": 18,
+      "success": 6,
       "failures": 4,
       "latencies_ms": [
         1020,
         771,
         757,
         825,
-        905
+        905,
+        906
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797553700
     }
@@ -126,8 +140,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "err",
-        "rej",
         "ok",
         "rej",
         "err",
@@ -164,21 +176,15 @@
         "err",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -210,7 +216,15 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -299,198 +313,6 @@
     }
   },
   "cache": {
-    "ea97a619b1e55b06725896fc": {
-      "at": 1797333560,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Haaland supera a De Bruyne en goles contra el Big Six",
-        "caption": "Erling Haaland ha superado a Kevin de Bruyne en goles para Manchester City en la Premier League contra el Big Six, con Sergio Aguero como líder. Haaland tiene 4 goles contra el Big Six, mientras que De Bruyne tiene 4 goles también, pero Aguero lidera con 43 goles.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Kevin de Bruyne",
-          "Sergio Aguero"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c7a80aca1e8ae9e2d95eb98d": {
-      "at": 1797334313,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Andrea Berta facilita conversaciones por Alex Baena",
-        "caption": "Andrea Berta, director deportivo de Arsenal, ha facilitado conversaciones directas con Atletico Madrid por Alex Baena, quien tiene una cláusula de rescisión de 67 millones de libras. Baena ha anotado siete goles y cuatro asistencias en 16 partidos de La Liga esta temporada. Arsenal busca refuerzos en el mercado de invierno y Baena es una de las opciones consideradas",
-        "visual_subject": "Andrea Berta",
-        "personas": [
-          "Andrea Berta",
-          "Alex Baena",
-          "Mikel Arteta",
-          "Gabriel Martinelli",
-          "Leandro Trossard",
-          "Christos Tzolis",
-          "Julian Alvarez",
-          "Antonio Nusa",
-          "Endrick",
-          "Vinicius Junior",
-          "Nico Williams",
-          "Kevin Schade",
-          "Abde Ezzalzouli",
-          "Darren Bent"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Atletico Madrid",
-          "RB Leipzig",
-          "Real Madrid",
-          "Athletic Club",
-          "Brentford",
-          "Real Betis",
-          "Tottenham",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
-    "b0d63840d1a7e5d27abf2f42": {
-      "at": 1797334782,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Djokovic se prepara para Australia",
-        "caption": "Novak Djokovic busca conquistar otro Grand Slam a los 39 años, después de una temporada marcada por lesiones y ausencias, según Olé. Su cuerpo será clave para lograrlo.",
-        "visual_subject": "Novak Djokovic",
-        "personas": [
-          "Novak Djokovic"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia"
-        ],
-        "ciudad": []
-      }
-    },
-    "4ea8bcd21e78b2d6e52598c1": {
-      "at": 1797335727,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Betinho pierde todo por alcohol y cae en la indigencia",
-        "caption": "Betinho, exdelantero del Palmeiras que anotó el gol histórico de la Copa de Brasil 2012, vive en la calle sin poder pagar alquiler ni servicios básicos. Según Olé Argentina, el exjugador culpa su adicción al alcohol y asegura no sentir lástima por los demás, solo por sí mismo, lo que ha generado polémica entre hinchas que recuerdan su gloria.",
-        "visual_subject": "Betinho",
-        "personas": [
-          "Betinho"
-        ],
-        "clubes": [
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa de Brasil"
-        ],
-        "ciudad": []
-      }
-    },
-    "6f629794a05152ae5573ef09": {
-      "at": 1797337430,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool busca a Balde para reemplazar a Kerkez",
-        "caption": "Liverpool mantiene conversaciones para traer al lateral izquierdo del Barcelona Alejandro Balde en enero, según informes. El equipo busca refuerzos en esa posición debido a las dificultades de Milos Kerkez, quien costó 40 millones de libras en el verano de 2025. Kostas Tsimikas ya ha sido informado de que puede dejar el equipo en enero si surge una oferta adecuada.",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Milos Kerkez",
-          "Andy Robertson",
-          "Kostas Tsimikas",
-          "Jorge Mendes",
-          "Araujo",
-          "Jamie Carragher",
-          "Jeremie Frimpong",
-          "Gary Neville",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Barcelona",
-          "Tottenham"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Anfield",
-          "Merseyside"
-        ]
-      }
-    },
-    "29d66ae8dac4a8796621a9ab": {
-      "at": 1797337545,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arruabarrena sigue a Boca desde España",
-        "caption": "El técnico Vasco Arruabarrena sigue de cerca los movimientos de Boca desde España, mientras en Buenos Aires se avanzan en la conformación del plantel para 2027. Olé Argentina informa sobre los detalles del equipo.",
-        "visual_subject": "Vasco Arruabarrena",
-        "personas": [
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires",
-          "España"
-        ]
-      }
-    },
-    "09aa49f4e25aacd06b5d5807": {
-      "at": 1797337904,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nick Cushing sería el próximo entrenador de Arsenal Women",
-        "caption": "Nick Cushing es el principal candidato para el puesto de entrenador de Arsenal Women, equipo que busca reemplazar a Renee Slegers. Cushing ya dirigió a Manchester City en la WSL y tiene experiencia en la NWSL con Denver Summit. Su nombramiento podría producirse antes del Año Nuevo.",
-        "visual_subject": "Nick Cushing",
-        "personas": [
-          "Nick Cushing",
-          "Renee Slegers",
-          "Melissa Clarke-Reed",
-          "Karen Bardsley",
-          "Jonas Eidevall"
-        ],
-        "clubes": [
-          "Arsenal Women",
-          "Manchester City",
-          "Denver Summit",
-          "Chelsea",
-          "Inter Milan",
-          "Charlton Athletic",
-          "New York City FC"
-        ],
-        "competicion": [
-          "Women's Super League",
-          "NWSL",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Denver",
-          "Manchester",
-          "Londres",
-          "Milán"
-        ]
-      }
-    },
     "fd9ea1fe5ba538abe97b6fd7": {
       "at": 1797339103,
       "provider": "cloudflare",
@@ -4909,6 +4731,163 @@
         "competicion": [
           "Libertadores",
           "Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "7f362b6a93650249f43049f1": {
+      "at": 1797553898,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Conmebol define fechas para Boca y Palmeiras",
+        "caption": "La Conmebol fijó los partidos entre Boca y Palmeiras por la Recopa Sudamericana, los campeones de la Copa Libertadores y la Copa Sudamericana tienen fecha y horarios definidos para los duelos ida y vuelta del 2027, según La Nación Deportes",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Recopa Sudamericana",
+          "Copa Libertadores",
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "623cf475eae6b8e0db1c5a02": {
+      "at": 1797553901,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Boca tienen a los jugadores más valiosos",
+        "caption": "Terminado el Clausura, se dieron a conocer los valores de los futbolistas de Primera División, con River y Boca como protagonistas. El top 10 de los más caros es liderado por jugadores de estos equipos, según Olé Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Primera División",
+          "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "629c632a597a44c30559ec6a": {
+      "at": 1797553905,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Rodolfo Arruabarrena recibe el apoyo de su madre en Boca",
+        "caption": "Rodolfo Arruabarrena fue sorprendido por un saludo inesperado de su madre, quien anteriormente le había pedido que no regresara al club por motivos de salud. El gesto cambió la postura familiar sobre su continuidad como DT del equipo.",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c38055ccdd2d384ece04b727": {
+      "at": 1797553909,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wolff critica órdenes de equipo en F1",
+        "caption": "Toto Wolff gestionó la batalla entre George Russell y su compañero de equipo en el Gran Premio de Qatar, criticando las órdenes de equipo que según él ensombrecen el campeonato. Wolff intervino para calmar la situación, evitando que la competencia entre sus pilotos afectara el resultado del equipo.",
+        "visual_subject": "Toto Wolff",
+        "personas": [
+          "Toto Wolff",
+          "George Russell"
+        ],
+        "clubes": [
+          "Mercedes"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "d398901819e53bdef19723fc": {
+      "at": 1797553914,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea intensifica su persecución a Ryan Gravenberch",
+        "caption": "Ryan Gravenberch es el objetivo de Chelsea para reforzar su mediocampista, el club podría ofrecerle un puesto de titular para convencerlo de dejar Liverpool, donde ha jugado solo cuatro partidos como titular en la liga esta temporada, según el periodista Pete O’Rourke",
+        "visual_subject": "Ryan Gravenberch",
+        "personas": [
+          "Ryan Gravenberch",
+          "Xabi Alonso",
+          "Andoni Iraola",
+          "Pete O’Rourke",
+          "Enzo Fernandez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool",
+          "Manchester City",
+          "AS Monaco",
+          "AFC Bournemouth"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5b7dc94850ecf38c5ac84db3": {
+      "at": 1797553918,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Plantel de Man Utd cuestiona decisión de no fichar a Araujo",
+        "caption": "El equipo de Manchester United se mostró frustrado al ver que el club no fichó al uruguayo Ronald Araujo, quien ahora brilla en Liverpool. Araujo ha sido uno de los mejores jugadores de los Reds esta temporada y su fichaje por 47 millones de libras parece un buen negocio. Los jugadores del United se preguntan por qué su club no pudo concretar un trato similar.",
+        "visual_subject": "Ronald Araujo",
+        "personas": [
+          "Ronald Araujo",
+          "Ben Jacobs"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "FC Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "6bf0ccbb4e8db51900f04347": {
+      "at": 1797553922,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal podría fichar a Antonio Nusa",
+        "caption": "Antonio Nusa es uno de los objetivos de Arsenal para el mercado de pases de enero, según Dharmesh Sheth, quien valora al jugador en £84m. Denilson prefiere que el club intente fichar a Vinicius Junior.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Dharmesh Sheth",
+          "Denilson",
+          "Vinicius Junior"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig",
+          "AFC Bournemouth",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
         ],
         "ciudad": []
       }
