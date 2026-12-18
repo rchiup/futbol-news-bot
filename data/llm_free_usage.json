@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 12,
+      "attempts": 13,
       "success": 3,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         4021,
         2594,
@@ -113,15 +113,36 @@
         100
       ],
       "rejections": 8,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797558528
+      "last_error": "http_429",
+      "blocked_until_utc": 1797559446
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797580189
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        24574
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "zai",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -160,10 +181,11 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797558528
+      "consecutive_errors": 2,
+      "open_until_utc": 1797559446
     },
     "gemini": {
       "recent": [
@@ -316,10 +338,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 12,
-      "open_until_utc": 1797497676
+      "consecutive_errors": 13,
+      "open_until_utc": 1797580189
     },
     "zai": {
       "recent": [
@@ -334,33 +357,14 @@
         "rej",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797476715
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     }
   },
   "cache": {
-    "cf1e0de597c3a57fe2dc4819": {
-      "at": 1797344718,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nico Paz cuestiona su continuidad en Como",
-        "caption": "Mirwan Suwarso, presidente del Como, expresó dudas sobre la continuidad de Nico Paz en el equipo italiano, dependiendo de la decisión del Real Madrid y la voluntad del propio futbolista. La situación del argentino sigue en el aire, según Olé Argentina.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz",
-          "Mirwan Suwarso"
-        ],
-        "clubes": [
-          "Como",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c01b2cc2f9728c3760c1cdbe": {
       "at": 1797347862,
       "provider": "cloudflare",
@@ -4855,6 +4859,24 @@
         ],
         "ciudad": [
           "Málaga"
+        ]
+      }
+    },
+    "53709fe2c6a3ea63fa5f8f2a": {
+      "at": 1797558614,
+      "provider": "zai",
+      "model": "glm-4.5-flash",
+      "data": {
+        "headline": "NBA anuncia partido anual en Doha para expansión europea",
+        "caption": "La NBA confirmó un partido de pretemporada anual en Doha en colaboración con Qatar Sports Investments. Este movimiento podría impactar en una propuesta de liga europea, generando debate sobre la expansión de la NBA fuera de Estados Unidos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "Doha"
         ]
       }
     }

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T02:54:31.096739+00:00",
+  "checked_at_utc": "2026-12-18T01:49:49.431648+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -14,11 +14,8 @@
     {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "status": "ok",
-      "latency_ms": 2370,
-      "headline": "Golpe durísimo de Vozinha: firma con Colo Colo hasta 2027",
-      "caption": "Vozinha, arquero de Cabo Verde, firmó hasta diciembre de 2027 con Colo Colo. El vínculo, que antes vencía a fin de año, se prolongó cinco años más, lo que tranquiliza a la hinchada ante la incertidumbre que generó su posible salida.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "http_429"
     },
     {
       "provider": "gemini",
@@ -52,51 +49,54 @@
     {
       "provider": "zai",
       "model": "glm-4.5-flash",
-      "status": "failed",
-      "reason": "timeout"
+      "status": "ok",
+      "latency_ms": 24588,
+      "headline": "NBA anuncia partido anual en Doha para expansión europea",
+      "caption": "La NBA confirmó un partido de pretemporada anual en Doha en colaboración con Qatar Sports Investments. Este movimiento podría impactar en una propuesta de liga europea, generando debate sobre la expansión de la NBA fuera de Estados Unidos.",
+      "readability_score": 100
     }
   ],
-  "source_title": "Tras poner su futuro en duda, Vozinha extendió su contrato con Colo Colo",
-  "sport": "FUTBOL",
+  "source_title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+  "sport": "NBA",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-17",
-    "last_success": "groq",
+    "date_utc": "2026-12-18",
+    "last_success": "zai",
     "providers": {
       "cloudflare": {
-        "attempts": 42,
-        "success": 17,
+        "attempts": 60,
+        "success": 29,
         "failures": 0,
-        "avg_latency_ms": 3849,
-        "avg_readability": 100.0,
-        "rejections": 25,
+        "avg_latency_ms": 3783,
+        "avg_readability": 99.5,
+        "rejections": 31,
         "last_error": "content_rejected",
-        "recent_availability": 0.94,
+        "recent_availability": 0.95,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 17,
-        "success": 1,
-        "failures": 7,
-        "avg_latency_ms": 1043,
+        "attempts": 20,
+        "success": 8,
+        "failures": 4,
+        "avg_latency_ms": 1115,
         "avg_readability": 100.0,
-        "rejections": 9,
+        "rejections": 8,
         "last_error": "content_rejected",
-        "recent_availability": 0.44,
+        "recent_availability": 0.52,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
-        "attempts": 6,
+        "attempts": 13,
         "success": 3,
-        "failures": 1,
-        "avg_latency_ms": 2506,
-        "avg_readability": 95.0,
-        "rejections": 2,
+        "failures": 2,
+        "avg_latency_ms": 3016,
+        "avg_readability": 100.0,
+        "rejections": 8,
         "last_error": "http_429",
-        "recent_availability": 0.43,
-        "circuit_open": false,
+        "recent_availability": 0.31,
+        "circuit_open": true,
         "demoted": false
       },
       "nvidia": {
@@ -113,23 +113,23 @@
       },
       "zai": {
         "attempts": 1,
-        "success": 0,
-        "failures": 1,
-        "avg_latency_ms": null,
-        "avg_readability": null,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 24574,
+        "avg_readability": 100.0,
         "rejections": 0,
-        "last_error": "timeout",
-        "recent_availability": 0.25,
-        "circuit_open": true,
+        "last_error": null,
+        "recent_availability": 0.31,
+        "circuit_open": false,
         "demoted": false
       },
       "openrouter": {
         "attempts": 0,
         "success": 0,
         "failures": 0,
-        "recent_availability": 0.44,
+        "recent_availability": 0.47,
         "circuit_open": true,
-        "demoted": false
+        "demoted": true
       }
     }
   }
