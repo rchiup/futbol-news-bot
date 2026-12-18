@@ -2,8 +2,8 @@
   "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
-      "success": 26,
+      "attempts": 58,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         3770,
@@ -31,7 +31,10 @@
         3134,
         5519,
         3731,
-        4097
+        4097,
+        3497,
+        2446,
+        3442
       ],
       "quality": [
         100,
@@ -59,14 +62,17 @@
         100,
         100,
         85,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 26,
+      "rejections": 29,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
-      "success": 6,
+      "attempts": 20,
+      "success": 8,
       "failures": 4,
       "latencies_ms": [
         1020,
@@ -74,9 +80,13 @@
         757,
         825,
         905,
-        906
+        906,
+        1731,
+        2006
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -140,8 +150,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "err",
         "rej",
         "err",
@@ -178,6 +186,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -186,12 +196,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -224,7 +228,13 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,152 +323,6 @@
     }
   },
   "cache": {
-    "fd9ea1fe5ba538abe97b6fd7": {
-      "at": 1797339103,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United ya clasificó a cuartos",
-        "caption": "Manchester United lidera la Subway Players’ Cup, Brighton, Everton, Liverpool, London City Lionesses, Tottenham y Aston Villa buscan un punto para unirse a ellos en cuartos. La nueva fase de liga ha aumentado los minutos de juego para los equipos fuera del top tres",
-        "visual_subject": "Mared Griffiths",
-        "personas": [
-          "Mared Griffiths",
-          "Katie Scott",
-          "Sude Öztaş",
-          "Megan Finnigan",
-          "Janina Leitzig",
-          "Emily Ramsey",
-          "Rita Guarino",
-          "Karen Hills"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Brighton",
-          "Everton",
-          "Liverpool",
-          "London City Lionesses",
-          "Tottenham",
-          "Aston Villa",
-          "Arsenal",
-          "Chelsea",
-          "Manchester City",
-          "West Ham",
-          "Charlton",
-          "Crystal Palace",
-          "Birmingham City",
-          "Southampton",
-          "Wolves"
-        ],
-        "competicion": [
-          "Subway Players’ Cup",
-          "WSL",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "72ed10872c44b38fccc827c8": {
-      "at": 1797340063,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Amad Diallo pide salida de Manchester United y apunta al Atlético",
-        "caption": "Amad Diallo, extremo del Manchester United, quiere salir en enero y apunta al Atlético. El entrenador de la selección de Costa de Marfil, Hervé Renard, admite que aún no hay ofertas concretas y que el jugador busca jugar la Copa África, mientras críticos advierten del riesgo de cambiar de equipo a mitad de temporada.",
-        "visual_subject": "Amad Diallo",
-        "personas": [
-          "Amad Diallo",
-          "Mauricio Pochettino",
-          "Hervé Renard",
-          "Samuel Lobé"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Atlético Madrid",
-          "Rangers",
-          "Sunderland",
-          "Besiktas",
-          "Napoli",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Premier League",
-          "Scottish Premiership",
-          "Championship",
-          "La Liga",
-          "Africa Cup of Nations"
-        ],
-        "ciudad": []
-      }
-    },
-    "14291cccb1a7894ccf8a20e8": {
-      "at": 1797343313,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arruabarrena y Riquelme definen refuerzos para Vasco",
-        "caption": "Arruabarrena y Riquelme sentaron las bases del equipo con altas y bajas, y juveniles que prometen. El plantel del Vasco se renovará en 2027 con estos cambios.",
-        "visual_subject": "Arruabarrena",
-        "personas": [
-          "Arruabarrena",
-          "Riquelme"
-        ],
-        "clubes": [
-          "Boca",
-          "Vasco"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "8e78f19563179e2ee7b5d04d": {
-      "at": 1797343551,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Román González pierde final con Argentina Sub 16",
-        "caption": "Román González, joya de Racing, perdió la final de la Copa UC con la Selección Argentina Sub 16 contra su propio club. Sus compañeros lo consolaron tras el partido, en un gesto de apoyo y solidaridad. La derrota fue ante la Academia.",
-        "visual_subject": "Román González",
-        "personas": [
-          "Román González"
-        ],
-        "clubes": [
-          "Racing",
-          "Academia"
-        ],
-        "competicion": [
-          "Copa UC"
-        ],
-        "ciudad": []
-      }
-    },
-    "4ee6323ccfac4980e6392884": {
-      "at": 1797343691,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United en riesgo de descenso",
-        "caption": "Manchester United es uno de los seis clubes fundadores de la Premier League que nunca ha sido relegado, pero ahora se encuentra en el 19º lugar con solo 11 puntos en 15 partidos, lo que los pone en riesgo de caer a la segunda división, según BBC Sport.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Arsenal",
-          "Liverpool",
-          "Chelsea",
-          "Tottenham Hotspur",
-          "Everton",
-          "Ipswich Town",
-          "Coventry City",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League",
-          "Europa League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "a60f00684ab762fb591cd62f": {
       "at": 1797344405,
       "provider": "groq",
@@ -4889,6 +4753,106 @@
           "Premier League",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "5560a17a5f262ccd1ff2aa3a": {
+      "at": 1797554014,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Palmeiras quedó afuera de la final tras caer ante Mamelodi Sundowns",
+        "caption": "Palmeiras se despidió de la Copa Intercontinental al perder 5-4 en los penales contra Mamelodi Sundowns tras igualar 0-0 en 120 minutos. El equipo brasileño no pudo romper el cero y los sudafricanos avanzaron a la final frente al PSG.",
+        "visual_subject": "Palmeiras",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Mamelodi Sundowns",
+          "PSG"
+        ],
+        "competicion": "Copa Intercontinental",
+        "ciudad": ""
+      }
+    },
+    "70298715bbd3c116130c151b": {
+      "at": 1797554021,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Barcelona aplastó a Zaragoza y avanzó a octavos de la Copa",
+        "caption": "Barcelona liquidó el partido en la primera parte en el Estadio Ibercaja con una goleada contundente ante Zaragoza. El equipo blaugrana selló su clasificación a los octavos de final de la Copa del Rey con una superioridad absoluta.",
+        "visual_subject": "Barcelona",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "Zaragoza"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": [
+          "Zaragoza"
+        ]
+      }
+    },
+    "d81d907edfbec09776c5230a": {
+      "at": 1797554024,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid ganó con gol en contra de su arquero",
+        "caption": "El equipo de Mourinho se impuso con mayoría de suplentes, ganaba fácil pero su arquero se hizo un gol en contra, este viernes conocerá a su rival en la próxima instancia",
+        "visual_subject": "Mourinho",
+        "personas": [
+          "Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": []
+      }
+    },
+    "b109af77e91e81c7da1ee306": {
+      "at": 1797554027,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Endrick se plantó fuerte en el Real Madrid",
+        "caption": "Endrick expresó su deseo de salir del club para tener minutos, con el Milan interesado en su contratación. Dejó en claro su interés por irse del Real Madrid después de un triunfo en la Copa del Rey.",
+        "visual_subject": "Endrick",
+        "personas": [
+          "Endrick"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Milan"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": []
+      }
+    },
+    "5612de8e01a9a09a7a0f7556": {
+      "at": 1797554030,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hombre trepa torre en entrenamiento de Bayern",
+        "caption": "Un hombre trepó una torre en la ciudad deportiva del Bayern y exigió hablar con Kimmich y Kompany, mientras el plantel se preparaba para enfrentar al Werder Bremen, según informa Olé Argentina. El incidente ocurrió en un entrenamiento del equipo alemán. La situación generó tensión en el lugar.",
+        "visual_subject": "",
+        "personas": [
+          "Kimmich",
+          "Kompany"
+        ],
+        "clubes": [
+          "Bayern",
+          "Werder Bremen"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
