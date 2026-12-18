@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 17,
+      "attempts": 21,
       "success": 3,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         4021,
         2594,
@@ -112,9 +112,9 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1797563129
+      "blocked_until_utc": 1797567547
     },
     "nvidia": {
       "attempts": 1,
@@ -139,22 +139,24 @@
       "rejections": 0
     },
     "openrouter": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         87888,
         155944,
         176977,
-        108846
+        108846,
+        201168
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 6,
       "last_error": "content_rejected"
     }
   },
@@ -167,10 +169,6 @@
         "rej",
         "rej",
         "rej",
-        "err",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -201,10 +199,14 @@
         "err",
         "rej",
         "err",
+        "err",
+        "rej",
+        "rej",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797563129
+      "consecutive_errors": 6,
+      "open_until_utc": 1797567547
     },
     "gemini": {
       "recent": [
@@ -300,11 +302,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -337,6 +334,11 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
         "ok",
         "rej",
         "rej"
@@ -384,39 +386,6 @@
     }
   },
   "cache": {
-    "51dc64f5e00aece632ac2db1": {
-      "at": 1797348570,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Tottenham busca fichar a Estevao pese a la negativa de Chelsea",
-        "caption": "Tottenham planea intentar el fichaje de Estevao en enero ante su falta de gol, aunque Chelsea considera al brasileño una pieza intocable de su proyecto. Fabrizio Romano confirmó que el jugador no saldrá y el club londinense busca renovar su contrato.",
-        "visual_subject": "Estevao",
-        "personas": [
-          "Estevao",
-          "Omar Marmoush",
-          "Savio",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Chelsea",
-          "Leeds",
-          "Hull",
-          "Barcelona",
-          "Bayern Munich",
-          "Paris Saint-Germain",
-          "Crystal Palace",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "34ed121fb361a581fa88a1b0": {
       "at": 1797349404,
       "provider": "groq",
@@ -4900,6 +4869,30 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "85b8ec96ed20116210c29224": {
+      "at": 1797563606,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Manchester City suma un triunfo en nueve partidos de Premier League",
+        "caption": "Hull llega sexto, a cuatro puntos del City, y no pierde en seis partidos. El Hull de Sergej Jakirovic venció 2-0 al Tottenham y acumula seis partidos sin caer. El duelo en el Etihad enfrenta a un City en caída contra un Hull sin derrotas recientes.",
+        "visual_subject": "",
+        "personas": [
+          "Sergej Jakirovic"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Hull",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
