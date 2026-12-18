@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 82,
-      "success": 12,
-      "failures": 33,
+      "attempts": 84,
+      "success": 13,
+      "failures": 34,
       "latencies_ms": [
         4021,
         2594,
@@ -114,7 +114,8 @@
         3165,
         1996,
         2086,
-        2515
+        2515,
+        2635
       ],
       "quality": [
         100,
@@ -128,11 +129,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 37,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797608241
+      "last_error": "http_429",
+      "blocked_until_utc": 1797609898
     },
     "nvidia": {
       "attempts": 1,
@@ -191,8 +193,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "ok",
         "err",
@@ -230,10 +230,12 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797609898
     },
     "gemini": {
       "recent": [
@@ -413,27 +415,6 @@
     }
   },
   "cache": {
-    "d7146ce1d36bd26efe4f64ec": {
-      "at": 1797361152,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Montiel insiste en jugar pese a desgarro y River entrena",
-        "caption": "Montiel, delantero de River, se niega a bajar del Trofeo de Campeones pese al desgarro que lo deja fuera del partido contra Belgrano. River entrenó y el jugador sigue sin ser descartado, según Olé Argentina, avivando la polémica entre hinchas.",
-        "visual_subject": "Montiel",
-        "personas": [
-          "Montiel"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "ac6301a256819058dae7b241": {
       "at": 1797361754,
       "provider": "groq",
@@ -4914,6 +4895,25 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "9b32a8a86ac300bd4f58eb1b": {
+      "at": 1797608489,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate apunta a fichar campeón del mundo y ex Boca",
+        "caption": "River Plate, Infobae, negociaría un campeón del mundo y una ex figura de Boca. El objetivo sería reforzar el plantel para la Copa Libertadores 2027 y romper el mercado de pases.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
