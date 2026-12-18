@@ -99,16 +99,18 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 30,
-      "success": 4,
-      "failures": 9,
+      "attempts": 32,
+      "success": 5,
+      "failures": 10,
       "latencies_ms": [
         4021,
         2594,
         2433,
-        5584
+        5584,
+        3021
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -116,7 +118,7 @@
       ],
       "rejections": 17,
       "last_error": "http_429",
-      "blocked_until_utc": 1797571505
+      "blocked_until_utc": 1797572544
     },
     "nvidia": {
       "attempts": 1,
@@ -182,8 +184,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -214,10 +214,12 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797571505
+      "consecutive_errors": 1,
+      "open_until_utc": 1797572544
     },
     "gemini": {
       "recent": [
@@ -397,28 +399,6 @@
     }
   },
   "cache": {
-    "ccc07eaabc4c1036092103a1": {
-      "at": 1797356352,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Guillermo Barros Schelotto no regresa con Racing",
-        "caption": "Guillermo Barros Schelotto vuelve de vacaciones en Los Ángeles y deberá sellar su salida de Vélez, asumiendo el plantel la próxima semana en Ezeiza. Deberá definir su futuro en los próximos días según Olé Argentina.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing",
-          "Vélez"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Los Ángeles",
-          "Ezeiza"
-        ]
-      }
-    },
     "2faee001c99d444698ae0685": {
       "at": 1797356615,
       "provider": "groq",
@@ -4921,6 +4901,28 @@
         "ciudad": [
           "Leipzig"
         ]
+      }
+    },
+    "21149d11516ba17bd06a96e9": {
+      "at": 1797571552,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate podría definir dos títulos si vence a Belgrano",
+        "caption": "River Plate abriría la puerta a dos supercopas si vence a Belgrano. Según Infobae Deportes, el triunfo millonario habilitaría cruces por la Supercopa Argentina y la Supercopa Internacional en 2027, generando una posible revancha de superclásico contra Boca Juniors.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Supercopa Argentina",
+          "Supercopa Internacional"
+        ],
+        "ciudad": []
       }
     }
   }
