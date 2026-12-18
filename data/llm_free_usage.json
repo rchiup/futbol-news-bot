@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 62,
-      "success": 9,
-      "failures": 25,
+      "attempts": 64,
+      "success": 10,
+      "failures": 26,
       "latencies_ms": [
         4021,
         2594,
@@ -111,7 +111,8 @@
         2015,
         1591,
         3144,
-        3165
+        3165,
+        1996
       ],
       "quality": [
         100,
@@ -122,11 +123,12 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 28,
       "last_error": "http_429",
-      "blocked_until_utc": 1797596068
+      "blocked_until_utc": 1797597026
     },
     "nvidia": {
       "attempts": 1,
@@ -186,8 +188,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -224,10 +224,12 @@
         "err",
         "ok",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797596068
+      "open_until_utc": 1797597026
     },
     "gemini": {
       "recent": [
@@ -407,26 +409,6 @@
     }
   },
   "cache": {
-    "6a3d7fb8712009f1d7e01e88": {
-      "at": 1797359363,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mamelodi Sundowns elimina a Palmeiras y enfrenta al PSG",
-        "caption": "Mamelodi Sundowns superó a Palmeiras en penales y se prepara para la final contra el Paris Saint‑Germain. El duelo, que se jugará en un estadio histórico de Sudáfrica, ofrece al club la oportunidad de coronarse supercampeón intercontinental, según Olé Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Mamelodi",
-          "Palmeiras",
-          "PSG"
-        ],
-        "competicion": [
-          "Intercontinental"
-        ],
-        "ciudad": []
-      }
-    },
     "f61afd9c98490f9efd4d4b9b": {
       "at": 1797359969,
       "provider": "groq",
@@ -4920,6 +4902,24 @@
         "ciudad": [
           "Rojas"
         ]
+      }
+    },
+    "11fc4600899e54c029bb29f2": {
+      "at": 1797596134,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Claudio Aquino sale de Colo Colo y queda libre",
+        "caption": "Claudio Aquino, de 35 años, anunció su salida oficial de Colo Colo tras dos años en Chile. El ex campeón del fútbol argentino quedó sin contrato y deberá definir su futuro, según informó Olé Argentina. La decisión abre la incógnita de su próximo destino.",
+        "visual_subject": "Claudio Aquino",
+        "personas": [
+          "Claudio Aquino"
+        ],
+        "clubes": [
+          "Colo Colo"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
