@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T01:48:54.953554+00:00",
+  "checked_at_utc": "2026-12-18T01:51:19.069511+00:00",
   "local_hour": 22,
   "community_replies": "waiting",
   "statuses": {
@@ -34,7 +34,7 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-12-18",
-    "last_success": "groq",
+    "last_success": "zai",
     "providers": {
       "cloudflare": {
         "attempts": 60,
@@ -61,14 +61,38 @@
         "demoted": false
       },
       "groq": {
-        "attempts": 12,
+        "attempts": 13,
         "success": 3,
-        "failures": 1,
+        "failures": 2,
         "avg_latency_ms": 3016,
         "avg_readability": 100.0,
         "rejections": 8,
-        "last_error": "content_rejected",
-        "recent_availability": 0.33,
+        "last_error": "http_429",
+        "recent_availability": 0.31,
+        "circuit_open": true,
+        "demoted": false
+      },
+      "nvidia": {
+        "attempts": 1,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 0,
+        "last_error": "http_410",
+        "recent_availability": 0.07,
+        "circuit_open": true,
+        "demoted": true
+      },
+      "zai": {
+        "attempts": 1,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 24574,
+        "avg_readability": 100.0,
+        "rejections": 0,
+        "last_error": null,
+        "recent_availability": 0.31,
         "circuit_open": false,
         "demoted": false
       },
@@ -79,22 +103,6 @@
         "recent_availability": 0.47,
         "circuit_open": true,
         "demoted": true
-      },
-      "nvidia": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.07,
-        "circuit_open": false,
-        "demoted": true
-      },
-      "zai": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.25,
-        "circuit_open": false,
-        "demoted": false
       }
     }
   }
