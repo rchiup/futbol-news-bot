@@ -99,8 +99,8 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 79,
-      "success": 11,
+      "attempts": 81,
+      "success": 12,
       "failures": 33,
       "latencies_ms": [
         4021,
@@ -113,7 +113,8 @@
         3144,
         3165,
         1996,
-        2086
+        2086,
+        2515
       ],
       "quality": [
         100,
@@ -126,10 +127,11 @@
         85,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 35,
-      "last_error": "http_429",
+      "rejections": 36,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797608241
     },
     "nvidia": {
@@ -192,8 +194,6 @@
         "err",
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "ok",
         "err",
@@ -228,10 +228,12 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1797608241
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -411,34 +413,6 @@
     }
   },
   "cache": {
-    "106a69a1cc70bd18b4521e63": {
-      "at": 1797360688,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Thomas Frank critica el formato de semifinales de la Carabao Cup",
-        "caption": "Thomas Frank calificó como horrendas las semifinales a doble partido en la Carabao Cup. El técnico del Brentford cuestionó la estructura del torneo mientras Manchester City se prepara para enfrentar a Bradford City en los cuartos de final.",
-        "visual_subject": "Thomas Frank",
-        "personas": [
-          "Thomas Frank",
-          "Kevin Keegan",
-          "Darren Huckerby",
-          "Jon Macken"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Bradford City",
-          "Brentford"
-        ],
-        "competicion": [
-          "Carabao Cup",
-          "Championship"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "d7146ce1d36bd26efe4f64ec": {
       "at": 1797361152,
       "provider": "groq",
@@ -4919,6 +4893,27 @@
           "F1"
         ],
         "ciudad": []
+      }
+    },
+    "6aa65120a8fe25c8a97535b1": {
+      "at": 1797608251,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River busca fichar a Tagliafico y Álex Arce",
+        "caption": "River Plate inició gestiones formales para sumar al campeón del mundo Nicolás Tagliafico y al paraguayo Álex Arce, goleador de la Libertadores. El club de Núñez quiere jerarquizar su plantel de cara al próximo semestre, informó Olé.",
+        "visual_subject": "Nicolás Tagliafico",
+        "personas": [
+          "Nicolás Tagliafico",
+          "Álex Arce"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
