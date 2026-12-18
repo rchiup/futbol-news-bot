@@ -1,41 +1,17 @@
 {
-  "date_utc": "2026-12-17",
+  "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 30,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
-        4115,
-        7857,
-        3711,
-        3346,
-        2443,
-        2729,
-        3780,
-        3243,
-        3512,
-        4803,
-        3233,
-        4380,
-        2499,
-        7214,
-        3562,
-        2641,
-        2370,
-        2829,
-        3429,
-        2984,
-        3948,
-        4028,
-        4646,
-        3560,
-        2913,
-        4772,
-        2951,
-        3861,
-        2232,
-        3055
+        3770,
+        13168,
+        6134,
+        2557,
+        2669,
+        6243
       ],
       "quality": [
         100,
@@ -43,127 +19,26 @@
         100,
         100,
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 30,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 20,
-      "success": 4,
-      "failures": 7,
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
       "latencies_ms": [
-        1043,
-        2822,
-        1365,
-        1118
+        1020
       ],
       "quality": [
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 9,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797467479
-    },
-    "groq": {
-      "attempts": 91,
-      "success": 14,
-      "failures": 21,
-      "latencies_ms": [
-        2669,
-        2503,
-        2347,
-        3137,
-        4232,
-        4371,
-        4087,
-        4407,
-        2388,
-        3145,
-        2336,
-        3146,
-        3771,
-        1940
-      ],
-      "quality": [
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 56,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797556779
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797497676
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 1797476715
-    },
-    "openrouter": {
-      "attempts": 5,
-      "success": 0,
-      "failures": 3,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 2,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797562326
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -214,8 +89,6 @@
     "gemini": {
       "recent": [
         "err",
-        "err",
-        "err",
         "rej",
         "rej",
         "ok",
@@ -252,6 +125,8 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -260,14 +135,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -298,6 +165,14 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -387,173 +262,6 @@
     }
   },
   "cache": {
-    "c9c3781de3a0ba90bd2c9b79": {
-      "at": 1797283857,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Conmebol actualiza ranking de clubes y define cabezas de serie para 2027",
-        "caption": "La nueva clasificación de la Conmebol determina qué equipos argentinos partirán como cabezas de serie en los sorteos de la Copa Libertadores y Sudamericana 2027. Este escalafón es clave para evitar cruces tempranos entre los favoritos y asegurar un camino más accesible en la fase de grupos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Libertadores",
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
-    "22c7876611ba6e68188ad709": {
-      "at": 1797284249,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Cruz Hewitt recibe wild card para el Australian Open y genera debate",
-        "caption": "La organización del Australian Open otorgó una invitación especial a Cruz Hewitt para el cuadro principal del torneo. La decisión de incluir al hijo de Lleyton Hewitt, de 18 años, ha despertado cuestionamientos sobre los criterios para repartir estos cupos directos.",
-        "visual_subject": "Cruz Hewitt",
-        "personas": [
-          "Cruz Hewitt",
-          "Lleyton Hewitt"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
-    "2ad762b1fde0a5bdd37a350a": {
-      "at": 1797284381,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Referentes del fútbol cuestionan polémicas arbitrales en River contra Central",
-        "caption": "Figuras como Castrilli, Closs y Azzaro analizaron las decisiones arbitrales que marcaron el duelo entre River y Central. El debate se centra en la validez de los goles anulados a Copetti y Thiago Almada, generando posturas divididas sobre el desempeño del juez.",
-        "visual_subject": "Javier Castrilli",
-        "personas": [
-          "Javier Castrilli",
-          "Mariano Closs",
-          "Flavio Azzaro",
-          "Enzo Copetti",
-          "Thiago Almada"
-        ],
-        "clubes": [
-          "River Plate",
-          "Rosario Central"
-        ],
-        "competicion": "Clausura",
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "ae78ad9ce8ac119335c2b301": {
-      "at": 1797286988,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Hull aprovecha error de Kinsky y penal, tumba a Tottenham",
-        "caption": "Antonín Kinsky, portero del Tottenham, erró y entregó el primer gol a Hull. Luego, Mohammed Kudus manejó dentro del área y Oli McBurnie convirtió el penal que selló el 2-0, dejando al conjunto londinense sin respuestas y provocando críticas entre sus hinchas.",
-        "visual_subject": "Antonín Kinsky",
-        "personas": [
-          "Matt Crooks",
-          "Antonín Kinsky",
-          "Mohammed Kudus",
-          "Oli McBurnie",
-          "Konstantinos Tzolakis",
-          "Micky van de Ven",
-          "John Egan",
-          "Tosin Adarabioyo",
-          "Regan Slater",
-          "Luca Williams-Barnett",
-          "Marcos Senesi",
-          "Rodrigo Bentancur",
-          "Ilyas Ansah",
-          "James Maddison",
-          "Lucas Gourna-Douth",
-          "Pedro Porro",
-          "Dominic Solanke",
-          "Mathys Tel"
-        ],
-        "clubes": [
-          "Hull City",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
-    "f674c0355676396fe756f224": {
-      "at": 1797287353,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Argentina busca organizar el Mundial de rugby 2035 con apoyo estatal",
-        "caption": "La UAR se reunió con Karina Milei, Diego Santilli y Daniel Scioli para formalizar la candidatura ante World Rugby. El encuentro marca el inicio de las gestiones oficiales para traer el torneo al país, buscando asegurar el respaldo político necesario.",
-        "visual_subject": "Karina Milei",
-        "personas": [
-          "Karina Milei",
-          "Diego Santilli",
-          "Daniel Scioli"
-        ],
-        "clubes": [
-          "UAR"
-        ],
-        "competicion": [
-          "Copa del Mundo de Rugby"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
-    "e440a759af7257c4a4ad0837": {
-      "at": 1797287974,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y River disputarán el Fans' Historic Club Award",
-        "caption": "Boca Juniors (Xeneize) y River Plate (Millo) competirán en el Fans' Historic Club Award, un premio internacional que los enfrenta a las grandes potencias europeas. El galardón, decidido por la afición, aviva la rivalidad y la expectativa de ambos hinchas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate"
-        ],
-        "competicion": [
-          "Fans' Historic Club Award"
-        ],
-        "ciudad": []
-      }
-    },
-    "f41b1e2945ae722d722980d5": {
-      "at": 1797289808,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Troy Deeney incluye a Odegaard pese a críticas de hinchas del Arsenal",
-        "caption": "Troy Deeney incluyó a Martin Odegaard del Arsenal en su equipo de la semana. Martin Odegaard marcó dos goles en el 4-1 sobre Bournemouth, pese a que hinchas del Arsenal pedían su salida por Eberechi Eze, según Deeney.",
-        "visual_subject": "Troy Deeney",
-        "personas": [
-          "Troy Deeney",
-          "Martin Odegaard",
-          "Eberechi Eze"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "6aedb4bb25935640d6fed888": {
       "at": 1797290022,
       "provider": "openrouter",
@@ -5124,6 +4832,138 @@
         "clubes": [
           "River",
           "Belgrano"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f5a21ffd18d3e811a95b4467": {
+      "at": 1797552119,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Racing y Boca se disputan el Trofeo de Campeonas",
+        "caption": "Racing y Boca se enfrentarán este sábado por el Trofeo de Campeonas y la clasificación a la Libertadores, en el estadio Centenario de Quilmes, con las campeonas del Apertura y el Clausura buscando la corona anual y el cupo argentino al torneo continental femenino. El duelo definirá al equipo que representará a Argentina en el torneo continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Racing",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeonas",
+          "Libertadores"
+        ],
+        "ciudad": [
+          "Quilmes"
+        ]
+      }
+    },
+    "8c97c82756aa58c68e04579a": {
+      "at": 1797552136,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Fernández sigue generando rechazo",
+        "caption": "Enzo Fernández se afianza en el esquema del Manchester City, pero el traspaso récord y su actuación en las semifinales del Mundial 2026 siguen generando hostilidad hacia el jugador. La polémica por su fichaje y su desempeño en el Mundial 2026 alimentan la crítica en la Premier League y Europa",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League",
+          "Mundial 2026"
+        ],
+        "ciudad": []
+      }
+    },
+    "a1030ef0201e08f5cedeca9f": {
+      "at": 1797552142,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca renueva contratos de sus joyas",
+        "caption": "La dirigencia de Boca pone en marcha un plan para mejorar los contratos de sus jóvenes talentos y protegerlos del interés europeo, con el objetivo de sostener la base del equipo que conquistó tres títulos en el año, según Perfil Deportes. El plan incluye mejoras salariales y extensiones de contrato para sus principales jugadores jóvenes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a7592f5edb5812be36b5fee0": {
+      "at": 1797552147,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca busca renovar a una pieza clave ante el interés del Vasco",
+        "caption": "La dirigencia de Boca trabaja para extender el contrato del volante, que vence a fin de año, ante el interés concreto de Rodolfo Arruabarrena. El entrenador del Vasco considera al jugador una pieza fundamental para afrontar la Copa en 2027.",
+        "visual_subject": "",
+        "personas": [
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca",
+          "Vasco"
+        ],
+        "competicion": [
+          "Copa"
+        ],
+        "ciudad": []
+      }
+    },
+    "d7dc18f9dea8697e00ec19d3": {
+      "at": 1797552149,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Carlos Tevez transforma hotel en Casa Apache",
+        "caption": "Carlos Tevez convirtió un hotel en Casa Apache para su despedida, con un museo y un chaperío típico de la Boca. El fin de semana solo podrán ingresar familiares, invitados y quienes paguen la experiencia completa.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "96ebce183f524e5eb76585e5": {
+      "at": 1797552152,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nicolás Valentini se arrepiente de su salida de Boca",
+        "caption": "Nicolás Valentini admitió que no se fue bien de Boca y que le gustaría volver. Apuntó contra su exrepresentante y reconoció su falta de madurez en ese momento. En Europa encontró continuidad, pero no olvida al club de sus amores.",
+        "visual_subject": "Nicolás Valentini",
+        "personas": [
+          "Nicolás Valentini"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a1bb3b6ff92a8fcfce1d7332": {
+      "at": 1797552158,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River busca delantero que jugó el Mundial 2026",
+        "caption": "River sigue preparando su ingreso en el Mercado de Pases de verano y sigue de cerca los pasos de un goleador que jugó el Mundial 2026, según Perfil Deportes. El equipo busca refuerzos para disputar el Trofeo de Campeones.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
         ],
         "competicion": [],
         "ciudad": []
