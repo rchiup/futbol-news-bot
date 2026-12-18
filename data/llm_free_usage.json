@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 84,
-      "success": 13,
-      "failures": 34,
+      "attempts": 86,
+      "success": 14,
+      "failures": 35,
       "latencies_ms": [
         4021,
         2594,
@@ -115,7 +115,8 @@
         1996,
         2086,
         2515,
-        2635
+        2635,
+        8124
       ],
       "quality": [
         100,
@@ -130,11 +131,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 37,
       "last_error": "http_429",
-      "blocked_until_utc": 1797609898
+      "blocked_until_utc": 1797610555
     },
     "nvidia": {
       "attempts": 1,
@@ -193,8 +195,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "err",
         "rej",
         "err",
@@ -231,11 +231,13 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797609898
+      "open_until_utc": 1797610555
     },
     "gemini": {
       "recent": [
@@ -415,28 +417,6 @@
     }
   },
   "cache": {
-    "ac6301a256819058dae7b241": {
-      "at": 1797361754,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG busca a Antonio Nusa para reemplazar a Doué y Kvaratskhelia",
-        "caption": "Demichelis, director del PSG, tiene la mira puesta en Antonio Nusa, extremo noruego del Leipzig, para cubrir las bajas de Doué y Kvaratskhelia. El jugador está tasado en 100 millones de euros, lo que genera debate sobre la inversión del club.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Demichelis",
-          "Doué",
-          "Kvaratskhelia"
-        ],
-        "clubes": [
-          "PSG",
-          "Leipzig"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c952fd1780aa3d5330de0003": {
       "at": 1797363055,
       "provider": "gemini",
@@ -4914,6 +4894,31 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "b5172afa0c5c500ee9778aa9": {
+      "at": 1797609974,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Schiavi amenaza a Messi en la gala de despedida de Tevez",
+        "caption": "Schiavi amenazó a Messi durante la cena de gala por la despedida de Tevez, según informó Infobae Deportes. El episodio, con anécdotas de Wanchope Ábila y recuerdos de Sorín y Cagna, avivó la polémica antes del homenaje a Tevez en La Bombonera este domingo.",
+        "visual_subject": "Schiavi",
+        "personas": [
+          "Schiavi",
+          "Messi",
+          "Wanchope Ábila",
+          "Sorín",
+          "Cagna",
+          "Tevez"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
