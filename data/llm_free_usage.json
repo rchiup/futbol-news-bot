@@ -139,7 +139,7 @@
       "rejections": 0
     },
     "openrouter": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 5,
       "failures": 1,
       "latencies_ms": [
@@ -156,8 +156,8 @@
         100,
         100
       ],
-      "rejections": 19,
-      "last_error": "invalid_output",
+      "rejections": 20,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -303,7 +303,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -342,7 +341,8 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
