@@ -2,8 +2,8 @@
   "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 11,
+      "attempts": 23,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3770,
@@ -16,7 +16,8 @@
         4039,
         3336,
         3769,
-        2560
+        2560,
+        2688
       ],
       "quality": [
         100,
@@ -29,15 +30,16 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 4,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1020,
         771,
@@ -107,7 +109,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "err",
         "ok",
@@ -144,15 +145,14 @@
         "ok",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -190,6 +190,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -279,38 +281,6 @@
     }
   },
   "cache": {
-    "a587b4bf451d16078c3f0b66": {
-      "at": 1797320353,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal considera vender a Kai Havertz a Bayern Munich",
-        "caption": "Kai Havertz podría dejar Arsenal si se recauda £65m, según informes. El equipo busca reforzar su ataque en enero después de no fichar a un delantero estelar en verano.",
-        "visual_subject": "Kai Havertz",
-        "personas": [
-          "Kai Havertz",
-          "Harry Kane",
-          "Mikel Arteta",
-          "Jürgen Klopp",
-          "Ray Parlour",
-          "Martin Odegaard",
-          "Ian Wright",
-          "Thierry Henry"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Bayern Munich",
-          "Chelsea",
-          "Slavia Prague",
-          "Hoffenheim"
-        ],
-        "competicion": [
-          "Champions League",
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "dc8d9a1acf591f195f607427": {
       "at": 1797321330,
       "provider": "gemini",
@@ -4950,6 +4920,27 @@
           "Independiente"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b16d77a811498ab940f028d0": {
+      "at": 1797552581,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool y Manchester City definieron semifinales",
+        "caption": "Liverpool se medirá ante Crystal Palace, mientras que Manchester City enfrentará a Everton en las semifinales de la Carabao Cup, que se disputarán entre enero y febrero de 2027. Las series serán de ida y vuelta.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Liverpool",
+          "Crystal Palace",
+          "Manchester City",
+          "Everton"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
         "ciudad": []
       }
     }
