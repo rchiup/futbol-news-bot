@@ -97,14 +97,25 @@
       "rejections": 8,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797553700
+    },
+    "groq": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        4021
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -142,10 +153,12 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1797556779
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -323,47 +336,6 @@
     }
   },
   "cache": {
-    "a60f00684ab762fb591cd62f": {
-      "at": 1797344405,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Antonio Nusa pone a prueba a Arsenal con precio de 100 millones",
-        "caption": "Antonio Nusa, joven del RB Leipzig, prefiere el Arsenal pero el club alemán pide 100 millones para cederlo en enero. El Gunners busca reforzar su ataque tras varias bajas y la cifra podría bloquear la operación, abriendo la puerta a PSG.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Leandro Trossard",
-          "Gabriel Martinelli",
-          "Ethan Nwaneri",
-          "Christos Tzolis",
-          "Morgan Rogers",
-          "Vinicius Junior",
-          "Bradley Barcola",
-          "Endrick",
-          "Nico Williams",
-          "Alex Baena",
-          "Mika Godts",
-          "Kvicha Kvaratshkelia",
-          "Desire Doue"
-        ],
-        "clubes": [
-          "RB Leipzig",
-          "Arsenal",
-          "PSG",
-          "Real Madrid",
-          "Athletic Club",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "Bundesliga",
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "2d648bc38c1754adab40edd3": {
       "at": 1797344409,
       "provider": "cloudflare",
@@ -4854,6 +4826,40 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "51e782a753d058c94ab985c6": {
+      "at": 1797556888,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julian Álvarez abre la puerta a Chelsea, descarta Barcelona",
+        "caption": "Julian Álvarez, del Atlético, habría dado el ‘green light’ a Chelsea para 2027. El informe indica que el club español cerró la puerta a su pase a Barcelona y que el delantero también rechazó a Arsenal, avivando la polémica entre la hinchada azulgrana y la londinista.",
+        "visual_subject": "Julian Álvarez",
+        "personas": [
+          "Julian Álvarez",
+          "Xabi Alonso",
+          "David Dunn"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Chelsea",
+          "Barcelona",
+          "Arsenal",
+          "Manchester City",
+          "Bournemouth",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga"
+        ],
+        "ciudad": [
+          "Madrid",
+          "Londres",
+          "Barcelona",
+          "Bournemouth"
+        ]
       }
     }
   }
