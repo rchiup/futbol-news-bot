@@ -99,17 +99,21 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 44,
-      "success": 5,
-      "failures": 16,
+      "attempts": 47,
+      "success": 7,
+      "failures": 17,
       "latencies_ms": [
         4021,
         2594,
         2433,
         5584,
-        3021
+        3021,
+        2015,
+        1591
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -117,8 +121,8 @@
         100
       ],
       "rejections": 23,
-      "last_error": "http_400",
-      "blocked_until_utc": 1797586768
+      "last_error": "http_429",
+      "blocked_until_utc": 1797587019
     },
     "nvidia": {
       "attempts": 1,
@@ -177,9 +181,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -216,10 +217,13 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1797586768
+      "consecutive_errors": 1,
+      "open_until_utc": 1797587019
     },
     "gemini": {
       "recent": [
@@ -399,52 +403,6 @@
     }
   },
   "cache": {
-    "2faee001c99d444698ae0685": {
-      "at": 1797356615,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Howard Webb asegura que árbitros fallaron penal a Manchester City",
-        "caption": "Howard Webb, jefe de árbitros de la Premier League, declaró que los oficiales que no concedieron el penal a Manchester City contra Arsenal saben que se equivocaron. El fallo, que dejó sin oportunidad de gol al City en un partido que terminó 2-2, ha encendido la polémica entre entrenadores y aficionados, que exigen revisión de los protocolos arbitrales.",
-        "visual_subject": "Howard Webb",
-        "personas": [
-          "Howard Webb"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "0aeb6d5615f6546aa4fa21e9": {
-      "at": 1797358196,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool niega fichar a Joe Willock pese a rumores",
-        "caption": "Joe Willock es el objetivo de Liverpool según Andoni Iraola, que confirmó que el club trabaja en el mercado de enero. Ben Jacobs asegura que no hay planes de fichaje y que el contacto es solo cortesía, avivando el debate sobre la política de fichajes de Iraola.",
-        "visual_subject": "Joe Willock",
-        "personas": [
-          "Joe Willock",
-          "Andoni Iraola",
-          "Ben Jacobs",
-          "Jamie Carragher"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle United",
-          "Monaco"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b3f76814807840a27d54b29e": {
       "at": 1797358198,
       "provider": "groq",
@@ -4923,6 +4881,50 @@
           "Supercopa Internacional"
         ],
         "ciudad": []
+      }
+    },
+    "c4a50ddc3ca9d00581bfcee7": {
+      "at": 1797586897,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal quiere a Antonio Nusa y RB Leipzig lo retiene",
+        "caption": "Antonio Nusa quedó fuera del mercado porque RB Leipzig no lo cede. Según Transfer Talk, el Arsenal ya busca a otros cinco extremos para reforzar su ataque y no quedarse sin opciones en la banda.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a95768b0368d435bf4a19dc7": {
+      "at": 1797586899,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino advierte: rivales podrían secuestrar fichajes y hundir al United",
+        "caption": "Mauricio Pochettino, entrenador del Manchester United, advirtió que clubes rivales podrían interceptar sus 15 objetivos de enero para acelerar su descenso. Según Football365, Liverpool, Chelsea y Real Madrid estarían entre los que podrían bloquear los fichajes, avivando la polémica sobre la viabilidad del mercado de pases para el United.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Chelsea",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
