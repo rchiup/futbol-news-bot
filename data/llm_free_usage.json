@@ -99,8 +99,8 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 94,
-      "success": 14,
+      "attempts": 96,
+      "success": 15,
       "failures": 39,
       "latencies_ms": [
         4021,
@@ -116,7 +116,8 @@
         2086,
         2515,
         2635,
-        8124
+        8124,
+        3350
       ],
       "quality": [
         100,
@@ -132,10 +133,11 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 41,
-      "last_error": "http_429",
+      "rejections": 42,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797615081
     },
     "nvidia": {
@@ -195,8 +197,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "rej",
         "err",
@@ -234,10 +234,12 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797615081
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -417,29 +419,6 @@
     }
   },
   "cache": {
-    "c952fd1780aa3d5330de0003": {
-      "at": 1797363055,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Andrea Stella destaca el resurgimiento de Oscar Piastri en McLaren",
-        "caption": "Andrea Stella calificó como un trabajo magnífico el cierre de temporada de Oscar Piastri tras un año complejo bajo el reglamento de 2026. El director de McLaren valoró el rendimiento del australiano en Abu Dabi como un impulso clave para el futuro.",
-        "visual_subject": "Oscar Piastri",
-        "personas": [
-          "Andrea Stella",
-          "Oscar Piastri"
-        ],
-        "clubes": [
-          "McLaren"
-        ],
-        "competicion": [
-          "Formula 1"
-        ],
-        "ciudad": [
-          "Abu Dabi"
-        ]
-      }
-    },
     "b03f21aaeb7532585ce60e11": {
       "at": 1797365976,
       "provider": "groq",
@@ -4919,6 +4898,25 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "5f827c32319670a00eda7666": {
+      "at": 1797615103,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River avanza en negociación por Nicolás Tagliafico",
+        "caption": "Nicolás Tagliafico está a un paso de sumarse a River, según informó su representante Kristian Bereit. El club habría avanzado en tratativas concretas y el negociador estuvo en el Monumental, lo que indica que la charla está encaminada.",
+        "visual_subject": "Nicolás Tagliafico",
+        "personas": [
+          "Nicolás Tagliafico",
+          "Kristian Bereit"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
