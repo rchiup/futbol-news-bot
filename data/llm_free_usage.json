@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 50,
-      "success": 7,
-      "failures": 19,
+      "attempts": 52,
+      "success": 8,
+      "failures": 20,
       "latencies_ms": [
         4021,
         2594,
@@ -109,7 +109,8 @@
         5584,
         3021,
         2015,
-        1591
+        1591,
+        3144
       ],
       "quality": [
         100,
@@ -118,11 +119,12 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 24,
       "last_error": "http_429",
-      "blocked_until_utc": 1797587845
+      "blocked_until_utc": 1797589089
     },
     "nvidia": {
       "attempts": 1,
@@ -182,8 +184,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "rej",
         "err",
@@ -220,10 +220,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797587845
+      "consecutive_errors": 1,
+      "open_until_utc": 1797589089
     },
     "gemini": {
       "recent": [
@@ -403,25 +405,6 @@
     }
   },
   "cache": {
-    "b3f76814807840a27d54b29e": {
-      "at": 1797358198,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Talleres cuestiona condena millonaria a Boca y niega embargo",
-        "caption": "Talleres rechazó la condena millonaria impuesta por la justicia a favor de Boca. En su comunicado, el club cordobés relativiza la causa y el alcance del fallo y niega que se haya decretado un embargo sobre sus cuentas horas antes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Talleres",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "19b4a69e7db676a97e6603a9": {
       "at": 1797358207,
       "provider": "gemini",
@@ -4925,6 +4908,38 @@
         "ciudad": [
           "Manchester"
         ]
+      }
+    },
+    "4bd407a3e224031138d3b2ca": {
+      "at": 1797587928,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bent critica a Iraola y pide vender a Szoboszlai",
+        "caption": "Darren Bent dijo que Szoboszlai no encaja en el sistema de Andoni Iraola y que, de venderlo por £120 millones, el Liverpool debería fichar al lateral izquierdo Lewis Hall y un nuevo lateral derecho. El exdelantero, citado por talkSPORT, asegura que el húngaro es demasiado bueno para ser jugador de banquillo y que la venta reforzaría la defensa, avivando la discusión entre la hinchada rojiblanca.",
+        "visual_subject": "Darren Bent",
+        "personas": [
+          "Darren Bent",
+          "Andoni Iraola",
+          "Dominik Szoboszlai",
+          "Lewis Hall",
+          "Trey Nyoni",
+          "Alexis Mac Allister",
+          "Florian Wirtz",
+          "Ronald Araujo",
+          "Milos Kerkez",
+          "Kostas Tsimikas"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "Newcastle United",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
