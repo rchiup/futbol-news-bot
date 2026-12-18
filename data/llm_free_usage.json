@@ -99,9 +99,9 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 66,
-      "success": 10,
-      "failures": 27,
+      "attempts": 68,
+      "success": 11,
+      "failures": 28,
       "latencies_ms": [
         4021,
         2594,
@@ -112,7 +112,8 @@
         1591,
         3144,
         3165,
-        1996
+        1996,
+        2086
       ],
       "quality": [
         100,
@@ -124,11 +125,12 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 29,
       "last_error": "http_429",
-      "blocked_until_utc": 1797598003
+      "blocked_until_utc": 1797599042
     },
     "nvidia": {
       "attempts": 1,
@@ -187,8 +189,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "rej",
         "err",
         "ok",
@@ -226,10 +226,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1797598003
+      "consecutive_errors": 1,
+      "open_until_utc": 1797599042
     },
     "gemini": {
       "recent": [
@@ -409,27 +411,6 @@
     }
   },
   "cache": {
-    "f61afd9c98490f9efd4d4b9b": {
-      "at": 1797359969,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Belgrano mantiene plantilla que venció a River y genera polémica",
-        "caption": "Belgrano conserva casi todo el plantel que le dio la victoria ante River en el Apertura, según Olé. El equipo mantiene la misma estructura a seis meses del triunfo, lo que aviva la expectativa de volver a arrebatarle un título al conjunto de Núñez.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": [
-          "Apertura"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "106a69a1cc70bd18b4521e63": {
       "at": 1797360688,
       "provider": "gemini",
@@ -4919,6 +4900,24 @@
           "Colo Colo"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "23ebc2694657fb3045166891": {
+      "at": 1797598050,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ex piloto de F1 apunta contra Franco Colapinto",
+        "caption": "Franco Colapinto recibió una crítica inesperada de un ex piloto de la Fórmula 1, quien había elogiado al pilarense meses atrás. El ex campeón, con 13 Grandes Premios, cuestionó la expectativa generada para la temporada 2027, reavivando el debate sobre su potencial.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto"
+        ],
+        "clubes": [],
+        "competicion": [
+          "F1"
+        ],
         "ciudad": []
       }
     }
