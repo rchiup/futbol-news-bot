@@ -99,7 +99,7 @@
       "blocked_until_utc": 1797553700
     },
     "groq": {
-      "attempts": 114,
+      "attempts": 115,
       "success": 15,
       "failures": 46,
       "latencies_ms": [
@@ -136,8 +136,8 @@
         100,
         100
       ],
-      "rejections": 53,
-      "last_error": "http_429",
+      "rejections": 54,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797633173
     },
     "nvidia": {
@@ -197,7 +197,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -236,7 +235,8 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 7,
       "open_until_utc": 1797633173
