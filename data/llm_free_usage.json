@@ -137,9 +137,28 @@
         100
       ],
       "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 5,
+      "success": 4,
+      "failures": 0,
+      "latencies_ms": [
+        87888,
+        155944,
+        176977,
+        108846
+      ],
+      "quality": [
+        100,
+        100,
+        85,
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "zai",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -281,11 +300,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
-        "ok",
-        "err",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -320,10 +334,15 @@
         "rej",
         "err",
         "err",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 11,
-      "open_until_utc": 1797562326
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -365,91 +384,6 @@
     }
   },
   "cache": {
-    "c01b2cc2f9728c3760c1cdbe": {
-      "at": 1797347862,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Messi, MVP de la MLS por tercera vez",
-        "caption": "Messi fue elegido como el jugador más valioso de la temporada 2026 con casi el 80% de los votos, según Olé Argentina. Aunque se convirtió en el primero en ganar tres premios Landon Donovan seguidos, expresó su deseo de haber ganado el torneo.",
-        "visual_subject": "Messi",
-        "personas": [
-          "Messi"
-        ],
-        "clubes": [
-          "Inter Miami"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
-    "2f6b710424ff60121533c904": {
-      "at": 1797347865,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gimnasia renueva a figura clave",
-        "caption": "Gimnasia avanzó en negociaciones con Godoy Cruz para renovar a una de sus figuras, hay optimismo para cerrar la operación en los próximos días, según Olé Argentina. La dirigencia busca asegurar su presencia para el 2027 y la Sudamericana.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Gimnasia",
-          "Godoy Cruz"
-        ],
-        "competicion": [
-          "Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
-    "7514ba64064bfcb6b7199c2d": {
-      "at": 1797348091,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola descarta fichaje de emergencia para reemplazar a Ekitike",
-        "caption": "Hugo Ekitike se recupera más lentamente de lo esperado de su lesión de aquiles, según Andoni Iraola, quien prefiere no buscar soluciones a corto plazo en el mercado de enero. La lesión de Ekitike data de abril, cuando se enfrentó a Paris Saint-Germain en la Champions League. Iraola también confirmó que Virgil van Dijk y Ryan Gravenberch estarán ausentes en el partido contra Bournemouth.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Hugo Ekitike",
-          "Virgil van Dijk",
-          "Ryan Gravenberch"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Paris Saint-Germain",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Champions League",
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "6d3ce6f208271fc6f8d9b67e": {
-      "at": 1797348459,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ander Herrera llama dementes a hinchas de Boca",
-        "caption": "Ander Herrera volvió a hablar sobre su paso por el Xeneize y cómo lo marcó en su carrera, calificando a los hinchas de dementes. Según el jugador, su experiencia en el club argentino fue significativa. Olé Argentina recoge sus declaraciones.",
-        "visual_subject": "Ander Herrera",
-        "personas": [
-          "Ander Herrera"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Liga argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "51dc64f5e00aece632ac2db1": {
       "at": 1797348570,
       "provider": "gemini",
@@ -4878,6 +4812,94 @@
         "ciudad": [
           "Doha"
         ]
+      }
+    },
+    "b80aa2c128c8e5af4d82e301": {
+      "at": 1797562490,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Leonel Flores de Boca interesa a Tottenham por veinte millones",
+        "caption": "Leonel Flores de Boca interesa a Tottenham y ya hay movimientos según reportes. Su cláusula es de veinte millones y Valentin Barco lo definió como muy peligroso, con tres partidos en la selección argentina.",
+        "visual_subject": "",
+        "personas": [
+          "Leonel Flores",
+          "Valentin Barco",
+          "Tomas Aranda",
+          "Lionel Messi",
+          "Roberto De Zerbi",
+          "Mohammed Kudus",
+          "Omar Marmoush",
+          "Dominic Solanke"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Boca Juniors",
+          "Brighton",
+          "Porto",
+          "Napoli",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "eb8dd4d0c8096301e51a2bd0": {
+      "at": 1797562646,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Omar Marmoush tendría cláusula de £60m en Tottenham al evitar el descenso",
+        "caption": "Omar Marmoush, delantero del Tottenham, tiene cláusula de £60m condicionada a la permanencia. La única condición es que Tottenham se salve del descenso, pero Marmoush deberá ganarse la confianza de la afición para justificar los £50m más £10m en add-ons.",
+        "visual_subject": "Omar Marmoush",
+        "personas": [
+          "Omar Marmoush"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Manchester City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "London"
+      }
+    },
+    "4007f6b7282acdc4b5932f6a": {
+      "at": 1797562823,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Palmeiras cayó en semis de la Intercontinental y sumó frustración sudamericana",
+        "caption": "Palmeiras cayó en semis de la Intercontinental y sumó frustración sudamericana, según ESPN. El conjunto brasileño se quedó sin final en el torneo que define al campeón mundial.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Intercontinental"
+        ],
+        "ciudad": []
+      }
+    },
+    "8c34525d0b39234091be431b": {
+      "at": 1797562932,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "América de Cali jugará la Libertadores 2027 fase 2 por Santa Fe",
+        "caption": "América de Cali jugará la fase 2 de la Libertadores 2027 por el título de Santa Fe. ESPN confirmó la noticia y el equipo caleño vuelve al torneo continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "América de Cali",
+          "Santa Fe"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
