@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-18T11:55:19.203737+00:00",
+  "checked_at_utc": "2026-12-18T11:57:16.086165+00:00",
   "local_hour": 8,
-  "community_replies": "waiting",
+  "community_replies": "no_match",
   "statuses": {
     "published": 934,
     "draft": 252,
@@ -10,9 +10,9 @@
     "publish_error": 38,
     "duplicate": 197
   },
-  "fresh_candidates": 281,
-  "queued_new": 1,
-  "ai_generated": 1,
+  "fresh_candidates": 280,
+  "queued_new": 0,
+  "ai_generated": 0,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 0,
@@ -61,15 +61,15 @@
         "demoted": false
       },
       "groq": {
-        "attempts": 61,
+        "attempts": 62,
         "success": 9,
-        "failures": 24,
+        "failures": 25,
         "avg_latency_ms": 3063,
         "avg_readability": 98.3,
         "rejections": 28,
-        "last_error": "content_rejected",
-        "recent_availability": 0.27,
-        "circuit_open": false,
+        "last_error": "http_429",
+        "recent_availability": 0.26,
+        "circuit_open": true,
         "demoted": false
       },
       "nvidia": {
