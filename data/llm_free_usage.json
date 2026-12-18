@@ -2,8 +2,8 @@
   "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
-      "success": 12,
+      "attempts": 33,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3770,
@@ -17,7 +17,10 @@
         3336,
         3769,
         2560,
-        2688
+        2688,
+        2373,
+        2973,
+        2976
       ],
       "quality": [
         100,
@@ -31,9 +34,12 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -154,10 +160,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -192,6 +194,10 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -281,91 +287,6 @@
     }
   },
   "cache": {
-    "dc8d9a1acf591f195f607427": {
-      "at": 1797321330,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Trent Kone-Doherty abandona Liverpool buscando minutos y brilla en Noruega",
-        "caption": "Tras rechazar la renovación con Liverpool, Trent Kone-Doherty se consolidó en Molde FK con siete goles en su primera temporada. El extremo irlandés priorizó el fútbol profesional sobre la academia, logrando una participación de gol cada 100 minutos.",
-        "visual_subject": "Trent Kone-Doherty",
-        "personas": [
-          "Trent Kone-Doherty",
-          "Arne Slot",
-          "Mohamed Salah",
-          "Florian Wirtz",
-          "Cody Gakpo",
-          "Rio Ngumoha",
-          "Federico Chiesa",
-          "Victor Munoz",
-          "Bradley Barcola",
-          "Erling Haaland",
-          "Ole Gunnar Solskjaer"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Molde FK",
-          "Red Bull Salzburg",
-          "Manchester United"
-        ],
-        "competicion": [
-          "FA Cup",
-          "Eliteserien"
-        ],
-        "ciudad": [
-          "Derry",
-          "Liverpool",
-          "Molde"
-        ]
-      }
-    },
-    "be155714f7ed9dedb18270cf": {
-      "at": 1797321707,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Max Verstappen logra 19 victorias",
-        "caption": "Max Verstappen consiguió 19 victorias en la temporada 2023, la más dominante en la historia de F1. Su porcentaje de triunfos también fue el mejor, según Motorsport F1. Esta temporada de Verstappen se destaca por su alto rendimiento",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
-    "8e8b6d70644317b845b7896f": {
-      "at": 1797322149,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Romano descarta venta de McTominay en enero",
-        "caption": "Scott McTominay no dejará Napoli en enero, según Fabrizio Romano. El medio italiano asegura que Napoli ofrecerá un nuevo contrato al jugador escocés, que está bajo contrato hasta 2028. Manchester United y otros clubes han mostrado interés en el jugador, pero Napoli quiere retenerlo.",
-        "visual_subject": "Scott McTominay",
-        "personas": [
-          "Scott McTominay",
-          "Fabrizio Romano",
-          "Giovanni Scotto"
-        ],
-        "clubes": [
-          "Napoli",
-          "Manchester United",
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Serie A",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Naples",
-          "Manchester"
-        ]
-      }
-    },
     "0780227e937b0b22ec5fce0b": {
       "at": 1797323126,
       "provider": "groq",
@@ -4941,6 +4862,62 @@
         "competicion": [
           "Carabao Cup"
         ],
+        "ciudad": []
+      }
+    },
+    "bf4ade95368781e4b1270759": {
+      "at": 1797553337,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Olé informa sobre refuerzos en la Liga Profesional",
+        "caption": "Los equipos de Primera empiezan a delinear sus planteles con los primeros refuerzos y bajas, según Olé Argentina. Los hinchas pueden ver los movimientos club por club o filtrar la data de su equipo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": []
+      }
+    },
+    "8749b2081d9341b84ff32ff1": {
+      "at": 1797553340,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Orsi y Gomez regresan a Platense",
+        "caption": "La dupla Orsi - Gomez vuelve al Calamar luego de su salida en 2025, con el objetivo de disputar la Copa Libertadores. Su regreso se considera un refuerzo importante para el equipo.",
+        "visual_subject": "Orsi y Gomez",
+        "personas": [
+          "Orsi",
+          "Gomez"
+        ],
+        "clubes": [
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "8eccb6102d3d99f0a1f278a5": {
+      "at": 1797553343,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lewandowski quiere ayudar a Bayern",
+        "caption": "Robert Lewandowski expresó su deseo de regresar a Bayern Munich para ayudar a solucionar la crisis de lesiones. El delantero del Chicago Fire se muestra dispuesto a colaborar con su ex equipo en este momento difícil. La crisis de lesiones en Bayern ha generado preocupación entre los hinchas y el plantel.",
+        "visual_subject": "Robert Lewandowski",
+        "personas": [
+          "Robert Lewandowski"
+        ],
+        "clubes": [
+          "Chicago Fire",
+          "Bayern Munich"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
