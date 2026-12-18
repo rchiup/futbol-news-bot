@@ -2,8 +2,8 @@
   "date_utc": "2026-12-18",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 10,
+      "attempts": 21,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3770,
@@ -15,7 +15,8 @@
         5008,
         4039,
         3336,
-        3769
+        3769,
+        2560
       ],
       "quality": [
         100,
@@ -27,27 +28,31 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 3,
-      "failures": 0,
+      "attempts": 10,
+      "success": 4,
+      "failures": 1,
       "latencies_ms": [
         1020,
         771,
-        757
+        757,
+        825
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 3,
-      "last_error": "content_rejected"
+      "rejections": 5,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
@@ -102,10 +107,6 @@
       "recent": [
         "ok",
         "ok",
-        "rej",
-        "err",
-        "ok",
-        "ok",
         "ok",
         "err",
         "err",
@@ -139,19 +140,18 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -183,6 +183,11 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
         "ok",
         "rej",
         "rej"
@@ -274,61 +279,6 @@
     }
   },
   "cache": {
-    "5678950beb714c39bb6ae51e": {
-      "at": 1797299113,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Guillermo Francella narra documental sobre Mundial 2026",
-        "caption": "Guillermo Francella es el narrador de 'Cuando el mundo se detiene', un documental que repasa el Mundial 2026 con testimonios de fanáticos de distintos países. Se estrena el 18 de diciembre en Disney+ y muestra el impacto de la competencia más allá de lo deportivo.",
-        "visual_subject": "Guillermo Francella",
-        "personas": [
-          "Guillermo Francella"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2026"
-        ],
-        "ciudad": []
-      }
-    },
-    "33b96adeaa872e9f5b0fa632": {
-      "at": 1797318919,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Isak bajo la lupa: Liverpool paga £125m y sigue sin marcar",
-        "caption": "Alexander Isak lleva 409 minutos sin anotar en Premier League y los aficionados del Liverpool ya cuestionan su inversión de £125 millones. El delantero ha empezado 14 de 15 partidos, pero ha jugado menos minutos que cinco compañeros y sus ocasiones contra Leeds y Chelsea fueron en vano.",
-        "visual_subject": "Alexander Isak",
-        "personas": [
-          "Alexander Isak",
-          "Andoni Iraola",
-          "Arne Slot",
-          "Micky van de Ven"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle United",
-          "Leeds United",
-          "Chelsea",
-          "Manchester United",
-          "Everton",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Newcastle",
-          "Leeds",
-          "Manchester",
-          "Everton",
-          "Sunderland",
-          "Chelsea"
-        ]
-      }
-    },
     "a587b4bf451d16078c3f0b66": {
       "at": 1797320353,
       "provider": "cloudflare",
@@ -4964,6 +4914,42 @@
           "Trofeo de Campeones",
           "Liga de Córdoba"
         ],
+        "ciudad": []
+      }
+    },
+    "b8d26cd7e2efe1f6664be9ea": {
+      "at": 1797552420,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Independiente cierra el ciclo de Unidad CAI tras una gestión desastrosa",
+        "caption": "Luciano Nakis asumió la conducción de Independiente y puso fin al mandato de Unidad CAI. La gestión saliente dejó al club de Avellaneda en terapia intensiva tras años marcados por la improvisación, las malas decisiones y la negligencia dirigencial.",
+        "visual_subject": "Luciano Nakis",
+        "personas": [
+          "Luciano Nakis"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": null,
+        "ciudad": "Avellaneda"
+      }
+    },
+    "ceda135d781c90f3eb3a37c0": {
+      "at": 1797552425,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Luciano Nakis asume la presidencia de Independiente",
+        "caption": "Luciano Nakis inició sus funciones como presidente de Independiente con un acto en el Estadio Libertadores de América, tras una elección récord en el club. Nakis asume el cargo con el desafío de liderar al equipo en este nuevo período.",
+        "visual_subject": "Luciano Nakis",
+        "personas": [
+          "Luciano Nakis"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
