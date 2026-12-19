@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 33,
-      "success": 9,
+      "attempts": 34,
+      "success": 10,
       "failures": 9,
       "latencies_ms": [
         106006,
@@ -85,7 +85,8 @@
         147886,
         284640,
         86423,
-        150415
+        150415,
+        160047
       ],
       "quality": [
         100,
@@ -96,7 +97,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 15,
       "last_error": "invalid_output",
@@ -302,7 +304,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -341,6 +342,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -386,26 +388,6 @@
     }
   },
   "cache": {
-    "ae19de8d37681304312ccc35": {
-      "at": 1797436528,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Skydance genera bronca al obligar suscripción para la Champions League",
-        "caption": "Skydance obligó a los hinchas a pagar otra suscripción para la Champions League. El contrato de £6 bn con la UEFA se verá en Paramount+, mientras TNT mantiene la Premier League y el Prem Rugby, obligando a los fans a costear £25,99 mensuales por TNT y £5,99 por Paramount+.",
-        "visual_subject": "Skydance",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Premier League",
-          "Prem Rugby",
-          "Champions League"
-        ],
-        "ciudad": [
-          "UK"
-        ]
-      }
-    },
     "08f222258124e0bfab92ed6b": {
       "at": 1797437065,
       "provider": "gemini",
@@ -4857,6 +4839,30 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "536fc10d3cea0d84213938d6": {
+      "at": 1797682919,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Warnock elogia a Lewis Hall y lo prefiere a Kerkez en Liverpool",
+        "caption": "Warnock, ex Liverpool, dice que Lewis Hall supera a Kerkez por consistencia en Newcastle. También advirtió que Kerkez presiona hasta derribar oponentes y necesita ser más tranquilo en los duelos.",
+        "visual_subject": "Lewis Hall",
+        "personas": [
+          "Stephen Warnock",
+          "Lewis Hall",
+          "Milos Kerkez"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Newcastle"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Liverpool",
+          "Newcastle"
+        ]
       }
     }
   }
