@@ -145,8 +145,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 21,
-      "success": 6,
+      "attempts": 22,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         1350,
@@ -154,7 +154,8 @@
         1948,
         2301,
         2366,
-        1748
+        1748,
+        1317
       ],
       "quality": [
         100,
@@ -162,6 +163,7 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 15,
@@ -172,7 +174,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -210,6 +211,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -394,26 +396,6 @@
     }
   },
   "cache": {
-    "19b517245ca5a54bba6c2976": {
-      "at": 1797439197,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Emelec despide a Leonel Rocco tras apenas nueve partidos dirigidos",
-        "caption": "Emelec oficializó la salida de Leonel Rocco y su cuerpo técnico tras una gestión breve. El entrenador uruguayo, con pasado en Boca, no pudo consolidar su proyecto en su primera experiencia internacional y dejó al club sin DT.",
-        "visual_subject": "Leonel Rocco",
-        "personas": [
-          "Leonel Rocco",
-          "Cristian Nasuti"
-        ],
-        "clubes": [
-          "Emelec",
-          "Boca"
-        ],
-        "competicion": "Liga ecuatoriana",
-        "ciudad": "Guayaquil"
-      }
-    },
     "09becf0cdbf12afb956345f0": {
       "at": 1797439560,
       "provider": "gemini",
@@ -4863,6 +4845,27 @@
         "ciudad": [
           "Osijek"
         ]
+      }
+    },
+    "303c819ab33dd85bee81670a": {
+      "at": 1797690571,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Muller y ex Boca coronan a Vancouver Whitecaps en MLS",
+        "caption": "Muller y el ex Boca guiaron al Vancouver Whitecaps a su primer título de la MLS. El equipo venció a New England Revolution en la final, convirtiéndose en el segundo club canadiense en alzarse con el trofeo, según informó Olé Argentina.",
+        "visual_subject": "Muller",
+        "personas": [
+          "Muller"
+        ],
+        "clubes": [
+          "Vancouver Whitecaps",
+          "New England Revolution"
+        ],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": []
       }
     }
   }
