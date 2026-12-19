@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 73,
-      "success": 19,
-      "failures": 1,
+      "attempts": 75,
+      "success": 20,
+      "failures": 2,
       "latencies_ms": [
         1350,
         3217,
@@ -167,7 +167,8 @@
         3552,
         2236,
         1926,
-        1712
+        1712,
+        2877
       ],
       "quality": [
         100,
@@ -188,11 +189,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 53,
       "last_error": "http_429",
-      "blocked_until_utc": 1797710050
+      "blocked_until_utc": 1797711046
     }
   },
   "last_success": "groq",
@@ -200,8 +202,6 @@
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -238,10 +238,12 @@
         "rej",
         "rej",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797710050
+      "open_until_utc": 1797711046
     },
     "gemini": {
       "recent": [
@@ -421,22 +423,6 @@
     }
   },
   "cache": {
-    "50ea2dbe55aeb43704744125": {
-      "at": 1797450015,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mundial M20 2027 define nuevo formato y camino para Los Pumitas",
-        "caption": "Los Pumitas iniciarán el Mundial M20 2027 bajo el nuevo formato de eliminación directa desde octavos, con la primera fecha el 25 de junio en Georgia. El calendario les obliga a enfrentar a Irlanda en el debut, definiendo su ruta en la competición.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial M20 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "61a0a4dd2de4de2044a0423e": {
       "at": 1797451306,
       "provider": "groq",
@@ -4972,6 +4958,27 @@
         ],
         "competicion": "Women's Super League",
         "ciudad": "Brighton"
+      }
+    },
+    "db69dfd86029a705751467f8": {
+      "at": 1797710132,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nico Paz protagoniza empate 1-1 ante Milan",
+        "caption": "Nico Paz anotó el tanto que dio el 1-1 a su equipo ante el Milan y se quedó como protagonista en la Serie A. Tras el gol cruzó la pelota con el arquero Maignan en la reanudación, avivando la discusión sobre la defensa del Milan.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz",
+          "Maignan"
+        ],
+        "clubes": [
+          "Milan"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": []
       }
     }
   }
