@@ -145,8 +145,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 45,
-      "success": 12,
+      "attempts": 47,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         1350,
@@ -160,7 +160,9 @@
         2188,
         2024,
         1690,
-        2260
+        2260,
+        1877,
+        3090
       ],
       "quality": [
         100,
@@ -168,6 +170,8 @@
         85,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -187,8 +191,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -223,6 +225,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -406,64 +410,6 @@
     }
   },
   "cache": {
-    "a15df3f49b80b952988564bf": {
-      "at": 1797445973,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ferran Torres repite con PSG la Intercontinental en Doha",
-        "caption": "Ferran Torres volvió a brillar y llevó al PSG a retener la Intercontinental Cup tras vencer a Mamelodi Sundowns en Doha. El triunfo, conseguido en la última jornada del torneo, consolida al plantel parisino como favorito y aviva la discusión entre hinchas sobre el nivel del fútbol sudafricano frente a la élite europea.",
-        "visual_subject": "Ferran Torres",
-        "personas": [
-          "Ferran Torres"
-        ],
-        "clubes": [
-          "Paris Saint-Germain",
-          "Mamelodi Sundowns"
-        ],
-        "competicion": [
-          "Intercontinental Cup"
-        ],
-        "ciudad": [
-          "Doha"
-        ]
-      }
-    },
-    "7af3a463103adb909b8dac67": {
-      "at": 1797446512,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "La Champions League femenina define su fase de grupos esta tarde",
-        "caption": "La fase de grupos de la Champions League femenina llega a su cierre con nueve partidos decisivos. Equipos como Barcelona, Chelsea y Arsenal buscan consolidar sus posiciones en la tabla para avanzar a la siguiente instancia del torneo continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Bayern Munich",
-          "Barcelona",
-          "HB Køge",
-          "Benfica",
-          "Inter",
-          "Arsenal",
-          "Leuven",
-          "Chelsea",
-          "Manchester City",
-          "Austria Wien",
-          "OL Lyonnes",
-          "Häcken",
-          "Paris Saint-Germain",
-          "Juventus",
-          "Roma",
-          "Real Madrid",
-          "Servette",
-          "Paris FC"
-        ],
-        "competicion": [
-          "Women's Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "70e1f91274115fef54461c10": {
       "at": 1797446609,
       "provider": "groq",
@@ -4877,6 +4823,60 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1b90365f04095fda99bd24d2": {
+      "at": 1797700537,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Carlos Palacios a Colo Colo desata debate en Chile",
+        "caption": "Carlos Palacios, de Boca, se perfila para sumarse a Colo Colo y la prensa chilena ya se divide. Mientras algunos lo ven como refuerzo clave, otros cuestionan su adaptación al estilo de la liga local, según Olé Argentina.",
+        "visual_subject": "Carlos Palacios",
+        "personas": [
+          "Carlos Palacios"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Colo Colo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "82f1618025b0025d21f065d5": {
+      "at": 1797700540,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papélón de QPR: Pierce Charles regala victoria a Wrexham",
+        "caption": "Pierce Charles, arquero de QPR, estuvo fuera de su línea en dos oportunidades clave que permitieron a Issa Kaboré y Kieffer Moore anotar y sellar el 2‑1 de Wrexham. El error del guardameta, señalado por el resumen de ESPN, desató la bronca de la hinchada rojiblanca y dejó a QPR sin sumar puntos en su última sexta jornada.",
+        "visual_subject": "Pierce Charles",
+        "personas": [
+          "Pierce Charles",
+          "Issa Kaboré",
+          "Kieffer Moore",
+          "Ilias Chair",
+          "Rumarn Burrell",
+          "Ben Whiteman",
+          "George Thomason",
+          "Nathan Broadhead",
+          "Jacques Ekomie",
+          "Callum Doyle",
+          "Richard Kone",
+          "Harvey Vale",
+          "Ronnie Edwards",
+          "George Dobson"
+        ],
+        "clubes": [
+          "Wrexham",
+          "QPR",
+          "Rangers",
+          "Bolton",
+          "Marseille"
+        ],
+        "competicion": "Championship",
+        "ciudad": "Wrexham"
       }
     }
   }
