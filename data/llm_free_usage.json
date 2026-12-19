@@ -89,8 +89,8 @@
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 14,
-      "success": 8,
+      "attempts": 15,
+      "success": 9,
       "failures": 4,
       "latencies_ms": [
         1061,
@@ -100,9 +100,11 @@
         987,
         1378,
         1286,
-        748
+        748,
+        961
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -117,7 +119,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -169,7 +171,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -206,7 +207,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -343,23 +345,6 @@
     }
   },
   "cache": {
-    "677ade40ec7a390ac20a8aeb": {
-      "at": 1797427304,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jannik Sinner busca relación con modelo",
-        "caption": "Jannik Sinner, tenista italiano, fue vinculado con la modelo Alice Magelli, a pesar de que ella ya tiene pareja, según Infobae Deportes. A Sinner le gustaría algo más que una amistad con Magelli, dice la fuente. Sinner se recupera de una lesión que lo alejó del circuito ATP.",
-        "visual_subject": "Jannik Sinner",
-        "personas": [
-          "Jannik Sinner",
-          "Alice Magelli"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "50090f503c5b07d564e098a5": {
       "at": 1797427651,
       "provider": "cloudflare",
@@ -4818,6 +4803,24 @@
         "ciudad": [
           "Córdoba"
         ]
+      }
+    },
+    "1c71d51bb22e3de8cd6f3e86": {
+      "at": 1797647611,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Vincent Kompany destaca el cierre de año de Bayern Munich tras dificultades",
+        "caption": "Vincent Kompany aseguró que Bayern Munich merecía terminar el año con una victoria tras superar semanas de irregularidad en su rendimiento. El DT calificó el balance anual como sobresaliente pese a los altibajos que marcaron el último tramo del calendario.",
+        "visual_subject": "Vincent Kompany",
+        "personas": [
+          "Vincent Kompany"
+        ],
+        "clubes": [
+          "Bayern Munich"
+        ],
+        "competicion": "Bundesliga",
+        "ciudad": "Munich"
       }
     }
   }
