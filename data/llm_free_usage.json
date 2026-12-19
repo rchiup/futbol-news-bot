@@ -2,8 +2,8 @@
   "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 16,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3563,
@@ -11,7 +11,12 @@
         2902,
         2109,
         2973,
-        2523
+        2523,
+        1998,
+        2904,
+        2801,
+        2329,
+        2701
       ],
       "quality": [
         100,
@@ -19,19 +24,28 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 0,
+      "attempts": 5,
+      "success": 1,
       "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 1,
-      "last_error": "invalid_output",
+      "latencies_ms": [
+        106006
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -146,14 +160,6 @@
         "rej",
         "ok",
         "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -182,6 +188,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -189,9 +203,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -228,9 +239,12 @@
         "ok",
         "ok",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -273,134 +287,6 @@
     }
   },
   "cache": {
-    "390815d8d063557e110d7a6f": {
-      "at": 1797372331,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester City humilla a Bradford 5-0 con Rulli titular",
-        "caption": "Rulli titular, Manchester City aplastó 5-0 a Bradford y avanza a semifinales. La ausencia de Enzo generó críticas por la rotación de la plantilla en la Carabao Cup, aunque la goleada subraya la brecha de nivel entre la Premier y la Tercera División inglesa.",
-        "visual_subject": "Rulli",
-        "personas": [
-          "Rulli",
-          "Enzo"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Bradford City"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "370b71cc6452da64a14ab022": {
-      "at": 1797375105,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Prince William critica normas financieras de la Premier League",
-        "caption": "Prince William, fan de Aston Villa, tildó ‘no aptas’ normas de la Premier. El príncipe explicó que la normativa obliga a Villa a vender a Jacob Ramsey a Newcastle por £40 millones, una ‘píldora amarga’ que, según él, margina a clubes fuera de la élite.",
-        "visual_subject": "Prince William",
-        "personas": [
-          "Prince William",
-          "Unai Emery",
-          "Jacob Ramsey"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Newcastle United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9ffa13191f179160d2db577a": {
-      "at": 1797375314,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Antonio Nusa elige al Arsenal y descarta al Chelsea",
-        "caption": "Antonio Nusa ha decidido que su próximo destino será el Arsenal, descartando al Chelsea. El extremo noruego, con 19 participaciones en goles en 21 partidos para el RB Leipzig, tiene un precio de 84 millones de libras que el club exige para enero, y el PSG también le sigue.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "RB Leipzig",
-          "Arsenal",
-          "Chelsea",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Bundesliga",
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "e04bd1413b1c6431f1f1e490": {
-      "at": 1797375813,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Se define último clasificado y argentinos suman seis cupos",
-        "caption": "La Sudamericana 2027 completa sus 44 clasificados y queda sin definir un cupo colombiano. Con seis equipos argentinos ya en fase de grupos, la distribución genera polémica entre hinchas que reclaman mayor equilibrio regional.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Sudamericana 2027"
-        ],
-        "ciudad": []
-      }
-    },
-    "5b5b0ef39b0360a94175290a": {
-      "at": 1797376771,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Facundo Campazzo falla el triple decisivo en derrota del Real Madrid",
-        "caption": "Facundo Campazzo lideró la remontada del Real Madrid ante Bayern Múnich, pero erró el lanzamiento final que sentenció la caída por un punto. Pese a su destacada actuación individual, el base argentino no pudo evitar el traspié del equipo merengue en la Euroliga.",
-        "visual_subject": "Facundo Campazzo",
-        "personas": [
-          "Facundo Campazzo",
-          "Gonzalo Corbalán"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Bayern Múnich",
-          "Valencia"
-        ],
-        "competicion": [
-          "Euroliga"
-        ],
-        "ciudad": []
-      }
-    },
-    "2363e59f768122bdbc9b01e1": {
-      "at": 1797378859,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal y Manchester United compiten por Alex Freeman",
-        "caption": "Arsenal y Manchester United siguen de cerca al defensa Alex Freeman, según informes de ESPN. El lateral de la selección estadounidense estaría en la mira de ambos clubes de la Premier League, lo que intensifica la carrera por reforzar sus defensas antes del próximo mercado.",
-        "visual_subject": "Alex Freeman",
-        "personas": [
-          "Alex Freeman"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7a6d5f9461d5b06591c06b5d": {
       "at": 1797378862,
       "provider": "groq",
@@ -4769,6 +4655,129 @@
         "competicion": [
           "Trofeo de Campeones"
         ],
+        "ciudad": []
+      }
+    },
+    "1d00065fce5655ad2a9a2052": {
+      "at": 1797639409,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River recuerda a sus campeones",
+        "caption": "River recordó a los 11 campeones del mundo con vínculo en el club, a cuatro años de la consagración en Qatar. El club celebró a sus jugadores que han ganado el título mundial.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "92ff1aaa4b57f76e08e27fb4": {
+      "at": 1797639412,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pellegrino se aleja de Racing",
+        "caption": "Matías Pellegrino, extremo de Vélez, tiene muchas chances de irse al fútbol del exterior, según Olé Argentina. Esto descarta su posible llegada a Racing, que ya había perdido a Pavón.",
+        "visual_subject": "Matías Pellegrino",
+        "personas": [
+          "Matías Pellegrino"
+        ],
+        "clubes": [
+          "Racing",
+          "Vélez",
+          "Talleres"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1328dd596515f9ca7c61bbff": {
+      "at": 1797639415,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gustavo Álvarez se impone como opción para Independiente",
+        "caption": "Gustavo Álvarez, DT de Liga de Quito, impresionó en reunión con Independiente. Su candidatura se fortalece ante el ultimátum al entrenador Nico Diez.",
+        "visual_subject": "Gustavo Álvarez",
+        "personas": [
+          "Gustavo Álvarez",
+          "Nico Diez"
+        ],
+        "clubes": [
+          "Independiente",
+          "Liga de Quito",
+          "Argentinos",
+          "San Lorenzo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8ac5e01c62a78abbefe57ee0": {
+      "at": 1797639523,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Carlos Tevez le tiró un palito a River por Sudamericana y Clausura",
+        "caption": "Carlos Tevez le tiró un palito a River por la Sudamericana y el Clausura. Di Carlo instaló la discusión sobre el logro de Boca en 2026 y el de River, y Carlos Tevez respondió con su sello ácido.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez",
+          "Di Carlo"
+        ],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Sudamericana",
+          "Clausura"
+        ],
+        "ciudad": []
+      }
+    },
+    "9f93058dc24b0b85aa7dc1af": {
+      "at": 1797639526,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Artime advierte que River llega cansado",
+        "caption": "Artime, presidente de Belgrano, destacó la preparación de su equipo y advirtió sobre el desgaste físico de River, según Olé Argentina. Luifa había palpitado la final del Trofeo de Campeones.",
+        "visual_subject": "Artime",
+        "personas": [
+          "Artime",
+          "Luifa"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "ec6996d0dd0d50a6338b604d": {
+      "at": 1797639622,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Julián Álvarez en duda para el partido contra Celta",
+        "caption": "Julián Álvarez puede perderse el partido de este sábado contra Celta de Vigo, su escasez de goles en 18 partidos lo pone bajo observación, según La Nación Deportes, y hay rumores de un posible pase a Chelsea",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético",
+          "Celta de Vigo",
+          "Chelsea"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
