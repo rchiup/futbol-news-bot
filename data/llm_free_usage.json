@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 75,
-      "success": 20,
-      "failures": 2,
+      "attempts": 77,
+      "success": 21,
+      "failures": 3,
       "latencies_ms": [
         1350,
         3217,
@@ -168,7 +168,8 @@
         2236,
         1926,
         1712,
-        2877
+        2877,
+        1910
       ],
       "quality": [
         100,
@@ -190,19 +191,18 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 53,
       "last_error": "http_429",
-      "blocked_until_utc": 1797711046
+      "blocked_until_utc": 1797712016
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -240,10 +240,12 @@
         "rej",
         "err",
         "ok",
+        "err",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797711046
+      "open_until_utc": 1797712016
     },
     "gemini": {
       "recent": [
@@ -423,27 +425,6 @@
     }
   },
   "cache": {
-    "61a0a4dd2de4de2044a0423e": {
-      "at": 1797451306,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG supera a River y deja atrás a Independiente en ranking mundial",
-        "caption": "El Paris Saint‑Germain alcanzó su segundo título mundial tras vencer a Mamelodi Sundowns y, con ello, superó a River Plate en el ranking de clubes campeones del mundo, quedando detrás solo de Independiente. El club francés ahora comparte la segunda posición con el Rojo, mientras el Millonario mantiene un solo campeonato.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "PSG",
-          "Independiente",
-          "River",
-          "Mamelodi Sundowns"
-        ],
-        "competicion": [
-          "Copa Intercontinental 2026"
-        ],
-        "ciudad": []
-      }
-    },
     "7f9068bee04264266556d7ae": {
       "at": 1797452282,
       "provider": "groq",
@@ -4979,6 +4960,30 @@
           "Serie A"
         ],
         "ciudad": []
+      }
+    },
+    "72278b756c9fceba2a623100": {
+      "at": 1797711093,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Demichelis triunfa y le da 2-0 a Dortmund",
+        "caption": "Demichelis, técnico del Leipzig, dirigió la victoria 2-0 sobre el Borussia Dortmund en la Bundesliga. El conjunto de \"Micho\" cerró 2026 con tres puntos, mientras el Dortmund llegaba como líder del torneo, avivando la pelea por el título.",
+        "visual_subject": "Demichelis",
+        "personas": [
+          "Demichelis"
+        ],
+        "clubes": [
+          "Leipzig",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Bundesliga"
+        ],
+        "ciudad": [
+          "Leipzig",
+          "Dortmund"
+        ]
       }
     }
   }
