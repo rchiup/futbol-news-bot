@@ -145,8 +145,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 53,
-      "success": 17,
+      "attempts": 55,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         1350,
@@ -165,7 +165,9 @@
         3090,
         4143,
         3552,
-        2236
+        2236,
+        1926,
+        1712
       ],
       "quality": [
         100,
@@ -173,6 +175,8 @@
         85,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -194,8 +198,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -233,7 +235,9 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -416,44 +420,6 @@
     }
   },
   "cache": {
-    "3dbebcc3a2b07ff2a6ead6a4": {
-      "at": 1797449865,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Independiente apunta a histórico volante como DT",
-        "caption": "Independiente baraja a un histórico volante como DT tras la salida anunciada de Carlos Matheu a Banfield. La nueva directiva cree que su experiencia en la cancha podría revitalizar al plantel, aunque todavía no se ha definido quién será el técnico.",
-        "visual_subject": "Carlos Matheu",
-        "personas": [
-          "Carlos Matheu"
-        ],
-        "clubes": [
-          "Independiente",
-          "Banfield"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "6d2c9ed4105af46ec3c243db": {
-      "at": 1797450012,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tevez respalda a posible refuerzo de Boca",
-        "caption": "Carlos Tevez dio el visto bueno a uno de los nombres que Boca tiene en la lista de refuerzos, calificándolo de “calidad y personalidad”. El exdelantero, que se metió en el mercado de pases xeneiza, avala al jugador que podría sumar al plantel de Arruabarrena, lo que aviva la discusión entre la hinchada sobre la necesidad de reforzar la delantera.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Tevez",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "50ea2dbe55aeb43704744125": {
       "at": 1797450015,
       "provider": "groq",
@@ -4967,6 +4933,44 @@
           "Serie A"
         ],
         "ciudad": []
+      }
+    },
+    "271d6cada7283754a9e0c0e0": {
+      "at": 1797705927,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Racing sin técnico y espera a Barros Schelotto, salida de Vélez pendiente",
+        "caption": "Racing sigue sin DT y aguarda a Guillermo Barros Schelotto, cuyo pase de Vélez aún no está cerrado. El club espera resolverlo antes de la Navidad para presentarlo en la Academia y que tome las riendas en la pretemporada del nuevo predio de Ezeiza.",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing",
+          "Vélez"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Ezeiza"
+        ]
+      }
+    },
+    "3705b871a5196fad0907b43e": {
+      "at": 1797705929,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chelsea extiende su racha invicta con victoria 2-1 ante Brighton",
+        "caption": "Chelsea venció 2-1 a Brighton & Hove Albion en la visita y amplió su racha invicta a 21 partidos, manteniéndose líder de la WSL de cara al receso invernal. El gol de la victoria llegó en el minuto 78 y consolidó la posición del plantel azul.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Brighton & Hove Albion"
+        ],
+        "competicion": "Women's Super League",
+        "ciudad": "Brighton"
       }
     }
   }
