@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 32,
-      "success": 8,
+      "attempts": 33,
+      "success": 9,
       "failures": 9,
       "latencies_ms": [
         106006,
@@ -84,7 +84,8 @@
         21630,
         147886,
         284640,
-        86423
+        86423,
+        150415
       ],
       "quality": [
         100,
@@ -94,6 +95,7 @@
         100,
         100,
         100,
+        85,
         85
       ],
       "rejections": 15,
@@ -300,7 +302,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "rej",
@@ -339,9 +340,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -384,24 +386,6 @@
     }
   },
   "cache": {
-    "25940921b0870080debf1e27": {
-      "at": 1797435608,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papellón de Franco Colapinto: The Race lo nombra peor de 2026",
-        "caption": "Franco Colapinto fue señalado por The Race como peor piloto de 2026. El ranking, publicado en el sitio especializado The Race, lo coloca entre los cinco últimos del listado, lo que alimenta la polémica entre la hinchada argentina que exige mejores resultados y pone en duda su futuro en la máxima categoría.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
     "ae19de8d37681304312ccc35": {
       "at": 1797436528,
       "provider": "groq",
@@ -4849,6 +4833,28 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "0b7ef1fa86a5686af3e460f4": {
+      "at": 1797682472,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Verstappen le puso una regla a Tom Hart: no imitar a Lambiase",
+        "caption": "Max Verstappen tiene una regla inquebrantable para Tom Hart, su nuevo ingeniero de carrera en Red Bull de cara a 2027: que no intente imitar a Gianpiero Lambiase. Lo largó en el podcast «Talking Bull» de Red Bull, en su última intervención conjunta tras la confirmación de la escudería, según Motorsport. Sustituir a Lambiase, la voz más carismática del muro de boxes de la Fórmula 1, no será tarea fácil, y Hart es quien asume el reemplazo.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Tom Hart",
+          "Gianpiero Lambiase"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "Fórmula 1"
         ],
         "ciudad": []
       }
