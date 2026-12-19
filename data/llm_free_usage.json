@@ -73,13 +73,15 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 11,
-      "success": 1,
+      "attempts": 12,
+      "success": 2,
       "failures": 3,
       "latencies_ms": [
-        106006
+        106006,
+        77807
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 7,
@@ -87,8 +89,8 @@
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 12,
-      "success": 7,
+      "attempts": 14,
+      "success": 8,
       "failures": 4,
       "latencies_ms": [
         1061,
@@ -97,7 +99,8 @@
         914,
         987,
         1378,
-        1286
+        1286,
+        748
       ],
       "quality": [
         100,
@@ -106,14 +109,15 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 1,
-      "last_error": "invalid_output",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -163,8 +167,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -202,7 +204,9 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -267,7 +271,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -294,9 +297,10 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -339,51 +343,6 @@
     }
   },
   "cache": {
-    "1058b9e620750ed8640dd437": {
-      "at": 1797425735,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River puede chocar con Boca",
-        "caption": "Si River vence a Belgrano, jugará dos definiciones oficiales contra Boca, que ya aseguró su presencia en ambos certámenes tras consagrarse en la Copa Argentina y liderar la tabla anual, según Clarín Deportes. La chance de River se decide este sábado.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
-    "6073a21dc77f24b09c2d84eb": {
-      "at": 1797426460,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme busca reforzar cinco puestos en Boca",
-        "caption": "Juan Román Riquelme y Rodolfo Arruabarrena definieron la hoja de ruta para la próxima temporada, apuntando a nombres como Francisco Álvarez y Matías Galarza. El Xeneize busca mantener la base titular para la Copa Libertadores.",
-        "visual_subject": "Juan Román Riquelme",
-        "personas": [
-          "Juan Román Riquelme",
-          "Rodolfo Arruabarrena",
-          "Francisco Álvarez",
-          "Matías Galarza",
-          "Tiago Palacios"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "677ade40ec7a390ac20a8aeb": {
       "at": 1797427304,
       "provider": "cloudflare",
@@ -4815,6 +4774,50 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4dad9069e725513dca9135c2": {
+      "at": 1797647243,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Hinchas de Belgrano realizan banderazo previo a la final con River",
+        "caption": "La hinchada de Belgrano se reunió en el Gigante de Alberdi para alentar al plantel de Ricardo Zielinski antes del Trofeo de Campeones. El evento incluyó un homenaje especial a los campeones del Regional de 1986.",
+        "visual_subject": "Ricardo Zielinski",
+        "personas": [
+          "Ricardo Zielinski"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": "Trofeo de Campeones",
+        "ciudad": "Córdoba"
+      }
+    },
+    "f25278192e1734ae11fd4116": {
+      "at": 1797647322,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River festeja antes de la final y la hinchada exige a Tagliafico",
+        "caption": "River llegó a Córdoba para la final y la hinchada pidió a Tagliafico. El plantel de Ponzio viajó con 28 jugadores, incluido Montiel, mientras los fanáticos aprueban la llegada del lateral para 2027.",
+        "visual_subject": "Nicolás Tagliafico",
+        "personas": [
+          "Leonardo Ponzio",
+          "Gonzalo Montiel",
+          "Nicolás Tagliafico"
+        ],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
