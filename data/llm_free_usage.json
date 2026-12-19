@@ -2,12 +2,10 @@
   "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
-      "success": 39,
+      "attempts": 57,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        2329,
-        2701,
         2110,
         4713,
         3720,
@@ -35,11 +33,11 @@
         5542,
         3282,
         2367,
-        2874
+        2874,
+        2841,
+        2707
       ],
       "quality": [
-        100,
-        100,
         100,
         100,
         100,
@@ -65,6 +63,8 @@
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100
@@ -113,7 +113,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -209,8 +209,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -248,7 +246,9 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -339,45 +339,6 @@
     }
   },
   "cache": {
-    "157c252859cc0cf6c327ebde": {
-      "at": 1797421027,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme habló de refuerzos y reelección",
-        "caption": "Riquelme confirmó que su continuidad en Boca dependerá de la voluntad de los hinchas, habló del mercado de pases y evitó polemizar con el titular de River, según Infobae Deportes. La decisión sobre su reelección será tomada por los hinchas.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4c9bb85c7d45a76ba14f05c7": {
-      "at": 1797421030,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Weghorst es el peor fichaje de enero de Burnley",
-        "caption": "Wout Weghorst anotó solo dos goles en 22 partidos con Burnley, quien lo compró por £12m. Su rendimiento fue tan pobre que incluso fue coronado como el 'peor jugador' de la historia de Manchester United, club donde hizo algunas de las apariciones más destacadas de su carrera en la Premier League.",
-        "visual_subject": "Wout Weghorst",
-        "personas": [
-          "Wout Weghorst"
-        ],
-        "clubes": [
-          "Burnley",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ceb0ee917eac2fc2c64082cd": {
       "at": 1797423338,
       "provider": "cloudflare",
@@ -4817,6 +4778,45 @@
         ],
         "ciudad": [
           "Mendoza"
+        ]
+      }
+    },
+    "7fcee759ca1edbb8f92f7e61": {
+      "at": 1797640700,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Aldabo podría ser la primera salida de Independiente",
+        "caption": "El extremo uruguayo Abaldo es buscado por el fútbol europeo y podría partir a préstamo con obligación de compra, según Olé Argentina. Desde Independiente hay optimismo en concretar la salida.",
+        "visual_subject": "Aldabo",
+        "personas": [
+          "Aldabo"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4c807c7e835b667591bc79f8": {
+      "at": 1797640703,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Koepka y Stenson vuelven a jugar en PNC Championship",
+        "caption": "Brooks Koepka y Henrik Stenson, ex jugadores de LIV Golf, se suman al PNC Championship en Orlando, un evento de 36 hoyos para campeones de majors y ganadores del Players Championship con sus hijos o padres. La incorporación de estos dos jugadores destaca en el campo de 20 equipos.",
+        "visual_subject": "Brooks Koepka",
+        "personas": [
+          "Brooks Koepka",
+          "Henrik Stenson"
+        ],
+        "clubes": [],
+        "competicion": [
+          "PNC Championship"
+        ],
+        "ciudad": [
+          "Orlando"
         ]
       }
     }
