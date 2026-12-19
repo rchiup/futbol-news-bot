@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 31,
+      "attempts": 32,
       "success": 8,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         106006,
         77807,
@@ -97,7 +97,7 @@
         85
       ],
       "rejections": 15,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -141,7 +141,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -154,7 +154,7 @@
         100,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     }
   },
@@ -162,7 +162,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "rej",
@@ -201,7 +200,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -301,7 +301,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -339,9 +338,10 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
