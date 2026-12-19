@@ -2,8 +2,8 @@
   "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 11,
+      "attempts": 24,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3563,
@@ -16,7 +16,12 @@
         2904,
         2801,
         2329,
-        2701
+        2701,
+        2110,
+        4713,
+        3720,
+        3383,
+        3311
       ],
       "quality": [
         100,
@@ -29,39 +34,48 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 5,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 5,
+      "attempts": 8,
       "success": 1,
-      "failures": 1,
+      "failures": 3,
       "latencies_ms": [
         106006
       ],
       "quality": [
         100
       ],
-      "rejections": 3,
-      "last_error": "content_rejected",
+      "rejections": 4,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
-      "failures": 0,
+      "attempts": 4,
+      "success": 2,
+      "failures": 1,
       "latencies_ms": [
-        1061
+        1061,
+        1501
       ],
       "quality": [
+        100,
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -112,9 +126,6 @@
     "gemini": {
       "recent": [
         "err",
-        "rej",
-        "err",
-        "err",
         "err",
         "rej",
         "ok",
@@ -150,6 +161,9 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "err",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -164,14 +178,6 @@
         "ok",
         "ok",
         "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -196,16 +202,21 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -242,9 +253,12 @@
         "err",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "err",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -287,130 +301,6 @@
     }
   },
   "cache": {
-    "7a6d5f9461d5b06591c06b5d": {
-      "at": 1797378862,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Zaragoza vandaliza bus del Barça antes de la Copa del Rey",
-        "caption": "Aficionados del Real Zaragoza destrozaron los cristales del autobús del Barcelona antes del partido. A pesar del acto, el conjunto catalán se impuso 3-0 en la Copa del Rey en el Ibercaja Estadio, lo que aviva el debate sobre la seguridad en encuentros de alta tensión.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Real Zaragoza"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": [
-          "Zaragoza"
-        ]
-      }
-    },
-    "98fe457ff52c2f05c812acb3": {
-      "at": 1797378866,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Man City prioriza la Carabao Cup sobre la Premier League",
-        "caption": "Manchester City aseguró su pase a semifinales de la Carabao Cup y afirmó que levantar el trofeo podría valer más que cualquier título de Premier League. La declaración ha encendido la polémica entre hinchas, que cuestionan si el club está relegando la liga.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Carabao Cup",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "331c26ca2465ca666a97e64f": {
-      "at": 1797379156,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River y Belgrano definen el Trofeo de Campeones 2026 en la final",
-        "caption": "River Plate y Belgrano se enfrentarán para decidir al campeón de la temporada tras conquistar el Torneo Clausura y el Apertura respectivamente. El encuentro reúne a los dos monarcas del año en una definición que pone en juego el título anual.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
-    "44b87f4f48bfbfb6bd215e45": {
-      "at": 1797379304,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y River se disputan a Francisco Álvarez",
-        "caption": "Francisco Álvarez es el defensor que busca Boca, ya presentó una oferta y busca quedarse con su ficha. River también lo había buscado, pero su propuesta anterior no prosperó, y ahora la situación económica del Bicho puede definir su futuro.",
-        "visual_subject": "Francisco Álvarez",
-        "personas": [
-          "Francisco Álvarez"
-        ],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
-    "293beb62241ae8325b1ea1e6": {
-      "at": 1797379311,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River debe vencer a Belgrano para cruzar a Boca",
-        "caption": "River, dirigido por Ponzio, necesita vencer a Belgrano para enfrentar a Boca. Si triunfa, los de Núñez podrían cruzarse en dos finales, el Trofeo de Campeones y la Copa, reavivando el clásico entre los dos millonarios.",
-        "visual_subject": "Ponzio",
-        "personas": [
-          "Ponzio",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "River",
-          "Boca",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": [
-          "Núñez"
-        ]
-      }
-    },
-    "fd761a3954de8eca91b6114e": {
-      "at": 1797379318,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca supera a River con plantel más cotizado",
-        "caption": "Boca tiene el plantel más cotizado del fútbol argentino, según Transfermarkt, gracias al mayor protagonismo de los juveniles del Xeneize, superando a River. Esto se debe a la valorización de sus jugadores jóvenes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "fútbol argentino"
-        ],
-        "ciudad": []
-      }
-    },
     "5c5f7ce9ad4b2eb3d2a300c5": {
       "at": 1797379321,
       "provider": "cloudflare",
@@ -4779,6 +4669,136 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "000241fc0f4e587ad1da0b3e": {
+      "at": 1797639707,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena busca refuerzos para Boca",
+        "caption": "Arruabarrena quiere jerarquizar el plantel de Boca con nuevos refuerzos, la Copa Libertadores es el gran objetivo. El Vasco le marcó a Riquelme las posiciones a jerarquizar.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Riquelme"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "b74c4ebe2481bfdc5915deec": {
+      "at": 1797639743,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tevez se despide con festejo en la Bombonera",
+        "caption": "Carlos Tevez celebró su partido de despedida con varias presencias destacadas, entre ellas la de Juan Román Riquelme, en un domingo sin grietas en la Bombonera, según informa Olé Argentina. La presencia de Riquelme y otros nombres importantes del fútbol argentino marcaron un momento especial en la carrera de Tevez.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez",
+          "Juan Román Riquelme"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "590798cbb2745333b7f02742": {
+      "at": 1797639746,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arruabarrena elige a cinco juveniles para la pretemporada de Boca",
+        "caption": "Arruabarrena seleccionó a Kevin Román Ferreira, Ignacio Moroni, Franco Pérez, Mateo Sánchez y León Astrada para la pretemporada de Boca. Todos se destacaron en el Torneo Proyección como futbolistas ofensivos.",
+        "visual_subject": "Arruabarrena",
+        "personas": [
+          "Arruabarrena",
+          "Kevin Román Ferreira",
+          "Ignacio Moroni",
+          "Franco Pérez",
+          "Mateo Sánchez",
+          "León Astrada"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Torneo Proyección"
+        ],
+        "ciudad": []
+      }
+    },
+    "ee7917407c86cfc96283a8ac": {
+      "at": 1797639750,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca Juniors ficha a Ignacio Moroni y León Astrada",
+        "caption": "Ignacio Moroni y León Astrada firmaron su primer contrato con Boca Juniors y se unirán al plantel profesional el 2 de enero, según Infobae Deportes. Ambos jugadores iniciarán la pretemporada con el equipo. Esta decisión marca un movimiento estratégico del club para fortalecer su plantel con jóvenes promesas.",
+        "visual_subject": "Ignacio Moroni y León Astrada",
+        "personas": [
+          "Ignacio Moroni",
+          "León Astrada"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b9f97d42933d769ff4903e48": {
+      "at": 1797639769,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca Juniors blinda a Jagger Herrera",
+        "caption": "Jagger Herrera tuvo una gran aparición en Primera y la dirigencia de Boca Juniors le mejorará el contrato con una cláusula millonaria, según Infobae Deportes. Esta decisión busca retener al jugador en el club. La cláusula millonaria es un paso para asegurar su continuidad en el equipo.",
+        "visual_subject": "Jagger Herrera",
+        "personas": [
+          "Jagger Herrera"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7b319161c972e15d9383a855": {
+      "at": 1797639801,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal enfrenta un sorteo durísimo ante Paris Saint-Germain en Champions",
+        "caption": "Arsenal deberá superar a Paris Saint-Germain en el repechaje de la Champions League femenina para seguir en carrera. El ganador de esta llave se medirá en cuartos de final ante Bayern Munich, complicando el camino del equipo inglés.",
+        "visual_subject": "Arsenal",
+        "personas": [
+          "Renee Slegers",
+          "Nick Cushing"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Paris Saint-Germain",
+          "Bayern Munich",
+          "Manchester City",
+          "Benfica",
+          "Barcelona",
+          "Chelsea",
+          "Roma",
+          "Real Madrid",
+          "Lyon"
+        ],
+        "competicion": "Women's Champions League",
+        "ciudad": "Warsaw"
       }
     }
   }
