@@ -73,21 +73,23 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 21,
-      "success": 3,
+      "attempts": 24,
+      "success": 4,
       "failures": 7,
       "latencies_ms": [
         106006,
         77807,
-        191313
+        191313,
+        290058
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 11,
-      "last_error": "invalid_output",
+      "rejections": 13,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -131,12 +133,12 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 8,
+      "attempts": 10,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 8,
+      "rejections": 10,
       "last_error": "content_rejected"
     }
   },
@@ -144,8 +146,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "rej",
         "rej",
         "err",
@@ -176,6 +176,8 @@
         "rej",
         "rej",
         "err",
+        "rej",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -282,9 +284,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -321,9 +320,12 @@
         "rej",
         "ok",
         "err",
-        "err"
+        "err",
+        "rej",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -366,30 +368,6 @@
     }
   },
   "cache": {
-    "59ebb97a59a86ee9a3871051": {
-      "at": 1797431981,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Flick apunta contra Raphinha: obstáculo de Gabriel Jesus en Barça",
-        "caption": "Hansi Flick señaló que Raphinha es el mayor obstáculo de Gabriel Jesus en el Barcelona tras el doblete que le dejó con nueve goles en la temporada. El delantero brasileño brilló en la victoria 3-0 de la Copa del Rey ante el Real Zaragoza, pero Flick advierte que la presencia de Raphinha complica su protagonismo.",
-        "visual_subject": "Hansi Flick",
-        "personas": [
-          "Hansi Flick",
-          "Gabriel Jesus",
-          "Raphinha"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Real Zaragoza",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": ""
-      }
-    },
     "04b2dcafea0da7aeb515f45f": {
       "at": 1797431984,
       "provider": "groq",
@@ -4836,6 +4814,33 @@
         "ciudad": [
           "Exeter"
         ]
+      }
+    },
+    "4752725d91a47d81050b2011": {
+      "at": 1797672106,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Trey Nyoni podría desplazar a Alexis Mac Allister en el Liverpool",
+        "caption": "Trey Nyoni entra en el Liverpool por Gravenberch lesionado. Su pase progresivo y control bajo presión rompen el doble pivot Alexis Mac Allister-Dominik Szoboszlai, ofreciendo más posesión y libertad a los atacantes.",
+        "visual_subject": "Trey Nyoni",
+        "personas": [
+          "Trey Nyoni",
+          "Alexis Mac Allister",
+          "Dominik Szoboszlai",
+          "Ryan Gravenberch",
+          "Andoni Iraola",
+          "Florian Wirtz",
+          "Alexander Isak",
+          "Bradley Barcola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Rayo Vallecano",
+          "Leeds"
+        ],
+        "competicion": "Premier League",
+        "ciudad": []
       }
     }
   }
