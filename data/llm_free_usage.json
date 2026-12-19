@@ -145,22 +145,24 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 20,
-      "success": 5,
+      "attempts": 21,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         1350,
         3217,
         1948,
         2301,
-        2366
+        2366,
+        1748
       ],
       "quality": [
         100,
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -170,7 +172,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -209,6 +210,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -392,44 +394,6 @@
     }
   },
   "cache": {
-    "2d7017b2d0a5ba8afcbb8047": {
-      "at": 1797437856,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pochettino apunta a Nico Schlotterbeck, el £60m que United necesita",
-        "caption": "Mauricio Pochettino declaró que United debe reforzar la defensa y mostró interés en Nico Schlotterbeck, el defensa alemán que, según informes, está interesado en mudarse a Old Trafford. El jugador, vinculado a Liverpool por £60 millones, sería una solución a corto plazo mientras el plantel sigue sin lograr una valla invicta tras 32 goles encajados en 15 partidos.",
-        "visual_subject": "Nico Schlotterbeck",
-        "personas": [
-          "Mauricio Pochettino",
-          "Nico Schlotterbeck",
-          "Jarrad Branthwaite",
-          "Calvin Bassey",
-          "Nathan Collins",
-          "Joachim Andersen",
-          "Ben Jacobs",
-          "Sir Jim Ratcliffe"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Everton",
-          "Fulham",
-          "Brentford",
-          "Sunderland",
-          "Crystal Palace",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Liverpool",
-          "Dortmund"
-        ]
-      }
-    },
     "19b517245ca5a54bba6c2976": {
       "at": 1797439197,
       "provider": "gemini",
@@ -4879,6 +4843,26 @@
           "Serie A"
         ],
         "ciudad": []
+      }
+    },
+    "a7d47db2a67e56af919826ac": {
+      "at": 1797689127,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Escándalo de amaño: Nikol Palecek suspendido 18 años",
+        "caption": "Nikol Palecek, tenista checo, recibió una inhabilitación hasta diciembre de 2043 y una multa de 70.000 dólares tras ser hallado culpable de amañar sus partidos en el torneo de Osijek. La sanción, impuesta por la autoridad del tenis, reaviva el debate sobre la corrupción en el deporte.",
+        "visual_subject": "Nikol Palecek",
+        "personas": [
+          "Nikol Palecek"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Osijek"
+        ],
+        "ciudad": [
+          "Osijek"
+        ]
       }
     }
   }
