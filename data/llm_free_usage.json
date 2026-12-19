@@ -2,16 +2,10 @@
   "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 33,
+      "attempts": 55,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        2109,
-        2973,
-        2523,
-        1998,
-        2904,
-        2801,
         2329,
         2701,
         2110,
@@ -35,15 +29,15 @@
         3067,
         3421,
         3636,
-        3877
+        3877,
+        2486,
+        2904,
+        5542,
+        3282,
+        2367,
+        2874
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100,
         100,
         100,
@@ -67,9 +61,15 @@
         100,
         85,
         100,
+        100,
+        100,
+        100,
+        85,
+        100,
+        100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -87,8 +87,8 @@
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 11,
-      "success": 6,
+      "attempts": 12,
+      "success": 7,
       "failures": 4,
       "latencies_ms": [
         1061,
@@ -96,9 +96,11 @@
         1001,
         914,
         987,
-        1378
+        1378,
+        1286
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -162,7 +164,6 @@
     "gemini": {
       "recent": [
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -200,6 +201,7 @@
         "err",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -207,13 +209,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -239,6 +234,13 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej",
         "ok",
         "ok",
@@ -337,194 +339,6 @@
     }
   },
   "cache": {
-    "1af16c0f0416f6172e9bb650": {
-      "at": 1797410860,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool descarta vender a Ryan Gravenberch",
-        "caption": "Ryan Gravenberch no dejará Liverpool en enero según Pete O’Rourke, el equipo no tiene planes de venderlo a Chelsea. Gravenberch firmó un contrato a largo plazo en marzo y es necesario en el medio campo",
-        "visual_subject": "Ryan Gravenberch",
-        "personas": [
-          "Ryan Gravenberch",
-          "Andoni Iraola",
-          "Pete O’Rourke",
-          "Lamine Camara",
-          "Florian Plettenberg"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Monaco",
-          "Newcastle",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "ff7a8dee2e46b3502b7e802a": {
-      "at": 1797411704,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Dolán provoca polémica al frenar extensiones y negar anillos a asistentes",
-        "caption": "James Dolán, dueño de los Knicks, detuvo las negociaciones de contrato de Karl‑Anthony Towns y Josh Hart y negó anillos a varios asistentes. La medida, sumada al precio récord de $1,894 por entrada y al phishing que obligó a entrenar ciberseguridad, desató la bronca de la hinchada y cuestiona la gestión del club.",
-        "visual_subject": "James Dolán",
-        "personas": [
-          "James Dolán",
-          "Karl‑Anthony Towns",
-          "Josh Hart",
-          "Jalen Brunson",
-          "Andre Drummond"
-        ],
-        "clubes": [
-          "New York Knicks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "Nueva York"
-        ]
-      }
-    },
-    "c84c0ed4ff2b4b511ba4b667": {
-      "at": 1797415180,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal y PSG se disputan a Antonio Nusa",
-        "caption": "Antonio Nusa es el objetivo de Arsenal para enero, pese a que el PSG también busca al extremo noruego. El Arsenal cree que puede ofrecerle una ruta atractiva para el próximo paso en su carrera, según el periodista Dean Jones.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Ian Wright",
-          "Dean Jones",
-          "Martin Odegaard",
-          "Khvicha Kvaratskhelia",
-          "Desire Doue"
-        ],
-        "clubes": [
-          "Arsenal",
-          "PSG",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Ligue 1",
-          "UEFA Champions League",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "7a432a930c2bfe43cf179172": {
-      "at": 1797415451,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull City desafía las estadísticas en la Premier League",
-        "caption": "A pesar de tener estadísticas de equipo de descenso, Hull City se mantiene en el sexto lugar. Su estilo de juego, que implica ceder la posesión y contraatacar, ha sido efectivo. La prensa especializada se pregunta cómo pueden mantener este rendimiento",
-        "visual_subject": "Hull City",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Hull City",
-          "Tottenham",
-          "Burnley",
-          "Southampton",
-          "Stoke City",
-          "Derby County"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
-    "9acbc46e085739eea45f2872": {
-      "at": 1797415543,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Leclerc despide a Vasseur sin autocrítica tras dimisión",
-        "caption": "Charles Leclerc publicó en redes un emotivo mensaje de despedida a Fred Vasseur tras la dimisión del director de Ferrari. El piloto monegasco resaltó la aportación del francés a su carrera, sin mencionar críticas a la gestión actual.",
-        "visual_subject": "Charles Leclerc",
-        "personas": [
-          "Charles Leclerc",
-          "Fred Vasseur"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "22b8adbf0d3c4da38c742376": {
-      "at": 1797418042,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Timber renueva con Arsenal por cinco años",
-        "caption": "Jurriën Timber firmó un nuevo contrato con el campeón de la Premier League. El defensor extendió su vínculo con el club londinense hasta 2031, según informa ESPN.",
-        "visual_subject": "Jurriën Timber",
-        "personas": [
-          "Jurriën Timber"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "b5405d83424bf7144f81e998": {
-      "at": 1797420191,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Unai Emery cerca de renovar por £9.5m",
-        "caption": "Unai Emery está cerca de renovar su contrato con Aston Villa por £9.5m al año, una cifra que lo coloca entre los mejores pagados de la Premier League. Su salario actual es solo inferior al de Mikel Arteta y otros entrenadores de alto perfil.",
-        "visual_subject": "Unai Emery",
-        "personas": [
-          "Unai Emery",
-          "Mikel Arteta",
-          "Pep Guardiola",
-          "Arne Slot",
-          "Eddie Howe",
-          "Roberto De Zerbi",
-          "Mauricio Pochettino",
-          "Michael Carrick",
-          "Andoni Iraola",
-          "Glasner"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Newcastle",
-          "Everton",
-          "Nottingham Forest",
-          "Manchester City",
-          "Manchester United",
-          "Chelsea",
-          "Liverpool",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "157c252859cc0cf6c327ebde": {
       "at": 1797421027,
       "provider": "cloudflare",
@@ -4858,6 +4672,151 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "28c3bbd68d0d748b4219bc49": {
+      "at": 1797640550,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "CE Europa busca dar el golpe ante Real Madrid",
+        "caption": "El equipo catalán, que ya eliminó a dos equipos de Primera, recibirá al conjunto de José Mourinho en los octavos de final de la Copa del Rey. El CE Europa se encuentra en la tercera categoría del fútbol español y busca dar la sorpresa.",
+        "visual_subject": "",
+        "personas": [
+          "José Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "CE Europa"
+        ],
+        "competicion": [
+          "Copa del Rey"
+        ],
+        "ciudad": []
+      }
+    },
+    "c72e6901e9f484e7b91c2c96": {
+      "at": 1797640553,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Timothee Chalamet habla sobre su pasado en el fútbol",
+        "caption": "Timothee Chalamet le contó a Levi Colwill que su experiencia en el fútbol juvenil le dio hambre de actuar, en una entrevista publicada por ESPN. Chalamet también expresó su amor por los 'villanos' del fútbol, en referencia al equipo Chelsea.",
+        "visual_subject": "Timothee Chalamet",
+        "personas": [
+          "Timothee Chalamet",
+          "Levi Colwill"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5aaaa1b6a53d9a4f4e2318f4": {
+      "at": 1797640559,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City omite su pasado reciente en su museo",
+        "caption": "El museo del Manchester City, inaugurado el mismo día que comenzó la apelación contra su veredicto de culpabilidad por irregularidades financieras, no menciona este período oscuro. En su lugar, se centra en los trofeos ganados en la era de Mansour, destacando la historia de 146 años del club. El director de atracciones para visitantes, Jeremy Maxton, dice que el museo busca reflejar el espíritu del club, con sus altibajos y giros inesperados.",
+        "visual_subject": "Jeremy Maxton",
+        "personas": [
+          "Jeremy Maxton",
+          "Joshua Parlby",
+          "Arthur Connell",
+          "Erling Haaland",
+          "Rodri",
+          "Ricky Hatton",
+          "Joe Royle",
+          "Pep Guardiola",
+          "Noel Gallagher",
+          "Paul Dickov"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
+      }
+    },
+    "4f3c7ba9c7c7a798dfc0d8db": {
+      "at": 1797640562,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "CONMEBOL cambia la Libertadores 2027",
+        "caption": "CONMEBOL anunció un cambio importante en la instancia eliminatoria de la Copa Libertadores 2027, tras el sorteo de las fases previas. El cambio se produce después de una situación insólita que afectó a un club argentino, según Perfil Deportes. La medida busca mejorar el desarrollo de la competencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "640f039dd7937432c16f9d3f": {
+      "at": 1797640565,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Los 26 campeones con Argentina siguen activos",
+        "caption": "A cuatro años de la Copa Mundial 2022, los 26 futbolistas convocados por Lionel Scaloni continúan en actividad, según Perfil Deportes. La mayoría sigue en el fútbol profesional, con algunos en diferentes clubes y competiciones.",
+        "visual_subject": "",
+        "personas": [
+          "Lionel Scaloni"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Copa Mundial 2022"
+        ],
+        "ciudad": []
+      }
+    },
+    "34aac89df3152f803368dc0b": {
+      "at": 1797640568,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Belgrano se disputan el Trofeo de Campeones",
+        "caption": "River y Belgrano reeditan la final del Apertura en el Trofeo de Campeones, el último título oficial de la temporada 2026, este sábado en el estadio Mario Alberto Kempes. El Millonario y el Pirata definirán el campeón en un encuentro que promete ser emocionante. La temporada 2026 llega a su fin con este partido decisivo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "9d9fd3caf41ed11912ee1f9c": {
+      "at": 1797640571,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Independiente Rivadavia conoce sus fechas para enfrentar a The Strongest",
+        "caption": "Independiente Rivadavia ya tiene confirmados los días y horarios para chocar ante The Strongest por el pase a la Fase 3 de la Copa Libertadores. La Lepra mendocina buscará imponerse en la serie ante el conjunto boliviano para seguir en carrera.",
+        "visual_subject": "Independiente Rivadavia",
+        "personas": [],
+        "clubes": [
+          "Independiente Rivadavia",
+          "The Strongest"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Mendoza"
         ]
       }
     }
