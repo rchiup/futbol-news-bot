@@ -73,17 +73,19 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 26,
-      "success": 5,
+      "attempts": 27,
+      "success": 6,
       "failures": 8,
       "latencies_ms": [
         106006,
         77807,
         191313,
         290058,
-        21630
+        21630,
+        147886
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -148,7 +150,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -296,7 +298,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -329,9 +330,10 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -374,29 +376,6 @@
     }
   },
   "cache": {
-    "610cc19cb83d17b60574bcfb": {
-      "at": 1797432950,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de D'Onofrio: tildó de mamarracho al Clausura de River",
-        "caption": "Marcelo D'Onofrio, de River, tildó de mamarracho al Clausura tras la polémica de Di Carlo. Di Carlo había colocado el título local por encima de la Copa Sudamericana ganada por Boca, lo que encendió la discusión sobre la relevancia del torneo.",
-        "visual_subject": "Marcelo D'Onofrio",
-        "personas": [
-          "Marcelo D'Onofrio",
-          "Diego Di Carlo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Clausura",
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "df7bea4e9c6b4299ba7b49d0": {
       "at": 1797433333,
       "provider": "gemini",
@@ -4856,6 +4835,27 @@
           "Londres",
           "Leipzig"
         ]
+      }
+    },
+    "e34f7291e7ca8870954ab8b4": {
+      "at": 1797675361,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ollie Watkins se peleó con un compañero y tres clubes lo quieren",
+        "caption": "Ollie Watkins, delantero de Al Hilal, tuvo un cruce con un compañero de equipo. Según ESPN, Arsenal, Manchester United y Tottenham lo evalúan para el mercado de pases, aunque todavía es solo un rumor de transferencia.",
+        "visual_subject": "Ollie Watkins",
+        "personas": [
+          "Ollie Watkins"
+        ],
+        "clubes": [
+          "Al Hilal",
+          "Arsenal",
+          "Manchester United",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
