@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 79,
-      "success": 21,
-      "failures": 4,
+      "attempts": 81,
+      "success": 22,
+      "failures": 5,
       "latencies_ms": [
         1350,
         3217,
@@ -169,7 +169,8 @@
         1926,
         1712,
         2877,
-        1910
+        1910,
+        1565
       ],
       "quality": [
         100,
@@ -192,11 +193,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 54,
       "last_error": "http_429",
-      "blocked_until_utc": 1797712960
+      "blocked_until_utc": 1797714062
     }
   },
   "last_success": "groq",
@@ -207,8 +209,6 @@
         "ok",
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -242,10 +242,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1797712960
+      "consecutive_errors": 1,
+      "open_until_utc": 1797714062
     },
     "gemini": {
       "recent": [
@@ -425,24 +427,6 @@
     }
   },
   "cache": {
-    "7f9068bee04264266556d7ae": {
-      "at": 1797452282,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Clubes Premier protestan contra Manchester City por fichaje en enero",
-        "caption": "Los directivos de varios equipos de la Premier League protestaron porque el Manchester City podría fichar en enero tras ser hallado culpable de violar reglas financieras. Según Olé, lo calificaron de 'sinsentido' que amenaza la competitividad del torneo y obliga a la liga a revisar el control financiero.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "b34b8b4bf3590d3bb1b73422": {
       "at": 1797452403,
       "provider": "groq",
@@ -4983,6 +4967,31 @@
         "ciudad": [
           "Leipzig",
           "Dortmund"
+        ]
+      }
+    },
+    "893326e0540b5beeed6f51bf": {
+      "at": 1797713077,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gimnasia de CR sigue de racha tras vencer 94-73 a Olímpico",
+        "caption": "Gimnasia de CR batió 94-73 a Olímpico en La Banda y sumó su tercer triunfo consecutivo. El campeón mantuvo la racha mientras Instituto, Oberá, Regatas y Racing de Chivilcoy también ganaron, reforzando su posición en la Liga Nacional.",
+        "visual_subject": "Gimnasia de CR",
+        "personas": [],
+        "clubes": [
+          "Gimnasia de CR",
+          "Olímpico",
+          "Instituto",
+          "Oberá",
+          "Regatas",
+          "Racing de Chivilcoy"
+        ],
+        "competicion": [
+          "Liga Nacional"
+        ],
+        "ciudad": [
+          "La Banda"
         ]
       }
     }
