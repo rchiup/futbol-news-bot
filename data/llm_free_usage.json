@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 96,
-      "success": 24,
-      "failures": 13,
+      "attempts": 98,
+      "success": 25,
+      "failures": 14,
       "latencies_ms": [
         1350,
         3217,
@@ -172,7 +172,8 @@
         1910,
         1565,
         1623,
-        1867
+        1867,
+        2030
       ],
       "quality": [
         100,
@@ -198,11 +199,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 59,
       "last_error": "http_429",
-      "blocked_until_utc": 1797721400
+      "blocked_until_utc": 1797722353
     }
   },
   "last_success": "groq",
@@ -223,8 +225,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -248,10 +248,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797721400
+      "consecutive_errors": 1,
+      "open_until_utc": 1797722353
     },
     "gemini": {
       "recent": [
@@ -431,25 +433,6 @@
     }
   },
   "cache": {
-    "4e4086ed5c4de71a0b2b1f26": {
-      "at": 1797466318,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Belgrano, final cancelada",
-        "caption": "En 1986, la AFA canceló la final entre River y Belgrano, decisión que privó a los cordobeses de disputar la Libertadores, según Olé Argentina. La insólita medida afectó a ambos equipos en su oportunidad de clasificar al torneo continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "b87567670566f51455891b92": {
       "at": 1797466323,
       "provider": "groq",
@@ -4995,6 +4978,27 @@
           "Elche"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "95d6544e8cd12f56f4a3cf3b": {
+      "at": 1797721409,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Batacazo de Madryn: venció 3-2 a Colón y subió",
+        "caption": "Deportivo Madryn, con Nazareno Solís como figura, superó 3-2 a Colón y debutó en la Liga Profesional. Aprovechó el hombre de más en el segundo tiempo y el gol de la victoria encendió la euforia de la hinchada.",
+        "visual_subject": "Nazareno Solís",
+        "personas": [
+          "Nazareno Solís"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Colón"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
         "ciudad": []
       }
     }
