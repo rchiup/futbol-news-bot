@@ -89,8 +89,8 @@
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 17,
-      "success": 11,
+      "attempts": 18,
+      "success": 12,
       "failures": 4,
       "latencies_ms": [
         1061,
@@ -103,7 +103,8 @@
         748,
         961,
         990,
-        1059
+        1059,
+        993
       ],
       "quality": [
         100,
@@ -116,7 +117,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "content_rejected",
@@ -175,7 +177,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -210,6 +211,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -349,25 +351,6 @@
     }
   },
   "cache": {
-    "fcb978288e08faf98a1a155f": {
-      "at": 1797428539,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cucurella cuenta qué le dijo Messi en la final",
-        "caption": "Cucurella reveló el intercambio con Messi cuando pidió su expulsión en la final del Mundial, Messi le preguntó '¿Tú no lo harías?' durante la discusión, según el lateral español.",
-        "visual_subject": "Cucurella",
-        "personas": [
-          "Cucurella",
-          "Messi"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "3f28d2a1b692e286bef50408": {
       "at": 1797428542,
       "provider": "cloudflare",
@@ -4823,6 +4806,27 @@
         "clubes": [],
         "competicion": "F1",
         "ciudad": "Buenos Aires"
+      }
+    },
+    "803a5520f7bc37b538e0a306": {
+      "at": 1797650845,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Lucas Beltrán y Lucas Zelarayán calientan la final del Trofeo de Campeones",
+        "caption": "Lucas Beltrán destacó la motivación de enfrentar a Boca en la definición, mientras que Lucas Zelarayán resaltó la jerarquía del plantel de Belgrano. Ambos delanteros marcaron las diferencias respecto a la histórica final del torneo Apertura.",
+        "visual_subject": "Lucas Beltrán",
+        "personas": [
+          "Lucas Beltrán",
+          "Lucas Zelarayán"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano",
+          "Boca"
+        ],
+        "competicion": "Trofeo de Campeones",
+        "ciudad": "Córdoba"
       }
     }
   }
