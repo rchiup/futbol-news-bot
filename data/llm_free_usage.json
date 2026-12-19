@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 5,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         106006,
         77807,
@@ -91,7 +91,7 @@
         100
       ],
       "rejections": 13,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -135,20 +135,23 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 10,
-      "success": 0,
+      "attempts": 11,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1350
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 10,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "err",
         "ok",
@@ -187,10 +190,11 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1797643519
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -293,7 +297,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -325,9 +328,10 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -370,27 +374,6 @@
     }
   },
   "cache": {
-    "e990c7fbf8ae7e6f6bae9f87": {
-      "at": 1797432461,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Juan Román Riquelme y Rodolfo Arruabarrena definen el plantel de Boca Juniors",
-        "caption": "Juan Román Riquelme y Rodolfo Arruabarrena trabajan en la conformación del plantel de Boca Juniors para la temporada 2027. La dirigencia evalúa el futuro de los futbolistas que regresan de sus respectivos préstamos en otros clubes.",
-        "visual_subject": "Juan Román Riquelme",
-        "personas": [
-          "Juan Román Riquelme",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "610cc19cb83d17b60574bcfb": {
       "at": 1797432950,
       "provider": "groq",
@@ -4847,6 +4830,32 @@
           "F1"
         ],
         "ciudad": []
+      }
+    },
+    "c4f7d2c0208662786bf9a2de": {
+      "at": 1797672824,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal persigue a Nusa y se enfrenta al veto de Leipzig",
+        "caption": "Antonio Nusa, la joya noruega del RB Leipzig, sigue fuera del mercado invernal tras el contundente rechazo del club alemán. Sin embargo, Fabrizio Romano asegura que Arsenal no descansa y ya está negociando con los representantes del delantero, aunque el precio supera los 100 millones de euros y la puerta de enero parece cerrada.",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Fabrizio Romano",
+          "Marcel Schafer"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Leipzig"
+        ]
       }
     }
   }
