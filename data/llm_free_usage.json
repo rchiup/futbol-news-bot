@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 10,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         106006,
         77807,
@@ -101,7 +101,7 @@
         100
       ],
       "rejections": 19,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -145,20 +145,22 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 19,
-      "success": 4,
+      "attempts": 20,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1350,
         3217,
         1948,
-        2301
+        2301,
+        2366
       ],
       "quality": [
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected"
@@ -168,7 +170,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -207,7 +208,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -306,7 +308,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "rej",
@@ -345,9 +346,10 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -390,28 +392,6 @@
     }
   },
   "cache": {
-    "a9ad311291831d669e601496": {
-      "at": 1797437263,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de O'Neill (Celtic): la SFA lo cita por criticar al árbitro",
-        "caption": "Martin O'Neill, DT de Celtic, fue citado por la SFA tras calificar de \"pésima\" la actuación del árbitro Nick Walsh tras la derrota 3-1 ante Hearts en Tynecastle. La sanción podría implicar una suspensión de un partido en la banca, según el reglamento 72 que prohíbe críticas que atenten contra la integridad del árbitro.",
-        "visual_subject": "Martin O'Neill",
-        "personas": [
-          "Martin O'Neill",
-          "Nick Walsh"
-        ],
-        "clubes": [
-          "Celtic",
-          "Hearts"
-        ],
-        "competicion": [
-          "Scottish Premiership"
-        ],
-        "ciudad": []
-      }
-    },
     "2d7017b2d0a5ba8afcbb8047": {
       "at": 1797437856,
       "provider": "groq",
@@ -4873,6 +4853,32 @@
           "Londres",
           "Trabzon"
         ]
+      }
+    },
+    "e63e7feed17e448c103c8484": {
+      "at": 1797688785,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Moyes arriesga con John Stones pese a historial de lesiones",
+        "caption": "David Moyes, DT de Everton, aprobó la posible vuelta de John Stones al club a pesar de sus frecuentes molestias musculares. El defensa inglés, que llegó al Inter tras su pase millonario al City, ha sido intermitente y sufrió una lesión de isquiotibial, pero el Toffee está dispuesto a apostar por él mientras el Manchester United también lo sigue, avivando la polémica entre la hinchada.",
+        "visual_subject": "John Stones",
+        "personas": [
+          "David Moyes",
+          "John Stones"
+        ],
+        "clubes": [
+          "Everton",
+          "Manchester United",
+          "Inter Milan",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": []
       }
     }
   }
