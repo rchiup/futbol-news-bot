@@ -2,8 +2,8 @@
   "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 16,
+      "attempts": 32,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3563,
@@ -21,7 +21,12 @@
         4713,
         3720,
         3383,
-        3311
+        3311,
+        4120,
+        2779,
+        3056,
+        2635,
+        4020
       ],
       "quality": [
         100,
@@ -39,13 +44,18 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        75,
+        100,
         100
       ],
-      "rejections": 8,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 1,
       "failures": 3,
       "latencies_ms": [
@@ -54,19 +64,23 @@
       "quality": [
         100
       ],
-      "rejections": 4,
-      "last_error": "invalid_output",
+      "rejections": 5,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 4,
-      "success": 2,
-      "failures": 1,
+      "attempts": 7,
+      "success": 4,
+      "failures": 2,
       "latencies_ms": [
         1061,
-        1501
+        1501,
+        1001,
+        914
       ],
       "quality": [
+        100,
+        100,
         100,
         100
       ],
@@ -75,7 +89,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -125,9 +139,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
-        "err",
-        "rej",
         "ok",
         "rej",
         "err",
@@ -164,6 +175,9 @@
         "ok",
         "rej",
         "err",
+        "ok",
+        "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -172,14 +186,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -210,14 +216,21 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -256,7 +269,8 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 0
@@ -301,139 +315,6 @@
     }
   },
   "cache": {
-    "5c5f7ce9ad4b2eb3d2a300c5": {
-      "at": 1797379321,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City golea y avanza",
-        "caption": "Manchester City se metió en semifinales con una goleada, sin necesidad de alinear a sus titulares, y se convirtió en el primer semifinalista de la Copa de la liga, según La Nación Deportes. La victoria los coloca entre los cuatro mejores del trofeo inglés.",
-        "visual_subject": "Manchester City",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Copa de la liga"
-        ],
-        "ciudad": []
-      }
-    },
-    "473050876100d1fddab558ab": {
-      "at": 1797379327,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River respondió a Bianco por incidentes en la final",
-        "caption": "Bianco criticó a las peñas de River por llevar gente sin entrada, pero el club alega que nunca antes enfrentó algo similar a lo sucedido en el Estadio Único de La Plata, según La Nación Deportes. River argumenta que la situación fue inédita.",
-        "visual_subject": "Bianco",
-        "personas": [
-          "Bianco"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [
-          "Clausura"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
-    "341cbf37b13037a1c1c3479a": {
-      "at": 1797379330,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zunino dirigirá el Trofeo de Campeones",
-        "caption": "Sebastián Zunino arbitrará el Trofeo de Campeones entre River y Belgrano, tras su experiencia en la final del Mundial Sub-17. Fue juez principal en el partido que Italia ganó a España. La designación es oficial según Perfil Deportes",
-        "visual_subject": "Sebastián Zunino",
-        "personas": [
-          "Sebastián Zunino"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Mundial Sub-17"
-        ],
-        "ciudad": []
-      }
-    },
-    "684055086cd7769b3baf619a": {
-      "at": 1797379332,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River Plate se prepara para el Mercado de Pases",
-        "caption": "River Plate, reciente campeón del Clausura 2026, comienza a trabajar en su plantel para la próxima temporada con el objetivo de refuerzos. El Trofeo de Campeones es su último objetivo del año, según Perfil Deportes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "327c23bcbe9b93ac2fa92085": {
-      "at": 1797379455,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y River enfrentan calendario cargado en 2027",
-        "caption": "Boca y River preparan un año con desafíos locales e internacionales, la Copa Libertadores es el objetivo y podrían cruzarse en dos finales, según Perfil Deportes. Ambos equipos buscan sumar estrellas en la temporada venidera.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "a4e8d847fed6e252cba4429d": {
-      "at": 1797379458,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tomás Aranda supera a Thiago Almada",
-        "caption": "Tomás Aranda se consolidó como el jugador más valioso de la liga y alcanzó los 20 millones de euros, desplazando a Thiago Almada, de River, según Perfil Deportes. Esto lo convierte en la figura más cara del fútbol argentino actualmente.",
-        "visual_subject": "Tomás Aranda",
-        "personas": [
-          "Tomás Aranda",
-          "Thiago Almada"
-        ],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "a2842eb0f52a9c73d35732fd": {
-      "at": 1797379461,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Carlitos Tevez se despide con estrellas",
-        "caption": "Carlitos Tevez jugó en la selección argentina y en los mejores clubes del mundo, por lo que su partido de despedida en la Bombonera contará con grandes figuras del fútbol. El evento reunirá a varias estrellas que lo acompañaron en su carrera, según La Nación Deportes. ",
-        "visual_subject": "Carlitos Tevez",
-        "personas": [
-          "Carlitos Tevez"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f88681eeca7a92e079f46a00": {
       "at": 1797379463,
       "provider": "cloudflare",
@@ -4799,6 +4680,167 @@
         ],
         "competicion": "Women's Champions League",
         "ciudad": "Warsaw"
+      }
+    },
+    "a58827306741e3f3cacc159a": {
+      "at": 1797639956,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jefté suspendido dos años por doping",
+        "caption": "Jefté, lateral izquierdo de Palmeiras, no podrá jugar por dos años debido a la detección de furosemida, un diurético que puede ocultar otras sustancias, según informa Olé Argentina. La suspensión es un golpe durísimo para el jugador y su equipo, que se prepara para enfrentar a Boca en la Recopa.",
+        "visual_subject": "Jefté",
+        "personas": [
+          "Jefté"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "Boca"
+        ],
+        "competicion": [
+          "Recopa"
+        ],
+        "ciudad": []
+      }
+    },
+    "0138e5d6d38262b3bb0d99ed": {
+      "at": 1797639959,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Yamal podría regresar en enero",
+        "caption": "Lamine Yamal debería volver para el derbi de Barcelona contra Espanyol a principios de enero, según ESPN. Deberá trabajar duro durante la pausa de Navidad para recuperarse de su lesión.",
+        "visual_subject": "Lamine Yamal",
+        "personas": [
+          "Lamine Yamal"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Espanyol"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "27de9b5a2fb5a83c8c02d25a": {
+      "at": 1797639968,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Federico Chiesa busca salida de Liverpool tras su fracaso en Inglaterra",
+        "caption": "Federico Chiesa decidió abandonar Liverpool en enero ante la falta de minutos y su escaso impacto desde su llegada. El extremo italiano exige un destino donde pueda jugar con continuidad para recuperar su lugar en la selección nacional, mientras Lazio evalúa su incorporación bajo la condición de que el club inglés se haga cargo de gran parte de su salario.",
+        "visual_subject": "Federico Chiesa",
+        "personas": [
+          "Federico Chiesa",
+          "Roberto Mancini",
+          "Nicolo Schira"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Juventus",
+          "Lazio"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Roma"
+        ]
+      }
+    },
+    "b6c7647dc729a32e80f18bfb": {
+      "at": 1797639972,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alan Smith dice que solo un jugador de Man Utd entraría en el equipo de Arsenal",
+        "caption": "Alan Smith afirma que solo un jugador de Man Utd tiene el nivel para entrar en el equipo de Arsenal esta temporada. El legendario delantero de Arsenal mencionó a Sesko como el único jugador que podría tener un lugar en el equipo de los Gunners.",
+        "visual_subject": "Alan Smith",
+        "personas": [
+          "Alan Smith",
+          "Mikel Arteta",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Man Utd",
+          "Man City",
+          "Crystal Palace",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ea6c111f162872a1b039fa96": {
+      "at": 1797639974,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cristiano Ronaldo vuela sobre Omar Colley",
+        "caption": "Cristiano Ronaldo anotó un golazo con Al-Nassr y el defensor víctima fue Omar Colley, mismo que sufrió su salto récord con Juventus hace siete años, según Olé Argentina. El astro luso sigue impresionando con sus habilidades en el área.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo",
+          "Omar Colley"
+        ],
+        "clubes": [
+          "Al-Nassr",
+          "Juventus"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d0a6e1a90a4ac63a627a5ad1": {
+      "at": 1797639979,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal y Paris Saint-Germain se cruzan en la Champions femenina",
+        "caption": "Arsenal y Paris Saint-Germain se medirán en el playoff de la Champions League femenina por un lugar en cuartos de final. El sorteo evitó una reedición de la final entre Barcelona y Olympique Lyonnais, dejando un cruce de alto voltaje.",
+        "visual_subject": "Arsenal",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Paris Saint-Germain",
+          "Barcelona",
+          "Olympique Lyonnais"
+        ],
+        "competicion": [
+          "Women's Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "35979ddc8b3f8f95518db6b1": {
+      "at": 1797639983,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool podría fichar a Arthur Avom por 8 millones",
+        "caption": "Arthur Avom podría ser una opción para reforzar el mediocampo de Liverpool en enero, según el periodista David Lynch, quien lo considera un jugador con gran potencial y un posible regalo para el equipo, ya que su contrato con Lorient expira en verano y podría costar entre 8 y 10 millones de libras, lo que sería una ganga para el club",
+        "visual_subject": "Arthur Avom",
+        "personas": [
+          "Arthur Avom",
+          "David Lynch",
+          "Andoni Iraola",
+          "Endo Wataru",
+          "Federico Chiesa",
+          "Trey Nyoni",
+          "Jamie Redknapp"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Lorient",
+          "Monaco"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
