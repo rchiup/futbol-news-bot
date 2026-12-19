@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 85,
-      "success": 22,
-      "failures": 7,
+      "attempts": 87,
+      "success": 23,
+      "failures": 8,
       "latencies_ms": [
         1350,
         3217,
@@ -170,7 +170,8 @@
         1712,
         2877,
         1910,
-        1565
+        1565,
+        1623
       ],
       "quality": [
         100,
@@ -194,11 +195,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 56,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797715647
+      "last_error": "http_429",
+      "blocked_until_utc": 1797716676
     }
   },
   "last_success": "groq",
@@ -207,8 +209,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -244,10 +244,12 @@
         "rej",
         "err",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797715647
+      "consecutive_errors": 1,
+      "open_until_utc": 1797716676
     },
     "gemini": {
       "recent": [
@@ -427,26 +429,6 @@
     }
   },
   "cache": {
-    "b34b8b4bf3590d3bb1b73422": {
-      "at": 1797452403,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Cuti encabeza el avance del Atlético en la Copa del Rey",
-        "caption": "Cuti, central del Atlético, marcó de cabeza y dio la ventaja al Cholo. Era su segundo partido tras volver de la lesión y el gol abrió la puerta al avance del conjunto en la Copa del Rey.",
-        "visual_subject": "Cuti",
-        "personas": [
-          "Cuti"
-        ],
-        "clubes": [
-          "Atlético de Madrid"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": ""
-      }
-    },
     "269b536f12fb6c506fa7b0c2": {
       "at": 1797465744,
       "provider": "cloudflare",
@@ -4992,6 +4974,28 @@
         ],
         "ciudad": [
           "La Banda"
+        ]
+      }
+    },
+    "2887a11db3da6f431ea48d02": {
+      "at": 1797715771,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Marcelo Coudet asume la dirección de Elche, reemplazando a Martín Anselmi",
+        "caption": "Marcelo Coudet tomó las riendas de Elche, sustituyendo a Martín Anselmi. El ex‑River llega a un club en zona de descenso, con la misión de revertir la mala racha según informó Olé Argentina.",
+        "visual_subject": "Marcelo Coudet",
+        "personas": [
+          "Marcelo Coudet",
+          "Martín Anselmi"
+        ],
+        "clubes": [
+          "Elche",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Elche"
         ]
       }
     }
