@@ -1,40 +1,17 @@
 {
-  "date_utc": "2026-12-18",
+  "date_utc": "2026-12-19",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 29,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
-        3770,
-        13168,
-        6134,
-        2557,
-        2669,
-        6243,
-        5008,
-        4039,
-        3336,
-        3769,
-        2560,
-        2688,
-        2373,
+        3563,
+        2502,
+        2902,
+        2109,
         2973,
-        2976,
-        3388,
-        2050,
-        3260,
-        2215,
-        2791,
-        3009,
-        2861,
-        3134,
-        5519,
-        3731,
-        4097,
-        3497,
-        2446,
-        3442
+        2523
       ],
       "quality": [
         100,
@@ -42,158 +19,35 @@
         100,
         100,
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 31,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
-    "gemini": {
-      "attempts": 20,
-      "success": 8,
-      "failures": 4,
-      "latencies_ms": [
-        1020,
-        771,
-        757,
-        825,
-        905,
-        906,
-        1731,
-        2006
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 8,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797553700
-    },
-    "groq": {
-      "attempts": 121,
-      "success": 15,
-      "failures": 47,
-      "latencies_ms": [
-        4021,
-        2594,
-        2433,
-        5584,
-        3021,
-        2015,
-        1591,
-        3144,
-        3165,
-        1996,
-        2086,
-        2515,
-        2635,
-        8124,
-        3350
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 59,
-      "last_error": "http_400",
-      "blocked_until_utc": 1797643519
-    },
-    "nvidia": {
-      "attempts": 1,
+    "openrouter": {
+      "attempts": 2,
       "success": 0,
       "failures": 1,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797580189
+      "rejections": 1,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
-    "zai": {
+    "gemini": {
       "attempts": 1,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
-        24574
+        1061
       ],
       "quality": [
         100
       ],
       "rejections": 0
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 9,
-      "failures": 2,
-      "latencies_ms": [
-        87888,
-        155944,
-        176977,
-        108846,
-        201168,
-        108705,
-        36386,
-        113316,
-        63122
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 29,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -243,7 +97,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -280,6 +133,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -291,14 +145,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -328,7 +174,15 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,8 +191,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -374,9 +226,11 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -419,146 +273,6 @@
     }
   },
   "cache": {
-    "b03f21aaeb7532585ce60e11": {
-      "at": 1797365976,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca supera a River y se vuelve el plantel más caro",
-        "caption": "Boca Juniors superó a River en el cierre de 2026 y quedó como el plantel más caro del fútbol argentino, según Transfermarkt. El dato se desprende del análisis de los valores de mercado al término de la temporada, lo que aviva el debate sobre la política de inversiones de los clubes.",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "7ed0cc33e4da76d906730079": {
-      "at": 1797366556,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nahuel Molina lesionado: baja 2‑4 semanas y Olé asegura regreso en 2027",
-        "caption": "El lateral derecho Nahuel Molina fue sustituido en el derbi Roma‑Lazio y los estudios indican baja de dos a cuatro semanas, sin jugar contra la Juventus. El titular de Olé, sin embargo, asegura que no volverá al campo hasta 2027, lo que genera controversia.",
-        "visual_subject": "Nahuel Molina",
-        "personas": [
-          "Nahuel Molina"
-        ],
-        "clubes": [
-          "Juventus",
-          "Roma",
-          "Lazio"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "6060e264918f08535e14ab83": {
-      "at": 1797368380,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Enzo Maresca no cita a Enzo Fernández para el Carabao Cup",
-        "caption": "Enzo Fernández quedó al margen del Manchester City porque el entrenador Enzo Maresca no lo incluyó en la lista contra el Bradford City en la Carabao Cup. La decisión sorprende a la afición, que esperaba ver al volante argentino aportar su visión de juego tras su llegada al club.",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández",
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Bradford City"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "d79d8150199ae97116a9d788": {
-      "at": 1797370323,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Valencia pide que Boca fiché a su compatriota Plata",
-        "caption": "Valencia, delantero ecuatoriano de Boca, mostró ilusión por la posible llegada de Plata. Olé Argentina indica que el rumor aviva la expectativa de reforzar el ataque xeneize con otro ecuatoriano, generando debate entre hinchas que apoyan el fichaje y quienes temen desequilibrar al equipo.",
-        "visual_subject": "Valencia",
-        "personas": [
-          "Valencia",
-          "Plata"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "7d9a30d0f7340ec0d66e7ae3": {
-      "at": 1797370427,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Benedetto critica la vida en Boca y rechaza propuesta de Angelici",
-        "caption": "Pipa Benedetto aseguró que lo que se vive en Boca no tiene comparación. En la entrevista recordó su esfuerzo para llegar, la rotura de ligamentos, la final en Madrid y la oferta de Angelici para que termine su carrera allí, lo que aviva la polémica entre la hinchada.",
-        "visual_subject": "Pipa Benedetto",
-        "personas": [
-          "Pipa Benedetto"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "12a64bc78facfde4547796e4": {
-      "at": 1797370752,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Racing y Talleres se enfrentan por el Trofeo de Reserva",
-        "caption": "Racing, campeón del Apertura, y Talleres, que venció a Boca en la final del Clausura, se medirán a las 19 h en el Florencio Sola por el Trofeo de Reserva. El vencedor se alzará campeón de la categoría, avivando la rivalidad entre ambas academias.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Racing",
-          "Talleres",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeones de Reserva",
-          "Torneo Apertura",
-          "Clausura"
-        ],
-        "ciudad": [
-          "Florencio Sola"
-        ]
-      }
-    },
-    "3ab38ac133a136923aef16d2": {
-      "at": 1797371001,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River celebra su título en La Plata con un inesperado tema folclórico",
-        "caption": "El plantel liderado por Ponzio sorprendió durante los festejos íntimos al entonar una melodía de folclore ajena a los cánticos habituales de la hinchada. La elección musical generó curiosidad inmediata entre los seguidores, quienes ya planean adaptar la letra para trasladarla a las tribunas del Monumental.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": "Torneo local",
-        "ciudad": "La Plata"
-      }
-    },
     "390815d8d063557e110d7a6f": {
       "at": 1797372331,
       "provider": "groq",
@@ -4916,6 +4630,145 @@
           "River"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ecb9bff4b9995ec67157723f": {
+      "at": 1797638517,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River recibe bienvenida multitudinaria en Córdoba",
+        "caption": "Cientos de hinchas recibieron al plantel de River con selfies y autógrafos en el hotel del CARP, tiñendo las afueras de rojo y blanco. La bienvenida fue de delirio total después de su título en el Clausura.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Clausura"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
+      }
+    },
+    "b6084b1054b68ebad7cdf612": {
+      "at": 1797639053,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Carlos Tevez reunió a figuras del fútbol en su despedida",
+        "caption": "Carlos Tevez fue homenajeado por ex compañeros y colegas en la Usina del Arte durante la previa de su partido despedida. El evento repasó la trayectoria del ídolo de Boca Juniors a través de anécdotas de vestuario y el reconocimiento de sus pares.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "Partido despedida",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "77026e49289fc7d6f4700236": {
+      "at": 1797639056,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van der Sar disfruta Mendoza antes del homenaje a Tevez",
+        "caption": "El arquero neerlandés Edwin van der Sar visitó lugares destacados de Mendoza con su esposa Annemarie antes de disputar el homenaje a Carlos Tevez en la Bombonera. Van der Sar llegó al país para jugar en la despedida de Tevez",
+        "visual_subject": "Edwin van der Sar",
+        "personas": [
+          "Edwin van der Sar",
+          "Carlos Tevez",
+          "Annemarie van der Sar"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": [
+          "Mendoza"
+        ]
+      }
+    },
+    "c0d63696a145b390960d4813": {
+      "at": 1797639059,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca apunta a jugador brasileño para 2027",
+        "caption": "Riquelme y el equipo de Boca tienen en carpeta a un jugador de selección brasileña con experiencia en mundiales y pasado en el país, según Olé Argentina. Su situación contractual y las chances de sumarlo para la Libertadores son claves.",
+        "visual_subject": "Riquelme",
+        "personas": [
+          "Riquelme"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "304cdefedc2f5a46443ed57b": {
+      "at": 1797639061,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mateo Sánchez sube a la primera de Boca",
+        "caption": "Mateo Sánchez, promesa de Boca, sufrió un robo y perdió el techo de su casa, pero se sobrepuso gracias a colectas del club y de los hinchas, y el 2 de enero empezará la preparación con el DT Arruabarrena como profesional",
+        "visual_subject": "Mateo Sánchez",
+        "personas": [
+          "Mateo Sánchez",
+          "Arruabarrena"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0dcf40332d104771869e42a3": {
+      "at": 1797639064,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nico Paz busca cerrar el año con victoria ante el Milan",
+        "caption": "Nico Paz intentará dejar a su equipo en zona de Champions frente al Milan en San Siro, culminando un año fantástico a nivel personal. El creativo argentino busca un resultado positivo para mantener las esperanzas de su equipo en la Serie A.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Como",
+          "Milan"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": [
+          "San Siro"
+        ]
+      }
+    },
+    "b69f88859dc7fe9c673a90c3": {
+      "at": 1797639067,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pronóstico del clima para la final entre Belgrano y River",
+        "caption": "La inestabilidad climática podría afectar el partido con lluvia, según el pronóstico del clima para la final del Trofeo de Campeones, lo que podría cambiar el desarrollo del encuentro entre Belgrano y River, informa Olé Argentina",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
         "ciudad": []
       }
     }
