@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 29,
-      "success": 6,
+      "attempts": 30,
+      "success": 7,
       "failures": 8,
       "latencies_ms": [
         106006,
@@ -82,9 +82,11 @@
         191313,
         290058,
         21630,
-        147886
+        147886,
+        284640
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -154,7 +156,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -299,7 +301,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -335,7 +336,8 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -380,27 +382,6 @@
     }
   },
   "cache": {
-    "680aaff71e3d28e7ac3d0d03": {
-      "at": 1797435125,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho teme otro Alcorconazo y quiere evitar sorpresas con el Real Madrid",
-        "caption": "Mourinho advirtió que el Real Madrid no puede repetir el Alcorconazo. El merengue debutará este jueves contra el Real Ávila y, según Olé, en las últimas 20 ediciones del torneo sufrió cinco caídas ante rivales de categorías menores.",
-        "visual_subject": "Mourinho",
-        "personas": [
-          "Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Real Ávila"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "e45a08fa3de640bbcda8b6c7": {
       "at": 1797435606,
       "provider": "gemini",
@@ -4838,6 +4819,27 @@
         ],
         "competicion": [
           "Primera Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "3df71bd55b9c4ddda1ec4d4a": {
+      "at": 1797680844,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River y Belgrano reeditarán la final en el Kempes con contexto distinto",
+        "caption": "River y Belgrano reeditarán la final del Trofeo de Campeones en el estadio Kempes. Cada uno llega como campeón de Apertura y Clausura, en un escenario distinto al de hace seis meses.",
+        "visual_subject": "",
+        "personas": [
+          "Ponzio"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
