@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 30,
-      "success": 7,
+      "attempts": 31,
+      "success": 8,
       "failures": 8,
       "latencies_ms": [
         106006,
@@ -83,7 +83,8 @@
         290058,
         21630,
         147886,
-        284640
+        284640,
+        86423
       ],
       "quality": [
         100,
@@ -92,7 +93,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected",
@@ -300,7 +302,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -337,6 +338,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -382,25 +384,6 @@
     }
   },
   "cache": {
-    "e45a08fa3de640bbcda8b6c7": {
-      "at": 1797435606,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Escándalo en San Lorenzo: delantero intima al club por deuda salarial",
-        "caption": "El jugador presentó una intimación formal exigiendo el pago de salarios atrasados y le dio a San Lorenzo un plazo de 48 horas para regularizar la situación. De no recibir el dinero, el atacante podría rescindir su contrato y volver a Estudiantes.",
-        "visual_subject": "San Lorenzo",
-        "personas": [
-          "delantero"
-        ],
-        "clubes": [
-          "San Lorenzo",
-          "Estudiantes"
-        ],
-        "competicion": null,
-        "ciudad": "Buenos Aires"
-      }
-    },
     "25940921b0870080debf1e27": {
       "at": 1797435608,
       "provider": "groq",
@@ -4840,6 +4823,32 @@
         ],
         "competicion": [
           "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "9aa77eafc28f3949d54124fb": {
+      "at": 1797681113,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Matthias Jaissle define si Newcastle repite el 4-3-3 o vuelve al 4-2-3-1",
+        "caption": "Matthias Jaissle tiene un dilema en Newcastle: repetir el 4-3-3 que funcionó de maravilla en la victoria en Ipswich o volver a su 4-2-3-1 habitual. El mismo once que ganó en Ipswich lo repite Matthias Jaissle, así que la incógnita es puramente el esquema, mientras Brentford mete una sola modificación: Kristoffer Ajer vuelve tras lesión y Yehor Yarmolyuk queda al banco después de salir con un golpe en Craven Cottage. Brentford y Newcastle se enfrentan desde las 12.30 GMT en la Premier.",
+        "visual_subject": "Matthias Jaissle",
+        "personas": [
+          "Matthias Jaissle",
+          "Keith Andrews",
+          "Kristoffer Ajer",
+          "Yehor Yarmolyuk"
+        ],
+        "clubes": [
+          "Brentford",
+          "Newcastle United",
+          "Fulham",
+          "Ipswich"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
