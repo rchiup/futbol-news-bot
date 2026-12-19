@@ -73,19 +73,21 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 2,
+      "attempts": 19,
+      "success": 3,
       "failures": 5,
       "latencies_ms": [
         106006,
-        77807
+        77807,
+        191313
       ],
       "quality": [
         100,
+        100,
         100
       ],
-      "rejections": 8,
-      "last_error": "invalid_output",
+      "rejections": 11,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -129,22 +131,19 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 6,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 3,
+      "rejections": 6,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "rej",
         "err",
         "rej",
         "err",
@@ -179,6 +178,9 @@
         "rej",
         "rej",
         "err",
+        "rej",
+        "rej",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -285,10 +287,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -319,9 +317,13 @@
         "ok",
         "rej",
         "err",
-        "err"
+        "err",
+        "rej",
+        "rej",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -364,38 +366,6 @@
     }
   },
   "cache": {
-    "a6b6d15af3f3c6d99adbabc1": {
-      "at": 1797429602,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Fabrizio Romano descarta el intercambio de Martínez por Balde",
-        "caption": "Fabrizio Romano confirmó que no hay conversaciones para un intercambio de Lisandro Martínez por Alejandro Balde. Laporta y Balde reiteraron su deseo de seguir en el Barça, mientras United sigue sin un lateral izquierdo barato.",
-        "visual_subject": "Fabrizio Romano",
-        "personas": [
-          "Fabrizio Romano",
-          "Lisandro Martínez",
-          "Alejandro Balde",
-          "Joan Laporta",
-          "Bojan Krkic",
-          "Jorge Mendes",
-          "Deco",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League",
-          "Copa del Rey"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Barcelona"
-        ]
-      }
-    },
     "59ebb97a59a86ee9a3871051": {
       "at": 1797431981,
       "provider": "groq",
@@ -4842,6 +4812,30 @@
         ],
         "competicion": "N/A",
         "ciudad": "Fuerte Apache"
+      }
+    },
+    "b926b8cb25515618e9751651": {
+      "at": 1797669030,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Hinchas de Liverpool, Arsenal y Man Utd frenan Superliga en dos días",
+        "caption": "Hinchas de Liverpool protestaron contra la Superliga en 2021. Los seis clubes ingleses retiraron su proyecto en menos de 48 horas ante la presión masiva de la afición y la política.",
+        "visual_subject": "Liverpool",
+        "personas": [
+          "Liverpool",
+          "Arsenal",
+          "Man Utd"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Arsenal",
+          "Man Utd"
+        ],
+        "competicion": "Superliga Europea",
+        "ciudad": [
+          "Exeter"
+        ]
       }
     }
   }
