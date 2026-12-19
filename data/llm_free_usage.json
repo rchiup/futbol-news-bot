@@ -145,8 +145,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 34,
-      "success": 7,
+      "attempts": 36,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         1350,
@@ -155,7 +155,8 @@
         2301,
         2366,
         1748,
-        1317
+        1317,
+        1544
       ],
       "quality": [
         100,
@@ -164,9 +165,10 @@
         100,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected"
     }
   },
@@ -174,8 +176,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -213,6 +213,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -396,34 +398,6 @@
     }
   },
   "cache": {
-    "09becf0cdbf12afb956345f0": {
-      "at": 1797439560,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Scottie Scheffler iguala el récord histórico de Tiger Woods en el PGA",
-        "caption": "Scottie Scheffler fue elegido jugador del año por quinta vez consecutiva, alcanzando la marca que Tiger Woods estableció entre 1999 y 2003. El estadounidense lideró el promedio de golpes con 68.62 y superó en la votación a Wyndham Clark y Matt Fitzpatrick.",
-        "visual_subject": "Scottie Scheffler",
-        "personas": [
-          "Scottie Scheffler",
-          "Tiger Woods",
-          "Tom Watson",
-          "Jack Nicklaus",
-          "Wyndham Clark",
-          "Matt Fitzpatrick",
-          "Chris Gotterup",
-          "Cameron Young",
-          "Rory McIlroy",
-          "Brian Rolapp",
-          "Kristoffer Reitan"
-        ],
-        "clubes": [],
-        "competicion": [
-          "PGA Tour"
-        ],
-        "ciudad": []
-      }
-    },
     "54acc58d8b0dac9ab42e7f63": {
       "at": 1797441331,
       "provider": "groq",
@@ -4866,6 +4840,22 @@
           "MLS"
         ],
         "ciudad": []
+      }
+    },
+    "9c755819c869adebbd247c5e": {
+      "at": 1797692619,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca lanza IA 'Bostero' para atender a socios",
+        "caption": "Boca anunció en sus redes oficiales la puesta en marcha de la inteligencia artificial 'Bostero', un asistente virtual que responderá consultas de todos los socios del club. La medida, divulgada por Olé Argentina, busca modernizar la atención al hincha y centralizar la información.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": ""
       }
     }
   }
