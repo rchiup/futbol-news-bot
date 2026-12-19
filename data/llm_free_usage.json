@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 27,
+      "attempts": 29,
       "success": 6,
       "failures": 8,
       "latencies_ms": [
@@ -92,8 +92,8 @@
         100,
         100
       ],
-      "rejections": 13,
-      "last_error": "invalid_output",
+      "rejections": 15,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "gemini": {
@@ -137,25 +137,27 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 11,
-      "success": 1,
+      "attempts": 13,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        1350
+        1350,
+        3217,
+        1948
       ],
       "quality": [
-        100
+        100,
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "rej",
         "err",
@@ -193,6 +195,8 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -296,8 +300,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -331,7 +333,9 @@
         "rej",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -376,70 +380,6 @@
     }
   },
   "cache": {
-    "df7bea4e9c6b4299ba7b49d0": {
-      "at": 1797433333,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal ganó la Premier League pese a sufrir 102 lesiones",
-        "caption": "El plantel de Arsenal lideró el índice europeo de lesiones con 102 bajas durante la última temporada. A pesar de superar ampliamente las 50 lesiones de Manchester City, el equipo de Mikel Arteta logró consagrarse campeón de la liga inglesa.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Martin Odegaard",
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Chelsea",
-          "Liverpool",
-          "Real Madrid",
-          "Atletico Madrid",
-          "Tottenham",
-          "Manchester United",
-          "West Ham United",
-          "Burnley"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "a6384e09b7e2ed1cd457784b": {
-      "at": 1797434875,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal ganó la Premier League pese a sufrir 102 lesiones en 2026",
-        "caption": "El equipo de Mikel Arteta lideró la tabla de lesionados de la liga inglesa con 31 bajas más que Chelsea. La cifra récord de 102 problemas físicos pone bajo la lupa la gestión del plantel, que disputó 63 partidos oficiales durante la temporada.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Ed Anton",
-          "James Burrows"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Chelsea",
-          "Liverpool",
-          "Newcastle",
-          "Leeds",
-          "Manchester City",
-          "Manchester United",
-          "Atlético Madrid",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Premier League",
-          "Carabao Cup",
-          "Champions League",
-          "Club World Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "680aaff71e3d28e7ac3d0d03": {
       "at": 1797435125,
       "provider": "groq",
@@ -4855,6 +4795,50 @@
           "Tottenham Hotspur"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "560cb08986e2d470ebbd4eeb": {
+      "at": 1797680350,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River y Belgrano disputan mejor campeón de 2026",
+        "caption": "River dominó la posesión y el ataque frente a Belgrano, según la Liga Profesional. Belgrano, sin embargo, brilló por su solidez defensiva y eficacia colectiva, lo que aviva la discusión sobre quién merece el Trofeo de Campeones.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "2aa9746911dc87dcf5291c81": {
+      "at": 1797680446,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nacho Lago y Luis Silba protagonizan el Reducido entre Deportivo Madryn y Colón",
+        "caption": "Nacho Lago y Luis Silba protagonizan el Reducido entre Deportivo Madryn y Colón. Lago, que debutó a los 15 con Almirante Brown, y Silba, que volvió al fútbol tras trabajar en una cortinería, alimentan el sueño del ascenso.",
+        "visual_subject": "Nacho Lago",
+        "personas": [
+          "Nacho Lago",
+          "Luis Silba"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Colón",
+          "Almirante Brown",
+          "Aurinegro"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
         "ciudad": []
       }
     }
