@@ -145,8 +145,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 38,
-      "success": 8,
+      "attempts": 39,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         1350,
@@ -156,7 +156,8 @@
         2366,
         1748,
         1317,
-        1544
+        1544,
+        2188
       ],
       "quality": [
         100,
@@ -164,6 +165,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -176,7 +178,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -215,7 +216,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -398,24 +400,6 @@
     }
   },
   "cache": {
-    "54acc58d8b0dac9ab42e7f63": {
-      "at": 1797441331,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "D'Onofrio califica de mamarracho el formato del fútbol argentino",
-        "caption": "El ex presidente de River, D'Onofrio, tachó de mamarracho el formato del fútbol argentino tras el título del club. Su declaración reaviva la polémica sobre la estructura del torneo, que según él merma la competitividad y alimenta la bronca entre dirigentes y la hinchada.",
-        "visual_subject": "D'Onofrio",
-        "personas": [
-          "D'Onofrio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d7c2f67ab5564b69fa6daa84": {
       "at": 1797444240,
       "provider": "groq",
@@ -4855,6 +4839,29 @@
           "Boca Juniors"
         ],
         "competicion": [],
+        "ciudad": ""
+      }
+    },
+    "d8be7d83698e788fc137b2cf": {
+      "at": 1797692985,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Fernández titular en el Manchester City vs Hull",
+        "caption": "Enzo Fernández arrancó como titular en el Manchester City frente a Hull City, según Olé. El volante argentino busca afianzar su puesto mientras el City intenta no perderle pisada al Arsenal en la Premier League.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández",
+          "Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Hull City",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": ""
       }
     }
