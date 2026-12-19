@@ -89,8 +89,8 @@
       "blocked_until_utc": 0
     },
     "gemini": {
-      "attempts": 18,
-      "success": 12,
+      "attempts": 19,
+      "success": 13,
       "failures": 4,
       "latencies_ms": [
         1061,
@@ -104,7 +104,8 @@
         961,
         990,
         1059,
-        993
+        993,
+        2027
       ],
       "quality": [
         100,
@@ -118,6 +119,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 2,
@@ -176,7 +178,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -211,6 +212,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -351,25 +353,6 @@
     }
   },
   "cache": {
-    "3f28d2a1b692e286bef50408": {
-      "at": 1797428542,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Espíndola revela secretos del River campeón",
-        "caption": "El joven volante Espíndola habla sobre el DJ del vestuario y el más gracioso del equipo. Un ping-pong imperdible muestra la química del plantel de Leonardo Ponzio.",
-        "visual_subject": "Espíndola",
-        "personas": [
-          "Espíndola",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "29682ce47fa8609a95d7620c": {
       "at": 1797429421,
       "provider": "openrouter",
@@ -4827,6 +4810,30 @@
         ],
         "competicion": "Trofeo de Campeones",
         "ciudad": "Córdoba"
+      }
+    },
+    "01e79aae3ba13865f25f5eb8": {
+      "at": 1797660477,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Federico Almerares recuerda su llegada a Belgrano tras el descenso de River",
+        "caption": "Federico Almerares repasó su etapa en el Pirata luego de la histórica Promoción de 2011 ante River. El delantero, surgido en el Millonario, también destacó sus inicios compartiendo concentración con Lionel Messi en las selecciones juveniles.",
+        "visual_subject": "Federico Almerares",
+        "personas": [
+          "Federico Almerares",
+          "Lionel Messi"
+        ],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Promoción"
+        ],
+        "ciudad": [
+          "Mar del Plata"
+        ]
       }
     }
   }
