@@ -145,9 +145,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 88,
-      "success": 23,
-      "failures": 9,
+      "attempts": 90,
+      "success": 24,
+      "failures": 10,
       "latencies_ms": [
         1350,
         3217,
@@ -171,7 +171,8 @@
         2877,
         1910,
         1565,
-        1623
+        1623,
+        1867
       ],
       "quality": [
         100,
@@ -196,19 +197,18 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 56,
       "last_error": "http_429",
-      "blocked_until_utc": 1797716970
+      "blocked_until_utc": 1797717942
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -246,10 +246,12 @@
         "rej",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1797716970
+      "consecutive_errors": 1,
+      "open_until_utc": 1797717942
     },
     "gemini": {
       "recent": [
@@ -429,28 +431,6 @@
     }
   },
   "cache": {
-    "269b536f12fb6c506fa7b0c2": {
-      "at": 1797465744,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zuqui se despidió de la Católica",
-        "caption": "Zuqui se despidió de la Católica y habló con Oldrá para analizar su posible incorporación a Godoy Cruz, tras superar una grave lesión en el exterior. El ex Boca y Estudiantes podría jerarquizar el plantel del Bodeguero en la elite nacional.",
-        "visual_subject": "Zuqui",
-        "personas": [
-          "Zuqui",
-          "Oldrá"
-        ],
-        "clubes": [
-          "Católica",
-          "Godoy Cruz",
-          "Boca",
-          "Estudiantes"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4e4086ed5c4de71a0b2b1f26": {
       "at": 1797466318,
       "provider": "cloudflare",
@@ -4997,6 +4977,25 @@
         "ciudad": [
           "Elche"
         ]
+      }
+    },
+    "9abf2ac1c6a63418e6fd1951": {
+      "at": 1797716980,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Coudet asume como DT de Elche hasta 2028",
+        "caption": "Coudet, ex River, firmó con Elche y tomará el banquillo en la jornada 18. El contrato se extiende hasta junio de 2028, lo que brinda estabilidad al plantel del club mediterráneo.",
+        "visual_subject": "Coudet",
+        "personas": [
+          "Coudet"
+        ],
+        "clubes": [
+          "River Plate",
+          "Elche"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
