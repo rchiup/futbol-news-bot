@@ -122,8 +122,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 28,
-      "success": 9,
+      "attempts": 30,
+      "success": 11,
       "failures": 7,
       "latencies_ms": [
         116602,
@@ -134,12 +134,16 @@
         141414,
         164115,
         84359,
-        55236
+        55236,
+        100263,
+        125523
       ],
       "quality": [
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -294,8 +298,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -333,9 +335,11 @@
         "rej",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -378,51 +382,6 @@
     }
   },
   "cache": {
-    "260105663a1d5c59b4c4cccf": {
-      "at": 1797553769,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lautaro Martínez juega con Inter",
-        "caption": "Lautaro Martínez se presenta con Inter en la Serie A, mientras que el Bayern Munich juga en la Bundesliga. La actividad deportiva continúa esta semana",
-        "visual_subject": "Lautaro Martínez",
-        "personas": [
-          "Lautaro Martínez"
-        ],
-        "clubes": [
-          "Inter",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Serie A",
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
-    "8d4fb69d6173ce510af72355": {
-      "at": 1797553772,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Carlos Tevez admite su deseo de dirigir a Boca Juniors",
-        "caption": "Carlos Tevez confesó que tiene como objetivo sentarse en el banco de Boca Juniors en el futuro. El Apache repasó su trayectoria y destacó la gestión de Juan Román Riquelme en el club, marcando su postura sobre el presente de la institución.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez",
-          "Juan Román Riquelme",
-          "Diego Maradona"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "b17847689776080e36ef0a05": {
       "at": 1797553776,
       "provider": "cloudflare",
@@ -4933,6 +4892,50 @@
           "Madrid",
           "Liverpool"
         ]
+      }
+    },
+    "b0ca1f2d817bf7850485ec67": {
+      "at": 1797780933,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Uvita Fernández le apuntó durísimo al entrenador de Belgrano tras 0-4",
+        "caption": "Uvita Fernández arremetió contra Zielinski tras el 0-4. El delantero de River cuestionó el planteo del DT de Belgrano después de la goleada 0-4 en Córdoba, evidenciando la polémica crítica.",
+        "visual_subject": "Uvita Fernández",
+        "personas": [
+          "Uvita Fernández",
+          "Zielinski"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano",
+          "Córdoba"
+        ],
+        "competicion": "",
+        "ciudad": [
+          "Córdoba"
+        ]
+      }
+    },
+    "eb6e8c3a19520d30f42fbcc8": {
+      "at": 1797781059,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Mastantuono fue suplente otra vez y la Fiorentina cayó 3-1 ante Bologna",
+        "caption": "Mastantuono volvió al banco y la Fiorentina cayó 3-1 ante Bologna. El gol del ex Vélez Mateo Pellegrino no alcanzó y la Viola quedó a un paso de los puestos de descenso. Mastantuono entró en el segundo tiempo, con el partido 2-1, pero no pudo cambiar la historia.",
+        "visual_subject": "Mastantuono",
+        "personas": [
+          "Mastantuono",
+          "Mateo Pellegrino"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Bologna",
+          "Vélez"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
