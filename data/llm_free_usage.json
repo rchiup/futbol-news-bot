@@ -73,17 +73,19 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
-      "success": 5,
+      "attempts": 19,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         1009,
         1988,
         739,
         2304,
-        1245
+        1245,
+        877
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -119,7 +121,7 @@
       "rejections": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -171,7 +173,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "err",
         "ok",
@@ -208,9 +209,10 @@
         "ok",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -345,24 +347,6 @@
     }
   },
   "cache": {
-    "96ebce183f524e5eb76585e5": {
-      "at": 1797552152,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nicolás Valentini se arrepiente de su salida de Boca",
-        "caption": "Nicolás Valentini admitió que no se fue bien de Boca y que le gustaría volver. Apuntó contra su exrepresentante y reconoció su falta de madurez en ese momento. En Europa encontró continuidad, pero no olvida al club de sus amores.",
-        "visual_subject": "Nicolás Valentini",
-        "personas": [
-          "Nicolás Valentini"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a1bb3b6ff92a8fcfce1d7332": {
       "at": 1797552158,
       "provider": "cloudflare",
@@ -4869,6 +4853,28 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "f9336262bd029e14ceac04f8": {
+      "at": 1797754536,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester United busca evitar un récord negativo ante Arsenal",
+        "caption": "Manchester United visita al puntero Arsenal con la urgencia de mantener su valla invicta. Si el equipo de Erik ten Hag recibe al menos un gol, igualará la marca histórica de 16 partidos consecutivos sin dejar su arco en cero desde el inicio de la temporada 1890-91.",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Arsenal",
+          "Newton Heath LYR"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
