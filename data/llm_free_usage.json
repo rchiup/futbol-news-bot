@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 78,
-      "success": 20,
-      "failures": 11,
+      "attempts": 80,
+      "success": 21,
+      "failures": 12,
       "latencies_ms": [
         2075,
         1265,
@@ -120,9 +120,11 @@
         1411,
         2280,
         2501,
-        1538
+        1538,
+        2401
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -146,7 +148,7 @@
       ],
       "rejections": 47,
       "last_error": "http_429",
-      "blocked_until_utc": 1797802264
+      "blocked_until_utc": 1797802841
     },
     "openrouter": {
       "attempts": 40,
@@ -195,8 +197,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -234,10 +234,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797802264
+      "consecutive_errors": 1,
+      "open_until_utc": 1797802841
     },
     "gemini": {
       "recent": [
@@ -417,30 +419,6 @@
     }
   },
   "cache": {
-    "a17dc82b012f04a566c4f653": {
-      "at": 1797557513,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona vapuleó a Málaga con dobletes de Fermín y Gabriel Jesús",
-        "caption": "Barcelona arrasó a Málaga en La Rosaleda con dos goles de Fermín y Jesús. El triunfo amplió la racha positiva del culé a cinco partidos y dejó al blanquiazul sin puntos en casa.",
-        "visual_subject": "Gabriel Jesús",
-        "personas": [
-          "Fermín",
-          "Gabriel Jesús"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Málaga"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": [
-          "Málaga"
-        ]
-      }
-    },
     "53709fe2c6a3ea63fa5f8f2a": {
       "at": 1797558614,
       "provider": "zai",
@@ -4947,6 +4925,23 @@
           "Apertura"
         ],
         "ciudad": []
+      }
+    },
+    "2e607afce4eda805d56c6b9d": {
+      "at": 1797802303,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Golpe a Crystal Palace: empata 1‑1 con Liverpool y cae al play‑off",
+        "caption": "Crystal Palace logró empatar 1‑1 en Anfield tras remontar, pero el punto los dejó en la zona de play‑off de descenso de la WSL. El empate mantiene a Liverpool fuera de la lucha, mientras la defensa del Palace cedió en los minutos finales.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Crystal Palace",
+          "Liverpool"
+        ],
+        "competicion": "Women's Super League",
+        "ciudad": "Liverpool"
       }
     }
   }
