@@ -73,7 +73,7 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -84,11 +84,31 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        2075
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -99,7 +119,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -131,16 +150,16 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797725721
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "err",
         "err",
-        "err",
         "rej",
         "ok",
         "rej",
@@ -176,6 +195,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -4830,12 +4850,12 @@
       }
     },
     "d7c343e218783a8a7fff8a36": {
-      "at": 1797729935,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "at": 1797730214,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
       "data": {
-        "headline": "River le dio un baile a Belgrano",
-        "caption": "River mostró su mejor versión y le ganó con claridad a Belgrano, un equipo que no pudo contener el ataque millonario. El equipo de River demostró su proyección como campeón.",
+        "headline": "River le dio un baile a Belgrano y se perfila campeón",
+        "caption": "River, bajo la dirección de su DT, superó a Belgrano con una victoria contundente en la cancha. El triunfo consolida al equipo como favorito al título y reaviva la esperanza de la hinchada tras una temporada irregular.",
         "visual_subject": "",
         "personas": [],
         "clubes": [
