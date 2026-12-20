@@ -97,15 +97,17 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 12,
-      "success": 3,
+      "attempts": 13,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         2075,
         1265,
-        1897
+        1897,
+        2519
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -114,9 +116,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 7,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         116602,
         150407,
@@ -140,11 +142,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -183,7 +184,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -282,7 +284,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "err",
         "rej",
@@ -321,9 +322,10 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -366,24 +368,6 @@
     }
   },
   "cache": {
-    "ceda135d781c90f3eb3a37c0": {
-      "at": 1797552425,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Luciano Nakis asume la presidencia de Independiente",
-        "caption": "Luciano Nakis inició sus funciones como presidente de Independiente con un acto en el Estadio Libertadores de América, tras una elección récord en el club. Nakis asume el cargo con el desafío de liderar al equipo en este nuevo período.",
-        "visual_subject": "Luciano Nakis",
-        "personas": [
-          "Luciano Nakis"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b16d77a811498ab940f028d0": {
       "at": 1797552581,
       "provider": "cloudflare",
@@ -4909,6 +4893,27 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "3dff03e97b2fc93024e9cd08": {
+      "at": 1797773534,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Astrada apunta a Icardi: River debería hablar con el agente libre",
+        "caption": "Leonardo Astrada, director de River, pidió hablar con el agente libre Mauro Icardi. El exdelantero, sin contrato, sería una opción de alta categoría y reaviva el debate sobre la política de fichajes de River.",
+        "visual_subject": "Mauro Icardi",
+        "personas": [
+          "Leonardo Astrada",
+          "Mauro Icardi"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
