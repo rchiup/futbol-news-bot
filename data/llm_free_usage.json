@@ -2,8 +2,8 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 18,
+      "attempts": 30,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         5412,
@@ -23,7 +23,12 @@
         3589,
         3736,
         8465,
-        6783
+        6783,
+        3911,
+        4535,
+        3735,
+        3058,
+        12184
       ],
       "quality": [
         100,
@@ -43,17 +48,26 @@
         100,
         100,
         85,
+        100,
+        100,
+        85,
+        100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 0,
+      "attempts": 7,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1009
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 6,
       "last_error": "content_rejected"
     }
@@ -108,7 +122,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "err",
@@ -147,7 +160,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -157,12 +171,6 @@
         "ok",
         "ok",
         "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -192,6 +200,12 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "ok"
       ],
@@ -284,160 +298,6 @@
     }
   },
   "cache": {
-    "0db3999c47f08b4ae8cc606d": {
-      "at": 1797476199,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Boca lideran el bombo 1 de la Libertadores",
-        "caption": "River y Boca están en el bombo 1 de la Libertadores, América de Cali es el último clasificado tras el título de Independiente Santa Fe en Colombia, ya hay 28 clubes en fase de grupos. La Copa Libertadores definirá a sus participantes, con River y Boca como principales candidatos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca",
-          "América de Cali",
-          "Independiente Santa Fe"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "a754c8006a527195004baf41": {
-      "at": 1797479751,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Delantero de 30 años regresa al fútbol argentino",
-        "caption": "El delantero de 30 años vuelve al país luego de cuatro años y medio, tras haber sido multicampeón en Boca Juniors y jugar un Mundial, ahora lo hace como agente libre. Su regreso al fútbol argentino genera expectativa sobre su próximo destino.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "81ca8a78a069c760a61ac30b": {
-      "at": 1797491264,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo envuelto en polémica por burla",
-        "caption": "Cristiano Ronaldo ridiculizó a un empleado de seguridad en Arabia Saudita, el joven expresó su decepción en redes sociales, nunca esperó algo así de su admirado futbolista, según reportes de Clarín Deportes",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "Arabia Saudita"
-        ]
-      }
-    },
-    "a414b17beca7b2c99fec0c1f": {
-      "at": 1797491716,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cole Palmer busca salvar su temporada con Chelsea",
-        "caption": "Cole Palmer anotó en el empate 3-3 contra Manchester City, después de una temporada decepcionante. El experto Phil McNulty se pregunta si esto puede ser el punto de inflexión para el delantero, que ha tenido problemas de lesiones y falta de forma.",
-        "visual_subject": "Cole Palmer",
-        "personas": [
-          "Cole Palmer",
-          "Phil McNulty",
-          "Mauricio Pochettino",
-          "Thomas Tuchel",
-          "Morgan Rogers",
-          "Pat Nevin",
-          "Xabi Alonso",
-          "Joao Pedro"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Nations League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Manchester",
-          "Berlín"
-        ]
-      }
-    },
-    "e2ee85422b3b79bfcaea6cb5": {
-      "at": 1797492462,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Garnacho podría dejar Aston Villa",
-        "caption": "Alejandro Garnacho no ha convencido en Aston Villa y podría dejar el club en enero. Garnacho ha jugado solo tres minutos en la liga y no ha empezado ningún partido, lo que ha generado rumores de una posible salida. Chelsea y Villa deberán llegar a un acuerdo para terminar el préstamo",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Harvey Elliott",
-          "John Stones"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea",
-          "Inter",
-          "Manchester City",
-          "Strasbourg",
-          "Monza",
-          "Benfica",
-          "Napoli",
-          "Middlesbrough",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A",
-          "Champions League",
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
-    "614a3b04784f6b4f2ba6bba0": {
-      "at": 1797492565,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bruno Fernandes cae al quinto lugar",
-        "caption": "Bruno Fernandes, de Manchester United, cayó al quinto lugar en la lista de los mejores número 10 de la Premier League, según Football365, debido a su declive en el rendimiento esta temporada. Su estadísticas siguen siendo decentes, pero su falta de aportación defensiva lo hace un lujo que United no puede permitirse.",
-        "visual_subject": "Bruno Fernandes",
-        "personas": [
-          "Bruno Fernandes",
-          "Mikkel Damsgaard",
-          "Cole Palmer",
-          "James Maddison",
-          "Kiernan Dewsbury-Hall",
-          "Rayan Cherki",
-          "Morgan Gibbs-White"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Brentford",
-          "Chelsea",
-          "Tottenham Hotspur",
-          "Everton",
-          "Manchester City",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "4b611b27f2c9cd6382435652": {
       "at": 1797492704,
       "provider": "cloudflare",
@@ -4885,6 +4745,140 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "7e251d205981855f6191cb9c": {
+      "at": 1797725310,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea decide vender a Estevao Willian",
+        "caption": "Estevao Willian podría dejar Chelsea en enero. Arsenal ofreció £90m por el joven extremo brasileño, quien no tiene garantizado un lugar en la alineación titular de Xabi Alonso. El equipo londinense estaría dispuesto a vender al jugador.",
+        "visual_subject": "Estevao Willian",
+        "personas": [
+          "Estevao Willian",
+          "Xabi Alonso",
+          "Fabrizio Romano",
+          "Pat Nevin"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5f319309a558197b24f1e6a4": {
+      "at": 1797725314,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "De Zerbi defiende a Solanke pese a derrota",
+        "caption": "Roberto De Zerbi destacó la buena actuación de Dominic Solanke en la derrota 2-1 de Tottenham ante Liverpool, a pesar de que el delantero falló varias oportunidades de gol. Solanke jugó 89 minutos y tuvo tres disparos, uno de ellos a puerta, y De Zerbi consideró que tuvo mala suerte. Por su parte, Cody Gakpo, goleador del partido, elogió a Spurs y destacó que el espacio en el campo les permitió crear oportunidades.",
+        "visual_subject": "Roberto De Zerbi",
+        "personas": [
+          "Roberto De Zerbi",
+          "Dominic Solanke",
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "af8094888a75356c82d8d08c": {
+      "at": 1797725318,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gakpo le da la victoria a Liverpool",
+        "caption": "Cody Gakpo anotó dos goles para darle la victoria a Liverpool sobre Tottenham, equipo que lo había intentado fichar en el verano. Gakpo abrió el marcador y selló la victoria en el minuto 83, después de que James Maddison había empatado el partido para Spurs.",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Dominic Solanke",
+          "James Maddison",
+          "Andoni Iraola",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "2461ade49e4a346ee82cbfc2": {
+      "at": 1797725322,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Juan Pablo Vojvoda renueva con Fortaleza hasta mediados de 2028",
+        "caption": "Juan Pablo Vojvoda extendió su vínculo con Fortaleza tras lograr el ascenso sin cobrar su sueldo. El ex DT de Racing, que llegó al club a fines de 2026, ahora comandará al equipo en el Brasileirao con un contrato vigente hasta 2028.",
+        "visual_subject": "Juan Pablo Vojvoda",
+        "personas": [
+          "Juan Pablo Vojvoda"
+        ],
+        "clubes": [
+          "Fortaleza",
+          "Racing"
+        ],
+        "competicion": [
+          "Brasileirao"
+        ],
+        "ciudad": []
+      }
+    },
+    "e9adfac6155608377d867947": {
+      "at": 1797725325,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Deportivo Madryn ascendió con polémica",
+        "caption": "Deportivo Madryn le ganó 3-2 a Colón en la final, con dos goles polémicos, y se convirtió en el primer equipo patagónico en ascender a la máxima categoría, según La Nación Deportes. El partido se jugó en el estadio Sastre y el Aurinegro se impuso al Sabalero. Esta victoria histórica para Deportivo Madryn genera debate por los goles polémicos",
+        "visual_subject": "Deportivo Madryn",
+        "personas": [],
+        "clubes": [
+          "Deportivo Madryn",
+          "Colón"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "40122b438c6191f81880dfa5": {
+      "at": 1797725337,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Belgrano se disputan el Trofeo de Campeones",
+        "caption": "River y Belgrano cierran el año con un partido apasionante en el Kempes, con el Trofeo de Campeones en juego. Ambos equipos buscan la copa y el derecho a disputar dos finales ante Boca el próximo año, con realidades opuestas pero el mismo objetivo. El partido define el campeón del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Kempes"
+        ]
       }
     }
   }
