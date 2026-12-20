@@ -1,213 +1,40 @@
 {
-  "date_utc": "2026-12-19",
+  "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 44,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
-        3383,
-        3311,
-        4120,
-        2779,
-        3056,
-        2635,
-        4020,
-        3409,
-        3018,
-        3523,
-        2950,
-        2471,
-        4709,
-        2390,
-        3428,
-        3067,
-        3421,
-        3636,
-        3877,
-        2486,
-        2904,
-        5542,
-        3282,
-        2367,
-        2874,
-        2841,
-        2707,
-        4097,
-        6669,
-        2141
+        5412,
+        2906,
+        3576,
+        2932,
+        7358,
+        9225
       ],
       "quality": [
         100,
         100,
         100,
-        100,
-        75,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 16,
-      "last_error": "content_rejected"
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 10,
-      "failures": 11,
-      "latencies_ms": [
-        106006,
-        77807,
-        191313,
-        290058,
-        21630,
-        147886,
-        284640,
-        86423,
-        150415,
-        160047
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        100
-      ],
-      "rejections": 19,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 14,
-      "failures": 4,
-      "latencies_ms": [
-        1061,
-        1501,
-        1001,
-        914,
-        987,
-        1378,
-        1286,
-        748,
-        961,
-        990,
-        1059,
-        993,
-        2027,
-        2352
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
         100,
         100,
         100
       ],
       "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "content_rejected"
     },
-    "groq": {
-      "attempts": 104,
-      "success": 25,
-      "failures": 17,
-      "latencies_ms": [
-        1350,
-        3217,
-        1948,
-        2301,
-        2366,
-        1748,
-        1317,
-        1544,
-        2188,
-        2024,
-        1690,
-        2260,
-        1877,
-        3090,
-        4143,
-        3552,
-        2236,
-        1926,
-        1712,
-        2877,
-        1910,
-        1565,
-        1623,
-        1867,
-        2030
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 62,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797725721
+    "gemini": {
+      "attempts": 2,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 2,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -257,8 +84,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -296,7 +121,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -304,14 +131,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -339,6 +158,14 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "ok",
         "ok",
@@ -433,129 +260,6 @@
     }
   },
   "cache": {
-    "b87567670566f51455891b92": {
-      "at": 1797466323,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Estudiantes renueva a Sosa a los 41 años",
-        "caption": "Sosa firmó una nueva temporada con Estudiantes a los 41 años, según informó Olé. El arquero, apodado “El Principito”, pasa a ser uno de los escasos jugadores mayores de 40 que siguen activos en la Liga Profesional, lo que reaviva el debate sobre la edad y el rendimiento.",
-        "visual_subject": "Sosa",
-        "personas": [
-          "Sosa"
-        ],
-        "clubes": [
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
-    "c12cfbca4b138b4b00298980": {
-      "at": 1797466327,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Atlético de Madrid golea con póker de Arnau Ortiz",
-        "caption": "Arnau Ortiz anotó cuatro goles para Atlético de Madrid, Cuti Romero también marcó, y el equipo logró una victoria contundente. La destacada actuación de Arnau Ortiz fue clave para el resultado, según La Nación Deportes.",
-        "visual_subject": "Arnau Ortiz",
-        "personas": [
-          "Arnau Ortiz",
-          "Cuti Romero"
-        ],
-        "clubes": [
-          "Atlético de Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "6d510f77e2d34de170770778": {
-      "at": 1797466330,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cuti Romero marcó en la goleada de Atlético de Madrid",
-        "caption": "Cuti Romero volvió al gol en la victoria de su equipo, mientras que Franco Mastantuono celebró desde el banco la clasificación de Fiorentina. La goleada de Atlético de Madrid destacó en la jornada de copas nacionales en Europa.",
-        "visual_subject": "Cuti Romero",
-        "personas": [
-          "Cuti Romero",
-          "Franco Mastantuono"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Fiorentina"
-        ],
-        "competicion": [
-          "copas nacionales en Europa"
-        ],
-        "ciudad": []
-      }
-    },
-    "2f5a07923c6902412912abcb": {
-      "at": 1797466333,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Banfield admite deuda de 30 millones",
-        "caption": "El Taladro reconoció un déficit de casi 30 millones de dólares y la dirigencia de Matías Mariotto negocia para levantar la sanción de FIFA, Matías Mariotto busca soluciones urgentes para el club.",
-        "visual_subject": "Matías Mariotto",
-        "personas": [
-          "Matías Mariotto"
-        ],
-        "clubes": [
-          "Banfield"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "cb7c00a737d085f17500034e": {
-      "at": 1797466335,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Luis Enrique gana la Copa Intercontinental",
-        "caption": "Luis Enrique llevó al PSG a coronarse campeón del mundo al vencer 2-0 a Mamelodi Sundowns, sumando su decimocuarto trofeo como entrenador, según La Nación Deportes. El equipo francés revalidó su dominio internacional con esta victoria en Qatar.",
-        "visual_subject": "Luis Enrique",
-        "personas": [
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "PSG",
-          "Mamelodi Sundowns"
-        ],
-        "competicion": [
-          "Copa Intercontinental"
-        ],
-        "ciudad": [
-          "Qatar"
-        ]
-      }
-    },
-    "340a06f714523371716d3c58": {
-      "at": 1797466442,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y Barracas Central evitan expulsados, Lanús e Instituto acumulan castigos",
-        "caption": "Boca y Barracas Central son los únicos equipos sin expulsados en la Liga Profesional. El análisis de Apertura y Clausura sitúa a Lanús e Instituto, vinculados al presidente Chiqui Tapia, entre los clubes con menos castigos, avivando la polémica sobre posibles favores institucionales.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barracas Central",
-          "Boca",
-          "Lanús",
-          "Instituto"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
     "8430c8eceda9828cbd0d20fa": {
       "at": 1797466932,
       "provider": "cloudflare",
@@ -5000,6 +4704,150 @@
           "Liga Profesional"
         ],
         "ciudad": []
+      }
+    },
+    "21b67b90497db67a1eb776f6": {
+      "at": 1797724909,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal puede dejar a Man Utd en zona de descenso",
+        "caption": "Arsenal, líder de la Premier, enfrenta a Man Utd, que lucha por salir de la zona de descenso con solo 11 puntos en 15 partidos. El partido se disputará en el Emirates el domingo 20 de diciembre.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Martin Zubimendi",
+          "Bukayo Saka",
+          "Noni Madueke",
+          "Eberechi Eze",
+          "Christos Tzolis",
+          "Jurrien Timber",
+          "Ben White",
+          "Matheus Cunha",
+          "Lisandro Martinez",
+          "Matthijs de Ligt",
+          "Ayden Heaven",
+          "Leny Yoro",
+          "Carlos Baleba",
+          "Benjamin Sesko",
+          "Manuel Ugarte",
+          "Kobbie Mainoo",
+          "Marcus Rashford"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Man Utd",
+          "Bournemouth",
+          "Crystal Palace",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "8a24433969e0e5a909702710": {
+      "at": 1797724912,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Driussi define con sutileza para River",
+        "caption": "Con un toquecito al segundo palo, Sebastián Driussi puso en ventaja a River ante Belgrano, según Olé Argentina. El Gordo marcó el primer gol del partido.",
+        "visual_subject": "Sebastián Driussi",
+        "personas": [
+          "Sebastián Driussi"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d1b5964a9cff98119675af8b": {
+      "at": 1797724921,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nico Paz igualó ante Milan",
+        "caption": "Nico Paz marcó el gol del empate 1-1 en San Siro, suma 22 goles en la temporada con el Como y otros cinco con la Selección Argentina. El argentino sigue destacándose en la Serie A.",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz"
+        ],
+        "clubes": [
+          "Como",
+          "Milan"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": [
+          "San Siro"
+        ]
+      }
+    },
+    "e7f4ae3317fa6d636dd67444": {
+      "at": 1797724924,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Szappanos fue el héroe de Újpest",
+        "caption": "Peter Szappanos atajó un penal y convirtió un gol agónico en el clásico de Hungría ante el Ferencvaros. Fue la figura del partido según Olé Argentina.",
+        "visual_subject": "Peter Szappanos",
+        "personas": [
+          "Peter Szappanos"
+        ],
+        "clubes": [
+          "Újpest",
+          "Ferencvaros"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d1fd09511693a7a7c7976385": {
+      "at": 1797724931,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Federico Coria se retira del tenis",
+        "caption": "Federico Coria, hermano menor del Mago, confirmó su retiro en Párense de Manos IV, y se despide en el challenger de Rosario. Su hermano fue finalista de Roland Garros y él llegó a ser top 50.",
+        "visual_subject": "Federico Coria",
+        "personas": [
+          "Federico Coria"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "139896f1cfd02349694cbf6d": {
+      "at": 1797724940,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Racing conquistó el Trofeo de Campeonas ante Boca",
+        "caption": "Racing se impuso por 7-6 en penales después de empatar sin goles en Quilmes, accediendo a la Copa Libertadores Femenina por primera vez. La Academia igualó sin goles durante los noventa minutos reglamentarios.",
+        "visual_subject": "Racing",
+        "personas": [],
+        "clubes": [
+          "Racing",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeonas",
+          "Copa Libertadores Femenina"
+        ],
+        "ciudad": [
+          "Quilmes"
+        ]
       }
     }
   }
