@@ -2,11 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
-      "success": 40,
+      "attempts": 53,
+      "success": 41,
       "failures": 0,
       "latencies_ms": [
-        8645,
         2691,
         2455,
         2935,
@@ -35,7 +34,8 @@
         3943,
         3146,
         2047,
-        3159
+        3159,
+        2340
       ],
       "quality": [
         100,
@@ -43,11 +43,11 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -110,7 +110,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -209,7 +209,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -245,7 +244,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -336,25 +336,6 @@
     }
   },
   "cache": {
-    "84f4022f04b95045b1818210": {
-      "at": 1797510723,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona apunta a figura del Manchester City tras fallar a Julián Álvarez",
-        "caption": "Barcelona, que vio frustrado el fichaje de Julián Álvarez, ya tiene en la mira a una figura del Manchester City. El club catalán lo sigue de cerca mientras la Premier se prepara para imponer una sanción en Inglaterra que podría frenar su llegada.",
-        "visual_subject": "",
-        "personas": [
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "263c83b3eda7756b527bc112": {
       "at": 1797521375,
       "provider": "groq",
@@ -4817,6 +4798,20 @@
         "clubes": [],
         "competicion": "Boxeo",
         "ciudad": ""
+      }
+    },
+    "37193da682d8ca6c8cbb7e9b": {
+      "at": 1797734382,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "El fútbol argentino tiene un campeón cada 43 días",
+        "caption": "Cada consagración es una alegría para los clubes, pero la acumulación de torneos y finales genera dudas sobre el valor de ser campeón. Según Perfil Deportes, esto plantea la pregunta de si se está premiando más o se está desprestigiando el título.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
