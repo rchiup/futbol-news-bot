@@ -2,8 +2,8 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 16,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         5412,
@@ -11,7 +11,12 @@
         3576,
         2932,
         7358,
-        9225
+        9225,
+        2471,
+        5598,
+        2971,
+        3305,
+        8645
       ],
       "quality": [
         100,
@@ -19,18 +24,23 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 2,
+      "attempts": 5,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 2,
+      "rejections": 5,
       "last_error": "content_rejected"
     }
   },
@@ -84,9 +94,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -122,6 +129,9 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
+        "rej",
         "rej",
         "rej"
       ],
@@ -131,14 +141,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -164,6 +166,14 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -260,111 +270,6 @@
     }
   },
   "cache": {
-    "8430c8eceda9828cbd0d20fa": {
-      "at": 1797466932,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Defensor de Boca pasó por el quirófano",
-        "caption": "Un futbolista de Boca Juniors se sometió a una cirugía por pubalgia y su presencia en los primeros partidos de 2027 está en duda, según Infobae Deportes. La lesión lo aquejó durante meses y ahora su recuperación es clave para el arranque de temporada. ",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "86c7b5c92a73624583bf8273": {
-      "at": 1797466936,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Bayern Munich humilla a Barcelona con un 4-1 en Champions League",
-        "caption": "Bayern Munich le propinó un baile histórico al Barcelona en el cierre de la fase de liga de la Champions League femenina. Con este contundente 4-1, las alemanas se llevaron la nota más alta del certamen mientras las blaugranas sufrieron una derrota inesperada.",
-        "visual_subject": "Bayern Munich",
-        "personas": [],
-        "clubes": [
-          "Bayern Munich",
-          "Barcelona"
-        ],
-        "competicion": "UEFA Women's Champions League",
-        "ciudad": ""
-      }
-    },
-    "54e2bdf3d99c7e107136bed0": {
-      "at": 1797466950,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool muestra profundidad de plantel",
-        "caption": "Liverpool necesitará que sus jugadores suplentes den un paso al frente durante la temporada de vacaciones, y la victoria en los cuartos de final de la Carabao Cup del miércoles mostró de qué son capaces. La victoria fue un ejemplo de la profundidad del plantel de Liverpool, que será crucial en el período festivo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "c107f63cbfa3a6a39e00b06d": {
-      "at": 1797466953,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Buenos Aires sede del Sports Summit 2027",
-        "caption": "El Sports Summit 2027 se realizará el 17 y 18 de marzo, Infobae Deportes informa que seis figuras del deporte mundial participarán del evento en la ciudad de Buenos Aires, según se confirmó para el encuentro que reúne a la industria deportiva desde 2019",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
-    "e1a5206ab5870cff36c9750b": {
-      "at": 1797467263,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal y Manchester City confían en avanzar",
-        "caption": "Alessia Russo anotó un hat-trick para Arsenal en su victoria 6-1 sobre Inter Milan, mientras que Manchester City ganó 3-0 contra Austria Vienna. Ambos equipos ingleses se enfrentarán a rivales europeos en los play-offs de la Champions League femenina.",
-        "visual_subject": "Alessia Russo",
-        "personas": [
-          "Alessia Russo",
-          "Khadija Shaw",
-          "Beth Mead",
-          "Melissa Clarke-Reed",
-          "Renee Slegers",
-          "Nick Cushing",
-          "Fara Williams"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Lyon",
-          "Bayern Munich",
-          "Chelsea",
-          "Barcelona",
-          "Real Madrid",
-          "Inter Milan",
-          "Austria Vienna",
-          "Benfica",
-          "Roma",
-          "Paris St-Germain",
-          "Paris FC"
-        ],
-        "competicion": [
-          "Champions League femenina"
-        ],
-        "ciudad": []
-      }
-    },
     "8dc8111caf9d40f1de98963a": {
       "at": 1797467266,
       "provider": "cloudflare",
@@ -4848,6 +4753,124 @@
         "ciudad": [
           "Quilmes"
         ]
+      }
+    },
+    "47c882809c1cd611e44e0cc9": {
+      "at": 1797725070,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nazareno Solís fue clave en el ascenso de Deportivo Madryn",
+        "caption": "Nazareno Solís anotó un gol y provocó otro en el triunfo por 3 a 2 ante Colón. Fue héroe del ascenso de Deportivo Madryn a Primera después de años en préstamo en Boca",
+        "visual_subject": "Nazareno Solís",
+        "personas": [
+          "Nazareno Solís"
+        ],
+        "clubes": [
+          "Boca",
+          "Deportivo Madryn",
+          "Colón"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "6596060572184a894212c347": {
+      "at": 1797725081,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cody Gakpo le hace pagar a Tottenham",
+        "caption": "Cody Gakpo anotó dos goles y llevó a Liverpool a la victoria contra Tottenham, el equipo que intentó ficharlo en el último mercado de pases. Gakpo se convirtió en el héroe del partido con su doblete, después de que Tottenham había igualado el marcador gracias a un gol de James Maddison.",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Andy Robertson",
+          "Bradley Barcola",
+          "Trey Nyoni",
+          "Antonin Kinsky",
+          "Dominic Solanke",
+          "Sandro Tonali",
+          "Alisson",
+          "James Maddison",
+          "Mohammed Kudus",
+          "Jeremy Jacquet",
+          "Jeremie Frimpong",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham",
+          "Manchester City",
+          "Bournemouth"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ddf5960f596407113dae617b": {
+      "at": 1797725084,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "De Zerbi cuestiona decisión de VAR en derrota de Spurs",
+        "caption": "Roberto De Zerbi apuntó contra el VAR tras no conceder un penal por la entrada de Bradley Barcola a Destiny Udogie. Tottenham cayó 2-1 ante Liverpool en la Premier League. La decisión generó polémica",
+        "visual_subject": "Roberto De Zerbi",
+        "personas": [
+          "Roberto De Zerbi",
+          "Bradley Barcola",
+          "Destiny Udogie"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9620cad99efaf6dc6486c5fe": {
+      "at": 1797725087,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Iraola considera merecida la victoria de Liverpool",
+        "caption": "Andoni Iraola valoró la victoria de su equipo Liverpool por 2-1 sobre Tottenham en un partido intenso en Anfield, calificándolo de abierto y entretenido, según informa la BBC Sport. La victoria se produjo en un encuentro de alto nivel, destacó el técnico.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "9abf88922602c6f9ebadf836": {
+      "at": 1797725096,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Spurs reclaman penal en derrota ante Liverpool",
+        "caption": "La derrota de Spurs ante Liverpool generó polémica por un posible penal no sancionado. Según BBC Sport, el equipo londinense debería haber sido beneficiado con un tiro libre directo, lo que cambia la perspectiva del partido. La no concesión del penal es el centro del debate",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Spurs",
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
