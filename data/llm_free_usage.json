@@ -2,11 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 32,
+      "attempts": 43,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3576,
         2932,
         7358,
         9225,
@@ -35,7 +34,8 @@
         2850,
         2861,
         2973,
-        3640
+        3640,
+        2232
       ],
       "quality": [
         100,
@@ -51,11 +51,11 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -184,7 +184,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -223,7 +222,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -314,36 +314,6 @@
     }
   },
   "cache": {
-    "d5f0a932ec156784074f4f6a": {
-      "at": 1797501347,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Romano advierte: Arsenal y PSG pelean a 100 M por Nusa",
-        "caption": "Fabrizio Romano dice que Antonio Nusa, agente de Arteta, atrae a Arsenal y PSG. Leipzig pide más de 100 millones de euros y asegura que venderlo en enero será muy difícil, lo que aviva la pugna entre los clubes ingleses.",
-        "visual_subject": "Fabrizio Romano",
-        "personas": [
-          "Fabrizio Romano",
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Paris Saint-Germain",
-          "Red Bull Leipzig",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Leipzig",
-          "Manchester"
-        ]
-      }
-    },
     "2f62e6a9d22fe50c1f8a5836": {
       "at": 1797502523,
       "provider": "groq",
@@ -4856,6 +4826,23 @@
         "competicion": [
           "Libertadores"
         ],
+        "ciudad": []
+      }
+    },
+    "d7c343e218783a8a7fff8a36": {
+      "at": 1797729935,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River le dio un baile a Belgrano",
+        "caption": "River mostró su mejor versión y le ganó con claridad a Belgrano, un equipo que no pudo contener el ataque millonario. El equipo de River demostró su proyección como campeón.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
