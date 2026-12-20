@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 68,
-      "success": 19,
-      "failures": 6,
+      "attempts": 70,
+      "success": 20,
+      "failures": 7,
       "latencies_ms": [
         2075,
         1265,
@@ -119,9 +119,11 @@
         1795,
         1411,
         2280,
-        2501
+        2501,
+        1538
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -144,7 +146,7 @@
       ],
       "rejections": 43,
       "last_error": "http_429",
-      "blocked_until_utc": 1797795914
+      "blocked_until_utc": 1797796786
     },
     "openrouter": {
       "attempts": 40,
@@ -195,8 +197,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -230,12 +230,14 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1797795914
+      "open_until_utc": 1797796786
     },
     "gemini": {
       "recent": [
@@ -415,24 +417,6 @@
     }
   },
   "cache": {
-    "83162da9c86ab641ac963ddd": {
-      "at": 1797557511,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River incorpora exjugador al cuerpo técnico de Ponzio",
-        "caption": "Ponzio sumará a un exjugador del club como ayudante de campo en enero. La medida, anunciada tras confirmar su continuidad hasta 2027, busca reforzar la dirección técnica con sangre riverplatense.",
-        "visual_subject": "Ponzio",
-        "personas": [
-          "Ponzio"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a17dc82b012f04a566c4f653": {
       "at": 1797557513,
       "provider": "groq",
@@ -4942,6 +4926,27 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "191d7f2549d42e466740c2ad": {
+      "at": 1797795940,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River le dio un papelón a Belgrano con 0-4 en el Kempes",
+        "caption": "River arrasó a Belgrano 0-4 en el Kempes, dejando a la hinchada sin respuestas. El técnico Ricardo Zielinski fue señalado por la falta de ajustes tácticos, obligando al club a repensar su plantel de cara a la Libertadores 2027.",
+        "visual_subject": "",
+        "personas": [
+          "Ricardo Zielinski"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Apertura"
+        ],
+        "ciudad": []
       }
     }
   }
