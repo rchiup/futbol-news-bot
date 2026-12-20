@@ -122,8 +122,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 26,
-      "success": 8,
+      "attempts": 27,
+      "success": 9,
       "failures": 6,
       "latencies_ms": [
         116602,
@@ -133,12 +133,14 @@
         717189,
         141414,
         164115,
-        84359
+        84359,
+        55236
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -150,7 +152,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -292,7 +294,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -331,9 +332,10 @@
         "err",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -376,31 +378,6 @@
     }
   },
   "cache": {
-    "3b30e39a3aa398b06e3eef2b": {
-      "at": 1797553767,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Neymar y Armani podrían enfrentar a Boca o River",
-        "caption": "Neymar, Armani y Cardona avanzan en la Libertadores con Santos y Atlético Nacional, equipos que podrían ser rivales de Boca o River en la fase de grupos, según Olé Argentina. El sorteo de las fases previas ya definieron sus rivales y el mapa hacia la fase de grupos.",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar",
-          "Armani",
-          "Cardona"
-        ],
-        "clubes": [
-          "Santos",
-          "Atlético Nacional",
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "260105663a1d5c59b4c4cccf": {
       "at": 1797553769,
       "provider": "cloudflare",
@@ -4929,6 +4906,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "07f8694457322408123254f1": {
+      "at": 1797779173,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Alexander-Arnold pide volver a Liverpool tras error en Madrid",
+        "caption": "Alexander-Arnold dice que su paso por Real Madrid fue un error y quiere volver a Liverpool, pero Mourinho no permite salida en enero y el jugador solo ha disputado cinco partidos de titular esta temporada.",
+        "visual_subject": "Trent Alexander-Arnold",
+        "personas": [
+          "Trent Alexander-Arnold",
+          "Fabrizio Romano",
+          "Denzel Dumfries",
+          "Federico Valverde",
+          "Jose Mourinho"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "Bayern Munich"
+        ],
+        "competicion": "LaLiga",
+        "ciudad": [
+          "Madrid",
+          "Liverpool"
+        ]
       }
     }
   }
