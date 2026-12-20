@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 35,
-      "success": 9,
-      "failures": 0,
+      "attempts": 39,
+      "success": 12,
+      "failures": 1,
       "latencies_ms": [
         2075,
         1265,
@@ -109,9 +109,15 @@
         2630,
         2579,
         1613,
-        1295
+        1295,
+        1327,
+        3191,
+        1753
       ],
       "quality": [
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -123,7 +129,8 @@
         100
       ],
       "rejections": 26,
-      "last_error": "content_rejected"
+      "last_error": "http_429",
+      "blocked_until_utc": 1797789830
     },
     "openrouter": {
       "attempts": 40,
@@ -172,10 +179,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "err",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -211,10 +214,14 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797789830
     },
     "gemini": {
       "recent": [
@@ -394,76 +401,6 @@
     }
   },
   "cache": {
-    "c38055ccdd2d384ece04b727": {
-      "at": 1797553909,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wolff critica órdenes de equipo en F1",
-        "caption": "Toto Wolff gestionó la batalla entre George Russell y su compañero de equipo en el Gran Premio de Qatar, criticando las órdenes de equipo que según él ensombrecen el campeonato. Wolff intervino para calmar la situación, evitando que la competencia entre sus pilotos afectara el resultado del equipo.",
-        "visual_subject": "Toto Wolff",
-        "personas": [
-          "Toto Wolff",
-          "George Russell"
-        ],
-        "clubes": [
-          "Mercedes"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "d398901819e53bdef19723fc": {
-      "at": 1797553914,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea intensifica su persecución a Ryan Gravenberch",
-        "caption": "Ryan Gravenberch es el objetivo de Chelsea para reforzar su mediocampista, el club podría ofrecerle un puesto de titular para convencerlo de dejar Liverpool, donde ha jugado solo cuatro partidos como titular en la liga esta temporada, según el periodista Pete O’Rourke",
-        "visual_subject": "Ryan Gravenberch",
-        "personas": [
-          "Ryan Gravenberch",
-          "Xabi Alonso",
-          "Andoni Iraola",
-          "Pete O’Rourke",
-          "Enzo Fernandez"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "Manchester City",
-          "AS Monaco",
-          "AFC Bournemouth"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "5b7dc94850ecf38c5ac84db3": {
-      "at": 1797553918,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Plantel de Man Utd cuestiona decisión de no fichar a Araujo",
-        "caption": "El equipo de Manchester United se mostró frustrado al ver que el club no fichó al uruguayo Ronald Araujo, quien ahora brilla en Liverpool. Araujo ha sido uno de los mejores jugadores de los Reds esta temporada y su fichaje por 47 millones de libras parece un buen negocio. Los jugadores del United se preguntan por qué su club no pudo concretar un trato similar.",
-        "visual_subject": "Ronald Araujo",
-        "personas": [
-          "Ronald Araujo",
-          "Ben Jacobs"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "FC Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "6bf0ccbb4e8db51900f04347": {
       "at": 1797553922,
       "provider": "cloudflare",
@@ -4954,6 +4891,67 @@
         "ciudad": [
           "Ciudad del Cabo"
         ]
+      }
+    },
+    "43687ce196ca8b39a05c2bd6": {
+      "at": 1797789705,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Fernández se perdió la boda de De Paul por la Premier League",
+        "caption": "Enzo Fernández, campeón del mundo, no asistió a la boda de Rodrigo De Paul y Tini Stoessel porque la exigencia de la Premier League le impidió viajar a Exaltación de la Cruz. La Nación Deportes informó que el compromiso con su club europeo dejó al jugador sin tiempo para el evento familiar, generando críticas entre la hinchada.",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández",
+          "Rodrigo De Paul",
+          "Tini Stoessel"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Exaltación de la Cruz"
+        ]
+      }
+    },
+    "60a5904c737fd6122498237a": {
+      "at": 1797789708,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal arrasa a Charlton 3-0 bajo Clarke-Reed",
+        "caption": "Melissa Clarke-Reed dirigió a Arsenal a una victoria 3-0 sobre Charlton en la última jornada antes del receso. El triunfo, tercero consecutivo bajo su mando interino, refuerza la posición del plantel y presiona a los rivales en la segunda mitad.",
+        "visual_subject": "Melissa Clarke-Reed",
+        "personas": [
+          "Melissa Clarke-Reed"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Charlton"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "e5d8d37b416e3637a7fb9b47": {
+      "at": 1797789710,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal apuesta por Nick Cushing tras arrastre de mitad",
+        "caption": "Nick Cushing llega a Arsenal como nuevo DT con la misión de revertir la caída del equipo. El club londinense, que sumó solo tres puntos en los primeros diez partidos, confía en su experiencia ganadora en la WSL para estabilizar la defensa y reactivar la ofensiva, según anunció la directiva.",
+        "visual_subject": "Nick Cushing",
+        "personas": [
+          "Nick Cushing"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
