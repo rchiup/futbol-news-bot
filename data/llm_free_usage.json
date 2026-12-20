@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 91,
-      "success": 22,
-      "failures": 18,
+      "attempts": 93,
+      "success": 23,
+      "failures": 19,
       "latencies_ms": [
         2075,
         1265,
@@ -122,9 +122,11 @@
         2501,
         1538,
         2401,
-        1808
+        1808,
+        2011
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -150,7 +152,7 @@
       ],
       "rejections": 51,
       "last_error": "http_429",
-      "blocked_until_utc": 1797808046
+      "blocked_until_utc": 1797808842
     },
     "openrouter": {
       "attempts": 40,
@@ -199,8 +201,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -238,10 +238,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797808046
+      "consecutive_errors": 1,
+      "open_until_utc": 1797808842
     },
     "gemini": {
       "recent": [
@@ -421,38 +423,6 @@
     }
   },
   "cache": {
-    "b80aa2c128c8e5af4d82e301": {
-      "at": 1797562490,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Leonel Flores de Boca interesa a Tottenham por veinte millones",
-        "caption": "Leonel Flores de Boca interesa a Tottenham y ya hay movimientos según reportes. Su cláusula es de veinte millones y Valentin Barco lo definió como muy peligroso, con tres partidos en la selección argentina.",
-        "visual_subject": "",
-        "personas": [
-          "Leonel Flores",
-          "Valentin Barco",
-          "Tomas Aranda",
-          "Lionel Messi",
-          "Roberto De Zerbi",
-          "Mohammed Kudus",
-          "Omar Marmoush",
-          "Dominic Solanke"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Boca Juniors",
-          "Brighton",
-          "Porto",
-          "Napoli",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "eb8dd4d0c8096301e51a2bd0": {
       "at": 1797562646,
       "provider": "openrouter",
@@ -4944,6 +4914,25 @@
           "Como"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "fe917277ba8d5f04b36294d5": {
+      "at": 1797808092,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal vuelve a la Primera Nacional tras vencer a Camioneros en penales",
+        "caption": "Arsenal, tras el golpazo del descenso, venció a Camioneros en penales. El global quedó 1-1 y el club regresó a la Primera Nacional, cumpliendo la promesa de volver tras el descenso.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Camioneros"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
         "ciudad": []
       }
     }
