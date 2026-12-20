@@ -97,8 +97,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 51,
-      "success": 15,
+      "attempts": 53,
+      "success": 16,
       "failures": 2,
       "latencies_ms": [
         2075,
@@ -115,7 +115,8 @@
         1753,
         1815,
         1417,
-        1680
+        1680,
+        1795
       ],
       "quality": [
         100,
@@ -132,9 +133,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 34,
+      "rejections": 35,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -187,8 +189,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -224,6 +224,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -407,26 +409,6 @@
     }
   },
   "cache": {
-    "d81d907edfbec09776c5230a": {
-      "at": 1797554024,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Real Madrid ganó con gol en contra de su arquero",
-        "caption": "El equipo de Mourinho se impuso con mayoría de suplentes, ganaba fácil pero su arquero se hizo un gol en contra, este viernes conocerá a su rival en la próxima instancia",
-        "visual_subject": "Mourinho",
-        "personas": [
-          "Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "b109af77e91e81c7da1ee306": {
       "at": 1797554027,
       "provider": "cloudflare",
@@ -4953,6 +4935,23 @@
         "ciudad": [
           "Madrid"
         ]
+      }
+    },
+    "3dbe072ea06550777b0cac89": {
+      "at": 1797792325,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal golpea a Man United y lo deja último",
+        "caption": "Arsenal batió 3-2 a Man United, dejándolo último en la tabla. El triunfo asegura que los Red Devils pasarán la Navidad en la última posición de la Premier.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Man United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": ""
       }
     }
   }
