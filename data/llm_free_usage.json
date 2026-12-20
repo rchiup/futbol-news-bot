@@ -97,7 +97,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -118,12 +118,12 @@
         100,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 31,
-      "success": 12,
+      "attempts": 33,
+      "success": 13,
       "failures": 7,
       "latencies_ms": [
         116602,
@@ -137,7 +137,8 @@
         55236,
         100263,
         125523,
-        804918
+        804918,
+        301358
       ],
       "quality": [
         100,
@@ -151,10 +152,11 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 11,
-      "last_error": "invalid_output",
+      "rejections": 12,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -162,7 +164,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "err",
@@ -200,6 +201,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -301,8 +303,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "err",
-        "ok",
         "ok",
         "rej",
         "err",
@@ -339,7 +339,9 @@
         "err",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -384,28 +386,6 @@
     }
   },
   "cache": {
-    "d4a9d77e9ccb4985afa8e5f4": {
-      "at": 1797553778,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca busca a Tiago Palacios",
-        "caption": "Tiago Palacios es uno de los refuerzos que pidió Vasco Arruabarrena para la Copa Libertadores 2027. El equipo de Boca inició contactos con Estudiantes para fichar al jugador.",
-        "visual_subject": "Tiago Palacios",
-        "personas": [
-          "Tiago Palacios",
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Copa Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "fa33d43bb20ed26aa82d2fcf": {
       "at": 1797553781,
       "provider": "cloudflare",
@@ -4938,6 +4918,23 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "cec50573e58f9c570d77c8e5": {
+      "at": 1797783810,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Copa Argentina 2027: confirmados los 64 equipos que buscan la Libertadores",
+        "caption": "La organización confirmó a los 64 equipos clasificados para la Copa Argentina 2027. El torneo nacional otorga, además del título, un cupo en la Copa Libertadores 2028, un premio que le sube la apuesta a cada partido. El sorteo que definirá los cruces es el próximo paso del calendario.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Argentina 2027",
+          "Copa Libertadores 2028"
         ],
         "ciudad": []
       }
