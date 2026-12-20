@@ -110,20 +110,22 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        116602
+        116602,
+        150407
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 1,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -265,7 +267,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "err",
@@ -304,7 +305,8 @@
         "rej",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -349,22 +351,6 @@
     }
   },
   "cache": {
-    "a1bb3b6ff92a8fcfce1d7332": {
-      "at": 1797552158,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River busca delantero que jugó el Mundial 2026",
-        "caption": "River sigue preparando su ingreso en el Mercado de Pases de verano y sigue de cerca los pasos de un goleador que jugó el Mundial 2026, según Perfil Deportes. El equipo busca refuerzos para disputar el Trofeo de Campeones.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ec93487019cddfd7fb366534": {
       "at": 1797552291,
       "provider": "gemini",
@@ -4877,6 +4863,27 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "256dc9b22a9d8d62bacc92eb": {
+      "at": 1797758274,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Un lector dice que Liverpool podría ganar la Premier por el VAR",
+        "caption": "Un lector dice que Liverpool podría ganar la Premier por el VAR. El lector Anthony sostiene que el VAR inclinaría el título hacia Liverpool y perjudicaría a Arsenal. Football365 lo publica como opinión de lector, no como resultado confirmado.",
+        "visual_subject": "",
+        "personas": [
+          "Anthony"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
