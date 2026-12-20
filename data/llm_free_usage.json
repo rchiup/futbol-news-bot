@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 71,
+      "attempts": 72,
       "success": 20,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         2075,
         1265,
@@ -145,8 +145,8 @@
         100
       ],
       "rejections": 44,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797796786
+      "last_error": "http_429",
+      "blocked_until_utc": 1797797718
     },
     "openrouter": {
       "attempts": 40,
@@ -195,7 +195,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -234,10 +233,11 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797796786
+      "consecutive_errors": 2,
+      "open_until_utc": 1797797718
     },
     "gemini": {
       "recent": [
