@@ -2,7 +2,7 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 23,
       "failures": 0,
       "latencies_ms": [
@@ -55,24 +55,26 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 7,
-      "success": 1,
+      "attempts": 8,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1009
+        1009,
+        1988
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -123,7 +125,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "err",
         "err",
@@ -161,6 +162,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -171,7 +173,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -207,7 +208,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -298,33 +300,6 @@
     }
   },
   "cache": {
-    "4b611b27f2c9cd6382435652": {
-      "at": 1797492704,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "John Stones podría dejar Inter",
-        "caption": "John Stones tiene un contrato por dos años con Inter, pero según Fabrizio Romano, el jugador podría estar abierto a un traspaso en enero si recibe una buena oferta, con Chelsea y Everton como posibles destinos. El defensor inglés ha tenido un difícil comienzo en el club italiano, con solo tres titularidades en la Serie A y 45 minutos jugados en la Champions League.",
-        "visual_subject": "John Stones",
-        "personas": [
-          "John Stones",
-          "Fabrizio Romano",
-          "Dean Jones",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Inter",
-          "Chelsea",
-          "Everton",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Serie A",
-          "UEFA Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "f5cf56f9d6441892cdbd597e": {
       "at": 1797493159,
       "provider": "cloudflare",
@@ -4879,6 +4854,25 @@
         "ciudad": [
           "Kempes"
         ]
+      }
+    },
+    "c707f5c6a541d20a552b9b84": {
+      "at": 1797726099,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River Plate venció a Belgrano y sumó el Trofeo de Campeones",
+        "caption": "River Plate superó a Belgrano en un partido de alto nivel para quedarse con el Trofeo de Campeones. Con este título, el Millonario cierra la temporada oficial sumando una nueva estrella a su historial en el fútbol argentino.",
+        "visual_subject": "River Plate",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
       }
     }
   }
