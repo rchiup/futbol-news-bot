@@ -122,8 +122,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 38,
-      "success": 14,
+      "attempts": 39,
+      "success": 15,
       "failures": 9,
       "latencies_ms": [
         116602,
@@ -139,12 +139,14 @@
         125523,
         804918,
         301358,
-        89189
+        89189,
+        87884
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -305,7 +307,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -343,9 +344,10 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -388,27 +390,6 @@
     }
   },
   "cache": {
-    "7f362b6a93650249f43049f1": {
-      "at": 1797553898,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Conmebol define fechas para Boca y Palmeiras",
-        "caption": "La Conmebol fijó los partidos entre Boca y Palmeiras por la Recopa Sudamericana, los campeones de la Copa Libertadores y la Copa Sudamericana tienen fecha y horarios definidos para los duelos ida y vuelta del 2027, según La Nación Deportes",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Recopa Sudamericana",
-          "Copa Libertadores",
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "623cf475eae6b8e0db1c5a02": {
       "at": 1797553901,
       "provider": "cloudflare",
@@ -4940,6 +4921,27 @@
           "Intercontinental"
         ],
         "ciudad": []
+      }
+    },
+    "10d696adade98f2b39be4ed6": {
+      "at": 1797786337,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Cristian Pavón vuelve a Talleres después de más de 12 años",
+        "caption": "Cristian Pavón vuelve a Talleres de Córdoba tras más de 12 años. Llega desde Gremio de Brasil, según Olé Argentina. Regresa al club que lo vio nacer, tras su paso por Brasil.",
+        "visual_subject": "Cristian Pavón",
+        "personas": [
+          "Cristian Pavón"
+        ],
+        "clubes": [
+          "Talleres de Córdoba",
+          "Gremio"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
