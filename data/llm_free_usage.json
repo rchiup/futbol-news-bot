@@ -97,20 +97,22 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 3,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        2075
+        2075,
+        1265
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 1,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -121,11 +123,11 @@
         100,
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -134,7 +136,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -168,7 +169,8 @@
         "rej",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -267,7 +269,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "rej",
@@ -306,7 +307,8 @@
         "err",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -351,22 +353,6 @@
     }
   },
   "cache": {
-    "ec93487019cddfd7fb366534": {
-      "at": 1797552291,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ex campeón con Racing vuelve al fútbol tras superar su ludopatía",
-        "caption": "El futbolista que alzó dos títulos con la Academia regresa a la actividad profesional en el ascenso brasileño. Tras confesar su lucha contra la ludopatía, busca dejar atrás una etapa oscura para retomar su carrera en el exterior.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f0102e0d5d4dac031a199e38": {
       "at": 1797552296,
       "provider": "cloudflare",
@@ -4883,6 +4869,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "a1c835cdf5d4a00a6b8982ba": {
+      "at": 1797762238,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern y Real Madrid persiguen a Szoboszlai",
+        "caption": "Dominik Szoboszlai, mediocampista del Liverpool, está en la mira de Bayern Munich y Real Madrid, según Transfer Talk. El rumor aviva la disputa por el talentoso húngaro y podría mover el mercado de pases europeo este invierno.",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Dominik Szoboszlai"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
