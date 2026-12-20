@@ -114,20 +114,22 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 17,
-      "success": 5,
+      "attempts": 18,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         116602,
         150407,
         116227,
         215251,
-        717189
+        717189,
+        141414
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -279,7 +281,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -317,9 +318,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -362,30 +364,6 @@
     }
   },
   "cache": {
-    "31dd2fd13a82b4263ad78f06": {
-      "at": 1797552310,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Carlos Zelarayán se refiere a la final de Belgrano",
-        "caption": "Carlos Zelarayán habló con Olé sobre la final de Belgrano ante River, Carlos Zelarayán expresó su confianza en el equipo. Es hermano de Lucas y padre de Gonzalo, jugadores de Belgrano.",
-        "visual_subject": "Carlos Zelarayán",
-        "personas": [
-          "Carlos Zelarayán",
-          "Lucas Zelarayán",
-          "Gonzalo Zelarayán"
-        ],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Liga de Córdoba"
-        ],
-        "ciudad": []
-      }
-    },
     "b8d26cd7e2efe1f6664be9ea": {
       "at": 1797552420,
       "provider": "gemini",
@@ -4904,6 +4882,26 @@
         "ciudad": [
           "Barranquilla"
         ]
+      }
+    },
+    "1d5e4947d3a8b998bc4fb762": {
+      "at": 1797770892,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Franco Colapinto logró la maniobra del año en la Fórmula 1",
+        "caption": "La maniobra de Franco Colapinto fue elegida la mejor del año en la F1. En un video que la categoría subió a sus redes, el piloto argentino se destacó por dos acciones al volante que lo salvaron de sufrir graves daños en su Alpine.",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto"
+        ],
+        "clubes": [
+          "Alpine"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
       }
     }
   }
