@@ -2,12 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 41,
+      "attempts": 59,
+      "success": 43,
       "failures": 0,
       "latencies_ms": [
-        2691,
-        2455,
         2935,
         3589,
         3736,
@@ -35,18 +33,20 @@
         3146,
         2047,
         3159,
-        2340
+        2340,
+        3278,
+        4585
       ],
       "quality": [
         100,
         100,
         100,
-        100,
-        100,
         85,
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -114,7 +114,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -218,8 +218,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -249,7 +247,9 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -340,43 +340,6 @@
     }
   },
   "cache": {
-    "8c97c82756aa58c68e04579a": {
-      "at": 1797552136,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Enzo Fernández sigue generando rechazo",
-        "caption": "Enzo Fernández se afianza en el esquema del Manchester City, pero el traspaso récord y su actuación en las semifinales del Mundial 2026 siguen generando hostilidad hacia el jugador. La polémica por su fichaje y su desempeño en el Mundial 2026 alimentan la crítica en la Premier League y Europa",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Mundial 2026"
-        ],
-        "ciudad": []
-      }
-    },
-    "a1030ef0201e08f5cedeca9f": {
-      "at": 1797552142,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca renueva contratos de sus joyas",
-        "caption": "La dirigencia de Boca pone en marcha un plan para mejorar los contratos de sus jóvenes talentos y protegerlos del interés europeo, con el objetivo de sostener la base del equipo que conquistó tres títulos en el año, según Perfil Deportes. El plan incluye mejoras salariales y extensiones de contrato para sus principales jugadores jóvenes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a7592f5edb5812be36b5fee0": {
       "at": 1797552147,
       "provider": "gemini",
@@ -4827,6 +4790,55 @@
           "Supercopa Internacional"
         ],
         "ciudad": "Buenos Aires"
+      }
+    },
+    "701edd26531e109f73ac43ec": {
+      "at": 1797752363,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea y Aston Villa empatan en Stamford Bridge",
+        "caption": "Joao Pedro regresa al entrenamiento tras lesión, mientras que Chelsea busca su sexta victoria en casa. Aston Villa tiene tres victorias en sus últimos cuatro partidos en Stamford Bridge.",
+        "visual_subject": "",
+        "personas": [
+          "Joao Pedro",
+          "Xabi Alonso",
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "df3186007aefc953f818627a": {
+      "at": 1797752368,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jamie O'Hara apunta contra Solanke",
+        "caption": "Jamie O'Hara pidió que Tottenham se deshaga de Dominic Solanke después de que este fallara dos oportunidades claras contra Liverpool, y sugirió que Richarlison sería una mejor opción en el equipo titular. O'Hara criticó duramente a Solanke, calificándolo de 'guff' y expresando su frustración por la falta de efectividad del delantero.",
+        "visual_subject": "Jamie O'Hara",
+        "personas": [
+          "Jamie O'Hara",
+          "Dominic Solanke",
+          "Richarlison",
+          "De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
