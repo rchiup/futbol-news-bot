@@ -97,7 +97,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -110,13 +110,13 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 5,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         116602,
         150407,
@@ -132,7 +132,7 @@
         100
       ],
       "rejections": 8,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
@@ -140,7 +140,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -179,7 +178,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -280,7 +280,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -317,9 +316,10 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
