@@ -2,11 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 35,
+      "attempts": 46,
+      "success": 36,
       "failures": 0,
       "latencies_ms": [
-        9225,
         2471,
         5598,
         2971,
@@ -35,7 +34,8 @@
         3640,
         2232,
         2463,
-        2626
+        2626,
+        3288
       ],
       "quality": [
         100,
@@ -48,11 +48,11 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -206,7 +206,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -241,6 +240,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -334,41 +334,6 @@
     }
   },
   "cache": {
-    "d20202e7af84398708bebbc9": {
-      "at": 1797503612,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papelón de Manchester United: encabeza el peor Mood Ranking de la Premier",
-        "caption": "Manchester United lidera el ranking de peor humor de la Premier, según Football365. El descenso de la moral se refleja en la falta de victorias y la creciente presión de la hinchada, que ya muestra signos de descontento.",
-        "visual_subject": "Manchester United",
-        "personas": [
-          "Michael Carrick",
-          "James Tarkowski",
-          "Gary O’Neil",
-          "Vitor Pereira"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Manchester City",
-          "Ipswich",
-          "Newcastle",
-          "Chelsea",
-          "Arsenal",
-          "Brighton",
-          "Brentford",
-          "Crystal Palace",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Hull"
-        ]
-      }
-    },
     "85f8985efeada40023b0f584": {
       "at": 1797504190,
       "provider": "groq",
@@ -4842,6 +4807,29 @@
           "Trofeo de Campeones"
         ],
         "ciudad": []
+      }
+    },
+    "40071f8fed2e9c6a19f2f6d7": {
+      "at": 1797731764,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River goleó 4-0 a Belgrano",
+        "caption": "River Plate, dirigido por Leo Ponzio, goleó 4-0 a Belgrano en Córdoba y recaudó millones en premios, según Infobae Deportes. La victoria significó un importante ingreso para la tesorería del club.",
+        "visual_subject": "Leo Ponzio",
+        "personas": [
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
