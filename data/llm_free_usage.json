@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 66,
-      "success": 18,
-      "failures": 5,
+      "attempts": 68,
+      "success": 19,
+      "failures": 6,
       "latencies_ms": [
         2075,
         1265,
@@ -118,9 +118,11 @@
         1680,
         1795,
         1411,
-        2280
+        2280,
+        2501
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -142,7 +144,7 @@
       ],
       "rejections": 43,
       "last_error": "http_429",
-      "blocked_until_utc": 1797794564
+      "blocked_until_utc": 1797795914
     },
     "openrouter": {
       "attempts": 40,
@@ -195,8 +197,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -230,10 +230,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797794564
+      "consecutive_errors": 1,
+      "open_until_utc": 1797795914
     },
     "gemini": {
       "recent": [
@@ -413,40 +415,6 @@
     }
   },
   "cache": {
-    "51e782a753d058c94ab985c6": {
-      "at": 1797556888,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Julian Álvarez abre la puerta a Chelsea, descarta Barcelona",
-        "caption": "Julian Álvarez, del Atlético, habría dado el ‘green light’ a Chelsea para 2027. El informe indica que el club español cerró la puerta a su pase a Barcelona y que el delantero también rechazó a Arsenal, avivando la polémica entre la hinchada azulgrana y la londinista.",
-        "visual_subject": "Julian Álvarez",
-        "personas": [
-          "Julian Álvarez",
-          "Xabi Alonso",
-          "David Dunn"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Chelsea",
-          "Barcelona",
-          "Arsenal",
-          "Manchester City",
-          "Bournemouth",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga"
-        ],
-        "ciudad": [
-          "Madrid",
-          "Londres",
-          "Barcelona",
-          "Bournemouth"
-        ]
-      }
-    },
     "83162da9c86ab641ac963ddd": {
       "at": 1797557511,
       "provider": "groq",
@@ -4954,6 +4922,26 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Londres"
+      }
+    },
+    "70f97704f2eb1307ec1f0f1b": {
+      "at": 1797794625,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Tevez tendrá despedida con estrellas en La Bombonera",
+        "caption": "Carlos Tevez cerrará su carrera con un homenaje en La Bombonera, rodeado de excompañeros y figuras del fútbol. El encuentro arranca a las 19 y se verá por ESPN Premium y Disney+, generando expectativa en la hinchada que quiere ver a sus ídolos en la cancha.",
+        "visual_subject": "Carlos Tevez",
+        "personas": [
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "",
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
