@@ -112,22 +112,24 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 7,
-      "success": 2,
+      "attempts": 8,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         116602,
-        150407
+        150407,
+        116227
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -269,7 +271,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -308,7 +309,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -353,25 +355,6 @@
     }
   },
   "cache": {
-    "f0102e0d5d4dac031a199e38": {
-      "at": 1797552296,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca piensa en Cristian Medina para su plantel",
-        "caption": "Cristian Medina podría regresar a Boca después de descender con Botafogo, su posible llegada como jugador libre es una opción que se evalúa, según La Nación Deportes. Su experiencia y condiciones podrían favorecer su retorno al club.",
-        "visual_subject": "Cristian Medina",
-        "personas": [
-          "Cristian Medina"
-        ],
-        "clubes": [
-          "Boca",
-          "Botafogo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ff5ff3e917444958da8932ad": {
       "at": 1797552299,
       "provider": "gemini",
@@ -4890,6 +4873,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1b4592c3fb59a781feeb06a1": {
+      "at": 1797764725,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Nadia Podoroska dejó de exigirse tanto y volvió al top 200",
+        "caption": "Nadia Podoroska reconstruyó su carrera durante 2026: ganó dos títulos ITF, disputó la final del WTA 250 de San Pablo y volvió a meterse entre las 200 mejores del mundo. Podoroska había llegado a perder todo su ranking tras una larga inactividad por las lesiones que sufrió. En una nota con Infobae, Podoroska hizo un balance de su regreso, habló de sus nuevos desafíos y definió su nueva manera de vivir el deporte: 'Dejé de exigirme tanto'.",
+        "visual_subject": "Nadia Podoroska",
+        "personas": [
+          "Nadia Podoroska"
+        ],
+        "clubes": [],
+        "competicion": [
+          "ITF",
+          "WTA 250 de San Pablo"
+        ],
+        "ciudad": [
+          "San Pablo"
+        ]
       }
     }
   }
