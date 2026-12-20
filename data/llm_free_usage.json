@@ -2,12 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 33,
+      "attempts": 45,
+      "success": 35,
       "failures": 0,
       "latencies_ms": [
-        2932,
-        7358,
         9225,
         2471,
         5598,
@@ -35,7 +33,9 @@
         2861,
         2973,
         3640,
-        2232
+        2232,
+        2463,
+        2626
       ],
       "quality": [
         100,
@@ -49,12 +49,12 @@
         100,
         100,
         100,
-        100,
-        100,
         85,
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -108,7 +108,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -204,31 +204,15 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
         "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
+        "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "rej",
@@ -240,9 +224,25 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -334,66 +334,6 @@
     }
   },
   "cache": {
-    "2f62e6a9d22fe50c1f8a5836": {
-      "at": 1797502523,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nyoni y Redknapp piden axar a los cinco más caros del Liverpool",
-        "caption": "Trey Nyoni, el mediocampista que Redknapp nombra futuro número 6 del Liverpool, impulsa la idea de recortar a los cinco jugadores mejor pagados. Football365 calcula que axar a Szoboszlai, Van Dijk, Gakpo, Isak y Gravenberch ahorraría £107 millones al año, avivando la bronca entre la hinchada.",
-        "visual_subject": "Trey Nyoni",
-        "personas": [
-          "Trey Nyoni",
-          "Jamie Redknapp",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk",
-          "Cody Gakpo",
-          "Alexander Isak",
-          "Ryan Gravenberch",
-          "Florian Wirtz",
-          "Andoni Iraola",
-          "Bafodé Diakité",
-          "James McConnell",
-          "Victor Munoz"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bournemouth",
-          "Newcastle United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Liverpool"
-      }
-    },
-    "0f5917c055042fe7dbfa0114": {
-      "at": 1797503253,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Chelsea: reabre negociaciones por Manu Kone y Roma lo niega",
-        "caption": "Chelsea volvió a intentar fichar al mediocampista de la Roma, Manu Kone, pese a que el club italiano dijo que no está en venta. La prensa italiana indica que la charla se reactivó mientras Roma baraja vender al mediocentro checo Wiktor Nowak por 20 millones, avivando la bronca de la hinchada azul.",
-        "visual_subject": "Manu Kone",
-        "personas": [
-          "Manu Kone",
-          "Fabrizio Romano",
-          "Dean Jones",
-          "Alex Scott",
-          "Wiktor Nowak"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Roma",
-          "Monaco",
-          "Manchester City",
-          "Bournemouth",
-          "Slavia Prague"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": ""
-      }
-    },
     "d20202e7af84398708bebbc9": {
       "at": 1797503612,
       "provider": "groq",
@@ -4863,6 +4803,44 @@
           "Belgrano"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "cd9b98b9598ad4d403a220ed": {
+      "at": 1797730836,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River dispara superclásicos por copas",
+        "caption": "La conquista de River en el Trofeo de Campeones generará tres superclásicos por copas, dos definiciones en 2027 y un triangular en 2028, según La Nación Deportes. La última final entre River y su rival fue en la Libertadores 2018.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "3bc885d95441165bff6e1351": {
+      "at": 1797730839,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se burla de Boca en festejos",
+        "caption": "El plantel de River celebró el Trofeo de Campeones con cantitos contra Boca, pidiendo un minuto de silencio y mencionando que cada vez nos falta menos para volvernos a ver. La celebración incluyó referencias al clásico rival durante la vuelta olímpica y arriba del micro, según Olé Argentina.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
         "ciudad": []
       }
     }
