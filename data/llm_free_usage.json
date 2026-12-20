@@ -97,16 +97,18 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 14,
-      "success": 4,
+      "attempts": 15,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         2075,
         1265,
         1897,
-        2519
+        2519,
+        1409
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -116,9 +118,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 22,
+      "attempts": 23,
       "success": 8,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         116602,
         150407,
@@ -140,15 +142,14 @@
         100
       ],
       "rejections": 9,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -187,7 +188,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -286,7 +288,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -325,9 +326,10 @@
         "ok",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -370,22 +372,6 @@
     }
   },
   "cache": {
-    "bf4ade95368781e4b1270759": {
-      "at": 1797553337,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Olé informa sobre refuerzos en la Liga Profesional",
-        "caption": "Los equipos de Primera empiezan a delinear sus planteles con los primeros refuerzos y bajas, según Olé Argentina. Los hinchas pueden ver los movimientos club por club o filtrar la data de su equipo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
     "8749b2081d9341b84ff32ff1": {
       "at": 1797553340,
       "provider": "cloudflare",
@@ -4914,6 +4900,32 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4bc595c7097e76e7af16fb34": {
+      "at": 1797774558,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern lanza golpe durísimo a Liverpool por Rio Ngumoha",
+        "caption": "Bayern Munich ha puesto el ojo en el joven extremo Rio Ngumoha, alegando su escasa minutos en Anfield. El entrenador del Liverpool, Andoni Iraola, asegura que el argentino es clave y que quieren retenerlo, lo que enciende la disputa entre ambos clubes.",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Rio Ngumoha",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Múnich"
+        ]
       }
     }
   }
