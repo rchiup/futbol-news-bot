@@ -97,8 +97,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 44,
-      "success": 14,
+      "attempts": 45,
+      "success": 15,
       "failures": 2,
       "latencies_ms": [
         2075,
@@ -114,9 +114,11 @@
         3191,
         1753,
         1815,
-        1417
+        1417,
+        1680
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -188,7 +190,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -222,9 +223,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -405,27 +407,6 @@
     }
   },
   "cache": {
-    "70298715bbd3c116130c151b": {
-      "at": 1797554021,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Barcelona aplastó a Zaragoza y avanzó a octavos de la Copa",
-        "caption": "Barcelona liquidó el partido en la primera parte en el Estadio Ibercaja con una goleada contundente ante Zaragoza. El equipo blaugrana selló su clasificación a los octavos de final de la Copa del Rey con una superioridad absoluta.",
-        "visual_subject": "Barcelona",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "Zaragoza"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": [
-          "Zaragoza"
-        ]
-      }
-    },
     "d81d907edfbec09776c5230a": {
       "at": 1797554024,
       "provider": "cloudflare",
@@ -4951,6 +4932,26 @@
         ],
         "ciudad": [
           "Manchester"
+        ]
+      }
+    },
+    "036f02be1b668bae870c33ef": {
+      "at": 1797790651,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid duda del Bernabéu y Marruecos acelera estadio",
+        "caption": "El club madrileño manifestó incertidumbre sobre la disponibilidad del Bernabéu para el Mundial 2030, mientras Marruecos avanza con su nuevo gran estadio, según Olé Argentina. La controversia podría obligar a la FIFA a reconsiderar sedes y avivar el debate entre organizadores.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Mundial 2030"
+        ],
+        "ciudad": [
+          "Madrid"
         ]
       }
     }
