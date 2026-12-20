@@ -97,8 +97,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 32,
-      "success": 7,
+      "attempts": 35,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         2075,
@@ -107,7 +107,9 @@
         2519,
         1409,
         2630,
-        2579
+        2579,
+        1613,
+        1295
       ],
       "quality": [
         100,
@@ -116,9 +118,11 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -164,13 +168,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "err",
         "rej",
         "rej",
         "err",
@@ -207,6 +208,9 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -390,44 +394,6 @@
     }
   },
   "cache": {
-    "623cf475eae6b8e0db1c5a02": {
-      "at": 1797553901,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Boca tienen a los jugadores más valiosos",
-        "caption": "Terminado el Clausura, se dieron a conocer los valores de los futbolistas de Primera División, con River y Boca como protagonistas. El top 10 de los más caros es liderado por jugadores de estos equipos, según Olé Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Primera División",
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
-    "629c632a597a44c30559ec6a": {
-      "at": 1797553905,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Rodolfo Arruabarrena recibe el apoyo de su madre en Boca",
-        "caption": "Rodolfo Arruabarrena fue sorprendido por un saludo inesperado de su madre, quien anteriormente le había pedido que no regresara al club por motivos de salud. El gesto cambió la postura familiar sobre su continuidad como DT del equipo.",
-        "visual_subject": "Rodolfo Arruabarrena",
-        "personas": [
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c38055ccdd2d384ece04b727": {
       "at": 1797553909,
       "provider": "cloudflare",
@@ -4941,6 +4907,52 @@
         "competicion": [],
         "ciudad": [
           "Córdoba"
+        ]
+      }
+    },
+    "9c064c4fbc8f56af7a3b066b": {
+      "at": 1797789568,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Juventus rechaza a Chelsea y advierte presión financiera por Yildiz",
+        "caption": "Juventus dejó claro que Kenan Yildiz no está en venta pese al ataque de £84 millones de Chelsea, según reportes. El club italiano explicó que su presupuesto sigue en números rojos y la sanción de la UEFA obliga a una posible salida, aunque no hay certezas de que se concrete.",
+        "visual_subject": "Kenan Yildiz",
+        "personas": [
+          "Kenan Yildiz",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Juventus",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "b5623dcb97d95d3b5b957654": {
+      "at": 1797789569,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arthur Sales (Mamelodi Sundowns) en grave estado tras accidente",
+        "caption": "Arthur Sales, jugador de Mamelodi Sundowns, fue operado de urgencia tras una lesión grave en la cabeza durante una práctica. El club confirmó que el futbolista, que había disputado la final Intercontinental contra el PSG, está en estado crítico y el próximo partido frente a Stellenbosch FC se pospuso.",
+        "visual_subject": "Arthur Sales",
+        "personas": [
+          "Arthur Sales"
+        ],
+        "clubes": [
+          "Mamelodi Sundowns"
+        ],
+        "competicion": [
+          "Intercontinental"
+        ],
+        "ciudad": [
+          "Ciudad del Cabo"
         ]
       }
     }
