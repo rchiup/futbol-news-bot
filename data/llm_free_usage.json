@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 86,
-      "success": 21,
-      "failures": 15,
+      "attempts": 88,
+      "success": 22,
+      "failures": 16,
       "latencies_ms": [
         2075,
         1265,
@@ -121,9 +121,11 @@
         2280,
         2501,
         1538,
-        2401
+        2401,
+        1808
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -148,7 +150,7 @@
       ],
       "rejections": 50,
       "last_error": "http_429",
-      "blocked_until_utc": 1797805782
+      "blocked_until_utc": 1797806558
     },
     "openrouter": {
       "attempts": 40,
@@ -200,8 +202,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -236,10 +236,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797805782
+      "consecutive_errors": 1,
+      "open_until_utc": 1797806558
     },
     "gemini": {
       "recent": [
@@ -419,24 +421,6 @@
     }
   },
   "cache": {
-    "53709fe2c6a3ea63fa5f8f2a": {
-      "at": 1797558614,
-      "provider": "zai",
-      "model": "glm-4.5-flash",
-      "data": {
-        "headline": "NBA anuncia partido anual en Doha para expansión europea",
-        "caption": "La NBA confirmó un partido de pretemporada anual en Doha en colaboración con Qatar Sports Investments. Este movimiento podría impactar en una propuesta de liga europea, generando debate sobre la expansión de la NBA fuera de Estados Unidos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "Doha"
-        ]
-      }
-    },
     "b80aa2c128c8e5af4d82e301": {
       "at": 1797562490,
       "provider": "openrouter",
@@ -4942,6 +4926,25 @@
         ],
         "competicion": "Women's Super League",
         "ciudad": "Liverpool"
+      }
+    },
+    "5b5a0032c0ce974dae4f9c52": {
+      "at": 1797805789,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Infobae confunde a Lautaro Martínez con defensor español tras lesión",
+        "caption": "Lautaro Martínez, delantero del Milan, anunció su recuperación tras una grave lesión en la rodilla. Sin embargo, el resumen de Infobae habla de un defensor español que salió en camilla durante el empate 1‑1 ante el Como, lo que genera dudas sobre la exactitud del reporte.",
+        "visual_subject": "Lautaro Martínez",
+        "personas": [
+          "Lautaro Martínez"
+        ],
+        "clubes": [
+          "Milan",
+          "Como"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
