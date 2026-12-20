@@ -2,11 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 31,
+      "attempts": 41,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        2906,
         3576,
         2932,
         7358,
@@ -35,7 +34,8 @@
         3628,
         2850,
         2861,
-        2973
+        2973,
+        3640
       ],
       "quality": [
         100,
@@ -52,11 +52,11 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -69,11 +69,11 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -84,7 +84,7 @@
         100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     }
   },
@@ -138,7 +138,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "err",
         "err",
@@ -177,7 +176,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -185,8 +185,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -223,6 +221,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -314,36 +314,6 @@
     }
   },
   "cache": {
-    "750dde3c3634992fb35b80e3": {
-      "at": 1797501344,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Virgil van Dijk prioriza renovar con Liverpool pese al interés externo",
-        "caption": "Virgil van Dijk tiene como primera opción extender su vínculo con Liverpool, descartando cualquier salida en el mercado de enero. Fabrizio Romano confirmó que no existen contactos con Barcelona y que el defensor busca seguir en la élite europea.",
-        "visual_subject": "Virgil van Dijk",
-        "personas": [
-          "Virgil van Dijk",
-          "Fabrizio Romano",
-          "Fabio Cannavaro"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Barcelona",
-          "AC Milan",
-          "Trabzonspor"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Barcelona",
-          "Milán"
-        ]
-      }
-    },
     "d5f0a932ec156784074f4f6a": {
       "at": 1797501347,
       "provider": "groq",
@@ -4862,6 +4832,29 @@
         ],
         "competicion": [
           "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "31c9682ffed704dd7617acb6": {
+      "at": 1797728735,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Di Carlo se ilusiona con la Libertadores",
+        "caption": "Tras el 4-0 ante Belgrano, Di Carlo celebró el título y destacó a Ponzio, ahora apunta a la Libertadores. El presidente de River se mostró entusiasmado con lo que viene.",
+        "visual_subject": "Di Carlo",
+        "personas": [
+          "Di Carlo",
+          "Ponzio"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano",
+          "Boca"
+        ],
+        "competicion": [
+          "Libertadores"
         ],
         "ciudad": []
       }
