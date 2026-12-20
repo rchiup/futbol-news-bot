@@ -2,7 +2,7 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
+      "attempts": 55,
       "success": 41,
       "failures": 0,
       "latencies_ms": [
@@ -69,19 +69,23 @@
         100,
         100
       ],
-      "rejections": 12,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
-      "success": 3,
+      "attempts": 15,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1009,
         1988,
-        739
+        739,
+        2304,
+        1245
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100
@@ -110,7 +114,7 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -161,8 +165,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -199,6 +201,8 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -207,8 +211,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -245,7 +247,9 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -336,45 +340,6 @@
     }
   },
   "cache": {
-    "263c83b3eda7756b527bc112": {
-      "at": 1797521375,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River y Belgrano chocan en debate: ritmo o frescura en el Kempes",
-        "caption": "River acumuló 390 minutos de exigencia en apenas tres semanas, mientras que Belgrano lleva casi un mes sin duelos oficiales. El contraste alimenta la polémica sobre si el ritmo de campeón o la frescura de las piernas decidirá en el clásico del Estadio Mario Alberto Kempes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "f5a21ffd18d3e811a95b4467": {
-      "at": 1797552119,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Racing y Boca se disputan el Trofeo de Campeonas",
-        "caption": "Racing y Boca se enfrentarán este sábado por el Trofeo de Campeonas y la clasificación a la Libertadores, en el estadio Centenario de Quilmes, con las campeonas del Apertura y el Clausura buscando la corona anual y el cupo argentino al torneo continental femenino. El duelo definirá al equipo que representará a Argentina en el torneo continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Racing",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeonas",
-          "Libertadores"
-        ],
-        "ciudad": [
-          "Quilmes"
-        ]
-      }
-    },
     "8c97c82756aa58c68e04579a": {
       "at": 1797552136,
       "provider": "cloudflare",
@@ -4812,6 +4777,56 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "61e8a5564e648324cb58439c": {
+      "at": 1797737287,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Belgrano sufrió un baile ante River en el Trofeo de Campeones",
+        "caption": "Juan Espínola evitó una goleada mayor pese a los cuatro goles recibidos en la caída de Belgrano. El arquero fue lo único rescatable de un equipo que nunca encontró el rumbo, mientras que Lucas Zelarayán pasó desapercibido en la final ante River.",
+        "visual_subject": "Juan Espínola",
+        "personas": [
+          "Juan Espínola",
+          "Lucas Zelarayán",
+          "Passerini"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": "Trofeo de Campeones",
+        "ciudad": ""
+      }
+    },
+    "24eef3185950d27a1a45d900": {
+      "at": 1797737292,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River aplastó 4-0 a Belgrano y se quedó con el Trofeo",
+        "caption": "River goleó 4-0 a Belgrano con tantos de Driussi, Almada, Montiel y Correa para alzar el Trofeo de Campeones. El equipo de Núñez logró su segundo título en apenas siete días tras haber conquistado el Torneo Clausura frente a Rosario Central.",
+        "visual_subject": "River Plate",
+        "personas": [
+          "Driussi",
+          "Almada",
+          "Montiel",
+          "Correa"
+        ],
+        "clubes": [
+          "River Plate",
+          "Belgrano",
+          "Rosario Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Torneo Clausura",
+          "Supercopa Argentina",
+          "Supercopa Internacional"
+        ],
+        "ciudad": "Buenos Aires"
       }
     }
   }
