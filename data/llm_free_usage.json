@@ -2,12 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 38,
+      "attempts": 51,
+      "success": 40,
       "failures": 0,
       "latencies_ms": [
-        2971,
-        3305,
         8645,
         2691,
         2455,
@@ -35,7 +33,9 @@
         2626,
         3288,
         3943,
-        3146
+        3146,
+        2047,
+        3159
       ],
       "quality": [
         100,
@@ -44,12 +44,12 @@
         100,
         100,
         100,
-        100,
-        100,
         85,
         100,
         100,
         85,
+        100,
+        100,
         100,
         100,
         100,
@@ -69,11 +69,11 @@
         100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -84,7 +84,7 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -159,7 +159,6 @@
     "gemini": {
       "recent": [
         "err",
-        "err",
         "rej",
         "ok",
         "rej",
@@ -195,6 +194,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -205,9 +205,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -243,7 +240,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,49 +334,6 @@
     }
   },
   "cache": {
-    "dc321d42805ac91d441eef3e": {
-      "at": 1797505685,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jesús Salate debuta como único argentino en el Mundial de Dardos",
-        "caption": "Jesús Salate, viviendo en Málaga, debutó en el Mundial de Dardos en Inglaterra. Es el único argentino en la 24ª edición, donde el campeón se lleva un millón de libras esterlinas.",
-        "visual_subject": "Jesús Salate",
-        "personas": [
-          "Jesús Salate"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de Dardos"
-        ],
-        "ciudad": []
-      }
-    },
-    "b0847c25279c7ceab5087076": {
-      "at": 1797506599,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arruabarrena desata polémica con River al valorar la Sudamericana",
-        "caption": "Arruabarrena, técnico de Boca, dijo que la Sudamericana paga mejor que el Clausura. Desde sus vacaciones en Valencia explicó su postura y felicitó a Leonardo Ponzio, avivando la discusión con River sobre la jerarquía de los títulos.",
-        "visual_subject": "Arruabarrena",
-        "personas": [
-          "Arruabarrena",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Sudamericana",
-          "Torneo Clausura"
-        ],
-        "ciudad": [
-          "Valencia"
-        ]
-      }
-    },
     "5b2443fe910d0c8274a8448f": {
       "at": 1797507441,
       "provider": "groq",
@@ -4819,6 +4776,48 @@
         ],
         "competicion": [
           "NBA"
+        ],
+        "ciudad": []
+      }
+    },
+    "124a74a1ee044738ec218ef6": {
+      "at": 1797733588,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River se coronó campeón del Trofeo de Campeones",
+        "caption": "River llegó a 74 títulos y se acerca a tres de Boca en el ranking general, igualando al Xeneize en copas nacionales y ampliando su ventaja en conquistas locales.",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "74bff99295afcaeedc2e76ed": {
+      "at": 1797733591,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Zielinski y Montiel se enfrascan en discusión",
+        "caption": "Una discusión entre Ricardo Zielinski y Gonzalo Montiel desató el escándalo en el Trofeo de Campeones. Marcos Acuña se sumó al cruce que involucró a jugadores y cuerpos técnicos de ambos equipos, dejando a los dos entrenadores expulsados. La tensión se desató tras el tercer gol de River",
+        "visual_subject": "Ricardo Zielinski",
+        "personas": [
+          "Ricardo Zielinski",
+          "Gonzalo Montiel",
+          "Marcos Acuña"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
