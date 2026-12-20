@@ -116,8 +116,8 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 21,
-      "success": 7,
+      "attempts": 22,
+      "success": 8,
       "failures": 4,
       "latencies_ms": [
         116602,
@@ -126,12 +126,14 @@
         215251,
         717189,
         141414,
-        164115
+        164115,
+        84359
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -142,7 +144,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -284,7 +286,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "rej",
@@ -323,9 +324,10 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -368,27 +370,6 @@
     }
   },
   "cache": {
-    "b16d77a811498ab940f028d0": {
-      "at": 1797552581,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool y Manchester City definieron semifinales",
-        "caption": "Liverpool se medirá ante Crystal Palace, mientras que Manchester City enfrentará a Everton en las semifinales de la Carabao Cup, que se disputarán entre enero y febrero de 2027. Las series serán de ida y vuelta.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Liverpool",
-          "Crystal Palace",
-          "Manchester City",
-          "Everton"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "bf4ade95368781e4b1270759": {
       "at": 1797553337,
       "provider": "cloudflare",
@@ -4915,6 +4896,23 @@
         "competicion": [
           "Trofeo de Campeones"
         ],
+        "ciudad": []
+      }
+    },
+    "5860d5d7a6562af731108793": {
+      "at": 1797774431,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca y River ya tienen cuatro Superclásicos asegurados para 2027",
+        "caption": "Boca y River ya tienen cuatro Superclásicos asegurados para 2027. Otros seis dependerán de su rendimiento en llaves eliminatorias locales e internacionales, según Perfil Deportes. El calendario 2027 asoma inédito para ambos gigantes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
