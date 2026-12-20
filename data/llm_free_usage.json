@@ -114,25 +114,27 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 14,
-      "success": 3,
+      "attempts": 15,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         116602,
         150407,
-        116227
+        116227,
+        215251
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -275,7 +277,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -313,9 +314,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -358,28 +360,6 @@
     }
   },
   "cache": {
-    "497b5db5a0085bdb56f52ddc": {
-      "at": 1797552303,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Guillermo Barros Schelotto aún no firmó contrato con Racing",
-        "caption": "El plantel de Racing inició los entrenamientos sin DT, a la espera de que Guillermo Barros Schelotto rescinda su vínculo con Vélez y firme un contrato hasta diciembre de 2029. El director técnico regresó de Los Ángeles y se espera su incorporación en Avellaneda.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing",
-          "Vélez"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda",
-          "Los Ángeles"
-        ]
-      }
-    },
     "c2a96e43c15aafa2b7c328ed": {
       "at": 1797552306,
       "provider": "cloudflare",
@@ -4902,6 +4882,26 @@
           "Bundesliga"
         ],
         "ciudad": ""
+      }
+    },
+    "912aad13ba4c1658ec9f03bc": {
+      "at": 1797768188,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Santiago Espíndola, 18, tomó River Plate en la Copa Libertadores",
+        "caption": "Santiago Espíndola, 18, fue la solución de River Plate para la Copa Libertadores. River Plate estaba al borde de no clasificar a la Copa Libertadores consecutiva y la apuesta por el juvenil revivió las aspiraciones de Los Millonarios.",
+        "visual_subject": "Santiago Espíndola",
+        "personas": [
+          "Santiago Espíndola"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
