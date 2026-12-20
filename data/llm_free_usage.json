@@ -97,17 +97,19 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 15,
-      "success": 5,
+      "attempts": 16,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         2075,
         1265,
         1897,
         2519,
-        1409
+        1409,
+        2630
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -118,9 +120,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 23,
+      "attempts": 24,
       "success": 8,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         116602,
         150407,
@@ -150,7 +152,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -189,6 +190,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -288,7 +290,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "err",
@@ -327,9 +328,10 @@
         "err",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -372,27 +374,6 @@
     }
   },
   "cache": {
-    "8749b2081d9341b84ff32ff1": {
-      "at": 1797553340,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Orsi y Gomez regresan a Platense",
-        "caption": "La dupla Orsi - Gomez vuelve al Calamar luego de su salida en 2025, con el objetivo de disputar la Copa Libertadores. Su regreso se considera un refuerzo importante para el equipo.",
-        "visual_subject": "Orsi y Gomez",
-        "personas": [
-          "Orsi",
-          "Gomez"
-        ],
-        "clubes": [
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "8eccb6102d3d99f0a1f278a5": {
       "at": 1797553343,
       "provider": "cloudflare",
@@ -4926,6 +4907,25 @@
           "Liverpool",
           "Múnich"
         ]
+      }
+    },
+    "47a1e42770ce333ab6c33c87": {
+      "at": 1797775103,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Materazzi dice “Prefiero a tu hermana” a Zidane en 2006",
+        "caption": "Materazzi, exdefensa italiano, habría dicho “Prefiero a tu hermana” a Zidane durante la final del Mundial 2006. Según Infobae, una IA analizó los labios del intercambio y reveló la frase que precedió la histórica agresión del capitán francés.",
+        "visual_subject": "Materazzi",
+        "personas": [
+          "Marco Materazzi",
+          "Zinedine Zidane"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2006"
+        ],
+        "ciudad": []
       }
     }
   }
