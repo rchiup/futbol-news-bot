@@ -2,11 +2,10 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 37,
+      "attempts": 48,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        5598,
         2971,
         3305,
         8645,
@@ -35,7 +34,8 @@
         2463,
         2626,
         3288,
-        3943
+        3943,
+        3146
       ],
       "quality": [
         100,
@@ -46,11 +46,11 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -204,7 +204,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -239,6 +238,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -334,27 +334,6 @@
     }
   },
   "cache": {
-    "482bfbde31b950c4f57b95f9": {
-      "at": 1797504446,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Haaland se burla de la hinchada del United como Santa",
-        "caption": "Erling Haaland, vestido de Santa, lanzó una picardía a los seguidores del United. El gesto avivó la rivalidad entre City y United, generando reacciones entre la hinchada y en redes.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "dc321d42805ac91d441eef3e": {
       "at": 1797505685,
       "provider": "groq",
@@ -4819,6 +4798,27 @@
         "competicion": [
           "Trofeo de Campeones",
           "Superclásico"
+        ],
+        "ciudad": []
+      }
+    },
+    "677d63c7f3ed21ed24c0ed14": {
+      "at": 1797732839,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Bucks reciben multa de 15M y pierden picks",
+        "caption": "La NBA sancionó duramente a los Bucks con una multa de 15 millones y la suspensión del gerente general, una decisión que genera debate sobre su comparación con el caso de Kawhi, según ESPN NBA. Los detalles del caso de Gary Trent Jr y su impacto en el equipo son analizados por los expertos.",
+        "visual_subject": "",
+        "personas": [
+          "Gary Trent Jr",
+          "Kawhi"
+        ],
+        "clubes": [
+          "Bucks"
+        ],
+        "competicion": [
+          "NBA"
         ],
         "ciudad": []
       }
