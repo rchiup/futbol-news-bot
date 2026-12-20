@@ -97,7 +97,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 21,
+      "attempts": 22,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -118,12 +118,12 @@
         100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 34,
-      "success": 13,
+      "attempts": 36,
+      "success": 14,
       "failures": 8,
       "latencies_ms": [
         116602,
@@ -138,7 +138,8 @@
         100263,
         125523,
         804918,
-        301358
+        301358,
+        89189
       ],
       "quality": [
         100,
@@ -153,10 +154,11 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 12,
-      "last_error": "invalid_output",
+      "rejections": 13,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -164,7 +166,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -200,6 +201,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -302,8 +304,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -341,9 +341,11 @@
         "ok",
         "ok",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -386,26 +388,6 @@
     }
   },
   "cache": {
-    "fa33d43bb20ed26aa82d2fcf": {
-      "at": 1797553781,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Conmebol modifica listas de buena fe",
-        "caption": "La Conmebol informó cambios en las listas de buena fe para Libertadores y Sudamericana a partir de 2026, tras los casos Rojo y River. Estos cambios afectarán la forma en que se pueden cambiar jugadores en las nóminas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Rojo",
-          "River"
-        ],
-        "competicion": [
-          "Libertadores",
-          "Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "7f362b6a93650249f43049f1": {
       "at": 1797553898,
       "provider": "cloudflare",
@@ -4935,6 +4917,27 @@
         "competicion": [
           "Copa Argentina 2027",
           "Copa Libertadores 2028"
+        ],
+        "ciudad": []
+      }
+    },
+    "aec56c9c88c2c21ee78c534c": {
+      "at": 1797784321,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arthur Sales sufre grave accidente tras final Intercontinental",
+        "caption": "Arthur Sales, delantero de 24 años del Mamelodi Sundowns, sufrió un accidente en la cabeza en el entrenamiento y fue operado inmediatamente, quedando en estado crítico tras la final contra el PSG.",
+        "visual_subject": "Arthur Sales",
+        "personas": [
+          "Arthur Sales"
+        ],
+        "clubes": [
+          "Mamelodi Sundowns",
+          "PSG"
+        ],
+        "competicion": [
+          "Intercontinental"
         ],
         "ciudad": []
       }
