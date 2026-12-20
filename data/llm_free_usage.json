@@ -114,19 +114,21 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 4,
+      "attempts": 16,
+      "success": 5,
       "failures": 2,
       "latencies_ms": [
         116602,
         150407,
         116227,
-        215251
+        215251,
+        717189
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 8,
@@ -276,7 +278,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "rej",
@@ -315,6 +316,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -360,27 +362,6 @@
     }
   },
   "cache": {
-    "c2a96e43c15aafa2b7c328ed": {
-      "at": 1797552306,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Belgrano se disputan el título",
-        "caption": "River y Belgrano definen el Trofeo de Campeones con cuatro futbolistas que compartieron plantel en el exterior, ahora se enfrentan en veredas opuestas. El título se define entre estos dos equipos argentinos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "31dd2fd13a82b4263ad78f06": {
       "at": 1797552310,
       "provider": "cloudflare",
@@ -4902,6 +4883,27 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "d58e887f556969a787ccda72": {
+      "at": 1797770032,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Teo Gutiérrez despidió su carrera con su último baile en Barranquilla",
+        "caption": "Teo Gutiérrez despidió su carrera con su último baile en Barranquilla. Convirtió dos goles, cerró una carrera de casi dos décadas y se despidió ante más de 55.000 fanáticos, acompañado por River, Junior y la selección de Colombia, según Olé Argentina.",
+        "visual_subject": "Teo Gutiérrez",
+        "personas": [
+          "Teo Gutiérrez"
+        ],
+        "clubes": [
+          "River",
+          "Junior"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Barranquilla"
+        ]
       }
     }
   }
