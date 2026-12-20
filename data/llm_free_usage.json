@@ -97,8 +97,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 41,
-      "success": 12,
+      "attempts": 43,
+      "success": 14,
       "failures": 1,
       "latencies_ms": [
         2075,
@@ -112,9 +112,13 @@
         1295,
         1327,
         3191,
-        1753
+        1753,
+        1815,
+        1417
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -180,8 +184,6 @@
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -218,10 +220,12 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797789830
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -401,52 +405,6 @@
     }
   },
   "cache": {
-    "6bf0ccbb4e8db51900f04347": {
-      "at": 1797553922,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal podría fichar a Antonio Nusa",
-        "caption": "Antonio Nusa es uno de los objetivos de Arsenal para el mercado de pases de enero, según Dharmesh Sheth, quien valora al jugador en £84m. Denilson prefiere que el club intente fichar a Vinicius Junior.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Dharmesh Sheth",
-          "Denilson",
-          "Vinicius Junior"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig",
-          "AFC Bournemouth",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5560a17a5f262ccd1ff2aa3a": {
-      "at": 1797554014,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Palmeiras quedó afuera de la final tras caer ante Mamelodi Sundowns",
-        "caption": "Palmeiras se despidió de la Copa Intercontinental al perder 5-4 en los penales contra Mamelodi Sundowns tras igualar 0-0 en 120 minutos. El equipo brasileño no pudo romper el cero y los sudafricanos avanzaron a la final frente al PSG.",
-        "visual_subject": "Palmeiras",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Mamelodi Sundowns",
-          "PSG"
-        ],
-        "competicion": "Copa Intercontinental",
-        "ciudad": ""
-      }
-    },
     "70298715bbd3c116130c151b": {
       "at": 1797554021,
       "provider": "gemini",
@@ -4952,6 +4910,48 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f3458f6a3404219c1097e337": {
+      "at": 1797790176,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester City goleó 5-1 a Everton y acorta brecha con Chelsea",
+        "caption": "Manchester City anotó cinco goles a Everton y acortó la brecha con Chelsea. Con la victoria, el plantel inglés se queda a cuatro puntos del líder, manteniendo la presión en la tabla.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Everton",
+          "Chelsea"
+        ],
+        "competicion": "WSL",
+        "ciudad": []
+      }
+    },
+    "f7bbc40a40cc33bc4b17918b": {
+      "at": 1797790178,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Kitagawa hospitalizada por lesión cervical tras 5-1 de Everton",
+        "caption": "Kitagawa, defensa japonesa del Everton, fue trasladada al hospital tras una lesión cervical sufrida en la segunda mitad del 5-1 ante el Manchester City. El partido se detuvo diez minutos mientras los equipos médicos de ambos lados la atendían, y el DT Scott Phelan solo pudo esperar que no sea nada grave.",
+        "visual_subject": "Hikaru Kitagawa",
+        "personas": [
+          "Hikaru Kitagawa",
+          "Scott Phelan"
+        ],
+        "clubes": [
+          "Everton",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
