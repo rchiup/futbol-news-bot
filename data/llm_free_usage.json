@@ -2,8 +2,8 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 11,
+      "attempts": 24,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         5412,
@@ -16,7 +16,14 @@
         5598,
         2971,
         3305,
-        8645
+        8645,
+        2691,
+        2455,
+        2935,
+        3589,
+        3736,
+        8465,
+        6783
       ],
       "quality": [
         100,
@@ -29,18 +36,25 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     }
   },
@@ -94,7 +108,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -129,6 +142,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -141,14 +155,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -176,6 +182,14 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -270,177 +284,6 @@
     }
   },
   "cache": {
-    "8dc8111caf9d40f1de98963a": {
-      "at": 1797467266,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rio Ngumoha cuestionado por bajo rendimiento",
-        "caption": "Rio Ngumoha no ha marcado ni ha dado una asistencia en más de un mes, mientras que James McConnell y Trey Nyoni destacaron en la victoria de Liverpool sobre Bournemouth. Ngumoha, de 18 años, es un talento excepcional, pero su falta de producción goleadora y de pases de gol es un tema de debate.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "James McConnell",
-          "Trey Nyoni",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bournemouth",
-          "Ajax",
-          "Club Brugge",
-          "Villarreal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5213b6e4be1dde44d4ee2593": {
-      "at": 1797467270,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Luis Enrique lleva al PSG a su sexta estrella",
-        "caption": "Luis Enrique alcanzó su sexta estrella internacional con el título de la Intercontinental, lo que consolidó el crecimiento exponencial del PSG. Su aporte fue clave para este logro, según Olé Argentina. Luis Enrique es el técnico que revolucionó al equipo francés.",
-        "visual_subject": "Luis Enrique",
-        "personas": [
-          "Luis Enrique"
-        ],
-        "clubes": [
-          "PSG"
-        ],
-        "competicion": [
-          "Intercontinental"
-        ],
-        "ciudad": []
-      }
-    },
-    "5b1704a62a5a5fd12e1663ec": {
-      "at": 1797467273,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool golea 4-2 a Bournemouth",
-        "caption": "Andoni Iraola confió en su banca y Liverpool vapuleó a Bournemouth con un marcador de 4-2, avanzando a las semifinales de la Carabao Cup. La victoria se debió en parte a la dupla de Muñoz, según ESPN.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "b6fd88fb493637fc3f0f77a7": {
-      "at": 1797467281,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Muñoz anota doblete y Liverpool golea a Bournemouth",
-        "caption": "Víctor Muñoz marcó dos goles en la victoria de Liverpool por 4-2 sobre Bournemouth, que permitió a su equipo alcanzar las semifinales de la Carabao Cup. El técnico de Bournemouth, Marco Rose, admitió que su equipo mereció perder debido a la mejor utilización de los 45 minutos clave por parte de Liverpool.",
-        "visual_subject": "Víctor Muñoz",
-        "personas": [
-          "Víctor Muñoz",
-          "Andoni Iraola",
-          "James McConnell",
-          "Trey Nyoni",
-          "Marco Rose",
-          "Jürgen Klopp",
-          "Paul Tierney",
-          "Jeremie Frimpong",
-          "Rio Ngumoha",
-          "Tyler Adams",
-          "Adam Smith",
-          "Michele Di Gregorio",
-          "Alexander Isak",
-          "Lewis Koumas",
-          "Federico Chiesa",
-          "Bafodé Diakité",
-          "Alexis Mac Allister",
-          "Kostas Tsimikas",
-          "António Silva"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
-    "0350695f3d8d6ff710dbd09e": {
-      "at": 1797468361,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mastantuono no pudo frenar la pelea en Napoli-Fiorentina",
-        "caption": "Scott McTominay y Viery fueron expulsados en el minuto 94, Mastantuono intentó calmar los ánimos en el choque por la Copa Italia que el Viola ganó por penales, según Infobae Deportes",
-        "visual_subject": "Mastantuono",
-        "personas": [
-          "Scott McTominay",
-          "Viery",
-          "Mastantuono"
-        ],
-        "clubes": [
-          "Napoli",
-          "Fiorentina"
-        ],
-        "competicion": [
-          "Copa Italia"
-        ],
-        "ciudad": []
-      }
-    },
-    "45cf4817719c0844d388010d": {
-      "at": 1797473865,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Maxi Moralez revela cruce con De Paul y Messi",
-        "caption": "Maxi Moralez contó el diálogo que generó tensión con Rodrigo De Paul y Lionel Messi en un partido. El mediocampista de New York City FC habló sobre el altercado en un enfrentamiento ante Inter Miami, según Infobae Deportes. Moralez recortó el incidente que derivó en un tenso cruce con los campeones del mundo.",
-        "visual_subject": "Maxi Moralez",
-        "personas": [
-          "Maxi Moralez",
-          "Rodrigo De Paul",
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "New York City FC",
-          "Inter Miami"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "75195b703e0b1b261e980aed": {
-      "at": 1797476073,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Golpe durísimo de Vozinha: firma con Colo Colo hasta 2027",
-        "caption": "Vozinha, arquero de Cabo Verde, firmó hasta diciembre de 2027 con Colo Colo. El vínculo, que antes vencía a fin de año, se prolongó cinco años más, lo que tranquiliza a la hinchada ante la incertidumbre que generó su posible salida.",
-        "visual_subject": "Vozinha",
-        "personas": [
-          "Vozinha"
-        ],
-        "clubes": [
-          "Colo Colo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "0db3999c47f08b4ae8cc606d": {
       "at": 1797476199,
       "provider": "cloudflare",
@@ -4870,6 +4713,177 @@
           "Liverpool"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "11bc5f845a1d12631454a0bc": {
+      "at": 1797725202,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Raphinha anota dos goles tempranos",
+        "caption": "Raphinha marcó dos goles en cinco minutos para que Barcelona goleara 3-0 a Real Sociedad en LaLiga. A pesar de la tarjeta roja de Martín, el equipo catalán se llevó la victoria.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha",
+          "Martín"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Real Sociedad"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "6996b9f8f3a9c730528845ec": {
+      "at": 1797725205,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Julián Quiñones marcó el primer gol del Mundial 2026",
+        "caption": "Julián Quiñones, delantero nacido en Colombia con nacionalidad mexicana, abrió el marcador para México contra Sudáfrica en Ciudad de México. Fue en los minutos iniciales del encuentro, según Infobae Deportes.",
+        "visual_subject": "Julián Quiñones",
+        "personas": [
+          "Julián Quiñones"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2026"
+        ],
+        "ciudad": [
+          "Ciudad de México"
+        ]
+      }
+    },
+    "bfa323fd832c772a85ead572": {
+      "at": 1797725208,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gakpo le da el tercer lugar a Liverpool",
+        "caption": "Cody Gakpo anotó dos goles para llevar a Liverpool a una victoria 2-1 contra Tottenham Hotspur el sábado en Anfield. Con este resultado, Liverpool se posiciona tercer lugar en la Premier League. La victoria de Liverpool se debe en gran parte a la efectividad de Gakpo en el ataque",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Anfield"
+        ]
+      }
+    },
+    "e49d440f1f205dbfba37bf0b": {
+      "at": 1797725212,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gakpo le recuerda a Liverpool su calidad",
+        "caption": "Cody Gakpo anotó dos goles en la victoria de Liverpool sobre Tottenham, mostrando su valía para el equipo de Andoni Iraola. Con 10 participaciones en goles contra los Spurs, Gakpo demostró ser un activo importante para los Reds.",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Andoni Iraola",
+          "Dion Dublin"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham",
+          "Manchester City",
+          "PSG",
+          "Leeds",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Anfield"
+        ]
+      }
+    },
+    "a771dddca3d40e9cf7347885": {
+      "at": 1797725215,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gakpo le da la victoria a Liverpool",
+        "caption": "Cody Gakpo anotó dos goles para darle a Liverpool una victoria 2-1 sobre Tottenham, subiendo al tercer lugar en la Premier League, según informa BBC Sport. Esta victoria mantiene la presión sobre los dos primeros lugares de la tabla.",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "deeb40d9a507944e04aa10b6": {
+      "at": 1797725224,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mikel Arteta cumple siete años en Arsenal",
+        "caption": "Mikel Arteta se prepara para celebrar su séptimo año al mando de Arsenal, con un equipo que lidera la Premier League. Arteta ha desarrollado una rutina matutina para mantener la claridad en su trabajo, y se siente agradecido por el progreso del club desde su llegada en 2019. Con un nuevo contrato que lo vincula al club hasta 2030, Arteta se muestra optimista sobre el futuro de Arsenal.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Mauricio Pochettino",
+          "Unai Emery",
+          "Pep Guardiola",
+          "Albert Stuivenberg",
+          "Arsène Wenger"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Hertfordshire"
+        ]
+      }
+    },
+    "243e2a416f3bbd8157846af9": {
+      "at": 1797725231,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gakpo supera a delanteros de 190 millones",
+        "caption": "Cody Gakpo anotó dos goles y fue el factor decisivo en la victoria de Liverpool sobre Spurs, demostrando su valía como jugador clave para su equipo. Los delanteros de Spurs, valorados en 190 millones, no lograron igualar su desempeño.",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Roberto De Zerbi",
+          "Andoni Iraola",
+          "Angel Di Maria"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Spurs"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
