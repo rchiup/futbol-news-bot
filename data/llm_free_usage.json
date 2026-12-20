@@ -97,9 +97,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 54,
-      "success": 16,
-      "failures": 2,
+      "attempts": 57,
+      "success": 18,
+      "failures": 3,
       "latencies_ms": [
         2075,
         1265,
@@ -116,9 +116,13 @@
         1815,
         1417,
         1680,
-        1795
+        1795,
+        1411,
+        2280
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100,
@@ -137,8 +141,8 @@
         100
       ],
       "rejections": 36,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1797792697
     },
     "openrouter": {
       "attempts": 40,
@@ -187,9 +191,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -226,10 +227,13 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797792697
     },
     "gemini": {
       "recent": [
@@ -409,47 +413,6 @@
     }
   },
   "cache": {
-    "b109af77e91e81c7da1ee306": {
-      "at": 1797554027,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Endrick se plantó fuerte en el Real Madrid",
-        "caption": "Endrick expresó su deseo de salir del club para tener minutos, con el Milan interesado en su contratación. Dejó en claro su interés por irse del Real Madrid después de un triunfo en la Copa del Rey.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Milan"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
-    "5612de8e01a9a09a7a0f7556": {
-      "at": 1797554030,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hombre trepa torre en entrenamiento de Bayern",
-        "caption": "Un hombre trepó una torre en la ciudad deportiva del Bayern y exigió hablar con Kimmich y Kompany, mientras el plantel se preparaba para enfrentar al Werder Bremen, según informa Olé Argentina. El incidente ocurrió en un entrenamiento del equipo alemán. La situación generó tensión en el lugar.",
-        "visual_subject": "",
-        "personas": [
-          "Kimmich",
-          "Kompany"
-        ],
-        "clubes": [
-          "Bayern",
-          "Werder Bremen"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "51e782a753d058c94ab985c6": {
       "at": 1797556888,
       "provider": "groq",
@@ -4952,6 +4915,45 @@
         ],
         "competicion": "Premier League",
         "ciudad": ""
+      }
+    },
+    "3cd5063216fbd5cdc78e5498": {
+      "at": 1797792575,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Relegación acecha a Manchester United, último en la Premier",
+        "caption": "Manchester United quedó en el último puesto de la Premier tras perder contra Arsenal en la jornada de Navidad. El descenso se vuelve una pesadilla para la hinchada, que ve al club sin salida según ESPN.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "2b4460447a2b1df2942cd688": {
+      "at": 1797792577,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jarred Gillett desata polémica con penalti dudoso a Arsenal contra United",
+        "caption": "Jarred Gillett dio un penalti dudoso a Arsenal tras la caída de Harry Maguire. La polémica decisión dejó al Manchester United sin salida en el 3‑2 del Emirates, manteniéndolos últimos en la tabla navideña.",
+        "visual_subject": "Jarred Gillett",
+        "personas": [
+          "Jarred Gillett",
+          "Harry Maguire"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
       }
     }
   }
