@@ -2,8 +2,8 @@
   "date_utc": "2026-12-20",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 23,
+      "attempts": 32,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         5412,
@@ -28,7 +28,8 @@
         4535,
         3735,
         3058,
-        12184
+        12184,
+        4403
       ],
       "quality": [
         100,
@@ -51,6 +52,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -74,7 +76,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -172,7 +174,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -209,7 +210,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -300,30 +302,6 @@
     }
   },
   "cache": {
-    "f5cf56f9d6441892cdbd597e": {
-      "at": 1797493159,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rooney cree que Tarkowski puede salvar a Man Utd",
-        "caption": "Wayne Rooney insiste en que la firma del capitán de Everton James Tarkowski ayudaría a mantener a los Red Devils en la Premier League. Rooney critica las decisiones de reclutamiento de Man Utd en años recientes, incluyendo las incorporaciones de Bryan Mbeumo y Matheus Cunha.",
-        "visual_subject": "Wayne Rooney",
-        "personas": [
-          "Wayne Rooney",
-          "James Tarkowski",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Man Utd",
-          "Everton",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "0c1966efb5cd69fc54696639": {
       "at": 1797493425,
       "provider": "cloudflare",
@@ -4868,6 +4846,28 @@
         "clubes": [
           "River Plate",
           "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "cb0262bc6cf5dd4d0c8b6c7b": {
+      "at": 1797726360,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Montiel anota el 3-0 a Belgrano",
+        "caption": "Montiel, lateral derecho de River, marcó el 3-0 ante Belgrano en el Trofeo de Campeones. El gol se produjo en el estadio Kempes, según informa Olé Argentina.",
+        "visual_subject": "Montiel",
+        "personas": [
+          "Montiel"
+        ],
+        "clubes": [
+          "River",
+          "Belgrano",
+          "Central"
         ],
         "competicion": [
           "Trofeo de Campeones"
