@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 5,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         1009,
         1988,
@@ -91,7 +91,8 @@
         100
       ],
       "rejections": 12,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "groq": {
       "attempts": 1,
@@ -106,15 +107,19 @@
       "rejections": 0
     },
     "openrouter": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        116602
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -167,7 +172,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "err",
         "ok",
@@ -203,9 +207,10 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -256,7 +261,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "ok",
@@ -295,9 +299,10 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -340,24 +345,6 @@
     }
   },
   "cache": {
-    "d7dc18f9dea8697e00ec19d3": {
-      "at": 1797552149,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Carlos Tevez transforma hotel en Casa Apache",
-        "caption": "Carlos Tevez convirtió un hotel en Casa Apache para su despedida, con un museo y un chaperío típico de la Boca. El fin de semana solo podrán ingresar familiares, invitados y quienes paguen la experiencia completa.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "96ebce183f524e5eb76585e5": {
       "at": 1797552152,
       "provider": "cloudflare",
@@ -4854,6 +4841,32 @@
         "competicion": [
           "Champions League",
           "La Liga"
+        ],
+        "ciudad": []
+      }
+    },
+    "5d6f0f7f1a4e0cc763d068db": {
+      "at": 1797753825,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal busca Harvey Barnes tras rechazo a Antonio Nusa",
+        "caption": "Newcastle ofrece a Harvey Barnes al Arsenal ante la negativa de Leipzig. El delantero suma ocho goles y tres asistencias en 16 partidos esta temporada, según Sky Sports, mientras el club alemán bloquea su salida.",
+        "visual_subject": "Harvey Barnes",
+        "personas": [
+          "Harvey Barnes",
+          "Antonio Nusa",
+          "Arsenal",
+          "Newcastle United",
+          "RB Leipzig"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Newcastle United",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
