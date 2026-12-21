@@ -101,16 +101,18 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 65,
-      "success": 6,
-      "failures": 1,
+      "attempts": 68,
+      "success": 8,
+      "failures": 2,
       "latencies_ms": [
         2345,
         2042,
         2380,
         2132,
         1849,
-        3015
+        3015,
+        2954,
+        3311
       ],
       "quality": [
         100,
@@ -118,11 +120,13 @@
         85,
         100,
         100,
+        100,
+        100,
         100
       ],
       "rejections": 58,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1797879331
     },
     "openrouter": {
       "attempts": 11,
@@ -165,9 +169,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -204,10 +205,13 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797879331
     },
     "gemini": {
       "recent": [
@@ -389,56 +393,6 @@
     }
   },
   "cache": {
-    "c72e6901e9f484e7b91c2c96": {
-      "at": 1797640553,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Timothee Chalamet habla sobre su pasado en el fútbol",
-        "caption": "Timothee Chalamet le contó a Levi Colwill que su experiencia en el fútbol juvenil le dio hambre de actuar, en una entrevista publicada por ESPN. Chalamet también expresó su amor por los 'villanos' del fútbol, en referencia al equipo Chelsea.",
-        "visual_subject": "Timothee Chalamet",
-        "personas": [
-          "Timothee Chalamet",
-          "Levi Colwill"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "5aaaa1b6a53d9a4f4e2318f4": {
-      "at": 1797640559,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City omite su pasado reciente en su museo",
-        "caption": "El museo del Manchester City, inaugurado el mismo día que comenzó la apelación contra su veredicto de culpabilidad por irregularidades financieras, no menciona este período oscuro. En su lugar, se centra en los trofeos ganados en la era de Mansour, destacando la historia de 146 años del club. El director de atracciones para visitantes, Jeremy Maxton, dice que el museo busca reflejar el espíritu del club, con sus altibajos y giros inesperados.",
-        "visual_subject": "Jeremy Maxton",
-        "personas": [
-          "Jeremy Maxton",
-          "Joshua Parlby",
-          "Arthur Connell",
-          "Erling Haaland",
-          "Rodri",
-          "Ricky Hatton",
-          "Joe Royle",
-          "Pep Guardiola",
-          "Noel Gallagher",
-          "Paul Dickov"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "4f3c7ba9c7c7a798dfc0d8db": {
       "at": 1797640562,
       "provider": "cloudflare",
@@ -4879,6 +4833,47 @@
           "Primera Nacional"
         ],
         "ciudad": ""
+      }
+    },
+    "639632563dde1b0e6ddb0f58": {
+      "at": 1797879207,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alayes defiende continuidad de Cacique Medina en Estudiantes",
+        "caption": "Alayes aseguró que Estudiantes mantendrá a Cacique Medina al frente para la pretemporada, y que el club busca retener a sus figuras clave mientras explora refuerzos. Su panorama busca estabilidad y competitividad en la próxima campaña.",
+        "visual_subject": "Alayes",
+        "personas": [
+          "Alayes",
+          "Cacique Medina"
+        ],
+        "clubes": [
+          "Estudiantes"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "49ef8548f024bbdd67a9cfd8": {
+      "at": 1797879211,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Di Carlo afirma que River retiene, pero Di María sigue incierto",
+        "caption": "Di Carlo, presidente de River, dijo que el club no perderá a nadie. Sin embargo, la situación de Di María sigue sin resolverse, mientras el presidente celebra los títulos del CARP y la elección de León como DT de la Primera, alimentando la incertidumbre entre la hinchada.",
+        "visual_subject": "Di Carlo",
+        "personas": [
+          "Di Carlo",
+          "Di María",
+          "León"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [
+          "Primera"
+        ],
+        "ciudad": []
       }
     }
   }
