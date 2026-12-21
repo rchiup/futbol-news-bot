@@ -101,8 +101,8 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 79,
-      "success": 15,
+      "attempts": 81,
+      "success": 16,
       "failures": 3,
       "latencies_ms": [
         2345,
@@ -119,7 +119,8 @@
         1409,
         2126,
         1972,
-        1183
+        1183,
+        1754
       ],
       "quality": [
         100,
@@ -136,9 +137,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 61,
+      "rejections": 62,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797879586
     },
@@ -207,8 +209,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -222,6 +222,8 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -407,28 +409,6 @@
     }
   },
   "cache": {
-    "08aeeb52fde960d7c97e0bfb": {
-      "at": 1797643167,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vecchio vence a Sarmiento por fallo dividido",
-        "caption": "Emiliano Vecchio se impuso a Brian Sarmiento en el Párense de Manos IV, el jugador surgido en Rosario Central ganó el duelo en el cuadrilátero, según Infobae Deportes. La victoria de Vecchio fue por un fallo dividido, lo que puede generar debate entre los hinchas.",
-        "visual_subject": "Emiliano Vecchio",
-        "personas": [
-          "Emiliano Vecchio",
-          "Brian Sarmiento"
-        ],
-        "clubes": [
-          "Rosario Central",
-          "Newell's"
-        ],
-        "competicion": [
-          "Párense de Manos IV"
-        ],
-        "ciudad": []
-      }
-    },
     "59ddd9390231aa2020b27c2e": {
       "at": 1797645557,
       "provider": "cloudflare",
@@ -4916,6 +4896,22 @@
           "Supercopa"
         ],
         "ciudad": ""
+      }
+    },
+    "afca24359e100f0b7db55472": {
+      "at": 1797880040,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Argentina sumó 19 goles en 7 partidos y alcanzó la final",
+        "caption": "Argentina marcó 19 goles en siete partidos para clasificar a la final del Mundial 2026. La ofensiva superó a Argelia, Austria y Jordania en la fase de grupos y venció en llaves a Cabo Verde, Egipto, Suiza e Inglaterra, despertando la expectativa de un duelo contra España.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2026"
+        ],
+        "ciudad": []
       }
     }
   }
