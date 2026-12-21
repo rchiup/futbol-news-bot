@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 7,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         818,
         858,
@@ -95,22 +95,22 @@
         100
       ],
       "rejections": 3,
-      "last_error": "timeout",
+      "last_error": "http_503",
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         153926,
         140833
@@ -120,7 +120,7 @@
         100
       ],
       "rejections": 1,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "nvidia": {
@@ -151,7 +151,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -186,6 +185,7 @@
         "err",
         "rej",
         "err",
+        "rej",
         "rej",
         "rej"
       ],
@@ -199,7 +199,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -233,9 +232,10 @@
         "ok",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -288,7 +288,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -325,9 +324,10 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
