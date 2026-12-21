@@ -101,13 +101,15 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 8,
-      "success": 1,
+      "attempts": 9,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        2345
+        2345,
+        2042
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 6,
@@ -155,7 +157,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -194,9 +195,10 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
@@ -379,32 +381,6 @@
     }
   },
   "cache": {
-    "4855d6f8a3b182aef06b8be7": {
-      "at": 1797640438,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Políticos estadounidenses critican a Netflix por derechos de la Copa Mundial",
-        "caption": "Zohran Mamdani y otros políticos critican la decisión de Fifa de otorgar los derechos a Netflix, pidiendo que se hagan disponibles partidos gratis, pero la empresa no planea sub-licenciar juegos a emisoras gratuitas en EE. UU.",
-        "visual_subject": "",
-        "personas": [
-          "Zohran Mamdani",
-          "Pat Ryan",
-          "Sydney Kamlager-Dove",
-          "Troy Carter",
-          "María Elvira Salazar"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial"
-        ],
-        "ciudad": [
-          "Nueva York",
-          "España",
-          "Estados Unidos"
-        ]
-      }
-    },
     "ebcaceb5a085e08b22327923": {
       "at": 1797640442,
       "provider": "cloudflare",
@@ -4904,6 +4880,26 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "cf956ba417a6c35ebdbaba90": {
+      "at": 1797868429,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Vinícius bajo fuego de la hinchada tras polémico cierre del Real",
+        "caption": "Vinícius, el brasileño del Real Madrid, pidió una semana de paz tras el polémico cierre de año que reavivó las críticas de la hinchada. El delantero, que perdió protagonismo bajo José Mourinho, vivió un episodio de tensión en el triunfo ante el Deportivo La Coruña, avivando la bronca de los seguidores.",
+        "visual_subject": "Vinícius",
+        "personas": [
+          "Vinícius",
+          "José Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Deportivo La Coruña"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
