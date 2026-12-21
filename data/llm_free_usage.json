@@ -101,8 +101,8 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 75,
-      "success": 13,
+      "attempts": 78,
+      "success": 15,
       "failures": 3,
       "latencies_ms": [
         2345,
@@ -117,7 +117,9 @@
         1483,
         1745,
         1409,
-        2126
+        2126,
+        1972,
+        1183
       ],
       "quality": [
         100,
@@ -132,9 +134,11 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 59,
+      "rejections": 60,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797879586
     },
@@ -206,9 +210,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -218,10 +219,13 @@
         "ok",
         "ok",
         "err",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797879586
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -403,50 +407,6 @@
     }
   },
   "cache": {
-    "4c807c7e835b667591bc79f8": {
-      "at": 1797640703,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Koepka y Stenson vuelven a jugar en PNC Championship",
-        "caption": "Brooks Koepka y Henrik Stenson, ex jugadores de LIV Golf, se suman al PNC Championship en Orlando, un evento de 36 hoyos para campeones de majors y ganadores del Players Championship con sus hijos o padres. La incorporación de estos dos jugadores destaca en el campo de 20 equipos.",
-        "visual_subject": "Brooks Koepka",
-        "personas": [
-          "Brooks Koepka",
-          "Henrik Stenson"
-        ],
-        "clubes": [],
-        "competicion": [
-          "PNC Championship"
-        ],
-        "ciudad": [
-          "Orlando"
-        ]
-      }
-    },
-    "f945cb9b1736f245ad7f7534": {
-      "at": 1797641622,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Beltrán y Zelarayán miran a Boca",
-        "caption": "Beltrán, delantero de River, y Zelarayán, símbolo de Belgrano, se mostraron ilusionados antes del Trofeo de Campeones, considerando a Boca como motivación extra. La expectativa por el duelo es alta.",
-        "visual_subject": "Beltrán",
-        "personas": [
-          "Beltrán",
-          "Zelarayán"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "08aeeb52fde960d7c97e0bfb": {
       "at": 1797643167,
       "provider": "cloudflare",
@@ -4912,6 +4872,49 @@
           "Chelsea"
         ],
         "competicion": "Premier League",
+        "ciudad": ""
+      }
+    },
+    "19d8c1c8919e7ce49984e943": {
+      "at": 1797879808,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "De Felippe arremete contra Kudelka tras despido de Talleres",
+        "caption": "De Felippe, ex DT de Talleres, criticó a Kudelka tras su despido, diciendo: “Si me llaman de un club con DT, no voy”. El técnico lamentó la abrupta interrupción de su ciclo, pero agradeció el apoyo de la hinchada durante su paso por el club.",
+        "visual_subject": "De Felippe",
+        "personas": [
+          "De Felippe",
+          "Kudelka",
+          "Jorge Sampaoli"
+        ],
+        "clubes": [
+          "Talleres"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e2814f492cd1ca2934375f94": {
+      "at": 1797879810,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Almada confía en títulos y apunta a finales contra Boca",
+        "caption": "Thiago Almada, del plantel de River, dijo que será hermoso jugar las finales contra Boca tras las Supercopas que se disputarán el próximo año. El delantero también elogió a Ponzio y agradeció a Tevez, generando expectativas entre la hinchada sobre los títulos.",
+        "visual_subject": "Thiago Almada",
+        "personas": [
+          "Thiago Almada",
+          "Ponzio",
+          "Tevez"
+        ],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Supercopa"
+        ],
         "ciudad": ""
       }
     }
