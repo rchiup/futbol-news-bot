@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 15,
+      "attempts": 20,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -20,9 +20,11 @@
         3252,
         3477,
         3861,
-        4106
+        4106,
+        6550
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -154,7 +156,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -190,6 +191,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -284,25 +286,6 @@
     }
   },
   "cache": {
-    "9b32a8a86ac300bd4f58eb1b": {
-      "at": 1797608489,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate apunta a fichar campeón del mundo y ex Boca",
-        "caption": "River Plate, Infobae, negociaría un campeón del mundo y una ex figura de Boca. El objetivo sería reforzar el plantel para la Copa Libertadores 2027 y romper el mercado de pases.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "b5172afa0c5c500ee9778aa9": {
       "at": 1797609974,
       "provider": "groq",
@@ -4787,6 +4770,24 @@
           "Londres",
           "Sunderland"
         ]
+      }
+    },
+    "082402693ef2e88081b19b1e": {
+      "at": 1797812560,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mikel Arteta elogia a sus jugadores",
+        "caption": "Mikel Arteta se rindió a los pies de sus jugadores después de conseguir el ascenso con Arsenal, destacando el orgullo y las ganas de ganar como valores identificativos del equipo, según Olé Argentina. El entrenador celebró su primer logro como técnico principal.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
