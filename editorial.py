@@ -127,6 +127,17 @@ def clean_html(value: str) -> str:
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 
 
+def rss_detail(entry):
+    """Some publishers put the full report in content:encoded."""
+    summary = clean_html(entry.get("summary", ""))
+    parts = [clean_html(c.get("value", "")) for c in entry.get("content") or []
+             if isinstance(c, dict) and isinstance(c.get("value"), str)]
+    full = max(parts, key=len, default="")
+    if len(full) <= len(summary):
+        return summary[:1500]
+    return (full if summary in full else summary + " " + full).strip()[:1500]
+
+
 def normalize_title(value: str) -> str:
     words = re.findall(r"[a-záéíóúüñ0-9]+", value.lower())
     return " ".join(w for w in words if w not in STOP)
@@ -357,7 +368,7 @@ def fetch_candidates(reference: datetime | None = None, session=None) -> list[di
                 discovered[identifier] = {
                     "id": identifier, "title": title, "source_url": link,
                     "source": label or parsed.feed.get("title", url),
-                    "description": clean_html(entry.get("summary", ""))[:550],
+                    "description": rss_detail(entry),
                     "published_at": iso(published_at),
                     "category": category_for(title, item_sport), "sport": item_sport,
                     "score": score_for(title, published_at, reference, item_sport),
@@ -613,11 +624,17 @@ def ai_messages(item: dict) -> list[dict]:
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
         "Incluye nombre y apellido o club. Nada telegráfico ('Pep rechaza selección italiana' está MAL; "
         "'Guardiola descarta dirigir a Italia, pero no cierra la puerta' está BIEN). Sin mayúsculas sostenidas, sin emojis, sin signos de exclamación.\n"
-        "CAPTION: relato oral continuo de 2 o 3 frases, idealmente 160 a 260 caracteres. "
-        "Abre con una frase de hasta 14 palabras si la precisión lo permite. Usa una cifra, una decisión o una jugada concreta. "
+        "CAPTION: 3 o 4 frases breves, apunta a 240-370 caracteres si hay datos. Cada frase aporta información distinta. "
+        "Las primeras dos frases deben funcionar solas en video y sumar unas 35 palabras. Usa una cifra, una decisión o una jugada concreta. "
         "Explica por qué importa con un dato adicional de la fuente. Si hay un récord, incluye la comparación disponible. "
         "Evita partir con la fecha o el nombre del medio, salvo atribución necesaria.  Una sola noticia por pieza. En la segunda frase aporta el dato que cambia la lectura del titular. Conserva atribución y contexto aunque requieran más espacio, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
+        "PRUEBA EDITORIAL: si prometes qué dijo alguien, relata sus palabras o su postura concreta. Si prometes un motivo, explícalo. "
+        "Resultado: rival, marcador, competencia y qué se define. Fichaje: origen, destino, etapa real, monto y plazo. "
+        "Conflicto: quién cuestiona a quién, por qué jugada o decisión y qué respondió. Lesión: diagnóstico, plazo y partidos afectados. "
+        "Usa solo los datos disponibles. Elige dos detalles distintos del titular. Conserva cifras y unidades exactas. "
+        "Si el contexto es un homenaje o una despedida, dilo desde el título. Evita 'se luce', 'genera rechazo' o 'sorprendió' sin explicar cómo. "
+        "Cierra con lo que cambia o el siguiente paso confirmado. Si falta, termina con el último dato. No repitas una ovación, un reemplazo o una clasificación con sinónimos. "
         "NO termines con preguntas retóricas ni frases de relleno: prohibido '¿Será suficiente...?', '¿Podrá...?', '¿Logrará...?', "
         "'queda por ver', 'el tiempo dirá', 'la pregunta queda en el aire', 'sin duda', 'en un giro inesperado', 'da que hablar', 'sacude'. "
         "ESTILO EDITORIAL MUY POLÉMICO: escribe como un programa de debate futbolero argentino que prende la discusión entre hinchas. El titular arranca con el conflicto y el protagonista: quién le apunta a quién, qué decisión se discute, qué papelón, qué bronca o qué batacazo. "
@@ -712,11 +729,36 @@ def recent_from_source(queue: list[dict], source: str, reference: datetime, hour
                and (w := parse_iso(x.get("posted_at", ""))) is not None and start < w <= reference)
 
 
+def depth_error(headline, caption, source):
+    """Reject empty rewrites and unsupported amounts before trying another model."""
+    sentences = re.split(r"(?<=[.!?])\s+", caption.strip())
+    if len(source.split()) >= 65 and len(sentences) == 1 and len(caption.split()) < 24:
+        return "missing_context"
+    seen = set()
+    for sentence in sentences:
+        words = set(re.findall(r"\b\w{4,}\b|\b\d+\b", sentence.casefold()))
+        if seen and len(words) >= 4 and len(words - seen) <= 1:
+            return "repeated_detail"
+        seen.update(words)
+    if re.search(r"\b(?:qué (?:dijo|le dijo|respondió)|por qué|el motivo de)\b", headline, re.I):
+        if len(seen - set(headline.casefold().split())) < 5:
+            return "missing_context"
+    if re.search(r"\b(?:gran actuación|gran desempeño|por su gran rendimiento|demostrando su calidad|generó todo tipo de reacciones)\b", sentences[-1], re.I) and len(sentences)>1 and not re.search(r"\d", sentences[-1]):
+        return "empty_conclusion"
+    for amount in re.findall(r"(?<![\d.,])(\d+(?:[.,]\d+)?)\s*(?=millones?\b|%|millón\b)", headline+" "+caption, re.I):
+        if not re.search(r"(?<!\d)"+re.escape(amount.replace(",", "."))+r"(?!\d)", source.replace(",", ".")):
+            return "unsupported_amount"
+    return ""
+
+
 def validate_llm_copy(result: dict, item: dict) -> dict:
     """Reject unclear free-model output before it reaches the publishing queue."""
     source_text = " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))
     headline = copy_lint.tidy(clean_html(str(result.get("headline", ""))).strip(), source_text).rstrip(".")
     caption = copy_lint.tidy(fit_caption(strip_filler(str(result.get("caption", ""))), max_len=650), source_text)
+    problem = depth_error(headline, caption, source_text)
+    if problem:
+        raise ValueError(problem)
     lint = copy_lint.lint_error(headline, caption, source_text, people=result.get("personas") or [])
     if lint:
         raise ValueError(lint)

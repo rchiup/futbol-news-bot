@@ -464,7 +464,7 @@ def narrate_track(chunks, root, short):
     total = duration_of(track)
     cuts = word_cuts(chunks, raw.with_suffix(".jsonl")) if engine == "edge" else []
     if short:
-        tempo = max(.80, min(1.22, total / max(7.2, min(11.8, total))))
+        tempo = max(.80, min(1.22, total / max(7.2, min(27.8, total))))
         if abs(tempo - 1) > .001:
             paced = root / "paced.wav"
             command(["ffmpeg", "-y", "-v", "error", "-i", str(track),
@@ -472,7 +472,7 @@ def narrate_track(chunks, root, short):
             actual = duration_of(paced)
             cuts = [t * actual / total for t in cuts]
             total, track = actual, paced
-        if not 7 <= total <= 12:
+        if not 7 <= total <= 28:
             raise ValueError("Short outside target length")
     durations, alignment = caption_durations(chunks, total, cuts)
     return track, durations, engine, alignment

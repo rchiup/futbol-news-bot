@@ -25,6 +25,8 @@ def debate_question(item):
         return ""
     if re.search(r"\b(?:critica|cuestiona)\b.*\barbitraje\b", headline(item), re.I):
         return "¿Qué jugada le da la razón y cuál le discutirías?"
+    if re.search(r"\b(?:por penales|en penales|tanda de penales|desde los doce pasos)\b", text, re.I):
+        return ""
     if re.search(r"\b(?:VAR|árbitr\w*|penal\w*|expuls\w*|tarjeta roja)\b",text,re.I):
         return "¿Decisión justa o un error que condiciona el partido?"
     if re.search(r"\brenov(?:aci[oó]n|ó|ar)\b", text, re.I):
@@ -73,7 +75,7 @@ def instagram_caption(item, caption):
     if item.get("archive_era") and hook and "?" not in caption:
         return caption + "\n\n" + hook + "\n\nFuente: " + item["source"]
     if hook and "?" not in caption:
-        return hook + "\n\n" + caption
+        return caption.rstrip() + "\n\n" + hook
     question=debate_question(item)
     if question and question not in caption:
         return caption.rstrip()+"\n\n"+question
@@ -95,7 +97,9 @@ def crosspost_caption(item, caption, platform):
     if item.get("archive_era"):
         return caption.rstrip() + "\n\n" + hook + ("\n\n" + tags if tags else "")
     if hook and "?" not in caption:
-        return hook + "\n\n" + caption.rstrip() + ("\n\n" + tags if tags else "")
+        if item.get("fixture_final"):
+            return hook + "\n\n" + caption.rstrip() + ("\n\n" + tags if tags else "")
+        return caption.rstrip() + "\n\n" + hook + ("\n\n" + tags if tags else "")
     question=debate_question(item)
     return prefix+caption.rstrip()+("\n\n"+question if question and question not in caption else "")+("\n\n"+tags if tags else "")
 
@@ -192,8 +196,7 @@ def hot_hook(item):
     ):
         if re.search(r"\b(?:" + pattern + r")\b", h, re.I):
             return question
-    # Every non-sensitive story still asks for a take: comments carry reach.
-    return debate_question(item) or ("¿Acierto o error?" if len(h.split()) >= 5 else "")
+    return debate_question(item)
 
 
 def tiktok_script(item):
@@ -201,7 +204,7 @@ def tiktok_script(item):
     hook = hot_hook(item)
     if item.get("archive_era"):
         return clean(item["caption"])
-    if not hook:
+    if not hook and SENSITIVE.search(headline(item)+" "+clean(item.get("caption"))):
         return ""
     if item.get("fixture_final"):
         fact = headline(item) + ". Resultado final en " + clean(item.get("competition_label")) + "."
@@ -212,16 +215,19 @@ def tiktok_script(item):
         if not sentences:
             return ""
         fact = sentences[0]
-        if len(fact.split()) < 13 and len(sentences) > 1 and len((fact + " " + sentences[1]).split()) <= 24:
-            fact += " " + sentences[1]
-        if len(fact.split()) > 25:
-            fact = headline(item).rstrip(".") + "."
+        for sentence in sentences[1:]:
+            if len((fact + " " + sentence).split()) > 55:
+                break
+            fact += " " + sentence
+        if len(fact.split()) > 65 or fact.endswith("..."):
+            return ""
         qualifier = r"\b(?:podría|sería|rumor\w*|habría|posible|según|negocia\w*)\b"
         if re.search(qualifier, headline(item)+" "+sentences[0], re.I) and not re.search(qualifier, fact, re.I):
             return ""
-    # Show the protagonist before asking for an opinion on multi-sentence cuts.
-    script = fact + " " + hook if item.get("fixture_final") or ". " in fact else hook + " " + fact
-    return script if len(script.split()) <= 32 and script.count('"') % 2 == 0 else ""
+    script = fact
+    if hook and "?" not in fact and len((fact+" "+hook).split()) <= 48:
+        script = fact + " " + hook if item.get("fixture_final") or ". " in fact else hook + " " + fact
+    return script if script.count('"') % 2 == 0 and script.count("“") == script.count("”") else ""
 
 
 # Canonicalize aliases before ranking so e.g. Messi and Lionel Messi share a slot.
@@ -279,8 +285,6 @@ def social_text(item, twitter=False):
             title += " | " + clean(item["competition_label"])
         if "Se definió por penales" in body:
             title += " (penales)"
-    if not twitter and len(body) > 415:
-        return ""
     if item.get("match_question"):
         body = body.replace(item["match_question"], "").strip()
     context = title + " " + body
@@ -305,21 +309,31 @@ def social_text(item, twitter=False):
         options = [title]
         if not item.get("fixture_final"):
             parts = facts(item)
-            for size in (2, 1):
+            for size in (1, 2):
                 detail = " ".join(parts[:size])
                 if (detail.endswith((".", "!")) and not detail.endswith("...")
                         and not detail.count('"') % 2 and detail.count("“") == detail.count("”")
                         and not re.search(r"Fuente:|Datos:|[¿?]", detail)
                         and SequenceMatcher(None, title.casefold(), detail.casefold()).ratio() < .78):
                     options.insert(0, title + "\n\n" + detail)
+                    # The lead can stand alone when it already contains the title.
+                    if detail.casefold().startswith(title.rstrip(".!?").casefold() + " "):
+                        options[0] = detail
     else:
         options = [body]
         if (not item.get("fixture_final") and title.casefold() not in body.casefold()
                 and SequenceMatcher(None, title.casefold(), facts(item)[0].casefold()).ratio() < .65):
             options.insert(0, title + "\n\n" + body)
-    # Prefer a complete detail plus debate over a second sentence that crowds it out.
-    for with_question in (True, False):
-        for text in options:
+        if len(body) > 415 and not item.get("fixture_final"):
+            # Keep the complete lead and as much context as fits before attribution.
+            parts = facts(item)
+            for n in range(len(parts)-1, 0, -1):
+                excerpt = " ".join(parts[:n])
+                if excerpt.endswith((".", "!")) and not excerpt.endswith("...") and not excerpt.count('"') % 2 and excerpt.count("“")==excerpt.count("”"):
+                    options.append(excerpt)
+    # Preserve a complete explanation before considering a question.
+    for text in options:
+        for with_question in (True, False):
             if twitter and with_question and question and len(options) > 1 and text == title:
                 continue
             credit = "Fuente: " + source if source and not re.search(r"(Fuente|Datos):", text) else ""
