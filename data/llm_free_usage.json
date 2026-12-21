@@ -2,7 +2,7 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 44,
+      "attempts": 45,
       "success": 35,
       "failures": 0,
       "latencies_ms": [
@@ -69,21 +69,23 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 10,
-      "success": 5,
+      "attempts": 11,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         818,
         858,
         840,
         5696,
-        2831
+        2831,
+        1493
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -140,7 +142,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -192,7 +194,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -229,9 +230,10 @@
         "ok",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -243,7 +245,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -275,7 +276,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,25 +370,6 @@
     }
   },
   "cache": {
-    "0138e5d6d38262b3bb0d99ed": {
-      "at": 1797639959,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Yamal podría regresar en enero",
-        "caption": "Lamine Yamal debería volver para el derbi de Barcelona contra Espanyol a principios de enero, según ESPN. Deberá trabajar duro durante la pausa de Navidad para recuperarse de su lesión.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Espanyol"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "27de9b5a2fb5a83c8c02d25a": {
       "at": 1797639968,
       "provider": "gemini",
@@ -4925,6 +4908,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "456183d70374b76f5a14ac30": {
+      "at": 1797851389,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Tottenham acuerda la venta de Richarlison al Trabzonspor por 12 millones",
+        "caption": "El club londinense cerró el trato por 12 millones de euros, incluyendo objetivos, para desprenderse del delantero brasileño que no fue registrado en el plantel de Premier League. Richarlison aún debe dar el visto bueno para concretar su salida a Turquía.",
+        "visual_subject": "Richarlison",
+        "personas": [
+          "Richarlison",
+          "Roberto De Zerbi",
+          "Tom Barclay"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Trabzonspor"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
