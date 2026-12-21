@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 8,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         818,
         858,
@@ -98,21 +98,25 @@
       ],
       "rejections": 3,
       "last_error": "http_503",
-      "blocked_until_utc": 1797864124
+      "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 4,
-      "success": 0,
+      "attempts": 5,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        2345
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 4,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 2,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         153926,
         140833
@@ -122,8 +126,8 @@
         100
       ],
       "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1797867916
     },
     "nvidia": {
       "attempts": 1,
@@ -146,12 +150,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -189,16 +192,16 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797811231
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -235,9 +238,10 @@
         "err",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -288,7 +292,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "err",
@@ -327,10 +330,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1797867916
     },
     "nvidia": {
       "recent": [
@@ -374,34 +378,6 @@
     }
   },
   "cache": {
-    "0ca79093a889f0769eee3248": {
-      "at": 1797640435,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rio Ngumoha se reúne en secreto con Bayern Munich",
-        "caption": "Los representantes de Rio Ngumoha mantuvieron una reunión secreta con Bayern Munich sobre un posible traspaso. Aunque Liverpool busca renovar su contrato, Bayern Munich está presionando fuerte para ficharlo, según el periodista Christian Falk.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "Andoni Iraola",
-          "Christian Falk",
-          "Max Eberl"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Munich"
-        ]
-      }
-    },
     "4855d6f8a3b182aef06b8be7": {
       "at": 1797640438,
       "provider": "cloudflare",
@@ -4899,6 +4875,34 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "8822dc865142ec1fa3581cef": {
+      "at": 1797867618,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Batacazo de Liverpool: ceden a Federico Chiesa tras dos minutos",
+        "caption": "Federico Chiesa, extremo italiano del Liverpool, confirmó que quiere salir en enero. El club ha decidido abrir la puerta a su salida tras solo dos minutos jugados en la campaña, y ya lo siguen de cerca el líder de la Serie A, Lazio, y el Besiktas, lo que desata la bronca de la hinchada por perder un fichaje de £10 m sin aportar nada.",
+        "visual_subject": "Federico Chiesa",
+        "personas": [
+          "Federico Chiesa",
+          "Fabrizio Romano",
+          "Arne Slot",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Lazio",
+          "Besiktas"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
