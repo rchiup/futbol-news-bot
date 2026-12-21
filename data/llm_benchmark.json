@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T01:49:49.431648+00:00",
+  "checked_at_utc": "2026-12-21T01:38:08.837770+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -15,7 +15,7 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "status": "failed",
-      "reason": "http_429"
+      "reason": "invalid_output"
     },
     {
       "provider": "gemini",
@@ -31,14 +31,20 @@
     {
       "provider": "openrouter",
       "model": "openrouter/free",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 153936,
+      "headline": "Chiqui Tapia felicitó a Racing femenino ante Boca por el título",
+      "caption": "Chiqui Tapia felicitó a Racing femenino por el título reciente. Tras una larga definición por penales en la cancha de Quilmes ante Boca, conquista el Trofeo de Campeonas.",
+      "readability_score": 100
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 3068,
+      "headline": "Chiqui Tapia felicita a Racing femenino",
+      "caption": "Chiqui Tapia reconoció el título de Racing femenino tras vencer a Boca en el Trofeo de Campeonas, destacando su victoria en una larga definición por penales en Quilmes. El presidente de la AFA destacó el logro de la Academia en este torneo.",
+      "readability_score": 100
     },
     {
       "provider": "nvidia",
@@ -49,54 +55,63 @@
     {
       "provider": "zai",
       "model": "glm-4.5-flash",
-      "status": "ok",
-      "latency_ms": 24588,
-      "headline": "NBA anuncia partido anual en Doha para expansión europea",
-      "caption": "La NBA confirmó un partido de pretemporada anual en Doha en colaboración con Qatar Sports Investments. Este movimiento podría impactar en una propuesta de liga europea, generando debate sobre la expansión de la NBA fuera de Estados Unidos.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "timeout"
     }
   ],
-  "source_title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
-  "sport": "NBA",
+  "source_title": "El reconocimiento de Chiqui Tapia al Racing femenino campeón",
+  "sport": "FUTBOL",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-18",
-    "last_success": "zai",
+    "date_utc": "2026-12-21",
+    "last_success": "cloudflare",
     "providers": {
       "cloudflare": {
-        "attempts": 60,
-        "success": 29,
+        "attempts": 22,
+        "success": 17,
         "failures": 0,
-        "avg_latency_ms": 3783,
-        "avg_readability": 99.5,
-        "rejections": 31,
+        "avg_latency_ms": 4404,
+        "avg_readability": 100.0,
+        "rejections": 5,
         "last_error": "content_rejected",
-        "recent_availability": 0.95,
+        "recent_availability": 0.97,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 20,
-        "success": 8,
-        "failures": 4,
-        "avg_latency_ms": 1115,
+        "attempts": 6,
+        "success": 3,
+        "failures": 1,
+        "avg_latency_ms": 839,
         "avg_readability": 100.0,
-        "rejections": 8,
-        "last_error": "content_rejected",
-        "recent_availability": 0.52,
+        "rejections": 2,
+        "last_error": "invalid_output",
+        "recent_availability": 0.78,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
-        "attempts": 13,
-        "success": 3,
-        "failures": 2,
-        "avg_latency_ms": 3016,
+        "attempts": 1,
+        "success": 0,
+        "failures": 0,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
+        "recent_availability": 0.24,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "openrouter": {
+        "attempts": 1,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 153926,
         "avg_readability": 100.0,
-        "rejections": 8,
-        "last_error": "http_429",
-        "recent_availability": 0.31,
-        "circuit_open": true,
+        "rejections": 0,
+        "last_error": null,
+        "recent_availability": 0.63,
+        "circuit_open": false,
         "demoted": false
       },
       "nvidia": {
@@ -107,29 +122,21 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "http_410",
-        "recent_availability": 0.07,
+        "recent_availability": 0.06,
         "circuit_open": true,
         "demoted": true
       },
       "zai": {
         "attempts": 1,
-        "success": 1,
-        "failures": 0,
-        "avg_latency_ms": 24574,
-        "avg_readability": 100.0,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
         "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.31,
+        "last_error": "timeout",
+        "recent_availability": 0.29,
         "circuit_open": false,
         "demoted": false
-      },
-      "openrouter": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.47,
-        "circuit_open": true,
-        "demoted": true
       }
     }
   }

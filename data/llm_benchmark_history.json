@@ -2277,5 +2277,148 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-21T01:38:08.837770+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "ok",
+        "latency_ms": 153936,
+        "headline": "Chiqui Tapia felicitó a Racing femenino ante Boca por el título",
+        "caption": "Chiqui Tapia felicitó a Racing femenino por el título reciente. Tras una larga definición por penales en la cancha de Quilmes ante Boca, conquista el Trofeo de Campeonas.",
+        "readability_score": 100
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 3068,
+        "headline": "Chiqui Tapia felicita a Racing femenino",
+        "caption": "Chiqui Tapia reconoció el título de Racing femenino tras vencer a Boca en el Trofeo de Campeonas, destacando su victoria en una larga definición por penales en Quilmes. El presidente de la AFA destacó el logro de la Academia en este torneo.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "source_title": "El reconocimiento de Chiqui Tapia al Racing femenino campeón",
+    "sport": "FUTBOL",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-21",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 22,
+          "success": 17,
+          "failures": 0,
+          "avg_latency_ms": 4404,
+          "avg_readability": 100.0,
+          "rejections": 5,
+          "last_error": "content_rejected",
+          "recent_availability": 0.97,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 6,
+          "success": 3,
+          "failures": 1,
+          "avg_latency_ms": 839,
+          "avg_readability": 100.0,
+          "rejections": 2,
+          "last_error": "invalid_output",
+          "recent_availability": 0.78,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.24,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 153926,
+          "avg_readability": 100.0,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.63,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.06,
+          "circuit_open": true,
+          "demoted": true
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "timeout",
+          "recent_availability": 0.29,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]

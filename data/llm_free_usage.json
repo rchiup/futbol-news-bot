@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 16,
+      "attempts": 22,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -21,9 +21,11 @@
         3477,
         3861,
         4106,
-        6550
+        6550,
+        3061
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -45,9 +47,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 3,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         818,
         858,
@@ -59,10 +61,52 @@
         100
       ],
       "rejections": 2,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
       "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        153926
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1797838847
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -71,7 +115,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -105,7 +148,8 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1797811231
@@ -113,7 +157,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "err",
@@ -150,61 +193,61 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "err"
+      ],
+      "consecutive_errors": 1,
+      "open_until_utc": 0
+    },
+    "cloudflare": {
+      "recent": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej",
         "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
-    "cloudflare": {
-      "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej"
-      ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
-    },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "ok",
@@ -243,7 +286,8 @@
         "err",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -262,10 +306,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 13,
-      "open_until_utc": 1797580189
+      "consecutive_errors": 14,
+      "open_until_utc": 1797838847
     },
     "zai": {
       "recent": [
@@ -281,9 +326,10 @@
         "err",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
@@ -4768,15 +4814,15 @@
       }
     },
     "b64c294fb2acc256f20d73b9": {
-      "at": 1797813402,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
+      "at": 1797817247,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
-        "headline": "Claudio Tapia felicitó a Racing tras ganar el Trofeo de Campeonas",
-        "caption": "Claudio Tapia reconoció el título obtenido por Racing ante Boca en la cancha de Quilmes. La Academia se consagró campeona luego de una extensa definición por penales que cerró la temporada del fútbol femenino.",
-        "visual_subject": "Claudio Tapia",
+        "headline": "Chiqui Tapia felicita a Racing femenino",
+        "caption": "Chiqui Tapia reconoció el título de Racing femenino tras vencer a Boca en el Trofeo de Campeonas, destacando su victoria en una larga definición por penales en Quilmes. El presidente de la AFA destacó el logro de la Academia en este torneo.",
+        "visual_subject": "Chiqui Tapia",
         "personas": [
-          "Claudio Tapia"
+          "Chiqui Tapia"
         ],
         "clubes": [
           "Racing",
