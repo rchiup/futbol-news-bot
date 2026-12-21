@@ -346,6 +346,16 @@ def generate(messages, session=requests, env=None, validator=None,
         except ContentRejected as exc:
             errors.append(name + ":content_rejected")
             rejections += 1
+            # Give the next provider a specific repair task, never rejected copy.
+            repair = {
+                "missing_context": "Explica el motivo o la declaración con dos datos concretos de la fuente.",
+                "repeated_detail": "Sustituye la repetición por un antecedente o consecuencia documentada.",
+                "empty_conclusion": "Reemplaza el elogio genérico por el último dato verificable.",
+                "unsupported_amount": "Omite cifras que no aparezcan literalmente en el material.",
+            }.get(str(exc))
+            if repair:
+                messages = [dict(m, content=m["content"] + " " + repair)
+                            if m.get("role") == "system" else m for m in messages]
             if rejections >= MAX_REJECTIONS_PER_STORY:
                 # Two independent models failed the same editorial checks:
                 # the story is the problem, stop burning free quota.
