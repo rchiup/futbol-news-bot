@@ -2,11 +2,10 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 33,
+      "attempts": 42,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        6715,
         8140,
         4984,
         5895,
@@ -35,7 +34,8 @@
         4046,
         3953,
         4257,
-        2772
+        2772,
+        5855
       ],
       "quality": [
         100,
@@ -64,8 +64,8 @@
         100,
         100,
         100,
-        100,
         85,
+        100,
         100,
         100
       ],
@@ -244,7 +244,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -265,6 +264,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -366,34 +366,6 @@
     }
   },
   "cache": {
-    "7b319161c972e15d9383a855": {
-      "at": 1797639801,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal enfrenta un sorteo durísimo ante Paris Saint-Germain en Champions",
-        "caption": "Arsenal deberá superar a Paris Saint-Germain en el repechaje de la Champions League femenina para seguir en carrera. El ganador de esta llave se medirá en cuartos de final ante Bayern Munich, complicando el camino del equipo inglés.",
-        "visual_subject": "Arsenal",
-        "personas": [
-          "Renee Slegers",
-          "Nick Cushing"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Paris Saint-Germain",
-          "Bayern Munich",
-          "Manchester City",
-          "Benfica",
-          "Barcelona",
-          "Chelsea",
-          "Roma",
-          "Real Madrid",
-          "Lyon"
-        ],
-        "competicion": "Women's Champions League",
-        "ciudad": "Warsaw"
-      }
-    },
     "a58827306741e3f3cacc159a": {
       "at": 1797639956,
       "provider": "cloudflare",
@@ -4918,6 +4890,37 @@
         ],
         "clubes": [],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "cbb3829072028daf1102a13d": {
+      "at": 1797849456,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alejandro Balde recibiría ofertas de Liverpool y Man Utd",
+        "caption": "Alejandro Balde, lateral izquierdo de Barcelona, podría dejar el club en enero y Liverpool y Man Utd están interesados en ficharlo, aunque Napoli también ha hecho una oferta de 18 millones de euros más bonos. Balde prefiere unirse a un club de la Premier League",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Hansi Flick",
+          "Luke Shaw",
+          "Milos Kerkez",
+          "Jorge Mendes",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Liverpool",
+          "Man Utd",
+          "Napoli",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Copa Del Rey"
+        ],
         "ciudad": []
       }
     }
