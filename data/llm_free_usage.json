@@ -2,7 +2,7 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -41,18 +41,20 @@
         100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         818,
-        858
+        858,
+        840
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -60,7 +62,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -110,7 +112,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "err",
@@ -149,14 +150,14 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -195,7 +196,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -286,31 +288,6 @@
     }
   },
   "cache": {
-    "b5172afa0c5c500ee9778aa9": {
-      "at": 1797609974,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Schiavi amenaza a Messi en la gala de despedida de Tevez",
-        "caption": "Schiavi amenazó a Messi durante la cena de gala por la despedida de Tevez, según informó Infobae Deportes. El episodio, con anécdotas de Wanchope Ábila y recuerdos de Sorín y Cagna, avivó la polémica antes del homenaje a Tevez en La Bombonera este domingo.",
-        "visual_subject": "Schiavi",
-        "personas": [
-          "Schiavi",
-          "Messi",
-          "Wanchope Ábila",
-          "Sorín",
-          "Cagna",
-          "Tevez"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "5f827c32319670a00eda7666": {
       "at": 1797615103,
       "provider": "groq",
@@ -4788,6 +4765,29 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "b64c294fb2acc256f20d73b9": {
+      "at": 1797813402,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Claudio Tapia felicitó a Racing tras ganar el Trofeo de Campeonas",
+        "caption": "Claudio Tapia reconoció el título obtenido por Racing ante Boca en la cancha de Quilmes. La Academia se consagró campeona luego de una extensa definición por penales que cerró la temporada del fútbol femenino.",
+        "visual_subject": "Claudio Tapia",
+        "personas": [
+          "Claudio Tapia"
+        ],
+        "clubes": [
+          "Racing",
+          "Boca"
+        ],
+        "competicion": [
+          "Trofeo de Campeonas"
+        ],
+        "ciudad": [
+          "Quilmes"
+        ]
       }
     }
   }
