@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 8,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         818,
         858,
@@ -98,12 +98,12 @@
       ],
       "rejections": 3,
       "last_error": "http_503",
-      "blocked_until_utc": 0
+      "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 1,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         2345
       ],
@@ -111,12 +111,13 @@
         100
       ],
       "rejections": 5,
-      "last_error": "content_rejected"
+      "last_error": "http_400",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 2,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         153926,
         140833
@@ -127,7 +128,7 @@
       ],
       "rejections": 2,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1797867916
+      "blocked_until_utc": 1797868838
     },
     "nvidia": {
       "attempts": 1,
@@ -154,7 +155,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -193,14 +193,14 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -238,11 +238,12 @@
         "err",
         "err",
         "ok",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1797868538
     },
     "cloudflare": {
       "recent": [
@@ -292,7 +293,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "err",
         "rej",
@@ -331,10 +331,11 @@
         "rej",
         "err",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797867916
+      "consecutive_errors": 4,
+      "open_until_utc": 1797868838
     },
     "nvidia": {
       "recent": [
