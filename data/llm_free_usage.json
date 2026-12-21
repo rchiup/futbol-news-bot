@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 12,
+      "attempts": 19,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -17,9 +17,15 @@
         3828,
         3394,
         3741,
-        3252
+        3252,
+        3477,
+        3861,
+        4106
       ],
       "quality": [
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -148,9 +154,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -187,6 +190,9 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -278,63 +284,6 @@
     }
   },
   "cache": {
-    "11fc4600899e54c029bb29f2": {
-      "at": 1797596134,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Claudio Aquino sale de Colo Colo y queda libre",
-        "caption": "Claudio Aquino, de 35 años, anunció su salida oficial de Colo Colo tras dos años en Chile. El ex campeón del fútbol argentino quedó sin contrato y deberá definir su futuro, según informó Olé Argentina. La decisión abre la incógnita de su próximo destino.",
-        "visual_subject": "Claudio Aquino",
-        "personas": [
-          "Claudio Aquino"
-        ],
-        "clubes": [
-          "Colo Colo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "23ebc2694657fb3045166891": {
-      "at": 1797598050,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ex piloto de F1 apunta contra Franco Colapinto",
-        "caption": "Franco Colapinto recibió una crítica inesperada de un ex piloto de la Fórmula 1, quien había elogiado al pilarense meses atrás. El ex campeón, con 13 Grandes Premios, cuestionó la expectativa generada para la temporada 2027, reavivando el debate sobre su potencial.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "6aa65120a8fe25c8a97535b1": {
-      "at": 1797608251,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River busca fichar a Tagliafico y Álex Arce",
-        "caption": "River Plate inició gestiones formales para sumar al campeón del mundo Nicolás Tagliafico y al paraguayo Álex Arce, goleador de la Libertadores. El club de Núñez quiere jerarquizar su plantel de cara al próximo semestre, informó Olé.",
-        "visual_subject": "Nicolás Tagliafico",
-        "personas": [
-          "Nicolás Tagliafico",
-          "Álex Arce"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "9b32a8a86ac300bd4f58eb1b": {
       "at": 1797608489,
       "provider": "groq",
@@ -4765,6 +4714,78 @@
         "competicion": [],
         "ciudad": [
           "Ginebra"
+        ]
+      }
+    },
+    "540b78049bfe24d25eb088b4": {
+      "at": 1797811980,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Messi se luce con gol y asistencia",
+        "caption": "Leo Messi anotó un gol de cabeza y dio una asistencia en el partido de despedida de Carlos Tevez, recibiendo ovaciones de la gente. La gente no para de ovacionarlo por su gran actuación.",
+        "visual_subject": "Leo Messi",
+        "personas": [
+          "Leo Messi",
+          "Carlos Tevez"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c95798d5c2f3bbc1a900ad8e": {
+      "at": 1797811984,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arthur Sales se somete a cirugía de emergencia",
+        "caption": "Arthur Sales, delantero de Mamelodi Sundowns, sufrió una lesión grave en la cabeza durante un entrenamiento y debió ser hospitalizado, lo que llevó a posponer el partido contra Stellenbosch FC. La lesión ocurrió el sábado y el equipo confirmó la noticia",
+        "visual_subject": "Arthur Sales",
+        "personas": [
+          "Arthur Sales"
+        ],
+        "clubes": [
+          "Mamelodi Sundowns",
+          "Stellenbosch FC"
+        ],
+        "competicion": [
+          "South African Premiership"
+        ],
+        "ciudad": []
+      }
+    },
+    "aae206c37afc185a2bcdc236": {
+      "at": 1797811988,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Crystal Palace sufre otro papelón",
+        "caption": "Palace cedió un empate en el minuto 95 contra Sunderland y perdió a Jean-Philippe Mateta por lesión. Es el séptimo punto que pierden desde una posición de ventaja este mes.",
+        "visual_subject": "Jean-Philippe Mateta",
+        "personas": [
+          "Jean-Philippe Mateta",
+          "Adam Wharton",
+          "Thomas Frank",
+          "Pierre Sage",
+          "Dario Osorio",
+          "Kevin Danso",
+          "Danny Collins"
+        ],
+        "clubes": [
+          "Crystal Palace",
+          "Sunderland",
+          "Manchester United",
+          "Aston Villa",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Sunderland"
         ]
       }
     }
