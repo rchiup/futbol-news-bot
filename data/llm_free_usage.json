@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 19,
+      "attempts": 26,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -24,9 +24,11 @@
         6550,
         3061,
         2436,
-        3637
+        3637,
+        4003
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -112,7 +114,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -212,7 +214,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -247,7 +248,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -340,26 +342,6 @@
     }
   },
   "cache": {
-    "77026e49289fc7d6f4700236": {
-      "at": 1797639056,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Van der Sar disfruta Mendoza antes del homenaje a Tevez",
-        "caption": "El arquero neerlandés Edwin van der Sar visitó lugares destacados de Mendoza con su esposa Annemarie antes de disputar el homenaje a Carlos Tevez en la Bombonera. Van der Sar llegó al país para jugar en la despedida de Tevez",
-        "visual_subject": "Edwin van der Sar",
-        "personas": [
-          "Edwin van der Sar",
-          "Carlos Tevez",
-          "Annemarie van der Sar"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "Mendoza"
-        ]
-      }
-    },
     "c0d63696a145b390960d4813": {
       "at": 1797639059,
       "provider": "cloudflare",
@@ -4844,6 +4826,38 @@
         ],
         "ciudad": [
           "Melbourne"
+        ]
+      }
+    },
+    "48ada736693ce4fec51337d4": {
+      "at": 1797839047,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Neville dice que Man Utd necesita tres refuerzos",
+        "caption": "Gary Neville considera que el equipo necesita dos centrales y un lateral para mejorar su defensa, que ha concedido muchos goles esta temporada, y destacó que el equipo duerme en los partidos, Neville criticó la falta de concentración y alertness en el equipo",
+        "visual_subject": "Gary Neville",
+        "personas": [
+          "Gary Neville",
+          "Mauricio Pochettino",
+          "Bruno Fernandes",
+          "Marcus Rashford",
+          "Roy Keane",
+          "Kai Havertz",
+          "Christos Tzolis",
+          "Piero Hincapie"
+        ],
+        "clubes": [
+          "Man Utd",
+          "Arsenal",
+          "Crystal Palace",
+          "Sunderland"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
