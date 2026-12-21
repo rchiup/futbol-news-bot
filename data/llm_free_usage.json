@@ -2,11 +2,10 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 41,
+      "attempts": 54,
+      "success": 42,
       "failures": 0,
       "latencies_ms": [
-        3252,
         3477,
         3861,
         4106,
@@ -35,7 +34,8 @@
         2290,
         3162,
         3638,
-        2453
+        2453,
+        3418
       ],
       "quality": [
         100,
@@ -56,8 +56,8 @@
         100,
         100,
         100,
-        100,
         85,
+        100,
         100,
         100,
         100,
@@ -144,7 +144,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -241,7 +241,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -279,7 +278,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -372,36 +372,6 @@
     }
   },
   "cache": {
-    "71bddc14da1e07dde715052b": {
-      "at": 1797640088,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham tiene oportunidad de fichar a Dusan Vlahovic",
-        "caption": "Dusan Vlahovic podría unirse a Tottenham en enero, el club tiene una opción de compra por 30 millones de libras, pero el jugador pide un salario de 200 mil libras a la semana, lo que podría ser un obstáculo para el traspaso",
-        "visual_subject": "Dusan Vlahovic",
-        "personas": [
-          "Dusan Vlahovic",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Besiktas",
-          "Juventus",
-          "Bournemouth",
-          "Porto",
-          "Liverpool",
-          "Man Utd"
-        ],
-        "competicion": [
-          "Premier League",
-          "Super Lig"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "32202d96c376d9629b67589b": {
       "at": 1797640091,
       "provider": "cloudflare",
@@ -4921,6 +4891,29 @@
           "La Liga",
           "Copa del Rey"
         ],
+        "ciudad": []
+      }
+    },
+    "7d5009845f9b8e5a71ce66ae": {
+      "at": 1797856951,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinicius Jr recibe advertencia sobre su futuro",
+        "caption": "Vinicius Jr jugó solo 9 minutos en la victoria 3-0 de Real Madrid sobre Deportivo La Coruna, lo que generó especulaciones sobre su futuro en el club. El ex delantero Troy Deeney cuestionó la respuesta de Vinicius a su rol reducido y le aconsejó que trabaje más para jugar más.",
+        "visual_subject": "Vinicius Jr",
+        "personas": [
+          "Vinicius Jr",
+          "Troy Deeney",
+          "Jose Mourinho",
+          "Endrick"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Deportivo La Coruna",
+          "Arsenal"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
