@@ -101,9 +101,9 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 83,
-      "success": 16,
-      "failures": 3,
+      "attempts": 86,
+      "success": 17,
+      "failures": 4,
       "latencies_ms": [
         2345,
         2042,
@@ -120,7 +120,8 @@
         2126,
         1972,
         1183,
-        1754
+        1754,
+        1443
       ],
       "quality": [
         100,
@@ -138,26 +139,29 @@
         100,
         100,
         100,
-        100
-      ],
-      "rejections": 64,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797879586
-    },
-    "openrouter": {
-      "attempts": 11,
-      "success": 2,
-      "failures": 7,
-      "latencies_ms": [
-        153926,
-        140833
-      ],
-      "quality": [
         100,
         100
       ],
-      "rejections": 2,
-      "last_error": "invalid_output",
+      "rejections": 65,
+      "last_error": "http_429",
+      "blocked_until_utc": 1797881079
+    },
+    "openrouter": {
+      "attempts": 13,
+      "success": 3,
+      "failures": 7,
+      "latencies_ms": [
+        153926,
+        140833,
+        407629
+      ],
+      "quality": [
+        100,
+        100,
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797880391
     },
     "nvidia": {
@@ -181,7 +185,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -204,9 +208,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -224,10 +225,13 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797881079
     },
     "gemini": {
       "recent": [
@@ -324,8 +328,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -362,10 +364,12 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1797880391
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -409,43 +413,6 @@
     }
   },
   "cache": {
-    "59ddd9390231aa2020b27c2e": {
-      "at": 1797645557,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Belgrano se enfrentan por el título",
-        "caption": "River, ganador del Apertura, y Belgrano, campeón del Clausura, se disputan el trofeo de campeón de campeones este sábado a las 19.30 en el Mario Kempes, con la victoria siendo un paso hacia dos finales con Boca, según Olé Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Belgrano",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4dad9069e725513dca9135c2": {
-      "at": 1797647243,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Hinchas de Belgrano realizan banderazo previo a la final con River",
-        "caption": "La hinchada de Belgrano se reunió en el Gigante de Alberdi para alentar al plantel de Ricardo Zielinski antes del Trofeo de Campeones. El evento incluyó un homenaje especial a los campeones del Regional de 1986.",
-        "visual_subject": "Ricardo Zielinski",
-        "personas": [
-          "Ricardo Zielinski"
-        ],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": "Trofeo de Campeones",
-        "ciudad": "Córdoba"
-      }
-    },
     "f25278192e1734ae11fd4116": {
       "at": 1797647322,
       "provider": "openrouter",
@@ -4911,6 +4878,42 @@
         "competicion": [
           "Mundial 2026"
         ],
+        "ciudad": []
+      }
+    },
+    "50a4036792b70a6982eb13e2": {
+      "at": 1797880593,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barcelona apunta al hermano de un crack del PSG",
+        "caption": "Barcelona sigue al hermano de 16 años del crack del PSG, que ya debutó en Primera, y lo quiere para su plantel. El club catalán compite con otros gigantes europeos por el joven, informó Olé Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barcelona",
+          "PSG"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7ecaa834302045fc338d7fc2": {
+      "at": 1797881001,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Dibu es titular ante Aston Villa, su ex club, Premier League",
+        "caption": "Dibu arquero titular de Chelsea ante Aston Villa, su ex club. Según Olé, desde su llegada a Londres, es la primera vez que se cruza ante su antiguo equipo en la Premier League.",
+        "visual_subject": "Dibu",
+        "personas": [
+          "Dibu"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": "Premier League",
         "ciudad": []
       }
     }
