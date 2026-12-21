@@ -2,11 +2,10 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 40,
-      "success": 32,
+      "attempts": 41,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        2950,
         6715,
         8140,
         4984,
@@ -35,7 +34,8 @@
         4008,
         4046,
         3953,
-        4257
+        4257,
+        2772
       ],
       "quality": [
         100,
@@ -65,8 +65,8 @@
         100,
         100,
         100,
-        100,
         85,
+        100,
         100
       ],
       "rejections": 8,
@@ -234,7 +234,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -266,6 +265,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -366,24 +366,6 @@
     }
   },
   "cache": {
-    "b9f97d42933d769ff4903e48": {
-      "at": 1797639769,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca Juniors blinda a Jagger Herrera",
-        "caption": "Jagger Herrera tuvo una gran aparición en Primera y la dirigencia de Boca Juniors le mejorará el contrato con una cláusula millonaria, según Infobae Deportes. Esta decisión busca retener al jugador en el club. La cláusula millonaria es un paso para asegurar su continuidad en el equipo.",
-        "visual_subject": "Jagger Herrera",
-        "personas": [
-          "Jagger Herrera"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7b319161c972e15d9383a855": {
       "at": 1797639801,
       "provider": "gemini",
@@ -4920,6 +4902,22 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "9b2d014dd4814c793de5bb14": {
+      "at": 1797848587,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "John Frankenheimer filma Grand Prix",
+        "caption": "Hace 60 años, John Frankenheimer dirigió Grand Prix con tecnología de vanguardia, inspirada en la espacial y militar, para lograr un realismo sin precedentes en la película de F1. Contó con figuras de Hollywood como pilotos en desafiantes circuitos a 300 km/h.",
+        "visual_subject": "John Frankenheimer",
+        "personas": [
+          "John Frankenheimer"
+        ],
+        "clubes": [],
+        "competicion": [],
         "ciudad": []
       }
     }
