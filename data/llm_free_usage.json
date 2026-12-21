@@ -2,11 +2,10 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 38,
+      "attempts": 49,
+      "success": 39,
       "failures": 0,
       "latencies_ms": [
-        3828,
         3394,
         3741,
         3252,
@@ -35,7 +34,8 @@
         3066,
         2835,
         3613,
-        2290
+        2290,
+        3162
       ],
       "quality": [
         100,
@@ -59,8 +59,8 @@
         100,
         100,
         100,
-        100,
         85,
+        100,
         100,
         100,
         100,
@@ -241,7 +241,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -275,6 +274,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -370,27 +370,6 @@
     }
   },
   "cache": {
-    "d0a6e1a90a4ac63a627a5ad1": {
-      "at": 1797639979,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal y Paris Saint-Germain se cruzan en la Champions femenina",
-        "caption": "Arsenal y Paris Saint-Germain se medirán en el playoff de la Champions League femenina por un lugar en cuartos de final. El sorteo evitó una reedición de la final entre Barcelona y Olympique Lyonnais, dejando un cruce de alto voltaje.",
-        "visual_subject": "Arsenal",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Paris Saint-Germain",
-          "Barcelona",
-          "Olympique Lyonnais"
-        ],
-        "competicion": [
-          "Women's Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "35979ddc8b3f8f95518db6b1": {
       "at": 1797639983,
       "provider": "cloudflare",
@@ -4926,6 +4905,29 @@
         "ciudad": [
           "Brasil"
         ]
+      }
+    },
+    "131dad52f1214b7f2bed5293": {
+      "at": 1797852891,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham y Trabzonspor acuerdan venta de Richarlison",
+        "caption": "Richarlison, delantero brasileño, sería vendido por 10 millones de euros más 2 millones en variables. El jugador ha estado fuera del equipo desde el inicio de la temporada y el entrenador Roberto De Zerbi ha dicho que no hay opción para que regrese al plantel.",
+        "visual_subject": "Richarlison",
+        "personas": [
+          "Richarlison",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Trabzonspor",
+          "Everton",
+          "Manchester City",
+          "Vasco da Gama"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
