@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 7,
+      "attempts": 16,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -12,7 +12,12 @@
         6715,
         8140,
         4984,
-        5895
+        5895,
+        2712,
+        3828,
+        3394,
+        3741,
+        3252
       ],
       "quality": [
         100,
@@ -21,22 +26,30 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 1,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        818
+        818,
+        858
       ],
       "quality": [
+        100,
         100
       ],
-      "rejections": 0
+      "rejections": 2,
+      "last_error": "content_rejected"
     }
   },
   "last_success": "cloudflare",
@@ -89,9 +102,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -128,7 +138,10 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -137,14 +150,6 @@
       "recent": [
         "ok",
         "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -174,6 +179,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -265,156 +278,6 @@
     }
   },
   "cache": {
-    "b7845ce4244cc2aca35ce1b9": {
-      "at": 1797569545,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Leipzig bloquea a Arsenal y retiene a Antonio Nusa",
-        "caption": "Antonio Nusa, extremo noruego del RB Leipzig, seguirá en el club hasta fin de temporada, confirmó Marcel Schäfer. El bloqueo complica a Mikel Arteta, que quiere reforzar al Arsenal tras la salida de Martinelli, y aviva la discusión sobre la ambición del Leipzig.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Marcel Schäfer",
-          "Mikel Arteta",
-          "Gabriel Martinelli",
-          "Eli Junior Kroupi"
-        ],
-        "clubes": [
-          "RB Leipzig",
-          "Arsenal",
-          "Club Brugge",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Bundesliga",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Leipzig"
-        ]
-      }
-    },
-    "21149d11516ba17bd06a96e9": {
-      "at": 1797571552,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate podría definir dos títulos si vence a Belgrano",
-        "caption": "River Plate abriría la puerta a dos supercopas si vence a Belgrano. Según Infobae Deportes, el triunfo millonario habilitaría cruces por la Supercopa Argentina y la Supercopa Internacional en 2027, generando una posible revancha de superclásico contra Boca Juniors.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Supercopa Argentina",
-          "Supercopa Internacional"
-        ],
-        "ciudad": []
-      }
-    },
-    "c4a50ddc3ca9d00581bfcee7": {
-      "at": 1797586897,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal quiere a Antonio Nusa y RB Leipzig lo retiene",
-        "caption": "Antonio Nusa quedó fuera del mercado porque RB Leipzig no lo cede. Según Transfer Talk, el Arsenal ya busca a otros cinco extremos para reforzar su ataque y no quedarse sin opciones en la banda.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "a95768b0368d435bf4a19dc7": {
-      "at": 1797586899,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pochettino advierte: rivales podrían secuestrar fichajes y hundir al United",
-        "caption": "Mauricio Pochettino, entrenador del Manchester United, advirtió que clubes rivales podrían interceptar sus 15 objetivos de enero para acelerar su descenso. Según Football365, Liverpool, Chelsea y Real Madrid estarían entre los que podrían bloquear los fichajes, avivando la polémica sobre la viabilidad del mercado de pases para el United.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Chelsea",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "4bd407a3e224031138d3b2ca": {
-      "at": 1797587928,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bent critica a Iraola y pide vender a Szoboszlai",
-        "caption": "Darren Bent dijo que Szoboszlai no encaja en el sistema de Andoni Iraola y que, de venderlo por £120 millones, el Liverpool debería fichar al lateral izquierdo Lewis Hall y un nuevo lateral derecho. El exdelantero, citado por talkSPORT, asegura que el húngaro es demasiado bueno para ser jugador de banquillo y que la venta reforzaría la defensa, avivando la discusión entre la hinchada rojiblanca.",
-        "visual_subject": "Darren Bent",
-        "personas": [
-          "Darren Bent",
-          "Andoni Iraola",
-          "Dominik Szoboszlai",
-          "Lewis Hall",
-          "Trey Nyoni",
-          "Alexis Mac Allister",
-          "Florian Wirtz",
-          "Ronald Araujo",
-          "Milos Kerkez",
-          "Kostas Tsimikas"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Real Madrid",
-          "Newcastle United",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "23140d7e736687bd2de0ff4f": {
-      "at": 1797594934,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Santiago Espíndola rompe récord mundial y lidera a River",
-        "caption": "Santiago Espíndola, de 18 años y oriundo de Rojas, se adueñó del mediocampo y rompió un récord mundial en la final del campeonato contra Rosario Central con River. Llegó al club tras probarse en una posición inesperada y ahora sueña con seguir los pasos de Leonardo Ponzio, lo que aviva la discusión entre la hinchada sobre su futuro en la roja.",
-        "visual_subject": "Santiago Espíndola",
-        "personas": [
-          "Santiago Espíndola",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Rosario Central"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Rojas"
-        ]
-      }
-    },
     "11fc4600899e54c029bb29f2": {
       "at": 1797596134,
       "provider": "groq",
@@ -4773,6 +4636,136 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "7c543b82d2e9f16008a197b6": {
+      "at": 1797811845,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea recibe a Aston Villa",
+        "caption": "Chelsea enfrenta a Aston Villa en partido destacado, además de la entrega de premios Olimpia y la Liga Nacional, disponibles en TV y streaming, según La Nación Deportes. La actividad deportiva comienza la semana con varios eventos importantes.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "3c521f2e7b364b2ec9783e60": {
+      "at": 1797811849,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Maguire lidera remontada de Manchester United",
+        "caption": "Manchester United remontó contra Arsenal con Maguire como figura. Después de ir perdiendo 3-1, Maguire lideró la remontada y Manchester United estuvo cerca de empatar.",
+        "visual_subject": "Harry Maguire",
+        "personas": [
+          "Harry Maguire",
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Bruno Fernandes",
+          "Marcus Rashford"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "5304ed0a7288829450fe0273": {
+      "at": 1797811853,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United último en Navidad",
+        "caption": "Manchester United perdió 3-2 con Arsenal y es último en la tabla en Navidad, con un 90% de posibilidades de descenso según estadísticas históricas. Arsenal lidera la tabla con seis puntos de ventaja.",
+        "visual_subject": "Manchester United",
+        "personas": [
+          "Christos Tzolis",
+          "Gabriel",
+          "Harry Maguire",
+          "Roger Federer",
+          "Andy Murray"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b423812e0f8f5308e9a0f0e6": {
+      "at": 1797811857,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fabian Hurzeler se atribuye el despido de entrenadores",
+        "caption": "Fabian Hurzeler afirma haber influido en la salida de varios entrenadores de la Premier League, incluyendo a Liam Rosenior y Gary O’Neil, y pronto explicará su método en talkSPORT. Hurzeler se ha convertido en una figura polémica por su capacidad para presionar a los entrenadores y lograr su despido.",
+        "visual_subject": "Fabian Hurzeler",
+        "personas": [
+          "Fabian Hurzeler",
+          "Liam Rosenior",
+          "Gary O’Neil"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Ipswich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "7b5099b8678fb8df8ff375e9": {
+      "at": 1797811860,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Manchester United cierra el año último en la tabla de posiciones",
+        "caption": "Manchester United pasará la Navidad en el fondo de la tabla por primera vez desde 1936 tras caer ante Arsenal. Pese a la derrota, el rendimiento del equipo en este partido genera dudas sobre si el descenso es una sentencia definitiva.",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "13f12ac6501a719b2eeef01d": {
+      "at": 1797811872,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wawrinka se despide con emotivo adiós",
+        "caption": "Stan Wawrinka, tres veces campeón de Grand Slam, tuvo un emotivo adiós en Ginebra tras casi 25 años de carrera, acompañado por Federer, Murray y Monfils. Fue un momento especial para el tenista. La despedida se llevó a cabo en su ciudad natal.",
+        "visual_subject": "Stan Wawrinka",
+        "personas": [
+          "Stan Wawrinka",
+          "Federer",
+          "Murray",
+          "Monfils"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": [
+          "Ginebra"
+        ]
       }
     }
   }
