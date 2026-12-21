@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
-      "success": 7,
+      "attempts": 17,
+      "success": 8,
       "failures": 6,
       "latencies_ms": [
         818,
@@ -83,9 +83,11 @@
         5696,
         2831,
         1493,
-        992
+        992,
+        4336
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -144,7 +146,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -197,7 +199,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -233,10 +234,11 @@
         "ok",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797864124
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -372,30 +374,6 @@
     }
   },
   "cache": {
-    "04c21f9d99297831d6a0636e": {
-      "at": 1797640432,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Netflix compró derechos de la Copa Mundial por £3.1bn",
-        "caption": "Netflix ganó los derechos para transmitir la Copa Mundial de 2030 y 2034 en Estados Unidos, lo que generó críticas por poner el torneo detrás de un paywall. El acuerdo, valorado en £3.1bn, ha sido cuestionado por políticos y fanáticos que argumentan que el fútbol no debería ser exclusivo de una plataforma de streaming.",
-        "visual_subject": "Gianni Infantino",
-        "personas": [
-          "Gianni Infantino",
-          "Zohran Mamdani",
-          "Pat Ryan",
-          "Gabe Spitzer"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Copa Mundial"
-        ],
-        "ciudad": [
-          "Nueva York",
-          "Cardiff"
-        ]
-      }
-    },
     "0ca79093a889f0769eee3248": {
       "at": 1797640435,
       "provider": "cloudflare",
@@ -4902,6 +4880,25 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "2f18513b8ad0b2f9665076f3": {
+      "at": 1797864171,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Caruso Lombardi propone medidas drásticas para salvar al Manchester United",
+        "caption": "Ricardo Caruso Lombardi asegura que sacaría a cualquier jugador del Manchester United si no rinde, sin importar su nombre. El entrenador argentino sostiene su método ante la estadística que indica que solo cuatro equipos lograron evitar el descenso tras estar últimos en Navidad.",
+        "visual_subject": "Ricardo Caruso Lombardi",
+        "personas": [
+          "Ricardo Caruso Lombardi",
+          "Diego Maradona"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
