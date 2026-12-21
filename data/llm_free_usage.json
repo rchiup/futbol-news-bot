@@ -1,66 +1,20 @@
 {
-  "date_utc": "2026-12-20",
+  "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 44,
+      "attempts": 8,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
-        3589,
-        3736,
-        8465,
-        6783,
-        3911,
-        4535,
-        3735,
-        3058,
-        12184,
-        4403,
-        3412,
-        2333,
-        3342,
-        3628,
-        2850,
-        2861,
-        2973,
-        3640,
-        2232,
-        2463,
-        2626,
-        3288,
-        3943,
-        3146,
-        2047,
-        3159,
-        2340,
-        3278,
-        4585,
-        3937
+        3357,
+        4841,
+        2950,
+        6715,
+        8140,
+        4984,
+        5895
       ],
       "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100,
         100,
         100,
@@ -69,135 +23,23 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 1,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 20,
-      "success": 6,
-      "failures": 2,
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
       "latencies_ms": [
-        1009,
-        1988,
-        739,
-        2304,
-        1245,
-        877
+        818
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 12,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "groq": {
-      "attempts": 97,
-      "success": 23,
-      "failures": 21,
-      "latencies_ms": [
-        2075,
-        1265,
-        1897,
-        2519,
-        1409,
-        2630,
-        2579,
-        1613,
-        1295,
-        1327,
-        3191,
-        1753,
-        1815,
-        1417,
-        1680,
-        1795,
-        1411,
-        2280,
-        2501,
-        1538,
-        2401,
-        1808,
-        2011
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 53,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797811231
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 15,
-      "failures": 9,
-      "latencies_ms": [
-        116602,
-        150407,
-        116227,
-        215251,
-        717189,
-        141414,
-        164115,
-        84359,
-        55236,
-        100263,
-        125523,
-        804918,
-        301358,
-        89189,
-        87884
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 15,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -247,7 +89,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "ok",
@@ -286,23 +127,16 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -330,6 +164,14 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -423,184 +265,6 @@
     }
   },
   "cache": {
-    "eb8dd4d0c8096301e51a2bd0": {
-      "at": 1797562646,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Omar Marmoush tendría cláusula de £60m en Tottenham al evitar el descenso",
-        "caption": "Omar Marmoush, delantero del Tottenham, tiene cláusula de £60m condicionada a la permanencia. La única condición es que Tottenham se salve del descenso, pero Marmoush deberá ganarse la confianza de la afición para justificar los £50m más £10m en add-ons.",
-        "visual_subject": "Omar Marmoush",
-        "personas": [
-          "Omar Marmoush"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Manchester City"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "London"
-      }
-    },
-    "4007f6b7282acdc4b5932f6a": {
-      "at": 1797562823,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Palmeiras cayó en semis de la Intercontinental y sumó frustración sudamericana",
-        "caption": "Palmeiras cayó en semis de la Intercontinental y sumó frustración sudamericana, según ESPN. El conjunto brasileño se quedó sin final en el torneo que define al campeón mundial.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Intercontinental"
-        ],
-        "ciudad": []
-      }
-    },
-    "8c34525d0b39234091be431b": {
-      "at": 1797562932,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "América de Cali jugará la Libertadores 2027 fase 2 por Santa Fe",
-        "caption": "América de Cali jugará la fase 2 de la Libertadores 2027 por el título de Santa Fe. ESPN confirmó la noticia y el equipo caleño vuelve al torneo continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "América de Cali",
-          "Santa Fe"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "85b8ec96ed20116210c29224": {
-      "at": 1797563606,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Manchester City suma un triunfo en nueve partidos de Premier League",
-        "caption": "Hull llega sexto, a cuatro puntos del City, y no pierde en seis partidos. El Hull de Sergej Jakirovic venció 2-0 al Tottenham y acumula seis partidos sin caer. El duelo en el Etihad enfrenta a un City en caída contra un Hull sin derrotas recientes.",
-        "visual_subject": "",
-        "personas": [
-          "Sergej Jakirovic"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Hull",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "1061e969aa53c191bcd5eebc": {
-      "at": 1797569085,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Vecchio busca nocaut y Sarmiento levanta cinturón en Párense de Manos IV",
-        "caption": "Con 16 kilos de diferencia, Vecchio y Sarmiento se pesaron en Vicente López sonriendo. Vecchio busca nocaut mientras Sarmiento promete cinturón según pesaje oficial. Combate a tres rounds en Estadio Ciudad sin antecedentes futbolísticos previos",
-        "visual_subject": "Vecchio",
-        "personas": [
-          "Vecchio",
-          "Sarmiento"
-        ],
-        "clubes": [],
-        "competicion": "Párense de Manos IV",
-        "ciudad": "Vicente López"
-      }
-    },
-    "3040d4d51fab10be3c733b6d": {
-      "at": 1797569362,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Liverpool quiere a Lamine Camara, pero sin garantías",
-        "caption": "Lamine Camara es el objetivo de Liverpool en enero. Sky Sports dice que la compra depende de vender un jugador para llegar a los £58 millones. Daily Mail dice que Liverpool no lo fichará.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Liverpool",
-          "Lamine Camara",
-          "AS Monaco",
-          "Chelsea"
-        ],
-        "clubes": [
-          "Liverpool",
-          "AS Monaco",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "Ligue 1"
-        ],
-        "ciudad": "Liverpool"
-      }
-    },
-    "5f84c492813581d1aa3c7a65": {
-      "at": 1797569475,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Manchester City chocará con Everton en semifinales de la Carabao Cup",
-        "caption": "Manchester City se medirá con Everton por las semifinales de la Carabao Cup. El sorteo también cruzó a Liverpool con Crystal Palace y abre la chance de una final entre ambos de Merseyside, la primera desde 1989.",
-        "visual_subject": "",
-        "personas": [
-          "Rayan Cherki",
-          "Enzo Maresca",
-          "David Moyes",
-          "Alan Irvine",
-          "Andoni Iraola",
-          "Munoz"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton",
-          "Liverpool",
-          "Crystal Palace",
-          "Bradford",
-          "Fleetwood",
-          "Bournemouth",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Carabao Cup",
-          "EFL Cup",
-          "FA Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "27c4bedfe732050a684a9bb8": {
-      "at": 1797569539,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Endrick brilló con asistencia en el 3-1 del Real Madrid ante Ávila",
-        "caption": "Endrick asistió en el 3-1 del Real Madrid ante Ávila por Copa del Rey. El brasileño ingresó en el segundo tiempo con varios suplentes y mostró destellos de su calidad.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Ávila"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "b7845ce4244cc2aca35ce1b9": {
       "at": 1797569545,
       "provider": "groq",
@@ -4933,6 +4597,181 @@
         "competicion": [
           "Primera Nacional"
         ],
+        "ciudad": []
+      }
+    },
+    "8354d6ad378964d2a1efe872": {
+      "at": 1797811346,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Carlos Bianchi regresó a La Bombonera y recibió una ovación masiva",
+        "caption": "Carlos Bianchi volvió a pisar el césped de La Bombonera durante la despedida de Carlos Tevez y fue recibido con el cariño de toda la hinchada. El histórico DT, que ganó tres Libertadores con Boca Juniors, saludó al público en una jornada cargada de nostalgia.",
+        "visual_subject": "Carlos Bianchi",
+        "personas": [
+          "Carlos Bianchi",
+          "Carlos Tevez",
+          "Leandro Paredes"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "Despedida de Carlos Tevez",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "1ba7386859307f8bb140fa35": {
+      "at": 1797811349,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y River se destacan en la temporada 2026",
+        "caption": "La temporada 2026 en la Liga Profesional finalizó con siete coronaciones repartidas entre cinco clubes, destacándose Boca y River con dos conquistas internacionales. El horizonte inmediato ya garantiza dos finales Superclásicas en 2027.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "Córdoba"
+        ]
+      }
+    },
+    "1f3f52cc4b6551d5b9e9c8be": {
+      "at": 1797811354,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gustavo Álvarez supera a Holan",
+        "caption": "Gustavo Álvarez, hincha de Independiente, es elegido como primer técnico de la era Nakis, superando a Holan, el último DT campeón. Álvarez declara nunca haber sufrido por un resultado negativo, a diferencia de su padre, que lo llevaba a la Doble Visera de chico.",
+        "visual_subject": "Gustavo Álvarez",
+        "personas": [
+          "Gustavo Álvarez",
+          "Holan"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a5d7a4babce8abad2396538c": {
+      "at": 1797811357,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pereira se arrepintió de penal a Arsenal",
+        "caption": "Gonzalo Pereira cobró penal para Arsenal, pero cambió de opinión y le dio tiro libre a Camioneros. La decisión generó polémica en la final del Reducido de la B.",
+        "visual_subject": "Gonzalo Pereira",
+        "personas": [
+          "Gonzalo Pereira"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Camioneros"
+        ],
+        "competicion": [
+          "Reducido de la B"
+        ],
+        "ciudad": []
+      }
+    },
+    "53f78bb2bc4887f75400a64e": {
+      "at": 1797811364,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y Palmeiras definirán la Recopa Sudamericana",
+        "caption": "La Recopa se jugará con partidos de ida y vuelta, primero en Buenos Aires y después en San Pablo, según informa La Nación Deportes. La definición de la Recopa Sudamericana 2027 enfrentará a Boca y Palmeiras",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Recopa Sudamericana"
+        ],
+        "ciudad": [
+          "Buenos Aires",
+          "San Pablo"
+        ]
+      }
+    },
+    "e21048e14149e8dc6753057d": {
+      "at": 1797811372,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ficovich se coronó campeón en La Paz",
+        "caption": "Juan Pablo Ficovich derrotó al brasileño Mateus de Carvalho Cardoso Alves en la final sobre polvo de ladrillo y a 3000 metros de altura, sumando un título para el tenis argentino. El bonaerense se impuso en el Challenger de La Paz, según Infobae Deportes.",
+        "visual_subject": "Juan Pablo Ficovich",
+        "personas": [
+          "Juan Pablo Ficovich",
+          "Mateus de Carvalho Cardoso Alves"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Challenger de La Paz"
+        ],
+        "ciudad": [
+          "La Paz"
+        ]
+      }
+    },
+    "5fde19f294b83c9f755b37de": {
+      "at": 1797811377,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ipswich despide a Gary O'Neil",
+        "caption": "Gary O'Neil dejó de ser el DT de Ipswich después de seis meses sin una victoria en los últimos 10 partidos. El equipo cayó al puesto 19 después de una derrota 4-0 ante Brighton y ahora busca a su tercer entrenador este año, con Rudi Garcia entre los candidatos.",
+        "visual_subject": "Gary O'Neil",
+        "personas": [
+          "Gary O'Neil",
+          "Rudi Garcia",
+          "Vítor Pereira",
+          "Carlos Corberán",
+          "Kieran McKenna",
+          "Julio Enciso",
+          "Exequiel Palacios"
+        ],
+        "clubes": [
+          "Ipswich",
+          "Fulham",
+          "Brighton",
+          "Napoli",
+          "Wolves",
+          "West Brom"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "cc8888414eb5c2eac62b2285": {
+      "at": 1797811383,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cristiano Ronaldo no suma goles",
+        "caption": "Cristiano Ronaldo no llegó a los 1,000 goles en su carrera, pero dio una asistencia clave en la victoria de Al Nassr 2-0 sobre Al Kholood, según ESPN. La asistencia de Ronaldo fue crucial para el triunfo de su equipo.",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Al Nassr",
+          "Al Kholood"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
