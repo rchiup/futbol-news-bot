@@ -101,18 +101,20 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 10,
-      "success": 3,
+      "attempts": 11,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         2345,
         2042,
-        2380
+        2380,
+        2132
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected",
@@ -159,7 +161,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -197,6 +198,7 @@
         "rej",
         "err",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -383,35 +385,6 @@
     }
   },
   "cache": {
-    "d038a5c74136e4f8871f7341": {
-      "at": 1797640446,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool recibe a Tottenham en Anfield",
-        "caption": "Liverpool host Tottenham en Anfield el sábado, mientras que Manchester United viaja a enfrentar a los líderes Arsenal el domingo. El partido en Anfield comenzará a las 5:30 pm y será transmitido por Sky Sports Premier League.",
-        "visual_subject": "Jürgen Klopp",
-        "personas": [
-          "Jürgen Klopp",
-          "Craig Pawson",
-          "Chris Kavanagh"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham",
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Manchester",
-          "Londres"
-        ]
-      }
-    },
     "695f8a7aa43d6c862044560f": {
       "at": 1797640451,
       "provider": "gemini",
@@ -4898,6 +4871,27 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Londres"
+      }
+    },
+    "10237e8a568daab0558e2ac6": {
+      "at": 1797869753,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papellón de Aston Villa: quieren vender a Garnacho en enero",
+        "caption": "Aston Villa buscará vender a Alejandro Garnacho en enero tras solo 95 minutos. El club alega bajo rendimiento en entrenos y la falta de interés de Chelsea, que no quiere recuperarlo, deja al Villa sin cláusula de retorno y con la obligación de encontrar comprador.",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea",
+          "Roma"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Manchester"
       }
     }
   }
