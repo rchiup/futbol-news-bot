@@ -101,25 +101,27 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 9,
-      "success": 2,
+      "attempts": 10,
+      "success": 3,
       "failures": 1,
       "latencies_ms": [
         2345,
-        2042
+        2042,
+        2380
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 2,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         153926,
         140833
@@ -130,7 +132,7 @@
       ],
       "rejections": 2,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1797868838
+      "blocked_until_utc": 1797870413
     },
     "nvidia": {
       "attempts": 1,
@@ -157,7 +159,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -196,6 +197,7 @@
         "rej",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -296,7 +298,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -333,11 +334,12 @@
         "rej",
         "err",
         "rej",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797868838
+      "consecutive_errors": 5,
+      "open_until_utc": 1797870413
     },
     "nvidia": {
       "recent": [
@@ -381,32 +383,6 @@
     }
   },
   "cache": {
-    "ebcaceb5a085e08b22327923": {
-      "at": 1797640442,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Real Madrid avanza en negociaciones por JJ Gabriel",
-        "caption": "JJ Gabriel dejará Manchester United para unirse a Real Madrid, según reportes. El joven jugador ha solicitado su salida lo antes posible y varios clubes europeos están interesados, pero parece que Real Madrid lidera la carrera por su fichaje.",
-        "visual_subject": "JJ Gabriel",
-        "personas": [
-          "JJ Gabriel",
-          "Mauricio Pochettino",
-          "Jose Mourinho",
-          "Ben Jacobs",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Manchester United",
-          "Bayern Munich",
-          "Paris Saint-Germain",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d038a5c74136e4f8871f7341": {
       "at": 1797640446,
       "provider": "cloudflare",
@@ -4900,6 +4876,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "39ac674038990135d567fdc7": {
+      "at": 1797869215,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta bajo fuego: Arsenal apenas gana 3-1 a United",
+        "caption": "Mikel Arteta fue duramente cuestionado tras el ajustado 3‑1 de Arsenal ante Manchester United, que dejó al equipo sin la controlada ventaja que prometía la temporada. El gol de Kai Havertz dio la ventaja, pero la falta de valla invicta y errores defensivos, como el pase flojo de Ezri Konsa, avivaron la bronca de la hinchada que exige dominios claros y victorias por dos o tres goles.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Bruno Fernandes",
+          "Ezri Konsa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
       }
     }
   }
