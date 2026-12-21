@@ -2,13 +2,10 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 35,
+      "attempts": 48,
+      "success": 38,
       "failures": 0,
       "latencies_ms": [
-        4984,
-        5895,
-        2712,
         3828,
         3394,
         3741,
@@ -35,7 +32,10 @@
         4257,
         2772,
         5855,
-        3066
+        3066,
+        2835,
+        3613,
+        2290
       ],
       "quality": [
         100,
@@ -60,10 +60,10 @@
         100,
         100,
         100,
-        100,
-        100,
-        100,
         85,
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -142,7 +142,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -242,9 +242,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -277,7 +274,10 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -370,80 +370,6 @@
     }
   },
   "cache": {
-    "27de9b5a2fb5a83c8c02d25a": {
-      "at": 1797639968,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Federico Chiesa busca salida de Liverpool tras su fracaso en Inglaterra",
-        "caption": "Federico Chiesa decidió abandonar Liverpool en enero ante la falta de minutos y su escaso impacto desde su llegada. El extremo italiano exige un destino donde pueda jugar con continuidad para recuperar su lugar en la selección nacional, mientras Lazio evalúa su incorporación bajo la condición de que el club inglés se haga cargo de gran parte de su salario.",
-        "visual_subject": "Federico Chiesa",
-        "personas": [
-          "Federico Chiesa",
-          "Roberto Mancini",
-          "Nicolo Schira"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Juventus",
-          "Lazio"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Roma"
-        ]
-      }
-    },
-    "b6c7647dc729a32e80f18bfb": {
-      "at": 1797639972,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alan Smith dice que solo un jugador de Man Utd entraría en el equipo de Arsenal",
-        "caption": "Alan Smith afirma que solo un jugador de Man Utd tiene el nivel para entrar en el equipo de Arsenal esta temporada. El legendario delantero de Arsenal mencionó a Sesko como el único jugador que podría tener un lugar en el equipo de los Gunners.",
-        "visual_subject": "Alan Smith",
-        "personas": [
-          "Alan Smith",
-          "Mikel Arteta",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Man Utd",
-          "Man City",
-          "Crystal Palace",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "ea6c111f162872a1b039fa96": {
-      "at": 1797639974,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo vuela sobre Omar Colley",
-        "caption": "Cristiano Ronaldo anotó un golazo con Al-Nassr y el defensor víctima fue Omar Colley, mismo que sufrió su salto récord con Juventus hace siete años, según Olé Argentina. El astro luso sigue impresionando con sus habilidades en el área.",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo",
-          "Omar Colley"
-        ],
-        "clubes": [
-          "Al-Nassr",
-          "Juventus"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d0a6e1a90a4ac63a627a5ad1": {
       "at": 1797639979,
       "provider": "gemini",
@@ -4932,6 +4858,73 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "1a50b4e52c844e6c149e04f0": {
+      "at": 1797852081,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta cuestiona penal a Maguire",
+        "caption": "Mikel Arteta dijo que la falta a Harry Maguire no fue penal en la victoria 3-2 de Arsenal sobre Manchester United. El técnico de Arsenal se refirió al incidente en el partido del domingo en el Emirates.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Harry Maguire"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": "",
+        "ciudad": "Londres"
+      }
+    },
+    "52434769cc38be1f364a5954": {
+      "at": 1797852085,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea exploraría el regreso de Sam Kerr",
+        "caption": "Sam Kerr podría regresar a Chelsea en enero, el club está explorando la posibilidad de recontratar a la delantera australiana que dejó el equipo al final de la última temporada, según The Guardian, Kerr se fue a Gotham FC en junio y anotó cuatro goles y dio cuatro asistencias en la liga",
+        "visual_subject": "Sam Kerr",
+        "personas": [
+          "Sam Kerr",
+          "Fran Kirby",
+          "Melvine Malard",
+          "Ellie Carpenter",
+          "Sonia Bompastor"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Gotham FC",
+          "Sky Blue",
+          "Chicago Red Stars"
+        ],
+        "competicion": [
+          "Women's Super League",
+          "National Women's Soccer League",
+          "Women's Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "947787eb7e5241dd32ef443b": {
+      "at": 1797852087,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "FIFPRO cuestiona carga de trabajo de jugadoras",
+        "caption": "FIFPRO destacó preocupaciones sobre la carga de trabajo y el tiempo de recuperación de las jugadoras antes del Mundial femenino de 2027 en Brasil, según un informe. La entidad busca mejorar las condiciones de las futbolistas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial femenino de 2027"
+        ],
+        "ciudad": [
+          "Brasil"
         ]
       }
     }
