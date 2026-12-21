@@ -2,7 +2,7 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
+      "attempts": 53,
       "success": 41,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         100,
         100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 3,
       "latencies_ms": [
         818,
@@ -82,9 +82,11 @@
         840,
         5696,
         2831,
-        1493
+        1493,
+        992
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -142,7 +144,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -192,7 +194,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -231,7 +232,8 @@
         "err",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -240,7 +242,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -277,6 +278,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -370,27 +372,6 @@
     }
   },
   "cache": {
-    "93f70ae3a324af0b3599530f": {
-      "at": 1797640085,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Díaz ayuda a Bayern a ganar",
-        "caption": "Díaz fue clave para que Bayern Munich volviera a ganar y se acercara a la cima de la Bundesliga con una victoria 2-0 en casa sobre Werder Bremen, según ESPN. Con este resultado, Bayern se encuentra a solo un punto de distancia de la punta de la tabla.",
-        "visual_subject": "Díaz",
-        "personas": [
-          "Díaz"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Werder Bremen"
-        ],
-        "competicion": [
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "71bddc14da1e07dde715052b": {
       "at": 1797640088,
       "provider": "cloudflare",
@@ -4904,6 +4885,41 @@
         "clubes": [],
         "competicion": [
           "Road2Aus"
+        ],
+        "ciudad": []
+      }
+    },
+    "abac4984d6243f961c2102c1": {
+      "at": 1797856535,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Liverpool busca el préstamo de Endrick ante la negativa de Jose Mourinho",
+        "caption": "El Liverpool presentó una oferta formal para llevarse a préstamo al delantero Endrick, quien apenas sumó 116 minutos en La Liga bajo el mando de Jose Mourinho. El brasileño manifestó públicamente su deseo de salir para ganar rodaje, pero el DT se opone.",
+        "visual_subject": "Endrick",
+        "personas": [
+          "Endrick",
+          "Jose Mourinho",
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Hugo Ekitike",
+          "Fabrizio Romano",
+          "Sébastien Vidal"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "Tottenham",
+          "Arsenal",
+          "Aston Villa",
+          "Roma",
+          "Milan",
+          "Real Ávila"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga",
+          "Copa del Rey"
         ],
         "ciudad": []
       }
