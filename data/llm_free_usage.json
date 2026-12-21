@@ -101,22 +101,26 @@
       "blocked_until_utc": 1797868538
     },
     "groq": {
-      "attempts": 27,
-      "success": 4,
+      "attempts": 30,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         2345,
         2042,
         2380,
-        2132
+        2132,
+        1849,
+        3015
       ],
       "quality": [
         100,
         100,
         85,
+        100,
+        100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -161,9 +165,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
         "err",
         "rej",
         "err",
@@ -200,6 +201,9 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -385,64 +389,6 @@
     }
   },
   "cache": {
-    "695f8a7aa43d6c862044560f": {
-      "at": 1797640451,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Nick Cushing asume en Arsenal con la presión de ganar títulos",
-        "caption": "Nick Cushing firmó contrato hasta 2029 para dirigir al Arsenal tras pagar su cláusula de salida al Denver Summit. El entrenador llega con el antecedente de haber ganado seis trofeos en el fútbol femenino inglés con Manchester City.",
-        "visual_subject": "Nick Cushing",
-        "personas": [
-          "Nick Cushing",
-          "Melissa Clarke-Reed",
-          "Richard Garlick"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Denver Summit",
-          "Manchester City",
-          "New York City FC",
-          "Brighton",
-          "Charlton",
-          "Paris Saint-Germain",
-          "Bayern Munich",
-          "Chelsea",
-          "Roma",
-          "Real Madrid",
-          "Benfica",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Women’s Super League",
-          "Women’s Champions League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "28c3bbd68d0d748b4219bc49": {
-      "at": 1797640550,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "CE Europa busca dar el golpe ante Real Madrid",
-        "caption": "El equipo catalán, que ya eliminó a dos equipos de Primera, recibirá al conjunto de José Mourinho en los octavos de final de la Copa del Rey. El CE Europa se encuentra en la tercera categoría del fútbol español y busca dar la sorpresa.",
-        "visual_subject": "",
-        "personas": [
-          "José Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "CE Europa"
-        ],
-        "competicion": [
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "c72e6901e9f484e7b91c2c96": {
       "at": 1797640553,
       "provider": "cloudflare",
@@ -4892,6 +4838,47 @@
         ],
         "competicion": "Mercado de pases",
         "ciudad": "Manchester"
+      }
+    },
+    "c76226ce8a41a2ca106b6eb6": {
+      "at": 1797874904,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Racing inaugura centro de elite y aguarda a Barros Schelotto",
+        "caption": "Racing estrenó su nuevo Centro de Alto Rendimiento en Ezeiza, pero el plantel sigue a la espera del regreso de Barros Schelotto y de los refuerzos anunciados. La Academia entrenó allí por primera vez en la pretemporada, marcando un salto estructural para el club.",
+        "visual_subject": "Barros Schelotto",
+        "personas": [
+          "Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Ezeiza"
+        ]
+      }
+    },
+    "a59d21bef455c1f3cc51a1ba": {
+      "at": 1797874907,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julio Ricardo Grondona critica al poder tras ascenso de Arsenal",
+        "caption": "Julio Ricardo Grondona celebró el ascenso de Arsenal a la Primera Nacional y lanzó: 'Le ganamos a la mayoría del poder'. El pase se confirmó 4-2 en penales contra Camioneros tras 442 días, y la frase encendió la polémica entre hinchada y dirigentes.",
+        "visual_subject": "Julio Ricardo Grondona",
+        "personas": [
+          "Julio Ricardo Grondona"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Camioneros"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": ""
       }
     }
   }
