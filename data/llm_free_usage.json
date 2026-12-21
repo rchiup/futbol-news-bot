@@ -2,8 +2,8 @@
   "date_utc": "2026-12-21",
   "providers": {
     "cloudflare": {
-      "attempts": 22,
-      "success": 17,
+      "attempts": 23,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3357,
@@ -22,9 +22,11 @@
         3861,
         4106,
         6550,
-        3061
+        3061,
+        2436
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -209,7 +211,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -241,6 +242,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -334,25 +336,6 @@
     }
   },
   "cache": {
-    "5f827c32319670a00eda7666": {
-      "at": 1797615103,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River avanza en negociación por Nicolás Tagliafico",
-        "caption": "Nicolás Tagliafico está a un paso de sumarse a River, según informó su representante Kristian Bereit. El club habría avanzado en tratativas concretas y el negociador estuvo en el Monumental, lo que indica que la charla está encaminada.",
-        "visual_subject": "Nicolás Tagliafico",
-        "personas": [
-          "Nicolás Tagliafico",
-          "Kristian Bereit"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ecb9bff4b9995ec67157723f": {
       "at": 1797638517,
       "provider": "cloudflare",
@@ -4834,6 +4817,22 @@
         "ciudad": [
           "Quilmes"
         ]
+      }
+    },
+    "0665a430614986ebd50e272c": {
+      "at": 1797835801,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca Juniors invierte 12 millones en la Bombonera",
+        "caption": "El club de la Ribera decidió invertir 12 millones de dólares en la fase 1 de la remodelación, pero la obra más grande recién comenzará el año que viene, según Infobae Deportes. La decisión sobre la ampliación de la Bombonera es un paso importante para el club.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
