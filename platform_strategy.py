@@ -165,6 +165,7 @@ def hot_hook(item):
     if re.search(r"hinchas de River", text, re.I) and re.search(r"equipo ideal|once ideal|11 más votado", text, re.I):
         return "¿A quién pondrías sí o sí de titular en River?"
     for pattern, question in (
+        (r"(?:nuevo )?(?:sponsor|patrocinador|auspiciador)", "¿En qué debería invertir el club el dinero del acuerdo?"),
         (r"papel[oó]n", "¿Papelón o exageran?"),
         (r"batacazo", "¿Batacazo o el grande regaló?"),
         (r"esc[aá]ndalo", "¿Escándalo o exageración?"),
