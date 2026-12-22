@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 20,
+      "attempts": 48,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -25,7 +25,8 @@
         3610,
         2374,
         3591,
-        4906
+        4906,
+        3835
       ],
       "quality": [
         100,
@@ -47,7 +48,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 27,
       "last_error": "content_rejected"
@@ -99,7 +101,7 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -196,7 +198,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -234,7 +235,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -327,30 +329,6 @@
     }
   },
   "cache": {
-    "6b2a42051b4a6fabb9071177": {
-      "at": 1797699954,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern descarta fichar en enero y apunta a Havertz en 2027",
-        "caption": "Jan‑Christian Dreesen, director financiero del Bayern, aseguró que en enero no habrá fichajes y que un posible traspaso de Kai Havertz solo se consideraría en el verano de 2027. Florian Plettenberg señaló que la jugada depende de una venta del Arsenal y del futuro de Jamal Musiala, avivando la discusión entre la hinchada.",
-        "visual_subject": "Jan-Christian Dreesen",
-        "personas": [
-          "Jan-Christian Dreesen",
-          "Kai Havertz",
-          "Florian Plettenberg",
-          "David Ornstein",
-          "Jamal Musiala",
-          "Harry Kane"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1b90365f04095fda99bd24d2": {
       "at": 1797700537,
       "provider": "groq",
@@ -4876,6 +4854,28 @@
         "competicion": [
           "Serie A"
         ],
+        "ciudad": []
+      }
+    },
+    "901557f885b4222d7a082568": {
+      "at": 1797929860,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool aprieta por Lamine Camara",
+        "caption": "Lamine Camara es el objetivo de Liverpool para enero. El mediocampista de AS Monaco estuvo cerca de unirse a Chelsea en verano, pero el traspaso no se concretó. Ahora, el técnico Andoni Iraola estaría presionando para ficharlo. Según el periodista David Lynch, Liverpool ya había expresado interés en Camara al final del mercado de verano pasado.",
+        "visual_subject": "Lamine Camara",
+        "personas": [
+          "Lamine Camara",
+          "Andoni Iraola",
+          "David Lynch"
+        ],
+        "clubes": [
+          "Liverpool",
+          "AS Monaco",
+          "Chelsea"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
