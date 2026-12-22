@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 7,
+      "attempts": 32,
+      "success": 8,
       "failures": 3,
       "latencies_ms": [
         2732,
@@ -77,7 +77,8 @@
         1647,
         1700,
         1752,
-        2432
+        2432,
+        1450
       ],
       "quality": [
         85,
@@ -86,7 +87,8 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "content_rejected",
@@ -128,7 +130,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -164,6 +165,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -349,28 +351,6 @@
     }
   },
   "cache": {
-    "2887a11db3da6f431ea48d02": {
-      "at": 1797715771,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Marcelo Coudet asume la dirección de Elche, reemplazando a Martín Anselmi",
-        "caption": "Marcelo Coudet tomó las riendas de Elche, sustituyendo a Martín Anselmi. El ex‑River llega a un club en zona de descenso, con la misión de revertir la mala racha según informó Olé Argentina.",
-        "visual_subject": "Marcelo Coudet",
-        "personas": [
-          "Marcelo Coudet",
-          "Martín Anselmi"
-        ],
-        "clubes": [
-          "Elche",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Elche"
-        ]
-      }
-    },
     "9abf2ac1c6a63418e6fd1951": {
       "at": 1797716980,
       "provider": "groq",
@@ -4829,6 +4809,22 @@
           "WSL"
         ],
         "ciudad": ""
+      }
+    },
+    "663d63832c136dea3485900e": {
+      "at": 1797941157,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "FIFA sanciona a Boyacá Chicó con 24 puntos por arreglo",
+        "caption": "Boyacá Chicó recibió una sanción de la FIFA que incluye una multa y la pérdida de 24 puntos en la tabla. El club había descendido en octubre y ahora ve comprometida su vuelta a la Primera. Según Olé Argentina, la medida complica seriamente sus aspiraciones de regresar a la máxima categoría. La sanción abre la puerta a posibles recursos, pero el club ya enfrenta un duro escenario.",
+        "visual_subject": "Boyacá Chicó",
+        "personas": [],
+        "clubes": [
+          "Boyacá Chicó"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
