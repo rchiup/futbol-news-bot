@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 26,
+      "attempts": 60,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -31,7 +31,8 @@
         2432,
         4275,
         4655,
-        3009
+        3009,
+        3468
       ],
       "quality": [
         100,
@@ -54,6 +55,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -211,7 +213,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -249,6 +250,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -343,27 +345,6 @@
     }
   },
   "cache": {
-    "db69dfd86029a705751467f8": {
-      "at": 1797710132,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nico Paz protagoniza empate 1-1 ante Milan",
-        "caption": "Nico Paz anotó el tanto que dio el 1-1 a su equipo ante el Milan y se quedó como protagonista en la Serie A. Tras el gol cruzó la pelota con el arquero Maignan en la reanudación, avivando la discusión sobre la defensa del Milan.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz",
-          "Maignan"
-        ],
-        "clubes": [
-          "Milan"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "72278b756c9fceba2a623100": {
       "at": 1797711093,
       "provider": "groq",
@@ -4811,6 +4792,35 @@
           "Monterrey",
           "México"
         ]
+      }
+    },
+    "de9b6a5985bc5e6acbe289b2": {
+      "at": 1797937905,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Scholes pide a Man Utd fichar a Lewandowski",
+        "caption": "Paul Scholes urgió a Manchester United a fichar al delantero Robert Lewandowski en enero. Nicky Butt predijo que el equipo descenderá si no suma cuatro puntos en los próximos dos partidos. Scholes sugirió que Man Utd podría contratar a Lewandowski a préstamo para mejorar su situación en la Premier League.",
+        "visual_subject": "Paul Scholes",
+        "personas": [
+          "Paul Scholes",
+          "Robert Lewandowski",
+          "Nicky Butt",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Bayern Munich",
+          "FC Barcelona",
+          "Chicago Fire",
+          "Nottingham Forest",
+          "Sunderland",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
