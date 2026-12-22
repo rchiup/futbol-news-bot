@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 17,
+      "attempts": 32,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -22,7 +22,8 @@
         2660,
         6294,
         3042,
-        3610
+        3610,
+        2374
       ],
       "quality": [
         100,
@@ -38,6 +39,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -184,7 +186,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -220,6 +221,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -315,26 +317,6 @@
     }
   },
   "cache": {
-    "a7d47db2a67e56af919826ac": {
-      "at": 1797689127,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Escándalo de amaño: Nikol Palecek suspendido 18 años",
-        "caption": "Nikol Palecek, tenista checo, recibió una inhabilitación hasta diciembre de 2043 y una multa de 70.000 dólares tras ser hallado culpable de amañar sus partidos en el torneo de Osijek. La sanción, impuesta por la autoridad del tenis, reaviva el debate sobre la corrupción en el deporte.",
-        "visual_subject": "Nikol Palecek",
-        "personas": [
-          "Nikol Palecek"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Osijek"
-        ],
-        "ciudad": [
-          "Osijek"
-        ]
-      }
-    },
     "303c819ab33dd85bee81670a": {
       "at": 1797690571,
       "provider": "groq",
@@ -4841,6 +4823,24 @@
         "ciudad": [
           "Córdoba"
         ]
+      }
+    },
+    "f8b7f23bc85c7b312bdd7827": {
+      "at": 1797916325,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Neymar extiende contrato con Santos hasta 2027",
+        "caption": "Neymar firmó una extensión de contrato con Santos hasta 2027. El astro de 34 años se mantendrá en su club de origen. La noticia fue confirmada por ESPN.",
+        "visual_subject": "Neymar",
+        "personas": [
+          "Neymar"
+        ],
+        "clubes": [
+          "Santos"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
