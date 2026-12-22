@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
-      "success": 23,
+      "attempts": 53,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -28,7 +28,8 @@
         4906,
         3835,
         2306,
-        2432
+        2432,
+        4275
       ],
       "quality": [
         100,
@@ -51,6 +52,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -109,7 +111,7 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -206,7 +208,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -244,7 +245,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,29 +339,6 @@
     }
   },
   "cache": {
-    "8e9fb64c32f6b7e30b5a2ed9": {
-      "at": 1797705594,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Racing apunta a Domínguez tras gol de Sassuolo",
-        "caption": "Benjamín Domínguez, ex Gimnasia, marcó su primer gol en Serie A con Sassuolo. El delantero celebró el triunfo sobre el Parma mientras Racing lo tiene en el radar de la Academia, lo que aviva la discusión sobre su futuro.",
-        "visual_subject": "Benjamín Domínguez",
-        "personas": [
-          "Benjamín Domínguez"
-        ],
-        "clubes": [
-          "Sassuolo",
-          "Parma",
-          "Racing",
-          "Gimnasia"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "271d6cada7283754a9e0c0e0": {
       "at": 1797705927,
       "provider": "groq",
@@ -4785,6 +4764,44 @@
         ],
         "competicion": "Premier League",
         "ciudad": "London"
+      }
+    },
+    "04fea18cb54dc7d96b955f7d": {
+      "at": 1797932500,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Charles Sagoe Jr busca minutos en Europa",
+        "caption": "Charles Sagoe Jr, delantero de Arsenal, jugó 33 partidos en Kalmar, Suecia. Su contrato con Arsenal vence al final de la temporada y podría dejar el club en enero. Sagoe Jr busca consistentes minutos en el primer equipo para mostrar su talento.",
+        "visual_subject": "Charles Sagoe Jr",
+        "personas": [
+          "Charles Sagoe Jr",
+          "Mikel Arteta",
+          "Bukayo Saka",
+          "Emile Smith Rowe",
+          "Jude Bellingham"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Kalmar",
+          "Brentford",
+          "Swansea City",
+          "Shrewsbury Town",
+          "Fulham",
+          "RB Leipzig",
+          "Hoffenheim",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Carabao Cup",
+          "Premier League",
+          "Championship",
+          "League One"
+        ],
+        "ciudad": [
+          "Londres",
+          "Kalmar"
+        ]
       }
     }
   }
