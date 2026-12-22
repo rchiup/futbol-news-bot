@@ -67,9 +67,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 64,
-      "success": 14,
-      "failures": 14,
+      "attempts": 66,
+      "success": 15,
+      "failures": 15,
       "latencies_ms": [
         2732,
         2555,
@@ -84,7 +84,8 @@
         3177,
         1634,
         1586,
-        2029
+        2029,
+        2284
       ],
       "quality": [
         85,
@@ -100,11 +101,12 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 36,
       "last_error": "http_429",
-      "blocked_until_utc": 1797966283
+      "blocked_until_utc": 1797967400
     },
     "gemini": {
       "attempts": 20,
@@ -161,8 +163,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -196,10 +196,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1797966283
+      "consecutive_errors": 1,
+      "open_until_utc": 1797967400
     },
     "gemini": {
       "recent": [
@@ -381,26 +383,6 @@
     }
   },
   "cache": {
-    "6996b9f8f3a9c730528845ec": {
-      "at": 1797725205,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Julián Quiñones marcó el primer gol del Mundial 2026",
-        "caption": "Julián Quiñones, delantero nacido en Colombia con nacionalidad mexicana, abrió el marcador para México contra Sudáfrica en Ciudad de México. Fue en los minutos iniciales del encuentro, según Infobae Deportes.",
-        "visual_subject": "Julián Quiñones",
-        "personas": [
-          "Julián Quiñones"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2026"
-        ],
-        "ciudad": [
-          "Ciudad de México"
-        ]
-      }
-    },
     "bfa323fd832c772a85ead572": {
       "at": 1797725208,
       "provider": "cloudflare",
@@ -4813,6 +4795,24 @@
         ],
         "competicion": [
           "Copa Intercontinental"
+        ],
+        "ciudad": []
+      }
+    },
+    "f4e261a59633e8ca9d928030": {
+      "at": 1797966314,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca ya tiene rival en la Copa Argentina",
+        "caption": "Boca, campeón de la Copa Argentina, ya tiene marcado su primer partido del 2027 para iniciar la defensa del título. El Xeneize conocerá a su rival en la fase inicial del torneo, según informó Olé Argentina. La hinchada ahora espera saber quién será el contrincante para planear el duelo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Argentina"
         ],
         "ciudad": []
       }
