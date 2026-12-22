@@ -33,7 +33,9 @@ def debate_question(item):
         return "¿Por cuántas temporadas le renovarías?"
     if re.search(r"\b(?:fichaje|traspaso)\b",text,re.I):
         return "¿Refuerzo de verdad o una apuesta que no vale la pena?"
-    if re.search(r"\b(?:despid\w*|destit\w*|crisis|renuncia|desped\w*)\b",headline(item),re.I):
+    if re.search(r"\b(?:partido de despedida|despedida de|homenaje a)\b", text, re.I):
+        return ""
+    if re.search(r"\b(?:despid\w*|destit\w*|crisis|renuncia|despedido|despedidos|despedir|despedida del cargo)\b",headline(item),re.I):
         return "¿La responsabilidad es del entrenador o de la dirigencia?"
     if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó]|golead\w*|elimin\w*)\b",headline(item),re.I):
         return "¿Mérito del rival o fracaso propio?"
