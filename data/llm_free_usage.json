@@ -2,7 +2,7 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 40,
+      "attempts": 43,
       "success": 20,
       "failures": 0,
       "latencies_ms": [
@@ -49,24 +49,26 @@
         100,
         85
       ],
-      "rejections": 20,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
-      "success": 3,
+      "attempts": 17,
+      "success": 4,
       "failures": 3,
       "latencies_ms": [
         2732,
         2555,
-        2482
+        2482,
+        1647
       ],
       "quality": [
         85,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 8,
+      "rejections": 10,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
@@ -101,9 +103,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -139,6 +138,9 @@
         "rej",
         "rej",
         "ok",
+        "rej",
+        "ok",
+        "rej",
         "rej",
         "ok"
       ],
@@ -193,9 +195,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -232,6 +231,9 @@
         "rej",
         "rej",
         "ok",
+        "rej",
+        "rej",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -325,27 +327,6 @@
     }
   },
   "cache": {
-    "3835f2df851945ddee814023": {
-      "at": 1797698361,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papelón de Dupé elimina a Nantes de la Copa de Francia",
-        "caption": "Maxime Dupé, arquero de Nantes, marcó un gol en contra que eliminó al club. El despiste surgió en la segunda mitad ante el Versailles, de tercera categoría, y dejó al plantel fuera de la Copa de Francia, desatando críticas de la hinchada y la prensa.",
-        "visual_subject": "Maxime Dupé",
-        "personas": [
-          "Maxime Dupé"
-        ],
-        "clubes": [
-          "Nantes",
-          "Versailles"
-        ],
-        "competicion": [
-          "Copa de Francia"
-        ],
-        "ciudad": ""
-      }
-    },
     "6b2a42051b4a6fabb9071177": {
       "at": 1797699954,
       "provider": "groq",
@@ -4877,6 +4858,25 @@
           "Manchester",
           "Nápoles"
         ]
+      }
+    },
+    "e3ff143b34aa3f4c48a74966": {
+      "at": 1797927864,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Juventus frena a Roma y arruina sus aspiraciones al top‑four",
+        "caption": "Juventus superó a la Roma en la última jornada y le cerró la puerta a los puestos de Champions. Con la derrota, la escuadra capitalina quedó fuera de la lucha por el top‑four, pese a haber necesitaba tres puntos para mantenerse viva. El triunfo también refuerza la posición de la Juventus en la tabla, que ahora apunta a consolidarse entre los primeros.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Juventus",
+          "Roma"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": []
       }
     }
   }
