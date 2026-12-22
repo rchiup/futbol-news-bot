@@ -69,10 +69,11 @@ class CopyLintTests(unittest.TestCase):
 
 
 class HookAndCardTests(unittest.TestCase):
-    def test_every_safe_story_gets_a_debate_question(self):
+    def test_debate_questions_match_the_story(self):
         self.assertEqual(platform_strategy.hot_hook({"headline": "Papelón de River: cayó 0-3 en el Monumental", "caption": "x"}),
                          "¿Papelón o exageran?")
-        self.assertTrue(platform_strategy.hot_hook({"headline": "Boca presentó a su nuevo sponsor en la Bombonera", "caption": "x"}))
+        self.assertFalse(platform_strategy.hot_hook({"headline": "Messi dio una asistencia en la despedida de Tevez"}))
+        self.assertIn("acuerdo", platform_strategy.hot_hook({"headline": "Boca presentó a su nuevo sponsor en la Bombonera", "caption": "x"}))
         self.assertFalse(platform_strategy.hot_hook({"headline": "Leandro Paredes sufrió una lesión muscular", "caption": "x"}))
 
     def test_debate_options_and_club_palette(self):
