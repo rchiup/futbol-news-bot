@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 38,
-      "success": 19,
+      "attempts": 39,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -24,7 +24,8 @@
         3042,
         3610,
         2374,
-        3591
+        3591,
+        4906
       ],
       "quality": [
         100,
@@ -45,7 +46,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -93,7 +95,7 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -189,7 +191,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -228,7 +229,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -321,29 +323,6 @@
     }
   },
   "cache": {
-    "d8be7d83698e788fc137b2cf": {
-      "at": 1797692985,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Enzo Fernández titular en el Manchester City vs Hull",
-        "caption": "Enzo Fernández arrancó como titular en el Manchester City frente a Hull City, según Olé. El volante argentino busca afianzar su puesto mientras el City intenta no perderle pisada al Arsenal en la Premier League.",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández",
-          "Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Hull City",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "c34b44b9ab845ae1d7e0f38a": {
       "at": 1797697645,
       "provider": "groq",
@@ -4865,6 +4844,31 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "80eb90269c4ef522d3d66ed7": {
+      "at": 1797924507,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fahad Al Harifi cuestiona logro de Cristiano Ronaldo",
+        "caption": "Fahad Al Harifi, ex futbolista saudita, lanzó una crítica directa contra Cristiano Ronaldo, cuestionando el mérito del delantero portugués en su búsqueda del gol número 1.000 de su carrera. Al Harifi afirmó que sin Al Nassr, Ronaldo no llegaría a los 1.000 goles y se preguntó quién quiere a un jugador de 42 años. Las declaraciones se produjeron tras la victoria de Al Nassr por 2-0 sobre Al Kholood, que clasificó al equipo a la final de la Supercopa de Arabia Saudita. Al Harifi reconoció que la popularidad de Ronaldo es grande, pero también destacó la popularidad del Al-Nassr en todas partes.",
+        "visual_subject": "Fahad Al Harifi",
+        "personas": [
+          "Fahad Al Harifi",
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Al Nassr",
+          "Al Kholood"
+        ],
+        "competicion": [
+          "Supercopa de Arabia Saudita"
+        ],
+        "ciudad": [
+          "Riad",
+          "Kuwait"
+        ]
       }
     }
   }
