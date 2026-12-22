@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 9,
+      "attempts": 21,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -14,7 +14,10 @@
         3169,
         2966,
         4192,
-        2926
+        2926,
+        8497,
+        2423,
+        5402
       ],
       "quality": [
         100,
@@ -25,29 +28,32 @@
         100,
         100,
         100,
-        100
+        100,
+        100,
+        100,
+        85
       ],
-      "rejections": 7,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
+      "attempts": 6,
       "success": 1,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         2732
       ],
       "quality": [
         85
       ],
-      "rejections": 2,
-      "last_error": "content_rejected",
+      "rejections": 3,
+      "last_error": "http_400",
       "blocked_until_utc": 1797907501
     },
     "gemini": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1070,
         971
@@ -61,14 +67,14 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
       "last_error": "invalid_output",
-      "blocked_until_utc": 0
+      "blocked_until_utc": 1797908532
     }
   },
   "last_success": "cloudflare",
@@ -85,8 +91,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -114,15 +118,16 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 1797907501
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -160,19 +165,15 @@
         "ok",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -206,14 +207,18 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "ok",
@@ -252,10 +257,11 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1797908532
     },
     "nvidia": {
       "recent": [
@@ -299,71 +305,6 @@
     }
   },
   "cache": {
-    "560cb08986e2d470ebbd4eeb": {
-      "at": 1797680350,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River y Belgrano disputan mejor campeón de 2026",
-        "caption": "River dominó la posesión y el ataque frente a Belgrano, según la Liga Profesional. Belgrano, sin embargo, brilló por su solidez defensiva y eficacia colectiva, lo que aviva la discusión sobre quién merece el Trofeo de Campeones.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Liga Profesional",
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
-    "2aa9746911dc87dcf5291c81": {
-      "at": 1797680446,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nacho Lago y Luis Silba protagonizan el Reducido entre Deportivo Madryn y Colón",
-        "caption": "Nacho Lago y Luis Silba protagonizan el Reducido entre Deportivo Madryn y Colón. Lago, que debutó a los 15 con Almirante Brown, y Silba, que volvió al fútbol tras trabajar en una cortinería, alimentan el sueño del ascenso.",
-        "visual_subject": "Nacho Lago",
-        "personas": [
-          "Nacho Lago",
-          "Luis Silba"
-        ],
-        "clubes": [
-          "Deportivo Madryn",
-          "Colón",
-          "Almirante Brown",
-          "Aurinegro"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": []
-      }
-    },
-    "3df71bd55b9c4ddda1ec4d4a": {
-      "at": 1797680844,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River y Belgrano reeditarán la final en el Kempes con contexto distinto",
-        "caption": "River y Belgrano reeditarán la final del Trofeo de Campeones en el estadio Kempes. Cada uno llega como campeón de Apertura y Clausura, en un escenario distinto al de hace seis meses.",
-        "visual_subject": "",
-        "personas": [
-          "Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "9aa77eafc28f3949d54124fb": {
       "at": 1797681113,
       "provider": "openrouter",
@@ -4843,6 +4784,68 @@
           "Copa Libertadores 2027"
         ],
         "ciudad": []
+      }
+    },
+    "2b1232b98e97d1a9a380994b": {
+      "at": 1797907870,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barcelona se mudará temporalmente en 2027",
+        "caption": "Barcelona planea reanudar las obras en el Spotify Camp Nou al final de esta temporada y jugará en el Estadi Olímpic. Se espera que su cancha esté lista a principios de 2028. El equipo jugará en el Estadi Olímpic hasta que su cancha esté lista. La obra se reanudará después de esta temporada.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5796a29a66053441753c62c9": {
+      "at": 1797907872,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nike rompe con Kevin Durant",
+        "caption": "Kevin Durant llamó 'desgarrador' el fin de su vínculo con Nike. La empresa cortó relaciones con el astro de los Rockets por invertir en una liga juvenil rival. Ahora Nike negocia con LeBron James.",
+        "visual_subject": "Kevin Durant",
+        "personas": [
+          "Kevin Durant",
+          "LeBron James"
+        ],
+        "clubes": [
+          "Rockets"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "22467ddd7fe05f98ed50971e": {
+      "at": 1797907882,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City espera veredicto en enero",
+        "caption": "El abogado de Manchester City, David Pannick, confirmó que la audiencia de apelación contra la sentencia de mala conducta financiera ha terminado. La Premier League publicará la decisión dentro de 30 días, aunque el período de Navidad podría retrasar el anuncio. Manchester City fue declarado culpable de operar un esquema de financiamiento encubierto para inflar ingresos por patrocinio y evitar violar reglas de la Premier League y la UEFA.",
+        "visual_subject": "David Pannick",
+        "personas": [
+          "David Pannick",
+          "Khaldoon al-Mubarak",
+          "Ferran Soriano",
+          "Simon Pearce",
+          "Sheikh Mansour"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League",
+          "UEFA"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
