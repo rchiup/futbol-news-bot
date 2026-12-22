@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 8,
+      "attempts": 35,
+      "success": 9,
       "failures": 3,
       "latencies_ms": [
         2732,
@@ -78,7 +78,8 @@
         1700,
         1752,
         2432,
-        1450
+        1450,
+        1769
       ],
       "quality": [
         85,
@@ -88,6 +89,7 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 23,
@@ -127,7 +129,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "err",
@@ -166,7 +167,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -351,25 +353,6 @@
     }
   },
   "cache": {
-    "9abf2ac1c6a63418e6fd1951": {
-      "at": 1797716980,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Coudet asume como DT de Elche hasta 2028",
-        "caption": "Coudet, ex River, firmó con Elche y tomará el banquillo en la jornada 18. El contrato se extiende hasta junio de 2028, lo que brinda estabilidad al plantel del club mediterráneo.",
-        "visual_subject": "Coudet",
-        "personas": [
-          "Coudet"
-        ],
-        "clubes": [
-          "River Plate",
-          "Elche"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "95d6544e8cd12f56f4a3cf3b": {
       "at": 1797721409,
       "provider": "groq",
@@ -4825,6 +4808,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a41f97997d5c6502323d912f": {
+      "at": 1797942242,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River compra 15% de Andrada y eleva su control al 80%",
+        "caption": "River anunció la compra de otro 15 % del pase de Tobías Andrada por USD 2,5 millones, elevando su participación al 80 %. El volante de 19 años disputó 20 partidos, anotó dos goles y dio dos asistencias en el último semestre. Stefano Di Carlo confirmó que el precio ya estaba fijado y que la medida busca blindar al jugador frente a intereses europeos. Con la operación, Vélez conserva solo el 20 % restante de los derechos.",
+        "visual_subject": "Tobías Andrada",
+        "personas": [
+          "Tobías Andrada",
+          "Stefano Di Carlo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Vélez Sarsfield"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Núñez"
+        ]
       }
     }
   }
