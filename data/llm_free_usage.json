@@ -2,7 +2,7 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 20,
       "failures": 0,
       "latencies_ms": [
@@ -49,18 +49,20 @@
         100,
         85
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 13,
-      "success": 2,
+      "attempts": 14,
+      "success": 3,
       "failures": 3,
       "latencies_ms": [
         2732,
-        2555
+        2555,
+        2482
       ],
       "quality": [
+        85,
         85,
         85
       ],
@@ -95,13 +97,12 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -138,7 +139,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -194,7 +196,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -230,7 +231,8 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -323,34 +325,6 @@
     }
   },
   "cache": {
-    "c34b44b9ab845ae1d7e0f38a": {
-      "at": 1797697645,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Erling Haaland supera a Anelka con 216 partidos menos",
-        "caption": "Erling Haaland anotó más goles en la Premier League que Anelka usando 216 partidos menos. Con 125 tantos, el delantero noruego supera la carrera total del ex francés y aviva la discusión sobre su lugar entre los máximos goleadores históricos del fútbol inglés.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Anelka",
-          "Andy Cole",
-          "Alan Shearer",
-          "Ruud van Nistelrooy",
-          "Mo Salah",
-          "Sergio Aguero",
-          "Harry Kane",
-          "Thierry Henry"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "3835f2df851945ddee814023": {
       "at": 1797698361,
       "provider": "groq",
@@ -4868,6 +4842,40 @@
         "ciudad": [
           "Riad",
           "Kuwait"
+        ]
+      }
+    },
+    "56774b5bc01072240f7b5876": {
+      "at": 1797927738,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Balde prefiere Liverpool y critica la falta de minutos en Barcelona",
+        "caption": "Alejandro Balde, el lateral izquierdo de 23 años del Barcelona, declaró que su prioridad es jugar en la Premier League y que prefiere firmar por Liverpool. Según informes, el agente Jorge Mendes está negociando con los Reds mientras Hansi Flick sigue insistiendo en que Balde luche por su puesto en el club catalán. El interés también llega de Manchester United y de varios equipos italianos, aunque un posible puja de 20 millones de euros de Napoli fue descartada por Fabrizio Romano. Si se concreta el traspaso, Barcelona perdería a su único lateral natural y Liverpool ganaría una pieza clave para reforzar su defensa antes del cierre del mercado de pases.",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Hansi Flick",
+          "Jorge Mendes",
+          "Fabrizio Romano",
+          "David Ornstein"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Liverpool",
+          "Manchester United",
+          "Napoli"
+        ],
+        "competicion": [
+          "Premier League",
+          "LaLiga",
+          "Serie A"
+        ],
+        "ciudad": [
+          "Barcelona",
+          "Liverpool",
+          "Manchester",
+          "Nápoles"
         ]
       }
     }
