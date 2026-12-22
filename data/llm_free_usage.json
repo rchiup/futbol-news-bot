@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
-      "success": 9,
+      "attempts": 38,
+      "success": 10,
       "failures": 3,
       "latencies_ms": [
         2732,
@@ -79,7 +79,8 @@
         1752,
         2432,
         1450,
-        1769
+        1769,
+        2214
       ],
       "quality": [
         85,
@@ -90,7 +91,8 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 25,
       "last_error": "content_rejected",
@@ -129,11 +131,10 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -172,7 +173,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -357,25 +359,6 @@
     }
   },
   "cache": {
-    "8a24433969e0e5a909702710": {
-      "at": 1797724912,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Driussi define con sutileza para River",
-        "caption": "Con un toquecito al segundo palo, Sebastián Driussi puso en ventaja a River ante Belgrano, según Olé Argentina. El Gordo marcó el primer gol del partido.",
-        "visual_subject": "Sebastián Driussi",
-        "personas": [
-          "Sebastián Driussi"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d1b5964a9cff98119675af8b": {
       "at": 1797724921,
       "provider": "cloudflare",
@@ -4810,6 +4793,24 @@
         ],
         "competicion": "Fórmula 1",
         "ciudad": "San Andrés de Giles"
+      }
+    },
+    "165d04fa6cc13b2acb42e116": {
+      "at": 1797945806,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Acoso a Kimmich: stalker escapa de psiquiátrico y llega a su casa",
+        "caption": "El hombre que escaló una torre de 10 m para exigir hablar con Joshua Kimmich escapó de un centro psiquiátrico y se presentó en su casa. La esposa del volante llamó a la policía, que lo detuvo. El caso reaviva la polémica sobre la seguridad de los futbolistas y la justicia abrirá una investigación, informó Olé Argentina.",
+        "visual_subject": "Joshua Kimmich",
+        "personas": [
+          "Joshua Kimmich"
+        ],
+        "clubes": [
+          "Bayern Munich"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
