@@ -2,24 +2,36 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 3,
+      "attempts": 16,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3399,
         4073,
-        3945
+        3945,
+        3822,
+        2681,
+        3169,
+        2966,
+        4192,
+        2926
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
       ],
-      "rejections": 5,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 4,
       "success": 1,
       "failures": 1,
       "latencies_ms": [
@@ -28,8 +40,8 @@
       "quality": [
         85
       ],
-      "rejections": 0,
-      "last_error": "http_429",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797907501
     },
     "gemini": {
@@ -75,8 +87,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -102,7 +112,9 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1797907501
@@ -156,14 +168,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -194,7 +198,15 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -287,145 +299,6 @@
     }
   },
   "cache": {
-    "555e5a8751b111537131ad58": {
-      "at": 1797664406,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Multitud impidió que Carlos Tevez jugara al fútbol en Fuerte Apache",
-        "caption": "Carlos Tevez intentó regresar a su barrio natal para un partido informal con amigos, pero la presencia de una multitud desbordó la organización. El ídolo de Boca Juniors, que venía de su despedida en la Bombonera, debió suspender el encuentro ante la imposibilidad de moverse por la zona.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": "N/A",
-        "ciudad": "Fuerte Apache"
-      }
-    },
-    "b926b8cb25515618e9751651": {
-      "at": 1797669030,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Hinchas de Liverpool, Arsenal y Man Utd frenan Superliga en dos días",
-        "caption": "Hinchas de Liverpool protestaron contra la Superliga en 2021. Los seis clubes ingleses retiraron su proyecto en menos de 48 horas ante la presión masiva de la afición y la política.",
-        "visual_subject": "Liverpool",
-        "personas": [
-          "Liverpool",
-          "Arsenal",
-          "Man Utd"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Arsenal",
-          "Man Utd"
-        ],
-        "competicion": "Superliga Europea",
-        "ciudad": [
-          "Exeter"
-        ]
-      }
-    },
-    "4752725d91a47d81050b2011": {
-      "at": 1797672106,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Trey Nyoni podría desplazar a Alexis Mac Allister en el Liverpool",
-        "caption": "Trey Nyoni entra en el Liverpool por Gravenberch lesionado. Su pase progresivo y control bajo presión rompen el doble pivot Alexis Mac Allister-Dominik Szoboszlai, ofreciendo más posesión y libertad a los atacantes.",
-        "visual_subject": "Trey Nyoni",
-        "personas": [
-          "Trey Nyoni",
-          "Alexis Mac Allister",
-          "Dominik Szoboszlai",
-          "Ryan Gravenberch",
-          "Andoni Iraola",
-          "Florian Wirtz",
-          "Alexander Isak",
-          "Bradley Barcola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Rayo Vallecano",
-          "Leeds"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
-    "e1500672556c2050149e54e8": {
-      "at": 1797672346,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Alonso anuncia que abandona McLaren después de 2006",
-        "caption": "Alonso anunció que su contrato con McLaren concluye en 2006. Este giro marca el fin de la primera gran aventura del asturiano en la F1, después de haber ganado su primer título mundial con Renault.",
-        "visual_subject": "Fernando Alonso",
-        "personas": [
-          "Fernando Alonso"
-        ],
-        "clubes": [
-          "McLaren",
-          "Renault"
-        ],
-        "competicion": [
-          "Gran Premio de Brasil",
-          "mundial de constructores",
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "c4f7d2c0208662786bf9a2de": {
-      "at": 1797672824,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal persigue a Nusa y se enfrenta al veto de Leipzig",
-        "caption": "Antonio Nusa, la joya noruega del RB Leipzig, sigue fuera del mercado invernal tras el contundente rechazo del club alemán. Sin embargo, Fabrizio Romano asegura que Arsenal no descansa y ya está negociando con los representantes del delantero, aunque el precio supera los 100 millones de euros y la puerta de enero parece cerrada.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Fabrizio Romano",
-          "Marcel Schafer"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Leipzig"
-        ]
-      }
-    },
-    "e34f7291e7ca8870954ab8b4": {
-      "at": 1797675361,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Ollie Watkins se peleó con un compañero y tres clubes lo quieren",
-        "caption": "Ollie Watkins, delantero de Al Hilal, tuvo un cruce con un compañero de equipo. Según ESPN, Arsenal, Manchester United y Tottenham lo evalúan para el mercado de pases, aunque todavía es solo un rumor de transferencia.",
-        "visual_subject": "Ollie Watkins",
-        "personas": [
-          "Ollie Watkins"
-        ],
-        "clubes": [
-          "Al Hilal",
-          "Arsenal",
-          "Manchester United",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "560cb08986e2d470ebbd4eeb": {
       "at": 1797680350,
       "provider": "groq",
@@ -4817,6 +4690,159 @@
         "ciudad": [
           "Río de Janeiro"
         ]
+      }
+    },
+    "5e79f198f03e67500a1e0507": {
+      "at": 1797907715,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River Plate anuncia conferencia con Stefano Di Carlo",
+        "caption": "Stefano Di Carlo, Leonardo Ponzio y Enzo Francescoli serán los oradores en la conferencia de prensa de River Plate este martes. Se espera que se anuncie la continuidad de Ponzio como entrenador después de obtener el Torneo Clausura y el Trofeo de Campeones. La conferencia se llevará a cabo en el predio de Cantilo desde las 18.",
+        "visual_subject": "Stefano Di Carlo",
+        "personas": [
+          "Stefano Di Carlo",
+          "Leonardo Ponzio",
+          "Enzo Francescoli",
+          "Eduardo Coudet"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "6e5cd9afd4d9b71e8fdc7276": {
+      "at": 1797907717,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso critica a Chelsea tras caer 0-2 ante Aston Villa",
+        "caption": "Xabi Alonso cree que su equipo podría haber hecho mejor en el partido. Dos goles de Chelsea fueron anulados por offside en la segunda mitad. La derrota se produjo contra un Aston Villa con un jugador menos.",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso",
+          "Danny Welbeck",
+          "Joao Pedro",
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c1cafc812878d6e613edd025": {
+      "at": 1797907720,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Emery elogia la resistencia de Aston Villa",
+        "caption": "Unai Emery destacó la 'resiliencia' de su equipo después de ganar 2-0 a Chelsea en Stamford Bridge. A pesar de que Joao Gomes fue expulsado en la segunda mitad, Aston Villa logró la victoria. Emery valoró el espíritu de su equipo en este partido de la Premier League.",
+        "visual_subject": "Unai Emery",
+        "personas": [
+          "Unai Emery",
+          "Joao Gomes"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "060a6ad0197482bbb675c43d": {
+      "at": 1797907724,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alysson dobleta y Villa vence a Chelsea con 10",
+        "caption": "Alysson anotó dos goles para Aston Villa, que extendió su racha invicta a 12 partidos en la Premier League. Joao Gomes fue expulsado por doble amarilla, mientras que dos goles de Chelsea fueron anulados por offside tras revisión del VAR. La victoria de Villa ocurrió en un dramático partido en Stamford Bridge.",
+        "visual_subject": "Alysson",
+        "personas": [
+          "Alysson",
+          "Danny Welbeck",
+          "Joao Pedro",
+          "Joao Gomes"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Stamford Bridge"
+        ]
+      }
+    },
+    "d7ac9904222f91928cb1112a": {
+      "at": 1797907728,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Troy Deeney elige su equipo de la semana",
+        "caption": "Troy Deeney seleccionó a James Trafford como arquero y a Erling Haaland como delantero. Ben White y Piero Hincapie también entraron en su equipo por sus destacadas actuaciones. Unai Emery fue elegido como DT de la semana tras la victoria de Aston Villa sobre Chelsea.",
+        "visual_subject": "Troy Deeney",
+        "personas": [
+          "Troy Deeney",
+          "James Trafford",
+          "Ben White",
+          "Antonio Silva",
+          "Piero Hincapie",
+          "Lewis Hall",
+          "Diego Gomez",
+          "Bruno Fernandes",
+          "Cody Gakpo",
+          "Harvey Barnes",
+          "Dario Osorio",
+          "Erling Haaland",
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Leeds United",
+          "Aston Villa",
+          "Brighton",
+          "Bournemouth",
+          "Arsenal",
+          "Newcastle United",
+          "Manchester United",
+          "Liverpool",
+          "Manchester City",
+          "Crystal Palace",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "96e2a69f26e24c204b8fad21": {
+      "at": 1797907737,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Copa Libertadores 2027 define bombos",
+        "caption": "La Copa Libertadores 2027 divide a los 28 equipos en cuatro copones para el sorteo de marzo. Los equipos ya clasificados esperan el resultado de las fases preliminares. El sorteo definirá los grupos de la competencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Libertadores 2027"
+        ],
+        "ciudad": []
       }
     }
   }
