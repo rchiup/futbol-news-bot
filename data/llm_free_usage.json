@@ -67,9 +67,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 48,
+      "attempts": 50,
       "success": 11,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         2732,
         2555,
@@ -96,9 +96,9 @@
         100,
         85
       ],
-      "rejections": 29,
+      "rejections": 30,
       "last_error": "http_429",
-      "blocked_until_utc": 1797953606
+      "blocked_until_utc": 1797958769
     },
     "gemini": {
       "attempts": 20,
@@ -127,19 +127,23 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 2,
+      "attempts": 18,
+      "success": 4,
       "failures": 6,
       "latencies_ms": [
         238429,
-        95030
+        95030,
+        65825,
+        144019
       ],
       "quality": [
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 7,
-      "last_error": "invalid_output",
+      "rejections": 8,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -148,8 +152,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -180,6 +182,8 @@
         "ok",
         "rej",
         "err",
+        "err",
+        "rej",
         "err",
         "rej",
         "err",
@@ -188,8 +192,8 @@
         "rej",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797953606
+      "consecutive_errors": 6,
+      "open_until_utc": 1797958769
     },
     "gemini": {
       "recent": [
@@ -287,9 +291,6 @@
       "recent": [
         "rej",
         "err",
-        "ok",
-        "rej",
-        "err",
         "rej",
         "ok",
         "rej",
@@ -324,9 +325,12 @@
         "rej",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -371,62 +375,6 @@
     }
   },
   "cache": {
-    "6596060572184a894212c347": {
-      "at": 1797725081,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cody Gakpo le hace pagar a Tottenham",
-        "caption": "Cody Gakpo anotó dos goles y llevó a Liverpool a la victoria contra Tottenham, el equipo que intentó ficharlo en el último mercado de pases. Gakpo se convirtió en el héroe del partido con su doblete, después de que Tottenham había igualado el marcador gracias a un gol de James Maddison.",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo",
-          "Andy Robertson",
-          "Bradley Barcola",
-          "Trey Nyoni",
-          "Antonin Kinsky",
-          "Dominic Solanke",
-          "Sandro Tonali",
-          "Alisson",
-          "James Maddison",
-          "Mohammed Kudus",
-          "Jeremy Jacquet",
-          "Jeremie Frimpong",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham",
-          "Manchester City",
-          "Bournemouth"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "ddf5960f596407113dae617b": {
-      "at": 1797725084,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "De Zerbi cuestiona decisión de VAR en derrota de Spurs",
-        "caption": "Roberto De Zerbi apuntó contra el VAR tras no conceder un penal por la entrada de Bradley Barcola a Destiny Udogie. Tottenham cayó 2-1 ante Liverpool en la Premier League. La decisión generó polémica",
-        "visual_subject": "Roberto De Zerbi",
-        "personas": [
-          "Roberto De Zerbi",
-          "Bradley Barcola",
-          "Destiny Udogie"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "9620cad99efaf6dc6486c5fe": {
       "at": 1797725087,
       "provider": "cloudflare",
@@ -4822,6 +4770,47 @@
         "ciudad": [
           "Dubai"
         ]
+      }
+    },
+    "3c0d3ab732e289e6bafabb41": {
+      "at": 1797954929,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "La AFA sorteó el fixture 2027: Superclásico en la fecha 10",
+        "caption": "La AFA sorteó el fixture 2027 en Ezeiza y programó el Superclásico Boca-River para la fecha 10. El nuevo formato elimina las zonas y establece un todos contra todos con playoffs para el Apertura y el Clausura. La medida modifica la estructura del torneo tras años de zonificación.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Liga Profesional 2027"
+        ],
+        "ciudad": [
+          "Ezeiza"
+        ]
+      }
+    },
+    "a2d5d976fa8eb70d2b6bfde8": {
+      "at": 1797955073,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Gimnasia CR sigue en racha y Ferro sorprende a Boca",
+        "caption": "Gimnasia CR sigue en racha de manera destacada y mantiene la serie de victorias en la Liga Nacional, mostrando consistencia. En la jornada de doble acción, Ferro sorprendió a Boca. La racha de Gimnasia lo mantiene en la Liga Nacional, mientras Ferro busca consolidar la sorpresa.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Gimnasia CR",
+          "Ferro",
+          "Boca"
+        ],
+        "competicion": [
+          "Liga Nacional"
+        ],
+        "ciudad": []
       }
     }
   }
