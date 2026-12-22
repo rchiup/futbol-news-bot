@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 21,
+      "attempts": 50,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -26,7 +26,8 @@
         2374,
         3591,
         4906,
-        3835
+        3835,
+        2306
       ],
       "quality": [
         100,
@@ -49,26 +50,29 @@
         100,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 4,
+      "attempts": 22,
+      "success": 5,
       "failures": 3,
       "latencies_ms": [
         2732,
         2555,
         2482,
-        1647
+        1647,
+        1700
       ],
       "quality": [
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected",
@@ -107,7 +111,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "rej",
         "ok",
@@ -144,7 +147,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -197,8 +201,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -235,6 +237,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -329,60 +333,6 @@
     }
   },
   "cache": {
-    "1b90365f04095fda99bd24d2": {
-      "at": 1797700537,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Carlos Palacios a Colo Colo desata debate en Chile",
-        "caption": "Carlos Palacios, de Boca, se perfila para sumarse a Colo Colo y la prensa chilena ya se divide. Mientras algunos lo ven como refuerzo clave, otros cuestionan su adaptación al estilo de la liga local, según Olé Argentina.",
-        "visual_subject": "Carlos Palacios",
-        "personas": [
-          "Carlos Palacios"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Colo Colo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "82f1618025b0025d21f065d5": {
-      "at": 1797700540,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papélón de QPR: Pierce Charles regala victoria a Wrexham",
-        "caption": "Pierce Charles, arquero de QPR, estuvo fuera de su línea en dos oportunidades clave que permitieron a Issa Kaboré y Kieffer Moore anotar y sellar el 2‑1 de Wrexham. El error del guardameta, señalado por el resumen de ESPN, desató la bronca de la hinchada rojiblanca y dejó a QPR sin sumar puntos en su última sexta jornada.",
-        "visual_subject": "Pierce Charles",
-        "personas": [
-          "Pierce Charles",
-          "Issa Kaboré",
-          "Kieffer Moore",
-          "Ilias Chair",
-          "Rumarn Burrell",
-          "Ben Whiteman",
-          "George Thomason",
-          "Nathan Broadhead",
-          "Jacques Ekomie",
-          "Callum Doyle",
-          "Richard Kone",
-          "Harvey Vale",
-          "Ronnie Edwards",
-          "George Dobson"
-        ],
-        "clubes": [
-          "Wrexham",
-          "QPR",
-          "Rangers",
-          "Bolton",
-          "Marseille"
-        ],
-        "competicion": "Championship",
-        "ciudad": "Wrexham"
-      }
-    },
     "b7f94903d9d15cf15e8f0979": {
       "at": 1797702041,
       "provider": "groq",
@@ -4876,6 +4826,43 @@
           "Chelsea"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b9d0c01bdb4ccb75c173eb36": {
+      "at": 1797930502,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal apunta a Victor Froholdt del Porto",
+        "caption": "Arsenal está considerando fichar a Victor Froholdt, mediocampista del FC Porto, según informa Transfer Talk. El noruego, que ha sido titular en la Primeira Liga, sería una opción para reforzar el centro del campo londinense. El rumor llega mientras el club busca reforzar su plantel antes del cierre del mercado de pases, lo que podría mover la balanza en la Premier.",
+        "visual_subject": "Victor Froholdt",
+        "personas": [
+          "Victor Froholdt"
+        ],
+        "clubes": [
+          "Arsenal",
+          "FC Porto"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4f920111795ba15579effea8": {
+      "at": 1797930504,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man City espera decisión sobre apelación",
+        "caption": "Manchester City presentó su apelación contra la sanción por incumplimiento financiero. La audiencia ha finalizado y ahora esperan la decisión. El club había sido declarado culpable de graves irregularidades financieras.",
+        "visual_subject": "Manchester City",
+        "personas": [],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
