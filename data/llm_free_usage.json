@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
-      "success": 13,
+      "attempts": 28,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -18,7 +18,8 @@
         8497,
         2423,
         5402,
-        4058
+        4058,
+        2660
       ],
       "quality": [
         100,
@@ -33,13 +34,14 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 1,
       "failures": 3,
       "latencies_ms": [
@@ -48,8 +50,8 @@
       "quality": [
         85
       ],
-      "rejections": 3,
-      "last_error": "http_429",
+      "rejections": 4,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
     "gemini": {
@@ -91,7 +93,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -122,7 +123,8 @@
         "rej",
         "rej",
         "err",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1797908804
@@ -178,8 +180,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -214,7 +214,9 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -307,28 +309,6 @@
     }
   },
   "cache": {
-    "0b7ef1fa86a5686af3e460f4": {
-      "at": 1797682472,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Verstappen le puso una regla a Tom Hart: no imitar a Lambiase",
-        "caption": "Max Verstappen tiene una regla inquebrantable para Tom Hart, su nuevo ingeniero de carrera en Red Bull de cara a 2027: que no intente imitar a Gianpiero Lambiase. Lo largó en el podcast «Talking Bull» de Red Bull, en su última intervención conjunta tras la confirmación de la escudería, según Motorsport. Sustituir a Lambiase, la voz más carismática del muro de boxes de la Fórmula 1, no será tarea fácil, y Hart es quien asume el reemplazo.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Tom Hart",
-          "Gianpiero Lambiase"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "536fc10d3cea0d84213938d6": {
       "at": 1797682919,
       "provider": "openrouter",
@@ -4848,6 +4828,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "c1e6ce33d85beccec4f5a736": {
+      "at": 1797908842,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Angelici volvió a la Bombonera y habló de Riquelme",
+        "caption": "Daniel Angelici regresó al estadio de Boca después de tres años para la despedida de Tevez. Comentó sobre los títulos del equipo de Riquelme y le dejó un mensaje a los hinchas. Angelici destacó los logros del equipo actual.",
+        "visual_subject": "Daniel Angelici",
+        "personas": [
+          "Daniel Angelici",
+          "Riquelme",
+          "Tevez"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
