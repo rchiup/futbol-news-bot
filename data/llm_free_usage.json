@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 22,
+      "attempts": 51,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -27,7 +27,8 @@
         3591,
         4906,
         3835,
-        2306
+        2306,
+        2432
       ],
       "quality": [
         100,
@@ -50,6 +51,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -204,7 +206,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -240,6 +241,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -333,54 +335,6 @@
     }
   },
   "cache": {
-    "b7f94903d9d15cf15e8f0979": {
-      "at": 1797702041,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Harvey Barnes lidera a Newcastle como mejor equipo visitante",
-        "caption": "Harvey Barnes marcó dos goles y asistió en la victoria 4-1 de Newcastle. Con 16 puntos fuera, superó a Arsenal y Liverpool, lo que enciende el debate entre hinchas sobre si mantendrá su ritmo. El DT Matthias Jaissle elogió la intensidad del plantel, pero la expulsión del arquero Brentford, Caoimhin Kelleher, sigue generando polémica.",
-        "visual_subject": "Harvey Barnes",
-        "personas": [
-          "Harvey Barnes",
-          "Matthias Jaissle",
-          "Caoimhin Kelleher",
-          "Joelinton",
-          "Dango Ouattara",
-          "Matías Fernández-Perdo",
-          "Owen Hargreaves",
-          "Joe Cole",
-          "Eddie Howe"
-        ],
-        "clubes": [
-          "Newcastle United",
-          "Brentford",
-          "Sunderland",
-          "Arsenal",
-          "Liverpool",
-          "Ipswich Town",
-          "Leeds United",
-          "Coventry City",
-          "Crystal Palace",
-          "Brighton & Hove Albion",
-          "Fulham",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Newcastle",
-          "London",
-          "Sunderland",
-          "Leeds",
-          "Coventry",
-          "Brighton",
-          "Ipswich",
-          "Tottenham"
-        ]
-      }
-    },
     "ab6b4659700d1888089e99ce": {
       "at": 1797702702,
       "provider": "groq",
@@ -4863,6 +4817,20 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "f6611a2c730455789f16f1e6": {
+      "at": 1797930906,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nueve campeones en tres años",
+        "caption": "El fútbol argentino ha tenido nueve campeones en tres años, según Olé Argentina. Esto se debe a la variedad de competencias que permiten a diferentes equipos alcanzar la gloria. En las últimas temporadas, varios equipos han logrado títulos, demostrando que no siempre ganan los mismos.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [],
         "ciudad": []
       }
     }
