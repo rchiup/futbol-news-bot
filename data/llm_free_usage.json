@@ -127,17 +127,21 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 10,
-      "success": 0,
+      "attempts": 12,
+      "success": 1,
       "failures": 4,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 6,
-      "last_error": "invalid_output",
+      "latencies_ms": [
+        238429
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 7,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797948685
     }
   },
-  "last_success": "gemini",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -279,8 +283,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -318,10 +320,12 @@
         "rej",
         "rej",
         "err",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797948685
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -365,28 +369,6 @@
     }
   },
   "cache": {
-    "139896f1cfd02349694cbf6d": {
-      "at": 1797724940,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Racing conquistó el Trofeo de Campeonas ante Boca",
-        "caption": "Racing se impuso por 7-6 en penales después de empatar sin goles en Quilmes, accediendo a la Copa Libertadores Femenina por primera vez. La Academia igualó sin goles durante los noventa minutos reglamentarios.",
-        "visual_subject": "Racing",
-        "personas": [],
-        "clubes": [
-          "Racing",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeonas",
-          "Copa Libertadores Femenina"
-        ],
-        "ciudad": [
-          "Quilmes"
-        ]
-      }
-    },
     "47c882809c1cd611e44e0cc9": {
       "at": 1797725070,
       "provider": "cloudflare",
@@ -4821,6 +4803,24 @@
         ],
         "competicion": "WTGL SoFi Cup",
         "ciudad": ""
+      }
+    },
+    "aefc94235d69c398b086a5fc": {
+      "at": 1797950063,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca renueva contrato a jugador importante para 2027 según el Vasco",
+        "caption": "Boca renovó el contrato de un jugador que el Vasco considera importante para 2027, informó Olé Argentina. El plantel xeneize toma forma en el receso, sin revelar quién es el futbolista ni cuánto cobrará. El acuerdo no detalla el monto ni la duración exacta del nuevo vínculo.",
+        "visual_subject": "",
+        "personas": [
+          "el Vasco"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
