@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 32,
-      "success": 18,
+      "attempts": 34,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -23,7 +23,8 @@
         6294,
         3042,
         3610,
-        2374
+        2374,
+        3591
       ],
       "quality": [
         100,
@@ -43,13 +44,14 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 1,
       "failures": 3,
       "latencies_ms": [
@@ -58,7 +60,7 @@
       "quality": [
         85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
@@ -100,7 +102,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -132,6 +133,7 @@
         "rej",
         "err",
         "err",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 3,
@@ -185,8 +187,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -224,7 +224,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -317,27 +319,6 @@
     }
   },
   "cache": {
-    "303c819ab33dd85bee81670a": {
-      "at": 1797690571,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Muller y ex Boca coronan a Vancouver Whitecaps en MLS",
-        "caption": "Muller y el ex Boca guiaron al Vancouver Whitecaps a su primer título de la MLS. El equipo venció a New England Revolution en la final, convirtiéndose en el segundo club canadiense en alzarse con el trofeo, según informó Olé Argentina.",
-        "visual_subject": "Muller",
-        "personas": [
-          "Muller"
-        ],
-        "clubes": [
-          "Vancouver Whitecaps",
-          "New England Revolution"
-        ],
-        "competicion": [
-          "MLS"
-        ],
-        "ciudad": []
-      }
-    },
     "9c755819c869adebbd247c5e": {
       "at": 1797692619,
       "provider": "groq",
@@ -4840,6 +4821,38 @@
           "Santos"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "3357a50fd46337e2041f2a96": {
+      "at": 1797918521,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Aston Villa cambia cuatro titulares",
+        "caption": "Aston Villa hace cuatro cambios en su equipo luego de golear 6-0 a Coventry City. Alysson, Pau Torres, Matty Cash y João Gomes entran en la alineación titular. Tyrone Mings e Ibrahim Mbaye pasan al banco, mientras que Victor Lindelöf y Leon Goretzka no están en el equipo. El partido es contra Chelsea en la Premier League.",
+        "visual_subject": "",
+        "personas": [
+          "Alysson",
+          "Pau Torres",
+          "Matty Cash",
+          "João Gomes",
+          "Tyrone Mings",
+          "Ibrahim Mbaye",
+          "Victor Lindelöf",
+          "Leon Goretzka",
+          "David James",
+          "Roberto Di Matteo",
+          "David Lacey"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea",
+          "Coventry City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
