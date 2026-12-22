@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 10,
+      "attempts": 39,
+      "success": 11,
       "failures": 3,
       "latencies_ms": [
         2732,
@@ -80,7 +80,8 @@
         2432,
         1450,
         1769,
-        2214
+        2214,
+        3177
       ],
       "quality": [
         85,
@@ -92,7 +93,8 @@
         100,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 25,
       "last_error": "content_rejected",
@@ -135,7 +137,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "err",
@@ -174,6 +175,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -359,29 +361,6 @@
     }
   },
   "cache": {
-    "d1b5964a9cff98119675af8b": {
-      "at": 1797724921,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nico Paz igualó ante Milan",
-        "caption": "Nico Paz marcó el gol del empate 1-1 en San Siro, suma 22 goles en la temporada con el Como y otros cinco con la Selección Argentina. El argentino sigue destacándose en la Serie A.",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz"
-        ],
-        "clubes": [
-          "Como",
-          "Milan"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": [
-          "San Siro"
-        ]
-      }
-    },
     "e7f4ae3317fa6d636dd67444": {
       "at": 1797724924,
       "provider": "cloudflare",
@@ -4811,6 +4790,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "7e4a1e6485751733e038d432": {
+      "at": 1797946079,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Juan Peinipil defiende a Mauro ante amenazas de la hinchada de Colón",
+        "caption": "Juan Peinipil, futbolista de Deportivo Madryn, defendió a su primo Mauro, defensor de Colón, ante las amenazas de la hinchada colonicista por su expulsión en la final del Reducido de Primera Nacional. Peinipil afirmó que Mauro “ha dejado la vida en cada partido” y criticó la decisión que le impide volver a Santa Fe, avivando la polémica entre la dirigencia y la afición. Los hinchas de Colón, indignados, pidieron sanciones más duras contra el árbitro.",
+        "visual_subject": "Juan Peinipil",
+        "personas": [
+          "Juan Peinipil",
+          "Mauro"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Colón"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": [
+          "Santa Fe"
+        ]
       }
     }
   }
