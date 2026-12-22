@@ -67,7 +67,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
+      "attempts": 36,
       "success": 9,
       "failures": 3,
       "latencies_ms": [
@@ -92,23 +92,25 @@
         85,
         85
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
     "gemini": {
-      "attempts": 10,
-      "success": 3,
+      "attempts": 11,
+      "success": 4,
       "failures": 6,
       "latencies_ms": [
         1070,
         971,
-        1055
+        1055,
+        1446
       ],
       "quality": [
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "invalid_output",
@@ -125,11 +127,10 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "rej",
@@ -168,7 +169,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -176,7 +178,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -214,9 +215,10 @@
         "err",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -353,27 +355,6 @@
     }
   },
   "cache": {
-    "95d6544e8cd12f56f4a3cf3b": {
-      "at": 1797721409,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Batacazo de Madryn: venció 3-2 a Colón y subió",
-        "caption": "Deportivo Madryn, con Nazareno Solís como figura, superó 3-2 a Colón y debutó en la Liga Profesional. Aprovechó el hombre de más en el segundo tiempo y el gol de la victoria encendió la euforia de la hinchada.",
-        "visual_subject": "Nazareno Solís",
-        "personas": [
-          "Nazareno Solís"
-        ],
-        "clubes": [
-          "Deportivo Madryn",
-          "Colón"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
     "21b67b90497db67a1eb776f6": {
       "at": 1797724909,
       "provider": "cloudflare",
@@ -4830,6 +4811,26 @@
         "ciudad": [
           "Núñez"
         ]
+      }
+    },
+    "d7656d136199311c81b7fe28": {
+      "at": 1797942596,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Bobby Marks incluye a Luka Doncic y LeBron James en su equipo",
+        "caption": "Bobby Marks armó un plantel de 15 jugadores que rinden muy por encima de sus contratos actuales en la NBA. Luka Doncic y LeBron James encabezan esta selección basada estrictamente en la relación entre su nivel de juego y el salario percibido. El análisis destaca a las figuras que ofrecen el mayor valor económico para sus franquicias en la temporada. La lista busca identificar a los deportistas que superan ampliamente las expectativas financieras de sus acuerdos vigentes.",
+        "visual_subject": "Luka Doncic",
+        "personas": [
+          "Bobby Marks",
+          "Luka Doncic",
+          "LeBron James"
+        ],
+        "clubes": [
+          "NBA"
+        ],
+        "competicion": "NBA",
+        "ciudad": ""
       }
     }
   }
