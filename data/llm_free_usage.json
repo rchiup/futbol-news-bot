@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 6,
+      "attempts": 31,
+      "success": 7,
       "failures": 3,
       "latencies_ms": [
         2732,
@@ -76,7 +76,8 @@
         2482,
         1647,
         1700,
-        1752
+        1752,
+        2432
       ],
       "quality": [
         85,
@@ -84,23 +85,26 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
     "gemini": {
-      "attempts": 7,
-      "success": 2,
+      "attempts": 8,
+      "success": 3,
       "failures": 4,
       "latencies_ms": [
         1070,
-        971
+        971,
+        1055
       ],
       "quality": [
         85,
-        85
+        85,
+        100
       ],
       "rejections": 1,
       "last_error": "http_503",
@@ -117,13 +121,11 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -160,14 +162,15 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -206,10 +209,11 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797940772
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -345,55 +349,6 @@
     }
   },
   "cache": {
-    "72278b756c9fceba2a623100": {
-      "at": 1797711093,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Demichelis triunfa y le da 2-0 a Dortmund",
-        "caption": "Demichelis, técnico del Leipzig, dirigió la victoria 2-0 sobre el Borussia Dortmund en la Bundesliga. El conjunto de \"Micho\" cerró 2026 con tres puntos, mientras el Dortmund llegaba como líder del torneo, avivando la pelea por el título.",
-        "visual_subject": "Demichelis",
-        "personas": [
-          "Demichelis"
-        ],
-        "clubes": [
-          "Leipzig",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Leipzig",
-          "Dortmund"
-        ]
-      }
-    },
-    "893326e0540b5beeed6f51bf": {
-      "at": 1797713077,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Gimnasia de CR sigue de racha tras vencer 94-73 a Olímpico",
-        "caption": "Gimnasia de CR batió 94-73 a Olímpico en La Banda y sumó su tercer triunfo consecutivo. El campeón mantuvo la racha mientras Instituto, Oberá, Regatas y Racing de Chivilcoy también ganaron, reforzando su posición en la Liga Nacional.",
-        "visual_subject": "Gimnasia de CR",
-        "personas": [],
-        "clubes": [
-          "Gimnasia de CR",
-          "Olímpico",
-          "Instituto",
-          "Oberá",
-          "Regatas",
-          "Racing de Chivilcoy"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": [
-          "La Banda"
-        ]
-      }
-    },
     "2887a11db3da6f431ea48d02": {
       "at": 1797715771,
       "provider": "groq",
@@ -4821,6 +4776,59 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "d904e0947478e3c5f40268bb": {
+      "at": 1797941059,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca y River reviven la historia de su primera final de 1976",
+        "caption": "Boca venció 1-0 a River en la final de 1976 disputada en la cancha de Racing con un recordado tiro libre de Rubén Suñé. Aquel encuentro fue el único cruce definitorio entre ambos durante 104 años. En 2027 se jugarán dos nuevas finales.",
+        "visual_subject": "Rubén Suñé",
+        "personas": [
+          "Rubén Suñé"
+        ],
+        "clubes": [
+          "Boca",
+          "River",
+          "Racing"
+        ],
+        "competicion": "Finales",
+        "ciudad": "Avellaneda"
+      }
+    },
+    "8e920addb34549338db32f57": {
+      "at": 1797941061,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nick Cushing asume el mando de Arsenal Women y genera debate",
+        "caption": "Nick Cushing es el nuevo entrenador del Arsenal femenino, llega tras su paso por Manchester City. La hinchada se pregunta si podrá devolver al club a la lucha por títulos locales, tras una temporada irregular. Mientras tanto, Tottenham Women anotó su primera victoria histórica contra Manchester United, rompiendo una sequía de derrotas.",
+        "visual_subject": "Nick Cushing",
+        "personas": [
+          "Nick Cushing",
+          "Faye Carruthers",
+          "Sophie Downey",
+          "Ayisha Gulati",
+          "Sonia Bompastor"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Tottenham",
+          "Manchester United",
+          "Chelsea",
+          "Manchester City",
+          "Everton",
+          "Birmingham",
+          "West Ham",
+          "London City Lionesses",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "WSL"
+        ],
+        "ciudad": ""
       }
     }
   }
