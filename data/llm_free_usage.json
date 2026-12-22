@@ -67,7 +67,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 6,
       "failures": 3,
       "latencies_ms": [
@@ -86,14 +86,14 @@
         85,
         85
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
     "gemini": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 2,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         1070,
         971
@@ -103,16 +103,16 @@
         85
       ],
       "rejections": 1,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1797908629
+      "last_error": "http_503",
+      "blocked_until_utc": 1797940772
     },
     "openrouter": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 0,
       "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908532
     }
@@ -121,7 +121,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -157,6 +156,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -168,7 +168,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -204,12 +203,13 @@
         "ok",
         "rej",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797908629
+      "consecutive_errors": 4,
+      "open_until_utc": 1797940772
     },
     "cloudflare": {
       "recent": [
@@ -259,7 +259,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "err",
         "rej",
@@ -297,6 +296,7 @@
         "rej",
         "err",
         "err",
+        "rej",
         "rej",
         "rej"
       ],
