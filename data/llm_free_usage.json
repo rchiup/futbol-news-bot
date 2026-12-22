@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
-      "success": 11,
+      "attempts": 52,
+      "success": 12,
       "failures": 9,
       "latencies_ms": [
         2732,
@@ -81,7 +81,8 @@
         1450,
         1769,
         2214,
-        3177
+        3177,
+        1634
       ],
       "quality": [
         85,
@@ -94,10 +95,11 @@
         85,
         85,
         100,
+        85,
         85
       ],
-      "rejections": 30,
-      "last_error": "http_429",
+      "rejections": 31,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797958769
     },
     "gemini": {
@@ -147,15 +149,13 @@
       "blocked_until_utc": 1797959765
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -190,10 +190,12 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1797958769
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -375,29 +377,6 @@
     }
   },
   "cache": {
-    "9620cad99efaf6dc6486c5fe": {
-      "at": 1797725087,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola considera merecida la victoria de Liverpool",
-        "caption": "Andoni Iraola valoró la victoria de su equipo Liverpool por 2-1 sobre Tottenham en un partido intenso en Anfield, calificándolo de abierto y entretenido, según informa la BBC Sport. La victoria se produjo en un encuentro de alto nivel, destacó el técnico.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Anfield"
-        ]
-      }
-    },
     "9abf88922602c6f9ebadf836": {
       "at": 1797725096,
       "provider": "cloudflare",
@@ -4810,6 +4789,26 @@
         "competicion": [
           "Liga Nacional"
         ],
+        "ciudad": []
+      }
+    },
+    "bd67b8989cee55c2b3761580": {
+      "at": 1797958911,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mauro Icardi podría fichar por Independiente, según la nueva dirigencia",
+        "caption": "Mauro Icardi, delantero de 33 años que salió del Galatasaray, tiene su pase en poder y estaría cerca de ser presentado a la nueva dirigencia del Rojo, encabezada por Luciano Nakis. Según informó Perfil Deportes, la directiva ya habría recibido los papeles y habría intercambiado guiños en redes sociales. De concretarse, sería la primera vez que el ex delantero europeo juega en el fútbol local, lo que avivaría la disputa por la delantera del club.",
+        "visual_subject": "Mauro Icardi",
+        "personas": [
+          "Mauro Icardi",
+          "Luciano Nakis"
+        ],
+        "clubes": [
+          "Independiente",
+          "Galatasaray"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
