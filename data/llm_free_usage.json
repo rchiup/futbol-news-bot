@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
-      "success": 14,
+      "attempts": 29,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -19,7 +19,8 @@
         2423,
         5402,
         4058,
-        2660
+        2660,
+        6294
       ],
       "quality": [
         100,
@@ -35,6 +36,7 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 14,
@@ -179,7 +181,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -216,7 +217,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -309,30 +311,6 @@
     }
   },
   "cache": {
-    "536fc10d3cea0d84213938d6": {
-      "at": 1797682919,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Warnock elogia a Lewis Hall y lo prefiere a Kerkez en Liverpool",
-        "caption": "Warnock, ex Liverpool, dice que Lewis Hall supera a Kerkez por consistencia en Newcastle. También advirtió que Kerkez presiona hasta derribar oponentes y necesita ser más tranquilo en los duelos.",
-        "visual_subject": "Lewis Hall",
-        "personas": [
-          "Stephen Warnock",
-          "Lewis Hall",
-          "Milos Kerkez"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Liverpool",
-          "Newcastle"
-        ]
-      }
-    },
     "2863df9f61705ead823cf5a0": {
       "at": 1797687980,
       "provider": "groq",
@@ -4848,6 +4826,29 @@
           "Boca"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "69e62257020d2bdd5ea6b2b4": {
+      "at": 1797911867,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Klay Thompson alcanza 3000 triples",
+        "caption": "Klay Thompson anotó su triple 3000 en carrera el lunes por la noche, uniéndose a Stephen Curry y James Harden en la lista de jugadores con 3000 triples. Thompson logró este hito con los Warriors. Es el tercer jugador en la historia de la NBA en alcanzar esta cifra.",
+        "visual_subject": "Klay Thompson",
+        "personas": [
+          "Klay Thompson",
+          "Stephen Curry",
+          "James Harden"
+        ],
+        "clubes": [
+          "Warriors",
+          "Cavs"
+        ],
+        "competicion": [
+          "NBA"
+        ],
         "ciudad": []
       }
     }
