@@ -1,191 +1,65 @@
 {
-  "date_utc": "2026-12-21",
+  "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 47,
+      "attempts": 8,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        2436,
-        3637,
-        4003,
-        3452,
-        2650,
-        3243,
-        2533,
-        2200,
-        2677,
-        2172,
-        3949,
-        4008,
-        4046,
-        3953,
-        4257,
-        2772,
-        5855,
-        3066,
-        2835,
-        3613,
-        2290,
-        3162,
-        3638,
-        2453,
-        3418,
-        2496,
-        3477,
-        2309,
-        3468,
-        2974
+        3399,
+        4073,
+        3945
       ],
       "quality": [
         100,
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
+        85
       ],
-      "rejections": 13,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
-    "gemini": {
-      "attempts": 20,
-      "success": 8,
-      "failures": 9,
-      "latencies_ms": [
-        818,
-        858,
-        840,
-        5696,
-        2831,
-        1493,
-        992,
-        4336
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 3,
-      "last_error": "http_503",
-      "blocked_until_utc": 1797868538
-    },
     "groq": {
-      "attempts": 89,
-      "success": 17,
-      "failures": 6,
+      "attempts": 2,
+      "success": 1,
+      "failures": 1,
       "latencies_ms": [
-        2345,
-        2042,
-        2380,
-        2132,
-        1849,
-        3015,
-        2954,
-        3311,
-        1555,
-        1483,
-        1745,
-        1409,
-        2126,
-        1972,
-        1183,
-        1754,
-        1443
+        2732
       ],
       "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
+        85
       ],
-      "rejections": 66,
+      "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1797884065
+      "blocked_until_utc": 1797907501
     },
-    "openrouter": {
-      "attempts": 17,
-      "success": 3,
-      "failures": 8,
+    "gemini": {
+      "attempts": 4,
+      "success": 2,
+      "failures": 1,
       "latencies_ms": [
-        153926,
-        140833,
-        407629
+        1070,
+        971
       ],
       "quality": [
-        100,
-        100,
-        100
+        85,
+        85
       ],
-      "rejections": 6,
-      "last_error": "content_rejected",
+      "rejections": 1,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
-    "nvidia": {
+    "openrouter": {
       "attempts": 1,
       "success": 0,
       "failures": 1,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1797838847
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -203,8 +77,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -228,19 +100,17 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797884065
+      "consecutive_errors": 1,
+      "open_until_utc": 1797907501
     },
     "gemini": {
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -274,21 +144,17 @@
         "ok",
         "err",
         "err",
+        "err",
+        "ok",
+        "rej",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797868538
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -318,6 +184,14 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
         "ok",
         "ok",
         "rej"
@@ -328,7 +202,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "ok",
@@ -366,9 +239,10 @@
         "rej",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -413,130 +287,6 @@
     }
   },
   "cache": {
-    "f25278192e1734ae11fd4116": {
-      "at": 1797647322,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River festeja antes de la final y la hinchada exige a Tagliafico",
-        "caption": "River llegó a Córdoba para la final y la hinchada pidió a Tagliafico. El plantel de Ponzio viajó con 28 jugadores, incluido Montiel, mientras los fanáticos aprueban la llegada del lateral para 2027.",
-        "visual_subject": "Nicolás Tagliafico",
-        "personas": [
-          "Leonardo Ponzio",
-          "Gonzalo Montiel",
-          "Nicolás Tagliafico"
-        ],
-        "clubes": [
-          "River Plate",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
-    "1c71d51bb22e3de8cd6f3e86": {
-      "at": 1797647611,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Vincent Kompany destaca el cierre de año de Bayern Munich tras dificultades",
-        "caption": "Vincent Kompany aseguró que Bayern Munich merecía terminar el año con una victoria tras superar semanas de irregularidad en su rendimiento. El DT calificó el balance anual como sobresaliente pese a los altibajos que marcaron el último tramo del calendario.",
-        "visual_subject": "Vincent Kompany",
-        "personas": [
-          "Vincent Kompany"
-        ],
-        "clubes": [
-          "Bayern Munich"
-        ],
-        "competicion": "Bundesliga",
-        "ciudad": "Munich"
-      }
-    },
-    "a54da745ff2dd591449243a5": {
-      "at": 1797647764,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Franco Colapinto visitó el Parque Sarmiento antes del evento de Tevez",
-        "caption": "Franco Colapinto aprovechó su llegada a Buenos Aires para practicar deportes en el Parque Sarmiento y recibir un obsequio especial. El piloto de Fórmula 1 se prepara para asistir al partido despedida de Carlos Tevez en la capital argentina.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Carlos Tevez"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "b3a662a01ab3799716e5ed92": {
-      "at": 1797647766,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Franco Colapinto reconoce a Fernando Belasteguín como su máximo ídolo deportivo",
-        "caption": "Franco Colapinto destacó la trayectoria de Fernando Belasteguín, el ex número uno del pádel mundial, calificándolo como uno de los ídolos más grandes del deporte argentino. El piloto también confirmó que se encontrará con Lionel Messi en La Bombonera.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Fernando Belasteguín",
-          "Carlos Tevez",
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": "F1",
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "803a5520f7bc37b538e0a306": {
-      "at": 1797650845,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Lucas Beltrán y Lucas Zelarayán calientan la final del Trofeo de Campeones",
-        "caption": "Lucas Beltrán destacó la motivación de enfrentar a Boca en la definición, mientras que Lucas Zelarayán resaltó la jerarquía del plantel de Belgrano. Ambos delanteros marcaron las diferencias respecto a la histórica final del torneo Apertura.",
-        "visual_subject": "Lucas Beltrán",
-        "personas": [
-          "Lucas Beltrán",
-          "Lucas Zelarayán"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano",
-          "Boca"
-        ],
-        "competicion": "Trofeo de Campeones",
-        "ciudad": "Córdoba"
-      }
-    },
-    "01e79aae3ba13865f25f5eb8": {
-      "at": 1797660477,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Federico Almerares recuerda su llegada a Belgrano tras el descenso de River",
-        "caption": "Federico Almerares repasó su etapa en el Pirata luego de la histórica Promoción de 2011 ante River. El delantero, surgido en el Millonario, también destacó sus inicios compartiendo concentración con Lionel Messi en las selecciones juveniles.",
-        "visual_subject": "Federico Almerares",
-        "personas": [
-          "Federico Almerares",
-          "Lionel Messi"
-        ],
-        "clubes": [
-          "River Plate",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Promoción"
-        ],
-        "ciudad": [
-          "Mar del Plata"
-        ]
-      }
-    },
     "555e5a8751b111537131ad58": {
       "at": 1797664406,
       "provider": "gemini",
@@ -4915,6 +4665,158 @@
         ],
         "competicion": "Premier League",
         "ciudad": []
+      }
+    },
+    "77d7e29539e596a5e206b329": {
+      "at": 1797907377,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de Dibu Martínez: abucheado por Aston Villa tras llamarla cementerio",
+        "caption": "Dibu Martínez, arquero de la selección argentina, recibió dos goles en la derrota 2-0 de Chelsea ante Aston Villa en Stamford Bridge. Los hinchas de Villa lo abuchearon cada vez que salió al campo tras sus declaraciones llamando a Birmingham “cementerio” por su clima. El episodio corta la racha positiva del plantel, que había vencido a Liverpool y empatado con Manchester City. El técnico de Chelsea aún no ha comentado la situación.",
+        "visual_subject": "Dibu Martínez",
+        "personas": [
+          "Dibu Martínez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Birmingham"
+        ]
+      }
+    },
+    "1df7127506fdd2ee0efc8995": {
+      "at": 1797907382,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mauro Icardi fue ofrecido a Independiente para el próximo mercado",
+        "caption": "El delantero Mauro Icardi, actualmente agente libre tras finalizar su vínculo con Galatasaray, fue ofrecido a Independiente. La gestión fue reportada por los periodistas Cristian Pagliaro y Damián Iribarren en un contexto de renovación institucional. La llegada del punta de 33 años presenta obstáculos económicos significativos para el club de Avellaneda. Independiente busca refuerzos bajo la nueva gestión de Luciano Nakis y el flamante DT Gustavo Álvarez, enfocándose exclusivamente en el ámbito local tras no clasificar a copas internacionales.",
+        "visual_subject": "Mauro Icardi",
+        "personas": [
+          "Mauro Icardi",
+          "Luciano Nakis",
+          "Gustavo Álvarez",
+          "Sergio Agüero",
+          "Nicolás Tagliafico",
+          "Cristian Pagliaro",
+          "Damián Iribarren"
+        ],
+        "clubes": [
+          "Independiente",
+          "Galatasaray",
+          "River Plate"
+        ],
+        "competicion": "Liga Profesional de Fútbol",
+        "ciudad": "Avellaneda"
+      }
+    },
+    "59ba3750953ade7f8b6272f7": {
+      "at": 1797907389,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Echeverri brilla en el Benfica",
+        "caption": "Claudio Echeverri anotó el cuarto tanto del Benfica en la goleada 5-2 ante Río Ave. El mediocampista argentino recibió un centro y definió a ras del suelo. Con este gol, Echeverri se afirma en el equipo portugués y crece el interés para la compra de su pase.",
+        "visual_subject": "Claudio Echeverri",
+        "personas": [
+          "Claudio Echeverri",
+          "Vangelis Pavlidis",
+          "Marco Silva",
+          "Gianluca Prestianni",
+          "Tamble Monteiro",
+          "Alexander Bah",
+          "Georgiy Sudakov",
+          "Malik Sellouki"
+        ],
+        "clubes": [
+          "Benfica",
+          "River Plate",
+          "Río Ave",
+          "Porto"
+        ],
+        "competicion": [
+          "Primeira Liga"
+        ],
+        "ciudad": [
+          "Vila do Conde"
+        ]
+      }
+    },
+    "60272252280df14cf09e8f59": {
+      "at": 1797907395,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Claudio Echeverri brilla en la goleada de Benfica ante Rio Ave",
+        "caption": "Claudio Echeverri marcó el cuarto tanto en el 5-2 de Benfica frente a Rio Ave por la fecha 15 de la Primeira Liga. El mediocampista también participó en la jugada del primer gol tras ejecutar un tiro de esquina que terminó en el tanto de Alexander Bah. Con este resultado, el equipo se mantiene firme en la pelea por el título del torneo portugués tras revertir un marcador adverso.",
+        "visual_subject": "Claudio Echeverri",
+        "personas": [
+          "Claudio Echeverri",
+          "Vangelis Pavlidis",
+          "João Tomé",
+          "Ennio van der Gouw",
+          "Tomás Araújo",
+          "Alexander Bah"
+        ],
+        "clubes": [
+          "Benfica",
+          "Rio Ave"
+        ],
+        "competicion": "Primeira Liga",
+        "ciudad": "Vila do Conde"
+      }
+    },
+    "51c609165b68e60900ba5dd0": {
+      "at": 1797907399,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "CONMEBOL redefine derechos de Libertadores",
+        "caption": "La CONMEBOL definió el reparto de derechos televisivos para 2027-2030. Warner Bros. Discovery se sumará a ESPN para transmitir la Copa Libertadores, con HBO Max y una alternativa gratuita en YouTube. Quedan detalles por confirmar para Argentina.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "efd86b0233661176ba010ab3": {
+      "at": 1797907403,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Indiana Fernández se suma como ayudante a la selección argentina",
+        "caption": "Indiana Fernández cerró su etapa en Banfield después de siete años y ahora se une al cuerpo técnico de la selección argentina femenina, dirigido por Germán Portanova. Su incorporación se da luego de que la FIFA aprobara la normativa de presencia obligatoria de mujeres en los cuerpos técnicos. La selección argentina femenina integrará el grupo C en el Mundial de Brasil 2027 junto con España, Australia y Malaui.",
+        "visual_subject": "Indiana Fernández",
+        "personas": [
+          "Indiana Fernández",
+          "Germán Portanova",
+          "Micaela Sandoval",
+          "Ezequiel Eche Vidal"
+        ],
+        "clubes": [
+          "Banfield",
+          "Huracán",
+          "UAI Urquiza"
+        ],
+        "competicion": [
+          "Torneo Clausura Femenino 2026",
+          "Mundial de Brasil 2027"
+        ],
+        "ciudad": [
+          "Río de Janeiro"
+        ]
       }
     }
   }
