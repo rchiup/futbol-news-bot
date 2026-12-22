@@ -2,7 +2,7 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
+      "attempts": 37,
       "success": 19,
       "failures": 0,
       "latencies_ms": [
@@ -47,20 +47,22 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 1,
+      "attempts": 12,
+      "success": 2,
       "failures": 3,
       "latencies_ms": [
-        2732
+        2732,
+        2555
       ],
       "quality": [
+        85,
         85
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797908804
     },
@@ -91,7 +93,7 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -99,8 +101,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -134,10 +134,12 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1797908804
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -189,8 +191,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -225,6 +225,8 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
         "rej",
         "rej"
       ],
@@ -319,22 +321,6 @@
     }
   },
   "cache": {
-    "9c755819c869adebbd247c5e": {
-      "at": 1797692619,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca lanza IA 'Bostero' para atender a socios",
-        "caption": "Boca anunció en sus redes oficiales la puesta en marcha de la inteligencia artificial 'Bostero', un asistente virtual que responderá consultas de todos los socios del club. La medida, divulgada por Olé Argentina, busca modernizar la atención al hincha y centralizar la información.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": ""
-      }
-    },
     "d8be7d83698e788fc137b2cf": {
       "at": 1797692985,
       "provider": "groq",
@@ -4852,6 +4838,31 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "322519c3c317e0db0a4b5152": {
+      "at": 1797921713,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Leonardo Ponzio contradice al presidente y apunta a bajas",
+        "caption": "Leonardo Ponzio, DT de River Plate, dijo que la prioridad es mantener la base del plantel tras el Clausura. El presidente Stéfano Di Carlo señaló que el mercado será cualitativo y habrá correcciones en dos o tres puestos. Estas decisiones definirán el plantel que River presentará en la Copa Libertadores 2027 y en el próximo mercado de pases. Ponzio dejó clara su intención de no desprenderse de jóvenes como Santiago Espíndola y Tobías Andrada.",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio",
+          "Stéfano Di Carlo",
+          "Santiago Espíndola",
+          "Tobías Andrada"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Trofeo de Campeones",
+          "Torneo Clausura",
+          "Copa Libertadores"
         ],
         "ciudad": []
       }
