@@ -67,9 +67,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 60,
-      "success": 13,
-      "failures": 12,
+      "attempts": 62,
+      "success": 14,
+      "failures": 13,
       "latencies_ms": [
         2732,
         2555,
@@ -83,7 +83,8 @@
         2214,
         3177,
         1634,
-        1586
+        1586,
+        2029
       ],
       "quality": [
         85,
@@ -98,11 +99,12 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 35,
       "last_error": "http_429",
-      "blocked_until_utc": 1797964078
+      "blocked_until_utc": 1797965264
     },
     "gemini": {
       "attempts": 20,
@@ -155,8 +157,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -194,10 +194,12 @@
         "err",
         "rej",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1797964078
+      "consecutive_errors": 1,
+      "open_until_utc": 1797965264
     },
     "gemini": {
       "recent": [
@@ -379,28 +381,6 @@
     }
   },
   "cache": {
-    "11bc5f845a1d12631454a0bc": {
-      "at": 1797725202,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Raphinha anota dos goles tempranos",
-        "caption": "Raphinha marcó dos goles en cinco minutos para que Barcelona goleara 3-0 a Real Sociedad en LaLiga. A pesar de la tarjeta roja de Martín, el equipo catalán se llevó la victoria.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha",
-          "Martín"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Real Sociedad"
-        ],
-        "competicion": [
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "6996b9f8f3a9c730528845ec": {
       "at": 1797725205,
       "provider": "cloudflare",
@@ -4815,6 +4795,26 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "bdb685c54670ee1156a76c48": {
+      "at": 1797964187,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Falleció Alberto Poletti, arquero campeón del mundo con Estudiantes",
+        "caption": "Alberto Poletti, el “Flaco” de 80 años, falleció este lunes. Fue el arquero titular del Estudiantes de La Plata que, bajo Zubeldía, ganó la Copa Intercontinental en Old Trafford y sumó seis títulos en los años 60. Se retiró a los 27 por lesiones, pero su figura sigue siendo un símbolo del fútbol argentino.",
+        "visual_subject": "Alberto Poletti",
+        "personas": [
+          "Alberto Poletti"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata"
+        ],
+        "competicion": [
+          "Copa Intercontinental"
+        ],
+        "ciudad": []
       }
     }
   }
