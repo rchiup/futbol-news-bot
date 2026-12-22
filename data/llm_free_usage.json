@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 12,
+      "attempts": 26,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -17,7 +17,8 @@
         2926,
         8497,
         2423,
-        5402
+        5402,
+        4058
       ],
       "quality": [
         100,
@@ -31,9 +32,10 @@
         100,
         100,
         100,
+        85,
         85
       ],
-      "rejections": 11,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -67,13 +69,13 @@
       "blocked_until_utc": 1797908629
     },
     "openrouter": {
-      "attempts": 2,
+      "attempts": 4,
       "success": 0,
       "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 0,
-      "last_error": "invalid_output",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797908532
     }
   },
@@ -174,9 +176,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -212,15 +211,16 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
-        "rej",
         "ok",
         "err",
         "err",
@@ -258,7 +258,9 @@
         "rej",
         "rej",
         "err",
-        "err"
+        "err",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1797908532
@@ -305,32 +307,6 @@
     }
   },
   "cache": {
-    "9aa77eafc28f3949d54124fb": {
-      "at": 1797681113,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Matthias Jaissle define si Newcastle repite el 4-3-3 o vuelve al 4-2-3-1",
-        "caption": "Matthias Jaissle tiene un dilema en Newcastle: repetir el 4-3-3 que funcionó de maravilla en la victoria en Ipswich o volver a su 4-2-3-1 habitual. El mismo once que ganó en Ipswich lo repite Matthias Jaissle, así que la incógnita es puramente el esquema, mientras Brentford mete una sola modificación: Kristoffer Ajer vuelve tras lesión y Yehor Yarmolyuk queda al banco después de salir con un golpe en Craven Cottage. Brentford y Newcastle se enfrentan desde las 12.30 GMT en la Premier.",
-        "visual_subject": "Matthias Jaissle",
-        "personas": [
-          "Matthias Jaissle",
-          "Keith Andrews",
-          "Kristoffer Ajer",
-          "Yehor Yarmolyuk"
-        ],
-        "clubes": [
-          "Brentford",
-          "Newcastle United",
-          "Fulham",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "0b7ef1fa86a5686af3e460f4": {
       "at": 1797682472,
       "provider": "openrouter",
@@ -4846,6 +4822,33 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "90fad66f69be2b558a3a7f8c": {
+      "at": 1797908699,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ollie Watkins descarta unirse a Manchester United",
+        "caption": "Ollie Watkins, delantero de Al-Hilal, ha expresado que no tiene interés en unirse a Manchester United en el mercado de pases de enero. A pesar de que Manchester United y Tottenham Hotspur han mostrado interés en él, Watkins ha afirmado que es feliz en Al-Hilal y no desea regresar a la Premier League. Watkins ha anotado 16 goles en 18 partidos con Al-Hilal después de unirse al club en agosto.",
+        "visual_subject": "Ollie Watkins",
+        "personas": [
+          "Ollie Watkins",
+          "Mauricio Pochettino",
+          "Ben Jacobs",
+          "Gary Neville",
+          "Rooney"
+        ],
+        "clubes": [
+          "Al-Hilal",
+          "Manchester United",
+          "Tottenham Hotspur",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
