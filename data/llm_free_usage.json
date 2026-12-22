@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 12,
+      "attempts": 56,
+      "success": 13,
       "failures": 10,
       "latencies_ms": [
         2732,
@@ -82,7 +82,8 @@
         1769,
         2214,
         3177,
-        1634
+        1634,
+        1586
       ],
       "quality": [
         85,
@@ -96,10 +97,11 @@
         85,
         100,
         85,
+        85,
         85
       ],
-      "rejections": 32,
-      "last_error": "http_429",
+      "rejections": 33,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797959736
     },
     "gemini": {
@@ -129,9 +131,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 23,
+      "attempts": 24,
       "success": 4,
-      "failures": 11,
+      "failures": 12,
       "latencies_ms": [
         238429,
         95030,
@@ -146,15 +148,13 @@
       ],
       "rejections": 8,
       "last_error": "http_429",
-      "blocked_until_utc": 1797959765
+      "blocked_until_utc": 1797964713
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -192,10 +192,12 @@
         "ok",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1797959736
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -292,7 +294,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "err",
@@ -326,14 +327,15 @@
         "ok",
         "ok",
         "rej",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797959765
+      "consecutive_errors": 6,
+      "open_until_utc": 1797964713
     },
     "nvidia": {
       "recent": [
@@ -377,23 +379,6 @@
     }
   },
   "cache": {
-    "9abf88922602c6f9ebadf836": {
-      "at": 1797725096,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Spurs reclaman penal en derrota ante Liverpool",
-        "caption": "La derrota de Spurs ante Liverpool generó polémica por un posible penal no sancionado. Según BBC Sport, el equipo londinense debería haber sido beneficiado con un tiro libre directo, lo que cambia la perspectiva del partido. La no concesión del penal es el centro del debate",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Spurs",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "11bc5f845a1d12631454a0bc": {
       "at": 1797725202,
       "provider": "cloudflare",
@@ -4810,6 +4795,26 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "5c7cac3b5da2b0183bd24919": {
+      "at": 1797960872,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chiqui Tapia culpa a la Ciudad por impedir tres partidos simultáneos",
+        "caption": "Chiqui Tapia, presidente de la AFA, criticó a la Ciudad de Buenos Aires durante el sorteo del fixture de la Liga Profesional 2027 por no permitir tres partidos simultáneos con público visitante. El dirigente recordó que la administración de Jorge Macri promocionó al distrito como Capital Mundial del Deporte y cuestionó la falta de flexibilidad en la organización. La bronca del presidente reaviva el debate sobre la seguridad y la logística de los encuentros con hinchadas foráneas en la capital.",
+        "visual_subject": "Chiqui Tapia",
+        "personas": [
+          "Chiqui Tapia"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
