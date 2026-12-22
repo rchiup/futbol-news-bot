@@ -2,7 +2,7 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 51,
+      "attempts": 52,
       "success": 23,
       "failures": 0,
       "latencies_ms": [
@@ -55,25 +55,27 @@
         100,
         100
       ],
-      "rejections": 28,
+      "rejections": 29,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 5,
+      "attempts": 23,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         2732,
         2555,
         2482,
         1647,
-        1700
+        1700,
+        1752
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 14,
@@ -107,12 +109,11 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "ok",
@@ -150,6 +151,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -205,7 +207,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -242,7 +243,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -335,77 +337,6 @@
     }
   },
   "cache": {
-    "ab6b4659700d1888089e99ce": {
-      "at": 1797702702,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papelón de José Sá: su error da la victoria a Norwich",
-        "caption": "José Sá cometió un horror bajo los palos que dejó a Wolves sin salida. El arquero belga falló en una pelota parada, permitiendo a André Brooks y Jacob Wright marcar mientras el equipo de Philippe Clement jugó con diez hombres, y el error se convirtió en el punto de inflexión que rompió la racha invicta de 12 partidos de Wolves.",
-        "visual_subject": "José Sá",
-        "personas": [
-          "José Sá",
-          "Philippe Clement",
-          "André Brooks",
-          "Jacob Wright",
-          "Kenny McLean",
-          "Mathias Kvistgaarden",
-          "Rodrigo Gomes",
-          "Mark Robins",
-          "Largie Ramazani",
-          "Bosun Lawal",
-          "Tommy Conway",
-          "Kim Hellberg",
-          "John Mousinho",
-          "Scott Parker",
-          "Konstantinos Mavropanos",
-          "Josh Ajala",
-          "Alfie Devine",
-          "Graham Alexander",
-          "Cyle Larin",
-          "Gady Beyuku",
-          "Todd Cantwell",
-          "Issa Kaboré",
-          "Kieffer Moore",
-          "Ilias Chair",
-          "Alex Neil"
-        ],
-        "clubes": [
-          "Norwich",
-          "Wolves",
-          "Burnley",
-          "Stoke",
-          "Middlesbrough",
-          "Portsmouth",
-          "West Ham",
-          "Preston",
-          "Swansea",
-          "Southampton",
-          "Blackburn",
-          "Wrexham",
-          "QPR",
-          "Charlton",
-          "Millwall"
-        ],
-        "competicion": [
-          "Championship"
-        ],
-        "ciudad": [
-          "Norwich",
-          "Wolverhampton",
-          "Burnley",
-          "Stoke-on-Trent",
-          "Middlesbrough",
-          "Portsmouth",
-          "London",
-          "Preston",
-          "Swansea",
-          "Southampton",
-          "Blackburn",
-          "Wrexham"
-        ]
-      }
-    },
     "8e9fb64c32f6b7e30b5a2ed9": {
       "at": 1797705594,
       "provider": "groq",
@@ -4832,6 +4763,28 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "e15bf91f4464ca76777495d2": {
+      "at": 1797932360,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jason Cundy arremete contra Chelsea tras derrota 2-0 ante Aston Villa",
+        "caption": "Jason Cundy, exjugador del Chelsea, explotó en la Sports Bar tras la derrota 2-0 del conjunto ante Aston Villa. El exdefensor denunció que los Blues fueron ‘bulldiezados’ y ‘blandos’, tras los dos goles de primera mitad de Alysson. Aun con Villa a diez hombres por la segunda amarilla a Joao Gomes, el Chelsea no logró reaccionar y cayó al décimo puesto. El discurso de Cundy avivó la bronca de la hinchada y reavivó el debate sobre la falta de agresividad del plantel.",
+        "visual_subject": "Jason Cundy",
+        "personas": [
+          "Jason Cundy",
+          "Alysson",
+          "João Gomes",
+          "Jamie O’Hara"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "London"
       }
     }
   }
