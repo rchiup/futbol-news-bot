@@ -67,9 +67,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
+      "attempts": 41,
       "success": 11,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         2732,
         2555,
@@ -96,27 +96,31 @@
         100,
         85
       ],
-      "rejections": 25,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1797908804
+      "rejections": 26,
+      "last_error": "http_429",
+      "blocked_until_utc": 1797946928
     },
     "gemini": {
-      "attempts": 12,
-      "success": 5,
+      "attempts": 14,
+      "success": 7,
       "failures": 6,
       "latencies_ms": [
         1070,
         971,
         1055,
         1446,
-        1155
+        1155,
+        865,
+        1000
       ],
       "quality": [
         85,
         85,
         100,
         85,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 1,
       "last_error": "invalid_output",
@@ -133,13 +137,11 @@
       "blocked_until_utc": 1797908532
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -176,16 +178,16 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1797946928
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "err",
@@ -221,6 +223,8 @@
         "ok",
         "err",
         "err",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -361,43 +365,6 @@
     }
   },
   "cache": {
-    "e7f4ae3317fa6d636dd67444": {
-      "at": 1797724924,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Szappanos fue el héroe de Újpest",
-        "caption": "Peter Szappanos atajó un penal y convirtió un gol agónico en el clásico de Hungría ante el Ferencvaros. Fue la figura del partido según Olé Argentina.",
-        "visual_subject": "Peter Szappanos",
-        "personas": [
-          "Peter Szappanos"
-        ],
-        "clubes": [
-          "Újpest",
-          "Ferencvaros"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "d1fd09511693a7a7c7976385": {
-      "at": 1797724931,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Federico Coria se retira del tenis",
-        "caption": "Federico Coria, hermano menor del Mago, confirmó su retiro en Párense de Manos IV, y se despide en el challenger de Rosario. Su hermano fue finalista de Roland Garros y él llegó a ser top 50.",
-        "visual_subject": "Federico Coria",
-        "personas": [
-          "Federico Coria"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "139896f1cfd02349694cbf6d": {
       "at": 1797724940,
       "provider": "cloudflare",
@@ -4814,6 +4781,46 @@
         "ciudad": [
           "Santa Fe"
         ]
+      }
+    },
+    "df5cd9a5a81d496c0b4e9e1c": {
+      "at": 1797946172,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Unai Emery celebra el triunfo de Aston Villa ante Chelsea",
+        "caption": "Unai Emery calificó la victoria por 2-0 de Aston Villa sobre Chelsea como su regalo de Navidad anticipado. El entrenador destacó el resultado obtenido este lunes por la noche en Stamford Bridge. Con este triunfo, el equipo de Unai Emery encara con confianza el cargado calendario de partidos festivos en la Premier League.",
+        "visual_subject": "Unai Emery",
+        "personas": [
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "a63eb792385606f7b9e672b5": {
+      "at": 1797946173,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "New York Golf Club y Motor City Golf Club definen la WTGL",
+        "caption": "New York Golf Club y Motor City Golf Club se enfrentan este martes por la SoFi Cup inaugural. El duelo decisivo de la WTGL comenzará a las 20:00 horas y será transmitido por ESPN2. Ambos equipos buscarán quedarse con el primer título del torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "New York Golf Club",
+          "Motor City Golf Club"
+        ],
+        "competicion": "WTGL SoFi Cup",
+        "ciudad": ""
       }
     }
   }
