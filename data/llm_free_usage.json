@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 24,
+      "attempts": 58,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -29,7 +29,8 @@
         3835,
         2306,
         2432,
-        4275
+        4275,
+        4655
       ],
       "quality": [
         100,
@@ -52,6 +53,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -207,7 +209,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -246,7 +247,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -339,27 +341,6 @@
     }
   },
   "cache": {
-    "271d6cada7283754a9e0c0e0": {
-      "at": 1797705927,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Racing sin técnico y espera a Barros Schelotto, salida de Vélez pendiente",
-        "caption": "Racing sigue sin DT y aguarda a Guillermo Barros Schelotto, cuyo pase de Vélez aún no está cerrado. El club espera resolverlo antes de la Navidad para presentarlo en la Academia y que tome las riendas en la pretemporada del nuevo predio de Ezeiza.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing",
-          "Vélez"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Ezeiza"
-        ]
-      }
-    },
     "3705b871a5196fad0907b43e": {
       "at": 1797705929,
       "provider": "groq",
@@ -4802,6 +4783,26 @@
           "Londres",
           "Kalmar"
         ]
+      }
+    },
+    "12f63cf6f0a4880eeb48703f": {
+      "at": 1797935478,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man Utd descarta fichar a Victor Osimhen",
+        "caption": "Victor Osimhen declaró que su sueño es jugar para Manchester United, pero un oficial del club confirmó que no planean ficharlo. Osimhen anotó diez goles en once partidos esta temporada con Galatasaray. Patrice Evra reveló que un oficial del club rechazó la propuesta de fichar a Osimhen porque no es lo que buscan.",
+        "visual_subject": "Victor Osimhen",
+        "personas": [
+          "Victor Osimhen",
+          "Patrice Evra"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Galatasaray"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
