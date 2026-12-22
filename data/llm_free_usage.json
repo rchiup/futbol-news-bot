@@ -2,8 +2,8 @@
   "date_utc": "2026-12-22",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 16,
+      "attempts": 31,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3399,
@@ -21,7 +21,8 @@
         4058,
         2660,
         6294,
-        3042
+        3042,
+        3610
       ],
       "quality": [
         100,
@@ -37,6 +38,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100
@@ -181,7 +183,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -219,6 +220,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -313,32 +315,6 @@
     }
   },
   "cache": {
-    "e63e7feed17e448c103c8484": {
-      "at": 1797688785,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Moyes arriesga con John Stones pese a historial de lesiones",
-        "caption": "David Moyes, DT de Everton, aprobó la posible vuelta de John Stones al club a pesar de sus frecuentes molestias musculares. El defensa inglés, que llegó al Inter tras su pase millonario al City, ha sido intermitente y sufrió una lesión de isquiotibial, pero el Toffee está dispuesto a apostar por él mientras el Manchester United también lo sigue, avivando la polémica entre la hinchada.",
-        "visual_subject": "John Stones",
-        "personas": [
-          "David Moyes",
-          "John Stones"
-        ],
-        "clubes": [
-          "Everton",
-          "Manchester United",
-          "Inter Milan",
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "a7d47db2a67e56af919826ac": {
       "at": 1797689127,
       "provider": "groq",
@@ -4844,6 +4820,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8f6c46e69cd47542b2333bee": {
+      "at": 1797915731,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "De Felippe cuestiona su despido en Talleres",
+        "caption": "Omar De Felippe expresó su malestar con la dirigencia de Talleres tras ser despedido. Dejó un mensaje para Frank Kudelka, principal candidato a reemplazarlo. Aseguró que la decisión fue inesperada y apresurada.",
+        "visual_subject": "Omar De Felippe",
+        "personas": [
+          "Omar De Felippe",
+          "Frank Kudelka"
+        ],
+        "clubes": [
+          "Talleres de Córdoba"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
