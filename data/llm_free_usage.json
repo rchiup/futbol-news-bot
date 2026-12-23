@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 47,
-      "success": 10,
-      "failures": 8,
+      "attempts": 49,
+      "success": 11,
+      "failures": 9,
       "latencies_ms": [
         2448,
         2327,
@@ -123,7 +123,8 @@
         2018,
         2867,
         1722,
-        2034
+        2034,
+        2143
       ],
       "quality": [
         85,
@@ -135,19 +136,18 @@
         70,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 29,
       "last_error": "http_429",
-      "blocked_until_utc": 1798029949
+      "blocked_until_utc": 1798030749
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -185,10 +185,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798029949
+      "consecutive_errors": 1,
+      "open_until_utc": 1798030749
     },
     "gemini": {
       "recent": [
@@ -370,27 +372,6 @@
     }
   },
   "cache": {
-    "3dff03e97b2fc93024e9cd08": {
-      "at": 1797773534,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Astrada apunta a Icardi: River debería hablar con el agente libre",
-        "caption": "Leonardo Astrada, director de River, pidió hablar con el agente libre Mauro Icardi. El exdelantero, sin contrato, sería una opción de alta categoría y reaviva el debate sobre la política de fichajes de River.",
-        "visual_subject": "Mauro Icardi",
-        "personas": [
-          "Leonardo Astrada",
-          "Mauro Icardi"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "5860d5d7a6562af731108793": {
       "at": 1797774431,
       "provider": "openrouter",
@@ -4813,6 +4794,30 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "e298e16c4a2f75d7a3540b1e": {
+      "at": 1798030050,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Independiente corta vínculo con arquero Rodrigo Rey",
+        "caption": "El arquero Rodrigo Rey dejará Independiente al finalizar su contrato tras cuatro años defendiendo la portería del Rojo. El club comunicó que no renovará su vínculo, una decisión que se confirmó tras la llegada del uruguayo Santiago Mele en préstamo con opción de compra de 3 millones de dólares. Rey, quien ostenta el récord de vallas invictas del siglo en Independiente, buscará nuevo destino mientras la hinchada debate si su marcha fue justificada. El Rojo, que incorporó a Mele como suplente de Fernando Muslera para el Mundial 2026, cerró el ciclo de Rey sin avances en la renovación.",
+        "visual_subject": "Rodrigo Rey",
+        "personas": [
+          "Rodrigo Rey",
+          "Santiago Mele",
+          "Jadson Vi",
+          "Fernando Muslera"
+        ],
+        "clubes": [
+          "Independiente",
+          "Monterrey"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Avellaneda"
+        ]
       }
     }
   }
