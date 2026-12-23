@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 49,
-      "success": 11,
-      "failures": 9,
+      "attempts": 51,
+      "success": 12,
+      "failures": 10,
       "latencies_ms": [
         2448,
         2327,
@@ -124,7 +124,8 @@
         2867,
         1722,
         2034,
-        2143
+        2143,
+        2196
       ],
       "quality": [
         85,
@@ -137,11 +138,12 @@
         85,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 29,
       "last_error": "http_429",
-      "blocked_until_utc": 1798030749
+      "blocked_until_utc": 1798032064
     }
   },
   "last_success": "groq",
@@ -150,8 +152,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -185,12 +185,14 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798030749
+      "open_until_utc": 1798032064
     },
     "gemini": {
       "recent": [
@@ -372,23 +374,6 @@
     }
   },
   "cache": {
-    "5860d5d7a6562af731108793": {
-      "at": 1797774431,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Boca y River ya tienen cuatro Superclásicos asegurados para 2027",
-        "caption": "Boca y River ya tienen cuatro Superclásicos asegurados para 2027. Otros seis dependerán de su rendimiento en llaves eliminatorias locales e internacionales, según Perfil Deportes. El calendario 2027 asoma inédito para ambos gigantes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4bc595c7097e76e7af16fb34": {
       "at": 1797774558,
       "provider": "groq",
@@ -4817,6 +4802,26 @@
         "competicion": [],
         "ciudad": [
           "Avellaneda"
+        ]
+      }
+    },
+    "431414eb1e52ec5d4f9d76fe": {
+      "at": 1798030781,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Simeone celebra 15 años con récord absoluto y posible renovación",
+        "caption": "Diego Simeone, DT argentino del Atlético de Madrid, celebra 15 años al mando desde su llegada el 23 de diciembre de 2011. El plantel ha batido un récord absoluto, consolidando la época más gloriosa del club. La dirigencia ya vislumbra una renovación que podría extender su continuidad hasta 2029.",
+        "visual_subject": "Diego Simeone",
+        "personas": [
+          "Diego Simeone"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Madrid"
         ]
       }
     }
