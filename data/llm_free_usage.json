@@ -110,19 +110,21 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 5,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 2,
       "latencies_ms": [
         2448,
-        2327
+        2327,
+        1729
       ],
       "quality": [
         85,
-        85
+        85,
+        70
       ],
-      "rejections": 1,
-      "last_error": "http_429",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798020317
     }
   },
@@ -130,8 +132,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -169,10 +169,12 @@
         "err",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798020317
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -354,27 +356,6 @@
     }
   },
   "cache": {
-    "256dc9b22a9d8d62bacc92eb": {
-      "at": 1797758274,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Un lector dice que Liverpool podría ganar la Premier por el VAR",
-        "caption": "Un lector dice que Liverpool podría ganar la Premier por el VAR. El lector Anthony sostiene que el VAR inclinaría el título hacia Liverpool y perjudicaría a Arsenal. Football365 lo publica como opinión de lector, no como resultado confirmado.",
-        "visual_subject": "",
-        "personas": [
-          "Anthony"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a1c835cdf5d4a00a6b8982ba": {
       "at": 1797762238,
       "provider": "groq",
@@ -4784,6 +4765,28 @@
           "Saudi Pro League"
         ],
         "ciudad": []
+      }
+    },
+    "d26dc0fac009f26ff9644c31": {
+      "at": 1798020384,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Guillermo Barros Schelotto rescindió con Vélez y tiene vía libre para Racing",
+        "caption": "Guillermo Barros Schelotto, “El Profesor”, firmó la rescisión con Vélez y quedó libre para volver a Racing. El sábado 26 dirigirá su primera práctica en el equipo de Avellaneda, donde también vuelve a entrenar a Quinteros en el Fortín. El regreso del campeón de 2024 refuerza al plantel de Racing y deja al Mellizo sin DT, avivando la discusión entre ambas hinchadas.",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto",
+          "Quinteros"
+        ],
+        "clubes": [
+          "Vélez Sarsfield",
+          "Racing Club"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Avellaneda"
+        ]
       }
     }
   }
