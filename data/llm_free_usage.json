@@ -110,8 +110,8 @@
       "blocked_until_utc": 1798073404
     },
     "groq": {
-      "attempts": 94,
-      "success": 19,
+      "attempts": 96,
+      "success": 20,
       "failures": 32,
       "latencies_ms": [
         2448,
@@ -132,7 +132,8 @@
         1816,
         1991,
         1812,
-        1708
+        1708,
+        1969
       ],
       "quality": [
         85,
@@ -153,10 +154,11 @@
         85,
         85,
         85,
-        75
+        75,
+        100
       ],
-      "rejections": 43,
-      "last_error": "http_429",
+      "rejections": 44,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798061388
     }
   },
@@ -164,8 +166,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -203,10 +203,12 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798061388
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -388,23 +390,6 @@
     }
   },
   "cache": {
-    "cec50573e58f9c570d77c8e5": {
-      "at": 1797783810,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Copa Argentina 2027: confirmados los 64 equipos que buscan la Libertadores",
-        "caption": "La organización confirmó a los 64 equipos clasificados para la Copa Argentina 2027. El torneo nacional otorga, además del título, un cupo en la Copa Libertadores 2028, un premio que le sube la apuesta a cada partido. El sorteo que definirá los cruces es el próximo paso del calendario.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Argentina 2027",
-          "Copa Libertadores 2028"
-        ],
-        "ciudad": []
-      }
-    },
     "aec56c9c88c2c21ee78c534c": {
       "at": 1797784321,
       "provider": "openrouter",
@@ -4835,6 +4820,29 @@
           "River"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7312a3d3cd782cfd81ad7380": {
+      "at": 1798061456,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal renueva a Piero Hincapié hasta 2032",
+        "caption": "Arsenal firmó una extensión de contrato con el central ecuatoriano Piero Hincapié hasta 2032. La renovación garantiza la continuidad de la columna defensiva junto a Declan Rice y aleja los rumores del Barcelona. El Gunners aseguró la base del líder inglés en el mercado, reforzando su proyecto a largo plazo.",
+        "visual_subject": "Piero Hincapié",
+        "personas": [
+          "Piero Hincapié",
+          "Declan Rice"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Barcelona",
+          "Talleres de Córdoba"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
