@@ -2,8 +2,8 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 20,
+      "attempts": 51,
+      "success": 22,
       "failures": 6,
       "latencies_ms": [
         3398,
@@ -25,7 +25,9 @@
         7301,
         4841,
         3392,
-        2643
+        2643,
+        5703,
+        3461
       ],
       "quality": [
         100,
@@ -47,10 +49,12 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 21,
-      "last_error": "http_429",
+      "rejections": 23,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797994912
     },
     "gemini": {
@@ -76,9 +80,9 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 13,
+      "attempts": 15,
       "success": 5,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         164250,
         74244,
@@ -93,12 +97,12 @@
         100,
         85
       ],
-      "rejections": 6,
-      "last_error": "content_rejected",
+      "rejections": 7,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -196,10 +200,6 @@
       "recent": [
         "ok",
         "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -233,55 +233,59 @@
         "err",
         "err",
         "err",
-        "err"
-      ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1797994912
-    },
-    "openrouter": {
-      "recent": [
-        "rej",
         "err",
-        "err",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "err",
-        "err",
-        "ok",
         "rej",
         "ok",
-        "err",
-        "err",
         "ok",
-        "ok",
-        "rej",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "rej",
-        "err",
-        "ok",
-        "err",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
+      "open_until_utc": 0
+    },
+    "openrouter": {
+      "recent": [
+        "err",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "err",
+        "err",
+        "ok",
+        "rej",
+        "ok",
+        "err",
+        "err",
+        "ok",
+        "ok",
+        "rej",
+        "err",
+        "err",
+        "err",
+        "err",
+        "err",
+        "err",
+        "err",
+        "err",
+        "ok",
+        "ok",
+        "rej",
+        "err",
+        "ok",
+        "err",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "err"
+      ],
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -326,41 +330,6 @@
     }
   },
   "cache": {
-    "37193da682d8ca6c8cbb7e9b": {
-      "at": 1797734382,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "El fútbol argentino tiene un campeón cada 43 días",
-        "caption": "Cada consagración es una alegría para los clubes, pero la acumulación de torneos y finales genera dudas sobre el valor de ser campeón. Según Perfil Deportes, esto plantea la pregunta de si se está premiando más o se está desprestigiando el título.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "61e8a5564e648324cb58439c": {
-      "at": 1797737287,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Belgrano sufrió un baile ante River en el Trofeo de Campeones",
-        "caption": "Juan Espínola evitó una goleada mayor pese a los cuatro goles recibidos en la caída de Belgrano. El arquero fue lo único rescatable de un equipo que nunca encontró el rumbo, mientras que Lucas Zelarayán pasó desapercibido en la final ante River.",
-        "visual_subject": "Juan Espínola",
-        "personas": [
-          "Juan Espínola",
-          "Lucas Zelarayán",
-          "Passerini"
-        ],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": "Trofeo de Campeones",
-        "ciudad": ""
-      }
-    },
     "24eef3185950d27a1a45d900": {
       "at": 1797737292,
       "provider": "gemini",
@@ -4767,6 +4736,57 @@
         "ciudad": [
           "Mónaco",
           "Liverpool"
+        ]
+      }
+    },
+    "03b3f27284a2f70cd798cc12": {
+      "at": 1797995254,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham contrata a Piero Ausilio como director deportivo",
+        "caption": "Piero Ausilio se une a Tottenham como director deportivo después de 28 años en Inter Milan. Ausilio ayudó a construir equipos que ganaron múltiples títulos domésticos y europeos en el San Siro. El club londinense enfrentó una dura competencia para asegurar su fichaje.",
+        "visual_subject": "Piero Ausilio",
+        "personas": [
+          "Piero Ausilio",
+          "Roberto De Zerbi",
+          "Fabio Paratici",
+          "Johan Lange"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Inter Milan",
+          "Man United"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": [
+          "Londres",
+          "Milán"
+        ]
+      }
+    },
+    "c7308c276f609166ba45f6b3": {
+      "at": 1797995257,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinicius Jr. anotó dos goles y Brasil goleó a Escocia",
+        "caption": "Vinicius Jr. marcó dos veces y Matheus Cunha sumó el tercero para que Brasil se clasifique con siete puntos. Neymar regresó a la cancha después de más de 1.000 días de ausencia. La Verdeamarela combinó efectividad en ataque con la fragilidad defensiva de Escocia.",
+        "visual_subject": "Vinicius Jr.",
+        "personas": [
+          "Vinicius Jr.",
+          "Neymar",
+          "Matheus Cunha"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2026"
+        ],
+        "ciudad": [
+          "Miami"
         ]
       }
     }
