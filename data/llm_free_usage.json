@@ -86,9 +86,9 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 6,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         164250,
         74244,
@@ -106,15 +106,23 @@
         100
       ],
       "rejections": 14,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1798000927
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -153,7 +161,8 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 8,
       "open_until_utc": 1797998190
@@ -252,7 +261,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "err",
@@ -291,10 +299,11 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798000927
     },
     "nvidia": {
       "recent": [
