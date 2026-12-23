@@ -110,16 +110,19 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 34,
-      "success": 6,
-      "failures": 2,
+      "attempts": 38,
+      "success": 9,
+      "failures": 3,
       "latencies_ms": [
         2448,
         2327,
         1729,
         2251,
         1839,
-        1770
+        1770,
+        2018,
+        2867,
+        1722
       ],
       "quality": [
         85,
@@ -127,11 +130,14 @@
         70,
         85,
         85,
-        100
+        100,
+        70,
+        85,
+        85
       ],
       "rejections": 26,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798020317
+      "last_error": "http_429",
+      "blocked_until_utc": 1798023575
     }
   },
   "last_success": "groq",
@@ -139,10 +145,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -177,10 +179,14 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798023575
     },
     "gemini": {
       "recent": [
@@ -362,67 +368,6 @@
     }
   },
   "cache": {
-    "912aad13ba4c1658ec9f03bc": {
-      "at": 1797768188,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Santiago Espíndola, 18, tomó River Plate en la Copa Libertadores",
-        "caption": "Santiago Espíndola, 18, fue la solución de River Plate para la Copa Libertadores. River Plate estaba al borde de no clasificar a la Copa Libertadores consecutiva y la apuesta por el juvenil revivió las aspiraciones de Los Millonarios.",
-        "visual_subject": "Santiago Espíndola",
-        "personas": [
-          "Santiago Espíndola"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "d58e887f556969a787ccda72": {
-      "at": 1797770032,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Teo Gutiérrez despidió su carrera con su último baile en Barranquilla",
-        "caption": "Teo Gutiérrez despidió su carrera con su último baile en Barranquilla. Convirtió dos goles, cerró una carrera de casi dos décadas y se despidió ante más de 55.000 fanáticos, acompañado por River, Junior y la selección de Colombia, según Olé Argentina.",
-        "visual_subject": "Teo Gutiérrez",
-        "personas": [
-          "Teo Gutiérrez"
-        ],
-        "clubes": [
-          "River",
-          "Junior"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
-    "1d5e4947d3a8b998bc4fb762": {
-      "at": 1797770892,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Franco Colapinto logró la maniobra del año en la Fórmula 1",
-        "caption": "La maniobra de Franco Colapinto fue elegida la mejor del año en la F1. En un video que la categoría subió a sus redes, el piloto argentino se destacó por dos acciones al volante que lo salvaron de sufrir graves daños en su Alpine.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [
-          "Alpine"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "091dd785df6994068132602f": {
       "at": 1797771163,
       "provider": "openrouter",
@@ -4796,6 +4741,75 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1c9f89a763d7c942538ba0bf": {
+      "at": 1798023222,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino apunta a romper récord de fichajes en enero para salvar al United",
+        "caption": "Mauricio Pochettino, entrenador del Manchester United, reconoce que el club necesitará romper el récord de fichajes de enero para intentar salir de la zona de descenso. Un periodista de Football365 indica que United recibirá dinero para invertir, aunque el gasto parezca imposible. Ejemplos como Swansea (Andre Ayew 18 M) o Southampton (Kamaldeen Sulemana 22 M) mostraron que esas cifras no bastaron para evitar el descenso. El debate se abre entre la inversión millonaria y la confianza en la reestructuración táctica del plantel.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "23fabd013428dafa4c86fb5a": {
+      "at": 1798023225,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal sacrifica a Zubimendi para intentar fichar a Alex Scott",
+        "caption": "Arsenal abriría la puerta a vender a Martin Zubimendi para financiar la llegada del mediocampista de £100 millones Alex Scott. El objetivo es superar a Liverpool y Chelsea en la carrera por el joven de 23 años, según Sky Sports. Arteta, quien asegura que el plantel busca oportunidades, indicó que el fichaje podría llegar en enero o el próximo verano. Si se concreta, los Gunners tendrían que rearmar su mediocampo, lo que avivaría el debate entre la hinchada sobre sacrificar a un jugador por un talento de £100 millones.",
+        "visual_subject": "Martin Zubimendi",
+        "personas": [
+          "Martin Zubimendi",
+          "Alex Scott",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Liverpool",
+          "Chelsea",
+          "Bournemouth",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
+      }
+    },
+    "7c610ca3bd059461b18f9bf5": {
+      "at": 1798023228,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chelsea apuesta al riesgo y vuelve a fichar a Sam Kerr",
+        "caption": "Sam Kerr firmó con Chelsea por tres años y medio, volviendo a Stamford Bridge solo seis meses después de su paso por Gotham FC. El fichaje, anunciado tras el fracaso de la negociación con Khadija Shaw, genera polémica porque el club apuesta a una delantera de 33 años sin garantías físicas. Chelsea, líder de la WSL con 36 goles en 13 partidos, busca un rematador clínico para suplir ausencias como Mayra Ramírez y Melvine Malard. Los hinchas celebran el regreso, pero la escasez de delanteras de élite convierte la contratación en un golpe durísimo al plan de ataque.",
+        "visual_subject": "Sam Kerr",
+        "personas": [
+          "Sam Kerr"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Gotham FC"
+        ],
+        "competicion": [
+          "Women's Super League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
