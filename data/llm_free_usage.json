@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798073404
     },
     "groq": {
-      "attempts": 99,
-      "success": 20,
-      "failures": 33,
+      "attempts": 101,
+      "success": 21,
+      "failures": 34,
       "latencies_ms": [
         2448,
         2327,
@@ -133,7 +133,8 @@
         1991,
         1812,
         1708,
-        1969
+        1969,
+        2353
       ],
       "quality": [
         85,
@@ -155,19 +156,18 @@
         85,
         85,
         75,
-        100
+        100,
+        85
       ],
       "rejections": 46,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798062514
+      "last_error": "http_429",
+      "blocked_until_utc": 1798064813
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "err",
         "ok",
@@ -205,10 +205,12 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798062514
+      "open_until_utc": 1798064813
     },
     "gemini": {
       "recent": [
@@ -390,27 +392,6 @@
     }
   },
   "cache": {
-    "aec56c9c88c2c21ee78c534c": {
-      "at": 1797784321,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arthur Sales sufre grave accidente tras final Intercontinental",
-        "caption": "Arthur Sales, delantero de 24 años del Mamelodi Sundowns, sufrió un accidente en la cabeza en el entrenamiento y fue operado inmediatamente, quedando en estado crítico tras la final contra el PSG.",
-        "visual_subject": "Arthur Sales",
-        "personas": [
-          "Arthur Sales"
-        ],
-        "clubes": [
-          "Mamelodi Sundowns",
-          "PSG"
-        ],
-        "competicion": [
-          "Intercontinental"
-        ],
-        "ciudad": []
-      }
-    },
     "10d696adade98f2b39be4ed6": {
       "at": 1797786337,
       "provider": "openrouter",
@@ -4844,6 +4825,35 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "814d117b3383bb306a21f50c": {
+      "at": 1798063801,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Crisis de Franco Mastantuono en la Fiorentina: futuro incierto",
+        "caption": "Franco Mastantuono, mediocampista argentino de 19 años, manifestó su descontento por la escasa participación en la Fiorentina. El club violeta, sorprendido y molesto, hizo que el director deportivo Fabio Paratici contactara al Real Madrid. Mastantuono no fue titular en la Copa Italia contra el Napoli y solo jugó 16 minutos en el empate 2-2 frente al Bologna, rompiendo una racha de 15 partidos como titular. Con el jugador de vacaciones en Argentina, su futuro en la Serie A sigue sin claridad.",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Franco Mastantuono",
+          "Fabio Paratici"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid",
+          "Napoli",
+          "Bologna",
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Italia",
+          "Serie A"
+        ],
+        "ciudad": [
+          "Argentina",
+          "Azul"
+        ]
       }
     }
   }
