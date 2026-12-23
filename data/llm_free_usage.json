@@ -2,8 +2,8 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 19,
+      "attempts": 37,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3398,
@@ -24,7 +24,8 @@
         4263,
         7301,
         4841,
-        3392
+        3392,
+        2643
       ],
       "quality": [
         100,
@@ -45,15 +46,16 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 5,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         1245,
         879,
@@ -70,10 +72,10 @@
       ],
       "rejections": 8,
       "last_error": "invalid_output",
-      "blocked_until_utc": 0
+      "blocked_until_utc": 1797985953
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -123,7 +125,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
@@ -161,16 +162,15 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1797985953
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -208,6 +208,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -301,29 +303,6 @@
     }
   },
   "cache": {
-    "40071f8fed2e9c6a19f2f6d7": {
-      "at": 1797731764,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River goleó 4-0 a Belgrano",
-        "caption": "River Plate, dirigido por Leo Ponzio, goleó 4-0 a Belgrano en Córdoba y recaudó millones en premios, según Infobae Deportes. La victoria significó un importante ingreso para la tesorería del club.",
-        "visual_subject": "Leo Ponzio",
-        "personas": [
-          "Leo Ponzio"
-        ],
-        "clubes": [
-          "River Plate",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "d191c7180d7fe998e44b2043": {
       "at": 1797732617,
       "provider": "cloudflare",
@@ -4733,6 +4712,26 @@
         ],
         "competicion": "Mundial 2026",
         "ciudad": "East Rutherford"
+      }
+    },
+    "c944b53d8bcf85585e2a5e83": {
+      "at": 1797985647,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rodrigo Rey se queda fuera de Independiente",
+        "caption": "La dirigencia y el cuerpo técnico de Independiente decidieron no renovarle el contrato al arquero Rodrigo Rey. Llegó en 2023 y se convirtió en símbolo del equipo, pero este año perdió el puesto con Santiago Mele. Ahora, varios clubes están interesados en contratarlo.",
+        "visual_subject": "Rodrigo Rey",
+        "personas": [
+          "Rodrigo Rey",
+          "Gustavo Álvarez",
+          "Santiago Mele"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
