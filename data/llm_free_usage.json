@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 38,
-      "success": 9,
-      "failures": 3,
+      "attempts": 40,
+      "success": 10,
+      "failures": 4,
       "latencies_ms": [
         2448,
         2327,
@@ -122,7 +122,8 @@
         1770,
         2018,
         2867,
-        1722
+        1722,
+        2034
       ],
       "quality": [
         85,
@@ -133,11 +134,12 @@
         100,
         70,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 26,
       "last_error": "http_429",
-      "blocked_until_utc": 1798023575
+      "blocked_until_utc": 1798024067
     }
   },
   "last_success": "groq",
@@ -146,8 +148,6 @@
       "recent": [
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "ok",
         "err",
@@ -182,11 +182,13 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798023575
+      "open_until_utc": 1798024067
     },
     "gemini": {
       "recent": [
@@ -368,31 +370,6 @@
     }
   },
   "cache": {
-    "091dd785df6994068132602f": {
-      "at": 1797771163,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Xaver Schlager va en bicicleta al entrenamiento de Nottingham Forest",
-        "caption": "Xaver Schlager, mediocampista de Austria, llega en bicicleta al entrenamiento de Nottingham Forest. Vive a diez minutos y asegura que a veces es más rápido en bici que en auto. The Guardian lo publica en su cobertura en vivo de la Premier League.",
-        "visual_subject": "Xaver Schlager",
-        "personas": [
-          "Xaver Schlager"
-        ],
-        "clubes": [
-          "Sunderland",
-          "Crystal Palace",
-          "Brighton",
-          "Ipswich",
-          "Nottingham Forest",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "3dff03e97b2fc93024e9cd08": {
       "at": 1797773534,
       "provider": "groq",
@@ -4810,6 +4787,32 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "4b8342e460b8375a25845f29": {
+      "at": 1798023697,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ian Wright critica a Arteta y pide que deje a Bruno Guimaraes",
+        "caption": "Ian Wright pidió a Mikel Arteta que deje fuera a Bruno Guimaraes tras la victoria 3‑2 de Arsenal ante Manchester United. Wright asegura que Myles Lewis‑Skelly, con Rice y Odegaard, daría un mediocampo más sólido. Su crítica aviva el debate sobre la alineación del centro del campo de los Gunners.",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright",
+          "Mikel Arteta",
+          "Bruno Guimaraes",
+          "Myles Lewis‑Skelly",
+          "Rice",
+          "Martin Odegaard"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
