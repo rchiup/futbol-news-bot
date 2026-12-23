@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 69,
-      "success": 15,
-      "failures": 20,
+      "attempts": 71,
+      "success": 16,
+      "failures": 21,
       "latencies_ms": [
         2448,
         2327,
@@ -128,7 +128,8 @@
         2196,
         1712,
         2446,
-        1984
+        1984,
+        1816
       ],
       "quality": [
         85,
@@ -145,11 +146,12 @@
         100,
         70,
         85,
+        85,
         85
       ],
       "rejections": 34,
       "last_error": "http_429",
-      "blocked_until_utc": 1798043185
+      "blocked_until_utc": 1798044425
     }
   },
   "last_success": "groq",
@@ -159,8 +161,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -195,10 +195,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798043185
+      "consecutive_errors": 1,
+      "open_until_utc": 1798044425
     },
     "gemini": {
       "recent": [
@@ -380,33 +382,6 @@
     }
   },
   "cache": {
-    "07f8694457322408123254f1": {
-      "at": 1797779173,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Alexander-Arnold pide volver a Liverpool tras error en Madrid",
-        "caption": "Alexander-Arnold dice que su paso por Real Madrid fue un error y quiere volver a Liverpool, pero Mourinho no permite salida en enero y el jugador solo ha disputado cinco partidos de titular esta temporada.",
-        "visual_subject": "Trent Alexander-Arnold",
-        "personas": [
-          "Trent Alexander-Arnold",
-          "Fabrizio Romano",
-          "Denzel Dumfries",
-          "Federico Valverde",
-          "Jose Mourinho"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Real Madrid",
-          "Bayern Munich"
-        ],
-        "competicion": "LaLiga",
-        "ciudad": [
-          "Madrid",
-          "Liverpool"
-        ]
-      }
-    },
     "b0ca1f2d817bf7850485ec67": {
       "at": 1797780933,
       "provider": "openrouter",
@@ -4839,6 +4814,26 @@
         "ciudad": [
           "Ezeiza"
         ]
+      }
+    },
+    "51d148f4598e89122aa0ef1a": {
+      "at": 1798043520,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Marcelo Culotta desmiente renuncia y arremete contra Lammens y Tinelli",
+        "caption": "Marcelo Culotta, presidente de San Lorenzo, tuvo que salir a desmentir su supuesta renuncia en una entrevista. Además, lanzó duras críticas contra los exdirigentes Hugo Lammens y Marcelo Tinelli, acusándolos de la crisis económica que ahoga al club. Culotta asumió la presidencia en junio y ya enfrenta una situación financiera límite que pone en riesgo la continuidad del plantel. La polémica abre la discusión sobre la gestión del club y la responsabilidad de los exmandatarios.",
+        "visual_subject": "Marcelo Culotta",
+        "personas": [
+          "Marcelo Culotta",
+          "Hugo Lammens",
+          "Marcelo Tinelli"
+        ],
+        "clubes": [
+          "San Lorenzo"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
