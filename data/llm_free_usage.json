@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 79,
-      "success": 17,
-      "failures": 25,
+      "attempts": 81,
+      "success": 18,
+      "failures": 26,
       "latencies_ms": [
         2448,
         2327,
@@ -130,7 +130,8 @@
         2446,
         1984,
         1816,
-        1991
+        1991,
+        1812
       ],
       "quality": [
         85,
@@ -149,11 +150,12 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 37,
       "last_error": "http_429",
-      "blocked_until_utc": 1798049066
+      "blocked_until_utc": 1798050173
     }
   },
   "last_success": "groq",
@@ -161,8 +163,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "rej",
         "err",
@@ -199,10 +199,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798049066
+      "consecutive_errors": 1,
+      "open_until_utc": 1798050173
     },
     "gemini": {
       "recent": [
@@ -384,27 +386,6 @@
     }
   },
   "cache": {
-    "eb6e8c3a19520d30f42fbcc8": {
-      "at": 1797781059,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Mastantuono fue suplente otra vez y la Fiorentina cayó 3-1 ante Bologna",
-        "caption": "Mastantuono volvió al banco y la Fiorentina cayó 3-1 ante Bologna. El gol del ex Vélez Mateo Pellegrino no alcanzó y la Viola quedó a un paso de los puestos de descenso. Mastantuono entró en el segundo tiempo, con el partido 2-1, pero no pudo cambiar la historia.",
-        "visual_subject": "Mastantuono",
-        "personas": [
-          "Mastantuono",
-          "Mateo Pellegrino"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Bologna",
-          "Vélez"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "2271805a94ec9586a82c2db6": {
       "at": 1797783403,
       "provider": "openrouter",
@@ -4836,6 +4817,26 @@
         "competicion": [
           "Torneo Clausura",
           "Copa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "4769af3acdcf30dee71d5c3a": {
+      "at": 1798049144,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca Juniors apunta a argentino de 29 años del Cruz Azul",
+        "caption": "El Xeneize recibió la oferta de un delantero argentino de 29 años que milita en Cruz Azul. El jugador sería la alternativa de Boca si no se concretan las negociaciones por Tiago Palacios. En México, el argentino acaba de levantar su segundo título de liga, lo que lo convierte en una pieza con experiencia de campeón. La llegada podría reforzar al plantel de la roja en la próxima temporada.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Cruz Azul"
+        ],
+        "competicion": [
+          "Liga MX",
+          "Primera División"
         ],
         "ciudad": []
       }
