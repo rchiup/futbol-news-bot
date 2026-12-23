@@ -110,24 +110,27 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 2,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
+      "attempts": 5,
+      "success": 2,
+      "failures": 2,
+      "latencies_ms": [
+        2448,
+        2327
+      ],
+      "quality": [
+        85,
+        85
+      ],
       "rejections": 1,
-      "last_error": "http_400",
-      "blocked_until_utc": 1798020011
+      "last_error": "http_429",
+      "blocked_until_utc": 1798020317
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "err",
-        "ok",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -163,10 +166,13 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1798020011
+      "consecutive_errors": 1,
+      "open_until_utc": 1798020317
     },
     "gemini": {
       "recent": [
@@ -348,54 +354,6 @@
     }
   },
   "cache": {
-    "5d6f0f7f1a4e0cc763d068db": {
-      "at": 1797753825,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arsenal busca Harvey Barnes tras rechazo a Antonio Nusa",
-        "caption": "Newcastle ofrece a Harvey Barnes al Arsenal ante la negativa de Leipzig. El delantero suma ocho goles y tres asistencias en 16 partidos esta temporada, según Sky Sports, mientras el club alemán bloquea su salida.",
-        "visual_subject": "Harvey Barnes",
-        "personas": [
-          "Harvey Barnes",
-          "Antonio Nusa",
-          "Arsenal",
-          "Newcastle United",
-          "RB Leipzig"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Newcastle United",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "f9336262bd029e14ceac04f8": {
-      "at": 1797754536,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester United busca evitar un récord negativo ante Arsenal",
-        "caption": "Manchester United visita al puntero Arsenal con la urgencia de mantener su valla invicta. Si el equipo de Erik ten Hag recibe al menos un gol, igualará la marca histórica de 16 partidos consecutivos sin dejar su arco en cero desde el inicio de la temporada 1890-91.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Arsenal",
-          "Newton Heath LYR"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "256dc9b22a9d8d62bacc92eb": {
       "at": 1797758274,
       "provider": "openrouter",
@@ -4774,6 +4732,57 @@
           "Flamengo"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "3b9aae315b253ee7dd7a68f8": {
+      "at": 1798020195,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca Juniors: siete hinchas reciben golpe durísimo de 2 años",
+        "caption": "Siete hinchas de Boca Juniors fueron sancionados con una prohibición de 24 meses para asistir a cualquier evento deportivo del país. La medida, firmada por la Ministra Alejandra Monteoliva tras la denuncia del chofer del micro en la Terminal de Ómnibus Mariano Moreno (Rosario), sanciona el disturbio del 1 de diciembre. El grupo viajaba a Santiago del Estero para la final de la Copa Argentina contra Platense; la Resolución 1318/2026 entró en vigencia el 21 de diciembre.",
+        "visual_subject": "",
+        "personas": [
+          "Alejandra Susana Monteoliva"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Platense"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Rosario",
+          "Santiago del Estero"
+        ]
+      }
+    },
+    "694a22ae8524f76a2e70719c": {
+      "at": 1798020197,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino presiona a United para fichar a Darwin Nunez",
+        "caption": "El entrenador argentino Mauricio Pochettino está presionando a los Red Devils para que incorporen a Darwin Nunez en el mercado de pases de enero. United, último en la Premier League, necesita un delantero que aporte energía y presión, y Pochettino ve en Nunez el ‘X‑factor’ que falta. El ex‑Liverpool, con 25 goles en 95 partidos y actualmente en préstamo en Al‑Diriyah, vuelve a la Premier, mientras Mick Brown sugiere que Amad Diallo podría salir para financiar la compra.",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Darwin Nunez",
+          "Mick Brown",
+          "Amad Diallo"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Al-Hilal",
+          "Al-Diriyah"
+        ],
+        "competicion": [
+          "Premier League",
+          "Saudi Pro League"
+        ],
         "ciudad": []
       }
     }
