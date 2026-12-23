@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798073404
     },
     "groq": {
-      "attempts": 90,
+      "attempts": 91,
       "success": 19,
-      "failures": 30,
+      "failures": 31,
       "latencies_ms": [
         2448,
         2327,
@@ -156,15 +156,14 @@
         75
       ],
       "rejections": 41,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798054836
+      "last_error": "http_429",
+      "blocked_until_utc": 1798056935
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "err",
@@ -203,10 +202,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798054836
+      "consecutive_errors": 5,
+      "open_until_utc": 1798056935
     },
     "gemini": {
       "recent": [
