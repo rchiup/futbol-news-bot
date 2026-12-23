@@ -2,8 +2,8 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 9,
+      "attempts": 19,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3398,
@@ -14,7 +14,8 @@
         5359,
         4545,
         2816,
-        4137
+        4137,
+        4106
       ],
       "quality": [
         100,
@@ -25,15 +26,16 @@
         100,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 7,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 7,
+      "attempts": 9,
       "success": 4,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         1245,
         879,
@@ -46,8 +48,9 @@
         100,
         100
       ],
-      "rejections": 3,
-      "last_error": "content_rejected"
+      "rejections": 4,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
@@ -100,8 +103,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "ok",
         "rej",
@@ -139,18 +140,17 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "rej",
         "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -185,7 +185,10 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -278,31 +281,6 @@
     }
   },
   "cache": {
-    "d813230fffbbdf516d9ece79": {
-      "at": 1797726469,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River goleó 4-0 a Belgrano",
-        "caption": "River se impuso en el estadio Mario Alberto Kempes y se consagró campeón del Trofeo de Campeones 2026, Sebastián Driussi, Thiago Almada, Gonzalo Montiel y Ángel Correa marcaron los goles del equipo de Leonardo Ponzio, cerrando el año con otro título.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Sebastián Driussi",
-          "Thiago Almada",
-          "Gonzalo Montiel",
-          "Ángel Correa",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones 2026"
-        ],
-        "ciudad": []
-      }
-    },
     "bc78f0e12cb913bbf2bd80ba": {
       "at": 1797726943,
       "provider": "cloudflare",
@@ -4678,6 +4656,35 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "c53ebad16fd2b592e7458caa": {
+      "at": 1797984950,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Falleció Alberto Poletti, el arquero campeón con Estudiantes",
+        "caption": "Alberto Poletti, el legendario arquero de Estudiantes de La Plata, falleció a los 80 años. Fue campeón de la Copa Intercontinental en 1968 y atajó en la final contra Manchester United. Poletti se retiró con 27 años por problemas físicos y mantuvo su vínculo con el club hasta sus últimos años.",
+        "visual_subject": "Alberto Poletti",
+        "personas": [
+          "Alberto Poletti",
+          "Osvaldo Zubeldía"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata",
+          "Manchester United",
+          "Huracán",
+          "Olympiacos de Grecia"
+        ],
+        "competicion": [
+          "Copa Intercontinental",
+          "Copa Libertadores",
+          "Interamericana"
+        ],
+        "ciudad": [
+          "La Plata",
+          "Buenos Aires"
+        ]
       }
     }
   }
