@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 61,
-      "success": 13,
-      "failures": 16,
+      "attempts": 63,
+      "success": 14,
+      "failures": 17,
       "latencies_ms": [
         2448,
         2327,
@@ -126,7 +126,8 @@
         2034,
         2143,
         2196,
-        1712
+        1712,
+        2446
       ],
       "quality": [
         85,
@@ -141,11 +142,12 @@
         100,
         85,
         100,
-        70
+        70,
+        85
       ],
       "rejections": 32,
       "last_error": "http_429",
-      "blocked_until_utc": 1798038654
+      "blocked_until_utc": 1798039906
     }
   },
   "last_success": "groq",
@@ -163,8 +165,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -191,10 +191,12 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798038654
+      "consecutive_errors": 1,
+      "open_until_utc": 1798039906
     },
     "gemini": {
       "recent": [
@@ -376,25 +378,6 @@
     }
   },
   "cache": {
-    "47a1e42770ce333ab6c33c87": {
-      "at": 1797775103,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Materazzi dice “Prefiero a tu hermana” a Zidane en 2006",
-        "caption": "Materazzi, exdefensa italiano, habría dicho “Prefiero a tu hermana” a Zidane durante la final del Mundial 2006. Según Infobae, una IA analizó los labios del intercambio y reveló la frase que precedió la histórica agresión del capitán francés.",
-        "visual_subject": "Materazzi",
-        "personas": [
-          "Marco Materazzi",
-          "Zinedine Zidane"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2006"
-        ],
-        "ciudad": []
-      }
-    },
     "698384140817baff131baa48": {
       "at": 1797776800,
       "provider": "groq",
@@ -4821,6 +4804,31 @@
         "ciudad": [
           "Barranquilla"
         ]
+      }
+    },
+    "399c832ad875a31242000f77": {
+      "at": 1798038750,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate enfrenta bronca por precio de 7 millones a Álex Arce",
+        "caption": "River Plate abrió negociaciones para fichar a Álex Arce, el goleador paraguayo que brilló en la Copa Libertadores y en el Mundial 2026. El presidente de Independiente Rivadavia, Daniel Vila, pide 7 millones de dólares, una cifra que la dirigencia de Núñez califica de excesiva y que divide a la hinchada. Álex Arce llegó a Independiente Rivadavia con contrato hasta fin de 2028 y anotó 20 goles en 35 partidos, incluido un récord de nueve tantos en siete encuentros de la Libertadores. Si River logra el traspaso, el delantero reforzaría el plantel de Leonardo Ponzio de cara a la Libertadores 2027, pero la negociación aún depende de la aceptación del precio.",
+        "visual_subject": "Álex Arce",
+        "personas": [
+          "Álex Arce",
+          "Daniel Vila",
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River Plate",
+          "Independiente Rivadavia"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Argentina",
+          "Mundial 2026"
+        ],
+        "ciudad": []
       }
     }
   }
