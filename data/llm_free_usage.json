@@ -54,7 +54,7 @@
       "blocked_until_utc": 1797986767
     },
     "gemini": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 5,
       "failures": 5,
       "latencies_ms": [
@@ -71,8 +71,8 @@
         100,
         85
       ],
-      "rejections": 8,
-      "last_error": "invalid_output",
+      "rejections": 9,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1797986572
     }
   },
@@ -127,7 +127,6 @@
     "gemini": {
       "recent": [
         "err",
-        "err",
         "ok",
         "rej",
         "ok",
@@ -165,7 +164,8 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 4,
       "open_until_utc": 1797986572
