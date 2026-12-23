@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 81,
-      "success": 18,
-      "failures": 26,
+      "attempts": 83,
+      "success": 19,
+      "failures": 27,
       "latencies_ms": [
         2448,
         2327,
@@ -131,7 +131,8 @@
         1984,
         1816,
         1991,
-        1812
+        1812,
+        1708
       ],
       "quality": [
         85,
@@ -151,19 +152,18 @@
         85,
         85,
         85,
-        85
+        85,
+        75
       ],
       "rejections": 37,
       "last_error": "http_429",
-      "blocked_until_utc": 1798050173
+      "blocked_until_utc": 1798051196
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "rej",
         "err",
         "rej",
@@ -199,12 +199,14 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798050173
+      "open_until_utc": 1798051196
     },
     "gemini": {
       "recent": [
@@ -386,27 +388,6 @@
     }
   },
   "cache": {
-    "2271805a94ec9586a82c2db6": {
-      "at": 1797783403,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Richarlison se defiende de la acusación de seducción",
-        "caption": "Richarlison defendió su matrimonio tras los dichos de Belle Kinzel, jugador del Tottenham. La ex pareja de un hermano lo acusó de intentar seducirla, según el titular.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Belle Kinzel"
-        ],
-        "clubes": [
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "cec50573e58f9c570d77c8e5": {
       "at": 1797783810,
       "provider": "openrouter",
@@ -4838,6 +4819,22 @@
           "Liga MX",
           "Primera División"
         ],
+        "ciudad": []
+      }
+    },
+    "330966f93ce7f4c64f14d4e3": {
+      "at": 1798050212,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River a seis partidos de activar compra obligatoria del 50% del pase del jugador",
+        "caption": "River ve al jugador que sumó 24 encuentros en su club brasileño y ya está a seis partidos de cumplir la cláusula de compra obligatoria. Al llegar a los 30 partidos se activará la opción de adquirir el 50% de su pase, según el acuerdo de préstamo. El ingreso potencial representa una importante entrada económica para el plantel de River.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
