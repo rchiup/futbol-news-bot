@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 54,
-      "success": 12,
-      "failures": 12,
+      "attempts": 56,
+      "success": 13,
+      "failures": 13,
       "latencies_ms": [
         2448,
         2327,
@@ -125,7 +125,8 @@
         1722,
         2034,
         2143,
-        2196
+        2196,
+        1712
       ],
       "quality": [
         85,
@@ -139,11 +140,12 @@
         85,
         100,
         85,
-        100
+        100,
+        70
       ],
       "rejections": 30,
       "last_error": "http_429",
-      "blocked_until_utc": 1798034691
+      "blocked_until_utc": 1798035610
     }
   },
   "last_success": "groq",
@@ -151,8 +153,6 @@
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -189,10 +189,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798034691
+      "consecutive_errors": 1,
+      "open_until_utc": 1798035610
     },
     "gemini": {
       "recent": [
@@ -374,32 +376,6 @@
     }
   },
   "cache": {
-    "4bc595c7097e76e7af16fb34": {
-      "at": 1797774558,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern lanza golpe durísimo a Liverpool por Rio Ngumoha",
-        "caption": "Bayern Munich ha puesto el ojo en el joven extremo Rio Ngumoha, alegando su escasa minutos en Anfield. El entrenador del Liverpool, Andoni Iraola, asegura que el argentino es clave y que quieren retenerlo, lo que enciende la disputa entre ambos clubes.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Múnich"
-        ]
-      }
-    },
     "47a1e42770ce333ab6c33c87": {
       "at": 1797775103,
       "provider": "groq",
@@ -4822,6 +4798,28 @@
         "competicion": [],
         "ciudad": [
           "Madrid"
+        ]
+      }
+    },
+    "445374185052c7c9bcc5a821": {
+      "at": 1798034731,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Conmebol revela ingresos de Boca en Sudamericana y los compara con Palmeiras",
+        "caption": "Conmebol confirmó la cifra exacta que Boca Juniors recibió tras alzarse campeón de la Copa Sudamericana en Barranquilla. El mismo informe mostró cuánto sumó Palmeiras como campeón de la Libertadores, generando debate sobre la brecha económica entre ambos torneos. Los hinchas de ambos lados cuestionan si la distribución actual favorece a los clubes sudamericanos más grandes y piden mayor transparencia.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Sudamericana",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Barranquilla"
         ]
       }
     }
