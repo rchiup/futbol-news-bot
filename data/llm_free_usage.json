@@ -76,21 +76,23 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 6,
-      "success": 3,
+      "attempts": 8,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         164250,
         74244,
-        222311
+        222311,
+        81269
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 1,
-      "last_error": "invalid_output",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -236,8 +238,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
-        "err",
         "rej",
         "ok",
         "rej",
@@ -275,9 +275,11 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -322,29 +324,6 @@
     }
   },
   "cache": {
-    "74bff99295afcaeedc2e76ed": {
-      "at": 1797733591,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Zielinski y Montiel se enfrascan en discusión",
-        "caption": "Una discusión entre Ricardo Zielinski y Gonzalo Montiel desató el escándalo en el Trofeo de Campeones. Marcos Acuña se sumó al cruce que involucró a jugadores y cuerpos técnicos de ambos equipos, dejando a los dos entrenadores expulsados. La tensión se desató tras el tercer gol de River",
-        "visual_subject": "Ricardo Zielinski",
-        "personas": [
-          "Ricardo Zielinski",
-          "Gonzalo Montiel",
-          "Marcos Acuña"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "7bab6facaa97a2d3aee580c5": {
       "at": 1797733682,
       "provider": "gemini",
@@ -4752,6 +4731,32 @@
         ],
         "ciudad": [
           "London"
+        ]
+      }
+    },
+    "dc97be10b76138883888ea99": {
+      "at": 1797991660,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Araujo quiere quedarse en Liverpool, pero su traspaso aún no se define",
+        "caption": "Ronald Araujo, defensa de Barcelona cedido en Liverpool, dijo que su paso por el club inglés fue lo que necesitó. Liverpool puede pagar 47 millones de libras por su pase, pero aún no decidió si lo hará. Fabrizio Romano dijo que la decisión se tomará en 2027 y que primero habrá que negociar el salario del uruguayo.",
+        "visual_subject": "Ronald Araujo",
+        "personas": [
+          "Ronald Araujo",
+          "Fabrizio Romano",
+          "Richard Hughes",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
         ]
       }
     }
