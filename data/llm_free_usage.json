@@ -110,24 +110,26 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 15,
-      "success": 5,
+      "attempts": 17,
+      "success": 6,
       "failures": 2,
       "latencies_ms": [
         2448,
         2327,
         1729,
         2251,
-        1839
+        1839,
+        1770
       ],
       "quality": [
         85,
         85,
         70,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798020317
     }
@@ -137,8 +139,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "err",
@@ -175,6 +175,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -360,29 +362,6 @@
     }
   },
   "cache": {
-    "e83ac8a5c5b7fdcf7c6262a7": {
-      "at": 1797767401,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Golpe durísimo de Arsenal: aprueba fichaje récord de Antonio Nusa",
-        "caption": "Antonio Nusa obtuvo el ‘green light’ de Arsenal para un fichaje récord. El club inglés tendría que pagar cerca de €130 millones, superando los £100‑105 millones pagados por Declan Rice, según fuentes alemanas.",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Andrea Berta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": ""
-      }
-    },
     "912aad13ba4c1658ec9f03bc": {
       "at": 1797768188,
       "provider": "openrouter",
@@ -4802,6 +4781,20 @@
           "Torneo Clausura",
           "Torneo Apertura 2027"
         ],
+        "ciudad": []
+      }
+    },
+    "7cee41f0aff3163fcf6c175d": {
+      "at": 1798021160,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "AFA firmó acuerdo para tres amistosos de la Selección en Asia",
+        "caption": "La AFA firmó un acuerdo para que la Selección Argentina dispute tres amistosos en Asia. El pacto, que busca expandir la marca albiceleste en China y otros países asiáticos, llega tras dos giras frustradas en 2024 y este año. Sin embargo, los partidos solo se jugarán una vez que la FIFA otorgue el aval definitivo, lo que mantiene la fecha en el aire.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [],
         "ciudad": []
       }
     }
