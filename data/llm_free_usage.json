@@ -110,22 +110,24 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 11,
-      "success": 4,
+      "attempts": 13,
+      "success": 5,
       "failures": 2,
       "latencies_ms": [
         2448,
         2327,
         1729,
-        2251
+        2251,
+        1839
       ],
       "quality": [
         85,
         85,
         70,
+        85,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798020317
     }
@@ -134,8 +136,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -171,6 +171,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok",
         "rej"
@@ -358,27 +360,6 @@
     }
   },
   "cache": {
-    "1b4592c3fb59a781feeb06a1": {
-      "at": 1797764725,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Nadia Podoroska dejó de exigirse tanto y volvió al top 200",
-        "caption": "Nadia Podoroska reconstruyó su carrera durante 2026: ganó dos títulos ITF, disputó la final del WTA 250 de San Pablo y volvió a meterse entre las 200 mejores del mundo. Podoroska había llegado a perder todo su ranking tras una larga inactividad por las lesiones que sufrió. En una nota con Infobae, Podoroska hizo un balance de su regreso, habló de sus nuevos desafíos y definió su nueva manera de vivir el deporte: 'Dejé de exigirme tanto'.",
-        "visual_subject": "Nadia Podoroska",
-        "personas": [
-          "Nadia Podoroska"
-        ],
-        "clubes": [],
-        "competicion": [
-          "ITF",
-          "WTA 250 de San Pablo"
-        ],
-        "ciudad": [
-          "San Pablo"
-        ]
-      }
-    },
     "e83ac8a5c5b7fdcf7c6262a7": {
       "at": 1797767401,
       "provider": "groq",
@@ -4790,6 +4771,38 @@
           "Copa Libertadores"
         ],
         "ciudad": ""
+      }
+    },
+    "e627d54a144c482478db935c": {
+      "at": 1798020801,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Guillermo Barros Schelotto abandona Vélez y se rumorea en Racing",
+        "caption": "Guillermo Barros Schelotto dejó la dirección técnica de Vélez tras la eliminación en cuartos de final del Torneo Clausura contra Independiente. Según informes, tendría todo acordado para asumir el cargo en Racing, aunque el club aún no confirmó el nombramiento. Su salida deja a Vélez sin DT de cara al inicio del Torneo Apertura 2027, mientras Racing busca reforzar su plantel técnico antes del comienzo de la campaña.",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto",
+          "Matías Biscay",
+          "Nelson Vivas",
+          "Pedro Troglio",
+          "Carlos Matheu",
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Vélez",
+          "Racing",
+          "Huracán",
+          "Tigre",
+          "Atlético Tucumán",
+          "Banfield",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Torneo Clausura",
+          "Torneo Apertura 2027"
+        ],
+        "ciudad": []
       }
     }
   }
