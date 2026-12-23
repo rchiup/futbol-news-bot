@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798051037
     },
     "groq": {
-      "attempts": 63,
-      "success": 14,
-      "failures": 17,
+      "attempts": 65,
+      "success": 15,
+      "failures": 18,
       "latencies_ms": [
         2448,
         2327,
@@ -127,7 +127,8 @@
         2143,
         2196,
         1712,
-        2446
+        2446,
+        1984
       ],
       "quality": [
         85,
@@ -143,11 +144,12 @@
         85,
         100,
         70,
+        85,
         85
       ],
       "rejections": 32,
       "last_error": "http_429",
-      "blocked_until_utc": 1798039906
+      "blocked_until_utc": 1798041189
     }
   },
   "last_success": "groq",
@@ -163,8 +165,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -191,12 +191,14 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798039906
+      "open_until_utc": 1798041189
     },
     "gemini": {
       "recent": [
@@ -378,26 +380,6 @@
     }
   },
   "cache": {
-    "698384140817baff131baa48": {
-      "at": 1797776800,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Maresca banca a Donnarumma tras papelón que regaló gol del Hull",
-        "caption": "Maresca respaldó a Donnarumma, del City, tras error que dio gol del Hull. El arquero italiano salió mal, permitiendo el gol de descuento del Hull City que anuló la ventaja del City, y Maresca defendió su continuidad, avivando la polémica entre la hinchada.",
-        "visual_subject": "Maresca",
-        "personas": [
-          "Maresca",
-          "Gianluigi Donnarumma"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Hull City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "07f8694457322408123254f1": {
       "at": 1797779173,
       "provider": "openrouter",
@@ -4829,6 +4811,34 @@
           "Mundial 2026"
         ],
         "ciudad": []
+      }
+    },
+    "dc00ebaf35a00419be0db4d7": {
+      "at": 1798040013,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca adelanta a River en la carrera por Francisco Álvarez",
+        "caption": "Boca Juniors está a la cabeza de la negociación por el zaguero de Argentinos, Francisco Álvarez, según declaró el presidente de Argentinos, Cristian Malaspina. El xeneize habría superado a River, que ya había presentado una oferta en el mercado pasado, intensificando la disputa por el defensor. La llegada de Álvarez, junto al mediocampista Tiago Palacios de Estudiantes, busca reforzar un plantel que perderá varios titulares antes de iniciar la pretemporada el 2 de enero. Malaspina adelantó que en los próximos días habrá novedades y que el acuerdo beneficiará tanto a Boca como a Argentinos.",
+        "visual_subject": "Francisco Álvarez",
+        "personas": [
+          "Francisco Álvarez",
+          "Tiago Palacios",
+          "Cristian Malaspina",
+          "Román Riquelme"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Argentinos Juniors",
+          "River Plate",
+          "Estudiantes de La Plata"
+        ],
+        "competicion": [
+          "campeonato 2027"
+        ],
+        "ciudad": [
+          "Ezeiza"
+        ]
       }
     }
   }
