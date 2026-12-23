@@ -110,20 +110,22 @@
       "blocked_until_utc": 1798029342
     },
     "groq": {
-      "attempts": 9,
-      "success": 3,
+      "attempts": 11,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         2448,
         2327,
-        1729
+        1729,
+        2251
       ],
       "quality": [
         85,
         85,
-        70
+        70,
+        85
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798020317
     }
@@ -133,8 +135,6 @@
     "groq": {
       "recent": [
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -171,6 +171,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -356,26 +358,6 @@
     }
   },
   "cache": {
-    "a1c835cdf5d4a00a6b8982ba": {
-      "at": 1797762238,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern y Real Madrid persiguen a Szoboszlai",
-        "caption": "Dominik Szoboszlai, mediocampista del Liverpool, está en la mira de Bayern Munich y Real Madrid, según Transfer Talk. El rumor aviva la disputa por el talentoso húngaro y podría mover el mercado de pases europeo este invierno.",
-        "visual_subject": "Dominik Szoboszlai",
-        "personas": [
-          "Dominik Szoboszlai"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1b4592c3fb59a781feeb06a1": {
       "at": 1797764725,
       "provider": "openrouter",
@@ -4787,6 +4769,27 @@
         "ciudad": [
           "Avellaneda"
         ]
+      }
+    },
+    "2d65ff7ce8f15029a1cf6506": {
+      "at": 1798020688,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca lanza oferta formal por Tiago Palacios; Estudiantes se resiste",
+        "caption": "Boca Juniors hizo una oferta formal por el delantero Tiago Palacios para reforzar su ataque en la Libertadores 2027. Estudiantes respondió que no venderá al jugador y que evaluará cualquier propuesta concreta. Palacios, de 22 años, es pieza clave en Estudiantes y su posible salida genera debate sobre la ofensiva de Boca. Perfil Deportes indica que es la primera oferta oficial del Xeneize en este mercado.",
+        "visual_subject": "Tiago Palacios",
+        "personas": [
+          "Tiago Palacios"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": ""
       }
     }
   }
