@@ -2,9 +2,9 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 20,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         3398,
         3524,
@@ -51,7 +51,7 @@
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1797988216
+      "blocked_until_utc": 1797990930
     },
     "gemini": {
       "attempts": 20,
@@ -74,9 +74,24 @@
       "rejections": 10,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797986572
+    },
+    "openrouter": {
+      "attempts": 3,
+      "success": 2,
+      "failures": 0,
+      "latencies_ms": [
+        164250,
+        74244
+      ],
+      "quality": [
+        100,
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -172,7 +187,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -208,19 +222,17 @@
         "rej",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1797988216
+      "consecutive_errors": 5,
+      "open_until_utc": 1797990930
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "err",
-        "rej",
         "err",
         "err",
         "err",
@@ -257,10 +269,13 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1797987805
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -304,49 +319,6 @@
     }
   },
   "cache": {
-    "d191c7180d7fe998e44b2043": {
-      "at": 1797732617,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Martínez Quarta pensó en dejar el fútbol",
-        "caption": "Martínez Quarta reveló que después del partido con Boca pensó en dejar de jugar al fútbol, el Superclásico marcó su semestre y que incluso analizó el retiro, ahora expresa su deseo de quedarse en River. El zaguero de River obtuvo el Trofeo de Campeones y explicó su situación.",
-        "visual_subject": "Martínez Quarta",
-        "personas": [
-          "Martínez Quarta"
-        ],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Superclásico"
-        ],
-        "ciudad": []
-      }
-    },
-    "677d63c7f3ed21ed24c0ed14": {
-      "at": 1797732839,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bucks reciben multa de 15M y pierden picks",
-        "caption": "La NBA sancionó duramente a los Bucks con una multa de 15 millones y la suspensión del gerente general, una decisión que genera debate sobre su comparación con el caso de Kawhi, según ESPN NBA. Los detalles del caso de Gary Trent Jr y su impacto en el equipo son analizados por los expertos.",
-        "visual_subject": "",
-        "personas": [
-          "Gary Trent Jr",
-          "Kawhi"
-        ],
-        "clubes": [
-          "Bucks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "124a74a1ee044738ec218ef6": {
       "at": 1797733588,
       "provider": "cloudflare",
@@ -4733,6 +4705,45 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a6d0661c066f26d14b5d772b": {
+      "at": 1797989174,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "San Lorenzo: la oposición rechazó el cogobierno y la incertidumbre crece",
+        "caption": "San Lorenzo reunió a su CD por más de tres horas, pero la oposición rechazó el cogobierno para calmar las aguas. Según Olé Argentina, el intento de compartir la gestión fracasó y crece la incertidumbre en el club. La dirigencia buscó sumar otras agrupaciones al manejo del club, pero el rechazo opositor cerró la puerta a un acuerdo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "San Lorenzo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f0decc25c0e98743290f9dfb": {
+      "at": 1797989249,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Papelón de Campazzo: expulsado a los 9' y Real Madrid pierde",
+        "caption": "Facundo Campazzo fue expulsado a los nueve minutos de la 19ª fecha de la Euroliga ante Virtus Bologna. El Real Madrid terminó perdiendo el partido tras la salida del cordobés. La roja temprana condicionó al Merengue, que no pudo revertir el marcador adverso.",
+        "visual_subject": "Facundo Campazzo",
+        "personas": [
+          "Facundo Campazzo"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Virtus Bologna"
+        ],
+        "competicion": [
+          "Euroliga"
+        ],
+        "ciudad": [
+          "Bologna"
+        ]
       }
     }
   }
