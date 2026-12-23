@@ -2,8 +2,8 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 51,
-      "success": 22,
+      "attempts": 59,
+      "success": 25,
       "failures": 6,
       "latencies_ms": [
         3398,
@@ -27,7 +27,10 @@
         3392,
         2643,
         5703,
-        3461
+        3461,
+        6623,
+        3948,
+        4137
       ],
       "quality": [
         100,
@@ -51,9 +54,12 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 23,
+      "rejections": 28,
       "last_error": "content_rejected",
       "blocked_until_utc": 1797994912
     },
@@ -80,25 +86,27 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 5,
+      "attempts": 20,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         164250,
         74244,
         222311,
         81269,
-        168518
+        168518,
+        172333
       ],
       "quality": [
         100,
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 7,
-      "last_error": "invalid_output",
+      "rejections": 11,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -200,14 +208,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -237,18 +237,21 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "err",
@@ -283,9 +286,14 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -330,122 +338,6 @@
     }
   },
   "cache": {
-    "24eef3185950d27a1a45d900": {
-      "at": 1797737292,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River aplastó 4-0 a Belgrano y se quedó con el Trofeo",
-        "caption": "River goleó 4-0 a Belgrano con tantos de Driussi, Almada, Montiel y Correa para alzar el Trofeo de Campeones. El equipo de Núñez logró su segundo título en apenas siete días tras haber conquistado el Torneo Clausura frente a Rosario Central.",
-        "visual_subject": "River Plate",
-        "personas": [
-          "Driussi",
-          "Almada",
-          "Montiel",
-          "Correa"
-        ],
-        "clubes": [
-          "River Plate",
-          "Belgrano",
-          "Rosario Central",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Torneo Clausura",
-          "Supercopa Argentina",
-          "Supercopa Internacional"
-        ],
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "701edd26531e109f73ac43ec": {
-      "at": 1797752363,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea y Aston Villa empatan en Stamford Bridge",
-        "caption": "Joao Pedro regresa al entrenamiento tras lesión, mientras que Chelsea busca su sexta victoria en casa. Aston Villa tiene tres victorias en sus últimos cuatro partidos en Stamford Bridge.",
-        "visual_subject": "",
-        "personas": [
-          "Joao Pedro",
-          "Xabi Alonso",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "df3186007aefc953f818627a": {
-      "at": 1797752368,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jamie O'Hara apunta contra Solanke",
-        "caption": "Jamie O'Hara pidió que Tottenham se deshaga de Dominic Solanke después de que este fallara dos oportunidades claras contra Liverpool, y sugirió que Richarlison sería una mejor opción en el equipo titular. O'Hara criticó duramente a Solanke, calificándolo de 'guff' y expresando su frustración por la falta de efectividad del delantero.",
-        "visual_subject": "Jamie O'Hara",
-        "personas": [
-          "Jamie O'Hara",
-          "Dominic Solanke",
-          "Richarlison",
-          "De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "18006511aed708986e4c0c0d": {
-      "at": 1797752984,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mourinho se debate entre Europa y La Liga",
-        "caption": "Jose Mourinho lidera a Real Madrid con un rendimiento perfecto en la Champions League, pero en La Liga han perdido terreno. Con 11 puntos menos que Barcelona, la presión aumenta para recuperar el ritmo en el campeonato doméstico. La diferencia en la eficiencia en el gol es notable, con un 20.2% de conversión en la Champions League y solo 14.1% en La Liga.",
-        "visual_subject": "Jose Mourinho",
-        "personas": [
-          "Jose Mourinho",
-          "Kylian Mbappe",
-          "Vinicius Junior",
-          "Yan Diomande",
-          "Arda Guler",
-          "Jude Bellingham"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Barcelona",
-          "Deportivo La Coruna",
-          "Inter Milan",
-          "Roma",
-          "RB Leipzig",
-          "AEK Athens",
-          "PSV Eindhoven",
-          "Arsenal",
-          "Real Betis",
-          "Atletico Madrid",
-          "Alaves",
-          "Athletic Club"
-        ],
-        "competicion": [
-          "Champions League",
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
     "5d6f0f7f1a4e0cc763d068db": {
       "at": 1797753825,
       "provider": "openrouter",
@@ -4788,6 +4680,91 @@
         "ciudad": [
           "Miami"
         ]
+      }
+    },
+    "f0f7c2d92e67f62ef0fd1139": {
+      "at": 1797995921,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Argentina clasificó al Mundial de básquetbol 2027 con dos fechas libres",
+        "caption": "Pablo Prigioni protagoniza el documental de 30 minutos de la Confederación Argentina de Básquetbol, según Clarín Deportes. La selección masculina aseguró su lugar en Qatar 2027 con dos fechas de anticipación en las Eliminatorias. El material repasa el ciclo de Pablo Prigioni con la Selección y muestra el detrás de escena de los últimos tres años.",
+        "visual_subject": "Pablo Prigioni",
+        "personas": [
+          "Pablo Prigioni"
+        ],
+        "clubes": [
+          "Argentina"
+        ],
+        "competicion": [
+          "Mundial de básquetbol 2027",
+          "Eliminatorias"
+        ],
+        "ciudad": []
+      }
+    },
+    "f1f214c7d47924c92d3dbacd": {
+      "at": 1797996171,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Verstappen supera a Fangio y Senna en polémico ranking",
+        "caption": "Un portal especializado posicionó a Max Verstappen como el mejor piloto de la historia de la Fórmula 1, por delante de Juan Manuel Fangio y Michael Schumacher. El sistema empleado generó polémica porque dejó afuera del top diez a Ayrton Senna. El ranking utilizó una versión adaptada del sistema Elo para comparar pilotos de distintas épocas.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Juan Manuel Fangio",
+          "Michael Schumacher",
+          "Ayrton Senna",
+          "Kimi Antonelli",
+          "Fernando Alonso"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "5ecc57e71559977a08e9f9af": {
+      "at": 1797996176,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Kai Havertz iguala a Van Persie",
+        "caption": "Kai Havertz ha igualado a Robin van Persie en goles en Premier League contra equipos del Big Six para Arsenal. Havertz ha anotado 3 goles en estos partidos, igualando el récord de Van Persie. La lista de goleadores de Arsenal contra el Big Six incluye a varios jugadores, con Theo Walcott como líder con 17 goles.",
+        "visual_subject": "Kai Havertz",
+        "personas": [
+          "Kai Havertz",
+          "Robin van Persie",
+          "Theo Walcott"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9e970cbe83efe1c3ba5a64c0": {
+      "at": 1797996180,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinícius Júnior denuncia racismo y presión",
+        "caption": "Vinícius Júnior recordó el insulto que más lo dañó y reclamó igualdad de oportunidades para las personas negras. El delantero del Real Madrid admitió que a veces se cansa de ser Vini y que la exposición mediática le generó un costo emocional. Vinícius Júnior habló sobre el hostigamiento racista en estadios de España, como en Mestalla.",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Flamengo"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
