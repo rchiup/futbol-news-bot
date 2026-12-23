@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798073404
     },
     "groq": {
-      "attempts": 101,
-      "success": 21,
-      "failures": 34,
+      "attempts": 103,
+      "success": 22,
+      "failures": 35,
       "latencies_ms": [
         2448,
         2327,
@@ -134,7 +134,8 @@
         1812,
         1708,
         1969,
-        2353
+        2353,
+        1739
       ],
       "quality": [
         85,
@@ -157,11 +158,12 @@
         85,
         75,
         100,
+        85,
         85
       ],
       "rejections": 46,
       "last_error": "http_429",
-      "blocked_until_utc": 1798064813
+      "blocked_until_utc": 1798065948
     }
   },
   "last_success": "groq",
@@ -170,8 +172,6 @@
       "recent": [
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "rej",
@@ -206,11 +206,13 @@
         "rej",
         "err",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798064813
+      "open_until_utc": 1798065948
     },
     "gemini": {
       "recent": [
@@ -392,27 +394,6 @@
     }
   },
   "cache": {
-    "10d696adade98f2b39be4ed6": {
-      "at": 1797786337,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Cristian Pavón vuelve a Talleres después de más de 12 años",
-        "caption": "Cristian Pavón vuelve a Talleres de Córdoba tras más de 12 años. Llega desde Gremio de Brasil, según Olé Argentina. Regresa al club que lo vio nacer, tras su paso por Brasil.",
-        "visual_subject": "Cristian Pavón",
-        "personas": [
-          "Cristian Pavón"
-        ],
-        "clubes": [
-          "Talleres de Córdoba",
-          "Gremio"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "9c064c4fbc8f56af7a3b066b": {
       "at": 1797789568,
       "provider": "groq",
@@ -4853,6 +4834,27 @@
         "ciudad": [
           "Argentina",
           "Azul"
+        ]
+      }
+    },
+    "24864dd6d88c75f1b9871f3b": {
+      "at": 1798064881,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mastantuono en la mira de la Fiorentina tras ida y vuelta",
+        "caption": "Mastantuono, ex River, está bajo la lupa de la Fiorentina tras un ida y vuelta con la directiva que puso en duda su continuidad. El equipo de Florencia atraviesa una mala racha y, según fuentes italianas, la incertidumbre sobre el jugador podría complicar aún más la situación. Si decide marcharse, la escuadra tendría que buscar un reemplazo en pleno mercado de pases, aunque aún no hay ofertas concretas.",
+        "visual_subject": "Mastantuono",
+        "personas": [
+          "Mastantuono"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Florencia"
         ]
       }
     }
