@@ -1,161 +1,44 @@
 {
-  "date_utc": "2026-12-22",
+  "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 27,
+      "attempts": 8,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
-        3399,
-        4073,
-        3945,
-        3822,
-        2681,
-        3169,
-        2966,
-        4192,
-        2926,
-        8497,
-        2423,
-        5402,
-        4058,
-        2660,
-        6294,
-        3042,
-        3610,
-        2374,
-        3591,
-        4906,
-        3835,
-        2306,
-        2432,
-        4275,
-        4655,
-        3009,
-        3468
+        3398,
+        3524,
+        2253,
+        3599,
+        8570
       ],
       "quality": [
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
         100,
         100,
         100,
         100,
         100
       ],
-      "rejections": 33,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
-    "groq": {
-      "attempts": 86,
-      "success": 15,
-      "failures": 22,
-      "latencies_ms": [
-        2732,
-        2555,
-        2482,
-        1647,
-        1700,
-        1752,
-        2432,
-        1450,
-        1769,
-        2214,
-        3177,
-        1634,
-        1586,
-        2029,
-        2284
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        100,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        100,
-        100
-      ],
-      "rejections": 49,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797998190
-    },
     "gemini": {
-      "attempts": 20,
-      "success": 7,
-      "failures": 6,
+      "attempts": 3,
+      "success": 2,
+      "failures": 0,
       "latencies_ms": [
-        1070,
-        971,
-        1055,
-        1446,
-        1155,
-        865,
-        1000
+        1245,
+        879
       ],
       "quality": [
         85,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100
+        85
       ],
-      "rejections": 7,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 26,
-      "success": 4,
-      "failures": 14,
-      "latencies_ms": [
-        238429,
-        95030,
-        65825,
-        144019
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 8,
-      "last_error": "http_429",
-      "blocked_until_utc": 1797987805
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -205,9 +88,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "err",
@@ -244,21 +124,16 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -290,6 +165,14 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -383,182 +266,6 @@
     }
   },
   "cache": {
-    "bfa323fd832c772a85ead572": {
-      "at": 1797725208,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gakpo le da el tercer lugar a Liverpool",
-        "caption": "Cody Gakpo anotó dos goles para llevar a Liverpool a una victoria 2-1 contra Tottenham Hotspur el sábado en Anfield. Con este resultado, Liverpool se posiciona tercer lugar en la Premier League. La victoria de Liverpool se debe en gran parte a la efectividad de Gakpo en el ataque",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Anfield"
-        ]
-      }
-    },
-    "e49d440f1f205dbfba37bf0b": {
-      "at": 1797725212,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gakpo le recuerda a Liverpool su calidad",
-        "caption": "Cody Gakpo anotó dos goles en la victoria de Liverpool sobre Tottenham, mostrando su valía para el equipo de Andoni Iraola. Con 10 participaciones en goles contra los Spurs, Gakpo demostró ser un activo importante para los Reds.",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo",
-          "Andoni Iraola",
-          "Dion Dublin"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham",
-          "Manchester City",
-          "PSG",
-          "Leeds",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League",
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Anfield"
-        ]
-      }
-    },
-    "a771dddca3d40e9cf7347885": {
-      "at": 1797725215,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gakpo le da la victoria a Liverpool",
-        "caption": "Cody Gakpo anotó dos goles para darle a Liverpool una victoria 2-1 sobre Tottenham, subiendo al tercer lugar en la Premier League, según informa BBC Sport. Esta victoria mantiene la presión sobre los dos primeros lugares de la tabla.",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "deeb40d9a507944e04aa10b6": {
-      "at": 1797725224,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mikel Arteta cumple siete años en Arsenal",
-        "caption": "Mikel Arteta se prepara para celebrar su séptimo año al mando de Arsenal, con un equipo que lidera la Premier League. Arteta ha desarrollado una rutina matutina para mantener la claridad en su trabajo, y se siente agradecido por el progreso del club desde su llegada en 2019. Con un nuevo contrato que lo vincula al club hasta 2030, Arteta se muestra optimista sobre el futuro de Arsenal.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Mauricio Pochettino",
-          "Unai Emery",
-          "Pep Guardiola",
-          "Albert Stuivenberg",
-          "Arsène Wenger"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Hertfordshire"
-        ]
-      }
-    },
-    "243e2a416f3bbd8157846af9": {
-      "at": 1797725231,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gakpo supera a delanteros de 190 millones",
-        "caption": "Cody Gakpo anotó dos goles y fue el factor decisivo en la victoria de Liverpool sobre Spurs, demostrando su valía como jugador clave para su equipo. Los delanteros de Spurs, valorados en 190 millones, no lograron igualar su desempeño.",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo",
-          "Roberto De Zerbi",
-          "Andoni Iraola",
-          "Angel Di Maria"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Spurs"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "7e251d205981855f6191cb9c": {
-      "at": 1797725310,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea decide vender a Estevao Willian",
-        "caption": "Estevao Willian podría dejar Chelsea en enero. Arsenal ofreció £90m por el joven extremo brasileño, quien no tiene garantizado un lugar en la alineación titular de Xabi Alonso. El equipo londinense estaría dispuesto a vender al jugador.",
-        "visual_subject": "Estevao Willian",
-        "personas": [
-          "Estevao Willian",
-          "Xabi Alonso",
-          "Fabrizio Romano",
-          "Pat Nevin"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "5f319309a558197b24f1e6a4": {
-      "at": 1797725314,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "De Zerbi defiende a Solanke pese a derrota",
-        "caption": "Roberto De Zerbi destacó la buena actuación de Dominic Solanke en la derrota 2-1 de Tottenham ante Liverpool, a pesar de que el delantero falló varias oportunidades de gol. Solanke jugó 89 minutos y tuvo tres disparos, uno de ellos a puerta, y De Zerbi consideró que tuvo mala suerte. Por su parte, Cody Gakpo, goleador del partido, elogió a Spurs y destacó que el espacio en el campo les permitió crear oportunidades.",
-        "visual_subject": "Roberto De Zerbi",
-        "personas": [
-          "Roberto De Zerbi",
-          "Dominic Solanke",
-          "Cody Gakpo"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Anfield"
-        ]
-      }
-    },
     "af8094888a75356c82d8d08c": {
       "at": 1797725318,
       "provider": "cloudflare",
@@ -4813,6 +4520,162 @@
         ],
         "competicion": [
           "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "89d3d455e2f3e1ebe11b6e28": {
+      "at": 1797984614,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Walter Samuel se aleja de la selección argentina",
+        "caption": "Walter Samuel, ex integrante del cuerpo técnico de Lionel Scaloni, decidió dejar la selección argentina tras el Mundial 2026. Expresó su deseo de ser entrenador principal y está tranquilo esperando su oportunidad. Samuel recordó el partido ante España y habló sobre su futuro en el fútbol.",
+        "visual_subject": "Walter Samuel",
+        "personas": [
+          "Walter Samuel",
+          "Lionel Scaloni"
+        ],
+        "clubes": [
+          "Inter",
+          "Lazio"
+        ],
+        "competicion": [
+          "Mundial",
+          "Supercopa de Italia"
+        ],
+        "ciudad": []
+      }
+    },
+    "44c41321fabf3e88c4598cfc": {
+      "at": 1797984617,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca se coronó campeón hace 50 años",
+        "caption": "El Xeneize le ganó 1-0 al Millonario en el estadio de Racing el 22 de diciembre de 1976. Este martes se cumplen 50 años de aquel título del Torneo Nacional que permitió a Boca jugar su primera final contra River. La victoria significó el primer campeonato para el equipo en ese torneo.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River",
+          "Racing",
+          "Millonario"
+        ],
+        "competicion": [
+          "Torneo Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "9c5c8d9f5656b5af5d0eb8de": {
+      "at": 1797984620,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Romero sobre el cruce con Boca",
+        "caption": "Federico Romero habló del cruce histórico con Boca en la Copa Argentina. Se refirió a los cambios en el equipo para llegar en condiciones. El presidente de Atenas se prepara para el debut.",
+        "visual_subject": "Federico Romero",
+        "personas": [
+          "Federico Romero"
+        ],
+        "clubes": [
+          "Atenas",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "5f3ce8f3b357283ab8fe110c": {
+      "at": 1797984624,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca Juniors ofrece 4,5 millones y a Milton Giménez por Tiago Palacios",
+        "caption": "Boca Juniors presentó una propuesta formal a Estudiantes de La Plata para contratar a Tiago Palacios, incluyendo el pase de Milton Giménez en la operación. El delantero uruguayo es un pedido expreso de Rodolfo Arruabarrena para el plantel 2027. La dirigencia xeneize valora a Milton Giménez en 2 millones de dólares, mientras que Estudiantes busca un atacante ante las posibles salidas de Lucas Alario y Adolfo Gaich. La negociación sigue abierta entre ambos clubes.",
+        "visual_subject": "Tiago Palacios",
+        "personas": [
+          "Tiago Palacios",
+          "Rodolfo Arruabarrena",
+          "Juan Román Riquelme",
+          "Milton Giménez",
+          "Lucas Alario",
+          "Adolfo Gaich",
+          "Cacique Medina",
+          "Germán García Grova"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Banfield"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Sudamericana"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "c121bd8db89a470a10f3ed5e": {
+      "at": 1797984628,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Guillermo Barros Schelotto deja Vélez y firma con Racing",
+        "caption": "Guillermo Barros Schelotto acordó su salida de Vélez y firmará por dos años con Racing. El Mellizo asumirá al frente del plantel de la Academia. La presentación de Barros Schelotto como nuevo DT de Racing está pendiente de confirmación de fecha.",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Vélez",
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e531d81932298062767d573b": {
+      "at": 1797984631,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca presenta su primera oferta formal por Tiago Palacios",
+        "caption": "Boca inició las gestiones oficiales para contratar a Tiago Palacios tras enviar una propuesta concreta a Estudiantes de La Plata. El Xeneize se guardó una carta bajo la manga para continuar las negociaciones mientras aguarda la respuesta del Pincha. El volante ofensivo es el principal apuntado por la dirigencia para reforzar el plantel en este mercado de pases.",
+        "visual_subject": "Tiago Palacios",
+        "personas": [
+          "Tiago Palacios"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes de La Plata"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "67ee4d06c811b5b1f6f3a22a": {
+      "at": 1797984640,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Luifa Artime: imposible contra River",
+        "caption": "Luifa Artime, presidente de Belgrano, habló sobre la final perdida con River. El Millonario se impuso por 4-0 en el Trofeo de Campeones. Artime considera que es imposible ganar si no se hace un partido perfecto. La derrota por 4-0 muestra la brecha entre ambos equipos.",
+        "visual_subject": "Luifa Artime",
+        "personas": [
+          "Luifa Artime"
+        ],
+        "clubes": [
+          "Belgrano",
+          "River"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
         ],
         "ciudad": []
       }
