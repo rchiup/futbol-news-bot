@@ -110,9 +110,9 @@
       "blocked_until_utc": 1798073404
     },
     "groq": {
-      "attempts": 107,
-      "success": 23,
-      "failures": 37,
+      "attempts": 109,
+      "success": 24,
+      "failures": 38,
       "latencies_ms": [
         2448,
         2327,
@@ -136,7 +136,8 @@
         1969,
         2353,
         1739,
-        2009
+        2009,
+        2190
       ],
       "quality": [
         85,
@@ -161,19 +162,18 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 47,
       "last_error": "http_429",
-      "blocked_until_utc": 1798068306
+      "blocked_until_utc": 1798068861
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "err",
         "rej",
@@ -209,12 +209,14 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798068306
+      "open_until_utc": 1798068861
     },
     "gemini": {
       "recent": [
@@ -396,28 +398,6 @@
     }
   },
   "cache": {
-    "b5623dcb97d95d3b5b957654": {
-      "at": 1797789569,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arthur Sales (Mamelodi Sundowns) en grave estado tras accidente",
-        "caption": "Arthur Sales, jugador de Mamelodi Sundowns, fue operado de urgencia tras una lesión grave en la cabeza durante una práctica. El club confirmó que el futbolista, que había disputado la final Intercontinental contra el PSG, está en estado crítico y el próximo partido frente a Stellenbosch FC se pospuso.",
-        "visual_subject": "Arthur Sales",
-        "personas": [
-          "Arthur Sales"
-        ],
-        "clubes": [
-          "Mamelodi Sundowns"
-        ],
-        "competicion": [
-          "Intercontinental"
-        ],
-        "ciudad": [
-          "Ciudad del Cabo"
-        ]
-      }
-    },
     "43687ce196ca8b39a05c2bd6": {
       "at": 1797789705,
       "provider": "groq",
@@ -4858,6 +4838,26 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "6c84eab63db91ba8083759c8": {
+      "at": 1798068332,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Estudiantes negocia con Marchesín y confirma regreso de Corcho Rodríguez",
+        "caption": "Estudiantes avanzó en el mercado de pases al iniciar negociaciones con el arquero argentino Emiliano Marchesín. Al mismo tiempo, el club selló el regreso del volante Corcho Rodríguez, campeón con la camiseta de la institución. La medida busca reforzar el plantel tras la baja del veterano arquero Fernando Muslera, que dejó libre el arco.",
+        "visual_subject": "Corcho Rodríguez",
+        "personas": [
+          "Marchesín",
+          "Corcho Rodríguez",
+          "Muslera"
+        ],
+        "clubes": [
+          "Estudiantes"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
