@@ -76,22 +76,24 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 9,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 2,
       "latencies_ms": [
         164250,
         74244,
         222311,
-        81269
+        81269,
+        168518
       ],
       "quality": [
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
@@ -238,8 +240,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -277,6 +277,8 @@
         "err",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -324,23 +326,6 @@
     }
   },
   "cache": {
-    "7bab6facaa97a2d3aee580c5": {
-      "at": 1797733682,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ashley Small gana por nocaut técnico tras un doble derribo insólito",
-        "caption": "Ashley Small y Tim Healy se desplomaron al mismo tiempo en el segundo round tras conectar sendos zurdazos. El árbitro decidió que solo Small estaba en condiciones de continuar, decretando el final del combate por nocaut técnico.",
-        "visual_subject": "Ashley Small",
-        "personas": [
-          "Ashley Small",
-          "Tim Healy"
-        ],
-        "clubes": [],
-        "competicion": "Boxeo",
-        "ciudad": ""
-      }
-    },
     "37193da682d8ca6c8cbb7e9b": {
       "at": 1797734382,
       "provider": "cloudflare",
@@ -4756,6 +4741,31 @@
           "Premier League"
         ],
         "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "983e9015ce1aa029b1a64ce6": {
+      "at": 1797993561,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Liverpool vende a Chiesa y Tsimikas para fichar a Lamine Camara",
+        "caption": "Liverpool acuerda fichar a Lamine Camara, joven mediocampista defensivo que destaca en la Ligue 1. Venderá a Federico Chiesa y Kostas Tsimikas, cuyas salidas liberarán la masa salarial, para financiar el fichaje de 59 millones. Mónaco valora al jugador en 70 millones y Chelsea rechazó la operación en verano. Iraola impulsa la incorporación y Liverpool acelera los trámites antes de enero.",
+        "visual_subject": "Lamine Camara",
+        "personas": [
+          "Lamine Camara",
+          "Federico Chiesa",
+          "Kostas Tsimikas",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "AS Monaco"
+        ],
+        "competicion": "Premier League",
+        "ciudad": [
+          "Mónaco",
           "Liverpool"
         ]
       }
