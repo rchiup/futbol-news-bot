@@ -2,9 +2,9 @@
   "date_utc": "2026-12-23",
   "providers": {
     "cloudflare": {
-      "attempts": 46,
+      "attempts": 47,
       "success": 20,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         3398,
         3524,
@@ -51,7 +51,7 @@
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1797990930
+      "blocked_until_utc": 1797994912
     },
     "gemini": {
       "attempts": 20,
@@ -76,16 +76,18 @@
       "blocked_until_utc": 1797986572
     },
     "openrouter": {
-      "attempts": 4,
-      "success": 2,
-      "failures": 1,
+      "attempts": 6,
+      "success": 3,
+      "failures": 2,
       "latencies_ms": [
         164250,
-        74244
+        74244,
+        222311
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "invalid_output",
@@ -188,7 +190,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -223,21 +224,20 @@
         "rej",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1797990930
+      "consecutive_errors": 6,
+      "open_until_utc": 1797994912
     },
     "openrouter": {
       "recent": [
         "err",
         "err",
-        "err",
-        "err",
         "rej",
         "ok",
         "rej",
@@ -273,6 +273,8 @@
         "ok",
         "ok",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
@@ -320,25 +322,6 @@
     }
   },
   "cache": {
-    "124a74a1ee044738ec218ef6": {
-      "at": 1797733588,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River se coronó campeón del Trofeo de Campeones",
-        "caption": "River llegó a 74 títulos y se acerca a tres de Boca en el ranking general, igualando al Xeneize en copas nacionales y ampliando su ventaja en conquistas locales.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "74bff99295afcaeedc2e76ed": {
       "at": 1797733591,
       "provider": "cloudflare",
@@ -4744,6 +4727,31 @@
         ],
         "ciudad": [
           "Bologna"
+        ]
+      }
+    },
+    "af2b97ff75a66d4362f968bd": {
+      "at": 1797991072,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Sam Kerr vuelve a Chelsea desde Gotham por tres años y medio",
+        "caption": "Sam Kerr vuelve a Chelsea procedente de Gotham FC tras firmar un contrato de tres años y medio, según The Guardian. La delantera australiana iguala el récord de Chelsea con 116 goles en su primera etapa en el club. Sam Kerr ganó el NWSL Shield con Gotham en seis meses, pero perdió la semifinal de playoffs ante Kansas City Current. Chelsea lidera la Superliga Femenina de Inglaterra y podría jugar ante Manchester City el 10 de enero.",
+        "visual_subject": "Sam Kerr",
+        "personas": [
+          "Sam Kerr",
+          "Sonia Bompastor"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Gotham FC"
+        ],
+        "competicion": [
+          "Women’s Super League",
+          "NWSL"
+        ],
+        "ciudad": [
+          "London"
         ]
       }
     }
