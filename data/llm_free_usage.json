@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 113,
-      "success": 25,
-      "failures": 51,
+      "attempts": 115,
+      "success": 26,
+      "failures": 52,
       "latencies_ms": [
         1371,
         2180,
@@ -83,7 +83,8 @@
         2635,
         2021,
         1438,
-        2084
+        2084,
+        2066
       ],
       "quality": [
         85,
@@ -110,11 +111,12 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 37,
       "last_error": "http_429",
-      "blocked_until_utc": 1798146976
+      "blocked_until_utc": 1798148510
     },
     "openrouter": {
       "attempts": 27,
@@ -143,8 +145,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -182,10 +182,12 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798146976
+      "consecutive_errors": 1,
+      "open_until_utc": 1798148510
     },
     "gemini": {
       "recent": [
@@ -367,23 +369,6 @@
     }
   },
   "cache": {
-    "f861de7860827df34acc7cc4": {
-      "at": 1797843552,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Colapinto se burla de su habilidad futbolística",
-        "caption": "Colapinto admitió ser 'bastante patadura' y consideró una vergüenza jugar al fútbol, destacando la presencia de Lionel Messi en la Bombonera",
-        "visual_subject": "Colapinto",
-        "personas": [
-          "Colapinto",
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8d4ae3926c2736f6e7569c17": {
       "at": 1797843556,
       "provider": "cloudflare",
@@ -4917,6 +4902,25 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f00d039c05beab12bf42d37c": {
+      "at": 1798147099,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mauro Coronel sigue en la carpeta de River, asegura su representante",
+        "caption": "Mauro Coronel sigue vivo en la carpeta de River, según confirmó su representante. El negociador informó que mantiene charlas con Núñez, encargado del mercado del club, y que la operación no se enfrió. El jugador, considerado una joya de la selección, podría reforzar al plantel si se concreta el traspaso. River busca reforzar su ataque antes del cierre del mercado de pases, avivando la expectativa de la hinchada.",
+        "visual_subject": "Mauro Coronel",
+        "personas": [
+          "Mauro Coronel",
+          "Núñez"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": ""
       }
     }
   }
