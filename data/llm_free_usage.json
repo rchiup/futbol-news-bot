@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 48,
-      "success": 13,
-      "failures": 24,
+      "attempts": 50,
+      "success": 14,
+      "failures": 25,
       "latencies_ms": [
         1371,
         2180,
@@ -71,7 +71,8 @@
         1630,
         1775,
         2059,
-        1769
+        1769,
+        2007
       ],
       "quality": [
         85,
@@ -86,11 +87,12 @@
         85,
         100,
         85,
+        85,
         85
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798106224
+      "blocked_until_utc": 1798107598
     },
     "openrouter": {
       "attempts": 2,
@@ -110,8 +112,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -142,6 +142,8 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -149,7 +151,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798106224
+      "open_until_utc": 1798107598
     },
     "gemini": {
       "recent": [
@@ -331,23 +333,6 @@
     }
   },
   "cache": {
-    "540b78049bfe24d25eb088b4": {
-      "at": 1797811980,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Messi se luce con gol y asistencia",
-        "caption": "Leo Messi anotó un gol de cabeza y dio una asistencia en el partido de despedida de Carlos Tevez, recibiendo ovaciones de la gente. La gente no para de ovacionarlo por su gran actuación.",
-        "visual_subject": "Leo Messi",
-        "personas": [
-          "Leo Messi",
-          "Carlos Tevez"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c95798d5c2f3bbc1a900ad8e": {
       "at": 1797811984,
       "provider": "cloudflare",
@@ -4875,6 +4860,32 @@
         "ciudad": [
           "Avellaneda"
         ]
+      }
+    },
+    "1f41ac112b90681d049e3384": {
+      "at": 1798106251,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arteta bajo presión: Liverpool y Man United quieren a Ben White",
+        "caption": "Ben White está en el centro del interés de Liverpool y Manchester United mientras el Arsenal decide su futuro en enero. El defensa, con 18 meses de contrato y sin oferta de renovación, ha sido elogiado por Mikel Arteta como pieza clave en la defensa. Arteta afirmó que White es decisivo y que su reacción en la cancha muestra su calidad. La presión sobre el técnico se intensifica, pues perder a White complicaría la cobertura defensiva del club.",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Ben White",
+          "Mikel Arteta",
+          "Virgil van Dijk",
+          "Jeremie Frimpong",
+          "Jurrien Timber"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Manchester United",
+          "Arsenal",
+          "Bayern Munich",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
