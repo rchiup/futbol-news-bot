@@ -41,20 +41,22 @@
       "blocked_until_utc": 1798088764
     },
     "groq": {
-      "attempts": 11,
-      "success": 2,
-      "failures": 4,
+      "attempts": 13,
+      "success": 3,
+      "failures": 5,
       "latencies_ms": [
         1371,
-        2180
+        2180,
+        2191
       ],
       "quality": [
+        85,
         85,
         85
       ],
       "rejections": 5,
       "last_error": "http_429",
-      "blocked_until_utc": 1798079989
+      "blocked_until_utc": 1798081272
     },
     "openrouter": {
       "attempts": 1,
@@ -77,8 +79,6 @@
         "rej",
         "err",
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -107,13 +107,15 @@
         "err",
         "rej",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798079989
+      "open_until_utc": 1798081272
     },
     "gemini": {
       "recent": [
@@ -295,23 +297,6 @@
     }
   },
   "cache": {
-    "2e607afce4eda805d56c6b9d": {
-      "at": 1797802303,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Golpe a Crystal Palace: empata 1‑1 con Liverpool y cae al play‑off",
-        "caption": "Crystal Palace logró empatar 1‑1 en Anfield tras remontar, pero el punto los dejó en la zona de play‑off de descenso de la WSL. El empate mantiene a Liverpool fuera de la lucha, mientras la defensa del Palace cedió en los minutos finales.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Crystal Palace",
-          "Liverpool"
-        ],
-        "competicion": "Women's Super League",
-        "ciudad": "Liverpool"
-      }
-    },
     "5b5a0032c0ce974dae4f9c52": {
       "at": 1797805789,
       "provider": "groq",
@@ -4766,6 +4751,25 @@
           "Boca Juniors",
           "Tigres de México",
           "Palmeiras"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d1377d25f539f9b8258f7920": {
+      "at": 1798080097,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ferrari denuncia desinformación tras su paso de Central a River",
+        "caption": "Ferrari afirmó que hubo desinformación que le dolió y que se dijeron pavadas tras su salida de Central y su llegada a River para trabajar con Ponzio. El ex futbolista dejó su cargo de coordinador de las divisiones inferiores del Canalla para sumarse al cuerpo técnico del León. El anuncio reaviva la discusión entre ambas hinchadas sobre su gestión en la cantera.",
+        "visual_subject": "Ferrari",
+        "personas": [
+          "Ferrari"
+        ],
+        "clubes": [
+          "Central",
+          "River"
         ],
         "competicion": [],
         "ciudad": []
