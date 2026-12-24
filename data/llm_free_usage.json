@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 46,
-      "success": 12,
-      "failures": 23,
+      "attempts": 48,
+      "success": 13,
+      "failures": 24,
       "latencies_ms": [
         1371,
         2180,
@@ -70,7 +70,8 @@
         2257,
         1630,
         1775,
-        2059
+        2059,
+        1769
       ],
       "quality": [
         85,
@@ -84,11 +85,12 @@
         85,
         85,
         100,
+        85,
         85
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798104809
+      "blocked_until_utc": 1798106224
     },
     "openrouter": {
       "attempts": 2,
@@ -105,8 +107,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "err",
         "ok",
         "err",
@@ -142,12 +142,14 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798104809
+      "open_until_utc": 1798106224
     },
     "gemini": {
       "recent": [
@@ -329,27 +331,6 @@
     }
   },
   "cache": {
-    "13f12ac6501a719b2eeef01d": {
-      "at": 1797811872,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wawrinka se despide con emotivo adiós",
-        "caption": "Stan Wawrinka, tres veces campeón de Grand Slam, tuvo un emotivo adiós en Ginebra tras casi 25 años de carrera, acompañado por Federer, Murray y Monfils. Fue un momento especial para el tenista. La despedida se llevó a cabo en su ciudad natal.",
-        "visual_subject": "Stan Wawrinka",
-        "personas": [
-          "Stan Wawrinka",
-          "Federer",
-          "Murray",
-          "Monfils"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "Ginebra"
-        ]
-      }
-    },
     "540b78049bfe24d25eb088b4": {
       "at": 1797811980,
       "provider": "cloudflare",
@@ -4870,6 +4851,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "b2aa37c2e2d007273609a2e5": {
+      "at": 1798104872,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Schelotto, el DT que Milito soñaba, asume Racing con contrato 2028",
+        "caption": "Guillermo Barros Schelotto fue presentado como nuevo DT de Racing y firmó contrato hasta diciembre de 2028. El Mellizo llegó tras un año que Milito calificó de inadmisible y sin clasificación a torneos internacionales. Schelotto contará con su hermano Gustavo en el cuerpo técnico y tomará las riendas del plantel desde el próximo lunes, con la misión de devolver al club a los primeros puestos. La presentación se realizó en el Cilindro de Avellaneda ante medios y una fuerte presencia de la hinchada, mientras Milito ofreció disculpas a los hinchas por la temporada.",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto",
+          "Gustavo Schelotto",
+          "Diego Milito"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [
+          "Primera División"
+        ],
+        "ciudad": [
+          "Avellaneda"
+        ]
       }
     }
   }
