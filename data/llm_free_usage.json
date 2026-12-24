@@ -97,9 +97,9 @@
       "blocked_until_utc": 1798126994
     },
     "openrouter": {
-      "attempts": 23,
+      "attempts": 24,
       "success": 5,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         521864,
         159446,
@@ -115,8 +115,8 @@
         100
       ],
       "rejections": 12,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1798126588
+      "last_error": "http_429",
+      "blocked_until_utc": 1798128578
     }
   },
   "last_success": "openrouter",
@@ -261,7 +261,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "err",
@@ -297,13 +296,14 @@
         "rej",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798126588
+      "consecutive_errors": 5,
+      "open_until_utc": 1798128578
     },
     "nvidia": {
       "recent": [
