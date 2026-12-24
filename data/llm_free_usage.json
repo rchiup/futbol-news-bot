@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798098709
     },
     "groq": {
-      "attempts": 35,
-      "success": 8,
-      "failures": 17,
+      "attempts": 37,
+      "success": 9,
+      "failures": 18,
       "latencies_ms": [
         1371,
         2180,
@@ -66,7 +66,8 @@
         2721,
         2198,
         3924,
-        1663
+        1663,
+        2257
       ],
       "quality": [
         85,
@@ -76,29 +77,28 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798095342
+      "blocked_until_utc": 1798098955
     },
     "openrouter": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798095151
+      "blocked_until_utc": 1798119622
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "rej",
         "err",
         "err",
@@ -136,10 +136,12 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798095342
+      "consecutive_errors": 1,
+      "open_until_utc": 1798098955
     },
     "gemini": {
       "recent": [
@@ -239,7 +241,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -268,6 +269,7 @@
         "err",
         "err",
         "rej",
+        "err",
         "err",
         "err",
         "err",
@@ -276,8 +278,8 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 11,
-      "open_until_utc": 1798095151
+      "consecutive_errors": 12,
+      "open_until_utc": 1798119622
     },
     "nvidia": {
       "recent": [
@@ -321,33 +323,6 @@
     }
   },
   "cache": {
-    "3c521f2e7b364b2ec9783e60": {
-      "at": 1797811849,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Maguire lidera remontada de Manchester United",
-        "caption": "Manchester United remontó contra Arsenal con Maguire como figura. Después de ir perdiendo 3-1, Maguire lideró la remontada y Manchester United estuvo cerca de empatar.",
-        "visual_subject": "Harry Maguire",
-        "personas": [
-          "Harry Maguire",
-          "Mikel Arteta",
-          "Kai Havertz",
-          "Bruno Fernandes",
-          "Marcus Rashford"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "5304ed0a7288829450fe0273": {
       "at": 1797811853,
       "provider": "cloudflare",
@@ -4845,6 +4820,45 @@
         "ciudad": [
           "Hull"
         ]
+      }
+    },
+    "f256c571a12a8189555dda61": {
+      "at": 1798097422,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal se corona en tabla anual mientras Chelsea se hunde",
+        "caption": "Arsenal ya asegura el título de la tabla anual 2026 con 83 puntos, pese a que le quedan dos partidos contra Crystal Palace y Fulham. El plantel londinense podría terminar la campaña con una ventaja de dos dígitos sobre el Manchester City, que quedó muy atrás. En contraste, la defensa del Chelsea sigue siendo la peor de la liga, solo superada por Crystal Palace, y su nuevo DT Xabi Alonso no ha logrado revertir la crisis. Los hinchas del Chelsea reclaman cambios urgentes mientras la hinchada del Arsenal celebra el dominio del club.",
+        "visual_subject": "",
+        "personas": [
+          "Enzo Maresca",
+          "Liam Rosenior",
+          "Xabi Alonso",
+          "Marco Rose",
+          "Andoni Iraola",
+          "Unai Emery",
+          "Oliver Glasner",
+          "Thomas Frank"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Leeds United",
+          "Brighton",
+          "Bournemouth",
+          "Brentford",
+          "Liverpool",
+          "Manchester City",
+          "Chelsea",
+          "Manchester United",
+          "Crystal Palace",
+          "Newcastle",
+          "Aston Villa",
+          "Wolves"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
