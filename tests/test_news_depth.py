@@ -32,5 +32,5 @@ class NewsDepth(unittest.TestCase):
         row = dict(headline="River confirmó su equipo",source="Olé",caption="River confirmó su equipo para el domingo. " + "Una oración completa. "*25)
         post = social_text(row)
         self.assertIn("domingo.",post)
-        self.assertIn("Fuente: Olé",post)
+        self.assertNotIn("Fuente: Olé",post)
         self.assertLessEqual(len(post),500)

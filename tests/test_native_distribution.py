@@ -28,7 +28,7 @@ class NativeDistribution(unittest.TestCase):
         for twitter in (True, False):
             copy = strategy.social_text(row, twitter)
             self.assertEqual(copy.count("#"), 1)
-            self.assertIn("Fuente: Olé", copy)
+            self.assertNotIn("Fuente: Olé", copy)
         fb = strategy.discussion_text(row, row["caption"]+"\n\nFoto: Archivo")
         self.assertTrue(fb.startswith(row["caption"]))
         self.assertTrue(fb.endswith("Foto: Archivo"))

@@ -62,7 +62,7 @@ def parse(payload,reference,tour):
                 if won not in (2,3) or won<=len(a["sets"])-won or not comp.get("id"): continue
                 score=" ".join(f"{x}-{y}" for x,y in zip(a["sets"],b["sets"]))
                 label=f"{a['name']} vence a {b['name']}"
-                caption=f"{label} por {score}. Resultado final de {tournament} ({tour.upper()}). Datos: ESPN."
+                caption=f"{label} por {score}. Resultado final de {tournament} ({tour.upper()})."
                 out.append({"id":f"tennis-{tour}-{comp['id']}","title":label,"headline":label,"description":caption,"caption":caption,"score":1000,"sport":"TENIS","category":"TENIS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"scorecard_type":"tennis","tournament":tournament,"tour":tour.upper()})
     return out
 
@@ -80,7 +80,7 @@ def results(reference,session=requests):
         names = {"Alicia Herrero Liñana", "Lucia Bronzetti"}
         if not any({r["name"] for r in item["match_result"]} == names for item in out):
             label = "Alicia Herrero Liñana vence a Lucia Bronzetti"
-            caption = label + " por 6-1 y 6-2 en la primera ronda del WTA 125 de Buenos Aires. Fuentes: Sofascore y TennisLive."
+            caption = label + " por 6-1 y 6-2 en la primera ronda del WTA 125 de Buenos Aires."
             out.append({"id":"tennis-editorial-20261124-herrero-bronzetti","title":label,"headline":label,"description":caption,"caption":caption,"score":1001,"sport":"TENIS","category":"TENIS","source":"Sofascore / TennisLive","source_url":"https://www.sofascore.com/tennis/match/alicia-herrero-linana-lucia-bronzetti/fbUsqJX","published_at":reference.isoformat(),"status":"draft","match_result":[{"name":"Alicia Herrero Liñana","sets":[6,6],"winner":True,"headshot":""},{"name":"Lucia Bronzetti","sets":[1,2],"winner":False,"headshot":""}],"scorecard_type":"tennis","tournament":"WTA 125 BUENOS AIRES","tour":"WTA"})
     print(f"[TENNIS] {len(out)} selected completed singles matches")
     return out
@@ -175,8 +175,6 @@ def render(item, destination, brand):
                 d.rectangle((x-30, y+61, x+30, y+125), fill=lime)
             d.text((x, y+94), str(value), font=fit(str(value), 52, 45), fill=ink if won else muted, anchor="mm")
     d.line((56, 1180, 1024, 1180), fill=rule, width=2)
-    source = "DATOS: "+str(item.get("source", "ESPN")).upper()
-    d.text((56, 1210), source, font=fit(source, 820, 23), fill=muted)
     d.text((1024, 1210), "CF", font=font(33), fill=lime, anchor="ra")
     d.text((56, 1272), "CHAO FELICEVICH  /  DEPORTES", font=font(23), fill=paper)
     destination = Path(destination)

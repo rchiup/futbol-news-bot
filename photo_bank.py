@@ -28,6 +28,11 @@ def entities(item, output=None):
     subject = output.get("visual_subject") or item.get("visual_subject","")
     if isinstance(subject,str) and len(subject.split())>=2 and mentioned(subject,story):
         result["personas"] = list(dict.fromkeys([subject]+result["personas"]))
+    if item.get("headline"):
+        from quality_gate import names_person, norm
+        title = norm(item["headline"])
+        result["personas"].sort(key=lambda p: (not names_person(title, norm(p)),
+            title.find(norm(p)) if norm(p) in title else len(title)))
     result["clubes"] = list(dict.fromkeys(result["clubes"]+[c for c in CLUBS if mentioned(c,story)]))
     return result
 

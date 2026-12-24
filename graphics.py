@@ -388,12 +388,6 @@ def _fact_panel(draw, text, top, accent, bottom=1190, headline=""):
 
 
 def _footer(draw, item, accent, y=1262):
-    source = str(item.get("source") or "").strip()
-    if source:
-        label = "Fuente: " + source
-        face = font(24, False)
-        if draw.textlength(label, font=face) <= 640:
-            draw.text((64, y), label, font=face, anchor="lm", fill=(206, 215, 225, 255))
     draw.text((1016, y), HANDLE, font=font(30), anchor="rm", fill=(*accent, 255))
 
 

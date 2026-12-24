@@ -104,7 +104,6 @@ def slides(row, directory, brand):
         d.text((68,430),lines[0],font=big,fill=accent,anchor="lt")
         face,lines = fit_lines(d,body,926,78,5)
         d.multiline_text((70,765),"\n".join(lines),font=face,fill="white",spacing=9,anchor="la")
-        d.text((70,1230),row["source"],font=font(32,False),fill="#a8b9c9")
         d.rectangle((70,1300,1010,1307),fill="#283947")
         d.rectangle((70,1300,70+int(940*n/(len(pages)+1)),1307),fill=accent)
         dest = Path(directory)/(row["id"]+"-"+str(n)+".jpg")

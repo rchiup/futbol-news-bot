@@ -103,6 +103,26 @@ def parse_iso(raw: str) -> datetime | None:
         return None
 
 
+def old_original(item):
+    if item.get("archive_era") or item.get("match_result"):
+        return False
+    stamp = parse_iso(item.get("published_at"))
+    if not stamp:
+        return False
+    original = parse_iso(item.get("original_publication"))
+    if original and stamp - original > timedelta(hours=MAX_POST_AGE_HOURS):
+        return True
+    path = urlsplit(item.get("source_url") or "").path
+    dated = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?:/|$|-)", path)
+    if dated:
+        try:
+            day = datetime(*map(int, dated.groups())).date()
+            return (stamp.astimezone(PUBLISH_TZ).date()-day).days > 1
+        except ValueError:
+            pass
+    return False
+
+
 def rss_date(entry) -> datetime | None:
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if parsed:
@@ -423,6 +443,7 @@ def headline_needs_translation(headline: str) -> bool:
 
 def clean_public_caption(value: str) -> str:
     """Strip source credit lines and source links from all pending Instagram copy."""
+    value = platform_strategy.public_copy(value)
     value = re.sub(r"(?im)^\s*(?:fuente|source)\s*[:·-]\s*.*$", "", value or "")
     value = re.sub(r"https?://\S+", "", value)
     return re.sub(r"\n{3,}", "\n\n", value).strip()
@@ -576,7 +597,7 @@ def enrich_article(item: dict, session=requests) -> None:
                 if len(value) >= 45:
                     self.parts.append(value)
                 self.inside = False
-    allowed = ("ole.com.ar","bbc.co.uk","bbc.com","theguardian.com","espn.com","football365.com","90min.com","talksport.com","as.com","motorsport.com","cooperativa.cl")
+    allowed = ("infobae.com","lanacion.com.ar","clarin.com","perfil.com","ole.com.ar","bbc.co.uk","bbc.com","theguardian.com","espn.com","football365.com","90min.com","talksport.com","as.com","motorsport.com","cooperativa.cl")
     url = str(item.get("source_url", ""))
     parsed = urlsplit(url)
     if parsed.scheme != "https" or not any(parsed.hostname == d or (parsed.hostname or "").endswith("." + d) for d in allowed):
@@ -592,17 +613,48 @@ def enrich_article(item: dict, session=requests) -> None:
             chunks = bytearray()
             for chunk in response.iter_content(32768):
                 chunks.extend(chunk)
-                if len(chunks) >= 1000000:
+                if len(chunks) >= 4000000:
                     break
         parser = Paragraphs()
         html = bytes(chunks).decode("utf-8", errors="replace")
         if re.search(r'"isAccessibleForFree"\s*:\s*"?false', html, re.I):
             return
+        # Use the original publication date, never the last modification date.
+        body = ""
+        for block in re.findall(r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>(.*?)</script>""", html, re.I | re.S):
+            try:
+                data = json.loads(block)
+            except (ValueError, RecursionError):
+                continue
+            nodes = data if isinstance(data, list) else [data]
+            for node in list(nodes):
+                if isinstance(node, dict) and isinstance(node.get("@graph"), list):
+                    nodes.extend(node["@graph"])
+            for node in nodes:
+                if not isinstance(node, dict) or "Article" not in str(node.get("@type","")):
+                    continue
+                if parse_iso(node.get("datePublished")):
+                    item["original_publication"] = node["datePublished"]
+                if isinstance(node.get("articleBody"), str):
+                    body = clean_html(node["articleBody"])
+                break
+            if body or item.get("original_publication"):
+                break
+        if old_original(item):
+            return
+        if not item.get("original_publication"):
+            for tag in re.findall(r"<meta\b[^>]+>", html, re.I):
+                if "article:published_time" in tag.lower():
+                    date = re.search(r"""content=["']([^"']+)""", tag, re.I)
+                    if date and parse_iso(date.group(1)):
+                        item["original_publication"] = date.group(1)
+                        break
         article = re.search(r"<article\b[^>]*>(.*?)</article>", html, re.I | re.S)
         content = article.group(1) if article else html
         content = re.sub(r"<(nav|aside|footer|script|style)\b[^>]*>.*?</\1>", " ", content, flags=re.I | re.S)
         parser.feed(content)
-        item["article_context"] = "\n".join(dict.fromkeys(parser.parts))[:6500]
+        paragraphs = "\n".join(dict.fromkeys(parser.parts))
+        item["article_context"] = (body if len(body) >= 180 else paragraphs or body)[:6500]
     except (requests.RequestException, OSError, ValueError, TypeError):
         pass
 
@@ -615,6 +667,7 @@ def ai_messages(item: dict) -> list[dict]:
         "Vocabulario rioplatense: arquero (no portero), DT o entrenador, cancha (no campo), hinchas o hinchada (no afición), plantel (no plantilla), pelota (no balón), camiseta (no equipación), mercado de pases, la roja y la amarilla. "
         "Responde SOLO JSON con claves headline, caption, visual_subject, personas, clubes, competicion, ciudad.\n"
         "RESULTADOS: un empate nunca es derrota ni victoria; 2-2 significa igualó o empató. No inventes marcadores ni cambies el ganador. "
+        "Una columna o pronóstico del medio no es una declaración. Si el autor opina, identifica al medio en la oración y usa condicional. Nunca conviertas must, should ni probably en una confesión del técnico. "
         "HECHOS: usa exclusivamente el titular, el resumen RSS y el contexto del artículo. No inventes resultados, cifras, "
         "citas, lesiones, fechas, clubes ni nombres. Si es rumor, dilo (según reportes, estaría negociando). "
         "Si la fuente dice molestias, no lo conviertas en lesión grave. Si no hay un hecho concreto, devuelve headline y caption vacíos.\n"
@@ -832,6 +885,17 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
         return None
     if not item.get("article_context") and not item.get("article_checked_at"):
         enrich_article(item, session=session or requests)
+    if old_original(item):
+        item["review_reason"] = "stale_original"
+        item["status"] = "needs_review"
+        return None
+    if item.get("article_checked_at") and not item.get("article_context"):
+        item["context_mode"] = "rss_only"
+        if len((item.get("description") or "").split()) < 14 and not item.get("supporting_source"):
+            item.update(status="needs_review", review_reason="insufficient_source")
+            return None
+    elif item.get("article_context"):
+        item["context_mode"] = "article"
     messages = ai_messages(item)
     output = free_llm.generate(
         messages, session=session or requests,
@@ -886,9 +950,7 @@ def usable_photo(info, item):
 
 def video_caption(row, caption):
     credits = (row.get("reel_quality") or {}).get("extra_credits") or []
-    result = "\n\n".join([caption, *credits])
-    if row.get("archive_era") and "Fuente: " + row["source"] not in caption:
-        result += "\n\nFuente: " + row["source"]
+    result = "\n\n".join([platform_strategy.public_copy(caption), *credits])
     if len(result) > 1820:
         raise ValueError("Video attribution would be truncated")
     return result
@@ -896,7 +958,7 @@ def video_caption(row, caption):
 
 def video_signature(item):
     photo = (item.get("portrait_info") or {}) if item.get("photo_used") else {}
-    inputs = ["scene-photos-v1", BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
+    inputs = ["scene-photos-v2", BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
               item.get("sport"), item.get("match_result"), photo.get("image_url"), photo.get("license")]
     return hashlib.sha256(json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
@@ -1062,6 +1124,19 @@ def rolling_post_count(items: list[dict], reference: datetime) -> int:
         if (when := parse_iso(item.get("posted_at", ""))) is not None
         and start < when <= reference
     )
+
+
+def instagram_slot(queue, reference):
+    # Reserve the bulk of the rolling quota for the Chilean daytime.
+    local = reference.astimezone(PUBLISH_TZ)
+    midnight = local.replace(hour=0,minute=0,second=0,microsecond=0)
+    stamps = [stamp for row in queue if (stamp := parse_iso(row.get("posted_at"))) and midnight <= stamp <= reference]
+    if local.hour < 8:
+        return len(stamps) < 1
+    # At 08:00 allow two posts so far, then unlock the remaining ten by 22:00.
+    elapsed = min(840, (local.hour-8)*60+local.minute)
+    unlocked = min(POSTS_PER_DAY,2 + max(0,POSTS_PER_DAY-2)*elapsed//840)
+    return len(stamps) < unlocked
 
 
 def morning_burst_settings(reference: datetime, queue: list[dict]) -> tuple[int, int]:
@@ -1234,7 +1309,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         date = parse_iso(item["published_at"])
         if not date or not 0 <= (reference-date).total_seconds() <= MAX_POST_AGE_HOURS*3600:
             continue
-        if missing_promised_media(item) or item["score"] < 10 or is_duplicate(item, queue):
+        if old_original(item) or missing_promised_media(item) or item["score"] < 10 or is_duplicate(item, queue):
             continue
         if len(item.get("description", "").strip()) < 80 or news_missing_critical_details(item):
             extra = supplement(item, fresh)
@@ -1298,6 +1373,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 # instead of hammering free quotas (circuit breakers persist).
                 if "Free LLMs unavailable" in str(exc) or ai_attempts >= 3:
                     ai_unavailable = True
+        if old_original(item) or item.get("status") == "needs_review":
+            continue
         if result is None and os.getenv("ENABLE_SOURCE_BRIEF", "false").lower() == "true":
             result = draft_without_ai(item)
         if result is None:
@@ -1403,7 +1480,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         for candidate in publishing_order(queue, reference, due_platforms) if due_platforms else []:
             if not due_platforms:
                 break
-            if not audience_allowed(candidate):
+            if old_original(candidate) or not audience_allowed(candidate):
                 continue
             destinations=[p for p in due_platforms if delivery_scheduler.pending_platform(candidate,p) and editor_approval.allowed(candidate,p,reference,approval_synced) and audience_allowed(candidate,(p,))]
             if not destinations or candidate.get("status") not in {"draft","published","crossposted_only","publish_error"}:
@@ -1542,7 +1619,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
         for item in publishing_order(queue, reference, ("instagram",)):
             if published_count >= allowed_this_run:
                 break
-            if item.get("instagram_media_id") or item.get("instagram_delivery") == "sending":
+            if old_original(item) or item.get("instagram_media_id") or item.get("instagram_delivery") == "sending":
                 continue
             retry_at = parse_iso(item.get("instagram_retry_at", ""))
             if retry_at and retry_at > reference:
@@ -1550,6 +1627,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not editor_approval.allowed(item,"instagram",reference,approval_synced) or not audience_allowed(item,("instagram",)):
                 continue
             if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
+                if not instagram_slot(queue, reference):
+                    continue
                 gap = int(os.getenv("IG_FORMAT_GAP_MINUTES", "45"))
                 if not format_due(queue, reference, "image", gap) or not format_due(queue, reference, "reel", gap):
                     continue

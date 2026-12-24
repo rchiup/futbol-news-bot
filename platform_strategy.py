@@ -8,8 +8,14 @@ from quality_gate import lead_person, names_person
 DEBATE = re.compile(r"\b(?:VAR|árbitr\w*|penal\w*|polémic\w*|expuls\w*|tarjeta roja|sanci[oó]n|fichaje|traspaso|renovaci[oó]n|derrota|empate|rivalidad)\b", re.I)
 SENSITIVE = re.compile(r"\b(?:muerte|fallec\w*|lesi[oó]n\w*|lesionad\w*|dopaje|doping|denuncia\w*|accidente|tragedia|agresi[oó]n|hospital\w*|cirug[ií]a|abus\w*)\b",re.I)
 
+def public_copy(text):
+    """Keep attributed reporting and image rights, omit standalone outlet labels."""
+    text = re.sub(r"(?im)^[ \t]*(?:fuentes?|source|datos)\s*[:·-][^\n]*", "", str(text or ""))
+    return re.sub(r"(?i)\s+(?:Datos: ESPN\.?|Fuentes: Sofascore y TennisLive\.?)(?=\s|$)", "", text).strip()
+
+
 def clean(text):
-    return " ".join(re.sub(r"https?://\S+|[@#]\w+", "", str(text or "")).split())
+    return " ".join(re.sub(r"https?://\S+|[@#]\w+", "", public_copy(text)).split())
 
 def headline(item):
     return clean(item.get("headline") or item.get("title"))
@@ -71,11 +77,12 @@ def video_script(item):
 
 
 def instagram_caption(item, caption):
+    caption = public_copy(caption)
     hook = hot_hook(item)
     if hook and item.get("match_question") and item["match_question"] in caption:
         caption = caption.replace(item["match_question"], "").strip()
     if item.get("archive_era") and hook and "?" not in caption:
-        return caption + "\n\n" + hook + "\n\nFuente: " + item["source"]
+        return caption + "\n\n" + hook
     if hook and "?" not in caption:
         return caption.rstrip() + "\n\n" + hook
     question=debate_question(item)
@@ -84,6 +91,7 @@ def instagram_caption(item, caption):
     return caption
 
 def crosspost_caption(item, caption, platform):
+    caption = public_copy(caption)
     if platform!="tiktok" or not item.get("headline"):
         return caption
     h=headline(item)
@@ -328,7 +336,7 @@ def social_text(item, twitter=False):
                 and SequenceMatcher(None, title.casefold(), facts(item)[0].casefold()).ratio() < .65):
             options.insert(0, title + "\n\n" + body)
         if len(body) > 415 and not item.get("fixture_final"):
-            # Keep the complete lead and as much context as fits before attribution.
+            # Keep the complete lead and as much context as fits before tags.
             parts = facts(item)
             for n in range(len(parts)-1, 0, -1):
                 excerpt = " ".join(parts[:n])
@@ -339,11 +347,10 @@ def social_text(item, twitter=False):
         for with_question in (True, False):
             if twitter and with_question and question and len(options) > 1 and text == title:
                 continue
-            credit = "Fuente: " + source if source and not re.search(r"(Fuente|Datos):", text) else ""
             hook = question if with_question and "?" not in text else ""
             for count in range(min(len(labels), 2 if twitter else 1), 0, -1):
                 suffix = " ".join("#" + tag for tag in labels[:count])
-                result = "\n\n".join(filter(None, (text, hook, credit, suffix)))
+                result = "\n\n".join(filter(None, (text, hook, suffix)))
                 size = sum(1 if ord(c) <= 0x10ff else 2 for c in result) if twitter else len(result)
                 if size <= (280 if twitter else 500):
                     return result
@@ -353,7 +360,7 @@ def social_text(item, twitter=False):
 def discussion_text(item, caption=None):
     if caption is None:
         return social_text(item)
-    body = str(caption).strip()
+    body = public_copy(caption)
     if not body:
         return ""
     question = hot_hook(item)

@@ -114,7 +114,7 @@ def snapshot(reference, session=requests, calendar_path=None):
                     if 0 < len(scorers) == a["score"]+b["score"] <= 4:
                         caption+=" Goles: "+", ".join(scorers)+"."
                     caption+=" "+question
-                    cards.append({"id":key,"title":title,"headline":title,"description":caption,"match_question":question,"caption":caption+" Datos: ESPN.","score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"competition_label":label,"fixture_final":True,"kickoff":kickoff.isoformat()})
+                    cards.append({"id":key,"title":title,"headline":title,"description":caption,"match_question":question,"caption":caption,"score":1000,"sport":"FUTBOL","category":"PARTIDOS","source":"ESPN","published_at":reference.isoformat(),"status":"draft","match_result":rows,"competition_label":label,"fixture_final":True,"kickoff":kickoff.isoformat()})
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             failures.append(league)
     if calendar_path:
@@ -170,7 +170,6 @@ def render(item, destination, brand):
         for j, line in enumerate(lines):
             d.text((540,962+j*66),line,font=face,fill=(88,212,234),anchor="mm")
     d.line((60,1120,1020,1120),fill=(88,212,234),width=3)
-    d.text((60,1170),"INFORMACIÓN DEPORTIVA  /  ESPN",font=font(26),fill="white")
     destination=Path(destination)
     destination.parent.mkdir(parents=True,exist_ok=True)
     im.save(destination,quality=94)

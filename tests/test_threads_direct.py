@@ -52,6 +52,6 @@ class ThreadsTests(unittest.TestCase):
     def test_copy(self):
         row=dict(headline="Boca cuestiona el arbitraje",caption="Boca criticó el fallo.",source="Olé")
         self.assertEqual(discussion_text(row).count("?"),1)
-        self.assertIn("Fuente: Olé",discussion_text(row))
+        self.assertNotIn("Fuente: Olé",discussion_text(row))
         self.assertTrue(discussion_text(row,"Boca criticó el fallo. Foto: Juan").endswith("Foto: Juan"))
         self.assertEqual(discussion_text(dict(row,caption="x"*501)),"")
