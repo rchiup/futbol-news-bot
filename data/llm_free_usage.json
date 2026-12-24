@@ -31,9 +31,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 6,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         1299,
         911,
@@ -55,9 +55,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 5,
-      "failures": 12,
+      "failures": 13,
       "latencies_ms": [
         1371,
         2180,
@@ -74,7 +74,7 @@
       ],
       "rejections": 9,
       "last_error": "http_429",
-      "blocked_until_utc": 1798088879
+      "blocked_until_utc": 1798090879
     },
     "openrouter": {
       "attempts": 1,
@@ -91,7 +91,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -130,14 +129,14 @@
         "rej",
         "err",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798088879
+      "consecutive_errors": 5,
+      "open_until_utc": 1798090879
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -176,9 +175,10 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
