@@ -1,4 +1,4 @@
-"""Read-only growth analytics: Instagram media insights at 1/6/24/72 h.
+"""Read-only growth analytics: Instagram media insights at 1/6/24/48/72 h.
 
 Joins each published post with its editorial features (format, sport, hook
 variant, photo vs typographic, posting hour, Chile relevance, tag) and
@@ -12,6 +12,7 @@ import os
 import re
 import statistics
 from urllib.parse import parse_qs, urlsplit
+import social_learning as learning
 import delivery_state
 import youtube_direct
 from datetime import datetime, timedelta, timezone
@@ -25,7 +26,7 @@ from insights_probe import safe_get
 ROOT = Path(__file__).resolve().parent
 METRICS = ROOT / "data" / "metrics.json"
 REPORT = ROOT / "data" / "growth_report.json"
-CHECKPOINTS_H = (1, 6, 24, 72)
+CHECKPOINTS_H = (1, 6, 24, 48, 72)
 MEDIA_FIELDS = ("views", "reach", "shares", "saved", "likes", "comments", "follows")
 MAX_CALLS_PER_RUN = int(os.getenv("METRICS_MAX_CALLS", "40"))
 MIN_SAMPLE = 20
@@ -120,7 +121,7 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
             continue
         entry = data["media"].setdefault(str(row["instagram_media_id"]), existing)
         # An unsupported field invalidates the entire Graph request.
-        queries = ["views,reach,shares,saved,likes,comments", "views,reach", "views"] if reel else [",".join(MEDIA_FIELDS)]
+        queries = ["views,reach,shares,saved,likes,comments", "views,reach", "views"] if reel else [",".join(MEDIA_FIELDS), "views,reach,shares,saved,likes,comments", "views"]
         for fields in queries:
             reply = safe_get(session, root, f"{row['instagram_media_id']}/insights", token,
                              {"metric": fields})
@@ -133,6 +134,8 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
         age = round((now - when).total_seconds() / 3600, 2)
         snap = {"at": now.isoformat(), "age_h": age, "status": status, **values,
                 "fields": fields, "meta_code": reply.get("meta_code")}
+        if status == "ok":
+            learning.remember(data, "instagram", row["instagram_media_id"], row, snap, now, age)
         if repair:
             repairs += 1
             entry["recovery"] = snap
@@ -157,6 +160,7 @@ def collect_shorts(queue, data, now, session=requests):
     checked = _dt(recent.get("checked_at"))
     if checked and now - checked < timedelta(hours=6):
         return
+    stories = {r["id"]: r for r in queue if r.get("id")}
     ids = {}
     for row in reversed(queue):
         if delivery_state.platform_state(row, "youtube") != "published":
@@ -175,7 +179,7 @@ def collect_shorts(queue, data, now, session=requests):
     try:
         token = youtube_direct.access_token(session)
         response = session.get(youtube_direct.API + "/youtube/v3/videos",
-                               params={"part": "statistics", "id": ",".join(ids)},
+                               params={"part": "statistics,snippet", "fields": "items(id,snippet/publishedAt,statistics)", "id": ",".join(ids)},
                                headers={"Authorization": "Bearer " + token}, timeout=15)
         response.raise_for_status()
         entries = {}
@@ -186,6 +190,11 @@ def collect_shorts(queue, data, now, session=requests):
             entries[video["id"]] = {"story_id": ids[video["id"]], **{
                 field: int(stats[key]) if str(stats.get(key, "")).isdigit() else None
                 for field, key in (("views", "viewCount"), ("likes", "likeCount"), ("comments", "commentCount"))}}
+            posted = _dt((video.get("snippet") or {}).get("publishedAt"))
+            if posted:
+                snapshot = entries[video["id"]]
+                learning.remember(data, "youtube", video["id"], stories[snapshot["story_id"]],
+                                  snapshot, now, (now-posted).total_seconds()/3600)
         recent.update(status="ok", observed_at=now.isoformat(), media=entries)
     except (requests.RequestException, ValueError, KeyError, TypeError):
         recent["status"] = "unavailable"
@@ -272,6 +281,9 @@ if __name__ == "__main__":
     queue = json.loads((ROOT / "data" / "queue.json").read_text(encoding="utf-8"))
     data = collect(queue)
     collect_shorts(queue, data, datetime.now(timezone.utc))
+    result = report(queue, data)
+    result["weekly"] = learning.weekly(data, datetime.now(timezone.utc),
+                                       learning.read(ROOT / "data/social_samples.json", {}))
     save(data)
-    REPORT.write_text(json.dumps(report(queue, data), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    REPORT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(data.get("last_run")))

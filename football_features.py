@@ -1,5 +1,7 @@
 """Source-checked archive and explainers. Facts are not generated from RSS."""
 from pathlib import Path
+import social_learning
+import platform_strategy
 from PIL import Image, ImageDraw
 from graphics import font, fit_lines
 
@@ -75,6 +77,13 @@ def enqueue(queue, local):
 def panels(row):
     if row.get("stat_panels"):
         return [*row["stat_panels"], ("Debate", row["archive_question"])]
+    if not row.get("match_result") and social_learning.section(row) != "Actualidad":
+        sentences = platform_strategy.facts(row)
+        if (2 <= len(sentences) <= 4 and not platform_strategy.SENSITIVE.search(" ".join(sentences))
+                and all(24 <= len(line) <= 112 and line.endswith((".", "!"))
+                        and not line.endswith("...") and not line.count('"') % 2
+                        and line.count("“") == line.count("”") for line in sentences)):
+            return [(label, line) for label, line in zip(("La noticia", "La clave", "Contexto", "Detalle"), sentences)]
     teams = row.get("match_result")
     if not (row.get("fixture_final") and teams and len(teams)==2
             and all(isinstance(t.get("score"),int) for t in teams)):
@@ -89,7 +98,7 @@ def panels(row):
 
 
 def slides(row, directory, brand):
-    pages = panels(row)
+    pages = panels(row) + row.get("market_digest", [])
     paths = []
     for n,(value,body) in enumerate(pages,2):
         image = Image.new("RGB",(1080,1350),"#08131f")
@@ -98,7 +107,9 @@ def slides(row, directory, brand):
         d.text((70,72),brand,font=font(43),fill="white")
         d.text((1008,72),f"{n:02} / {len(pages)+1:02}",anchor="ra",font=font(42),fill=accent)
         d.line((70,165,1010,165),fill="#465261",width=3)
-        label = row.get("archive_era") or row.get("competition_label") or "FINAL"
+        label = row.get("archive_era") or row.get("competition_label") or ("FINAL" if row.get("match_result") else social_learning.section(row))
+        if (value,body) in row.get("market_digest", []):
+            label = "Más del mercado hoy"
         d.text((70,243),label.upper(),font=font(52),fill=accent)
         big,lines = fit_lines(d,value,930,300,1)
         d.text((68,430),lines[0],font=big,fill=accent,anchor="lt")
@@ -111,3 +122,36 @@ def slides(row, directory, brand):
         image.save(dest,quality=94)
         paths.append(dest)
     return paths
+
+
+def market_roundup(row, queue, local):
+    """Add two other published updates to one evening market carousel."""
+    if local.hour < 19 or social_learning.section(row) != "Mercado de pases" or not panels(row):
+        return []
+    from datetime import datetime, timedelta
+    from news_novelty import shared_protagonist
+    updates = []
+    seen = [row]
+    for previous in reversed(queue):
+        if not previous.get("instagram_media_id"):
+            continue
+        try:
+            posted = datetime.fromisoformat(previous["posted_at"]).astimezone(local.tzinfo)
+            published = datetime.fromisoformat(previous["published_at"]).astimezone(local.tzinfo)
+        except (TypeError, KeyError, ValueError):
+            continue
+        if posted.date() != local.date() or posted > local:
+            continue
+        if previous.get("market_digest"):
+            return []
+        if (len(updates) >= 2 or published.date() != local.date()
+                or not timedelta() <= local-published <= timedelta(hours=8)
+                or previous.get("quality_hold") or previous.get("archive_era")
+                or social_learning.section(previous) != "Mercado de pases"
+                or any(shared_protagonist(previous, other) for other in seen)):
+            continue
+        line = platform_strategy.headline(previous)
+        if 24 <= len(line) <= 85 and not line.endswith(("?", "...")) and not platform_strategy.SENSITIVE.search(line):
+            updates.append((posted.strftime("%H:%M"), line))
+            seen.append(previous)
+    return updates if len(updates) == 2 else []

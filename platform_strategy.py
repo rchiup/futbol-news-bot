@@ -1,5 +1,6 @@
 """Platform-native packaging of already validated sports facts. No new factual claims."""
 import hashlib
+import social_learning
 import re
 from difflib import SequenceMatcher
 from growth import norm, promotion
@@ -226,6 +227,14 @@ def tiktok_script(item):
         if not sentences:
             return ""
         fact = sentences[0]
+        # Preserve the name in the first seconds when the body opens with a nickname.
+        title = headline(item)
+        protagonist = lead_person(item)
+        if (protagonist and names_person(title, protagonist) and not names_person(fact, protagonist)
+                and 4 <= len(title.split()) <= 13 and not title.endswith(("?", "..."))
+                and len((title + " " + fact).split()) <= 38
+                and not re.search(r"\b(según|habría|podría|sería|rumor|estaría)\b", fact, re.I)):
+            fact = title.rstrip(".!") + ". " + fact
         for sentence in sentences[1:]:
             if len((fact + " " + sentence).split()) > 55:
                 break
@@ -236,6 +245,8 @@ def tiktok_script(item):
         if re.search(qualifier, headline(item)+" "+sentences[0], re.I) and not re.search(qualifier, fact, re.I):
             return ""
     script = fact
+    if social_learning.section(item) in ("Mercado de pases", "El dato", "Cara a cara", "El once"):
+        hook = ""
     if hook and "?" not in fact and len((fact+" "+hook).split()) <= 48:
         script = fact + " " + hook if item.get("fixture_final") or ". " in fact else hook + " " + fact
     return script if script.count('"') % 2 == 0 and script.count("“") == script.count("”") else ""
