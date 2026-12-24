@@ -9,7 +9,7 @@ class SocialCopy(unittest.TestCase):
         for text in (social_text(row, True), discussion_text(row)):
             self.assertIn("cuatro empates", text)
             self.assertIn("#Arsenal", text)
-            self.assertIn("Fuente: ESPN", text)
+            self.assertNotIn("Fuente: ESPN", text)
             self.assertEqual(text.count("?"), 1)
             self.assertIn("regalo", text)
 
