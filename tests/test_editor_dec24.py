@@ -35,8 +35,20 @@ class EditorialSafety(unittest.TestCase):
         with patch.object(e,"POSTS_PER_DAY",12):
             self.assertFalse(e.instagram_slot(queue,at(5)))
             self.assertTrue(e.instagram_slot(queue,at(9)))
-            self.assertFalse(e.instagram_slot(queue*8,at(12)))
+            self.assertFalse(e.instagram_slot([dict(posted_at=at(9).isoformat())]*8,at(12)))
             self.assertTrue(e.instagram_slot(queue*11,at(22)))
+
+    def test_half_hour_slots(self):
+        start = datetime(2026,12,24,8,tzinfo=e.PUBLISH_TZ)
+        queue = []
+        with patch.object(e,"POSTS_PER_DAY",32):
+            for i in range(32):
+                now = start + e.timedelta(minutes=i*30)
+                self.assertTrue(e.instagram_slot(queue,now))
+                queue.append(dict(posted_at=now.isoformat()))
+                self.assertFalse(e.instagram_slot(queue,now+e.timedelta(minutes=29)))
+            self.assertEqual(e.rolling_post_count(queue,now),32)
+            self.assertFalse(e.instagram_slot(queue,now+e.timedelta(minutes=29)))
 
     @patch.object(e,"article_allowed",return_value=True)
     def test_article_after_large_header(self,allowed):
