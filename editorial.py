@@ -57,7 +57,7 @@ MAX_AGE_HOURS = int(os.getenv("MAX_AGE_HOURS", "36"))
 MAX_POST_AGE_HOURS = max(1, min(24, int(os.getenv("MAX_POST_AGE_HOURS", "12"))))
 DRAFTS_PER_RUN = max(0, min(12, int(os.getenv("MAX_DRAFTS_PER_RUN", "8"))))
 DRAFTS_PER_DAY = max(0, min(240, int(os.getenv("MAX_DRAFTS_PER_DAY", "180"))))
-POSTS_PER_DAY = max(0, min(12, int(os.getenv("MAX_POSTS_PER_DAY", "12"))))
+POSTS_PER_DAY = max(0, min(32, int(os.getenv("MAX_POSTS_PER_DAY", "32"))))
 MORNING_POSTS_PER_RUN = max(1, min(3, int(os.getenv("MORNING_POSTS_PER_RUN", "3"))))
 MORNING_MAX_POSTS = max(1, min(12, int(os.getenv("MORNING_MAX_POSTS", "10"))))
 POST_SPACING_SECONDS = max(0, min(30, int(os.getenv("POST_SPACING_SECONDS", "12"))))
@@ -1131,12 +1131,16 @@ def instagram_slot(queue, reference):
     local = reference.astimezone(PUBLISH_TZ)
     midnight = local.replace(hour=0,minute=0,second=0,microsecond=0)
     stamps = [stamp for row in queue if (stamp := parse_iso(row.get("posted_at"))) and midnight <= stamp <= reference]
+    if POSTS_PER_DAY <= 0:
+        return False
     if local.hour < 8:
         return len(stamps) < 1
-    # At 08:00 allow two posts so far, then unlock the remaining ten by 22:00.
-    elapsed = min(840, (local.hour-8)*60+local.minute)
-    unlocked = min(POSTS_PER_DAY,2 + max(0,POSTS_PER_DAY-2)*elapsed//840)
-    return len(stamps) < unlocked
+    # Daytime pacing is independent of overnight traffic. The caller also
+    # enforces the rolling 24-hour limit and live Meta quota for every format.
+    daytime = midnight.replace(hour=8)
+    elapsed = (local.hour-8)*60 + local.minute
+    unlocked = min(POSTS_PER_DAY, 1 + POSTS_PER_DAY*elapsed//960)
+    return sum(stamp >= daytime for stamp in stamps) < unlocked
 
 
 def morning_burst_settings(reference: datetime, queue: list[dict]) -> tuple[int, int]:
@@ -1629,7 +1633,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not (item.get("fixture_final") or editor_approval.approved(item, ("instagram",)) or item.get("manual_requested")):
                 if not instagram_slot(queue, reference):
                     continue
-                gap = int(os.getenv("IG_FORMAT_GAP_MINUTES", "45"))
+                gap = int(os.getenv("IG_FORMAT_GAP_MINUTES", "30"))
                 if not format_due(queue, reference, "image", gap) or not format_due(queue, reference, "reel", gap):
                     continue
             editorial_cap_reached = rolling_post_count(queue, reference) >= POSTS_PER_DAY
