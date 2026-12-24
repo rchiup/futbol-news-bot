@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798093810
     },
     "groq": {
-      "attempts": 30,
-      "success": 7,
-      "failures": 14,
+      "attempts": 32,
+      "success": 8,
+      "failures": 15,
       "latencies_ms": [
         1371,
         2180,
@@ -65,7 +65,8 @@
         1934,
         2721,
         2198,
-        3924
+        3924,
+        1663
       ],
       "quality": [
         85,
@@ -74,11 +75,12 @@
         100,
         85,
         85,
+        85,
         85
       ],
       "rejections": 9,
       "last_error": "http_429",
-      "blocked_until_utc": 1798092656
+      "blocked_until_utc": 1798093535
     },
     "openrouter": {
       "attempts": 1,
@@ -95,8 +97,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "err",
         "ok",
@@ -133,11 +133,13 @@
         "err",
         "err",
         "ok",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798092656
+      "open_until_utc": 1798093535
     },
     "gemini": {
       "recent": [
@@ -319,23 +321,6 @@
     }
   },
   "cache": {
-    "7c543b82d2e9f16008a197b6": {
-      "at": 1797811845,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea recibe a Aston Villa",
-        "caption": "Chelsea enfrenta a Aston Villa en partido destacado, además de la entrega de premios Olimpia y la Liga Nacional, disponibles en TV y streaming, según La Nación Deportes. La actividad deportiva comienza la semana con varios eventos importantes.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "3c521f2e7b364b2ec9783e60": {
       "at": 1797811849,
       "provider": "cloudflare",
@@ -4836,6 +4821,30 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "04f638ad4806277f5ce027d4": {
+      "at": 1798092779,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jakirovic arriesga la racha de Hull sin McBurnie",
+        "caption": "El entrenador Sergej Jakirovic pierde a su goleador Oli McBurnie, quien lleva siete tantos y está fuera tres‑cuatro semanas por una lesión en el muslo. Sin el máximo artillero, el Tigers pone en riesgo su racha invicta en casa, la única del campeonato. Liverpool llega con Ronald Araujo suspendido y dudas en la defensa, lo que abre la pelea por la victoria en el MKM Stadium.",
+        "visual_subject": "Sergej Jakirovic",
+        "personas": [
+          "Sergej Jakirovic",
+          "Oli McBurnie",
+          "Ronald Araujo",
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Hull City",
+          "Liverpool"
+        ],
+        "competicion": "Premier League",
+        "ciudad": [
+          "Hull"
+        ]
       }
     }
   }
