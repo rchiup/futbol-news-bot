@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 106,
-      "success": 23,
-      "failures": 47,
+      "attempts": 108,
+      "success": 24,
+      "failures": 48,
       "latencies_ms": [
         1371,
         2180,
@@ -81,7 +81,8 @@
         1659,
         1866,
         2635,
-        2021
+        2021,
+        1438
       ],
       "quality": [
         85,
@@ -106,11 +107,12 @@
         85,
         100,
         85,
+        85,
         85
       ],
       "rejections": 36,
       "last_error": "http_429",
-      "blocked_until_utc": 1798143053
+      "blocked_until_utc": 1798144224
     },
     "openrouter": {
       "attempts": 27,
@@ -139,8 +141,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "ok",
@@ -176,12 +176,14 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798143053
+      "open_until_utc": 1798144224
     },
     "gemini": {
       "recent": [
@@ -363,25 +365,6 @@
     }
   },
   "cache": {
-    "5a349cfd3eac7fb5ec4634a0": {
-      "at": 1797843547,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Riquelme se perdió la despedida de Tevez por molestias",
-        "caption": "Riquelme no jugó en la despedida de Tevez pero lo vio desde el palco, el presidente de Boca no pudo jugar por molestias en su rodilla, lo vivió como si fuese un partido de Boca.",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme",
-          "Tevez"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b235f55cf794f98a584fb8c4": {
       "at": 1797843550,
       "provider": "cloudflare",
@@ -4909,6 +4892,28 @@
           "24 Horas de Le Mans"
         ],
         "ciudad": []
+      }
+    },
+    "49d149157cf7e7d9c43b7e6d": {
+      "at": 1798143146,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Abel Ferreira estrenó kartcross del Palmeiras en Portugal",
+        "caption": "Abel Ferreira, técnico del Palmeiras, condujo un kartcross pintado con los colores del club en Lousada durante sus vacaciones navideñas. El exjugador brasileño lo hizo justo después de levantar la Libertadores, mostrando su pasión por la velocidad. La acción generó opiniones divididas entre la hinchada: algunos la celebran como muestra de orgullo, mientras que otros la critican por distraer al plantel. (Olé Argentina)",
+        "visual_subject": "Abel Ferreira",
+        "personas": [
+          "Abel Ferreira"
+        ],
+        "clubes": [
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": [
+          "Lousada"
+        ]
       }
     }
   }
