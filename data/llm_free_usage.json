@@ -31,9 +31,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 6,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         1299,
         911,
@@ -51,8 +51,8 @@
         100
       ],
       "rejections": 2,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1798091254
+      "last_error": "timeout",
+      "blocked_until_utc": 1798093810
     },
     "groq": {
       "attempts": 30,
@@ -144,7 +144,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -176,14 +175,15 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798091254
+      "consecutive_errors": 6,
+      "open_until_utc": 1798093810
     },
     "cloudflare": {
       "recent": [
