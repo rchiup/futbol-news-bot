@@ -2,8 +2,8 @@
   "date_utc": "2026-12-24",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
-      "success": 6,
+      "attempts": 60,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         8856,
@@ -11,7 +11,10 @@
         3028,
         3765,
         3375,
-        9778
+        9778,
+        2137,
+        3287,
+        3644
       ],
       "quality": [
         100,
@@ -19,9 +22,12 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 49,
+      "rejections": 51,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -35,14 +41,18 @@
       "blocked_until_utc": 1798079063
     },
     "groq": {
-      "attempts": 5,
-      "success": 0,
-      "failures": 2,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 3,
+      "attempts": 9,
+      "success": 1,
+      "failures": 3,
+      "latencies_ms": [
+        1371
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 5,
       "last_error": "http_429",
-      "blocked_until_utc": 1798076980
+      "blocked_until_utc": 1798078403
     },
     "openrouter": {
       "attempts": 1,
@@ -55,15 +65,11 @@
       "blocked_until_utc": 1798095151
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "rej",
@@ -98,10 +104,14 @@
         "err",
         "rej",
         "rej",
+        "err",
+        "rej",
+        "rej",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798076980
+      "consecutive_errors": 1,
+      "open_until_utc": 1798078403
     },
     "gemini": {
       "recent": [
@@ -167,11 +177,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -190,7 +195,12 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -283,82 +293,6 @@
     }
   },
   "cache": {
-    "3dbe072ea06550777b0cac89": {
-      "at": 1797792325,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal golpea a Man United y lo deja último",
-        "caption": "Arsenal batió 3-2 a Man United, dejándolo último en la tabla. El triunfo asegura que los Red Devils pasarán la Navidad en la última posición de la Premier.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Man United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": ""
-      }
-    },
-    "3cd5063216fbd5cdc78e5498": {
-      "at": 1797792575,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Relegación acecha a Manchester United, último en la Premier",
-        "caption": "Manchester United quedó en el último puesto de la Premier tras perder contra Arsenal en la jornada de Navidad. El descenso se vuelve una pesadilla para la hinchada, que ve al club sin salida según ESPN.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "2b4460447a2b1df2942cd688": {
-      "at": 1797792577,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jarred Gillett desata polémica con penalti dudoso a Arsenal contra United",
-        "caption": "Jarred Gillett dio un penalti dudoso a Arsenal tras la caída de Harry Maguire. La polémica decisión dejó al Manchester United sin salida en el 3‑2 del Emirates, manteniéndolos últimos en la tabla navideña.",
-        "visual_subject": "Jarred Gillett",
-        "personas": [
-          "Jarred Gillett",
-          "Harry Maguire"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
-    "70f97704f2eb1307ec1f0f1b": {
-      "at": 1797794625,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tevez tendrá despedida con estrellas en La Bombonera",
-        "caption": "Carlos Tevez cerrará su carrera con un homenaje en La Bombonera, rodeado de excompañeros y figuras del fútbol. El encuentro arranca a las 19 y se verá por ESPN Premium y Disney+, generando expectativa en la hinchada que quiere ver a sus ídolos en la cancha.",
-        "visual_subject": "Carlos Tevez",
-        "personas": [
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": "",
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "191d7f2549d42e466740c2ad": {
       "at": 1797795940,
       "provider": "groq",
@@ -4746,6 +4680,93 @@
           "Santiago del Estero",
           "Rosario"
         ]
+      }
+    },
+    "2d0f2dcab781f513bb2b03f9": {
+      "at": 1798077347,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jugador de River rescinde contrato",
+        "caption": "Uno de los exjugadores de River vivió un año complicado en Brasil. Quedó libre por su rendimiento y busca un nuevo club. Su futuro es incierto después de esta rescisión de contrato.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "90b491a2f1dca62ed5eda3ec": {
+      "at": 1798077351,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Kimi Antonelli renuncia al dorsal 1",
+        "caption": "Kimi Antonelli decidió conservar el número 12 en su Mercedes y no utilizar el dorsal 1 que le corresponde como campeón. El piloto italiano explicó que el 12 tiene un valor especial por su vínculo con Ayrton Senna. Antonelli iniciará la defensa del título en el Gran Premio de Baréin el 14 de marzo.",
+        "visual_subject": "Kimi Antonelli",
+        "personas": [
+          "Kimi Antonelli",
+          "Ayrton Senna",
+          "Max Verstappen",
+          "Lando Norris"
+        ],
+        "clubes": [
+          "Mercedes",
+          "McLaren"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Baréin"
+        ]
+      }
+    },
+    "67a45a3d4de9a6aeaf5cd69d": {
+      "at": 1798077354,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gianluca Prestianni renovó con Benfica",
+        "caption": "El extremo argentino Gianluca Prestianni aseguró su permanencia en Lisboa hasta junio de 2031. Sumó 15 goles y ocho asistencias en 27 partidos con Benfica. El PSG y el Bayern Múnich manifestaron interés por sus servicios.",
+        "visual_subject": "Gianluca Prestianni",
+        "personas": [
+          "Gianluca Prestianni",
+          "José Mourinho",
+          "Vinicius"
+        ],
+        "clubes": [
+          "Benfica",
+          "PSG",
+          "Bayern Múnich",
+          "Vélez Sarsfield",
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Lisboa",
+          "Ciudadela"
+        ]
+      }
+    },
+    "e45811f9192ea4458d4043e0": {
+      "at": 1798077356,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG descarta fichar a Julián y cierra su futuro",
+        "caption": "El delantero argentino Julián, citado como opción del Paris Saint‑Germain para cubrir las bajas de Khvicha Kvaratskhelia y Désiré Doué, quedó fuera del mercado. Según Olé Argentina, el club parisino habría descartado su fichaje, dejando al jugador sin proyecto inmediato. La decisión abre la incógnita sobre el próximo destino del atacante, que seguirá buscando equipo antes del cierre del mercado de pases.",
+        "visual_subject": "Julián",
+        "personas": [
+          "Julián"
+        ],
+        "clubes": [
+          "Paris Saint-Germain"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
