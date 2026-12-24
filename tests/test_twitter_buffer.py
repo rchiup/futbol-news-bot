@@ -17,7 +17,7 @@ class TwitterBufferTests(unittest.TestCase):
         post = x.compose({"headline":"Boca cuestiona el arbitraje", "source":"Olé"})
         self.assertIn("¿", post)
         self.assertIn("Boca cuestiona el arbitraje", post)
-        self.assertIn("Fuente: Olé", post)
+        self.assertNotIn("Fuente: Olé", post)
         self.assertFalse(x.compose({"headline":"a"*281}))
         self.assertFalse(x.compose({"headline":"Mira @spam"}))
 
