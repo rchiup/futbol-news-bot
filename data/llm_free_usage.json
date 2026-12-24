@@ -31,14 +31,28 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 0,
-      "failures": 4,
-      "latencies_ms": [],
-      "quality": [],
+      "attempts": 13,
+      "success": 6,
+      "failures": 5,
+      "latencies_ms": [
+        1299,
+        911,
+        956,
+        999,
+        953,
+        1051
+      ],
+      "quality": [
+        85,
+        85,
+        85,
+        100,
+        100,
+        100
+      ],
       "rejections": 2,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798088764
+      "blocked_until_utc": 0
     },
     "groq": {
       "attempts": 26,
@@ -73,7 +87,7 @@
       "blocked_until_utc": 1798095151
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -123,13 +137,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
-        "ok",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -162,10 +169,17 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798088764
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -301,130 +315,6 @@
     }
   },
   "cache": {
-    "8354d6ad378964d2a1efe872": {
-      "at": 1797811346,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Carlos Bianchi regresó a La Bombonera y recibió una ovación masiva",
-        "caption": "Carlos Bianchi volvió a pisar el césped de La Bombonera durante la despedida de Carlos Tevez y fue recibido con el cariño de toda la hinchada. El histórico DT, que ganó tres Libertadores con Boca Juniors, saludó al público en una jornada cargada de nostalgia.",
-        "visual_subject": "Carlos Bianchi",
-        "personas": [
-          "Carlos Bianchi",
-          "Carlos Tevez",
-          "Leandro Paredes"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": "Despedida de Carlos Tevez",
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "1ba7386859307f8bb140fa35": {
-      "at": 1797811349,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y River se destacan en la temporada 2026",
-        "caption": "La temporada 2026 en la Liga Profesional finalizó con siete coronaciones repartidas entre cinco clubes, destacándose Boca y River con dos conquistas internacionales. El horizonte inmediato ya garantiza dos finales Superclásicas en 2027.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
-    "1f3f52cc4b6551d5b9e9c8be": {
-      "at": 1797811354,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gustavo Álvarez supera a Holan",
-        "caption": "Gustavo Álvarez, hincha de Independiente, es elegido como primer técnico de la era Nakis, superando a Holan, el último DT campeón. Álvarez declara nunca haber sufrido por un resultado negativo, a diferencia de su padre, que lo llevaba a la Doble Visera de chico.",
-        "visual_subject": "Gustavo Álvarez",
-        "personas": [
-          "Gustavo Álvarez",
-          "Holan"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "a5d7a4babce8abad2396538c": {
-      "at": 1797811357,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pereira se arrepintió de penal a Arsenal",
-        "caption": "Gonzalo Pereira cobró penal para Arsenal, pero cambió de opinión y le dio tiro libre a Camioneros. La decisión generó polémica en la final del Reducido de la B.",
-        "visual_subject": "Gonzalo Pereira",
-        "personas": [
-          "Gonzalo Pereira"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Camioneros"
-        ],
-        "competicion": [
-          "Reducido de la B"
-        ],
-        "ciudad": []
-      }
-    },
-    "53f78bb2bc4887f75400a64e": {
-      "at": 1797811364,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca y Palmeiras definirán la Recopa Sudamericana",
-        "caption": "La Recopa se jugará con partidos de ida y vuelta, primero en Buenos Aires y después en San Pablo, según informa La Nación Deportes. La definición de la Recopa Sudamericana 2027 enfrentará a Boca y Palmeiras",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Recopa Sudamericana"
-        ],
-        "ciudad": [
-          "Buenos Aires",
-          "San Pablo"
-        ]
-      }
-    },
-    "e21048e14149e8dc6753057d": {
-      "at": 1797811372,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ficovich se coronó campeón en La Paz",
-        "caption": "Juan Pablo Ficovich derrotó al brasileño Mateus de Carvalho Cardoso Alves en la final sobre polvo de ladrillo y a 3000 metros de altura, sumando un título para el tenis argentino. El bonaerense se impuso en el Challenger de La Paz, según Infobae Deportes.",
-        "visual_subject": "Juan Pablo Ficovich",
-        "personas": [
-          "Juan Pablo Ficovich",
-          "Mateus de Carvalho Cardoso Alves"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Challenger de La Paz"
-        ],
-        "ciudad": [
-          "La Paz"
-        ]
-      }
-    },
     "5fde19f294b83c9f755b37de": {
       "at": 1797811377,
       "provider": "cloudflare",
@@ -4790,6 +4680,159 @@
         "ciudad": [
           "Caballito"
         ]
+      }
+    },
+    "1f91baebe285fd9903904892": {
+      "at": 1798088838,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Rory Jennings advierte que la salida de Erling Haaland hundiría la Premier",
+        "caption": "Rory Jennings sostiene que la Premier League se quedaría sin figuras de clase mundial si Erling Haaland abandona Manchester City. El analista de talkSPORT asegura que el nivel del torneo caería drásticamente ante una posible partida del noruego. Esta preocupación surge por la incertidumbre sobre el futuro de Manchester City ante las sanciones por irregularidades financieras. Según Jennings, la liga perdería a su mejor jugador y Declan Rice quedaría como la máxima figura del certamen.",
+        "visual_subject": "Erling Haaland",
+        "personas": [
+          "Erling Haaland",
+          "Rory Jennings",
+          "Jude Bellingham",
+          "Vinicius Junior",
+          "Kylian Mbappe",
+          "Declan Rice"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "LaLiga"
+        ],
+        "ciudad": []
+      }
+    },
+    "c7e8695c5a5ec140ed8ef1ce": {
+      "at": 1798088839,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Robaron la casa de Cole Palmer mientras jugaba ante Aston Villa",
+        "caption": "Delincuentes ingresaron a la propiedad de Cole Palmer durante el partido que Chelsea perdió contra Aston Villa. El mediocampista se enteró del hecho al finalizar el encuentro disputado el lunes por la noche. Fuentes confirmaron el suceso a ESPN mientras el plantel se encontraba en plena competencia. La investigación sobre el robo en el domicilio del futbolista sigue en curso.",
+        "visual_subject": "Cole Palmer",
+        "personas": [
+          "Cole Palmer"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "2dcf42df294172eaacf4b99e": {
+      "at": 1798088840,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jannik Sinner rompe con su médico tras una polémica cirugía de rodilla",
+        "caption": "Jannik Sinner cortó su vínculo profesional con Alberto Zangrillo luego de diferencias irreconciliables sobre el tratamiento de su rodilla derecha. El tenista ignoró la recomendación de operarse en Milán y eligió al cirujano Lasse Lempainen en Finlandia. Según Quotidiano Sportivo, esta decisión médica podría postergar su regreso a las canchas hasta fines de 2027.",
+        "visual_subject": "Jannik Sinner",
+        "personas": [
+          "Jannik Sinner",
+          "Alberto Zangrillo",
+          "Lasse Lempainen"
+        ],
+        "clubes": [],
+        "competicion": "ATP",
+        "ciudad": "Turku"
+      }
+    },
+    "0dc73463a5502578486e63bc": {
+      "at": 1798088841,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jack Rudoni planea festejar con una máscara si le marca al Chelsea",
+        "caption": "El mediocampista de Coventry City, Jack Rudoni, solicitó una máscara de Jason Cundy para celebrar un posible gol ante Chelsea este domingo. El jugador busca imitar la tendencia de sus colegas que usaron caretas en festejos recientes. Jack Rudoni acumula cuatro goles y tres asistencias en 16 partidos de la presente Premier League.",
+        "visual_subject": "Jack Rudoni",
+        "personas": [
+          "Jack Rudoni",
+          "Jason Cundy",
+          "Matt Crooks",
+          "Oli McBurnie",
+          "Jamie O'Hara",
+          "Luke Littler"
+        ],
+        "clubes": [
+          "Coventry City",
+          "Chelsea",
+          "Hull City",
+          "Tottenham Hotspur",
+          "Huddersfield Town"
+        ],
+        "competicion": [
+          "Premier League",
+          "PDC World Darts Championship"
+        ],
+        "ciudad": [
+          "Coventry"
+        ]
+      }
+    },
+    "002cb65e88e104c33e1ca387": {
+      "at": 1798088842,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jake Paul enfrenta a Cédric Doumbé en una pelea de boxeo",
+        "caption": "Jake Paul vuelve al ring este 24 de diciembre para medirse ante Cédric Doumbé en el Coca-Cola Arena de Dubái. El combate a ocho rounds en peso crucero se transmitirá por Prime Video y DAZN. El estadounidense busca recuperarse tras su derrota por nocaut técnico ante Anthony Joshua en diciembre de 2025.",
+        "visual_subject": "Jake Paul",
+        "personas": [
+          "Jake Paul",
+          "Cédric Doumbé",
+          "Anthony Joshua",
+          "LeBron James",
+          "Victor Wembanyama"
+        ],
+        "clubes": [
+          "New York Knicks",
+          "San Antonio Spurs",
+          "Philadelphia 76ers"
+        ],
+        "competicion": [
+          "Boxeo",
+          "Premier League",
+          "NBA",
+          "Abierto de Australia",
+          "Mundial de Dardos",
+          "Copa Mundial de Esquí Alpino"
+        ],
+        "ciudad": [
+          "Dubái",
+          "Nueva York",
+          "Los Ángeles",
+          "Bormio"
+        ]
+      }
+    },
+    "ba931087765a95e2aaa41c64": {
+      "at": 1798088843,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "LeBron James corta su vínculo con la Futures League de Nike",
+        "caption": "LeBron James confirmó su salida definitiva del circuito juvenil tras años de colaboración directa. El astro de la NBA aseguró que no habrá cambios en su relación comercial con Nike, despejando rumores sobre una posible ruptura. La decisión marca el fin de su participación en la gestión de este torneo de promesas.",
+        "visual_subject": "LeBron James",
+        "personas": [
+          "LeBron James"
+        ],
+        "clubes": [
+          "Nike"
+        ],
+        "competicion": [
+          "NBA",
+          "Futures League"
+        ],
+        "ciudad": []
       }
     }
   }
