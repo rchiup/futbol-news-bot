@@ -97,22 +97,26 @@
       "blocked_until_utc": 1798126994
     },
     "openrouter": {
-      "attempts": 17,
-      "success": 3,
-      "failures": 2,
+      "attempts": 20,
+      "success": 5,
+      "failures": 3,
       "latencies_ms": [
         521864,
         159446,
-        417614
+        417614,
+        208303,
+        15329
       ],
       "quality": [
         70,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 12,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798119622
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "openrouter",
@@ -257,9 +261,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -296,9 +297,12 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -343,43 +347,6 @@
     }
   },
   "cache": {
-    "0665a430614986ebd50e272c": {
-      "at": 1797835801,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca Juniors invierte 12 millones en la Bombonera",
-        "caption": "El club de la Ribera decidió invertir 12 millones de dólares en la fase 1 de la remodelación, pero la obra más grande recién comenzará el año que viene, según Infobae Deportes. La decisión sobre la ampliación de la Bombonera es un paso importante para el club.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "c92f8e80acd695f2bf0f60a4": {
-      "at": 1797836013,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Natalie Aspinall se retira del fútbol profesional",
-        "caption": "La ex árbitra asistente de la Premier League, Natalie Aspinall, reflexiona sobre su carrera y los desafíos que enfrentó como mujer en el fútbol. Aspinall, quien se convirtió en la tercera árbitra asistente femenina en llegar a la Premier League en 2022, habla sobre la presión de representar a las mujeres y las niñas en el más alto nivel del fútbol inglés.",
-        "visual_subject": "Natalie Aspinall",
-        "personas": [
-          "Natalie Aspinall"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Premier League",
-          "Fifa Women's World Cup"
-        ],
-        "ciudad": [
-          "Blackpool"
-        ]
-      }
-    },
     "603d3f10535f35ae194d0765": {
       "at": 1797838156,
       "provider": "gemini",
@@ -4892,6 +4859,43 @@
         ],
         "competicion": "Turismo Carretera",
         "ciudad": "San Nicolás"
+      }
+    },
+    "68275fa0dc6d3313d838e690": {
+      "at": 1798123378,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Albiceleste gestó campeón y se volvió mundial",
+        "caption": "El gesto de celebración, una costumbre de los futbolistas, nació en Argentina y se expandió por todo el planeta. La vieja práctica, que empezó en los albicelestes, se volvió viral entre hinchas de diferentes ligas. Su popularidad creció tras la victoria de la selección en la Copa América 2021, donde el gesto se replicó en todas las celebraciones.",
+        "visual_subject": "",
+        "personas": [
+          "Olé Argentina"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "da867961922ce616709970b6": {
+      "at": 1798123393,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Campazzo se fracturó una costilla y se pierde el clásico ante Barcelona",
+        "caption": "Facundo Campazzo se fracturó una costilla y se perderá el clásico del Real Madrid ante Barcelona. El base cordobés estará entre tres y seis semanas de baja, según informó Olé. La lesión se suma a la ausencia de Gabriel Deck, aunque ambos apuntan a llegar a la próxima ventana de Eliminatorias con la Selección Argentina.",
+        "visual_subject": "Facundo Campazzo",
+        "personas": [
+          "Facundo Campazzo",
+          "Gabriel Deck"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Barcelona",
+          "Selección Argentina"
+        ],
+        "competicion": "Eliminatorias",
+        "ciudad": ""
       }
     }
   }
