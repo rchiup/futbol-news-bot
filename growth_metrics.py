@@ -286,6 +286,8 @@ if __name__ == "__main__":
     result["stories"] = stories(queue)
     result["weekly"] = learning.weekly(data, datetime.now(timezone.utc),
                                        learning.read(ROOT / "data/social_samples.json", {}))
+    from platform_strategy import search_plan
+    result["sem"] = search_plan(queue, result["weekly"])
     save(data)
     REPORT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(data.get("last_run")))

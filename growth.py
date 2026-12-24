@@ -38,6 +38,8 @@ def promotion(item, registry=None):
 
 def append_promotion(caption,item):
     data = promotion(item)
+    from platform_strategy import search_tags
+    data["hashtags"] = search_tags(item,"instagram")
     item["promotion"] = data
     suffix = " ".join(["@"+x for x in data["mentions"]] + ["#"+x for x in data["hashtags"]])
     return caption + "\n\n" + suffix if suffix else caption

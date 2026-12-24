@@ -94,11 +94,13 @@ def instagram_caption(item, caption):
 
 def crosspost_caption(item, caption, platform):
     caption = public_copy(caption)
+    if platform == "youtube" and item.get("headline"):
+        return searchable_caption(item,caption,platform,4900)
     if platform!="tiktok" or not item.get("headline"):
         return caption
     h=headline(item)
     # Search-friendly entities rather than generic #FYP. Preserve attribution.
-    tags=" ".join("#"+t for t in promotion(item)["hashtags"][:3] if "#"+t not in caption)
+    tags=" ".join("#"+t for t in search_tags(item,"tiktok") if "#"+t not in caption)
     # Keep the searchable fact and all photo credits, without repeating the headline.
     first = clean(caption).split(". ", 1)[0]
     overlap = SequenceMatcher(None, h.casefold(), first.casefold()).ratio()
@@ -329,7 +331,7 @@ def social_text(item, twitter=False):
                 question = prompt
                 break
 
-    labels = social_labels(item, title, body)
+    labels = search_tags(item, "twitter" if twitter else "threads")
     if twitter:
         options = [title]
         if not item.get("fixture_final"):
@@ -377,6 +379,8 @@ def discussion_text(item, caption=None):
     if caption is None:
         return social_text(item)
     body = public_copy(caption)
+    if body:
+        body = searchable_caption(item,body,"facebook",1900)
     if not body:
         return ""
     question = hot_hook(item)
@@ -387,3 +391,46 @@ def discussion_text(item, caption=None):
         parts = re.split(r"\s+(?=Foto:|Foto de archivo|Crédito:|Fuente:|Datos:)|\n\n", body, maxsplit=1)
         return "\n\n".join([parts[0], question, *parts[1:]])
     return body
+
+
+def search_tags(row, network):
+    """Only tags grounded in the public title or body, never in the ad plan."""
+    h, body = headline(row), clean(row.get("caption"))
+    labels = social_labels(row,h,body)
+    limit = {"instagram":5,"facebook":2,"youtube":3,"twitter":2,"threads":1,"tiktok":3}[network]
+    if network in ("instagram","tiktok"):
+        labels = labels[:limit-1] + promotion(row,registry={})["hashtags"][:1]
+    return list(dict.fromkeys(labels))[:limit]
+
+
+def search_plan(queue, weekly):
+    """Organic search candidates for review. No ad account or write endpoint."""
+    from collections import Counter
+    plan = {}
+    for network in social_learning.NETWORKS:
+        counts = Counter()
+        weights = weekly.get(network,{}).get("social_model",{}).get("coefficients",{})
+        published = [r for r in queue if (r.get("instagram_media_id") if network=="instagram"
+                     else any(r.get(p+"_"+network+"_status") in ("published","sent") for p in ("buffer","direct","zernio")))
+                     and not r.get("quality_hold") and r.get("headline")]
+        published.sort(key=lambda r:str(r.get("posted_at" if network=="instagram" else network+"_attempt_at") or ""))
+        for row in published[-60:]:
+            if SENSITIVE.search(headline(row)):
+                continue
+            for tag in search_tags(row,network):
+                if tag in ("Futbol","Deportes","F1","NBA","Golf","Tenis"):
+                    continue
+                term=re.sub(r"(?<=[a-z])(?=[A-Z])"," ",tag)
+                counts[term+" "+social_learning.section(row).lower()] += 1+social_learning.prediction(row,weights)
+        plan[network]=[dict(query=k,score=round(v,2)) for k,v in counts.most_common(12)]
+    return dict(budget_clp=0, enabled=False, mode="research_only", candidates=plan)
+
+
+def searchable_caption(row, body, network, limit):
+    tags = [t for t in search_tags(row,network) if t not in ("Futbol","Deportes","Tenis","Golf")
+            and "#"+t.lower() not in body.lower()]
+    if not tags:
+        return body
+    parts = re.split(r"\s+(?=Foto:|Foto de archivo|Crédito:|📷|Datos:)",body,maxsplit=1)
+    result="\n\n".join([parts[0]," ".join("#"+t for t in tags),*parts[1:]])
+    return result if len(result)<=limit else body

@@ -59,7 +59,11 @@ def preferences(platform, now):
     weights = network.get("weights") if isinstance(network, dict) else None
     if not isinstance(weights, dict):
         return {}
-    return {k: v for k, v in weights.items() if type(v) is int and -1 <= v <= 1}
+    result = {k: v for k, v in weights.items() if type(v) is int and -1 <= v <= 1}
+    learned = network.get("social_model") or {}
+    if learned.get("active"):
+        result["_model"] = learned.get("coefficients", {})
+    return result
 
 
 def lane(count):
@@ -74,7 +78,8 @@ def boost(row, platform, weights, mode):
     if mode == "experiment":
         return int(key not in weights and key != "otros")
     # Initial, modest YouTube tie-breaker based on December subscriber conversion.
-    return weights.get(key, int(platform == "youtube" and key == "boca_river"))
+    prior = weights.get(key, int(platform == "youtube" and key == "boca_river"))
+    return prior + prediction(row,weights.get("_model"))
 
 
 def remember(data, platform, media_id, row, snap, now, age):
@@ -93,7 +98,7 @@ def remember(data, platform, media_id, row, snap, now, age):
         "duration": f"{int(duration)//10*10}s" if type(duration) in (float, int) else None,
         "visual": "foto" if row.get("photo_used") else "gráfica",
         "subject": row.get("visual_subject"),
-        "shares": snap.get("shares"), "follows": snap.get("follows"),
+        "comments": snap.get("comments"), "shares": snap.get("shares"), "follows": snap.get("follows"),
         "format": (row.get("publish_format") or "image") if platform == "instagram" else "short",
     })
 
@@ -154,7 +159,7 @@ def weekly(data, now, external):
         for key, effect in prediction.get("effects", {}).items():
             if weights.get(key) == 0 and abs(effect) >= .15:
                 weights[key] = 1 if effect > 0 else -1
-        model[platform] = {"prediction": prediction, "weights": weights, "groups": groups, "n": len(pool), "breakdown": breakdown(pool)}
+        model[platform] = {"social_model": fit_network(pool,platform), "prediction": prediction, "weights": weights, "groups": groups, "n": len(pool), "breakdown": breakdown(pool)}
         if platform == "instagram":
             arms = [summarize([r for r in pool if r.get("format") == f]) for f in ("reel", "image")]
             if min(a["n"] for a in arms) >= 20:
@@ -222,3 +227,80 @@ def candidate_model(pool):
     active = baseline > 0 and error < baseline*.95
     return dict(active=active, n=len(rows), test_n=len(test), baseline=baseline,
                 error=error, effects=fit(rows)[1] if active else {})
+
+
+NETWORKS = ("instagram", "facebook", "threads", "twitter", "youtube", "tiktok")
+
+
+def features(row):
+    title = str(row.get("headline") or "")
+    return dict(topic=topic(row), section=section(row), subject=row.get("visual_subject"),
+                opening="pregunta" if "?" in title else ("cifra" if re.search(r"\d", title) else "declarativo"))
+
+
+def terms(sample):
+    return [key+"="+norm(sample[key]).strip() for key in ("topic","section","opening","subject")
+            if isinstance(sample.get(key),str) and 0 < len(sample[key]) <= 64]
+
+
+def score_target(sample, platform):
+    from math import log1p
+    views = sample["views"]
+    def metric(key, limit):
+        x = sample.get(key)
+        return x if type(x) in (int,float) and 0 <= x <= limit else 0
+    # Only include metrics measured consistently throughout this cohort.
+    return (log1p(views) + 2*metric("completion",1) * views/(views+50)
+            + log1p(10*metric("follows",views) + 3*metric("shares",views)
+                    + 2*metric("comments",views)))
+
+
+def fit_network(pool, platform):
+    """Ridge regression on categorical features with time-ordered holdout."""
+    from collections import Counter
+    rows = sorted(pool,key=lambda r:datetime.fromisoformat(r["at"]))
+    if len(rows)<100:
+        return dict(active=False,n=len(rows))
+    wanted = {"tiktok":["completion","shares"],"instagram":["follows","shares"],
+              "youtube":["comments"],"threads":["comments","shares"],
+              "facebook":["shares","comments"],"twitter":["shares","comments"]}[platform]
+    metrics = [k for k in wanted if all(type(r.get(k)) in (float,int) for r in rows if r["views"])]
+    pairs = [(terms(r),score_target({k:r[k] for k in ["views",*metrics] if k in r}, platform)) for r in rows]
+    def fit(data):
+        counts = Counter(k for xs,_ in data for k in xs)
+        w = {k:0. for k,n in counts.items() if n>=10}
+        base = sum(y for _,y in data)/len(data)
+        for _ in range(60):
+            grad = {k:12*v for k,v in w.items()}
+            offset = 0
+            for xs,y in data:
+                err = base+sum(w.get(k,0) for k in xs)-y
+                offset += err
+                for k in xs:
+                    if k in grad:
+                        grad[k] += err
+            step = .16/len(data)
+            base -= step*offset
+            for k in w:
+                w[k] -= step*grad[k]
+        return base,w
+    cut=len(rows)*4//5
+    while cut and rows[cut]["at"]==rows[cut-1]["at"]:
+        cut-=1
+    if cut<60:
+        return dict(active=False,n=len(rows))
+    base,w=fit(pairs[:cut])
+    avg=sum(y for _,y in pairs[:cut])/cut
+    def loss(b,weights):
+        return sum((b+sum(weights.get(k,0) for k in x)-y)**2 for x,y in pairs[cut:])/(len(rows)-cut)
+    error,baseline=loss(base,w),loss(avg,{})
+    active=baseline>0 and error<.95*baseline
+    return dict(n=len(rows),active=active,metrics=["views",*metrics],test_n=len(rows)-cut,
+                baseline=baseline,error=error,coefficients=fit(pairs)[1] if active else {})
+
+
+def prediction(row, weights):
+    if not weights:
+        return 0
+    value=sum(weights.get(k,0) for k in terms(features(row)))
+    return max(-1., min(1., value))
