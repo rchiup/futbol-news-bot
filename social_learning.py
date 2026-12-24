@@ -150,7 +150,11 @@ def weekly(data, now, external):
             signal = compare(groups[key], other)
             if signal is not None:
                 weights[key] = signal
-        model[platform] = {"weights": weights, "groups": groups, "n": len(pool), "breakdown": breakdown(pool)}
+        prediction = candidate_model(pool)
+        for key, effect in prediction.get("effects", {}).items():
+            if weights.get(key) == 0 and abs(effect) >= .15:
+                weights[key] = 1 if effect > 0 else -1
+        model[platform] = {"prediction": prediction, "weights": weights, "groups": groups, "n": len(pool), "breakdown": breakdown(pool)}
         if platform == "instagram":
             arms = [summarize([r for r in pool if r.get("format") == f]) for f in ("reel", "image")]
             if min(a["n"] for a in arms) >= 20:
@@ -192,3 +196,29 @@ def breakdown(pool):
                 groups.setdefault(key, []).append(row)
         result[name] = {key: summarize(group) for key, group in groups.items() if len(group) >= 3}
     return result
+
+
+def candidate_model(pool):
+    """Regularized log-view estimates. Test on the newest fifth before activation."""
+    import math
+    rows = sorted(pool, key=lambda r:datetime.fromisoformat(r["at"]))
+    if len(rows) < 100:
+        return {"active":False, "n":len(rows)}
+    def fit(sample):
+        values = [math.log1p(r["views"]) for r in sample]
+        base = sum(values)/len(values)
+        delta = {}
+        for key in TOPICS:
+            subset = [v-base for r,v in zip(sample,values) if r["topic"] == key]
+            if len(subset) >= 12:
+                delta[key] = sum(subset)/(len(subset)+20)
+        return base, delta
+    split = len(rows)*4//5
+    base, weights = fit(rows[:split])
+    test = rows[split:]
+    def loss(w):
+        return sum((math.log1p(r["views"])-base-w.get(r["topic"],0))**2 for r in test)/len(test)
+    baseline, error = loss({}), loss(weights)
+    active = baseline > 0 and error < baseline*.95
+    return dict(active=active, n=len(rows), test_n=len(test), baseline=baseline,
+                error=error, effects=fit(rows)[1] if active else {})

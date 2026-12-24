@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chao Felicevich · Deportes</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#0b1018;color:#f4f5ef;font:17px/1.55 system-ui;max-width:1130px;padding:0 5vw 64px}header,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}header{border-bottom:2px solid #ffda15;padding:20px 0;font:bold clamp(17px,3vw,28px) Impact,sans-serif;letter-spacing:-.06em}a{color:inherit;text-decoration:none}a:hover,h2 a:hover{color:#ffda15}.ig{background:#ffda15;color:#10151d!important;padding:9px 15px;border-radius:6px;font:bold 14px system-ui;letter-spacing:0;white-space:nowrap}.ig:hover{background:#fff}nav{justify-content:start;overflow:auto;padding:20px 0}button{background:none;color:#ccc;border:1px solid #46505c;padding:8px 14px;border-radius:20px;white-space:nowrap;cursor:pointer}button[aria-pressed=true]{color:#ffda15;border-color:#ffda15}main{display:grid;grid-template-columns:1fr 1fr;gap:24px}article{padding:22px 0;border-top:1px solid #353d48}article:first-child{grid-column:1/-1;background:linear-gradient(110deg,#1e2c40,#101622);padding:5%;border-left:5px solid #ffda15;border-top:none}small{color:#ffda15;letter-spacing:.06em;font:bold 12px system-ui;text-transform:uppercase}h1,h2{line-height:1.06;letter-spacing:-.045em;margin:15px 0}h1{font-size:clamp(32px,5vw,58px)}p{color:#d3d9e0;max-width:70ch;white-space:pre-line}footer{margin-top:24px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}footer a:first-child{border-bottom:1px solid #ffda15;font-size:15px}@media(max-width:690px){main{display:block}article{margin-bottom:18px}header{font-size:16px}.ig{padding:8px;font-size:13px}}
+</style>
+<header><a href="#">CHAO FELICEVICH</a><a class="ig" href="https://www.instagram.com/chaofelicevich/">Seguir en Instagram ↗</a></header><nav></nav><main>Cargando noticias…</main>
+<script>
+const main=document.querySelector('main'),nav=document.querySelector('nav'),ig=document.querySelector('.ig').href
+let news=[],category='Portada'
+function add(parent,tag,text,href){const el=document.createElement(tag);el.textContent=text;if(href)el.href=href;parent.append(el);return el}
+function render(){
+ const pick=news.find(r=>r.id===location.hash.slice(1))
+ document.title=pick?pick.title+' · Chao Felicevich':'Chao Felicevich · Deportes'
+ main.replaceChildren();nav.replaceChildren()
+ for(const c of new Set(['Portada',...news.map(r=>r.category)])){
+ const b=add(nav,'button',c);b.setAttribute('aria-pressed',String(!pick&&category===c));b.onclick=()=>{category=c;location.hash='';render();scrollTo(0,0)}}
+ const rows=pick?[pick,...news.filter(r=>r!==pick&&r.category===pick.category).slice(0,4)]:news.filter(r=>category==='Portada'||category===r.category)
+ rows.forEach((r,i)=>{
+ const a=add(main,'article','');add(a,'small',r.category+' · '+new Date(r.date).toLocaleString('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}))
+ add(add(a,i?'h2':'h1',''),'a',r.title,'#'+r.id)
+ add(a,'p',i?r.body.split(/(?<=[.!?])\s/)[0]:r.body)
+ const f=add(a,'footer','')
+ if(!i&&/^https:\/\//.test(r.link)){add(f,'a','Leer la nota original ↗',r.link);add(f,'a','@chaofelicevich ↗',ig).className='ig'}
+ else add(f,'a','Ver noticia →','#'+r.id)
+ })
+}
+onhashchange=()=>{render();scrollTo(0,0)}
+async function start(){
+ const fallback=await fetch('/latest.json').then(r=>r.json());news=fallback;render()
+ try{const r=await fetch('https://raw.githubusercontent.com/rchiup/futbol-news-bot/main/data/growth_report.json');const data=await r.json();if(data.stories?.length){news=data.stories;render()}}catch{}
+}
+start()
+</script></html>

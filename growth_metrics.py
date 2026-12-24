@@ -282,6 +282,8 @@ if __name__ == "__main__":
     data = collect(queue)
     collect_shorts(queue, data, datetime.now(timezone.utc))
     result = report(queue, data)
+    from newsroom_feed import stories
+    result["stories"] = stories(queue)
     result["weekly"] = learning.weekly(data, datetime.now(timezone.utc),
                                        learning.read(ROOT / "data/social_samples.json", {}))
     save(data)
