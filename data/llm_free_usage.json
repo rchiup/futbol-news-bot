@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 73,
-      "success": 17,
-      "failures": 33,
+      "attempts": 76,
+      "success": 19,
+      "failures": 34,
       "latencies_ms": [
         1371,
         2180,
@@ -75,7 +75,9 @@
         2007,
         2322,
         1033,
-        1850
+        1850,
+        2204,
+        1039
       ],
       "quality": [
         85,
@@ -94,11 +96,13 @@
         85,
         85,
         85,
+        100,
+        85,
         100
       ],
       "rejections": 23,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798127132
+      "last_error": "http_429",
+      "blocked_until_utc": 1798127367
     },
     "openrouter": {
       "attempts": 24,
@@ -127,9 +131,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
         "err",
         "ok",
         "err",
@@ -166,10 +167,13 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798127132
+      "open_until_utc": 1798127367
     },
     "gemini": {
       "recent": [
@@ -351,60 +355,6 @@
     }
   },
   "cache": {
-    "a036b36302fb35b8fc8c3568": {
-      "at": 1797839634,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "O'Neill descarta lesión grave de McGregor",
-        "caption": "Martin O'Neill descarta lesiones graves en Callum McGregor tras perderse el partido contra Aberdeen, mientras que el técnico espera que Joel van den Berg mejore después de marcar su primer gol con Celtic. McGregor es el capitán del equipo y su ausencia generó preocupación.",
-        "visual_subject": "Martin O'Neill",
-        "personas": [
-          "Martin O'Neill",
-          "Callum McGregor",
-          "Joel van den Berg",
-          "Derek McInnes",
-          "Djeidi Gassama",
-          "Wouter Vrancken",
-          "Danny Armstrong"
-        ],
-        "clubes": [
-          "Celtic",
-          "Dinamo Bucharest",
-          "Rangers",
-          "Hearts",
-          "Aberdeen"
-        ],
-        "competicion": [
-          "Scottish Premiership"
-        ],
-        "ciudad": [
-          "Glasgow",
-          "Bucharest",
-          "Aberdeen"
-        ]
-      }
-    },
-    "3339a39fabf8c2cc49ef8158": {
-      "at": 1797842881,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bayern considera a Zirkzee para reemplazar a Kane",
-        "caption": "Joshua Zirkzee es una opción para reemplazar al lesionado Harry Kane en Bayern Munich, según Transfer Talk. El delantero de Manchester United podría ser el reemplazo del inglés.",
-        "visual_subject": "Joshua Zirkzee",
-        "personas": [
-          "Joshua Zirkzee",
-          "Harry Kane"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7ac56b7e2b380e89ade1f1e8": {
       "at": 1797842989,
       "provider": "cloudflare",
@@ -4886,6 +4836,46 @@
         ],
         "ciudad": [
           "Córdoba"
+        ]
+      }
+    },
+    "57e2e8f419207ab20dcb6981": {
+      "at": 1798127246,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Antonelli de Mercedes rompe récord y se proclama campeón más joven",
+        "caption": "Andrea Kimi Antonelli, de 20 años, se consagró campeón del mundo de Fórmula 1 2026 con Mercedes, batiendo el récord de edad. Superó en más de tres años la marca que Sebastian Vettel había establecido en 2010, convirtiéndose en el campeón más joven de la historia. El dato curioso es que, a su edad, Antonelli supera también al campeón de la F2 2026, que tiene un año menos, según Motorsport F1.",
+        "visual_subject": "Andrea Kimi Antonelli",
+        "personas": [
+          "Andrea Kimi Antonelli"
+        ],
+        "clubes": [
+          "Mercedes"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "970c73c8cb9c186b63ea71fe": {
+      "at": 1798127247,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Laporta admite facturación récord pero Barcelona sigue en déficit",
+        "caption": "El club dirigido por Joan Laporta recibió una importante suma de dinero en el último ejercicio, según informa Olé Argentina. Aun así, la entidad continúa con un déficit que preocupa a la dirigencia. El contraste entre ingresos récord y pérdidas abre el debate sobre la gestión financiera del catalán y la necesidad de ajustes en el plantel y la valla invicta.",
+        "visual_subject": "Joan Laporta",
+        "personas": [
+          "Joan Laporta"
+        ],
+        "clubes": [
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Barcelona"
         ]
       }
     }
