@@ -97,17 +97,21 @@
       "blocked_until_utc": 1798126994
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 0,
+      "attempts": 4,
+      "success": 1,
       "failures": 2,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "invalid_output",
+      "latencies_ms": [
+        521864
+      ],
+      "quality": [
+        70
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798119622
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -251,8 +255,6 @@
       "recent": [
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -288,10 +290,12 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 12,
-      "open_until_utc": 1798119622
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -335,40 +339,6 @@
     }
   },
   "cache": {
-    "aae206c37afc185a2bcdc236": {
-      "at": 1797811988,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Crystal Palace sufre otro papelón",
-        "caption": "Palace cedió un empate en el minuto 95 contra Sunderland y perdió a Jean-Philippe Mateta por lesión. Es el séptimo punto que pierden desde una posición de ventaja este mes.",
-        "visual_subject": "Jean-Philippe Mateta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Adam Wharton",
-          "Thomas Frank",
-          "Pierre Sage",
-          "Dario Osorio",
-          "Kevin Danso",
-          "Danny Collins"
-        ],
-        "clubes": [
-          "Crystal Palace",
-          "Sunderland",
-          "Manchester United",
-          "Aston Villa",
-          "Chelsea",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Sunderland"
-        ]
-      }
-    },
     "082402693ef2e88081b19b1e": {
       "at": 1797812560,
       "provider": "cloudflare",
@@ -4893,6 +4863,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "1ab0feb2b14a6498d6866ba6": {
+      "at": 1798120341,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Mastantuono Fiorentina contacta al Real Madrid por futuro tras perder espacio",
+        "caption": "Mastantuono, ex River en Fiorentina, perdió protagonismo y no logró ganarse la confianza del cuerpo técnico · La dirigencia de la Fiorentina habría contactado al Real Madrid para evaluar su continuidad en el mercado de pases · Su rendimiento no fue suficiente para ser figura indiscutida en la última campaña · Se definirá en las próximas semanas si el volante sigue en la Viola o recibe una oferta definitiva",
+        "visual_subject": "Mastantuono",
+        "personas": [
+          "Mastantuono",
+          "Fiorentina",
+          "Real Madrid",
+          "River"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Florencia"
+        ]
       }
     }
   }
