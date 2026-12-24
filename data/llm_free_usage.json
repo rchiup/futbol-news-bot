@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 37,
-      "success": 9,
-      "failures": 18,
+      "attempts": 39,
+      "success": 10,
+      "failures": 19,
       "latencies_ms": [
         1371,
         2180,
@@ -67,7 +67,8 @@
         2198,
         3924,
         1663,
-        2257
+        2257,
+        1630
       ],
       "quality": [
         85,
@@ -78,11 +79,12 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798098955
+      "blocked_until_utc": 1798100380
     },
     "openrouter": {
       "attempts": 2,
@@ -99,8 +101,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "rej",
         "err",
@@ -136,12 +136,14 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798098955
+      "open_until_utc": 1798100380
     },
     "gemini": {
       "recent": [
@@ -323,31 +325,6 @@
     }
   },
   "cache": {
-    "5304ed0a7288829450fe0273": {
-      "at": 1797811853,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United último en Navidad",
-        "caption": "Manchester United perdió 3-2 con Arsenal y es último en la tabla en Navidad, con un 90% de posibilidades de descenso según estadísticas históricas. Arsenal lidera la tabla con seis puntos de ventaja.",
-        "visual_subject": "Manchester United",
-        "personas": [
-          "Christos Tzolis",
-          "Gabriel",
-          "Harry Maguire",
-          "Roger Federer",
-          "Andy Murray"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b423812e0f8f5308e9a0f0e6": {
       "at": 1797811857,
       "provider": "cloudflare",
@@ -4859,6 +4836,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "888edf9154224c1db46b657c": {
+      "at": 1798099038,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papélón de United: Alexis Sánchez, el fichaje más caro por gol",
+        "caption": "Alexis Sánchez, fichado por United en enero, anotó cinco goles en 45 partidos y le costó £11.9 millones por cada tanto, según el ranking de Football365. El informe lo ubica como el peor fichaje de la lista de 32 incorporaciones de mitad de temporada, superando a otros como Zoran Tošić y Wout Weghorst. Este dato reaviva la polémica sobre la política de mercado de pases del club, que sigue gastando sumas millonarias sin garantías de rendimiento. Los hinchas ahora exigen mayor rigor a la directiva antes del próximo cierre de ventana.",
+        "visual_subject": "Alexis Sánchez",
+        "personas": [
+          "Alexis Sánchez"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
