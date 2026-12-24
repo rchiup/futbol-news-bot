@@ -2,16 +2,20 @@
   "date_utc": "2026-12-24",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 6,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        8856
+        8856,
+        3042,
+        3028
       ],
       "quality": [
+        100,
+        100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -122,9 +126,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -160,6 +161,9 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -253,45 +257,6 @@
     }
   },
   "cache": {
-    "60a5904c737fd6122498237a": {
-      "at": 1797789708,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal arrasa a Charlton 3-0 bajo Clarke-Reed",
-        "caption": "Melissa Clarke-Reed dirigió a Arsenal a una victoria 3-0 sobre Charlton en la última jornada antes del receso. El triunfo, tercero consecutivo bajo su mando interino, refuerza la posición del plantel y presiona a los rivales en la segunda mitad.",
-        "visual_subject": "Melissa Clarke-Reed",
-        "personas": [
-          "Melissa Clarke-Reed"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Charlton"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "e5d8d37b416e3637a7fb9b47": {
-      "at": 1797789710,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal apuesta por Nick Cushing tras arrastre de mitad",
-        "caption": "Nick Cushing llega a Arsenal como nuevo DT con la misión de revertir la caída del equipo. El club londinense, que sumó solo tres puntos en los primeros diez partidos, confía en su experiencia ganadora en la WSL para estabilizar la defensa y reactivar la ofensiva, según anunció la directiva.",
-        "visual_subject": "Nick Cushing",
-        "personas": [
-          "Nick Cushing"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f3458f6a3404219c1097e337": {
       "at": 1797790176,
       "provider": "groq",
@@ -4711,6 +4676,47 @@
         "ciudad": [
           "Avellaneda"
         ]
+      }
+    },
+    "f168113dc4e0b6f848584bc2": {
+      "at": 1798070708,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barracas Central y Platense con muchos contratos por vencer",
+        "caption": "Barracas Central y Platense deben rearmarse para 2027. Ambos clubes, junto con Gimnasia de Mendoza y Central Córdoba, afrontan una masiva salida de jugadores el próximo 31 de diciembre. La Liga Profesional arranca el 24 de enero.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Barracas Central",
+          "Platense",
+          "Gimnasia de Mendoza",
+          "Central Córdoba"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": []
+      }
+    },
+    "c7af700036315a1d882083fa": {
+      "at": 1798070711,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Simeone sufre críticas en Atlético de Madrid",
+        "caption": "Diego Simeone lleva 15 años en el club y ha ganado ocho títulos oficiales. Su contrato vence en junio de 2027 y enfrenta un fin de año con incertidumbre. Ha dirigido 825 partidos, con 485 victorias y 168 derrotas.",
+        "visual_subject": "Diego Simeone",
+        "personas": [
+          "Diego Simeone",
+          "Gregorio Manzano"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Racing de Avellaneda"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
