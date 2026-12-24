@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 40,
-      "success": 10,
-      "failures": 20,
+      "attempts": 42,
+      "success": 11,
+      "failures": 21,
       "latencies_ms": [
         1371,
         2180,
@@ -68,7 +68,8 @@
         3924,
         1663,
         2257,
-        1630
+        1630,
+        1775
       ],
       "quality": [
         85,
@@ -80,11 +81,12 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798100765
+      "blocked_until_utc": 1798102128
     },
     "openrouter": {
       "attempts": 2,
@@ -102,8 +104,6 @@
     "groq": {
       "recent": [
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -140,10 +140,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798100765
+      "consecutive_errors": 1,
+      "open_until_utc": 1798102128
     },
     "gemini": {
       "recent": [
@@ -325,29 +327,6 @@
     }
   },
   "cache": {
-    "b423812e0f8f5308e9a0f0e6": {
-      "at": 1797811857,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Fabian Hurzeler se atribuye el despido de entrenadores",
-        "caption": "Fabian Hurzeler afirma haber influido en la salida de varios entrenadores de la Premier League, incluyendo a Liam Rosenior y Gary O’Neil, y pronto explicará su método en talkSPORT. Hurzeler se ha convertido en una figura polémica por su capacidad para presionar a los entrenadores y lograr su despido.",
-        "visual_subject": "Fabian Hurzeler",
-        "personas": [
-          "Fabian Hurzeler",
-          "Liam Rosenior",
-          "Gary O’Neil"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "7b5099b8678fb8df8ff375e9": {
       "at": 1797811860,
       "provider": "gemini",
@@ -4858,6 +4837,32 @@
         ],
         "ciudad": [
           "Manchester"
+        ]
+      }
+    },
+    "b3b01727cbad7b0034cbd009": {
+      "at": 1798100852,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Raphinha lidera la carrera por el Pichichi y amenaza récord de Messi",
+        "caption": "Raphinha lleva 24 goles en 17 partidos y encabeza la lista de goleadores de La Liga. Con una media de 1,4 por juego, su ritmo lo proyecta a superar los 50 de Messi en 2011‑12 y a romper el récord con unos 54 tantos. El brasileño, ahora número nueve bajo Hansi Flick, ha puesto a Barcelona ocho puntos por delante del Real Madrid.",
+        "visual_subject": "Raphinha",
+        "personas": [
+          "Raphinha",
+          "Hansi Flick"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Real Madrid",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Barcelona",
+          "Madrid"
         ]
       }
     }
