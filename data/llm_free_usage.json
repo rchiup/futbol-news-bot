@@ -2,20 +2,22 @@
   "date_utc": "2026-12-24",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 3,
+      "attempts": 15,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         8856,
         3042,
-        3028
+        3028,
+        3765
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -135,8 +137,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -174,6 +174,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -267,24 +269,6 @@
     }
   },
   "cache": {
-    "f3458f6a3404219c1097e337": {
-      "at": 1797790176,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester City goleó 5-1 a Everton y acorta brecha con Chelsea",
-        "caption": "Manchester City anotó cinco goles a Everton y acortó la brecha con Chelsea. Con la victoria, el plantel inglés se queda a cuatro puntos del líder, manteniendo la presión en la tabla.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Everton",
-          "Chelsea"
-        ],
-        "competicion": "WSL",
-        "ciudad": []
-      }
-    },
     "f7bbc40a40cc33bc4b17918b": {
       "at": 1797790178,
       "provider": "groq",
@@ -4726,6 +4710,25 @@
           "Racing de Avellaneda"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "93d04225862f0d9fadc21dd6": {
+      "at": 1798071501,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River: sanciones para dos jugadores expulsados",
+        "caption": "River Plate goleó 4-0 a Belgrano y festejó el título, pero terminó con 10 jugadores y un suplente expulsado. La expulsión de dos jugadores generó sanciones. El equipo de River sufrió las consecuencias de las rojas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Trofeo de Campeones"
+        ],
         "ciudad": []
       }
     }
