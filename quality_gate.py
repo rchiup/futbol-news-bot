@@ -78,6 +78,16 @@ def photo_safe(info, item):
     if subject=="luis enrique" and info.get("photo_provider")!="Curated Commons":
         return False
     story=norm(" ".join(str(item.get(k) or "") for k in ("title","description")))
+    # A secondary figure in the article is not a portrait of the headline subject.
+    headline = item.get("headline") or item.get("title","")
+    if info.get("entity_kind") != "club" and item.get("headline"):
+        if not subject or not names_person(headline, subject):
+            return False
+        people = (item.get("visual_entities") or {}).get("personas") or []
+        named = [norm(p) for p in people if isinstance(p,str) and norm(p) and
+                 " "+norm(p)+" " in " "+norm(headline)+" "]
+        if named and subject != min(named, key=lambda p: ((" "+norm(headline)+" ").index(" "+p+" "),-len(p))):
+            return False
     if info.get("photo_provider") == "Curated Commons":
         from curated_portraits import pick_curated
         chosen = pick_curated(info.get("subject", ""), item.get("title", ""), item.get("description", ""))
@@ -213,6 +223,12 @@ def certainty_error(item):
     headline=norm(item.get("headline",""))
     body=norm(item.get("caption",""))
     raw=norm(" ".join(str(item.get(k) or "") for k in ("title","description","article_context")))
+    # Editorial predictions must not become statements by a manager or player.
+    lead = source+" "+norm(item.get("description",""))
+    if re.search(r"\b(?:must|should|probably|opinion|needs? to|deberia|tendria que)\b", lead):
+        if re.search(r"\b(?:reconoce|reconocio|asegura|aseguro|afirma|afirmo|declaro|dice|dijo|admitio|admite|confirmo|exigio)\b", headline+" "+body):
+            if not re.search(r"\b(?:said|says|told|admit\w*|claim\w*|confirmed|declaro|reconocio|aseguro|dijo|afirmo)\b", lead):
+                return "opinion_as_statement"
     reported = re.search(r"\b(?:according to reports|reportedly|segun reportes|segun trascendidos)\b",
                          source+" "+norm(item.get("description","")))
     if reported and re.search(r"\b(?:rechaza|rechazo|acepta|acepto|decide|decidio|exige|exigio|se niega|confirma|confirmo)\b", headline):
