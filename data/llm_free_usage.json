@@ -55,7 +55,7 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 95,
+      "attempts": 96,
       "success": 21,
       "failures": 41,
       "latencies_ms": [
@@ -104,8 +104,8 @@
         85,
         100
       ],
-      "rejections": 33,
-      "last_error": "http_429",
+      "rejections": 34,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798136415
     },
     "openrouter": {
@@ -135,7 +135,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -174,7 +173,8 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1798136415
