@@ -55,26 +55,30 @@
       "blocked_until_utc": 1798091254
     },
     "groq": {
-      "attempts": 27,
-      "success": 5,
-      "failures": 13,
+      "attempts": 30,
+      "success": 7,
+      "failures": 14,
       "latencies_ms": [
         1371,
         2180,
         2191,
         1934,
-        2721
+        2721,
+        2198,
+        3924
       ],
       "quality": [
         85,
         85,
         85,
         100,
+        85,
+        85,
         85
       ],
       "rejections": 9,
       "last_error": "http_429",
-      "blocked_until_utc": 1798090879
+      "blocked_until_utc": 1798092656
     },
     "openrouter": {
       "attempts": 1,
@@ -87,13 +91,10 @@
       "blocked_until_utc": 1798095151
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -130,10 +131,13 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798090879
+      "consecutive_errors": 1,
+      "open_until_utc": 1798092656
     },
     "gemini": {
       "recent": [
@@ -315,57 +319,6 @@
     }
   },
   "cache": {
-    "5fde19f294b83c9f755b37de": {
-      "at": 1797811377,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ipswich despide a Gary O'Neil",
-        "caption": "Gary O'Neil dejó de ser el DT de Ipswich después de seis meses sin una victoria en los últimos 10 partidos. El equipo cayó al puesto 19 después de una derrota 4-0 ante Brighton y ahora busca a su tercer entrenador este año, con Rudi Garcia entre los candidatos.",
-        "visual_subject": "Gary O'Neil",
-        "personas": [
-          "Gary O'Neil",
-          "Rudi Garcia",
-          "Vítor Pereira",
-          "Carlos Corberán",
-          "Kieran McKenna",
-          "Julio Enciso",
-          "Exequiel Palacios"
-        ],
-        "clubes": [
-          "Ipswich",
-          "Fulham",
-          "Brighton",
-          "Napoli",
-          "Wolves",
-          "West Brom"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
-    "cc8888414eb5c2eac62b2285": {
-      "at": 1797811383,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo no suma goles",
-        "caption": "Cristiano Ronaldo no llegó a los 1,000 goles en su carrera, pero dio una asistencia clave en la victoria de Al Nassr 2-0 sobre Al Kholood, según ESPN. La asistencia de Ronaldo fue crucial para el triunfo de su equipo.",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [
-          "Al Nassr",
-          "Al Kholood"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7c543b82d2e9f16008a197b6": {
       "at": 1797811845,
       "provider": "cloudflare",
@@ -4831,6 +4784,56 @@
         "competicion": [
           "NBA",
           "Futures League"
+        ],
+        "ciudad": []
+      }
+    },
+    "bbe2cf7dff8cd9919c5505b7": {
+      "at": 1798090895,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool apunta a Lamine Camara y Lens acepta 33,5 m por Ganiou",
+        "caption": "Liverpool ha puesto la mira en el mediocampista defensivo Lamine Camara como sustituto de Joe Gomez. Al mismo tiempo, el Lens está dispuesto a ceder al defensa Ismaelo Ganiou por una oferta de £33,5 millones. Camara, valorado cerca de €70 millones y bajo contrato hasta 2029, podría llegar en enero si el club vende a algún jugador, mientras que AC Milan también muestra interés en Ganiou. El fichaje definiría cómo Anfield refuerza su plantel antes de la segunda mitad de la temporada.",
+        "visual_subject": "",
+        "personas": [
+          "Lamine Camara",
+          "Ismaelo Ganiou",
+          "Joe Gomez",
+          "Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "RC Lens",
+          "Monaco",
+          "Chelsea",
+          "AC Milan"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8affe33c4b295fc9faed7846": {
+      "at": 1798090899,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho exige a United: Real Madrid cierra la puerta a Militao",
+        "caption": "Jose Mourinho, entrenador del Real Madrid, envió a Manchester United un mensaje para fichar a Eder Militao en enero. El periodista Eduardo Burgos (Diario AS) dice que el club blanco bloquea la salida del defensa, pese a la urgencia de United. Romano confirmó el mensaje y advirtió que la posible marcha de Antonio Rudiger en 2027 obligaría a Madrid a retener a Militao.",
+        "visual_subject": "Jose Mourinho",
+        "personas": [
+          "Jose Mourinho",
+          "Eder Militao",
+          "Fabrizio Romano",
+          "Eduardo Burgos",
+          "Antonio Rudiger"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
