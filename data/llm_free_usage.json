@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 125,
-      "success": 28,
-      "failures": 58,
+      "attempts": 127,
+      "success": 29,
+      "failures": 59,
       "latencies_ms": [
         1371,
         2180,
@@ -86,7 +86,8 @@
         2084,
         2066,
         2068,
-        3378
+        3378,
+        1671
       ],
       "quality": [
         85,
@@ -116,11 +117,12 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 39,
       "last_error": "http_429",
-      "blocked_until_utc": 1798154854
+      "blocked_until_utc": 1798156220
     },
     "openrouter": {
       "attempts": 27,
@@ -155,8 +157,6 @@
         "err",
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "rej",
@@ -186,12 +186,14 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798154854
+      "open_until_utc": 1798156220
     },
     "gemini": {
       "recent": [
@@ -373,42 +375,6 @@
     }
   },
   "cache": {
-    "e5380b7ba110b4c1beb530cc": {
-      "at": 1797845015,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mourinho descarta que Vinicius Jr salga del Real Madrid",
-        "caption": "Vinicius Jr volvió a empezar en el banco en la victoria 3-0 sobre Deportivo La Coruna, lo que generó especulaciones sobre su futuro, pero Mourinho aseguró que el jugador no se irá en el mercado de pases de enero, a pesar del interés de Arsenal",
-        "visual_subject": "Jose Mourinho",
-        "personas": [
-          "Jose Mourinho",
-          "Vinicius Jr",
-          "Kylian Mbappe",
-          "Jude Bellingham",
-          "Andy Brassell",
-          "Juan Jesus",
-          "Mikel Arteta",
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "Deportivo La Coruna",
-          "Barcelona",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "LaLiga",
-          "Champions League",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Madrid",
-          "Londres"
-        ]
-      }
-    },
     "7a49c7dc42260bb03bf616fe": {
       "at": 1797848465,
       "provider": "cloudflare",
@@ -4926,6 +4892,24 @@
         "clubes": [
           "Boca Juniors",
           "Universidad de Chile"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e3ac670896307100f4c62c15": {
+      "at": 1798154974,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Paredes, único argentino entre los 100 mejores del planeta",
+        "caption": "Paredes, capitán de Boca Juniors, quedó en el puesto 74 del ranking mundial de 2026 de The Guardian. Con esa posición es el único futbolista argentino y el mejor ubicado de Sudamérica en la lista de los 100 mejores del planeta. El dato aviva la discusión entre la hinchada sobre la valoración del plantel local frente a los europeos.",
+        "visual_subject": "Paredes",
+        "personas": [
+          "Paredes"
+        ],
+        "clubes": [
+          "Boca Juniors"
         ],
         "competicion": [],
         "ciudad": []
