@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 44,
-      "success": 11,
-      "failures": 22,
+      "attempts": 46,
+      "success": 12,
+      "failures": 23,
       "latencies_ms": [
         1371,
         2180,
@@ -69,7 +69,8 @@
         1663,
         2257,
         1630,
-        1775
+        1775,
+        2059
       ],
       "quality": [
         85,
@@ -82,11 +83,12 @@
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798103723
+      "blocked_until_utc": 1798104809
     },
     "openrouter": {
       "attempts": 2,
@@ -103,8 +105,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "ok",
         "err",
@@ -142,10 +142,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798103723
+      "consecutive_errors": 1,
+      "open_until_utc": 1798104809
     },
     "gemini": {
       "recent": [
@@ -327,23 +329,6 @@
     }
   },
   "cache": {
-    "7b5099b8678fb8df8ff375e9": {
-      "at": 1797811860,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Manchester United cierra el año último en la tabla de posiciones",
-        "caption": "Manchester United pasará la Navidad en el fondo de la tabla por primera vez desde 1936 tras caer ante Arsenal. Pese a la derrota, el rendimiento del equipo en este partido genera dudas sobre si el descenso es una sentencia definitiva.",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "13f12ac6501a719b2eeef01d": {
       "at": 1797811872,
       "provider": "cloudflare",
@@ -4864,6 +4849,27 @@
           "Barcelona",
           "Madrid"
         ]
+      }
+    },
+    "548ce29f6d01b4086fc5acb4": {
+      "at": 1798103747,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Racing apunta a Enzo Díaz tras polémico paso por São Paulo",
+        "caption": "Racing confirmó a Barros Schelotto como entrenador y, horas después, anunció un acuerdo de palabra con el lateral izquierdo Enzo Díaz. Díaz llegará con el pase en su poder tras un paso conflictivo por San Pablo, donde su salida generó polémica. El club busca reforzar la banda izquierda antes de que cierre el mercado de pases, aunque el fichaje aún depende de la firma oficial.",
+        "visual_subject": "Enzo Díaz",
+        "personas": [
+          "Barros Schelotto",
+          "Enzo Díaz"
+        ],
+        "clubes": [
+          "Racing",
+          "San Pablo",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
