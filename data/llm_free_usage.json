@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 123,
-      "success": 27,
-      "failures": 57,
+      "attempts": 125,
+      "success": 28,
+      "failures": 58,
       "latencies_ms": [
         1371,
         2180,
@@ -85,7 +85,8 @@
         1438,
         2084,
         2066,
-        2068
+        2068,
+        3378
       ],
       "quality": [
         85,
@@ -114,11 +115,12 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 39,
       "last_error": "http_429",
-      "blocked_until_utc": 1798154621
+      "blocked_until_utc": 1798154854
     },
     "openrouter": {
       "attempts": 27,
@@ -147,8 +149,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "rej",
         "err",
         "rej",
@@ -186,10 +186,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798154621
+      "consecutive_errors": 1,
+      "open_until_utc": 1798154854
     },
     "gemini": {
       "recent": [
@@ -371,27 +373,6 @@
     }
   },
   "cache": {
-    "26153a9e88b14ff32a6442b9": {
-      "at": 1797843659,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gary O'Neil despedido por Ipswich",
-        "caption": "Gary O'Neil fue despedido por Ipswich Town tras una derrota 4-0 ante Brighton & Hove Albion, según informa ESPN. La decisión se produce en un momento de intensa presión por el miedo al descenso en la Premier League.",
-        "visual_subject": "Gary O'Neil",
-        "personas": [
-          "Gary O'Neil"
-        ],
-        "clubes": [
-          "Ipswich Town",
-          "Brighton & Hove Albion"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "e5380b7ba110b4c1beb530cc": {
       "at": 1797845015,
       "provider": "cloudflare",
@@ -4927,6 +4908,27 @@
         "ciudad": [
           "Florencia"
         ]
+      }
+    },
+    "9efb7c31fb888d9c37936b2f": {
+      "at": 1798154734,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca rechaza 100.000 dólares de Universidad de Chile por Rey Domenech",
+        "caption": "Boca Juniors rechazó la oferta de la Universidad de Chile de 100.000 dólares por el préstamo de Camilo Rey Domenech. El club volvió a proponer 100.000 dólares más una opción de compra de 2,3 millones por el 50 % del pase. Infobae indica que solo falta acordar el pago inicial, que Boca quiere mayor antes de descontarlo del total si se concreta la compra.",
+        "visual_subject": "Camilo Rey Domenech",
+        "personas": [
+          "Camilo Rey Domenech",
+          "Fernando Gago",
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Universidad de Chile"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
