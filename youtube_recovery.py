@@ -47,7 +47,7 @@ def reconcile(queue, now, synced, persist):
         try:
             buffer_publish.buffer_youtube(row, RIVER_ASSET,
                 "River perdió los primeros cuatro partidos y dio la vuelta tras los penales ante Rosario Central. "
-                "¿Este título salva el año?\n\nFuente: Olé Argentina\n#RiverPlate #Clausura #Shorts", persist=persist)
+                "¿Este título salva el año?\n#RiverPlate #Clausura #Shorts", persist=persist)
         finally:
             row.setdefault("buffer_youtube_status", "check_required")
             persist()
