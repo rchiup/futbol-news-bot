@@ -70,4 +70,4 @@ class EngagementTests(unittest.TestCase):
         copy = strategy.crosspost_caption(row, row["caption"], "tiktok")
         self.assertTrue(copy.startswith("¿Papelón histórico de River?"))
         self.assertEqual(copy.count("?"), 1)
-        self.assertIn("Datos: ESPN.", copy)
+        self.assertNotIn("Datos: ESPN.", copy)
