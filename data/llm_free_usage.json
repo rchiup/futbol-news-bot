@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 115,
-      "success": 26,
-      "failures": 52,
+      "attempts": 117,
+      "success": 27,
+      "failures": 53,
       "latencies_ms": [
         1371,
         2180,
@@ -84,7 +84,8 @@
         2021,
         1438,
         2084,
-        2066
+        2066,
+        2068
       ],
       "quality": [
         85,
@@ -112,11 +113,12 @@
         85,
         85,
         85,
+        85,
         85
       ],
       "rejections": 37,
       "last_error": "http_429",
-      "blocked_until_utc": 1798148510
+      "blocked_until_utc": 1798149718
     },
     "openrouter": {
       "attempts": 27,
@@ -145,8 +147,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -182,12 +182,14 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798148510
+      "open_until_utc": 1798149718
     },
     "gemini": {
       "recent": [
@@ -369,28 +371,6 @@
     }
   },
   "cache": {
-    "8d4ae3926c2736f6e7569c17": {
-      "at": 1797843556,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pochettino bajo fuego de Owen",
-        "caption": "Mauricio Pochettino fue criticado por Michael Owen tras la derrota de Man Utd ante Arsenal, Owen considera que Pochettino debe ser más pragmático y no exponer a su equipo a errores individuales, Pochettino atribuyó la derrota a errores personales de sus jugadores",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Michael Owen"
-        ],
-        "clubes": [
-          "Man Utd",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "26153a9e88b14ff32a6442b9": {
       "at": 1797843659,
       "provider": "cloudflare",
@@ -4921,6 +4901,32 @@
         ],
         "competicion": [],
         "ciudad": ""
+      }
+    },
+    "0adc2b8d081e6083a0ba1cd5": {
+      "at": 1798148603,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de Mastantuono contra Fiorentina por minutos perdidos",
+        "caption": "Franco Mastantuono criticó a la Fiorentina por la escasez de minutos, pese a sus 16 partidos y 4 goles en Serie A. El club florentino consultará al Real Madrid para cortar el préstamo, tras no jugar contra Napoli y apenas 16 minutos en la derrota 3‑1 a Bologna. Con 12 puntos en 16 jornadas y el puesto 17, la Fiorentina quiere mover el plantel antes del mercado de enero.",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Franco Mastantuono",
+          "Paolo Vanoli",
+          "Matteo Moretto"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Serie A",
+          "Coppa Italia"
+        ],
+        "ciudad": [
+          "Florencia"
+        ]
       }
     }
   }
