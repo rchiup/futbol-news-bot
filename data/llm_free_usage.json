@@ -41,24 +41,26 @@
       "blocked_until_utc": 1798088764
     },
     "groq": {
-      "attempts": 18,
-      "success": 4,
-      "failures": 8,
+      "attempts": 20,
+      "success": 5,
+      "failures": 9,
       "latencies_ms": [
         1371,
         2180,
         2191,
-        1934
+        1934,
+        2721
       ],
       "quality": [
         85,
         85,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "http_429",
-      "blocked_until_utc": 1798084028
+      "blocked_until_utc": 1798085384
     },
     "openrouter": {
       "attempts": 1,
@@ -75,8 +77,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -114,10 +114,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798084028
+      "consecutive_errors": 1,
+      "open_until_utc": 1798085384
     },
     "gemini": {
       "recent": [
@@ -299,25 +301,6 @@
     }
   },
   "cache": {
-    "fe917277ba8d5f04b36294d5": {
-      "at": 1797808092,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal vuelve a la Primera Nacional tras vencer a Camioneros en penales",
-        "caption": "Arsenal, tras el golpazo del descenso, venció a Camioneros en penales. El global quedó 1-1 y el club regresó a la Primera Nacional, cumpliendo la promesa de volver tras el descenso.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Arsenal",
-          "Camioneros"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": []
-      }
-    },
     "8354d6ad378964d2a1efe872": {
       "at": 1797811346,
       "provider": "gemini",
@@ -4779,6 +4762,34 @@
           "temporada 2027"
         ],
         "ciudad": ""
+      }
+    },
+    "035412642fa3e1ec22d40115": {
+      "at": 1798084241,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nüremberg arrebata a la joya del Ascenso, Felipe Obradovich",
+        "caption": "Felipe Obradovich, la joya de 19 años de Ferro Carril Oeste, firmó con el FC Nüremberg de Alemania un contrato de tres años y medio por un millón de dólares. El club alemán superó a Racing, Estudiantes, el León de México y al Norwich, que también habían mostrado interés, al mejorar las condiciones de pago tras una primera oferta de 800 mil dólares. Obradovich, de 1,91 m, disputó 38 partidos y anotó dos goles en la temporada 2026 de la Primera Nacional antes de dar el salto al fútbol europeo. El traspaso reaviva la discusión sobre la fuga de talentos locales y la capacidad de los clubes argentinos para retener a sus promesas.",
+        "visual_subject": "Felipe Obradovich",
+        "personas": [
+          "Felipe Obradovich",
+          "Patricio Baigorrotegui"
+        ],
+        "clubes": [
+          "Ferro Carril Oeste",
+          "FC Nüremberg",
+          "Racing",
+          "Estudiantes de La Plata",
+          "León de México",
+          "Norwich"
+        ],
+        "competicion": [
+          "Primera Nacional"
+        ],
+        "ciudad": [
+          "Caballito"
+        ]
       }
     }
   }
