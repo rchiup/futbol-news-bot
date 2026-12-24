@@ -1,6 +1,7 @@
 """Platform-native packaging of already validated sports facts. No new factual claims."""
 import hashlib
 import social_learning
+import key_facts
 import re
 from difflib import SequenceMatcher
 from growth import norm, promotion
@@ -244,6 +245,8 @@ def tiktok_script(item):
         qualifier = r"\b(?:podría|sería|rumor\w*|habría|posible|según|negocia\w*)\b"
         if re.search(qualifier, headline(item)+" "+sentences[0], re.I) and not re.search(qualifier, fact, re.I):
             return ""
+    if key_facts.error(item, fact):
+        return ""
     script = fact
     if social_learning.section(item) in ("Mercado de pases", "El dato", "Cara a cara", "El once"):
         hook = ""
@@ -355,6 +358,8 @@ def social_text(item, twitter=False):
                     options.append(excerpt)
     # Preserve a complete explanation before considering a question.
     for text in options:
+        if key_facts.error(item, text):
+            continue
         for with_question in (True, False):
             if twitter and with_question and question and len(options) > 1 and text == title:
                 continue

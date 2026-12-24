@@ -1,0 +1,115 @@
+"""Conservative checks on explicit editorial promises, including shortened copy."""
+import re
+import unicodedata
+
+
+def plain(text):
+    return "".join(c for c in unicodedata.normalize("NFKD", text.lower())
+                   if not unicodedata.combining(c))
+
+
+NUM = r"(?<!\w)(?:\d{1,3}(?:[., ]\d{3})+|\d+)(?:[.,]\d+)?(?!\w)"
+COUNT = NUM + r"(?:\s+mil)?"
+FANS = r"(?:hinchas?|fanaticos?|espectadores?|personas?|visitantes?|simpatizantes?|turistas?|aficionados?|asistentes?|fans?|supporters?)"
+CROWD = r"(?<![\d.,])(?!(?:19|20)\d\d\s)" + COUNT + r"\s+(?:de\s+)?" + FANS + r"\b"
+RATE = NUM + r"\s*(?:%|por ciento|percent\b)"
+MONEY = r"(?:[$€£]\s*" + NUM + r"|" + NUM + r"\s*(?:millones?|millon|mil|euros?|pesos?|dolares?|libras?|million|billion)\b)"
+BAN = (r"\b(?:\d+|un[ao]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez)\s+"
+       r"(?:fechas?|jornadas?|partidos?|meses?|anos?|dias?|semanas?)\b|"
+       r"\b(?:multa de|inhabilitacion perpetua|sin sancion|absuelt[oa]s?|sancion economica de)\b")
+FIGURES = r"\b(?:cifras?|sus numeros|los numeros|en numeros|estadisticas|cuantos?|cuantas?|promedio|porcentaje|recaudacion|facturacion|monto|precio de)\b"
+GENERIC = r"\b(?:esto legitima la expectativa|marcara la historia del futbol|los datos hablan por si solos|los numeros hablan por si solos|sufrio las consecuencias de las rojas|abre el debate sobre la necesidad)\b"
+
+
+def measures(text):
+    # A year, age, match score or date isn't evidence for a statistical claim.
+    clean = re.sub(r"\b(?:19|20)\d\d\b|\b\d+\s*[-:–‑/]\s*\d+\b|\b\d+\s+anos\b", "", text)
+    return re.findall(NUM, clean)
+
+
+def figure(text):
+    return re.sub(r"(?<=\d)[., ](?=\d{3}\b)", "", text).replace(",", ".")
+
+
+def requirements(title):
+    title = plain(title)
+    if re.search(r"\b(?:confirmadas? las sanciones|sanciones para|fechas de suspension|cuantas fechas|castigo para|la sancion (?:para|que recibio))\b", title):
+        return "sanction", BAN
+    if re.search(FIGURES, title) or re.search(r"\b(?:asistencia de publico|multitud de hinchas|cantidad de hinchas|numero de hinchas|cantidad de espectadores|asistencia record|record de asistencia)\b", title):
+        if (re.search(r"\b" + FANS + r"\b", title) or "asistencia" in title) and not re.search(r"precio|recaudacion|porcentaje", title):
+            return "attendance", CROWD
+        if "porcentaje" in title:
+            return "percentage", RATE
+        if re.search(r"\b(?:facturacion|precio|monto|recaudacion|cuanta plata|cuanto dinero|cuanto (?:cuesta|cobra|vale|pago|pagara|gana))\b", title):
+            return "amount", MONEY
+        return "number", None
+    if re.search(r"\b(?:el record de|romp\w* (?:un|el) record|bat\w* (?:el|un) record|record (?:mundial|historico|de goles))\b", title):
+        return "record", None
+    return "", None
+
+
+def evidence(text, kind, pattern):
+    if pattern:
+        return re.findall(pattern, text)
+    if kind == "record":
+        return re.findall(COUNT + r"\s+(?:goles|tantos|asistencias|triunfos|victorias|titulos|partidos|adelantamientos|minutos|puntos|finales|segundos|dias|anos y \d+ dias)\b", text)
+    return measures(text)
+
+
+def missing_source(row):
+    kind, pattern = requirements(str(row.get("title") or ""))
+    raw = plain(" ".join(str(row.get(k) or "") for k in ("title","description","article_context")))
+    return bool(kind and not evidence(raw, kind, pattern))
+
+
+def error(row, excerpt=None):
+    if row.get("match_result") or row.get("archive_era"):
+        return ""
+    title, headline, caption, description, context = (
+        str(row.get(k) or "") for k in ("title","headline","caption","description","article_context"))
+    source = plain(" ".join((title,description,context)))
+    presented = plain(excerpt if excerpt is not None else headline + ". " + caption)
+    first = re.split(r"(?<=[.!?])\s+", caption.strip(), 1)[0]
+    lead = plain(excerpt if excerpt is not None else headline + ". " + first)
+    promises = [title, headline]
+    if re.search(r"\b(?:cifras oficiales|promedio historico|porcentaje de|facturacion record)\b", presented):
+        promises.append(presented)
+    for promise in promises:
+        kind, pattern = requirements(promise)
+        if not kind:
+            continue
+        hits = evidence(lead, kind, pattern)
+        if not hits:
+            return "missing_key_fact"
+        if description or context:
+            if kind == "attendance":
+                def counts(text):
+                    return {figure(re.search(NUM, hit)[0]) + ("000" if " mil " in hit else "")
+                            for hit in evidence(text, kind, pattern)}
+                if not counts(presented) <= counts(source):
+                    return "unsupported_key_fact"
+                continue
+            supplied = {figure(n) for match in evidence(source, kind, pattern)
+                        for n in re.findall(NUM, match)}
+            for match in evidence(presented, kind, pattern):
+                if any(figure(n) not in supplied for n in re.findall(NUM, match)):
+                    return "unsupported_key_fact"
+                if kind == "sanction" and not re.search(NUM, match) and match not in source:
+                    return "unsupported_key_fact"
+    if re.search(r"\b(?:facturacion|ingresos) record\b", plain(title)+" "+presented) and re.search(r"\b(?:deficit|perdidas)\b", plain(title)+" "+presented):
+        if len(re.findall(MONEY, presented)) < 2:
+            return "missing_key_fact"
+    if re.search(GENERIC, presented):
+        return "empty_conclusion"
+    if re.search(r"\b(?:super\w*|por encima del?|mayor que|por debajo del?)\b.{0,40}\bpromedio historico\b", presented):
+        numbers = {figure(n) for n in measures(presented)}
+        if ("promedio historico" not in source or len(numbers) < 2
+                or not numbers <= {figure(n) for n in measures(source)}):
+            return "missing_comparison"
+    if re.search(r"\b(?:que dijo|que respondio|las declaraciones de)\b", plain(title+" "+headline)):
+        if not re.search(r'["“«]|\b(?:dijo que|explico que|afirmo que|aseguro que|sostuvo que|pidio|nego|descarto|admitio|confirmo|propuso|reclamo|exigio|anuncio|defendio|cuestiono|critico|rechazo)\b', presented):
+            return "missing_statement"
+    if re.search(r"\b(?:por que|el motivo (?:por el que|de)|la razon (?:por la que|de))\b", plain(title+" "+headline)):
+        if not re.search(r"\b(?:porque|por (?!que|el motivo)|para|tras|debido|ante|ya que|a raiz|busca|deseo|quiere)\b", plain(excerpt or caption)):
+            return "missing_reason"
+    return ""

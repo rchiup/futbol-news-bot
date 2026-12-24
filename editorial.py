@@ -24,6 +24,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 from graphics import render_card
 import copy_lint
+import key_facts
 from ai_art import generate_illustration, ai_image_provider_configured, resolve_athlete
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
@@ -687,6 +688,13 @@ def ai_messages(item: dict) -> list[dict]:
         "Explica por qué importa con un dato adicional de la fuente. Si hay un récord, incluye la comparación disponible. "
         "Evita partir con la fecha o el nombre del medio, salvo atribución necesaria.  Una sola noticia por pieza. En la segunda frase aporta el dato que cambia la lectura del titular. Conserva atribución y contexto aunque requieran más espacio, máximo 650. Frase 1: nombra explícitamente al protagonista (incluido monónimo como Jorginho si así figura en la fuente), su club o selección si consta, y el hecho concreto. Nunca sustituyas su nombre por el jugador, el futbolista o un pronombre. "
         "Frases siguientes: explica cómo ocurrió, antecedentes, fecha, cifras, motivo y consecuencias disponibles. En casos de dopaje o sanciones, identifica a la persona, quién informa o acusa, sustancia si consta, estado del procedimiento y sanción confirmada si existe; distingue acusación, positivo y resolución. No atribuyas dopaje al protagonista si solo comenta el caso de otro. Si faltan datos esenciales, devuelve headline y caption vacíos. No rellenes con opiniones ni repitas el titular. "
+        "DATO CENTRAL O DESCARTE: responde la promesa del título ORIGINAL incluso si reformulas el titular. "
+        "Pon en el titular o en la primera frase la cifra exacta, unidad y protagonista. Usa dígitos. "
+        "Asistencia: cuántos hinchas, dónde y qué se midió (viajeros no equivalen a entradas). "
+        "Récord o promedio: marca lograda y referencia comparable si consta. Balance: ingresos y pérdida. "
+        "Sanciones: nombres y pena concreta de cada afectado. Declaraciones: postura o palabras específicas. "
+        "Nunca inventes un promedio, récord o consecuencia. No repitas que hay cifras ni digas solo que alguien habló. "
+        "Si falta la respuesta, devuelve headline y caption vacíos. Respeta mayúsculas de nombres y clubes. "
         "PRUEBA EDITORIAL: si prometes qué dijo alguien, relata sus palabras o su postura concreta. Si prometes un motivo, explícalo. "
         "Resultado: rival, marcador, competencia y qué se define. Fichaje: origen, destino, etapa real, monto y plazo. "
         "Conflicto: quién cuestiona a quién, por qué jugada o decisión y qué respondió. Lesión: diagnóstico, plazo y partidos afectados. "
@@ -879,6 +887,8 @@ def draft_without_ai(item: dict) -> tuple[str, str] | None:
     if not source:
         return None
     caption = first + " (" + source + ")"
+    if key_facts.error(dict(item, headline=title, caption=caption)):
+        return None
     item["visual_entities"] = entities(item)
     item["llm_provider"] = "source_brief"
     item["llm_model"] = "none"
@@ -902,6 +912,9 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
             return None
     elif item.get("article_context"):
         item["context_mode"] = "article"
+    if key_facts.missing_source(item):
+        item.update(status="needs_review", review_reason="missing_source_fact")
+        return None
     messages = ai_messages(item)
     output = free_llm.generate(
         messages, session=session or requests,
@@ -1321,7 +1334,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             continue
         if old_original(item) or missing_promised_media(item) or item["score"] < 10 or is_duplicate(item, queue):
             continue
-        if len(item.get("description", "").strip()) < 80 or news_missing_critical_details(item):
+        if len(item.get("description", "").strip()) < 80 or news_missing_critical_details(item) or key_facts.missing_source(item):
             extra = supplement(item, fresh)
             if not extra and context_attempts < 3:
                 context_attempts += 1

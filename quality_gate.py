@@ -1,6 +1,7 @@
 """Conservative pre-publication checks for factual scores and photo identity."""
 import re
 import unicodedata
+import key_facts
 
 SCORE = re.compile(r"(?<!\d)(\d{1,2})\s*[-–—‑−:]\s*(\d{1,2})(?!\d)")
 DECISIVE = re.compile(r"\b(?:cay[oó]|cayeron|perdi[oó]|perdieron|derrot[oó]|derrotaron|venci[oó]|vencieron|gole[oó]|golearon|gan[oó]|ganaron|se impuso|fue derrotad[oa]|fue vencid[oa])\b",re.I)
@@ -158,7 +159,7 @@ def copy_error(item):
                                          ("se pierde la temporada", r"resto de la temporada|out for the season")):
                     if marker in claim and not re.search(evidence, source):
                         return "unsupported_injury_severity"
-    return ""
+    return key_facts.error(item)
 
 
 def identity_error(item):

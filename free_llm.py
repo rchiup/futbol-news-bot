@@ -348,6 +348,11 @@ def generate(messages, session=requests, env=None, validator=None,
             rejections += 1
             # Give the next provider a specific repair task, never rejected copy.
             repair = {
+                "missing_key_fact": "Pon la cifra y su unidad o la sanción exacta en la primera frase. Si no consta, descarta.",
+                "unsupported_key_fact": "Usa solo cifras del texto referidas al mismo concepto y unidad.",
+                "missing_comparison": "Incluye ambas cifras documentadas o elimina la comparación.",
+                "missing_statement": "Cuenta la postura específica del protagonista, no que habló del tema.",
+                "missing_reason": "Explica la causa concreta documentada, no repitas la pregunta.",
                 "missing_context": "Explica el motivo o la declaración con dos datos concretos de la fuente.",
                 "repeated_detail": "Sustituye la repetición por un antecedente o consecuencia documentada.",
                 "empty_conclusion": "Reemplaza el elogio genérico por el último dato verificable.",
