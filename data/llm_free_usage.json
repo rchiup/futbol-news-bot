@@ -2,33 +2,37 @@
   "date_utc": "2026-12-24",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 4,
+      "attempts": 39,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         8856,
         3042,
         3028,
-        3765
+        3765,
+        3375,
+        9778
       ],
       "quality": [
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 31,
+      "rejections": 33,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
+      "attempts": 5,
       "success": 0,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798074154
+      "blocked_until_utc": 1798079063
     },
     "groq": {
       "attempts": 5,
@@ -103,8 +107,6 @@
       "recent": [
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -137,22 +139,20 @@
         "err",
         "err",
         "rej",
+        "rej",
+        "err",
         "rej",
         "err",
         "rej",
         "err"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798074154
+      "consecutive_errors": 7,
+      "open_until_utc": 1798079063
     },
     "cloudflare": {
       "recent": [
         "rej",
         "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -186,6 +186,10 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -279,50 +283,6 @@
     }
   },
   "cache": {
-    "f7bbc40a40cc33bc4b17918b": {
-      "at": 1797790178,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Kitagawa hospitalizada por lesión cervical tras 5-1 de Everton",
-        "caption": "Kitagawa, defensa japonesa del Everton, fue trasladada al hospital tras una lesión cervical sufrida en la segunda mitad del 5-1 ante el Manchester City. El partido se detuvo diez minutos mientras los equipos médicos de ambos lados la atendían, y el DT Scott Phelan solo pudo esperar que no sea nada grave.",
-        "visual_subject": "Hikaru Kitagawa",
-        "personas": [
-          "Hikaru Kitagawa",
-          "Scott Phelan"
-        ],
-        "clubes": [
-          "Everton",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "036f02be1b668bae870c33ef": {
-      "at": 1797790651,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Real Madrid duda del Bernabéu y Marruecos acelera estadio",
-        "caption": "El club madrileño manifestó incertidumbre sobre la disponibilidad del Bernabéu para el Mundial 2030, mientras Marruecos avanza con su nuevo gran estadio, según Olé Argentina. La controversia podría obligar a la FIFA a reconsiderar sedes y avivar el debate entre organizadores.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Mundial 2030"
-        ],
-        "ciudad": [
-          "Madrid"
-        ]
-      }
-    },
     "3dbe072ea06550777b0cac89": {
       "at": 1797792325,
       "provider": "groq",
@@ -4740,6 +4700,52 @@
           "Trofeo de Campeones"
         ],
         "ciudad": []
+      }
+    },
+    "2a0820b6f74d7ff3934cdb20": {
+      "at": 1798074248,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Martín Palermo lloró en la cancha de Boca",
+        "caption": "Martín Palermo se emocionó en la despedida de Carlos Tevez en la Bombonera. El máximo goleador histórico de Boca recibió una ovación inolvidable de los hinchas xeneizes. La emoción de Palermo conmovió al planeta fútbol.",
+        "visual_subject": "Martín Palermo",
+        "personas": [
+          "Martín Palermo",
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "39b9e5c625324e2d95d0f7c2": {
+      "at": 1798074257,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River y Boca debutan en enero",
+        "caption": "River Plate debutará contra Gimnasia de La Plata en el Monumental, mientras que Boca Juniors visitará a Estudiantes de La Plata. El Superclásico está previsto para abril en la Bombonera.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Gimnasia de La Plata",
+          "Estudiantes de La Plata"
+        ],
+        "competicion": [
+          "Torneo Apertura"
+        ],
+        "ciudad": [
+          "Buenos Aires",
+          "La Plata",
+          "Córdoba",
+          "Santiago del Estero",
+          "Rosario"
+        ]
       }
     }
   }
