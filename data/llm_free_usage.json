@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 83,
-      "success": 19,
-      "failures": 35,
+      "attempts": 85,
+      "success": 20,
+      "failures": 36,
       "latencies_ms": [
         1371,
         2180,
@@ -77,7 +77,8 @@
         1033,
         1850,
         2204,
-        1039
+        1039,
+        1659
       ],
       "quality": [
         85,
@@ -98,11 +99,12 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 29,
       "last_error": "http_429",
-      "blocked_until_utc": 1798128734
+      "blocked_until_utc": 1798129933
     },
     "openrouter": {
       "attempts": 25,
@@ -138,8 +140,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "rej",
@@ -170,10 +170,12 @@
         "rej",
         "rej",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798128734
+      "consecutive_errors": 1,
+      "open_until_utc": 1798129933
     },
     "gemini": {
       "recent": [
@@ -355,36 +357,6 @@
     }
   },
   "cache": {
-    "7ac56b7e2b380e89ade1f1e8": {
-      "at": 1797842989,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool trabaja en fichaje de Lamine Camara",
-        "caption": "Fabrizio Romano revela que Liverpool está trabajando en el fichaje de Lamine Camara, valorado en 58 millones de libras, para el mercado de pases de enero. El jugador de Monaco es visto como una opción realista para reforzar el medio campo de los Reds.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Fabrizio Romano",
-          "Lamine Camara",
-          "Andoni Iraola",
-          "Alexis Mac Allister",
-          "Ryan Gravenberch",
-          "Wataru Endo",
-          "Trey Nyoni",
-          "David Lynch",
-          "Trent Alexander-Arnold"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Monaco",
-          "Chelsea",
-          "Real Madrid",
-          "Bayern Munich"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "50f0c919c062b6a0b64a54b1": {
       "at": 1797843388,
       "provider": "gemini",
@@ -4877,6 +4849,25 @@
         "ciudad": [
           "Barcelona"
         ]
+      }
+    },
+    "6297b6de5d13daf9fdd6dee9": {
+      "at": 1798128798,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gustavo Álvarez asume como DT de Independiente hasta 2027",
+        "caption": "Gustavo Álvarez fue presentado como nuevo DT de Independiente y firmó contrato hasta diciembre de 2027. En la rueda de prensa, junto al presidente Luciano Nakis, prometió “ofrecer un equipo protagonista” y aseguró que no dejará a ningún jugador fuera de cuenta. Álvarez indicó que tendrá en cuenta a todos los jugadores del plantel para armar la nueva estrategia.",
+        "visual_subject": "Gustavo Álvarez",
+        "personas": [
+          "Gustavo Álvarez",
+          "Luciano Nakis"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
