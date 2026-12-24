@@ -41,18 +41,20 @@
       "blocked_until_utc": 1798079063
     },
     "groq": {
-      "attempts": 9,
-      "success": 1,
-      "failures": 3,
+      "attempts": 11,
+      "success": 2,
+      "failures": 4,
       "latencies_ms": [
-        1371
+        1371,
+        2180
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 5,
       "last_error": "http_429",
-      "blocked_until_utc": 1798078403
+      "blocked_until_utc": 1798079989
     },
     "openrouter": {
       "attempts": 1,
@@ -77,8 +79,6 @@
         "rej",
         "err",
         "rej",
-        "err",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -107,11 +107,13 @@
         "err",
         "rej",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798078403
+      "open_until_utc": 1798079989
     },
     "gemini": {
       "recent": [
@@ -293,27 +295,6 @@
     }
   },
   "cache": {
-    "191d7f2549d42e466740c2ad": {
-      "at": 1797795940,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River le dio un papelón a Belgrano con 0-4 en el Kempes",
-        "caption": "River arrasó a Belgrano 0-4 en el Kempes, dejando a la hinchada sin respuestas. El técnico Ricardo Zielinski fue señalado por la falta de ajustes tácticos, obligando al club a repensar su plantel de cara a la Libertadores 2027.",
-        "visual_subject": "",
-        "personas": [
-          "Ricardo Zielinski"
-        ],
-        "clubes": [
-          "River",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Apertura"
-        ],
-        "ciudad": []
-      }
-    },
     "2e607afce4eda805d56c6b9d": {
       "at": 1797802303,
       "provider": "groq",
@@ -4764,6 +4745,27 @@
         ],
         "clubes": [
           "Paris Saint-Germain"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ccb5c40b2436c561344dd03d": {
+      "at": 1798078839,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca rechaza oferta de Tigres por Merentiel y desata bronca",
+        "caption": "Miguel Merentiel, delantero de Boca, vio rechazada la oferta de $4 millones que Tigres hizo por el 70 % de sus derechos. Boca la descartó como insuficiente, aunque Merentiel tiene contrato hasta 2027 y el 30 % restante pertenece a Palmeiras. El agente Marcelo Tejera, que había reclamado una mejora salarial, calificó la decisión de la dirigencia como una falta de respuesta. El rechazo abre la discusión sobre el valor real del uruguayo y la posibilidad de que Tigres vuelva a presentar una propuesta.",
+        "visual_subject": "Miguel Merentiel",
+        "personas": [
+          "Miguel Merentiel",
+          "Marcelo Tejera"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Tigres de México",
+          "Palmeiras"
         ],
         "competicion": [],
         "ciudad": []
