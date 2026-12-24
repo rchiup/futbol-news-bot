@@ -55,9 +55,9 @@
       "blocked_until_utc": 1798108411
     },
     "groq": {
-      "attempts": 50,
-      "success": 14,
-      "failures": 25,
+      "attempts": 52,
+      "success": 15,
+      "failures": 26,
       "latencies_ms": [
         1371,
         2180,
@@ -72,7 +72,8 @@
         1775,
         2059,
         1769,
-        2007
+        2007,
+        2322
       ],
       "quality": [
         85,
@@ -88,11 +89,12 @@
         100,
         85,
         85,
+        85,
         85
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798107598
+      "blocked_until_utc": 1798108969
     },
     "openrouter": {
       "attempts": 2,
@@ -110,8 +112,6 @@
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -142,6 +142,8 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -151,7 +153,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798107598
+      "open_until_utc": 1798108969
     },
     "gemini": {
       "recent": [
@@ -333,27 +335,6 @@
     }
   },
   "cache": {
-    "c95798d5c2f3bbc1a900ad8e": {
-      "at": 1797811984,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arthur Sales se somete a cirugía de emergencia",
-        "caption": "Arthur Sales, delantero de Mamelodi Sundowns, sufrió una lesión grave en la cabeza durante un entrenamiento y debió ser hospitalizado, lo que llevó a posponer el partido contra Stellenbosch FC. La lesión ocurrió el sábado y el equipo confirmó la noticia",
-        "visual_subject": "Arthur Sales",
-        "personas": [
-          "Arthur Sales"
-        ],
-        "clubes": [
-          "Mamelodi Sundowns",
-          "Stellenbosch FC"
-        ],
-        "competicion": [
-          "South African Premiership"
-        ],
-        "ciudad": []
-      }
-    },
     "aae206c37afc185a2bcdc236": {
       "at": 1797811988,
       "provider": "cloudflare",
@@ -4885,6 +4866,32 @@
           "Barcelona"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c32307ea92b719bc58fb9463": {
+      "at": 1798107802,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid bloquea salida de Eder Militao a Manchester United",
+        "caption": "Real Madrid confirmó que Eder Militao seguirá en el club a pesar del interés del Manchester United. Los Red Devils, últimos en la Premier con 11 puntos en 16 partidos, ven al brasileño como solución defensiva. Militao, que solo sumó 238 minutos en cinco encuentros por lesiones, es considerado por el madridista como uno de sus mejores defensores. Según Fabrizio Romano, el club blanco cerró la puerta a cualquier salida en la ventana de enero, pese a rumores de una oferta de £50 millones.",
+        "visual_subject": "Eder Militao",
+        "personas": [
+          "Eder Militao",
+          "Fabrizio Romano",
+          "Mauricio Pochettino",
+          "Jose Mourinho",
+          "Eduardo Burgos"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Manchester United",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
