@@ -97,16 +97,18 @@
       "blocked_until_utc": 1798126994
     },
     "openrouter": {
-      "attempts": 4,
-      "success": 1,
+      "attempts": 6,
+      "success": 2,
       "failures": 2,
       "latencies_ms": [
-        521864
+        521864,
+        159446
       ],
       "quality": [
-        70
+        70,
+        100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798119622
     }
@@ -253,8 +255,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -291,6 +291,8 @@
         "err",
         "err",
         "err",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -339,24 +341,6 @@
     }
   },
   "cache": {
-    "082402693ef2e88081b19b1e": {
-      "at": 1797812560,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mikel Arteta elogia a sus jugadores",
-        "caption": "Mikel Arteta se rindió a los pies de sus jugadores después de conseguir el ascenso con Arsenal, destacando el orgullo y las ganas de ganar como valores identificativos del equipo, según Olé Argentina. El entrenador celebró su primer logro como técnico principal.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b64c294fb2acc256f20d73b9": {
       "at": 1797817247,
       "provider": "cloudflare",
@@ -4887,6 +4871,26 @@
         "competicion": [],
         "ciudad": [
           "Florencia"
+        ]
+      }
+    },
+    "066ba4112ea2d22b7db99f01": {
+      "at": 1798120921,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "boca hinchas ratifican con cifras su dominio en la final sudamericana",
+        "caption": "las cifras oficiales de hinchas de boca superan el promedio histórico en la final sudamericana. el relevamiento turístico de la alcaldía de barranquilla, según datos oficiales, muestra una masiva presencia. esto legitima la expectativa de un evento sin precedentes que marcará la historia del fútbol sudamericano",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [
+          "Sudamericana"
+        ],
+        "ciudad": [
+          "Barranquilla"
         ]
       }
     }
