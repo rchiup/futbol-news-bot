@@ -266,37 +266,19 @@ def fit_network(pool, platform):
               "facebook":["shares","comments"],"twitter":["shares","comments"]}[platform]
     metrics = [k for k in wanted if all(type(r.get(k)) in (float,int) for r in rows if r["views"])]
     pairs = [(terms(r),score_target({k:r[k] for k in ["views",*metrics] if k in r}, platform)) for r in rows]
-    def fit(data):
-        counts = Counter(k for xs,_ in data for k in xs)
-        w = {k:0. for k,n in counts.items() if n>=10}
-        base = sum(y for _,y in data)/len(data)
-        for _ in range(60):
-            grad = {k:12*v for k,v in w.items()}
-            offset = 0
-            for xs,y in data:
-                err = base+sum(w.get(k,0) for k in xs)-y
-                offset += err
-                for k in xs:
-                    if k in grad:
-                        grad[k] += err
-            step = .16/len(data)
-            base -= step*offset
-            for k in w:
-                w[k] -= step*grad[k]
-        return base,w
     cut=len(rows)*4//5
     while cut and rows[cut]["at"]==rows[cut-1]["at"]:
         cut-=1
     if cut<60:
         return dict(active=False,n=len(rows))
-    base,w=fit(pairs[:cut])
+    base,w=ridge_fit(pairs[:cut])
     avg=sum(y for _,y in pairs[:cut])/cut
     def loss(b,weights):
         return sum((b+sum(weights.get(k,0) for k in x)-y)**2 for x,y in pairs[cut:])/(len(rows)-cut)
     error,baseline=loss(base,w),loss(avg,{})
     active=baseline>0 and error<.95*baseline
     return dict(n=len(rows),active=active,metrics=["views",*metrics],test_n=len(rows)-cut,
-                baseline=baseline,error=error,coefficients=fit(pairs)[1] if active else {})
+                baseline=baseline,error=error,coefficients=ridge_fit(pairs)[1] if active else {})
 
 
 def prediction(row, weights):
@@ -304,3 +286,24 @@ def prediction(row, weights):
         return 0
     value=sum(weights.get(k,0) for k in terms(features(row)))
     return max(-1., min(1., value))
+
+
+def ridge_fit(data):
+    from collections import Counter
+    counts = Counter(k for xs,_ in data for k in xs)
+    w = {k:0. for k,n in counts.items() if n>=10}
+    base = sum(y for _,y in data)/len(data)
+    for _ in range(60):
+        grad = {k:12*v for k,v in w.items()}
+        offset = 0
+        for xs,y in data:
+            err = base+sum(w.get(k,0) for k in xs)-y
+            offset += err
+            for k in xs:
+                if k in grad:
+                    grad[k] += err
+        step = .16/len(data)
+        base -= step*offset
+        for k in w:
+            w[k] -= step*grad[k]
+    return base,w
