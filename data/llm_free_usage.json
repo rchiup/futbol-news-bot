@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 68,
-      "success": 11,
+      "attempts": 69,
+      "success": 12,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -77,7 +77,8 @@
         1616,
         1465,
         1331,
-        1291
+        1291,
+        1617
       ],
       "quality": [
         85,
@@ -90,7 +91,8 @@
         100,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 34,
       "last_error": "content_rejected",
@@ -140,7 +142,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -179,7 +180,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -366,29 +368,6 @@
     }
   },
   "cache": {
-    "e2814f492cd1ca2934375f94": {
-      "at": 1797879810,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Almada confía en títulos y apunta a finales contra Boca",
-        "caption": "Thiago Almada, del plantel de River, dijo que será hermoso jugar las finales contra Boca tras las Supercopas que se disputarán el próximo año. El delantero también elogió a Ponzio y agradeció a Tevez, generando expectativas entre la hinchada sobre los títulos.",
-        "visual_subject": "Thiago Almada",
-        "personas": [
-          "Thiago Almada",
-          "Ponzio",
-          "Tevez"
-        ],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Supercopa"
-        ],
-        "ciudad": ""
-      }
-    },
     "afca24359e100f0b7db55472": {
       "at": 1797880040,
       "provider": "groq",
@@ -4937,6 +4916,25 @@
           30,
           25
         ]
+      }
+    },
+    "188490a907fdd3b7c637070e": {
+      "at": 1798230936,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enner Valencia envió regalo a compatriota que sonó para Boca",
+        "caption": "Enner Valencia le mandó un presente a un compatriota que estuvo cerca de fichar por Boca Juniors. El detalle, anunciado por Olé, aviva la expectativa de la hinchada sobre el posible refuerzo.",
+        "portada": "Regalo",
+        "visual_subject": "Enner Valencia",
+        "personas": [
+          "Enner Valencia"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
