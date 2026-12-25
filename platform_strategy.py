@@ -145,8 +145,10 @@ def hot_hook(item):
     h = headline(item)
     text = h + " " + clean(item.get("caption"))
     if SENSITIVE.search(text) or re.search(
-            r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|suspensi[oó]n|sanci[oó]n|enferm\w*|salud|investig\w*|victima|víctima)\b", text, re.I):
+            r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|suspensi[oó]n|sanci[oó]n|enferm\w*|salud|investig\w*|victima|víctima|por ser mujer|discrimin\w*|machis\w*|desigualdad)\b", text, re.I):
         return ""
+    if re.search(r"\b(?:mansi[oó]n|casa|propiedad|departamento|residencia)\b", h, re.I):
+        return ""  # Selling a house is not a transfer.
     teams = item.get("match_result")
     if teams:
         if not item.get("fixture_final") or len(teams) != 2 or not all(
@@ -434,33 +436,3 @@ def searchable_caption(row, body, network, limit):
     parts = re.split(r"\s+(?=Foto:|Foto de archivo|Crédito:|📷|Datos:)",body,maxsplit=1)
     result="\n\n".join([parts[0]," ".join("#"+t for t in tags),*parts[1:]])
     return result if len(result)<=limit else body
-
-
-def loop_script(item, script):
-    """Move the debate to the opening. Keep the validated body and its qualifiers."""
-    if not script or item.get("archive_era"):
-        return script
-    context = headline(item) + " " + script
-    if SENSITIVE.search(context) or re.search(
-            r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|sanci[oó]n|enferm\w*|salud|investig\w*|víctima|detenid\w*|robo|falleci\w*)\b", context, re.I):
-        return script
-    hook = hot_hook(item)
-    if not hook:
-        # Open on a short, complete fact already in the sourced narration.
-        first, sep, rest = script.partition(". ")
-        if (sep and 4 <= len(first.split()) <= 14 and len(rest.split()) >= 4
-                and not re.search(r'[¿?"“”]|\.\.\.', script) and len(script.split()) <= 52):
-            return script.rstrip(".") + ". Y el dato clave es que…"
-        return script
-    if not hook.endswith("?") or len(hook.split()) > 11:
-        return script
-    body = script.removeprefix(hook).strip().removesuffix(hook).strip()
-    if not body or "?" in body or body.endswith(("...", "…")):
-        return script
-    if item.get("video_style") == "tiktok" and len(body.split()) + len(hook.split()) > 58:
-        return script
-    bridge = ("Y por eso te pregunto", "Y ahora dime", "Y con eso en mente, dime")
-    index = int(hashlib.sha256(str(item.get("id")).encode()).hexdigest()[:4], 16)
-    if not body.endswith((".", "!")):
-        body += "."
-    return f"{hook} {body} {bridge[index % len(bridge)]}…"

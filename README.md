@@ -34,6 +34,17 @@ Variables nuevas (Settings → Variables): `REEL_TARGET_SHARE`, `REEL_MIN_GAP_MI
 
 Para ver el dashboard: Settings → Pages → Source: **GitHub Actions**, y correr *Dashboard (GitHub Pages)*. Es de solo lectura y no usa secretos.
 
+## Retención de los videos (25/12/2026)
+
+YouTube Studio, 27/11 al 24/12: 72% deslizó sin mirar, 1,6% de clic en miniaturas y cerca de 5 segundos vistos por reproducción. `retention.py` ordena cada video así:
+
+- **Portada:** el primer cuadro muestra hasta tres palabras en un bloque del color del club. Las propone el LLM (`portada`) y solo se aceptan si salen del texto aprobado; en rumores y temas serios se usa el nombre del protagonista.
+- **Arranque:** la primera frase cumple lo que promete el título y nombra al protagonista. La pregunta de debate va segunda (en Instagram sigue en el panel final).
+- **Medio:** se cortan de la voz las frases sin información nueva. El texto de la publicación no cambia.
+- **Final:** termina en el último dato, sin despedida ni frase puente.
+
+`narrative.py` puede elegir otro guion para YouTube, Facebook o TikTok; en ese caso manda su versión y esta estructura queda como base y control. Cada historia guarda `script_version`, y `data/growth_report.json` compara `script` contra los videos anteriores (YouTube e Instagram). La API que usa el bot entrega vistas, no el porcentaje que desliza: ese dato se mira en Studio.
+
 ## Control desde Claude y ChatGPT (25/12/2026)
 
 `remote_control.py` recibe las órdenes del dueño (aprobar o rechazar por red, editar textos, agregar una noticia, pausar) y le informa el estado al Worker `mkp-mcp`, cuyo código está en `rchiup/mkp-autopilot`, carpeta `cloudflare/mcp`.

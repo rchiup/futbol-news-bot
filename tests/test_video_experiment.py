@@ -3,6 +3,7 @@ import unittest
 import editorial
 import reels
 import platform_strategy as strategy
+import retention
 import social_learning as learning
 import growth_metrics
 
@@ -13,7 +14,7 @@ class ExperimentTests(unittest.TestCase):
                         caption="El árbitro anuló el gol. El VAR revisó la jugada en el último minuto.")
         self.now = datetime.now(timezone.utc)
 
-    def test_loop_preserves_facts(self):
+    def test_question_comes_after_the_promise(self):
         hook = strategy.hot_hook(self.row)
         for style in ("youtube", "tiktok"):
             cut = dict(self.row, video_style=style)
@@ -21,16 +22,19 @@ class ExperimentTests(unittest.TestCase):
                 cut["short_script"] = strategy.tiktok_script(cut)
                 self.assertTrue(cut["short_script"])
             text = " ".join(reels.narration(cut))
-            self.assertTrue(text.startswith(hook))
+            first = text.split(hook)[0].strip()
+            self.assertTrue(first)
+            self.assertIn(first, self.row["headline"] + ". " + self.row["caption"])
             self.assertEqual(text.count(hook), 1)
-            self.assertIn(self.row["caption"], text)
-            self.assertTrue(text.endswith("…"))
+            for fact in strategy.facts(self.row):
+                self.assertIn(fact, text)
+            self.assertTrue(text.endswith("último minuto."))
 
     def test_sensitive_and_rumor(self):
         text = "El jugador sufrió una lesión. El árbitro detuvo el partido."
-        self.assertEqual(strategy.loop_script(self.row, text), text)
+        self.assertEqual(retention.script(self.row, text), text)
         text = "El delantero podría salir. El acuerdo aún no se confirma."
-        self.assertIn(text, strategy.loop_script(dict(self.row, headline="Posible fichaje del delantero"), text))
+        self.assertIn(text, retention.script(dict(self.row, headline="Posible fichaje del delantero"), text))
 
     def test_separate_assets(self):
         cut = dict(self.row, video_style="instagram", ig_audio="music")

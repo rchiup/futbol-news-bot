@@ -4,7 +4,8 @@
 - Background and text are separate layers. Only the photo/background moves
   (zoom in/out, pans, varied per scene), captions stay rock-steady and
   pop in, so the video never looks like a static slide or a zoomed screenshot.
-- Scene 1 is the hook: no logo intro, category tag + largest type.
+- Scene 1 is the hook and the cover: up to three words in a solid block that
+  make sense without the title (see retention.py), no logo intro.
 - Key words (names, numbers, scores) are highlighted in the accent colour.
 - Everything sits inside the safe zone shared by Reels, TikTok and Shorts
   (top 220 px, bottom 420 px, right 150 px are covered by platform UI).
@@ -30,7 +31,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from graphics import font as fallback_font
 import narrative
-from platform_strategy import debate_question, hot_hook, video_script, loop_script
+from platform_strategy import debate_question, hot_hook, video_script
+import retention
 
 W, H = 1080, 1920
 FPS = 30
@@ -39,7 +41,7 @@ ACCENT = (205, 255, 75)
 INK = (8, 13, 22)
 ASSETS = Path(__file__).resolve().parent / "assets" / "fonts"
 HANDLE = os.getenv("BRAND_HANDLE", "@chaofelicevich")
-QUALITY_VERSION = 6
+QUALITY_VERSION = 7
 
 
 # ---------------------------------------------------------------- text ----
@@ -80,7 +82,9 @@ def split_beats(sentence: str, max_words: int = 7) -> list[str]:
                 break
         if cut is None:
             for i in range(min(max_words, len(tokens) - 2), 2, -1):
-                if tokens[i - 1].lower().strip(",.;:") not in WEAK_END:
+                # Never split "Vinícius / Júnior" across two scenes.
+                name = tokens[i - 1][0].isupper() and tokens[i - 1][-1].isalpha() and tokens[i][0].isupper()
+                if tokens[i - 1].lower().strip(",.;:") not in WEAK_END and not name:
                     cut = i
                     break
         cut = cut or max_words
@@ -97,15 +101,14 @@ def split_beats(sentence: str, max_words: int = 7) -> list[str]:
 def narration(item):
     """Spoken/caption beats from already validated copy only (no new facts).
 
-    Every platform now uses the hook-first script: the validated headline
-    opens when it adds information (A/B variant), then the caption facts.
+    Published cuts follow the retention structure: promise, question, facts.
     """
     raw = item.get("short_script") or (video_script(item) if item.get("caption") else str(item.get("headline") or ""))
     chosen = narrative.selected(item)
     if chosen:
-        raw = chosen
-    elif item.get("video_style") == "youtube" or (item.get("video_style") == "tiktok" and item.get("short_script")):
-        raw = loop_script(item, raw)
+        raw = chosen  # A cut picked by the narrative trial wins over the default structure.
+    elif item.get("video_style") in ("youtube", "instagram") or (item.get("video_style") == "tiktok" and item.get("short_script")):
+        raw = retention.script(item, raw)
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
     chunks = []
@@ -173,15 +176,19 @@ def background(cover, item) -> Image.Image:
         with Image.open(cover) as src:
             im = ImageOps.fit(ImageOps.exif_transpose(src).convert("RGB"), (bw, bh), centering=(.5, .3))
     else:
-        im = Image.new("RGB", (bw, bh), (10, 18, 30))
+        # Tinted with the club colour: a near-black first frame gets swiped away.
+        accent = accent_for(item)
+        def tone(base, amount):
+            return tuple(int(b + (a - b) * amount) for a, b in zip(accent, base))
+        im = Image.new("RGB", (bw, bh), tone((10, 18, 30), .30))
         d = ImageDraw.Draw(im)
         seed = int(hashlib.sha256(str(item.get("id", "")).encode()).hexdigest()[:6], 16)
         for x in range(-bh, bw + bh, 120):
-            d.polygon([(x, 0), (x + 46, 0), (x + 46 + bh * .55, bh), (x + bh * .55, bh)], fill=(14, 26, 40))
+            d.polygon([(x, 0), (x + 46, 0), (x + 46 + bh * .55, bh), (x + bh * .55, bh)], fill=tone((14, 26, 40), .36))
         sport = str(item.get("sport") or "DEPORTES").upper()
         big = display_font(420)
         for row in range(4):
-            d.text((-60 - (seed % 200) + row * 90, 260 + row * 520), sport, font=big, fill=(18, 32, 48))
+            d.text((-60 - (seed % 200) + row * 90, 260 + row * 520), sport, font=big, fill=tone((18, 32, 48), .44))
     shade = Image.new("RGBA", (bw, bh))
     sd = ImageDraw.Draw(shade)
     for y in range(bh):
@@ -232,6 +239,23 @@ def debate_panel(d, question, bottom, accent):
         _pill(d, (SAFE_LEFT + 28, y + 12, mid - 6, y + 84), options[0], accent, _text_on(accent), 36)
         _pill(d, (mid + 6, y + 12, SAFE_RIGHT - 28, y + 84), options[1], INK, (255, 255, 255), 36)
     return top
+
+
+def cover_block(d, text, bottom, accent):
+    """The words a viewer reads before deciding to swipe, on a solid club-colour block."""
+    from graphics import _text_on
+    limit = SAFE_RIGHT - SAFE_LEFT - 64
+    for size in range(230, 60, -6):
+        face = display_font(size)
+        lines = [" ".join(w for w, _ in line) for line in layout_words(d, text.upper().split(), face, limit)]
+        line_h = int(size * 1.16)
+        if len(lines) <= 2 and all(d.textlength(line, font=face) <= limit for line in lines) and line_h * len(lines) <= 400:
+            break
+    top = bottom - line_h * len(lines) - 44
+    width = max(d.textlength(line, font=face) for line in lines)
+    d.rounded_rectangle((SAFE_LEFT, top, SAFE_LEFT + width + 64, bottom), radius=18, fill=accent)
+    for i, line in enumerate(lines):
+        d.text((SAFE_LEFT + 32, top + 22 + line_h * i + line_h // 2), line, font=face, fill=_text_on(accent), anchor="lm")
 
 
 def text_layer(chunk, item, index, count, brand) -> Image.Image:
@@ -289,8 +313,12 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
         if opinion and d.textlength(opinion, font=ui_font(34)) <= limit - 48:
             tag = opinion
         tw = d.textlength(tag, font=ui_font(34))
-        d.rounded_rectangle((SAFE_LEFT, y - 92, SAFE_LEFT + tw + 44, y - 30), radius=8, fill=ACCENT)
-        d.text((SAFE_LEFT + 22, y - 61), tag, font=ui_font(34), fill=INK, anchor="lm")
+        big = retention.cover(item)
+        if big:
+            cover_block(d, big, y - 40, ACCENT)
+        else:
+            d.rounded_rectangle((SAFE_LEFT, y - 92, SAFE_LEFT + tw + 44, y - 30), radius=8, fill=ACCENT)
+            d.text((SAFE_LEFT + 22, y - 61), tag, font=ui_font(34), fill=INK, anchor="lm")
     k = 0
     for line in lines:
         x = SAFE_LEFT
@@ -589,7 +617,7 @@ def render(item, cover, destination, brand):
         destination.unlink(missing_ok=True)
         raise ValueError("Video outside publishing constraints")
     quality = validate_video(destination)
-    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "loop": chunks[-1].endswith("…"), "scenes": len(chunks),
+    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "cover": retention.cover(item), "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
     quality["background_count"] = len(backgrounds)
     quality["extra_credits"] = [credit for _,credit in extras if credit]
