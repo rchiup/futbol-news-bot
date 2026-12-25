@@ -106,21 +106,23 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 9,
-      "success": 1,
-      "failures": 4,
+      "attempts": 11,
+      "success": 2,
+      "failures": 5,
       "latencies_ms": [
-        710419
+        710419,
+        227118
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798190114
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -265,8 +267,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "ok",
@@ -301,10 +301,12 @@
         "rej",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798190114
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -350,25 +352,6 @@
     }
   },
   "cache": {
-    "639632563dde1b0e6ddb0f58": {
-      "at": 1797879207,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alayes defiende continuidad de Cacique Medina en Estudiantes",
-        "caption": "Alayes aseguró que Estudiantes mantendrá a Cacique Medina al frente para la pretemporada, y que el club busca retener a sus figuras clave mientras explora refuerzos. Su panorama busca estabilidad y competitividad en la próxima campaña.",
-        "visual_subject": "Alayes",
-        "personas": [
-          "Alayes",
-          "Cacique Medina"
-        ],
-        "clubes": [
-          "Estudiantes"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "49ef8548f024bbdd67a9cfd8": {
       "at": 1797879211,
       "provider": "groq",
@@ -4925,6 +4908,22 @@
         ],
         "competicion": "Mercado de pases",
         "ciudad": "Londres"
+      }
+    },
+    "9d61855bfb27a5a392bc2c01": {
+      "at": 1798190471,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Espn fc votó los mejores kits del Manchester United",
+        "caption": "ESPN FC votó los kits favoritos de los clubes más grandes de la Premier League. La decisión se basó en la votación de los clubes y resalta la importancia del diseño del uniforme. Los resultados indican que el diseño del uniforme influye en la identidad del club y la lealtad de sus hinchas.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
