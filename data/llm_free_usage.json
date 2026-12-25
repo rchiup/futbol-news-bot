@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 55,
-      "success": 9,
+      "attempts": 56,
+      "success": 10,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -75,7 +75,8 @@
         2649,
         3240,
         1616,
-        1465
+        1465,
+        1331
       ],
       "quality": [
         85,
@@ -85,6 +86,7 @@
         85,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -136,7 +138,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -175,7 +176,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -362,36 +364,6 @@
     }
   },
   "cache": {
-    "d613ea3e6a77442e20743948": {
-      "at": 1797879466,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Aston Villa deja fuera a Mings y Mbaye tras 6-0 a Coventry",
-        "caption": "Aston Villa dejó fuera a Tyrone Mings e Ibrahim Mbaye tras la goleada 6-0 a Coventry. El plantel incorporó a Alysson, Pau Torres, Matty Cash y João Gomes, mientras Victor Lindelöf y Leon Goretzka siguen ausentes, lo que alimenta la polémica sobre la alineación del DT.",
-        "visual_subject": "Tyrone Mings",
-        "personas": [
-          "Tyrone Mings",
-          "Ibrahim Mbaye",
-          "Alysson",
-          "Pau Torres",
-          "Matty Cash",
-          "João Gomes",
-          "Victor Lindelöf",
-          "Leon Goretzka",
-          "David James",
-          "Roberto Di Matteo",
-          "David Lacey"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Coventry City",
-          "Chelsea"
-        ],
-        "competicion": "Premier League",
-        "ciudad": ""
-      }
-    },
     "19d8c1c8919e7ce49984e943": {
       "at": 1797879808,
       "provider": "groq",
@@ -4934,6 +4906,28 @@
           "Recife",
           "Rio de Janeiro"
         ]
+      }
+    },
+    "ada4aa05fbfe93466f10fe01": {
+      "at": 1798216668,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Scheckter exige a Ferrari despedir a Leclerc y retener a Hamilton",
+        "caption": "El campeón de 1979 Jody Scheckter dijo que Ferrari debe cesar a Charles Leclerc y mantener a Lewis Hamilton en la escudería. El comentario surgió en el podcast Road To Success, donde explicó cómo habría gestionado las tensiones entre ambos pilotos en 2026.",
+        "visual_subject": "Jody Scheckter",
+        "personas": [
+          "Jody Scheckter",
+          "Charles Leclerc",
+          "Lewis Hamilton"
+        ],
+        "clubes": [
+          "Ferrari"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": []
       }
     }
   }
