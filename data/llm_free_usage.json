@@ -2,16 +2,28 @@
   "date_utc": "2026-12-25",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 1,
+      "attempts": 15,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
-        3671
+        3671,
+        4125,
+        4213,
+        3517,
+        2525,
+        2639,
+        2958
       ],
       "quality": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -23,6 +35,20 @@
       "rejections": 0,
       "last_error": "invalid_output",
       "blocked_until_utc": 1798176121
+    },
+    "groq": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 1,
+      "latencies_ms": [
+        1692
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798158769
     }
   },
   "last_success": "cloudflare",
@@ -31,8 +57,6 @@
       "recent": [
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "rej",
@@ -68,10 +92,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798157577
+      "consecutive_errors": 1,
+      "open_until_utc": 1798158769
     },
     "gemini": {
       "recent": [
@@ -122,14 +148,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -160,6 +178,14 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -253,177 +279,6 @@
     }
   },
   "cache": {
-    "fe03e94c760eae70ec6174c1": {
-      "at": 1797848469,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ezri Konsa y Andrey Santos, en el once peor de la Premier",
-        "caption": "Ezri Konsa, de Arsenal, y Andrey Santos, de Manchester United, fueron incluidos en el once peor de la Premier según WhoScored ratings. Konsa cometió un error que llevó al segundo gol de United, mientras que Santos fue reemplazado después de una hora de juego y recibió una tarjeta amarilla.",
-        "visual_subject": "Ezri Konsa",
-        "personas": [
-          "Ezri Konsa",
-          "Andrey Santos"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "Hull City",
-          "Everton",
-          "Fulham",
-          "Brentford",
-          "Ipswich",
-          "Coventry City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9b2d014dd4814c793de5bb14": {
-      "at": 1797848587,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "John Frankenheimer filma Grand Prix",
-        "caption": "Hace 60 años, John Frankenheimer dirigió Grand Prix con tecnología de vanguardia, inspirada en la espacial y militar, para lograr un realismo sin precedentes en la película de F1. Contó con figuras de Hollywood como pilotos en desafiantes circuitos a 300 km/h.",
-        "visual_subject": "John Frankenheimer",
-        "personas": [
-          "John Frankenheimer"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "cbb3829072028daf1102a13d": {
-      "at": 1797849456,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alejandro Balde recibiría ofertas de Liverpool y Man Utd",
-        "caption": "Alejandro Balde, lateral izquierdo de Barcelona, podría dejar el club en enero y Liverpool y Man Utd están interesados en ficharlo, aunque Napoli también ha hecho una oferta de 18 millones de euros más bonos. Balde prefiere unirse a un club de la Premier League",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Hansi Flick",
-          "Luke Shaw",
-          "Milos Kerkez",
-          "Jorge Mendes",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Liverpool",
-          "Man Utd",
-          "Napoli",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A",
-          "Copa Del Rey"
-        ],
-        "ciudad": []
-      }
-    },
-    "9d86c6ac08b61f03300f2d03": {
-      "at": 1797851085,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea decide sobre Garnacho de cara al mercado de pases",
-        "caption": "Alejandro Garnacho tiene un futuro incierto en la Premier League, el entrenador Xabi Alonso fue consultado sobre su irregular presente en Aston Villa, según Infobae Deportes. La decisión de Chelsea puede influir en su destino en el próximo mercado de pases.",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "456183d70374b76f5a14ac30": {
-      "at": 1797851389,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Tottenham acuerda la venta de Richarlison al Trabzonspor por 12 millones",
-        "caption": "El club londinense cerró el trato por 12 millones de euros, incluyendo objetivos, para desprenderse del delantero brasileño que no fue registrado en el plantel de Premier League. Richarlison aún debe dar el visto bueno para concretar su salida a Turquía.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Roberto De Zerbi",
-          "Tom Barclay"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Trabzonspor"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "1a50b4e52c844e6c149e04f0": {
-      "at": 1797852081,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arteta cuestiona penal a Maguire",
-        "caption": "Mikel Arteta dijo que la falta a Harry Maguire no fue penal en la victoria 3-2 de Arsenal sobre Manchester United. El técnico de Arsenal se refirió al incidente en el partido del domingo en el Emirates.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Harry Maguire"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": "",
-        "ciudad": "Londres"
-      }
-    },
-    "52434769cc38be1f364a5954": {
-      "at": 1797852085,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea exploraría el regreso de Sam Kerr",
-        "caption": "Sam Kerr podría regresar a Chelsea en enero, el club está explorando la posibilidad de recontratar a la delantera australiana que dejó el equipo al final de la última temporada, según The Guardian, Kerr se fue a Gotham FC en junio y anotó cuatro goles y dio cuatro asistencias en la liga",
-        "visual_subject": "Sam Kerr",
-        "personas": [
-          "Sam Kerr",
-          "Fran Kirby",
-          "Melvine Malard",
-          "Ellie Carpenter",
-          "Sonia Bompastor"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Gotham FC",
-          "Sky Blue",
-          "Chicago Red Stars"
-        ],
-        "competicion": [
-          "Women's Super League",
-          "National Women's Soccer League",
-          "Women's Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "947787eb7e5241dd32ef443b": {
       "at": 1797852087,
       "provider": "cloudflare",
@@ -4788,6 +4643,147 @@
         "ciudad": [
           "Barranquilla"
         ]
+      }
+    },
+    "434f03ca3ad625b02b99b014": {
+      "at": 1798157627,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jóvenes argentinos destacan en 2026",
+        "caption": "En 2026, varios jóvenes del fútbol argentino dieron el salto a Primera. Según Olé, aprovecharon sus oportunidades y se hicieron notar. Entre ellos, destacan varios nombres que podrían ser figuras en el futuro.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "39ce5c0c461224c29866a283": {
+      "at": 1798157632,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mastantuono en duda en la Fiorentina",
+        "caption": "Franco Mastantuono no estaría contento con su presente en la Fiorentina. Real Madrid evalúa cortar su préstamo por falta de minutos. La Fiorentina se mostró sorprendida y molesta por la postura del jugador.",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Franco Mastantuono",
+          "Fabio Paratici"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid",
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Florencia"
+        ]
+      }
+    },
+    "5d61167da91e5d646c0ac86e": {
+      "at": 1798157635,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Romano: Liverpool insiste con Ngumoha",
+        "caption": "Rio Ngumoha busca más minutos en Liverpool. Andoni Iraola dice que el jugador está feliz y quiere mejorar. Bayern Munich espera para hacer una oferta si Ngumoha no renueva.",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Rio Ngumoha",
+          "Andoni Iraola",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c300249f542d569d1f3d5c32": {
+      "at": 1798157638,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Vinicius podría dejar el Real Madrid",
+        "caption": "Vinicius Junior es objetivo del Arsenal, que volvería a ofrecer por el brasileño. El Real Madrid evaluaría propuestas que beneficien a todas las partes. El mercado de enero podría tener al brasileño como una de las bombas.",
+        "visual_subject": "Vinicius Junior",
+        "personas": [
+          "Vinicius Junior"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0e75f11a60f32ef85aaea6d1": {
+      "at": 1798157641,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Richarlison abandona el Tottenham y se vuelve compañero de Salah",
+        "caption": "Richarlison, quien estuvo cuatro meses sin minutos en el primer equipo del Tottenham, pidió al entrenador su salida y cerró su fichaje por el Liverpool. El delantero brasileño pasará a compartir la cancha con Mohamed Salah, lo que reaviva su carrera y genera polémica entre la hinchada del Tottenham por la gestión del plantel. Según Olé Argentina, el traspaso se concreta tras la falta de oportunidades y el jugador busca recuperar protagonismo en la Premier League.",
+        "visual_subject": "Richarlison",
+        "personas": [
+          "Richarlison",
+          "Mohamed Salah"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "cd3fbf7f45ac5e93937173af": {
+      "at": 1798157644,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alisson Becker vuelve a ofrecer su mansión en venta",
+        "caption": "El arquero brasileño Alisson Becker ofrece su residencia en Cheshire por USD 5 millones. La propiedad cuenta con seis dormitorios y siete baños. La venta se produce en medio de especulaciones sobre su continuidad en Liverpool.",
+        "visual_subject": "Alisson Becker",
+        "personas": [
+          "Alisson Becker"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Juventus"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Cheshire"
+        ]
+      }
+    },
+    "4bcf4ee9ca61d7d8afa522b4": {
+      "at": 1798157647,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Maresca: City debe recuperar forma para challenger a Arsenal",
+        "caption": "Enzo Maresca, DT de Manchester City, admite que su equipo necesita recuperar la consistencia de principios de temporada para pelear por títulos. La temporada empezó con un buen ritmo, pero ahora necesitan mejorar para desafiar a Arsenal. Maresca busca la forma de revertir la situación y volver a la senda del éxito.",
+        "visual_subject": "Enzo Maresca",
+        "personas": [
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
