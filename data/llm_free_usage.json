@@ -35,32 +35,46 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
+      "attempts": 8,
+      "success": 5,
+      "failures": 3,
+      "latencies_ms": [
+        1002,
+        1091,
+        899,
+        5448,
+        1163
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100,
+        85
+      ],
       "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1798176121
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 28,
-      "success": 3,
-      "failures": 14,
+      "attempts": 30,
+      "success": 4,
+      "failures": 15,
       "latencies_ms": [
         1692,
         1868,
-        1713
+        1713,
+        2231
       ],
       "quality": [
+        85,
         85,
         85,
         85
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798176084
+      "blocked_until_utc": 1798177287
     },
     "nvidia": {
       "attempts": 1,
@@ -82,15 +96,13 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "err",
         "rej",
         "err",
-        "rej",
-        "err",
         "err",
         "ok",
         "err",
@@ -125,20 +137,15 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798176084
+      "consecutive_errors": 1,
+      "open_until_utc": 1798177287
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -171,10 +178,17 @@
         "err",
         "err",
         "err",
+        "err",
+        "ok",
+        "ok",
+        "err",
+        "ok",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1798176121
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -312,125 +326,6 @@
     }
   },
   "cache": {
-    "5c1b6b97aada9b4c6ae5b120": {
-      "at": 1797857729,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manu Ginóbili ingresa al Salón de la Fama de la FIBA",
-        "caption": "Manu Ginóbili integra la Clase 2027 y será homenajeado durante el Mundial en Qatar. El bahiense ya había sido incorporado al Salón de la Fama de Springfield en 2022.",
-        "visual_subject": "Manu Ginóbili",
-        "personas": [
-          "Manu Ginóbili"
-        ],
-        "clubes": [],
-        "competicion": [
-          "NBA",
-          "Euroliga",
-          "Mundial de la FIBA"
-        ],
-        "ciudad": [
-          "Qatar"
-        ]
-      }
-    },
-    "d6873886ec621077440f1baf": {
-      "at": 1797858842,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "All England Club puede expandirse",
-        "caption": "El All England Club puede construir 38 canchas de tenis y un estadio de 8000 asientos en Wimbledon, tras ser desestimada la apelación en el Tribunal de Apelación, lo que permite al club albergar las clasificatorias de Wimbledon en el sitio",
-        "visual_subject": "",
-        "personas": [
-          "Jules Pipe",
-          "Lord Justice Holgate",
-          "Lord Justice Dingemans",
-          "Lady Justice King"
-        ],
-        "clubes": [
-          "All England Club"
-        ],
-        "competicion": [
-          "Wimbledon"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "18529f2be7ee2a940c9767bb": {
-      "at": 1797861465,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ley de Ludopatía pone en vilo al fútbol argentino",
-        "caption": "La norma prohíbe el patrocinio deportivo de casas de apuestas online, poniendo en riesgo contratos millonarios, y el Gobierno tiene 120 días para reglamentarla, lo que podría impactar en la Libertadores, según Clarín Deportes",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "b34492245c391f743ffc5a06": {
-      "at": 1797861672,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "EEUU albergará la final de la Billie Jean King Cup",
-        "caption": "A partir de 2027, Estados Unidos será el anfitrión del torneo final de la Billie Jean King Cup, se elegirá la ciudad sede el próximo año, según ESPN Tennis",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Billie Jean King Cup"
-        ],
-        "ciudad": []
-      }
-    },
-    "3806d1be45e9c390ead05bac": {
-      "at": 1797863141,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hernán Grondona apuntó contra el poder del fútbol argentino",
-        "caption": "Hernán Grondona se despachó con un fuerte descargo tras el ascenso de Arsenal y apuntó contra los sectores de poder del fútbol argentino, desafiándolos con un mensaje directo. El hijo del ex presidente de AFA criticó duramente a los sectores que considera tienen poder en el fútbol argentino.",
-        "visual_subject": "Hernán Grondona",
-        "personas": [
-          "Hernán Grondona",
-          "Julio Grondona"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "2f18513b8ad0b2f9665076f3": {
-      "at": 1797864171,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Caruso Lombardi propone medidas drásticas para salvar al Manchester United",
-        "caption": "Ricardo Caruso Lombardi asegura que sacaría a cualquier jugador del Manchester United si no rinde, sin importar su nombre. El entrenador argentino sostiene su método ante la estadística que indica que solo cuatro equipos lograron evitar el descenso tras estar últimos en Navidad.",
-        "visual_subject": "Ricardo Caruso Lombardi",
-        "personas": [
-          "Ricardo Caruso Lombardi",
-          "Diego Maradona"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
     "8822dc865142ec1fa3581cef": {
       "at": 1797867618,
       "provider": "groq",
@@ -4806,6 +4701,185 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a65971a32ccc72bb8fc30d7f": {
+      "at": 1798176148,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Conmebol define los 47 clasificados para la Copa Libertadores 2027",
+        "caption": "La Conmebol confirmó la lista de los 47 equipos que disputarán la Copa Libertadores 2027. Actualmente, 28 clubes ya tienen su lugar asegurado en la fase de grupos, mientras que otros 19 deberán pelear por los cuatro cupos restantes en la fase previa. El sorteo determinará el camino de cada institución hacia el título continental.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "90620061269d893b092fb8f1": {
+      "at": 1798176150,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal reactiva su interés por Vinicius Jr para el mercado invernal",
+        "caption": "Arsenal buscará concretar el fichaje de Vinicius Jr en enero tras fallar en el mercado de pases de verano. Según Sky Sports, Real Madrid estaría dispuesto a escuchar ofertas por el delantero brasileño de 26 años. El club londinense intenta reforzar su plantel con una figura de jerarquía internacional.",
+        "visual_subject": "Vinicius Jr",
+        "personas": [
+          "Vinicius Jr",
+          "Jamie Gittens",
+          "Louis Page",
+          "Amad Diallo",
+          "Patrick Dorgu",
+          "Luis Suarez",
+          "Fares Ghedjemis",
+          "Harvey Elliott",
+          "Kaio Jorge",
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid",
+          "Roma",
+          "Chelsea",
+          "Manchester United",
+          "Leicester City",
+          "Everton",
+          "Sporting",
+          "Frosinone",
+          "Monaco",
+          "Valencia",
+          "Liverpool",
+          "Cruzeiro",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Madrid",
+          "Roma",
+          "Manchester",
+          "Liverpool",
+          "Valencia",
+          "Leipzig"
+        ]
+      }
+    },
+    "80206c34dd6548fc38dcf700": {
+      "at": 1798176154,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Papélón de Manchester United: sin estrategia mientras Forest avanza",
+        "caption": "Manchester United sigue sin una estrategia de fichajes, gastó £155 m en mediocampo y dejó pasar a Elliot Anderson por £15 m, mientras el City Ground reforzó su plantel con talento barato. Forest, bajo Oliver Glasner, compró a Anderson, lo vendió a Manchester City por £100 m y sumó a Xaver Schlager sin costo, consolidando una política de valor que United aún no imita. El conjunto de Old Trafford está en zona de descenso a Navidad, con la presión sobre Christopher Vivell para corregir la falta de refuerzos en defensa y ataque. El contraste alimenta la bronca de la hinchada, que exige a United adoptar la misma agilidad y rigor que ha llevado a Forest a la Europa League.",
+        "visual_subject": "",
+        "personas": [
+          "Elliot Anderson",
+          "Vítor Pereira",
+          "Oliver Glasner",
+          "Michael Carrick",
+          "Jason Wilcox",
+          "Christopher Vivell",
+          "George Syrianos",
+          "Liam Delap",
+          "Mahamadou Nagida",
+          "Mohamed Sima"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Nottingham Forest",
+          "Newcastle United",
+          "Manchester City",
+          "Crystal Palace",
+          "Chelsea",
+          "Aston Villa",
+          "Leeds United",
+          "Brighton & Hove Albion",
+          "RB Leipzig",
+          "Al-Nassr",
+          "Rennes"
+        ],
+        "competicion": [
+          "Premier League",
+          "Europa League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Nottingham",
+          "Newcastle",
+          "Manchester",
+          "Leipzig",
+          "Riyadh",
+          "Rennes"
+        ]
+      }
+    },
+    "05e76a544d9dc3004006fa74": {
+      "at": 1798176155,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jack Draper se baja del Australian Open por quinta vez consecutiva",
+        "caption": "Jack Draper confirmó su ausencia en el Australian Open, sumando cinco torneos de Grand Slam seguidos sin participar. Según ESPN Tennis, el tenista británico decidió no competir en el certamen australiano por motivos físicos. Esta baja prolonga su prolongada inactividad en los torneos más importantes del circuito profesional.",
+        "visual_subject": "Jack Draper",
+        "personas": [
+          "Jack Draper"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open"
+        ],
+        "ciudad": [
+          "Melbourne"
+        ]
+      }
+    },
+    "0934e6e648690e8b26ea12ec": {
+      "at": 1798176160,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Max Verstappen dispara la venta de entradas en las 24 horas de Daytona",
+        "caption": "La presencia de Max Verstappen en la competencia generó un incremento del 70% en la venta de tickets. Ante la demanda masiva, el circuito habilitó por primera vez pases exclusivos para las tribunas. El efecto del tetracampeón de Fórmula 1 marca un hito histórico en la organización del evento.",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen"
+        ],
+        "clubes": [],
+        "competicion": [
+          "24 horas de Daytona",
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Daytona"
+        ]
+      }
+    },
+    "75eb7ecd7843841250d132ab": {
+      "at": 1798176161,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Karl-Anthony Towns firma extension con New York Knicks por 220 millones",
+        "caption": "Karl-Anthony Towns acordó un vínculo por cuatro años que lo mantendrá en New York Knicks hasta 2031. El pivote aceptó ganar 56 millones menos que su salario máximo para asegurar su continuidad en un equipo que registra un irregular inicio de temporada con 15 victorias y 15 derrotas. La decisión llega tras el histórico récord de 28 doble-dobles consecutivos del jugador.",
+        "visual_subject": "Karl-Anthony Towns",
+        "personas": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "James Dolan"
+        ],
+        "clubes": [
+          "New York Knicks",
+          "San Antonio Spurs",
+          "Utah Jazz",
+          "Minnesota Timberwolves"
+        ],
+        "competicion": "NBA",
+        "ciudad": "New York"
       }
     }
   }
