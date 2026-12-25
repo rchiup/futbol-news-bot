@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 50,
-      "success": 6,
+      "attempts": 51,
+      "success": 7,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -72,9 +72,11 @@
         1713,
         2231,
         1710,
-        2649
+        2649,
+        3240
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -126,12 +128,11 @@
       "blocked_until_utc": 1798200163
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "err",
         "rej",
         "err",
         "rej",
@@ -169,10 +170,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798200651
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -356,32 +358,6 @@
     }
   },
   "cache": {
-    "618bbd7bb5bf96f294883016": {
-      "at": 1797879461,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina le dio vuelta a Inglaterra y asegura final contra España",
-        "caption": "Argentina remontó 2-1 a Inglaterra en Atlanta y ya tiene la final contra España en Nueva Jersey. El próximo domingo se enfrentarán a la selección española en Nueva Jersey, garantizando la segunda final consecutiva del equipo.",
-        "visual_subject": "",
-        "personas": [
-          "Enzo Fernández",
-          "Lautaro Martínez"
-        ],
-        "clubes": [
-          "Argentina",
-          "Inglaterra",
-          "España"
-        ],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": [
-          "Atlanta",
-          "Nueva Jersey"
-        ]
-      }
-    },
     "cdf66950d941a6110fb53719": {
       "at": 1797879463,
       "provider": "groq",
@@ -4928,6 +4904,30 @@
         ],
         "competicion": "Copa América",
         "ciudad": []
+      }
+    },
+    "4eb2d9c91afc2f3f415a29f6": {
+      "at": 1798203385,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Iraola defiende a Szoboszlai y niega castigo por lateral en Liverpool",
+        "caption": "Andoni Iraola afirmó que Dominik Szoboszlai sigue siendo clave en el medio campo del Liverpool pese a jugar de lateral contra el Tottenham. El irlandés capitaneó la victoria 2-0 y el DT elogió su versatilidad frente a las críticas. Iraola señaló que el jugador nunca ha rechazado un puesto y que su capacidad ayuda al plantel ante bajas como la de Virgil van Dijk. El técnico dejó claro que Szoboszlai seguirá disputando la banda media en los próximos compromisos.",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Dominik Szoboszlai",
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Tottenham Hotspur",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
