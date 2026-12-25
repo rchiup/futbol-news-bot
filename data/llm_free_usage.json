@@ -1,153 +1,31 @@
 {
-  "date_utc": "2026-12-24",
+  "date_utc": "2026-12-25",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 9,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        8856,
-        3042,
-        3028,
-        3765,
-        3375,
-        9778,
-        2137,
-        3287,
-        3644
+        3671
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 51,
+      "rejections": 1,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 20,
-      "success": 6,
-      "failures": 12,
-      "latencies_ms": [
-        1299,
-        911,
-        956,
-        999,
-        953,
-        1051
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        100,
-        100,
-        100
-      ],
-      "rejections": 2,
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798108411
-    },
-    "groq": {
-      "attempts": 129,
-      "success": 29,
-      "failures": 60,
-      "latencies_ms": [
-        1371,
-        2180,
-        2191,
-        1934,
-        2721,
-        2198,
-        3924,
-        1663,
-        2257,
-        1630,
-        1775,
-        2059,
-        1769,
-        2007,
-        2322,
-        1033,
-        1850,
-        2204,
-        1039,
-        1659,
-        1866,
-        2635,
-        2021,
-        1438,
-        2084,
-        2066,
-        2068,
-        3378,
-        1671
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        100
-      ],
-      "rejections": 40,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798157577
-    },
-    "openrouter": {
-      "attempts": 28,
-      "success": 5,
-      "failures": 11,
-      "latencies_ms": [
-        521864,
-        159446,
-        417614,
-        208303,
-        15329
-      ],
-      "quality": [
-        70,
-        100,
-        85,
-        100,
-        100
-      ],
-      "rejections": 12,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798177778
+      "blocked_until_utc": 1798176121
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -197,7 +75,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -229,6 +106,7 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
@@ -238,8 +116,8 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798108411
+      "consecutive_errors": 9,
+      "open_until_utc": 1798176121
     },
     "cloudflare": {
       "recent": [
@@ -257,8 +135,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -282,7 +158,9 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -375,31 +253,6 @@
     }
   },
   "cache": {
-    "7a49c7dc42260bb03bf616fe": {
-      "at": 1797848465,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ian Wright cree que Mateta es clave para la supervivencia de Man Utd",
-        "caption": "Ian Wright considera que la contratación de Jean-Philippe Mateta sería fundamental para la supervivencia de Man Utd en la Premier League. El delantero de Crystal Palace ha sido clave para su equipo y Wright cree que su presencia haría una gran diferencia en Man Utd. A pesar de que Thomas Frank aseguró que Mateta no será vendido, un ex explorador de Man Utd cree que el club podría venderlo si reciben una oferta lo suficientemente buena.",
-        "visual_subject": "Ian Wright",
-        "personas": [
-          "Ian Wright",
-          "Jean-Philippe Mateta",
-          "Thomas Frank",
-          "Mick Brown"
-        ],
-        "clubes": [
-          "Man Utd",
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "fe03e94c760eae70ec6174c1": {
       "at": 1797848469,
       "provider": "cloudflare",
@@ -4913,6 +4766,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "535cd4b27a3875e9e3780d0c": {
+      "at": 1798156909,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca Juniors ganó 16.280.000 dólares",
+        "caption": "La Conmebol informó que Boca Juniors obtuvo 13.350.000 dólares por la Copa Sudamericana. El club sumó 16.280.000 dólares entre ambas competencias. También recibirá 3.000.000 dólares adicionales por su clasificación a la Libertadores 2027.",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Atlético Mineiro"
+        ],
+        "competicion": [
+          "Copa Sudamericana",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Barranquilla"
+        ]
       }
     }
   }
