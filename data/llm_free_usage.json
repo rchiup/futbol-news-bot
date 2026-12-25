@@ -35,9 +35,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 7,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         1002,
         1091,
@@ -58,20 +58,22 @@
       ],
       "rejections": 0,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798178977
+      "blocked_until_utc": 1798189357
     },
     "groq": {
-      "attempts": 33,
-      "success": 5,
-      "failures": 17,
+      "attempts": 35,
+      "success": 6,
+      "failures": 18,
       "latencies_ms": [
         1692,
         1868,
         1713,
         2231,
-        1710
+        1710,
+        2649
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -80,7 +82,7 @@
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798178965
+      "blocked_until_utc": 1798187080
     },
     "nvidia": {
       "attempts": 1,
@@ -102,27 +104,27 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 1,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         710419
       ],
       "quality": [
         100
       ],
-      "rejections": 0
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -155,18 +157,19 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798178965
+      "open_until_utc": 1798187080
     },
     "gemini": {
       "recent": [
         "err",
         "err",
-        "err",
         "rej",
         "rej",
         "err",
@@ -199,14 +202,15 @@
         "err",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798178977
+      "consecutive_errors": 6,
+      "open_until_utc": 1798189357
     },
     "cloudflare": {
       "recent": [
@@ -257,7 +261,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "err",
         "rej",
@@ -295,9 +298,10 @@
         "err",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -344,26 +348,6 @@
     }
   },
   "cache": {
-    "c76226ce8a41a2ca106b6eb6": {
-      "at": 1797874904,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Racing inaugura centro de elite y aguarda a Barros Schelotto",
-        "caption": "Racing estrenó su nuevo Centro de Alto Rendimiento en Ezeiza, pero el plantel sigue a la espera del regreso de Barros Schelotto y de los refuerzos anunciados. La Academia entrenó allí por primera vez en la pretemporada, marcando un salto estructural para el club.",
-        "visual_subject": "Barros Schelotto",
-        "personas": [
-          "Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Ezeiza"
-        ]
-      }
-    },
     "a59d21bef455c1f3cc51a1ba": {
       "at": 1797874907,
       "provider": "groq",
@@ -4898,6 +4882,49 @@
           "fútbol juvenil"
         ],
         "ciudad": []
+      }
+    },
+    "73d68097f5b3b3835f847f68": {
+      "at": 1798186959,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Johnny Nic acierta a Man United, Hull cae a descenso",
+        "caption": "Johnny Nic fue el único que predijo que Manchester United se alzaría campeón de la Premier League, mientras que Hull City quedó condenado al descenso. El resto de los analistas de Football365 se equivocaron en la mayoría de sus pronósticos, desde Arsenal como favorito hasta Chelsea en la zona de descenso. El título de United confirma la audacia de la apuesta de Nic y la caída de Hull reaviva el debate sobre la fiabilidad de los pronósticos pretemporada.",
+        "visual_subject": "Johnny Nic",
+        "personas": [
+          "Johnny Nic",
+          "Sarah Winterburn",
+          "Dave Tickner",
+          "Lewis Oldham",
+          "Samuel Bannister",
+          "Nicholson",
+          "Lee",
+          "Stead",
+          "Soutar",
+          "Nestor Watach",
+          "Winty"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Hull City",
+          "Arsenal",
+          "Chelsea",
+          "Brighton",
+          "Aston Villa",
+          "Liverpool",
+          "Manchester City",
+          "Leeds",
+          "Newcastle",
+          "Crystal Palace",
+          "Bournemouth",
+          "Brentford",
+          "Fulham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": ""
       }
     }
   }
