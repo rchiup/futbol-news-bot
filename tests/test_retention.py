@@ -62,6 +62,11 @@ class CoverTests(unittest.TestCase):
                    cover_text="Moyes deja Everton", visual_entities={"clubes": ["Everton"], "personas": ["David Moyes"]})
         self.assertEqual(retention.cover(row), "Moyes")
 
+    def test_title_club_is_used_when_the_draft_has_no_entities(self):
+        self.assertEqual(retention.cover(dict(headline="Johnny Nic acierta a Man United, Hull cae a descenso", caption="Acertó.")), "Man United")
+        self.assertEqual(retention.cover(dict(headline="Mbappé vuelve a entrenar con el grupo", caption="Volvió hoy.")), "Mbappé")
+        self.assertEqual(retention.cover(dict(headline="Un arquero de la quinta división ataja cinco", caption="Atajó.")), "")
+
     def test_stale_cover_is_dropped_after_an_edit(self):
         row = dict(self.ROW, cover_text="Papelón de River", headline="Tigre le ganó a River en Núñez", caption="Fue por la fecha 5.")
         self.assertEqual(retention.cover(row), "Tigre")
