@@ -106,9 +106,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 4,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         710419,
         227118,
@@ -122,8 +122,8 @@
         100
       ],
       "rejections": 16,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1798200163
     }
   },
   "last_success": "openrouter",
@@ -268,7 +268,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
@@ -307,10 +306,11 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798200163
     },
     "nvidia": {
       "recent": [
