@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: read
+  id-token: write # proves to the remote control Worker that the request comes from this workflow
 concurrency:
   group: football-news-engine
   cancel-in-progress: false
@@ -81,6 +82,12 @@ jobs:
             echo "::warning::IG_USER_ID must be the numeric Instagram account ID, not an access token. Fix GitHub Actions Secrets."
             echo "META_ID_INVALID=true" >> "$GITHUB_ENV"
           fi
+      - name: Fetch owner orders from Claude/ChatGPT (never blocks the bot)
+        continue-on-error: true
+        timeout-minutes: 1
+        run: python remote_control.py fetch
+        env:
+          REMOTE_ORDERS_FILE: output/remote_orders.json
       - name: Curate and generate Instagram image previews
         run: |
           mkdir -p output/logs
@@ -102,6 +109,7 @@ jobs:
           ZAI_FREE_TIER_CONFIRMED: 'false'
           FREE_LLM_ORDER: ${{ vars.FREE_LLM_ORDER || 'groq,gemini,cloudflare,openrouter,cerebras' }}
           EDITOR_APPROVAL_ENABLED: 'true'
+          REMOTE_ORDERS_FILE: output/remote_orders.json
           EDITOR_GITHUB_TOKEN: ${{ github.token }}
           ENABLE_REMBG: 'true'
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
@@ -208,7 +216,7 @@ jobs:
           if [ -f data/match_calendar.json ]; then git add data/match_calendar.json; fi
           if [ -f data/photo_bank.json ]; then git add data/photo_bank.json; fi
           if [ -f data/llm_free_usage.json ]; then git add data/llm_free_usage.json; fi
-          for file in data/metrics.json data/growth_report.json data/alerts.json; do
+          for file in data/metrics.json data/growth_report.json data/alerts.json data/remote_control.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
           if ! git diff --cached --quiet; then
@@ -224,3 +232,8 @@ jobs:
               sleep 4
             done
           fi
+      # Only after the push: an order is confirmed once its effect is saved.
+      - name: Report status to the remote control
+        continue-on-error: true
+        timeout-minutes: 1
+        run: python remote_control.py report

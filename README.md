@@ -34,6 +34,15 @@ Variables nuevas (Settings → Variables): `REEL_TARGET_SHARE`, `REEL_MIN_GAP_MI
 
 Para ver el dashboard: Settings → Pages → Source: **GitHub Actions**, y correr *Dashboard (GitHub Pages)*. Es de solo lectura y no usa secretos.
 
+## Control desde Claude y ChatGPT (25/12/2026)
+
+`remote_control.py` recibe las órdenes del dueño (aprobar o rechazar por red, editar textos, agregar una noticia, pausar) y le informa el estado al Worker `mkp-mcp`, cuyo código está en `rchiup/mkp-autopilot`, carpeta `cloudflare/mcp`.
+
+- Cada ciclo baja las órdenes antes de redactar, las aplica una sola vez y confirma el resultado después de guardar la cola. Lo aplicado queda en `data/remote_control.json`.
+- No hay claves compartidas: el Worker comprueba la identidad que GitHub firma para `collect.yml` en `main`. Si se renombra ese archivo o la rama, hay que actualizar el Worker.
+- Si el Worker no responde, el bot sigue funcionando y una pausa ya guardada se mantiene.
+- Los textos editados pasan por los mismos controles de calidad que los automáticos.
+
 ## Calidad editorial (25/11/2026)
 
 - **Menos y mejor:** tope de 30 posts en 24 h (`MAX_POSTS_PER_DAY`), máximo 3 por medio cada 6 h y puntaje mínimo 24 (`MIN_PUBLISH_SCORE`) para que solo pasen noticias frescas de equipos/figuras relevantes.
