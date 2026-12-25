@@ -131,12 +131,46 @@ def names_person(text, name):
                 or (len(name.split()) > 1 and " " + name.split()[-1] + " " in " " + norm(text) + " ")))
 
 
+def subject_error(item, source):
+    """Check the visible headline and lead, not just the full caption."""
+    headline = str(item.get("headline") or "")
+    caption = str(item.get("caption") or "")
+    lead = re.split(r"(?<=[.!?])\s+", caption, 1)[0]
+    visible = norm(headline + " " + lead)
+    title = norm(item.get("title") or "")
+    if re.search(r"\b(?:gestó|gestaron|forjó|forjaron)\s+campe[oó]n(?:a|es|as)?\b", headline, re.I):
+        return "broken_champion_phrase"
+    # A named football custom cannot disappear behind "el gesto" or "la tradición".
+    subjects = (
+        (r"pasillo (?:del|al) campeon|pasillo de honor", r"pasillo"),
+        (r"vuelta olimpica", r"vuelta olimpica"),
+        (r"gol olimpico", r"gol olimpico"),
+        (r"gol de vestuario", r"gol de vestuario|gol tempranero"),
+        (r"ley del ex", r"ley del ex"),
+    )
+    for original, required in subjects:
+        if re.search(rf"\b(?:{original})\b", title) and not re.search(rf"\b(?:{required})\b", visible):
+            return "missing_named_subject"
+    years = set(re.findall(r"\b(?:19|20)\d{2}\b", headline + " " + caption))
+    if years.difference(re.findall(r"\b(?:19|20)\d{2}\b", source)):
+        return "unsourced_year"
+    copy = norm(headline + " " + caption)
+    for cup, evidence in (("copa america", "copa america"), ("copa libertadores", "libertadores"),
+                          ("copa sudamericana", "sudamericana"), ("copa del rey", "copa del rey")):
+        if re.search(rf"\b{cup}\b", copy) and evidence not in source:
+            return "unsourced_tournament"
+    return ""
+
+
 def copy_error(item):
     if item.get("match_result"):
         return ""
     raw = " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))
     source = norm(raw)
     caption = str(item.get("caption") or "")
+    issue = subject_error(item, source)
+    if issue:
+        return issue
     lead = lead_person(item)
     if DOPING.search(source) and not lead:
         return "disciplinary_identity_unverified"
