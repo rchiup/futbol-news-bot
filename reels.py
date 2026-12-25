@@ -29,7 +29,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from graphics import font as fallback_font
-from platform_strategy import debate_question, hot_hook, video_script
+from platform_strategy import debate_question, hot_hook, video_script, loop_script
 
 W, H = 1080, 1920
 FPS = 30
@@ -100,6 +100,8 @@ def narration(item):
     opens when it adds information (A/B variant), then the caption facts.
     """
     raw = item.get("short_script") or (video_script(item) if item.get("caption") else str(item.get("headline") or ""))
+    if item.get("video_style") == "youtube" or (item.get("video_style") == "tiktok" and item.get("short_script")):
+        raw = loop_script(item, raw)
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
     chunks = []
@@ -193,7 +195,7 @@ def accent_for(item):
 
 
 def closing_question(item):
-    if item.get("short_script") or item.get("archive_era") or item.get("match_result"):
+    if item.get("video_style") == "youtube" or item.get("short_script") or item.get("archive_era") or item.get("match_result"):
         return ""
     return hot_hook(item) or debate_question(item)
 
@@ -274,7 +276,7 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
         y = max(SAFE_TOP + 110, min(y, panel_top - 36 - block_h))
     if hook:
         tag = tag_for(item)
-        opinion = hot_hook(item).upper() if not item.get("short_script") else ""
+        opinion = hot_hook(item).upper() if not item.get("short_script") and item.get("video_style") != "youtube" else ""
         if item.get("archive_era"):
             opinion = "ARCHIVO  /  " + item["archive_era"].upper()
         if opinion and d.textlength(opinion, font=ui_font(34)) <= limit - 48:
@@ -511,6 +513,18 @@ def scene_photos(item, root, count):
     return selected
 
 
+def instagram_mix(track, root, total, arm):
+    music = ASSETS.parent / "pulse.mp3"
+    out = root / "mix.wav"
+    args = ["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(music)]
+    if arm == "voice":
+        args += ["-i", str(track), "-filter_complex",
+                 "[0:a]volume=-10dB[bed];[1:a]loudnorm=I=-16:TP=-2:LRA=9[vox];"
+                 "[vox][bed]amix=inputs=2:duration=first:normalize=0"]
+    command(args + ["-t", str(total), "-ar", "44100", "-ac", "2", str(out)])
+    return out
+
+
 def render(item, cover, destination, brand):
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
         raise RuntimeError("FFmpeg unavailable")
@@ -526,6 +540,9 @@ def render(item, cover, destination, brand):
         total = sum(durations)
         if not 3 <= total <= 90:
             raise ValueError("Unexpected voice duration")
+        arm = item.get("ig_audio") if item.get("video_style") == "instagram" else None
+        if arm:
+            track = instagram_mix(track, root, total, arm)
         bg_path = root / "bg.png"
         background(cover, item).save(bg_path)
         backgrounds = [bg_path]
@@ -558,14 +575,14 @@ def render(item, cover, destination, brand):
         (root / "clips.txt").write_text("".join(f"file '{p.name}'\n" for p in clips))
         command(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(root / "clips.txt"),
                  "-i", str(track), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
-                 "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "160k",
+                 "-af", ("loudnorm=I=-16:TP=-3:LRA=9,aresample=44100,alimiter=limit=0.65:level=0:latency=1" if arm else "loudnorm=I=-14:TP=-1.5:LRA=9"), "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "160k",
                  "-shortest", "-movflags", "+faststart", str(destination)], timeout=180)
     duration = duration_of(destination)
     if not 3 <= duration <= 90 or destination.stat().st_size > 95_000_000:
         destination.unlink(missing_ok=True)
         raise ValueError("Video outside publishing constraints")
     quality = validate_video(destination)
-    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": True, "scenes": len(chunks),
+    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "loop": chunks[-1].endswith("…"), "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
     quality["background_count"] = len(backgrounds)
     quality["extra_credits"] = [credit for _,credit in extras if credit]

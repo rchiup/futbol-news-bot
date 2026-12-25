@@ -977,7 +977,7 @@ def video_caption(row, caption):
 
 def video_signature(item):
     photo = (item.get("portrait_info") or {}) if item.get("photo_used") else {}
-    inputs = ["scene-photos-v2", BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
+    inputs = ["scene-photos-v3", item.get("video_style"), item.get("ig_audio") if item.get("video_style") == "instagram" else None, BRAND, reels.QUALITY_VERSION, reels.narration(item), item.get("headline"),
               item.get("sport"), item.get("match_result"), photo.get("image_url"), photo.get("license")]
     return hashlib.sha256(json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
@@ -1589,10 +1589,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not destinations or len(reels.narration(candidate))<2:
                 continue
             try:
+                candidate["video_style"] = "youtube"
                 if not reusable_video(candidate):
                     cover=make_card(candidate,lookup=True,network_lookup=True)
                     portrait=ROOT/"output"/"portraits"/(candidate["id"]+".jpg")
-                    candidate["video_style"]="youtube"
                     candidate["video_hook_variant"]=platform_strategy.variant(candidate)
                     video=reels.render(candidate,portrait if candidate.get("photo_used") and portrait.exists() else cover,ROOT/"output"/"reels"/(candidate["id"]+".mp4"),BRAND)
                     candidate["video_signature"] = video_signature(candidate)
@@ -1786,10 +1786,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 obs.event("classify", chosen_format, story_id=item["id"], platform="instagram", block_reason=format_reason)
                 if chosen_format == "wait":
                     continue  # video-priority story waits for the next Reel slot
+                if chosen_format == "reel":
+                    item["video_style"] = "instagram"
+                    learning.assign_audio(item, reference)
                 cached_video = item["reel_video_url"] if chosen_format == "reel" and reusable_video(item) else None
                 if chosen_format == "reel" and not cached_video:
                     try:
-                        item["video_style"] = "instagram"
                         item["video_hook_variant"] = platform_strategy.variant(item)
                         video_path = reels.render(item, path if not item.get("photo_used") else ROOT / "output" / "portraits" / (item["id"] + ".jpg"), ROOT / "output" / "reels" / (item["id"] + ".mp4"), BRAND)
                     except Exception as render_exc:
@@ -1818,6 +1820,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     sending = True
                     item["instagram_delivery"] = "sending"
                     save_queue(queue)
+                    item["ig_duration"] = (item.get("reel_quality") or {}).get("duration")
+                    item["ig_video_url"] = item["reel_video_url"]
                     media_id = publish_reel(video_path, video_caption(item, caption), item["id"], public_url=item["reel_video_url"])
                     print(f"[REELS] Published {item['id']}")
                 else:

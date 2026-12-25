@@ -88,9 +88,14 @@ def remember(data, platform, media_id, row, snap, now, age):
         return
     video = platform == "youtube" or row.get("publish_format") == "reel"
     duration = (row.get("reel_quality") or {}).get("duration") if video else None
+    audio = row.get("ig_audio") if platform == "instagram" and video else None
+    watch = snap.get("ig_reels_avg_watch_time")
+    length = row.get("ig_duration")
+    fraction = watch / (1000 * length) if audio and length and isinstance(watch, (int, float)) else None
     posted = (now-timedelta(hours=age)).astimezone(CL)
     title = str(row.get("headline") or "")
     data.setdefault("observations", {}).setdefault(platform + ":" + str(media_id), {
+        "ig_audio": audio, "watch_fraction": fraction,
         "platform": platform, "topic": topic(row), "section": section(row),
         "at": now.isoformat(), "age_h": age, "views": views,
         "hour": f"{posted.hour//3*3:02d}h",
@@ -307,3 +312,35 @@ def ridge_fit(data):
         for k in w:
             w[k] -= step*grad[k]
     return base,w
+
+
+def audio_trial(data, now):
+    """Compare median fraction watched per Reel at the same observation age."""
+    arms = {"music": [], "voice": []}
+    for row in data.get("observations", {}).values():
+        arm = row.get("ig_audio")
+        if row.get("platform") != "instagram" or arm not in arms or (row.get("views") or 0) < 10:
+            continue
+        if not 48 <= row["age_h"] < 72 or now - datetime.fromisoformat(row["at"]) > timedelta(days=42):
+            continue
+        ratio = row.get("watch_fraction")
+        if isinstance(ratio, (float, int)) and ratio >= 0:
+            arms[arm].append(min(2, ratio))
+    medians = {k: median(v) if v else None for k, v in arms.items()}
+    share = 50
+    if min(map(len, arms.values())) >= 20:
+        gap = medians["voice"] - medians["music"]
+        if abs(gap) >= .10:
+            share = 80 if gap > 0 else 20
+    return {"counts": {k: len(v) for k, v in arms.items()}, "median_fraction": medians,
+            "voice_percent": share}
+
+
+def assign_audio(item, now):
+    import hashlib
+    if item.get("ig_audio") in ("voice", "music"):
+        return
+    trial = audio_trial(read(DATA / "metrics.json", {}), now)
+    bucket = int(hashlib.sha256(("ig-audio-v1:" + item["id"]).encode()).hexdigest()[:8], 16) % 100
+    item["ig_audio"] = "voice" if bucket < trial["voice_percent"] else "music"
+    item["ig_voice_percent"] = trial["voice_percent"]

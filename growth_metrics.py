@@ -67,7 +67,7 @@ def due_checkpoints(posted_at, captured, now):
 
 
 def parse_media_insights(reply):
-    out = {k: None for k in MEDIA_FIELDS}
+    out = {k: None for k in (*MEDIA_FIELDS, "ig_reels_avg_watch_time")}
     if not reply.get("ok"):
         return out, reply.get("status", "denied")
     for row in reply["data"].get("data", []) if isinstance(reply["data"].get("data"), list) else []:
@@ -122,6 +122,8 @@ def collect(queue, session=requests, now=None, env=None, path=METRICS):
         entry = data["media"].setdefault(str(row["instagram_media_id"]), existing)
         # An unsupported field invalidates the entire Graph request.
         queries = ["views,reach,shares,saved,likes,comments", "views,reach", "views"] if reel else [",".join(MEDIA_FIELDS), "views,reach,shares,saved,likes,comments", "views"]
+        if reel and row.get("ig_audio"):
+            queries.insert(0, queries[0] + ",ig_reels_avg_watch_time")
         for fields in queries:
             reply = safe_get(session, root, f"{row['instagram_media_id']}/insights", token,
                              {"metric": fields})
@@ -255,6 +257,7 @@ def report(queue, metrics, now=None):
                 "conclusive": sum(x["reach"] is not None for x in v) >= MIN_SAMPLE}
             for k, v in buckets.items()}
     out = {"generated_at": now.isoformat(), "window": "24-30h", "posts_with_metrics": len(rows), "min_sample": MIN_SAMPLE,
+           "ig_audio_trial": learning.audio_trial(metrics, now),
            "groups": groups,
            "top": sorted(rows, key=lambda r: r["views"] or 0, reverse=True)[:10],
            "bottom": sorted(rows, key=lambda r: r["views"] or 0)[:10],
