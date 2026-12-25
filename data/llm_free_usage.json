@@ -45,19 +45,21 @@
       "blocked_until_utc": 1798176121
     },
     "groq": {
-      "attempts": 18,
-      "success": 2,
+      "attempts": 20,
+      "success": 3,
       "failures": 10,
       "latencies_ms": [
         1692,
-        1868
+        1868,
+        1713
       ],
       "quality": [
         85,
+        85,
         85
       ],
-      "rejections": 6,
-      "last_error": "http_429",
+      "rejections": 7,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798173077
     },
     "nvidia": {
@@ -85,8 +87,6 @@
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "err",
         "rej",
         "err",
@@ -123,10 +123,12 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798173077
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -310,29 +312,6 @@
     }
   },
   "cache": {
-    "7d5009845f9b8e5a71ce66ae": {
-      "at": 1797856951,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius Jr recibe advertencia sobre su futuro",
-        "caption": "Vinicius Jr jugó solo 9 minutos en la victoria 3-0 de Real Madrid sobre Deportivo La Coruna, lo que generó especulaciones sobre su futuro en el club. El ex delantero Troy Deeney cuestionó la respuesta de Vinicius a su rol reducido y le aconsejó que trabaje más para jugar más.",
-        "visual_subject": "Vinicius Jr",
-        "personas": [
-          "Vinicius Jr",
-          "Troy Deeney",
-          "Jose Mourinho",
-          "Endrick"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Deportivo La Coruna",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "5c1b6b97aada9b4c6ae5b120": {
       "at": 1797857729,
       "provider": "cloudflare",
@@ -4802,6 +4781,31 @@
         "ciudad": [
           "Nottingham"
         ]
+      }
+    },
+    "c5da07f926d2392649d5a57b": {
+      "at": 1798173080,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Biscay arranca con cuatro piezas clave de River en Huracán",
+        "caption": "Matías Biscay, nuevo DT de Huracán, tomó a cuatro integrantes clave de las inferiores de River Plate para armar su cuerpo técnico. Entre los fichajes están Rodrigo Mora, Diego Rendo, Maximiliano Sperandini e Ignacio Basanta Crespo, más el preparador de arqueros Dardo Rubina. El movimiento genera polémica porque River pierde piezas estratégicas de su cantera, mientras la dirigencia de Huracán apuesta a replicar el modelo de Gallardo. Infobae Deportes informó que el plantel comenzará a entrenar en La Quemita este sábado.",
+        "visual_subject": "Matías Biscay",
+        "personas": [
+          "Matías Biscay",
+          "Rodrigo Mora",
+          "Diego Rendo",
+          "Maximiliano Sperandini",
+          "Ignacio Basanta Crespo",
+          "Dardo Rubina",
+          "Marcelo Gallardo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Huracán"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
