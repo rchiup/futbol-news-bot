@@ -60,6 +60,31 @@ class FreeLLMTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.usage = Path(self.tmp.name) / "usage.json"
 
+    def test_one_rejection_does_not_halt_other_stories(self):
+        import editorial
+        from datetime import datetime, timezone
+        now = datetime.now(timezone.utc)
+        env = dict(self.env, FREE_LLM_ORDER="gemini,groq,openrouter", GEMINI_DAILY_CAP="0")
+        session = RoutingSession(bad={"openrouter.ai"})
+        def reject(raw):
+            raise ValueError("missing_key_fact")
+        with self.assertRaises(free_llm.PartialRejection):
+            free_llm.generate(MESSAGES, session=session, env=env, usage_path=self.usage, validator=reject)
+        row = dict(status="awaiting_ai")
+        editorial.defer_rejected_draft(row, now)
+        self.assertGreater(editorial.parse_iso(row["draft_retry_at"]), now)
+        self.assertEqual(row["status"], "awaiting_ai")
+        output, provider = free_llm.generate(MESSAGES, session=session, env=env, usage_path=self.usage)
+        self.assertEqual(provider, "groq")
+        editorial.defer_rejected_draft(row, now)
+        self.assertEqual(row["status"], "needs_review")
+
+    def test_pace_and_retry_after(self):
+        stats = {"providers":{"gemini":{"attempts":15}}}
+        self.assertEqual(free_llm.ranked(["gemini","groq"], stats, now=3600), ["groq","gemini"])
+        health = free_llm.record_outcome(stats,"groq","err",now=100,code=429,retry_after="40000")
+        self.assertGreaterEqual(health["open_until_utc"],40100)
+
     def test_only_configured_free_models_are_eligible(self):
         env = {**self.env, "OPENAI_API_KEY": "paid-key",
                "GEMINI_FREE_TIER_CONFIRMED": "false",

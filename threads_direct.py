@@ -4,19 +4,19 @@ import os
 from urllib.parse import urlsplit
 import requests
 from delivery_scheduler import pending_platform, due, timestamp
-from platform_strategy import discussion_text
+from platform_strategy import discussion_text, clean
+from difflib import SequenceMatcher
 import publish_cooldowns
 
 ROOT = "https://graph.threads.net/v1.0"
 
 
-# Two spam removals reported Dec 25. Only resume after checking account status.
-MODERATION_HOLD = True
+# Dec 25 removals: confirmed Nadalich and probable Argentina-Brazil. Never resubmit.
 QUARANTINE = {"6cc4b157cb9ba999777f", "ec3132a363310f8c4eb4"}
 
 
 def enabled():
-    return (not MODERATION_HOLD and os.getenv("THREADS_ENABLED", "true").lower() == "true"
+    return (os.getenv("THREADS_ENABLED", "true").lower() == "true"
             and bool(os.getenv("THREADS_ACCESS_TOKEN", "").strip())
             and publish_cooldowns.available("threads"))
 
@@ -26,19 +26,27 @@ def request(session, method, path, **kwargs):
                                headers={"Authorization":"Bearer " + os.environ["THREADS_ACCESS_TOKEN"].strip()},
                                **kwargs)
     publish_cooldowns.observe("threads", response)
+    if response.status_code in (401, 403):
+        publish_cooldowns.defer("threads", minutes=1440)
     if response.status_code != 200:
         raise ValueError("Threads HTTP " + str(response.status_code))
     return response.json()
 
 
-def ready(queue, now, session=requests):
+def slot_available(queue, now):
     if not enabled():
         return False
     recent = [row for row in queue if (stamp := timestamp(row.get("threads_attempt_at")))
               and now - timedelta(hours=24) < stamp <= now]
     if len(recent) >= 3 or any(row.get("direct_threads_status") in ("check_required", "submitting") for row in recent):
         return False
-    if not due(queue, "threads", now, max(240, int(os.getenv("THREADS_GAP_MINUTES", "240")))):
+    if not due(queue, "threads", now, max(360, int(os.getenv("THREADS_GAP_MINUTES", "360")))):
+        return False
+    return True
+
+
+def ready(queue, now, session=requests):
+    if not slot_available(queue, now):
         return False
     try:
         profile = request(session, "GET", "/me", params={"fields":"id,username"})
@@ -64,8 +72,31 @@ def refresh(row, now, session=requests):
         print("[THREADS] Confirmation pending")
 
 
+def original_text(row, queue, now):
+    """No boilerplate topic tags, unsolicited mentions or repeated copy."""
+    if row.get("id") in QUARANTINE:
+        return ""
+    text = discussion_text(row)
+    parts = text.split("\n\n")
+    if parts[-1].startswith("#"):
+        parts.pop()
+    text = "\n\n".join(parts).strip()
+    if not text or "@" in text:
+        return ""
+    body = clean(row.get("caption")).casefold()
+    for previous in queue:
+        stamp = timestamp(previous.get("threads_attempt_at"))
+        if not stamp or stamp < now - timedelta(days=7):
+            continue
+        if row.get("source_url") and row["source_url"] == previous.get("source_url"):
+            return ""
+        if body and SequenceMatcher(None, body, clean(previous.get("caption")).casefold()).ratio() >= .82:
+            return ""
+    return text
+
+
 def submit(row, text, now, persist, session=requests):
-    if row.get("id") in QUARANTINE or not enabled() or not text or len(text)>500 or not pending_platform(row, "threads"):
+    if row.get("threads_attempt_at") or row.get("id") in QUARANTINE or not enabled() or not text or len(text)>500 or not pending_platform(row, "threads"):
         return
     row.update(threads_attempt_at=now.isoformat(),direct_threads_status="submitting")
     persist()

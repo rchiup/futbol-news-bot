@@ -82,6 +82,10 @@ def save(data, path=USAGE):
     tmp.replace(path)
 
 
+class PartialRejection(ValueError):
+    """One unusable answer and no second provider. Other stories may still work."""
+
+
 class ContentRejected(ValueError):
     """The provider answered, but the copy failed editorial validation.
 
@@ -121,7 +125,7 @@ def record_outcome(stats, name, outcome, now=None, code=None, retry_after=None):
     h["consecutive_errors"] += 1
     n = h["consecutive_errors"]
     cooldown = 0
-    if code in (401, 403):
+    if code in (401, 403, 410):
         cooldown = 86400
     elif code == 429:
         hinted = int(retry_after) if str(retry_after or "").strip().isdigit() else 0
@@ -129,7 +133,10 @@ def record_outcome(stats, name, outcome, now=None, code=None, retry_after=None):
     elif n >= BREAKER_THRESHOLD:
         cooldown = 300 * 2 ** (n - BREAKER_THRESHOLD)
     if cooldown:
-        h["open_until_utc"] = int(now + min(MAX_COOLDOWN, cooldown))
+        delay = min(MAX_COOLDOWN, cooldown)
+        if code == 429:
+            delay = max(delay, hinted)
+        h["open_until_utc"] = int(now + delay)
     return h
 
 
@@ -160,7 +167,9 @@ def ranked(options, stats, now=None):
         used = stats.get("providers", {}).get(n, {}).get("attempts", 0)
         cap = max(1, CAPS[n])
         remaining = max(0, cap - used) / cap
-        return (-round(health_score(stats, n), 1), remaining < 0.25, order[n])
+        # Small pools stay available as fallback even when ahead of daily pace.
+        ahead = cap <= 60 and used > 1 + cap * ((now % 86400) / 86400)
+        return (ahead, -round(health_score(stats, n), 1), remaining < 0.25, order[n])
     live.sort(key=priority)
     return live + dead
 
@@ -348,6 +357,9 @@ def generate(messages, session=requests, env=None, validator=None,
             rejections += 1
             # Give the next provider a specific repair task, never rejected copy.
             repair = {
+                "unsourced_year": "Elimina los años no documentados.",
+                "missing_named_subject": "Identifica en portada la jugada o costumbre por su nombre original.",
+                "unsourced_tournament": "Elimina torneos que la fuente no menciona.",
                 "missing_key_fact": "Pon la cifra y su unidad o la sanción exacta en la primera frase. Si no consta, descarta.",
                 "unsupported_key_fact": "Usa solo cifras del texto referidas al mismo concepto y unidad.",
                 "missing_comparison": "Incluye ambas cifras documentadas o elimina la comparación.",
@@ -370,6 +382,8 @@ def generate(messages, session=requests, env=None, validator=None,
     skipped = [n for n in options if n not in ranked(options, state(path))]
     if skipped:
         errors.append("cooling_down:" + "+".join(skipped))
+    if rejections:
+        raise PartialRejection("One editorial rejection: " + ", ".join(errors))
     # Never use a paid service as rescue.
     raise ValueError("Free LLMs unavailable: " + ", ".join(errors))
 

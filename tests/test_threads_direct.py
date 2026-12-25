@@ -17,16 +17,6 @@ def response(payload):
     return r
 
 
-class ModerationTests(unittest.TestCase):
-    @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"test", "THREADS_ENABLED":"true"})
-    def test_hold_overrides_autopublish(self):
-        session = Mock()
-        self.assertFalse(t.ready([], now, session))
-        t.submit({}, "Partido", now, Mock(), session)
-        session.request.assert_not_called()
-
-
-@patch.object(t, "MODERATION_HOLD", False)
 @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test", "THREADS_ENABLED":"true"})
 class ThreadsTests(unittest.TestCase):
     def test_identity_and_clock(self):
@@ -42,9 +32,21 @@ class ThreadsTests(unittest.TestCase):
         session = Mock()
         rows = [{"threads_attempt_at": (now-timedelta(hours=h)).isoformat()} for h in (5,10,15)]
         self.assertFalse(t.ready(rows, now, session))
+        self.assertFalse(t.slot_available(rows[:1], now))
+        self.assertTrue(t.slot_available(rows[1:], now))
+        self.assertTrue(t.slot_available([{"threads_attempt_at": (now-timedelta(hours=6)).isoformat()}], now))
         for story in t.QUARANTINE:
             t.submit({"id":story}, "Partido", now, Mock(), session)
         session.request.assert_not_called()
+
+    def test_restriction_stops_followup(self):
+        session = Mock()
+        session.request.return_value = Mock(status_code=403)
+        with patch.dict(t.publish_cooldowns._state, {}, clear=True):
+            t.submit({}, "Partido", now, Mock(), session)
+            self.assertFalse(t.enabled())
+            t.submit({}, "Otro", now, Mock(), session)
+            self.assertEqual(session.request.call_count, 1)
 
     def test_missing_secret(self):
         with patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"", "IG_ACCESS_TOKEN":"other"}):
@@ -67,6 +69,13 @@ class ThreadsTests(unittest.TestCase):
         t.submit(row,"Gol",now,Mock(),session)
         self.assertEqual(platform_state(row,"threads"),"published")
         self.assertEqual(session.request.call_args_list[0].kwargs["data"]["media_type"],"TEXT")
+
+    def test_skip_recent_duplicate_and_no_tags(self):
+        row = dict(headline="Boca cuestiona el arbitraje",caption="Boca criticó el fallo.",source="Olé")
+        text = t.original_text(row, [], now)
+        self.assertIn("Boca", text)
+        self.assertNotIn("#", text)
+        self.assertFalse(t.original_text(row,[dict(row,threads_attempt_at=now.isoformat())], now))
 
     def test_copy(self):
         row=dict(headline="Boca cuestiona el arbitraje",caption="Boca criticó el fallo.",source="Olé")
