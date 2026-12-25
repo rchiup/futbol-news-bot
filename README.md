@@ -43,7 +43,7 @@ YouTube Studio, 27/11 al 24/12: 72% deslizó sin mirar, 1,6% de clic en miniatur
 - **Medio:** se cortan de la voz las frases sin información nueva. El texto de la publicación no cambia.
 - **Final:** termina en el último dato, sin despedida ni frase puente.
 
-Cada historia guarda `script_version`, y `data/growth_report.json` compara `script` contra los videos anteriores (YouTube e Instagram). La API que usa el bot entrega vistas, no el porcentaje que desliza: ese dato se mira en Studio.
+`narrative.py` puede elegir otro guion para YouTube, Facebook o TikTok; en ese caso manda su versión y esta estructura queda como base y control. Cada historia guarda `script_version`, y `data/growth_report.json` compara `script` contra los videos anteriores (YouTube e Instagram). La API que usa el bot entrega vistas, no el porcentaje que desliza: ese dato se mira en Studio.
 
 ## Control desde Claude y ChatGPT (25/12/2026)
 

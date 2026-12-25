@@ -32,6 +32,7 @@ from openverse_photos import find_openverse_photo, download_openverse_photo
 from photo_bank import entities, choose_photo, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
+import narrative
 import scorecards
 import football_features
 import tennis_scorecards
@@ -871,6 +872,14 @@ def validate_llm_copy(result: dict, item: dict) -> dict:
             "visual_entities": entities(item, result)}
 
 
+def defer_rejected_draft(item, now):
+    # One model answering is evidence that the rest of the queue can proceed.
+    if item.get("draft_retry_at"):
+        item.update(status="needs_review", editorial_rechecked=True, review_reason="llm_copy_failed_validation")
+    else:
+        item["draft_retry_at"] = iso(now + timedelta(minutes=30))
+
+
 def draft_without_ai(item: dict) -> tuple[str, str] | None:
     """Conservative Spanish-only fallback: brief attributed source facts."""
     title = clean_html(str(item.get("title", "")))
@@ -1209,6 +1218,7 @@ def deliver_tiktok(candidate, queue, reference):
     script = platform_strategy.tiktok_script(candidate)
     if not script:
         return False
+    narrative.prepare(candidate, "tiktok", reference)
     cut = dict(candidate, short_script=script, video_style="tiktok")
     cover = make_card(cut, lookup=True, network_lookup=True)
     portrait = ROOT / "output" / "portraits" / (cut["id"] + ".jpg")
@@ -1402,6 +1412,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
     generated = 0
     ai_attempts = 0
     ai_unavailable = False
+    eligible_count = partial_rejections = 0
+    draft_deadline = time.monotonic() + 150
     for item in sorted(queue, key=lambda row: audience_order(row, reference), reverse=True):
         if generated >= budget:
             break
@@ -1420,10 +1432,22 @@ def run(reference: datetime | None = None, session=None) -> dict:
         if not audience_allowed(item):
             continue
         result = None
+        eligible_count += 1
+        retry = parse_iso(item.get("draft_retry_at", ""))
+        if retry and retry > reference:
+            continue
+        if time.monotonic() >= draft_deadline:
+            break
         if not ai_unavailable and free_llm.providers() and ai_attempts < DRAFTS_PER_RUN:
             ai_attempts += 1
             try:
                 result = draft_with_ai(item, session=session)
+            except free_llm.PartialRejection:
+                partial_rejections += 1
+                defer_rejected_draft(item, reference)
+                obs.event("generate", "blocked", story_id=item["id"], block_reason="single_rejection",
+                          next_action="needs_review" if item["status"] == "needs_review" else "retry_later")
+                continue
             except free_llm.ContentRejected as exc:
                 # Models answered but the copy failed editorial checks twice:
                 # hold this story, keep drafting the others.
@@ -1445,6 +1469,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             result = draft_without_ai(item)
         if result is None:
             continue
+        item.pop("draft_retry_at", None)
         item["headline"], item["caption"] = result
         item["caption"] = clean_public_caption(item["caption"])
         if low_value_match_preview(item) or detail_gap(item) or copy_error(item):
@@ -1575,7 +1600,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if "threads" in destinations:
                 destinations.remove("threads")
                 if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
-                    text = platform_strategy.discussion_text(candidate)
+                    text = threads_direct.original_text(candidate, queue, reference)
                     if text:
                         threads_direct.submit(candidate, text, reference, lambda: save_queue(queue))
                         due_platforms.remove("threads")
@@ -1633,10 +1658,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 continue
             try:
                 candidate["video_style"] = "youtube"
+                candidate["narrative_network"] = network
+                narrative.prepare(candidate, network, reference)
                 if not reusable_video(candidate):
                     cover=make_card(candidate,lookup=True,network_lookup=True)
                     portrait=ROOT/"output"/"portraits"/(candidate["id"]+".jpg")
-                    candidate["script_version"]=retention.SCRIPT_VERSION
+                    candidate["script_version"] = "narrative" if narrative.selected(candidate) else retention.SCRIPT_VERSION
                     video=reels.render(candidate,portrait if candidate.get("photo_used") and portrait.exists() else cover,ROOT/"output"/"reels"/(candidate["id"]+".mp4"),BRAND)
                     candidate["video_signature"] = video_signature(candidate)
                     candidate["reel_video_url"]=upload_public_video(video,candidate["id"]+"-"+candidate["video_signature"][:12])
@@ -1835,7 +1862,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 cached_video = item["reel_video_url"] if chosen_format == "reel" and reusable_video(item) else None
                 if chosen_format == "reel" and not cached_video:
                     try:
-                        item["script_version"] = retention.SCRIPT_VERSION
+                        item["script_version"] = "narrative" if narrative.selected(item) else retention.SCRIPT_VERSION
                         video_path = reels.render(item, path if not item.get("photo_used") else ROOT / "output" / "portraits" / (item["id"] + ".jpg"), ROOT / "output" / "reels" / (item["id"] + ".mp4"), BRAND)
                     except Exception as render_exc:
                         # Rendering failure is safe to fall back from: no Meta call occurred.
@@ -1933,7 +1960,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
         except Exception as exc:
             reply_state = "unavailable_" + type(exc).__name__
     save_queue(queue)
-    stats = {"fresh_candidates": len(fresh), "queued_new": added, "ai_generated": generated,
+    stats = {"draft_candidates_scanned": eligible_count, "draft_attempts": ai_attempts,
+             "single_rejections": partial_rejections, "llm_unavailable": ai_unavailable,
+             "fresh_candidates": len(fresh), "queued_new": added, "ai_generated": generated,
              "preview_images": rendered, "published": published_count,
              "duplicates_suppressed": duplicates_suppressed,
              "no_photo_deferred": no_photo_deferred,

@@ -30,6 +30,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from graphics import font as fallback_font
+import narrative
 from platform_strategy import debate_question, hot_hook, video_script
 import retention
 
@@ -103,7 +104,10 @@ def narration(item):
     Published cuts follow the retention structure: promise, question, facts.
     """
     raw = item.get("short_script") or (video_script(item) if item.get("caption") else str(item.get("headline") or ""))
-    if item.get("video_style") in ("youtube", "instagram") or (item.get("video_style") == "tiktok" and item.get("short_script")):
+    chosen = narrative.selected(item)
+    if chosen:
+        raw = chosen  # A cut picked by the narrative trial wins over the default structure.
+    elif item.get("video_style") in ("youtube", "instagram") or (item.get("video_style") == "tiktok" and item.get("short_script")):
         raw = retention.script(item, raw)
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
@@ -202,7 +206,10 @@ def accent_for(item):
 
 
 def closing_question(item):
-    if item.get("video_style") == "youtube" or item.get("short_script") or item.get("archive_era") or item.get("match_result"):
+    chosen = narrative.selected(item)
+    if chosen:
+        raw = chosen
+    elif item.get("video_style") == "youtube" or item.get("short_script") or item.get("archive_era") or item.get("match_result"):
         return ""
     return hot_hook(item) or debate_question(item)
 
@@ -610,7 +617,7 @@ def render(item, cover, destination, brand):
         destination.unlink(missing_ok=True)
         raise ValueError("Video outside publishing constraints")
     quality = validate_video(destination)
-    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "script_version": retention.SCRIPT_VERSION, "cover": retention.cover(item), "scenes": len(chunks),
+    quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "cover": retention.cover(item), "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
     quality["background_count"] = len(backgrounds)
     quality["extra_credits"] = [credit for _,credit in extras if credit]

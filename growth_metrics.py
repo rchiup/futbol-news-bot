@@ -290,8 +290,9 @@ if __name__ == "__main__":
     result["instagram_early"] = early_views.evaluate(data, datetime.now(timezone.utc))
     from newsroom_feed import stories
     result["stories"] = stories(queue)
-    result["weekly"] = learning.weekly(data, datetime.now(timezone.utc),
-                                       learning.read(ROOT / "data/social_samples.json", {}))
+    external = learning.read(ROOT / "data/social_samples.json", {})
+    learning.label_external(queue, external)
+    result["weekly"] = learning.weekly(data, datetime.now(timezone.utc), external)
     from platform_strategy import search_plan
     result["sem"] = search_plan(queue, result["weekly"])
     save(data)
