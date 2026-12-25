@@ -35,9 +35,9 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
-      "success": 7,
-      "failures": 9,
+      "attempts": 19,
+      "success": 8,
+      "failures": 10,
       "latencies_ms": [
         1002,
         1091,
@@ -45,7 +45,8 @@
         5448,
         1163,
         3282,
-        1004
+        1004,
+        1045
       ],
       "quality": [
         100,
@@ -54,14 +55,15 @@
         100,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 0,
+      "rejections": 1,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798189357
+      "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 40,
+      "attempts": 42,
       "success": 6,
       "failures": 19,
       "latencies_ms": [
@@ -80,8 +82,8 @@
         85,
         85
       ],
-      "rejections": 15,
-      "last_error": "http_429",
+      "rejections": 17,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798188528
     },
     "nvidia": {
@@ -104,9 +106,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 1,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         710419
       ],
@@ -114,16 +116,14 @@
         100
       ],
       "rejections": 3,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798188139
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1798190114
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "rej",
         "err",
         "rej",
@@ -161,16 +161,15 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 1798188528
     },
     "gemini": {
       "recent": [
-        "err",
-        "err",
-        "rej",
         "rej",
         "err",
         "rej",
@@ -207,10 +206,13 @@
         "err",
         "err",
         "err",
+        "err",
+        "ok",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798189357
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
@@ -266,7 +268,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "rej",
         "ok",
@@ -299,10 +300,11 @@
         "rej",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798188139
+      "consecutive_errors": 4,
+      "open_until_utc": 1798190114
     },
     "nvidia": {
       "recent": [
@@ -348,27 +350,6 @@
     }
   },
   "cache": {
-    "a59d21bef455c1f3cc51a1ba": {
-      "at": 1797874907,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Julio Ricardo Grondona critica al poder tras ascenso de Arsenal",
-        "caption": "Julio Ricardo Grondona celebró el ascenso de Arsenal a la Primera Nacional y lanzó: 'Le ganamos a la mayoría del poder'. El pase se confirmó 4-2 en penales contra Camioneros tras 442 días, y la frase encendió la polémica entre hinchada y dirigentes.",
-        "visual_subject": "Julio Ricardo Grondona",
-        "personas": [
-          "Julio Ricardo Grondona"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Camioneros"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": ""
-      }
-    },
     "639632563dde1b0e6ddb0f58": {
       "at": 1797879207,
       "provider": "groq",
@@ -4925,6 +4906,25 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "aefa07c2c236c92598992ba9": {
+      "at": 1798189485,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal busca concretar el préstamo de Vinícius Júnior en enero",
+        "caption": "Arsenal mantiene vivo su interés por sumar a Vinícius Júnior mediante una cesión durante el próximo mercado de pases. Según reportes de ESPN, el delantero brasileño podría abandonar Real Madrid en enero ante la posibilidad de un préstamo. La operación dependerá de las negociaciones entre ambos clubes durante las próximas semanas.",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Londres"
       }
     }
   }
