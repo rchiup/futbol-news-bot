@@ -61,16 +61,18 @@
       "blocked_until_utc": 1798177721
     },
     "groq": {
-      "attempts": 31,
-      "success": 4,
-      "failures": 16,
+      "attempts": 33,
+      "success": 5,
+      "failures": 17,
       "latencies_ms": [
         1692,
         1868,
         1713,
-        2231
+        2231,
+        1710
       ],
       "quality": [
+        85,
         85,
         85,
         85,
@@ -78,7 +80,7 @@
       ],
       "rejections": 11,
       "last_error": "http_429",
-      "blocked_until_utc": 1798177610
+      "blocked_until_utc": 1798178965
     },
     "nvidia": {
       "attempts": 1,
@@ -100,12 +102,10 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "ok",
         "err",
@@ -143,10 +143,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798177610
+      "consecutive_errors": 1,
+      "open_until_utc": 1798178965
     },
     "gemini": {
       "recent": [
@@ -330,28 +332,6 @@
     }
   },
   "cache": {
-    "39ac674038990135d567fdc7": {
-      "at": 1797869215,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arteta bajo fuego: Arsenal apenas gana 3-1 a United",
-        "caption": "Mikel Arteta fue duramente cuestionado tras el ajustado 3‑1 de Arsenal ante Manchester United, que dejó al equipo sin la controlada ventaja que prometía la temporada. El gol de Kai Havertz dio la ventaja, pero la falta de valla invicta y errores defensivos, como el pase flojo de Ezri Konsa, avivaron la bronca de la hinchada que exige dominios claros y victorias por dos o tres goles.",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Kai Havertz",
-          "Bruno Fernandes",
-          "Ezri Konsa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "10237e8a568daab0558e2ac6": {
       "at": 1797869753,
       "provider": "groq",
@@ -4874,6 +4854,33 @@
         ],
         "competicion": "Selección femenina de fútbol",
         "ciudad": "Rabat"
+      }
+    },
+    "bc5e524db135612ee34bb717": {
+      "at": 1798177648,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de Clarisa Huber: por ser mujer no tuvieron las mismas oportunidades",
+        "caption": "Clarisa Huber, exjugadora de Boca Juniors y actual asistente de campo de las juveniles argentinas, recordó que en su época el fútbol femenino se jugaba sin contratos ni estructura. Huber, que ganó 20 títulos con Boca y disputó dos Mundiales, afirmó que por ser mujer no tuvieron las mismas oportunidades que los hombres. Su mensaje busca impulsar que más mujeres ocupen cargos de formación y liderazgo en el fútbol argentino. El cuerpo técnico nacional reconoce la necesidad de cambiar esa brecha.",
+        "visual_subject": "Clarisa Huber",
+        "personas": [
+          "Clarisa Huber",
+          "Christian Meloni"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Mundial 2003",
+          "Mundial 2007",
+          "Copa América 2006"
+        ],
+        "ciudad": [
+          "Tandil",
+          "Mar del Plata",
+          "Zaragoza"
+        ]
       }
     }
   }
