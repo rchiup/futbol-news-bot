@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 53,
-      "success": 8,
+      "attempts": 54,
+      "success": 9,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -74,7 +74,8 @@
         1710,
         2649,
         3240,
-        1616
+        1616,
+        1465
       ],
       "quality": [
         85,
@@ -84,6 +85,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 22,
@@ -134,7 +136,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -173,7 +174,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -360,25 +362,6 @@
     }
   },
   "cache": {
-    "c4deff239d6bf192bee74211": {
-      "at": 1797879464,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina elimina a Inglaterra con remontada de dos goles",
-        "caption": "Argentina, con dos goles en los minutos finales, eliminó a Inglaterra en la semifinal del Mundial. La hazaña le asegura la segunda final consecutiva y deja a la hinchada inglesa con la sensación de estar \"en problemas\", según la propia transmisión local.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Argentina",
-          "Inglaterra"
-        ],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": []
-      }
-    },
     "d613ea3e6a77442e20743948": {
       "at": 1797879466,
       "provider": "groq",
@@ -4925,6 +4908,31 @@
         ],
         "ciudad": [
           "Avellaneda"
+        ]
+      }
+    },
+    "2985e305c014bda5e7201d66": {
+      "at": 1798214744,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Argentina confirmada en el Mundial femenino 2027 en Brasil",
+        "caption": "Argentina ya está confirmada para el Mundial femenino 2027, que se jugará del 24 de junio al 25 de julio en Brasil. El certamen reunirá a 32 selecciones, divididas en ocho grupos, y los dos primeros de cada zona avanzarán a octavos de final en el estadio Maracaná.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial femenino 2027"
+        ],
+        "ciudad": [
+          "Brasilia",
+          "Belo Horizonte",
+          "Fortaleza",
+          "Porto Alegre",
+          "San Pablo",
+          "Salvador",
+          "Recife",
+          "Rio de Janeiro"
         ]
       }
     }
