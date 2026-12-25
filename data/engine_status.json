@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T02:47:00.845639+00:00",
+  "checked_at_utc": "2026-12-25T02:49:24.836804+00:00",
   "local_hour": 23,
   "community_replies": "waiting",
   "statuses": {
@@ -61,15 +61,39 @@
         "demoted": false
       },
       "groq": {
-        "attempts": 14,
+        "attempts": 15,
         "success": 2,
         "failures": 8,
         "avg_latency_ms": 1780,
         "avg_readability": 85.0,
-        "rejections": 4,
-        "last_error": "http_429",
-        "recent_availability": 0.29,
+        "rejections": 5,
+        "last_error": "content_rejected",
+        "recent_availability": 0.3,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "nvidia": {
+        "attempts": 1,
+        "success": 0,
+        "failures": 1,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 0,
+        "last_error": "http_410",
+        "recent_availability": 0.06,
         "circuit_open": true,
+        "demoted": true
+      },
+      "zai": {
+        "attempts": 1,
+        "success": 0,
+        "failures": 0,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
+        "recent_availability": 0.29,
+        "circuit_open": false,
         "demoted": false
       },
       "openrouter": {
@@ -78,22 +102,6 @@
         "failures": 0,
         "recent_availability": 0.23,
         "circuit_open": true,
-        "demoted": false
-      },
-      "nvidia": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.06,
-        "circuit_open": false,
-        "demoted": true
-      },
-      "zai": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.29,
-        "circuit_open": false,
         "demoted": false
       }
     }
