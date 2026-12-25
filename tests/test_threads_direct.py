@@ -17,6 +17,16 @@ def response(payload):
     return r
 
 
+class ModerationTests(unittest.TestCase):
+    @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"test", "THREADS_ENABLED":"true"})
+    def test_hold_overrides_autopublish(self):
+        session = Mock()
+        self.assertFalse(t.ready([], now, session))
+        t.submit({}, "Partido", now, Mock(), session)
+        session.request.assert_not_called()
+
+
+@patch.object(t, "MODERATION_HOLD", False)
 @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test", "THREADS_ENABLED":"true"})
 class ThreadsTests(unittest.TestCase):
     def test_identity_and_clock(self):
@@ -26,6 +36,15 @@ class ThreadsTests(unittest.TestCase):
         self.assertFalse(t.ready([], now, session))
         self.assertTrue(t.ready([], now, session))
         self.assertFalse(t.ready([{"threads_attempt_at":now.isoformat()}], now, session))
+
+    def test_resume_limits(self):
+        from datetime import timedelta
+        session = Mock()
+        rows = [{"threads_attempt_at": (now-timedelta(hours=h)).isoformat()} for h in (5,10,15)]
+        self.assertFalse(t.ready(rows, now, session))
+        for story in t.QUARANTINE:
+            t.submit({"id":story}, "Partido", now, Mock(), session)
+        session.request.assert_not_called()
 
     def test_missing_secret(self):
         with patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"", "IG_ACCESS_TOKEN":"other"}):

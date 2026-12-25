@@ -1,16 +1,22 @@
 """Text-only Threads lane. Never reuse Facebook or Instagram credentials."""
+from datetime import timedelta
 import os
 from urllib.parse import urlsplit
 import requests
-from delivery_scheduler import pending_platform, due
+from delivery_scheduler import pending_platform, due, timestamp
 from platform_strategy import discussion_text
 import publish_cooldowns
 
 ROOT = "https://graph.threads.net/v1.0"
 
 
+# Two spam removals reported Dec 25. Only resume after checking account status.
+MODERATION_HOLD = True
+QUARANTINE = {"6cc4b157cb9ba999777f", "ec3132a363310f8c4eb4"}
+
+
 def enabled():
-    return (os.getenv("THREADS_ENABLED", "true").lower() == "true"
+    return (not MODERATION_HOLD and os.getenv("THREADS_ENABLED", "true").lower() == "true"
             and bool(os.getenv("THREADS_ACCESS_TOKEN", "").strip())
             and publish_cooldowns.available("threads"))
 
@@ -26,7 +32,13 @@ def request(session, method, path, **kwargs):
 
 
 def ready(queue, now, session=requests):
-    if not enabled() or not due(queue, "threads", now, int(os.getenv("THREADS_GAP_MINUTES", "30"))):
+    if not enabled():
+        return False
+    recent = [row for row in queue if (stamp := timestamp(row.get("threads_attempt_at")))
+              and now - timedelta(hours=24) < stamp <= now]
+    if len(recent) >= 3 or any(row.get("direct_threads_status") in ("check_required", "submitting") for row in recent):
+        return False
+    if not due(queue, "threads", now, max(240, int(os.getenv("THREADS_GAP_MINUTES", "240")))):
         return False
     try:
         profile = request(session, "GET", "/me", params={"fields":"id,username"})
@@ -53,7 +65,7 @@ def refresh(row, now, session=requests):
 
 
 def submit(row, text, now, persist, session=requests):
-    if not enabled() or not text or len(text)>500 or not pending_platform(row, "threads"):
+    if row.get("id") in QUARANTINE or not enabled() or not text or len(text)>500 or not pending_platform(row, "threads"):
         return
     row.update(threads_attempt_at=now.isoformat(),direct_threads_status="submitting")
     persist()
