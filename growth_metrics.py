@@ -214,6 +214,7 @@ def features(row):
         "category": row.get("category") or "sin categoría",
         "duration": str(int((row.get("reel_quality") or {}).get("duration") or 0) // 10 * 10) + "s" if row.get("reel_quality") else "sin datos",
         "sport": (row.get("sport") or "FUTBOL").upper(),
+        "script": row.get("script_version") or "anterior",
         "hook": row.get("video_hook_variant") or ("headline_hook" if row.get("publish_format") == "reel" else "n/a"),
         "visual": "photo" if row.get("photo_used") else ("scorecard" if row.get("match_result") else "typographic"),
         "hour_block": f"{(when.astimezone(TZ).hour // 3) * 3:02d}h" if when else "?",
@@ -243,7 +244,7 @@ def report(queue, metrics, now=None):
         rows.append({"media_id": media_id, "story_id": story.get("id"), "headline": story.get("headline") or story.get("title"),
                      **features(story), **{k: snap.get(k) for k in MEDIA_FIELDS}})
     groups = {}
-    for dim in ("headline_style", "team", "layout", "format", "sport", "hook", "visual", "hour_block", "chile", "subject", "category", "duration"):
+    for dim in ("headline_style", "team", "layout", "format", "sport", "script", "hook", "visual", "hour_block", "chile", "subject", "category", "duration"):
         buckets = {}
         for r in rows:
             buckets.setdefault(r[dim], []).append(r)

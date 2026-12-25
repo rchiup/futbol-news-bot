@@ -99,6 +99,7 @@ def remember(data, platform, media_id, row, snap, now, age):
         "platform": platform, "topic": topic(row), "section": section(row),
         "at": now.isoformat(), "age_h": age, "views": views,
         "hour": f"{posted.hour//3*3:02d}h",
+        "script": (row.get("script_version") or "anterior") if video else None,
         "opening": "pregunta" if "?" in title else ("cifra" if re.search(r"\d", title) else "declarativo"),
         "duration": f"{int(duration)//10*10}s" if type(duration) in (float, int) else None,
         "visual": "foto" if row.get("photo_used") else "gráfica",
@@ -198,7 +199,7 @@ def brief(row):
 def breakdown(pool):
     """Operational diagnostics. Do not treat correlations as publishing rules."""
     result = {}
-    for name in ("section", "format", "hour", "duration", "opening", "visual", "subject"):
+    for name in ("section", "script", "format", "hour", "duration", "opening", "visual", "subject"):
         groups = {}
         for row in pool:
             key = row.get(name)
