@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 69,
-      "success": 12,
+      "attempts": 70,
+      "success": 13,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -78,7 +78,8 @@
         1465,
         1331,
         1291,
-        1617
+        1617,
+        1431
       ],
       "quality": [
         85,
@@ -92,7 +93,8 @@
         100,
         100,
         70,
-        100
+        100,
+        85
       ],
       "rejections": 34,
       "last_error": "content_rejected",
@@ -143,7 +145,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
         "ok",
         "err",
         "ok",
@@ -181,6 +182,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -368,22 +370,6 @@
     }
   },
   "cache": {
-    "afca24359e100f0b7db55472": {
-      "at": 1797880040,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina sumó 19 goles en 7 partidos y alcanzó la final",
-        "caption": "Argentina marcó 19 goles en siete partidos para clasificar a la final del Mundial 2026. La ofensiva superó a Argelia, Austria y Jordania en la fase de grupos y venció en llaves a Cabo Verde, Egipto, Suiza e Inglaterra, despertando la expectativa de un duelo contra España.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2026"
-        ],
-        "ciudad": []
-      }
-    },
     "50a4036792b70a6982eb13e2": {
       "at": 1797880593,
       "provider": "groq",
@@ -4935,6 +4921,32 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "dc85e404b2caf093fb1d20f5": {
+      "at": 1798231519,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Wembanyama sella victoria 93-91 y hunde a los Knicks bajo .500",
+        "caption": "Victor Wembanyama anotó 41 puntos y 13 rebotes para que los Spurs vencieran 93-91 a los Knicks. El alero francés selló el triunfo con una jugada de cuatro puntos en el último minuto, dejando a Nueva York bajo .500 por primera vez en la temporada. Jalen Brunson sumó 32 puntos, pero la remontada quedó frustrada tras el empate 79-79 y la última canasta de Wembanyama.",
+        "portada": "93-91",
+        "visual_subject": "Victor Wembanyama",
+        "personas": [
+          "Victor Wembanyama",
+          "Jalen Brunson",
+          "Karl-Anthony Towns"
+        ],
+        "clubes": [
+          "San Antonio Spurs",
+          "New York Knicks"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "New York"
+        ]
       }
     }
   }
