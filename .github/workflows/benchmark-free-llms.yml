@@ -43,6 +43,7 @@ jobs:
     permissions:
       contents: write
       issues: read
+      id-token: write # collect.yml asks for it
     needs: watchdog
     if: needs.watchdog.outputs.stale == 'true'
     uses: ./.github/workflows/collect.yml

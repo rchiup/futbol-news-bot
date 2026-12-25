@@ -42,6 +42,7 @@ import obs
 import platform_strategy
 import delivery_scheduler
 import editor_approval
+import remote_control
 import publish_cooldowns
 from quality_gate import score_error, photo_safe, identity_error, sports_topic, certainty_error, copy_error, DOPING, norm
 import buffer_publish
@@ -1223,10 +1224,42 @@ def deliver_tiktok(candidate, queue, reference):
     return True
 
 
+def owner_copy_problem(item, queue):
+    """Same factual checks used before publishing, so an owner edit is not silently held later."""
+    problem = score_error(item, queue) or copy_error(item) or identity_error(item) or certainty_error(item)
+    if problem:
+        return problem
+    if not sports_topic(item):
+        return "not_sports_news"
+    if item.get("match_result"):
+        return ""
+    headline, caption = str(item.get("headline") or ""), str(item.get("caption") or "")
+    if len(headline.split()) < 5:
+        return "headline_too_short"
+    if clean_public_caption(caption) != caption.strip():
+        return "caption_has_links_or_source_lines"
+    if headline_needs_translation(headline) or headline_needs_translation(caption):
+        return "not_in_spanish"
+    if len(str(item.get("description") or "").strip()) < 30 or news_missing_critical_details(item) or detail_gap(item):
+        return "missing_details"
+    if low_value_match_preview(item) or is_low_interest(item) or any(
+            term in str(item.get("title") or "").lower() for term in BLOCKED_TOPICS + BLOCKED_FORMATS):
+        return "blocked_topic"
+    return "" if on_topic(item, headline, caption) else "text_not_about_source"
+
+
+def owner_story_labels(item):
+    sport = infer_sport(item["title"], item["description"])
+    return {"sport": sport, "category": category_for(item["title"], sport)}
+
+
 def run(reference: datetime | None = None, session=None) -> dict:
     reference = reference or now_utc()
     queue = load_queue()
     approval_synced = editor_approval.sync(queue, reference)
+    if remote_control.apply(queue, QUEUE.parent, owner_copy_problem, owner_story_labels, lambda: save_queue(queue)):
+        os.environ["ENABLE_PUBLISH"] = "false"  # Paused by the owner: keep collecting, publish nothing.
+        print("[REMOTE] Publishing paused by the owner")
     if session is None:
         # Explicitly requested, source-checked editorial submissions, idempotent by ID.
         try:
