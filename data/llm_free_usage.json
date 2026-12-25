@@ -63,7 +63,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 43,
+      "attempts": 44,
       "success": 6,
       "failures": 20,
       "latencies_ms": [
@@ -82,8 +82,8 @@
         85,
         85
       ],
-      "rejections": 17,
-      "last_error": "http_429",
+      "rejections": 18,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798190564
     },
     "nvidia": {
@@ -106,14 +106,16 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 11,
-      "success": 2,
-      "failures": 5,
+      "attempts": 13,
+      "success": 3,
+      "failures": 6,
       "latencies_ms": [
         710419,
-        227118
+        227118,
+        260833
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -126,7 +128,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "err",
@@ -165,7 +166,8 @@
         "err",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 3,
       "open_until_utc": 1798190564
@@ -265,8 +267,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "ok",
@@ -302,6 +302,8 @@
         "rej",
         "err",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
@@ -352,28 +354,6 @@
     }
   },
   "cache": {
-    "49ef8548f024bbdd67a9cfd8": {
-      "at": 1797879211,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Di Carlo afirma que River retiene, pero Di María sigue incierto",
-        "caption": "Di Carlo, presidente de River, dijo que el club no perderá a nadie. Sin embargo, la situación de Di María sigue sin resolverse, mientras el presidente celebra los títulos del CARP y la elección de León como DT de la Primera, alimentando la incertidumbre entre la hinchada.",
-        "visual_subject": "Di Carlo",
-        "personas": [
-          "Di Carlo",
-          "Di María",
-          "León"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [
-          "Primera"
-        ],
-        "ciudad": []
-      }
-    },
     "a44aa150f58ac7af1720a4e5": {
       "at": 1797879459,
       "provider": "groq",
@@ -4923,6 +4903,29 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "5d0f9a5b2b459b8bdd7ab041": {
+      "at": 1798191424,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arteta y Arsenal perdían ventaja de 6 puntos al Tottenham en abril",
+        "caption": "Mikel Arteta y el Arsenal lideraban la tabla de Navidad con 6 puntos de ventaja sobre el Tottenham. Pero el equipo colapsó en abril, perdiendo la cuarta plaza y las aspiraciones de Champions. Se recuerda como un bottle job navideño.",
+        "visual_subject": "",
+        "personas": [
+          "Mikel Arteta",
+          "Antonio Conte",
+          "Victor Moses"
+        ],
+        "clubes": [
+          "Man Utd",
+          "Arsenal",
+          "Tottenham",
+          "Chelsea"
+        ],
+        "competicion": "Premier League",
         "ciudad": []
       }
     }
