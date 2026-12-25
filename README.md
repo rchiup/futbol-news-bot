@@ -38,7 +38,7 @@ Para ver el dashboard: Settings → Pages → Source: **GitHub Actions**, y corr
 
 YouTube Studio, 27/11 al 24/12: 72% deslizó sin mirar, 1,6% de clic en miniaturas y cerca de 5 segundos vistos por reproducción. `retention.py` ordena cada video así:
 
-- **Portada:** el primer cuadro muestra hasta tres palabras en un bloque del color del club. Las propone el LLM (`portada`) y solo se aceptan si salen del texto aprobado; en rumores y temas serios se usa el nombre del protagonista.
+- **Portada:** el primer cuadro muestra hasta tres palabras en un bloque del color del club. Las propone el LLM (`cover`) y solo se aceptan si salen del texto aprobado; en rumores y temas serios se usa el nombre del protagonista.
 - **Arranque:** la primera frase cumple lo que promete el título y nombra al protagonista. La pregunta de debate va segunda (en Instagram sigue en el panel final).
 - **Medio:** se cortan de la voz las frases sin información nueva. El texto de la publicación no cambia.
 - **Final:** termina en el último dato, sin despedida ni frase puente.

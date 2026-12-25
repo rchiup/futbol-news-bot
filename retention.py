@@ -17,7 +17,7 @@ from difflib import SequenceMatcher
 
 import copy_lint
 import key_facts
-from platform_strategy import SENSITIVE, facts, headline, hot_hook
+from platform_strategy import _SOCIAL_TOPICS, SENSITIVE, facts, headline, hot_hook
 from quality_gate import lead_person, names_person
 
 # Stored with each story so growth reports can compare it with earlier videos.
@@ -165,4 +165,12 @@ def cover(item):
             if match and len(option) > 3:
                 found.append((rank, match.start(), option))
                 break
-    return min(found)[2] if found else ""
+    if found:
+        return min(found)[2]
+    # Drafts often come without entities: use the club or star the title names first.
+    hits = [m for pattern in _SOCIAL_TOPICS.values()
+            for m in [re.search(r"\b(?:" + pattern + r")\b", _plain(title))] if m]
+    if hits and len(_plain(title)) == len(title):
+        first = min(hits, key=lambda m: m.start())
+        return title[first.start():first.end()]
+    return ""
