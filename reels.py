@@ -29,6 +29,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from graphics import font as fallback_font
+import narrative
 from platform_strategy import debate_question, hot_hook, video_script, loop_script
 
 W, H = 1080, 1920
@@ -100,7 +101,10 @@ def narration(item):
     opens when it adds information (A/B variant), then the caption facts.
     """
     raw = item.get("short_script") or (video_script(item) if item.get("caption") else str(item.get("headline") or ""))
-    if item.get("video_style") == "youtube" or (item.get("video_style") == "tiktok" and item.get("short_script")):
+    chosen = narrative.selected(item)
+    if chosen:
+        raw = chosen
+    elif item.get("video_style") == "youtube" or (item.get("video_style") == "tiktok" and item.get("short_script")):
         raw = loop_script(item, raw)
     text = re.sub(r"https?://\S+|[@#]\w+", "", raw)
     text = re.sub(r"\s+", " ", text).strip()
@@ -195,7 +199,10 @@ def accent_for(item):
 
 
 def closing_question(item):
-    if item.get("video_style") == "youtube" or item.get("short_script") or item.get("archive_era") or item.get("match_result"):
+    chosen = narrative.selected(item)
+    if chosen:
+        raw = chosen
+    elif item.get("video_style") == "youtube" or item.get("short_script") or item.get("archive_era") or item.get("match_result"):
         return ""
     return hot_hook(item) or debate_question(item)
 

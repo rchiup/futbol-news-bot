@@ -32,6 +32,7 @@ from openverse_photos import find_openverse_photo, download_openverse_photo
 from photo_bank import entities, choose_photo, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
+import narrative
 import scorecards
 import football_features
 import tennis_scorecards
@@ -1202,6 +1203,7 @@ def deliver_tiktok(candidate, queue, reference):
     script = platform_strategy.tiktok_script(candidate)
     if not script:
         return False
+    narrative.prepare(candidate, "tiktok", reference)
     cut = dict(candidate, short_script=script, video_style="tiktok")
     cover = make_card(cut, lookup=True, network_lookup=True)
     portrait = ROOT / "output" / "portraits" / (cut["id"] + ".jpg")
@@ -1626,6 +1628,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 continue
             try:
                 candidate["video_style"] = "youtube"
+                candidate["narrative_network"] = network
+                narrative.prepare(candidate, network, reference)
                 if not reusable_video(candidate):
                     cover=make_card(candidate,lookup=True,network_lookup=True)
                     portrait=ROOT/"output"/"portraits"/(candidate["id"]+".jpg")

@@ -95,6 +95,7 @@ def remember(data, platform, media_id, row, snap, now, age):
     posted = (now-timedelta(hours=age)).astimezone(CL)
     title = str(row.get("headline") or "")
     data.setdefault("observations", {}).setdefault(platform + ":" + str(media_id), {
+        **trial_labels(row, platform),
         "ig_audio": audio, "watch_fraction": fraction,
         "platform": platform, "topic": topic(row), "section": section(row),
         "at": now.isoformat(), "age_h": age, "views": views,
@@ -198,7 +199,7 @@ def brief(row):
 def breakdown(pool):
     """Operational diagnostics. Do not treat correlations as publishing rules."""
     result = {}
-    for name in ("section", "format", "hour", "duration", "opening", "visual", "subject"):
+    for name in ("section", "format", "hour", "duration", "opening", "visual", "subject", "narrative", "trial"):
         groups = {}
         for row in pool:
             key = row.get(name)
@@ -244,7 +245,7 @@ def features(row):
 
 
 def terms(sample):
-    return [key+"="+norm(sample[key]).strip() for key in ("topic","section","opening","subject")
+    return [key+"="+norm(sample[key]).strip() for key in ("topic","section","opening","subject","narrative")
             if isinstance(sample.get(key),str) and 0 < len(sample[key]) <= 64]
 
 
@@ -344,3 +345,33 @@ def assign_audio(item, now):
     bucket = int(hashlib.sha256(("ig-audio-v1:" + item["id"]).encode()).hexdigest()[:8], 16) % 100
     item["ig_audio"] = "voice" if bucket < trial["voice_percent"] else "music"
     item["ig_voice_percent"] = trial["voice_percent"]
+
+
+def trial_labels(row, platform):
+    rec = (row.get("narrative") or {}).get(platform)
+    if not rec or platform not in ("youtube","facebook","tiktok"):
+        return {}
+    return {"trial":rec["arm"],"narrative":rec["kind"]}
+
+
+def label_external(queue, samples):
+    """Only attribute TikTok/FB observations by exact public media ID."""
+    from urllib.parse import urlsplit, parse_qs
+    from delivery_state import public_url
+    if not isinstance(samples,dict):
+        return
+    for row in queue:
+        for platform in ("tiktok","facebook"):
+            labels = trial_labels(row,platform)
+            if not labels or (platform=="facebook" and row.get("facebook_format")!="reel"):
+                continue
+            try:
+                u = urlsplit(public_url(row,platform) or "")
+                media = (parse_qs(u.query).get("v") or [u.path.rstrip("/").split("/")[-1]])[0]
+            except ValueError:
+                continue
+            if not re.fullmatch(r"[0-9]{8,25}",media):
+                continue
+            sample = samples.get(platform+":"+media)
+            if isinstance(sample,dict) and sample.get("platform")==platform:
+                sample.update(labels)
