@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T01:38:08.837770+00:00",
+  "checked_at_utc": "2026-12-25T02:47:57.642524+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -31,20 +31,14 @@
     {
       "provider": "openrouter",
       "model": "openrouter/free",
-      "status": "ok",
-      "latency_ms": 153936,
-      "headline": "Chiqui Tapia felicitó a Racing femenino ante Boca por el título",
-      "caption": "Chiqui Tapia felicitó a Racing femenino por el título reciente. Tras una larga definición por penales en la cancha de Quilmes ante Boca, conquista el Trofeo de Campeonas.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "status": "ok",
-      "latency_ms": 3068,
-      "headline": "Chiqui Tapia felicita a Racing femenino",
-      "caption": "Chiqui Tapia reconoció el título de Racing femenino tras vencer a Boca en el Trofeo de Campeonas, destacando su victoria en una larga definición por penales en Quilmes. El presidente de la AFA destacó el logro de la Academia en este torneo.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "nvidia",
@@ -56,61 +50,49 @@
       "provider": "zai",
       "model": "glm-4.5-flash",
       "status": "failed",
-      "reason": "timeout"
+      "reason": "invalid_output"
     }
   ],
-  "source_title": "El reconocimiento de Chiqui Tapia al Racing femenino campeón",
-  "sport": "FUTBOL",
+  "source_title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+  "sport": "NBA",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-21",
-    "last_success": "cloudflare",
+    "date_utc": "2026-12-25",
+    "last_success": "groq",
     "providers": {
       "cloudflare": {
-        "attempts": 22,
-        "success": 17,
+        "attempts": 60,
+        "success": 11,
         "failures": 0,
-        "avg_latency_ms": 4404,
+        "avg_latency_ms": 3394,
         "avg_readability": 100.0,
-        "rejections": 5,
+        "rejections": 49,
         "last_error": "content_rejected",
-        "recent_availability": 0.97,
+        "recent_availability": 0.8,
         "circuit_open": false,
         "demoted": false
       },
       "gemini": {
-        "attempts": 6,
-        "success": 3,
+        "attempts": 1,
+        "success": 0,
         "failures": 1,
-        "avg_latency_ms": 839,
-        "avg_readability": 100.0,
-        "rejections": 2,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 0,
         "last_error": "invalid_output",
-        "recent_availability": 0.78,
-        "circuit_open": false,
+        "recent_availability": 0.39,
+        "circuit_open": true,
         "demoted": false
       },
       "groq": {
-        "attempts": 1,
-        "success": 0,
-        "failures": 0,
-        "avg_latency_ms": null,
-        "avg_readability": null,
-        "rejections": 1,
-        "last_error": "content_rejected",
-        "recent_availability": 0.24,
-        "circuit_open": false,
-        "demoted": false
-      },
-      "openrouter": {
-        "attempts": 1,
-        "success": 1,
-        "failures": 0,
-        "avg_latency_ms": 153926,
-        "avg_readability": 100.0,
-        "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.63,
+        "attempts": 14,
+        "success": 2,
+        "failures": 8,
+        "avg_latency_ms": 1780,
+        "avg_readability": 85.0,
+        "rejections": 4,
+        "last_error": "http_429",
+        "recent_availability": 0.29,
         "circuit_open": false,
         "demoted": false
       },
@@ -129,13 +111,21 @@
       "zai": {
         "attempts": 1,
         "success": 0,
-        "failures": 1,
+        "failures": 0,
         "avg_latency_ms": null,
         "avg_readability": null,
-        "rejections": 0,
-        "last_error": "timeout",
+        "rejections": 1,
+        "last_error": "content_rejected",
         "recent_availability": 0.29,
         "circuit_open": false,
+        "demoted": false
+      },
+      "openrouter": {
+        "attempts": 0,
+        "success": 0,
+        "failures": 0,
+        "recent_availability": 0.23,
+        "circuit_open": true,
         "demoted": false
       }
     }

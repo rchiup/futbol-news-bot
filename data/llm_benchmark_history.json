@@ -2420,5 +2420,138 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-25T02:47:57.642524+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "invalid_output"
+      }
+    ],
+    "source_title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+    "sport": "NBA",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-25",
+      "last_success": "groq",
+      "providers": {
+        "cloudflare": {
+          "attempts": 60,
+          "success": 11,
+          "failures": 0,
+          "avg_latency_ms": 3394,
+          "avg_readability": 100.0,
+          "rejections": 49,
+          "last_error": "content_rejected",
+          "recent_availability": 0.8,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.39,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 14,
+          "success": 2,
+          "failures": 8,
+          "avg_latency_ms": 1780,
+          "avg_readability": 85.0,
+          "rejections": 4,
+          "last_error": "http_429",
+          "recent_availability": 0.29,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.06,
+          "circuit_open": true,
+          "demoted": true
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 0,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.29,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 0,
+          "success": 0,
+          "failures": 0,
+          "recent_availability": 0.23,
+          "circuit_open": true,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
