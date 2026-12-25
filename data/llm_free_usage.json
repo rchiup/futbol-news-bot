@@ -100,9 +100,21 @@
       "quality": [],
       "rejections": 1,
       "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        710419
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -246,7 +258,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "err",
         "err",
         "rej",
@@ -283,10 +294,11 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1798177778
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -332,27 +344,6 @@
     }
   },
   "cache": {
-    "10237e8a568daab0558e2ac6": {
-      "at": 1797869753,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papellón de Aston Villa: quieren vender a Garnacho en enero",
-        "caption": "Aston Villa buscará vender a Alejandro Garnacho en enero tras solo 95 minutos. El club alega bajo rendimiento en entrenos y la falta de interés de Chelsea, que no quiere recuperarlo, deja al Villa sin cláusula de retorno y con la obligación de encontrar comprador.",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea",
-          "Roma"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Manchester"
-      }
-    },
     "c76226ce8a41a2ca106b6eb6": {
       "at": 1797874904,
       "provider": "groq",
@@ -4881,6 +4872,32 @@
           "Mar del Plata",
           "Zaragoza"
         ]
+      }
+    },
+    "cc7f045f61e2dcd69d174ced": {
+      "at": 1798178587,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Fernando Bocha Batista está cerca de reemplazar a Gabriel Rodríguez",
+        "caption": "Fernando Bocha Batista está cerca de asumir la coordinación de divisiones inferiores de River Plate, en reemplazo de Gabriel Rodríguez. Gabriel Rodríguez dejó el puesto por motivos personales tras 27 años. La designación aún no fue oficializada, y el arribo de Batista está previsto para 2027 en una reorganización del fútbol juvenil.",
+        "visual_subject": "Fernando Bocha Batista",
+        "personas": [
+          "Fernando Bocha Batista",
+          "Gabriel Rodríguez",
+          "Stefano Di Carlo",
+          "Pablo Longoria",
+          "Reinaldo Mostaza Merlo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Argentinos Juniors"
+        ],
+        "competicion": [
+          "Primera División",
+          "fútbol juvenil"
+        ],
+        "ciudad": []
       }
     }
   }
