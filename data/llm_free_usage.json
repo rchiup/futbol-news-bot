@@ -2,8 +2,8 @@
   "date_utc": "2026-12-25",
   "providers": {
     "cloudflare": {
-      "attempts": 22,
-      "success": 8,
+      "attempts": 24,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3671,
@@ -13,7 +13,8 @@
         2525,
         2639,
         2958,
-        3537
+        3537,
+        3358
       ],
       "quality": [
         100,
@@ -23,9 +24,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -162,8 +164,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -188,6 +188,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -281,29 +283,6 @@
     }
   },
   "cache": {
-    "131dad52f1214b7f2bed5293": {
-      "at": 1797852891,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham y Trabzonspor acuerdan venta de Richarlison",
-        "caption": "Richarlison, delantero brasileño, sería vendido por 10 millones de euros más 2 millones en variables. El jugador ha estado fuera del equipo desde el inicio de la temporada y el entrenador Roberto De Zerbi ha dicho que no hay opción para que regrese al plantel.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Trabzonspor",
-          "Everton",
-          "Manchester City",
-          "Vasco da Gama"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "28d5fa66b818a8cc9a48366e": {
       "at": 1797854121,
       "provider": "cloudflare",
@@ -4792,6 +4771,22 @@
         "competicion": [
           "Premier League",
           "Superliga turca"
+        ],
+        "ciudad": []
+      }
+    },
+    "0d73f12870b9a7f8044795fe": {
+      "at": 1798158448,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "AFA aumenta entradas en un 66,7%",
+        "caption": "La AFA dispuso un aumento en el precio de las entradas generales. La popular para mayores de 12 años pasará a costar $60.000. Los jubilados y pensionados deberán abonar $30.000 y los menores, $15.000. Una familia necesitará desembolsar al menos $150.000 para asistir a un partido.",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Liga Profesional de Fútbol"
         ],
         "ciudad": []
       }
