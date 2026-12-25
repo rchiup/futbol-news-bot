@@ -35,22 +35,26 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 10,
+      "success": 7,
       "failures": 3,
       "latencies_ms": [
         1002,
         1091,
         899,
         5448,
-        1163
+        1163,
+        3282,
+        1004
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 0,
       "last_error": "timeout",
@@ -146,8 +150,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -185,9 +187,11 @@
         "ok",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -326,54 +330,6 @@
     }
   },
   "cache": {
-    "8822dc865142ec1fa3581cef": {
-      "at": 1797867618,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Batacazo de Liverpool: ceden a Federico Chiesa tras dos minutos",
-        "caption": "Federico Chiesa, extremo italiano del Liverpool, confirmó que quiere salir en enero. El club ha decidido abrir la puerta a su salida tras solo dos minutos jugados en la campaña, y ya lo siguen de cerca el líder de la Serie A, Lazio, y el Besiktas, lo que desata la bronca de la hinchada por perder un fichaje de £10 m sin aportar nada.",
-        "visual_subject": "Federico Chiesa",
-        "personas": [
-          "Federico Chiesa",
-          "Fabrizio Romano",
-          "Arne Slot",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Lazio",
-          "Besiktas"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
-    "cf956ba417a6c35ebdbaba90": {
-      "at": 1797868429,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Vinícius bajo fuego de la hinchada tras polémico cierre del Real",
-        "caption": "Vinícius, el brasileño del Real Madrid, pidió una semana de paz tras el polémico cierre de año que reavivó las críticas de la hinchada. El delantero, que perdió protagonismo bajo José Mourinho, vivió un episodio de tensión en el triunfo ante el Deportivo La Coruña, avivando la bronca de los seguidores.",
-        "visual_subject": "Vinícius",
-        "personas": [
-          "Vinícius",
-          "José Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Deportivo La Coruña"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "39ac674038990135d567fdc7": {
       "at": 1797869215,
       "provider": "groq",
@@ -4880,6 +4836,44 @@
         ],
         "competicion": "NBA",
         "ciudad": "New York"
+      }
+    },
+    "d71cff3248fee0372fdba02a": {
+      "at": 1798176299,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Jean-Philippe Mateta será baja en Crystal Palace por varias semanas",
+        "caption": "El DT Thomas Frank confirmó que Jean-Philippe Mateta sufrió una lesión en el isquiotibial durante el empate frente a Sunderland. El delantero estará fuera de las canchas por varias semanas, lo que representa una baja sensible para el plantel de Crystal Palace. Su tiempo de recuperación dependerá de la evolución de la molestia muscular.",
+        "visual_subject": "Jean-Philippe Mateta",
+        "personas": [
+          "Jean-Philippe Mateta",
+          "Thomas Frank"
+        ],
+        "clubes": [
+          "Crystal Palace",
+          "Sunderland"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "3119fe487b2ee9194ba66bb1": {
+      "at": 1798176300,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Marruecos despide a Jorge Vilda tras solo dos meses en el cargo",
+        "caption": "La Federación Marroquí de Fútbol confirmó la salida de Jorge Vilda como DT de la selección femenina. El entrenador español había asumido el puesto hace apenas ocho semanas tras consagrarse campeón del mundo en 2023. La decisión pone fin a un ciclo breve y marcado por la incertidumbre en el plantel.",
+        "visual_subject": "Jorge Vilda",
+        "personas": [
+          "Jorge Vilda"
+        ],
+        "clubes": [
+          "Federación Marroquí de Fútbol"
+        ],
+        "competicion": "Selección femenina de fútbol",
+        "ciudad": "Rabat"
       }
     }
   }
