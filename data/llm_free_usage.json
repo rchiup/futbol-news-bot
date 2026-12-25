@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 51,
-      "success": 7,
+      "attempts": 52,
+      "success": 8,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -73,7 +73,8 @@
         2231,
         1710,
         2649,
-        3240
+        3240,
+        1616
       ],
       "quality": [
         85,
@@ -82,7 +83,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected",
@@ -132,7 +134,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -171,6 +172,7 @@
         "rej",
         "err",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -358,32 +360,6 @@
     }
   },
   "cache": {
-    "cdf66950d941a6110fb53719": {
-      "at": 1797879463,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina superó a Suiza 3-1 y mira a Inglaterra",
-        "caption": "Julián Álvarez marcó un golazo a los 111 minutos y Lautaro Martínez cerró la cuenta para que la Albiceleste venciera 3-1 a Suiza en Kansas City. Con el pase a semifinales, Argentina se medirá con Inglaterra en Atlanta, definiendo su camino a la final del Mundial.",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez",
-          "Lautaro Martínez"
-        ],
-        "clubes": [
-          "Argentina",
-          "Suiza",
-          "Inglaterra"
-        ],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": [
-          "Kansas City",
-          "Atlanta"
-        ]
-      }
-    },
     "c4deff239d6bf192bee74211": {
       "at": 1797879464,
       "provider": "groq",
@@ -4928,6 +4904,28 @@
           "Premier League"
         ],
         "ciudad": ""
+      }
+    },
+    "1140b974934bc1652349d628": {
+      "at": 1798210148,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Detienen a Mario Nadalich y reaviva la lucha por el Libertadores",
+        "caption": "Mario Nadalich, jefe de Los Dueños de Avellaneda, fue detenido por robo y privación ilegítima de la libertad. El arresto reabre la pulseada interna por el control del Libertadores de América entre facciones de la barra. La medida podría limitar la presencia de la hinchada en la competición y avivar tensiones con la directiva del club.",
+        "visual_subject": "Mario Nadalich",
+        "personas": [
+          "Mario Nadalich"
+        ],
+        "clubes": [
+          "Independiente"
+        ],
+        "competicion": [
+          "Libertadores de América"
+        ],
+        "ciudad": [
+          "Avellaneda"
+        ]
       }
     }
   }
