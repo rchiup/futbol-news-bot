@@ -63,8 +63,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 80,
-      "success": 13,
+      "attempts": 81,
+      "success": 14,
       "failures": 23,
       "latencies_ms": [
         1692,
@@ -79,7 +79,8 @@
         1331,
         1291,
         1617,
-        1431
+        1431,
+        1330
       ],
       "quality": [
         85,
@@ -94,7 +95,8 @@
         100,
         70,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 44,
       "last_error": "content_rejected",
@@ -145,7 +147,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -183,7 +184,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -370,23 +372,6 @@
     }
   },
   "cache": {
-    "50a4036792b70a6982eb13e2": {
-      "at": 1797880593,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barcelona apunta al hermano de un crack del PSG",
-        "caption": "Barcelona sigue al hermano de 16 años del crack del PSG, que ya debutó en Primera, y lo quiere para su plantel. El club catalán compite con otros gigantes europeos por el joven, informó Olé Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barcelona",
-          "PSG"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7ecaa834302045fc338d7fc2": {
       "at": 1797881001,
       "provider": "openrouter",
@@ -4947,6 +4932,25 @@
         "ciudad": [
           "New York"
         ]
+      }
+    },
+    "e5801d560b3d9fc9f23a2656": {
+      "at": 1798239324,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Polémica de Salah: críticas turcas y defensa de ex Liverpool",
+        "caption": "Salah compartió una foto navideña con su familia y recibió críticas en Turquía. Un excompañero del Liverpool salió a respaldarlo en redes. El caso reaviva la tensión entre jugadores y aficionados por expresiones religiosas.",
+        "cover": "Polémica Salah",
+        "visual_subject": "Salah",
+        "personas": [
+          "Salah"
+        ],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
