@@ -45,27 +45,27 @@
       "blocked_until_utc": 1798176121
     },
     "groq": {
-      "attempts": 7,
-      "success": 1,
-      "failures": 4,
+      "attempts": 9,
+      "success": 2,
+      "failures": 5,
       "latencies_ms": [
-        1692
+        1692,
+        1868
       ],
       "quality": [
+        85,
         85
       ],
       "rejections": 2,
       "last_error": "http_429",
-      "blocked_until_utc": 1798162436
+      "blocked_until_utc": 1798162957
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "ok",
         "err",
@@ -102,10 +102,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798162436
+      "consecutive_errors": 1,
+      "open_until_utc": 1798162957
     },
     "gemini": {
       "recent": [
@@ -287,41 +289,6 @@
     }
   },
   "cache": {
-    "abac4984d6243f961c2102c1": {
-      "at": 1797856535,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Liverpool busca el préstamo de Endrick ante la negativa de Jose Mourinho",
-        "caption": "El Liverpool presentó una oferta formal para llevarse a préstamo al delantero Endrick, quien apenas sumó 116 minutos en La Liga bajo el mando de Jose Mourinho. El brasileño manifestó públicamente su deseo de salir para ganar rodaje, pero el DT se opone.",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick",
-          "Jose Mourinho",
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Hugo Ekitike",
-          "Fabrizio Romano",
-          "Sébastien Vidal"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Real Madrid",
-          "Tottenham",
-          "Arsenal",
-          "Aston Villa",
-          "Roma",
-          "Milan",
-          "Real Ávila"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga",
-          "Copa del Rey"
-        ],
-        "ciudad": []
-      }
-    },
     "7d5009845f9b8e5a71ce66ae": {
       "at": 1797856951,
       "provider": "cloudflare",
@@ -4788,6 +4755,32 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "d8f22060bbbe1bcb0fb7b4b7": {
+      "at": 1798162550,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bronca de David Moyes con Thierno Barry tras derrota de Everton",
+        "caption": "David Moyes soltó una bronca contra Thierno Barry tras la derrota de Everton ante Nottingham Forest. El entrenador exigió que el delantero dejara de caerse, se mantuviera en pie y jugara como un centrodelantero de 1,95 m. Con seis partidos sin ganar y solo cuatro puntos de diferencia con el Sunderland de la zona de descenso, Moyes barajó a Brennan Johnson como posible sustituto, aunque también atraviesa una mala racha. El crítico discurso alimenta la discusión entre la hinchada, que exige respuestas inmediatas para evitar una caída peligrosa.",
+        "visual_subject": "David Moyes",
+        "personas": [
+          "David Moyes",
+          "Thierno Barry",
+          "Brennan Johnson"
+        ],
+        "clubes": [
+          "Everton",
+          "Nottingham Forest",
+          "Sunderland"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Nottingham"
+        ]
       }
     }
   }
