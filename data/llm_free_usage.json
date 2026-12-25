@@ -106,22 +106,24 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 18,
-      "success": 3,
-      "failures": 8,
+      "attempts": 20,
+      "success": 4,
+      "failures": 9,
       "latencies_ms": [
         710419,
         227118,
-        260833
+        260833,
+        206543
       ],
       "quality": [
+        100,
         100,
         100,
         100
       ],
       "rejections": 7,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798193985
+      "blocked_until_utc": 0
     }
   },
   "last_success": "openrouter",
@@ -267,8 +269,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -305,10 +305,12 @@
         "rej",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798193985
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -354,26 +356,6 @@
     }
   },
   "cache": {
-    "a44aa150f58ac7af1720a4e5": {
-      "at": 1797879459,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Paredes apunta contra la prensa brasileña por Neymar a Boca",
-        "caption": "Paredes, capitán de Boca, respondió a la prensa brasileña que cuestionó el pase de Neymar al club. El defensor recordó que mantiene una amistad con el astro desde que fueron compañeros en el PSG, subrayando que el fichaje no está motivado por presiones externas.",
-        "visual_subject": "Paredes",
-        "personas": [
-          "Paredes",
-          "Neymar"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "PSG"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "618bbd7bb5bf96f294883016": {
       "at": 1797879461,
       "provider": "groq",
@@ -4926,6 +4908,25 @@
           "Chelsea"
         ],
         "competicion": "Premier League",
+        "ciudad": []
+      }
+    },
+    "11b62c15e67facc4b0480f0b": {
+      "at": 1798194198,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Argentina se consagró campeona de la Copa América 1925 ante Brasil",
+        "caption": "Argentina se consagró campeona de la Copa América 1925 ante Brasil en una edición atípica. El torneo se disputó el 25 de diciembre, fecha atípica para el fútbol argentino y sudamericano en el calendario. Según reporte, Olé Argentina indica que la competencia no tuvo precedentes en la fecha festiva.",
+        "visual_subject": "",
+        "personas": [
+          "Argentina",
+          "Brasil"
+        ],
+        "clubes": [
+          "Argentina"
+        ],
+        "competicion": "Copa América",
         "ciudad": []
       }
     }
