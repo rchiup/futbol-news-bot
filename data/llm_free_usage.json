@@ -11,7 +11,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -20,15 +20,26 @@
       "quality": [
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        1006
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -67,14 +78,14 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -113,9 +124,10 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -254,29 +266,6 @@
     }
   },
   "cache": {
-    "77d7e29539e596a5e206b329": {
-      "at": 1797907377,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Dibu Martínez: abucheado por Aston Villa tras llamarla cementerio",
-        "caption": "Dibu Martínez, arquero de la selección argentina, recibió dos goles en la derrota 2-0 de Chelsea ante Aston Villa en Stamford Bridge. Los hinchas de Villa lo abuchearon cada vez que salió al campo tras sus declaraciones llamando a Birmingham “cementerio” por su clima. El episodio corta la racha positiva del plantel, que había vencido a Liverpool y empatado con Manchester City. El técnico de Chelsea aún no ha comentado la situación.",
-        "visual_subject": "Dibu Martínez",
-        "personas": [
-          "Dibu Martínez"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
     "1df7127506fdd2ee0efc8995": {
       "at": 1797907382,
       "provider": "gemini",
@@ -4833,6 +4822,31 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "66103f7a5356aaf7bebfce9d": {
+      "at": 1798243904,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Zhizhen Zhang queda fuera del Abierto de Australia por error administrativo",
+        "caption": "El agente de Zhizhen Zhang olvidó inscribirlo en la etapa clasificatoria del primer Grand Slam de 2027. El tenista chino, medallista olímpico en París 2024, no podrá competir en el torneo que comienza el 17 de enero tras este descuido administrativo reportado por el periodista Zhang Bendou.",
+        "cover": "Zhizhen Zhang",
+        "visual_subject": "Zhizhen Zhang",
+        "personas": [
+          "Zhizhen Zhang",
+          "Zhang Bendou",
+          "Novak Djokovic"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Abierto de Australia",
+          "ATP Tour",
+          "Juegos Olímpicos"
+        ],
+        "ciudad": [
+          "París"
+        ]
       }
     }
   }
