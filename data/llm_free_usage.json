@@ -17,14 +17,16 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1491,
-        1884
+        1884,
+        1434
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -77,11 +79,10 @@
       "rejections": 0
     }
   },
-  "last_success": "zai",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -120,7 +121,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -309,25 +311,6 @@
     }
   },
   "cache": {
-    "51c609165b68e60900ba5dd0": {
-      "at": 1797907399,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "CONMEBOL redefine derechos de Libertadores",
-        "caption": "La CONMEBOL definió el reparto de derechos televisivos para 2027-2030. Warner Bros. Discovery se sumará a ESPN para transmitir la Copa Libertadores, con HBO Max y una alternativa gratuita en YouTube. Quedan detalles por confirmar para Argentina.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "efd86b0233661176ba010ab3": {
       "at": 1797907403,
       "provider": "cloudflare",
@@ -4869,6 +4852,25 @@
         ],
         "competicion": "NBA",
         "ciudad": "Los Ángeles"
+      }
+    },
+    "f12e003801602236214679b3": {
+      "at": 1798256130,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "LeBron James pone fin a su participación en Futures League",
+        "caption": "LeBron James anunció que dejará de jugar en la Futures League. El anuncio, hecho el miércoles, también reafirma su compromiso con Nike.",
+        "cover": "Fin Futures",
+        "visual_subject": "LeBron James",
+        "personas": [
+          "LeBron James"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Futures League"
+        ],
+        "ciudad": []
       }
     }
   }
