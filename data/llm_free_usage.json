@@ -39,7 +39,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 48,
+      "attempts": 49,
       "success": 14,
       "failures": 5,
       "latencies_ms": [
@@ -74,22 +74,24 @@
         100,
         70
       ],
-      "rejections": 29,
-      "last_error": "http_429",
+      "rejections": 30,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798295600
     },
     "gemini": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 10,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         1006,
         987,
         864,
         1224,
-        953
+        953,
+        4095
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -140,7 +142,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -175,7 +176,8 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 1798295600
@@ -184,7 +186,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "err",
         "err",
@@ -220,6 +221,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -364,44 +366,6 @@
     }
   },
   "cache": {
-    "04fea18cb54dc7d96b955f7d": {
-      "at": 1797932500,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Charles Sagoe Jr busca minutos en Europa",
-        "caption": "Charles Sagoe Jr, delantero de Arsenal, jugó 33 partidos en Kalmar, Suecia. Su contrato con Arsenal vence al final de la temporada y podría dejar el club en enero. Sagoe Jr busca consistentes minutos en el primer equipo para mostrar su talento.",
-        "visual_subject": "Charles Sagoe Jr",
-        "personas": [
-          "Charles Sagoe Jr",
-          "Mikel Arteta",
-          "Bukayo Saka",
-          "Emile Smith Rowe",
-          "Jude Bellingham"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Kalmar",
-          "Brentford",
-          "Swansea City",
-          "Shrewsbury Town",
-          "Fulham",
-          "RB Leipzig",
-          "Hoffenheim",
-          "Borussia Dortmund"
-        ],
-        "competicion": [
-          "Carabao Cup",
-          "Premier League",
-          "Championship",
-          "League One"
-        ],
-        "ciudad": [
-          "Londres",
-          "Kalmar"
-        ]
-      }
-    },
     "12f63cf6f0a4880eeb48703f": {
       "at": 1797935478,
       "provider": "cloudflare",
@@ -4961,6 +4925,26 @@
           "Liverpool",
           "Manchester"
         ]
+      }
+    },
+    "1bf09f82457de22d7b4c4a97": {
+      "at": 1798295986,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Tottenham recibe a Bournemouth en una nueva jornada de Premier League",
+        "caption": "Tottenham se enfrenta a Bournemouth en el tradicional Boxing Day del fútbol inglés. El encuentro forma parte de la programación de la Premier League para este sábado.",
+        "cover": "Tottenham Bournemouth",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Tottenham",
+          "Bournemouth"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
