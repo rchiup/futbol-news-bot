@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 20,
+      "attempts": 49,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -25,7 +25,8 @@
         3435,
         3238,
         2953,
-        9282
+        9282,
+        3009
       ],
       "quality": [
         100,
@@ -47,13 +48,14 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 18,
       "failures": 10,
       "latencies_ms": [
@@ -96,8 +98,8 @@
         100,
         100
       ],
-      "rejections": 31,
-      "last_error": "http_429",
+      "rejections": 32,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798302076
     },
     "gemini": {
@@ -159,11 +161,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -202,7 +203,8 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -258,7 +260,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -291,6 +292,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -391,23 +393,6 @@
     }
   },
   "cache": {
-    "a63eb792385606f7b9e672b5": {
-      "at": 1797946173,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "New York Golf Club y Motor City Golf Club definen la WTGL",
-        "caption": "New York Golf Club y Motor City Golf Club se enfrentan este martes por la SoFi Cup inaugural. El duelo decisivo de la WTGL comenzará a las 20:00 horas y será transmitido por ESPN2. Ambos equipos buscarán quedarse con el primer título del torneo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "New York Golf Club",
-          "Motor City Golf Club"
-        ],
-        "competicion": "WTGL SoFi Cup",
-        "ciudad": ""
-      }
-    },
     "aefc94235d69c398b086a5fc": {
       "at": 1797950063,
       "provider": "openrouter",
@@ -4994,6 +4979,29 @@
         "competicion": [
           "Primera División",
           "Juegos Olímpicos"
+        ],
+        "ciudad": []
+      }
+    },
+    "3c45f878b9cd985cb25771f2": {
+      "at": 1798305686,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mac Allister titular en Liverpool",
+        "caption": "Alexis Mac Allister es titular en Liverpool para enfrentar a Hull City. El equipo de Iraola busca sumar tres puntos en la Premier League.",
+        "cover": "Premier League",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Alexis Mac Allister",
+          "Iraola"
+        ],
+        "clubes": [
+          "Hull City",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
