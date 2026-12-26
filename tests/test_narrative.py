@@ -68,7 +68,16 @@ class Narrative(unittest.TestCase):
         from unittest.mock import Mock
         import os,json
         opts=n.drafts(row(),"youtube")
-        with TemporaryDirectory() as d, patch.object(n.free_llm,"USAGE",Path(d)/"log.json"), patch.dict(os.environ,{"GROQ_API_KEY":"mock","FREE_LLM_ORDER":"groq"}), patch.object(n.requests,"post") as post, patch.object(n,"_calls",0):
+        # state() binds its default path at import time. Isolate both routing and writes.
+        read_state = n.free_llm.state
+        with (
+            TemporaryDirectory() as d,
+            patch.object(n.free_llm, "USAGE", Path(d) / "log.json"),
+            patch.object(n.free_llm, "state", lambda path=None: read_state(path or n.free_llm.USAGE)),
+            patch.dict(os.environ, {"GROQ_API_KEY": "mock", "FREE_LLM_ORDER": "groq"}),
+            patch.object(n.requests, "post") as post,
+            patch.object(n, "_calls", 0),
+        ):
             answer=Mock()
             post.return_value=answer
             answer.json.return_value={"choices":[{"message":{"content":json.dumps({k:[91]*8 for k in opts})}}]}
