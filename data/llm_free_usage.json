@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
-      "success": 26,
+      "attempts": 59,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -31,7 +31,8 @@
         5881,
         7413,
         3224,
-        3435
+        3435,
+        4522
       ],
       "quality": [
         100,
@@ -58,6 +59,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -288,7 +290,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -322,7 +323,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -419,25 +421,6 @@
     }
   },
   "cache": {
-    "e531d81932298062767d573b": {
-      "at": 1797984631,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca presenta su primera oferta formal por Tiago Palacios",
-        "caption": "Boca inició las gestiones oficiales para contratar a Tiago Palacios tras enviar una propuesta concreta a Estudiantes de La Plata. El Xeneize se guardó una carta bajo la manga para continuar las negociaciones mientras aguarda la respuesta del Pincha. El volante ofensivo es el principal apuntado por la dirigencia para reforzar el plantel en este mercado de pases.",
-        "visual_subject": "Tiago Palacios",
-        "personas": [
-          "Tiago Palacios"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Estudiantes de La Plata"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Buenos Aires"
-      }
-    },
     "67ee4d06c811b5b1f6f3a22a": {
       "at": 1797984640,
       "provider": "cloudflare",
@@ -5082,6 +5065,27 @@
         ],
         "ciudad": [
           "Melbourne"
+        ]
+      }
+    },
+    "917189e21335960f28bf32f4": {
+      "at": 1798318032,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Belluschi dueño de bar en Río Cuarto",
+        "caption": "Belluschi, ex campeón con San Lorenzo y jugador de la Selección, se alejó de las canchas en 2025 y ahora es dueño de un bar en Río Cuarto. Allí, el Club Atlético Rock and Roll recibe a figuras de la música nacional.",
+        "cover": "Bar en Río Cuarto",
+        "visual_subject": "Belluschi",
+        "personas": [
+          "Belluschi"
+        ],
+        "clubes": [
+          "San Lorenzo"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Río Cuarto"
         ]
       }
     }
