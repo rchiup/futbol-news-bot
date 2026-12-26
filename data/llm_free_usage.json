@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
-      "success": 17,
+      "attempts": 46,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -22,7 +22,8 @@
         4505,
         4179,
         3934,
-        3435
+        3435,
+        3238
       ],
       "quality": [
         100,
@@ -41,6 +42,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 28,
@@ -251,7 +253,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -284,6 +285,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -381,26 +383,6 @@
     }
   },
   "cache": {
-    "d7656d136199311c81b7fe28": {
-      "at": 1797942596,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Bobby Marks incluye a Luka Doncic y LeBron James en su equipo",
-        "caption": "Bobby Marks armó un plantel de 15 jugadores que rinden muy por encima de sus contratos actuales en la NBA. Luka Doncic y LeBron James encabezan esta selección basada estrictamente en la relación entre su nivel de juego y el salario percibido. El análisis destaca a las figuras que ofrecen el mayor valor económico para sus franquicias en la temporada. La lista busca identificar a los deportistas que superan ampliamente las expectativas financieras de sus acuerdos vigentes.",
-        "visual_subject": "Luka Doncic",
-        "personas": [
-          "Bobby Marks",
-          "Luka Doncic",
-          "LeBron James"
-        ],
-        "clubes": [
-          "NBA"
-        ],
-        "competicion": "NBA",
-        "ciudad": ""
-      }
-    },
     "f599e899dc5104ae8b074fa8": {
       "at": 1797942840,
       "provider": "gemini",
@@ -4968,6 +4950,27 @@
         "competicion": [
           "Premier League",
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ca0f2cde88af0194badac1c5": {
+      "at": 1798300473,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Premier League cortará con apuestas no licenciadas",
+        "caption": "Los clubes de la Premier League deberán terminar sus acuerdos de patrocinio con firmas de apuestas no licenciadas para la próxima temporada, según la Secretaria de Cultura Lisa Nandy. La medida busca regular las apuestas en el fútbol inglés. La Premier League sigue las regulaciones del gobierno para la próxima temporada.",
+        "cover": "Apuestas no licenciadas",
+        "visual_subject": "Lisa Nandy",
+        "personas": [
+          "Lisa Nandy"
+        ],
+        "clubes": [
+          "Premier League"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
