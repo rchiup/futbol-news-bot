@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 21,
+      "attempts": 52,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -26,7 +26,8 @@
         3238,
         2953,
         9282,
-        3009
+        3009,
+        3382
       ],
       "quality": [
         100,
@@ -49,15 +50,16 @@
         100,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 29,
+      "rejections": 30,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 68,
-      "success": 23,
-      "failures": 11,
+      "attempts": 70,
+      "success": 24,
+      "failures": 12,
       "latencies_ms": [
         1491,
         1884,
@@ -81,7 +83,8 @@
         1553,
         1732,
         1503,
-        1985
+        1985,
+        1297
       ],
       "quality": [
         100,
@@ -106,11 +109,12 @@
         85,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 34,
       "last_error": "http_429",
-      "blocked_until_utc": 1798313129
+      "blocked_until_utc": 1798316633
     },
     "gemini": {
       "attempts": 18,
@@ -175,12 +179,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -218,10 +220,12 @@
         "ok",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798316633
     },
     "gemini": {
       "recent": [
@@ -271,8 +275,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -310,7 +312,9 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -407,47 +411,6 @@
     }
   },
   "cache": {
-    "f4e261a59633e8ca9d928030": {
-      "at": 1797966314,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca ya tiene rival en la Copa Argentina",
-        "caption": "Boca, campeón de la Copa Argentina, ya tiene marcado su primer partido del 2027 para iniciar la defensa del título. El Xeneize conocerá a su rival en la fase inicial del torneo, según informó Olé Argentina. La hinchada ahora espera saber quién será el contrincante para planear el duelo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
-    "89d3d455e2f3e1ebe11b6e28": {
-      "at": 1797984614,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Walter Samuel se aleja de la selección argentina",
-        "caption": "Walter Samuel, ex integrante del cuerpo técnico de Lionel Scaloni, decidió dejar la selección argentina tras el Mundial 2026. Expresó su deseo de ser entrenador principal y está tranquilo esperando su oportunidad. Samuel recordó el partido ante España y habló sobre su futuro en el fútbol.",
-        "visual_subject": "Walter Samuel",
-        "personas": [
-          "Walter Samuel",
-          "Lionel Scaloni"
-        ],
-        "clubes": [
-          "Inter",
-          "Lazio"
-        ],
-        "competicion": [
-          "Mundial",
-          "Supercopa de Italia"
-        ],
-        "ciudad": []
-      }
-    },
     "44c41321fabf3e88c4598cfc": {
       "at": 1797984617,
       "provider": "cloudflare",
@@ -5044,6 +5007,54 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4d450bc1d7a6b7ee05d6222b": {
+      "at": 1798315164,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mac Allister marca y la renovación de Liverpool sigue en el limbo",
+        "caption": "Mac Allister anotó para Liverpool en el empate 1-1 contra Hull City, pero la negociación de su contrato sigue sin avances. Según Perfil Deportes, la extensión del vínculo está en un punto muerto y su futuro en Anfield es incierto, a pesar de ser una pieza clave del plantel.",
+        "cover": "Renovación limbo",
+        "visual_subject": "Mac Allister",
+        "personas": [
+          "Mac Allister"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "983bde8b62e569caeb6f5ee2": {
+      "at": 1798315167,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "John Egan empata para Hull",
+        "caption": "John Egan anotó el empate para Hull en un partido que Liverpool dominó pero no pudo ganar. El equipo de Sergej Jakirovic sigue sin perder en su estadio y Liverpool no gana en Hull desde 2009. La igualdad llegó después de que Alexis Mac Allister abriera el marcador para Liverpool.",
+        "cover": "1-1",
+        "visual_subject": "John Egan",
+        "personas": [
+          "John Egan",
+          "Alexis Mac Allister",
+          "Sergej Jakirovic"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Hull"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Hull"
+        ]
       }
     }
   }
