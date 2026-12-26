@@ -2,14 +2,16 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3517,
-        3321
+        3321,
+        4902
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -17,20 +19,22 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 9,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         1491,
         1884,
-        1434
+        1434,
+        1604
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -83,8 +87,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -121,6 +123,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -175,7 +179,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -213,6 +216,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -311,55 +315,6 @@
     }
   },
   "cache": {
-    "efd86b0233661176ba010ab3": {
-      "at": 1797907403,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Indiana Fernández se suma como ayudante a la selección argentina",
-        "caption": "Indiana Fernández cerró su etapa en Banfield después de siete años y ahora se une al cuerpo técnico de la selección argentina femenina, dirigido por Germán Portanova. Su incorporación se da luego de que la FIFA aprobara la normativa de presencia obligatoria de mujeres en los cuerpos técnicos. La selección argentina femenina integrará el grupo C en el Mundial de Brasil 2027 junto con España, Australia y Malaui.",
-        "visual_subject": "Indiana Fernández",
-        "personas": [
-          "Indiana Fernández",
-          "Germán Portanova",
-          "Micaela Sandoval",
-          "Ezequiel Eche Vidal"
-        ],
-        "clubes": [
-          "Banfield",
-          "Huracán",
-          "UAI Urquiza"
-        ],
-        "competicion": [
-          "Torneo Clausura Femenino 2026",
-          "Mundial de Brasil 2027"
-        ],
-        "ciudad": [
-          "Río de Janeiro"
-        ]
-      }
-    },
-    "5e79f198f03e67500a1e0507": {
-      "at": 1797907715,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River Plate anuncia conferencia con Stefano Di Carlo",
-        "caption": "Stefano Di Carlo, Leonardo Ponzio y Enzo Francescoli serán los oradores en la conferencia de prensa de River Plate este martes. Se espera que se anuncie la continuidad de Ponzio como entrenador después de obtener el Torneo Clausura y el Trofeo de Campeones. La conferencia se llevará a cabo en el predio de Cantilo desde las 18.",
-        "visual_subject": "Stefano Di Carlo",
-        "personas": [
-          "Stefano Di Carlo",
-          "Leonardo Ponzio",
-          "Enzo Francescoli",
-          "Eduardo Coudet"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "6e5cd9afd4d9b71e8fdc7276": {
       "at": 1797907717,
       "provider": "cloudflare",
@@ -4871,6 +4826,53 @@
           "Futures League"
         ],
         "ciudad": []
+      }
+    },
+    "37d93ab2b49c66c3e20d210c": {
+      "at": 1798260090,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Perro intenta morder a árbitro en San Lorenzo-Independiente",
+        "caption": "Daniel Giménez sufrió el ataque de un perro llamado 220 durante el Torneo Apertura 2005. El árbitro había expulsado a dos jugadores del Ciclón y dio por terminado el partido después del incidente. Al día siguiente, el perro 'habló' en conferencia de prensa y dijo 'Le tiré a los tobillos'.",
+        "cover": "Perro ataca",
+        "visual_subject": "Daniel Giménez",
+        "personas": [
+          "Daniel Giménez",
+          "Gustavo Alfaro",
+          "Nicolás Frutos",
+          "Kun Agüero",
+          "Juan Fernández"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Independiente"
+        ],
+        "competicion": [
+          "Torneo Apertura 2005"
+        ],
+        "ciudad": []
+      }
+    },
+    "c313282393b38f0849d17e25": {
+      "at": 1798260092,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate mudará su base a Cantilo en 2027",
+        "caption": "Leonardo Ponzio confirmó que River Plate trasladará su centro de entrenamiento al predio de Cantilo a partir de enero de 2027. El antiguo River Camp de Ezeiza quedará destinado a las divisiones juveniles, infantiles y al fútbol femenino, mientras el nuevo Centro de Alto Rendimiento concentrará al plantel principal cerca del Monumental.",
+        "cover": "Cantilo 2027",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
