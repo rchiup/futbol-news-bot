@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 44,
-      "success": 16,
+      "attempts": 45,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -21,7 +21,8 @@
         3261,
         4505,
         4179,
-        3934
+        3934,
+        3435
       ],
       "quality": [
         100,
@@ -39,15 +40,16 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 55,
+      "attempts": 56,
       "success": 16,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         1491,
         1884,
@@ -86,7 +88,7 @@
       ],
       "rejections": 31,
       "last_error": "http_429",
-      "blocked_until_utc": 1798299455
+      "blocked_until_utc": 1798300503
     },
     "gemini": {
       "attempts": 16,
@@ -147,11 +149,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -190,10 +191,11 @@
         "rej",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798300503
     },
     "gemini": {
       "recent": [
@@ -243,7 +245,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -282,7 +283,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -379,28 +381,6 @@
     }
   },
   "cache": {
-    "a41f97997d5c6502323d912f": {
-      "at": 1797942242,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River compra 15% de Andrada y eleva su control al 80%",
-        "caption": "River anunció la compra de otro 15 % del pase de Tobías Andrada por USD 2,5 millones, elevando su participación al 80 %. El volante de 19 años disputó 20 partidos, anotó dos goles y dio dos asistencias en el último semestre. Stefano Di Carlo confirmó que el precio ya estaba fijado y que la medida busca blindar al jugador frente a intereses europeos. Con la operación, Vélez conserva solo el 20 % restante de los derechos.",
-        "visual_subject": "Tobías Andrada",
-        "personas": [
-          "Tobías Andrada",
-          "Stefano Di Carlo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Vélez Sarsfield"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Núñez"
-        ]
-      }
-    },
     "d7656d136199311c81b7fe28": {
       "at": 1797942596,
       "provider": "gemini",
@@ -4966,6 +4946,30 @@
         ],
         "competicion": "League Two",
         "ciudad": "Rotherham"
+      }
+    },
+    "328c086adc6a7421474dad3a": {
+      "at": 1798300365,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Garnacho quiere salir de Aston Villa",
+        "caption": "Alejandro Garnacho no ha estado en un equipo desde el 3 de noviembre y Unai Emery confirmó que quiere dejar el club. Su préstamo incluye una cláusula de obligación de compra condicional de alrededor de £42 millones, pero no tiene una cláusula para dejar el club antes de tiempo.",
+        "cover": "Sale Garnacho",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
