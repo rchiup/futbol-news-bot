@@ -55,7 +55,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 62,
+      "attempts": 63,
       "success": 19,
       "failures": 10,
       "latencies_ms": [
@@ -100,13 +100,13 @@
         100,
         100
       ],
-      "rejections": 33,
+      "rejections": 34,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798302076
     },
     "gemini": {
-      "attempts": 16,
-      "success": 7,
+      "attempts": 17,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         1006,
@@ -115,9 +115,11 @@
         1224,
         953,
         4095,
-        1022
+        1022,
+        1292
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -163,11 +165,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -206,7 +207,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -217,7 +219,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "err",
@@ -252,9 +253,10 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -395,27 +397,6 @@
     }
   },
   "cache": {
-    "0aa7afdc8fcb9504979d6c29": {
-      "at": 1797951686,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Lamine Yamal se recupera en Dubai con la camiseta de Boca Juniors",
-        "caption": "Lamine Yamal se recupera de una lesión en el isquiotibial en Dubai y se muestra con la camiseta de Boca Juniors. La imagen fue difundida por ESPN mientras Lamine Yamal avanza en su recuperación con el Barcelona. No hay negociación ni traspaso: es solo una prenda de vacaciones durante su rehabilitación.",
-        "visual_subject": "Lamine Yamal",
-        "personas": [
-          "Lamine Yamal"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Dubai"
-        ]
-      }
-    },
     "3c0d3ab732e289e6bafabb41": {
       "at": 1797954929,
       "provider": "openrouter",
@@ -5013,6 +4994,25 @@
           "Portimão",
           "Estambul"
         ]
+      }
+    },
+    "02cb13ef6a2f4a209defa309": {
+      "at": 1798309294,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Brighton aplastó 4-0 a Fulham y se acomoda como escolta",
+        "caption": "Brighton goleó de visitante en el Craven Cottage y alcanzó la segunda posición en la Premier League. El equipo quedó como único perseguidor del Arsenal tras una actuación contundente.",
+        "cover": "Brighton goleó",
+        "visual_subject": "Brighton",
+        "personas": [],
+        "clubes": [
+          "Brighton",
+          "Fulham",
+          "Arsenal"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
       }
     }
   }
