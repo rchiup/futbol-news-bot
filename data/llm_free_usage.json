@@ -39,9 +39,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 46,
+      "attempts": 48,
       "success": 14,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1491,
         1884,
@@ -74,20 +74,24 @@
         100,
         70
       ],
-      "rejections": 28,
+      "rejections": 29,
       "last_error": "http_429",
-      "blocked_until_utc": 1798295249
+      "blocked_until_utc": 1798295600
     },
     "gemini": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 9,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1006,
         987,
-        864
+        864,
+        1224,
+        953
       ],
       "quality": [
+        100,
+        100,
         100,
         100,
         100
@@ -128,13 +132,11 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -170,19 +172,19 @@
         "ok",
         "ok",
         "rej",
+        "rej",
+        "err",
         "rej",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798295249
+      "consecutive_errors": 2,
+      "open_until_utc": 1798295600
     },
     "gemini": {
       "recent": [
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "err",
         "err",
         "err",
@@ -217,7 +219,9 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -360,42 +364,6 @@
     }
   },
   "cache": {
-    "f6611a2c730455789f16f1e6": {
-      "at": 1797930906,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nueve campeones en tres años",
-        "caption": "El fútbol argentino ha tenido nueve campeones en tres años, según Olé Argentina. Esto se debe a la variedad de competencias que permiten a diferentes equipos alcanzar la gloria. En las últimas temporadas, varios equipos han logrado títulos, demostrando que no siempre ganan los mismos.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "e15bf91f4464ca76777495d2": {
-      "at": 1797932360,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jason Cundy arremete contra Chelsea tras derrota 2-0 ante Aston Villa",
-        "caption": "Jason Cundy, exjugador del Chelsea, explotó en la Sports Bar tras la derrota 2-0 del conjunto ante Aston Villa. El exdefensor denunció que los Blues fueron ‘bulldiezados’ y ‘blandos’, tras los dos goles de primera mitad de Alysson. Aun con Villa a diez hombres por la segunda amarilla a Joao Gomes, el Chelsea no logró reaccionar y cayó al décimo puesto. El discurso de Cundy avivó la bronca de la hinchada y reavivó el debate sobre la falta de agresividad del plantel.",
-        "visual_subject": "Jason Cundy",
-        "personas": [
-          "Jason Cundy",
-          "Alysson",
-          "João Gomes",
-          "Jamie O’Hara"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "London"
-      }
-    },
     "04fea18cb54dc7d96b955f7d": {
       "at": 1797932500,
       "provider": "cloudflare",
@@ -4916,6 +4884,83 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a40eacd9e9a87575095d7fe7": {
+      "at": 1798295360,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River y Boca ya conocen su camino en el Torneo Apertura 2027",
+        "caption": "River debuta como local ante Gimnasia de La Plata, mientras que Boca visita a Estudiantes en el inicio del campeonato. El certamen comenzará el 24 de enero y definirá el recorrido inicial de ambos equipos en la temporada.",
+        "cover": "Torneo Apertura 2027",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca",
+          "Gimnasia de La Plata",
+          "Estudiantes",
+          "Belgrano",
+          "Huracán",
+          "Deportivo Riestra",
+          "Defensa y Justicia",
+          "Central Córdoba",
+          "Central",
+          "Banfield",
+          "Unión",
+          "Talleres",
+          "San Lorenzo",
+          "Barracas Central",
+          "Sarmiento",
+          "Atlético Tucumán",
+          "Newell’s"
+        ],
+        "competicion": [
+          "Torneo Apertura 2027",
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "Buenos Aires",
+          "La Plata",
+          "Córdoba",
+          "Santiago del Estero",
+          "Rosario",
+          "Santa Fe",
+          "Junín",
+          "Tucumán"
+        ]
+      }
+    },
+    "08bc28bcfdc511c63493aeb8": {
+      "at": 1798295361,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Alejandro Balde prioriza su salida de Barcelona hacia la Premier League",
+        "caption": "Alejandro Balde busca una oportunidad en Inglaterra tras sumar pocos minutos en el inicio de la temporada con Barcelona. Según reportes, el lateral prefiere un destino en la Premier League por encima de Italia, mientras su agente Jorge Mendes explora opciones de préstamo o venta definitiva.",
+        "cover": "Alejandro Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Jorge Mendes",
+          "Andoni Iraola",
+          "Ronald Araujo",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "FC Barcelona",
+          "Liverpool",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Barcelona",
+          "Liverpool",
+          "Manchester"
+        ]
       }
     }
   }
