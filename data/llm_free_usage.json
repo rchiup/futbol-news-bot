@@ -19,8 +19,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
-      "success": 8,
+      "attempts": 17,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         1491,
@@ -30,7 +30,8 @@
         864,
         890,
         1405,
-        707
+        707,
+        1965
       ],
       "quality": [
         100,
@@ -40,7 +41,8 @@
         70,
         70,
         70,
-        70
+        70,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -103,7 +105,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -134,7 +135,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -323,22 +325,6 @@
     }
   },
   "cache": {
-    "96e2a69f26e24c204b8fad21": {
-      "at": 1797907737,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Copa Libertadores 2027 define bombos",
-        "caption": "La Copa Libertadores 2027 divide a los 28 equipos en cuatro copones para el sorteo de marzo. Los equipos ya clasificados esperan el resultado de las fases preliminares. El sorteo definirá los grupos de la competencia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Libertadores 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "2b1232b98e97d1a9a380994b": {
       "at": 1797907870,
       "provider": "cloudflare",
@@ -4852,6 +4838,36 @@
           20,
           30,
           45
+        ]
+      }
+    },
+    "d7274784149a1df1e1839b4f": {
+      "at": 1798267016,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Iraola bajo fuego: Liverpool corre menos pero sprinta más",
+        "caption": "Andoni Iraola explicó que Liverpool lidera la Premier en sprints pero está último en distancia total recorrida. El técnico señaló que su presión híbrida obliga a los jugadores a hacer saltos verticales intensos, reduciendo los recorridos pero aumentando los sprintes. A los 16 partidos, la estrategia ha generado debate entre la hinchada y analistas que cuestionan si el estilo sacrifica el control del juego.",
+        "cover": "Menos distancia",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Florian Wirtz",
+          "Ronald Araujo",
+          "James Maddison"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Manchester City",
+          "Barcelona",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
         ]
       }
     }
