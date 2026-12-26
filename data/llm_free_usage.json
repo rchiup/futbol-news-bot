@@ -11,13 +11,15 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1491
+        1491,
+        1884
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 2,
@@ -36,11 +38,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -79,7 +80,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -266,32 +268,6 @@
     }
   },
   "cache": {
-    "1df7127506fdd2ee0efc8995": {
-      "at": 1797907382,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Mauro Icardi fue ofrecido a Independiente para el próximo mercado",
-        "caption": "El delantero Mauro Icardi, actualmente agente libre tras finalizar su vínculo con Galatasaray, fue ofrecido a Independiente. La gestión fue reportada por los periodistas Cristian Pagliaro y Damián Iribarren en un contexto de renovación institucional. La llegada del punta de 33 años presenta obstáculos económicos significativos para el club de Avellaneda. Independiente busca refuerzos bajo la nueva gestión de Luciano Nakis y el flamante DT Gustavo Álvarez, enfocándose exclusivamente en el ámbito local tras no clasificar a copas internacionales.",
-        "visual_subject": "Mauro Icardi",
-        "personas": [
-          "Mauro Icardi",
-          "Luciano Nakis",
-          "Gustavo Álvarez",
-          "Sergio Agüero",
-          "Nicolás Tagliafico",
-          "Cristian Pagliaro",
-          "Damián Iribarren"
-        ],
-        "clubes": [
-          "Independiente",
-          "Galatasaray",
-          "River Plate"
-        ],
-        "competicion": "Liga Profesional de Fútbol",
-        "ciudad": "Avellaneda"
-      }
-    },
     "59ba3750953ade7f8b6272f7": {
       "at": 1797907389,
       "provider": "cloudflare",
@@ -4847,6 +4823,25 @@
         "ciudad": [
           "París"
         ]
+      }
+    },
+    "476148b04c9156b50a99d013": {
+      "at": 1798245952,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barros Schelotto decidirá si incorpora a los retornos de cesiones",
+        "caption": "Barros Schelotto, nuevo DT de Racing, asumirá este lunes y evaluará a los jugadores que vuelven de cesiones. El futuro de varios de esos futbolistas sigue incierto, lo que genera dudas entre la hinchada.",
+        "cover": "Retornos de cesiones",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
