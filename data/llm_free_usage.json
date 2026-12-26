@@ -2,7 +2,7 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
+      "attempts": 34,
       "success": 11,
       "failures": 0,
       "latencies_ms": [
@@ -31,12 +31,12 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
-      "success": 12,
+      "attempts": 42,
+      "success": 13,
       "failures": 3,
       "latencies_ms": [
         1491,
@@ -50,7 +50,8 @@
         1965,
         1501,
         1977,
-        1671
+        1671,
+        1173
       ],
       "quality": [
         100,
@@ -63,6 +64,7 @@
         70,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -120,11 +122,10 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -163,10 +164,11 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798289866
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -224,7 +226,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -254,6 +255,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -352,25 +354,6 @@
     }
   },
   "cache": {
-    "e3ff143b34aa3f4c48a74966": {
-      "at": 1797927864,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Juventus frena a Roma y arruina sus aspiraciones al top‑four",
-        "caption": "Juventus superó a la Roma en la última jornada y le cerró la puerta a los puestos de Champions. Con la derrota, la escuadra capitalina quedó fuera de la lucha por el top‑four, pese a haber necesitaba tres puntos para mantenerse viva. El triunfo también refuerza la posición de la Juventus en la tabla, que ahora apunta a consolidarse entre los primeros.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Juventus",
-          "Roma"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "901557f885b4222d7a082568": {
       "at": 1797929860,
       "provider": "cloudflare",
@@ -4898,6 +4881,25 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "a8f1aed298784fd18570418b": {
+      "at": 1798289990,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mauro Arambarri abandona River y regresa al fútbol español",
+        "caption": "Mauro Arambarri dejó River Plate tras solo ocho partidos oficiales y una titularidad, en una estadía de apenas seis meses. El mediocampista uruguayo no se incorporará a la pretemporada y volverá a jugar en España, según informó Perfil Deportes.",
+        "cover": "Arambarri se va",
+        "visual_subject": "Mauro Arambarri",
+        "personas": [
+          "Mauro Arambarri"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
