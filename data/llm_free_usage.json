@@ -2,28 +2,34 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 4,
+      "attempts": 27,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3517,
         3321,
         4902,
-        2556
+        2556,
+        3526,
+        3651,
+        2868
       ],
       "quality": [
         100,
         100,
         100,
+        100,
+        85,
+        85,
         100
       ],
       "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
+      "attempts": 37,
       "success": 12,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1491,
         1884,
@@ -52,9 +58,9 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "http_429",
-      "blocked_until_utc": 1798284727
+      "blocked_until_utc": 1798285337
     },
     "gemini": {
       "attempts": 3,
@@ -102,12 +108,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -144,11 +148,13 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "err",
         "rej",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798284727
+      "consecutive_errors": 2,
+      "open_until_utc": 1798285337
     },
     "gemini": {
       "recent": [
@@ -198,9 +204,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -237,7 +240,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,69 +340,6 @@
     }
   },
   "cache": {
-    "c1e6ce33d85beccec4f5a736": {
-      "at": 1797908842,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Angelici volvió a la Bombonera y habló de Riquelme",
-        "caption": "Daniel Angelici regresó al estadio de Boca después de tres años para la despedida de Tevez. Comentó sobre los títulos del equipo de Riquelme y le dejó un mensaje a los hinchas. Angelici destacó los logros del equipo actual.",
-        "visual_subject": "Daniel Angelici",
-        "personas": [
-          "Daniel Angelici",
-          "Riquelme",
-          "Tevez"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "69e62257020d2bdd5ea6b2b4": {
-      "at": 1797911867,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Klay Thompson alcanza 3000 triples",
-        "caption": "Klay Thompson anotó su triple 3000 en carrera el lunes por la noche, uniéndose a Stephen Curry y James Harden en la lista de jugadores con 3000 triples. Thompson logró este hito con los Warriors. Es el tercer jugador en la historia de la NBA en alcanzar esta cifra.",
-        "visual_subject": "Klay Thompson",
-        "personas": [
-          "Klay Thompson",
-          "Stephen Curry",
-          "James Harden"
-        ],
-        "clubes": [
-          "Warriors",
-          "Cavs"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
-    "715467e6ce2d7fdcf55f3799": {
-      "at": 1797912974,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "De Felippe se queja por su despido de Talleres",
-        "caption": "De Felippe lamentó su salida abrupta de Talleres a cuatro meses de asumir. Agradeció el apoyo de los hinchas, pero criticó a Kudelka diciendo que no aceptaría un cargo si ya hay un DT. De Felippe había reemplazado a Jorge Sampaoli en el club.",
-        "visual_subject": "De Felippe",
-        "personas": [
-          "De Felippe",
-          "Kudelka",
-          "Jorge Sampaoli"
-        ],
-        "clubes": [
-          "Talleres"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8f6c46e69cd47542b2333bee": {
       "at": 1797915731,
       "provider": "cloudflare",
@@ -4879,6 +4822,73 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "a379e13c7eff5332251ecbd0": {
+      "at": 1798284819,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mostaza Merlo recuerda título de Racing",
+        "caption": "Mostaza Merlo, entrenador del equipo de Racing que cortó una racha de 35 años sin salir campeón, recuerda aquel momento histórico. A 25 años del título, Merlo mantiene frescos los momentos trascendentales de aquella campaña. Identificado con un momento de inflexión en la vida de Racing Club, Merlo se alista para nuevas evocaciones y repasar imágenes felices de aquella campaña.",
+        "cover": "25 años",
+        "visual_subject": "Reinaldo Carlos Merlo",
+        "personas": [
+          "Reinaldo Carlos Merlo"
+        ],
+        "clubes": [
+          "Racing Club",
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d5e18a7b4dab1fefddab48b5": {
+      "at": 1798284823,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Joe Gomez podría dejar Liverpool",
+        "caption": "Joe Gomez, defensor de Liverpool, podría dejar el club en enero si llega una buena oferta. Sus conversaciones para renovar contrato han llegado a un punto muerto y el jugador está dispuesto a dejar el club como agente libre en junio de 2027. El periodista Nicolo Schira informó que Liverpool aceptará una oferta por Gomez en enero si es lo suficientemente buena.",
+        "cover": "En enero",
+        "visual_subject": "Joe Gomez",
+        "personas": [
+          "Joe Gomez",
+          "Nicolo Schira",
+          "Michael Owen"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "bb6045e5ee955fd314f8be66": {
+      "at": 1798284826,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Aston Villa y Leeds empatan 2-2",
+        "caption": "Aston Villa y Leeds igualaron 2-2 en Villa Park. Ambos equipos llegaban con buena forma, Leeds con solo una derrota en siete partidos y Villa con seis encuentros sin perder.",
+        "cover": "2-2",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Aston Villa",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Villa Park"
+        ]
       }
     }
   }
