@@ -45,8 +45,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 15,
+      "attempts": 55,
+      "success": 16,
       "failures": 8,
       "latencies_ms": [
         1491,
@@ -63,7 +63,8 @@
         1671,
         1173,
         1435,
-        1252
+        1252,
+        1467
       ],
       "quality": [
         100,
@@ -80,7 +81,8 @@
         100,
         100,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 31,
       "last_error": "http_429",
@@ -145,12 +147,11 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -188,10 +189,11 @@
         "err",
         "rej",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798299455
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -377,22 +379,6 @@
     }
   },
   "cache": {
-    "663d63832c136dea3485900e": {
-      "at": 1797941157,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "FIFA sanciona a Boyacá Chicó con 24 puntos por arreglo",
-        "caption": "Boyacá Chicó recibió una sanción de la FIFA que incluye una multa y la pérdida de 24 puntos en la tabla. El club había descendido en octubre y ahora ve comprometida su vuelta a la Primera. Según Olé Argentina, la medida complica seriamente sus aspiraciones de regresar a la máxima categoría. La sanción abre la puerta a posibles recursos, pero el club ya enfrenta un duro escenario.",
-        "visual_subject": "Boyacá Chicó",
-        "personas": [],
-        "clubes": [
-          "Boyacá Chicó"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a41f97997d5c6502323d912f": {
       "at": 1797942242,
       "provider": "groq",
@@ -4962,6 +4948,24 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "d6b03770e8a3ddfd810cd84c": {
+      "at": 1798300040,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rotherham suspende el partido tras fan hospitalizado",
+        "caption": "A los 20 minutos de juego, la contienda entre Rotherham United y Rochdale se detuvo porque un hincha necesitó atención médica y fue trasladado al hospital. Ambos planteles abandonaron la cancha y se anunció un calentamiento de 15 minutos antes de reanudar el encuentro, según informó talkSPORT.",
+        "cover": "Fan hospitalizado",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Rotherham United",
+          "Rochdale"
+        ],
+        "competicion": "League Two",
+        "ciudad": "Rotherham"
       }
     }
   }
