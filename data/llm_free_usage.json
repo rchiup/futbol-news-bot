@@ -2,15 +2,17 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 3,
+      "attempts": 13,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3517,
         3321,
-        4902
+        4902,
+        2556
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -19,7 +21,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
+      "attempts": 24,
       "success": 11,
       "failures": 0,
       "latencies_ms": [
@@ -48,7 +50,7 @@
         85,
         100
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -97,12 +99,11 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -140,7 +141,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -204,7 +206,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -232,7 +233,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -329,33 +331,6 @@
     }
   },
   "cache": {
-    "22467ddd7fe05f98ed50971e": {
-      "at": 1797907882,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City espera veredicto en enero",
-        "caption": "El abogado de Manchester City, David Pannick, confirmó que la audiencia de apelación contra la sentencia de mala conducta financiera ha terminado. La Premier League publicará la decisión dentro de 30 días, aunque el período de Navidad podría retrasar el anuncio. Manchester City fue declarado culpable de operar un esquema de financiamiento encubierto para inflar ingresos por patrocinio y evitar violar reglas de la Premier League y la UEFA.",
-        "visual_subject": "David Pannick",
-        "personas": [
-          "David Pannick",
-          "Khaldoon al-Mubarak",
-          "Ferran Soriano",
-          "Simon Pearce",
-          "Sheikh Mansour"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League",
-          "UEFA"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "90fad66f69be2b558a3a7f8c": {
       "at": 1797908699,
       "provider": "cloudflare",
@@ -4885,6 +4860,25 @@
         "competicion": [
           "World Cup 2026"
         ],
+        "ciudad": []
+      }
+    },
+    "51abf7724121e38e64f0a4ab": {
+      "at": 1798274708,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool busca reemplazar a Salah",
+        "caption": "El club tiene varias opciones para el lado izquierdo, pero necesita un reemplazo a largo plazo para Mohamed Salah en el lado derecho. Según ESPN, se analiza a varios jugadores para ocupar ese lugar.",
+        "cover": "Salah",
+        "visual_subject": "Mohamed Salah",
+        "personas": [
+          "Mohamed Salah"
+        ],
+        "clubes": [
+          "Liverpool"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
