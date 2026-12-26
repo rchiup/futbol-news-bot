@@ -68,7 +68,9 @@ class Narrative(unittest.TestCase):
         from unittest.mock import Mock
         import os,json
         opts=n.drafts(row(),"youtube")
-        with TemporaryDirectory() as d, patch.object(n.free_llm,"USAGE",Path(d)/"log.json"), patch.dict(os.environ,{"GROQ_API_KEY":"mock","FREE_LLM_ORDER":"groq"}), patch.object(n.requests,"post") as post, patch.object(n,"_calls",0):
+        # state() binds the live quota file at import, so a real Groq cooldown would
+        # empty ranked(), fail this test and stop the live bot.
+        with TemporaryDirectory() as d, patch.object(n.free_llm,"USAGE",Path(d)/"log.json"), patch.object(n.free_llm,"ranked",return_value=["groq"]), patch.dict(os.environ,{"GROQ_API_KEY":"mock","FREE_LLM_ORDER":"groq"}), patch.object(n.requests,"post") as post, patch.object(n,"_calls",0):
             answer=Mock()
             post.return_value=answer
             answer.json.return_value={"choices":[{"message":{"content":json.dumps({k:[91]*8 for k in opts})}}]}
