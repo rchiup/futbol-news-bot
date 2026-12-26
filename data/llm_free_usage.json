@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 74,
-      "success": 25,
+      "attempts": 75,
+      "success": 26,
       "failures": 14,
       "latencies_ms": [
         1491,
@@ -95,7 +95,8 @@
         1503,
         1985,
         1297,
-        1394
+        1394,
+        1648
       ],
       "quality": [
         100,
@@ -121,6 +122,7 @@
         100,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -195,7 +197,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -234,6 +235,7 @@
         "rej",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -423,26 +425,6 @@
     }
   },
   "cache": {
-    "cdf078412f34e161bf740942": {
-      "at": 1797984791,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River Plate abandona el predio de Ezeiza para mudarse a Cantilo",
-        "caption": "River Plate dejará de entrenarse en Ezeiza a partir de 2027 para trasladar sus actividades al nuevo predio ubicado en Cantilo, a pasos del Monumental. El club destinará las instalaciones actuales a otros proyectos institucionales. La dirigencia busca centralizar la logística del plantel profesional cerca de su estadio principal.",
-        "visual_subject": "River Plate",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "480fc85c0a1b65d85501c34b": {
       "at": 1797984794,
       "provider": "gemini",
@@ -5084,6 +5066,32 @@
           "River Plate"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "9dcf2486f6912b1a828290a3": {
+      "at": 1798319990,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Iraola culpa al árbitro England de errores que permitieron el 1-1",
+        "caption": "Andoni Iraola dijo que el árbitro Darren England cometió varios errores que favorecieron el gol de John Egan y el empate 1-1 de Hull contra Liverpool. El DT también criticó la regla que obliga a los jugadores a abandonar la cancha por un minuto, que según él dejó a Liverpool con diez hombres y costó el punto.",
+        "cover": "Error árbitro",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Darren England",
+          "John Egan",
+          "Joe Gomez",
+          "Jamie Carragher"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
