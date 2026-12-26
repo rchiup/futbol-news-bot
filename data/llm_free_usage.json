@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 13,
+      "attempts": 40,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -18,7 +18,8 @@
         2381,
         2705,
         2917,
-        3261
+        3261,
+        4505
       ],
       "quality": [
         100,
@@ -27,6 +28,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -81,9 +83,9 @@
       "blocked_until_utc": 1798298588
     },
     "gemini": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 7,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         1006,
         987,
@@ -103,17 +105,18 @@
         100
       ],
       "rejections": 6,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 1798272613
+      "last_error": "http_429",
+      "blocked_until_utc": 1798319489
     },
     "nvidia": {
       "attempts": 1,
@@ -138,7 +141,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -195,7 +198,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "err",
@@ -225,6 +227,53 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
+        "ok",
+        "err"
+      ],
+      "consecutive_errors": 1,
+      "open_until_utc": 0
+    },
+    "cloudflare": {
+      "recent": [
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
         "rej",
         "rej",
         "ok"
@@ -232,55 +281,8 @@
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
-    "cloudflare": {
-      "recent": [
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej"
-      ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
-    },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -314,6 +316,7 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
@@ -321,8 +324,8 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 9,
-      "open_until_utc": 1798272613
+      "consecutive_errors": 10,
+      "open_until_utc": 1798319489
     },
     "nvidia": {
       "recent": [
@@ -370,35 +373,6 @@
     }
   },
   "cache": {
-    "de9b6a5985bc5e6acbe289b2": {
-      "at": 1797937905,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Scholes pide a Man Utd fichar a Lewandowski",
-        "caption": "Paul Scholes urgió a Manchester United a fichar al delantero Robert Lewandowski en enero. Nicky Butt predijo que el equipo descenderá si no suma cuatro puntos en los próximos dos partidos. Scholes sugirió que Man Utd podría contratar a Lewandowski a préstamo para mejorar su situación en la Premier League.",
-        "visual_subject": "Paul Scholes",
-        "personas": [
-          "Paul Scholes",
-          "Robert Lewandowski",
-          "Nicky Butt",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Bayern Munich",
-          "FC Barcelona",
-          "Chicago Fire",
-          "Nottingham Forest",
-          "Sunderland",
-          "Newcastle"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "d904e0947478e3c5f40268bb": {
       "at": 1797941059,
       "provider": "gemini",
@@ -4950,6 +4924,41 @@
         "clubes": [],
         "competicion": "Deportista francés del año",
         "ciudad": "París"
+      }
+    },
+    "60d3c1b7669e8970f0636615": {
+      "at": 1798297894,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal cuestionado por interés en Robert Fernandez",
+        "caption": "El equipo londinense está monitoreando al delantero de Espanyol, quien también es objetivo de Hull City y Everton. Arsenal ya cuenta con Viktor Gyokeres y Kai Havertz, y se cuestiona la necesidad de fichar a un jugador con 30 goles en 107 partidos. El club debería priorizar la búsqueda de un jugador de mayor calidad para reforzar su ataque.",
+        "cover": "Interés en Fernandez",
+        "visual_subject": "Robert Fernandez",
+        "personas": [
+          "Robert Fernandez",
+          "Mikel Arteta",
+          "Ian Wright",
+          "Marcel Schafer",
+          "David Ornstein",
+          "Guillem Balague",
+          "David Moyes",
+          "Andrea Berta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Hull City",
+          "Everton",
+          "Manchester United",
+          "Espanyol",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
