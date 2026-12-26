@@ -55,8 +55,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 64,
-      "success": 20,
+      "attempts": 65,
+      "success": 21,
       "failures": 10,
       "latencies_ms": [
         1491,
@@ -78,7 +78,8 @@
         1904,
         1477,
         2049,
-        1553
+        1553,
+        1732
       ],
       "quality": [
         100,
@@ -100,7 +101,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 34,
       "last_error": "content_rejected",
@@ -174,7 +176,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -210,6 +211,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -399,26 +401,6 @@
     }
   },
   "cache": {
-    "a2d5d976fa8eb70d2b6bfde8": {
-      "at": 1797955073,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Gimnasia CR sigue en racha y Ferro sorprende a Boca",
-        "caption": "Gimnasia CR sigue en racha de manera destacada y mantiene la serie de victorias en la Liga Nacional, mostrando consistencia. En la jornada de doble acción, Ferro sorprendió a Boca. La racha de Gimnasia lo mantiene en la Liga Nacional, mientras Ferro busca consolidar la sorpresa.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Gimnasia CR",
-          "Ferro",
-          "Boca"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": []
-      }
-    },
     "bd67b8989cee55c2b3761580": {
       "at": 1797958911,
       "provider": "groq",
@@ -5020,6 +5002,33 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "b98db2ab8a72cc2d52faf785": {
+      "at": 1798310826,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bayern apunta a Rashford y United se niega a ceder",
+        "caption": "Bayern Munich ha señalado a Marcus Rashford como objetivo de un préstamo de enero, según informa talkSPORT. United no ha recibido ninguna oferta formal y, según el medio, sólo aceptaría la salida si asegura un reemplazo permanente. El delantero, que lleva una temporada irregular y una lesión de cadera, sería la tercera cesión del inglés en tres campañas.",
+        "cover": "Bayern apunta",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Vincent Kompany"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Manchester United",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Munich",
+          "Manchester"
+        ]
       }
     }
   }
