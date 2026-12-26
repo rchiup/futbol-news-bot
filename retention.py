@@ -72,6 +72,8 @@ def trim(sentences):
 def opening(item, sentences):
     """Start on the title's promise without saying the same thing twice."""
     title, first = headline(item), sentences[0]
+    if key_facts.social_dispute(item):
+        return sentences
     if not 4 <= len(title.split()) <= 13 or re.search(r"[?…]|\.\.\.", title) or SENSITIVE.search(title + " " + first):
         return sentences
     if QUALIFIER.search(first) and not QUALIFIER.search(title):
@@ -128,6 +130,8 @@ def cover_error(cover, title, caption):
         return "length"
     if any(w not in copy for w in words):
         return "not_in_copy"
+    if "polemica" in words:
+        return "too_vague"
     if len(words) == 1 and not words[0].isdigit() and len(words[0]) < 4:
         return "too_vague"
     # Three words cannot carry "podría" or "según", so rumors and sober stories use the name.

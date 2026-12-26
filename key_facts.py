@@ -56,10 +56,45 @@ def evidence(text, kind, pattern):
     return measures(text)
 
 
+def social_dispute(row):
+    raw = plain(" ".join(str(row.get(k) or "") for k in ("title", "description", "headline")))
+    return bool(re.search(r"\b(?:posteos?|publicacion(?:es)?|fotos?|instagram|tuit|tweet|redes sociales)\b", raw)
+                and re.search(r"\b(?:polemica|criticas|criticaron|repudio|cuestionaron|indignacion)\b", raw))
+
+
+def reaction_error(row, source, presented):
+    """A reaction needs a concrete reason and, if promised, a named response."""
+    if not social_dispute(row):
+        return ""
+    if re.search(r"\b(?:musulman\w*|islam\w*|religio\w*|haram)\b", presented) and not re.search(
+            r"\b(?:musulman\w*|islam\w*|religio\w*|haram|muslim\w*)\b", source):
+        return "unsupported_religious_context"
+    if not row.get("article_context") and not row.get("supporting_source"):
+        return "missing_reaction_source"
+    # Don't accept 'por la foto' or 'por su publicación' as an explanation.
+    reason = re.sub(r"\bpor (?:subir|compartir|publicar|mostrar|postear) (?:una? |la |el |su )?(?:foto|posteo|imagen|publicacion)\b", "", presented)
+    if not re.search(r"\b(?:por (?:\w+(?:ar|er|ir)|ser|haber)|porque|por que|le reprocharon que|le cuestionaron que|al considerar que)\b", reason):
+        return "missing_criticism_reason"
+    if re.search(r"\b(?:musulman\w*|islam\w*|religio\w*|haram|muslim\w*)\b", source) and not re.search(
+            r"\b(?:musulman\w*|islam\w*|religio\w*|haram)\b", presented):
+        return "missing_criticism_reason"
+    if re.search(r"\b(?:la banca de|defendio|respaldo|respaldarlo|salio a bancar|defensa de)\b", source):
+        copy = str(row.get("caption") or "") + " " + str(row.get("headline") or "")
+        names = re.findall(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñü]{2,}(?: [A-ZÁÉÍÓÚÑ][a-záéíóúñü]{2,})?", copy)
+        # The speaker must occur in the reporting and in the actual cut.
+        if not any(plain(n) in source and plain(n) in presented and re.search(
+                r"\b" + re.escape(plain(n)) + r"\b(?:, [^,.]{2,60},)? (?:le |lo |la |tambien |se )*(?:respondio|comento|escribio|defendio|banco|respaldo|dejo|publico|dijo|contesto|reacciono)\b", presented)
+                for n in names):
+            return "missing_named_response"
+        if not re.search(r"\b(?:respondio|comento|escribio|dejo|dijo|contesto|reacciono)\b[^.!?]{4,}|[«“\"][^»”\"]{3,}", presented):
+            return "missing_response_detail"
+    return ""
+
+
 def missing_source(row):
     kind, pattern = requirements(str(row.get("title") or ""))
     raw = plain(" ".join(str(row.get(k) or "") for k in ("title","description","article_context")))
-    return bool(kind and not evidence(raw, kind, pattern))
+    return (social_dispute(row) and not row.get("article_context") and not row.get("supporting_source")) or bool(kind and not evidence(raw, kind, pattern))
 
 
 def error(row, excerpt=None):
@@ -69,6 +104,9 @@ def error(row, excerpt=None):
         str(row.get(k) or "") for k in ("title","headline","caption","description","article_context"))
     source = plain(" ".join((title,description,context)))
     presented = plain(excerpt if excerpt is not None else headline + ". " + caption)
+    problem = reaction_error(row, source, presented)
+    if problem:
+        return problem
     first = re.split(r"(?<=[.!?])\s+", caption.strip(), 1)[0]
     lead = plain(excerpt if excerpt is not None else headline + ". " + first)
     promises = [title, headline]

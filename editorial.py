@@ -661,6 +661,11 @@ def enrich_article(item: dict, session=requests) -> None:
         article = re.search(r"<article\b[^>]*>(.*?)</article>", html, re.I | re.S)
         content = article.group(1) if article else html
         content = re.sub(r"<(nav|aside|footer|script|style)\b[^>]*>.*?</\1>", " ", content, flags=re.I | re.S)
+        # A link is a review candidate, never a license to download the photo.
+        if key_facts.social_dispute(item) and article:
+            posts = re.findall(r'https://(?:www\.)?instagram\.com/((?:p|reel)/[A-Za-z0-9_-]{5,30})(?=[/?#"\'\s])', unescape(content))
+            if posts:
+                item["instagram_review_links"] = list(dict.fromkeys("https://www.instagram.com/" + post + "/" for post in posts))[:3]
         parser.feed(content)
         paragraphs = "\n".join(dict.fromkeys(parser.parts))
         item["article_context"] = (body if len(body) >= 180 else paragraphs or body)[:6500]
@@ -683,6 +688,7 @@ def ai_messages(item: dict) -> list[dict]:
         "Prioriza un hecho que divida opiniones entre hinchas: decisiones cuestionadas, contradicciones comprobables, declaraciones cruzadas, resultados humillantes cuando el marcador lo justifique, o consecuencias deportivas fuertes. Abre directamente con el conflicto y el protagonista, nunca con introducciones. "
         "Nunca traduzcas nombres propios de personas. Conserva exactamente Alexander Zverev, Arthur Fery y cualquier nombre de la fuente. En torneos por equipos distingue el resultado individual del resultado colectivo; si el jugador ganó, no digas que perdió. "
         "CERTEZA Y TIEMPO: conserva el grado de certeza de la fuente. A un paso de clasificar NO es clasificado. Podría ser titular NO es será titular. Un traspaso del verano pasado no es un fichaje actual; enfoca la noticia en el rendimiento actual. "
+        "Si hubo críticas a un post, abre con quién recibió críticas y por qué exactamente. Di qué mostró, quién respondió con nombre propio y qué escribió o hizo. Nada de 'un ex' o 'reaviva la tensión'. Si falta el motivo, no inventes. "
         "HEADLINE: 6 a 12 palabras, máximo 75 caracteres. Oración completa con sujeto + verbo + dato clave, como titular de diario. "
         "Incluye nombre y apellido o club. Nada telegráfico ('Pep rechaza selección italiana' está MAL; "
         "'Guardiola descarta dirigir a Italia, pero no cierra la puerta' está BIEN). Sin mayúsculas sostenidas, sin emojis, sin signos de exclamación.\n"

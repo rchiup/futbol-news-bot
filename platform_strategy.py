@@ -26,6 +26,8 @@ def facts(item):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean(item.get("caption"))) if s.strip()]
 
 def debate_question(item):
+    if key_facts.social_dispute(item):
+        return ""
     text=headline(item)+" "+clean(item.get("caption"))
     if SENSITIVE.search(text) or re.search(r"¿[^?]+\?",text):
         return ""
@@ -47,8 +49,6 @@ def debate_question(item):
         return "¿La responsabilidad es del entrenador o de la dirigencia?"
     if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó]|golead\w*|elimin\w*)\b",headline(item),re.I):
         return "¿Mérito del rival o fracaso propio?"
-    if re.search(r"\b(?:critica\w*|cuestiona\w*|rechaza\w*|polem\w*|polém\w*)\b",headline(item),re.I):
-        return "¿Tiene razón o se equivoca en su postura?"
     return ""
 
 def variant(item):
@@ -143,6 +143,8 @@ def hot_hook(item):
     if item.get("archive_era"):
         return item.get("archive_question","")
     h = headline(item)
+    if key_facts.social_dispute(item):
+        return ""
     text = h + " " + clean(item.get("caption"))
     if SENSITIVE.search(text) or re.search(
             r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|suspensi[oó]n|sanci[oó]n|enferm\w*|salud|investig\w*|victima|víctima|por ser mujer|discrimin\w*|machis\w*|desigualdad)\b", text, re.I):
