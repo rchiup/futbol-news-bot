@@ -53,8 +53,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 58,
-      "success": 17,
+      "attempts": 59,
+      "success": 18,
       "failures": 10,
       "latencies_ms": [
         1491,
@@ -73,7 +73,8 @@
         1435,
         1252,
         1467,
-        1904
+        1904,
+        1477
       ],
       "quality": [
         100,
@@ -91,6 +92,7 @@
         100,
         70,
         70,
+        100,
         100,
         100
       ],
@@ -157,12 +159,11 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -200,10 +201,11 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798302076
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -389,29 +391,6 @@
     }
   },
   "cache": {
-    "df5cd9a5a81d496c0b4e9e1c": {
-      "at": 1797946172,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Unai Emery celebra el triunfo de Aston Villa ante Chelsea",
-        "caption": "Unai Emery calificó la victoria por 2-0 de Aston Villa sobre Chelsea como su regalo de Navidad anticipado. El entrenador destacó el resultado obtenido este lunes por la noche en Stamford Bridge. Con este triunfo, el equipo de Unai Emery encara con confianza el cargado calendario de partidos festivos en la Premier League.",
-        "visual_subject": "Unai Emery",
-        "personas": [
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "a63eb792385606f7b9e672b5": {
       "at": 1797946173,
       "provider": "gemini",
@@ -4993,6 +4972,30 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "8d78d6a14ab761454a6399c8": {
+      "at": 1798304238,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Deportivo Madryn incorpora a Fernando Valenzuela, ex‑Racing",
+        "caption": "Deportivo Madryn presentó a Fernando Valenzuela, de 29 años, como su primer refuerzo tras ascender a Primera. El ex‑Racing, que jugó con la Selección y en los Juegos Olímpicos, llega con una larga trayectoria.",
+        "cover": "Valenzuela",
+        "visual_subject": "Fernando Valenzuela",
+        "personas": [
+          "Fernando Valenzuela"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Racing",
+          "Selección Argentina"
+        ],
+        "competicion": [
+          "Primera División",
+          "Juegos Olímpicos"
+        ],
+        "ciudad": []
       }
     }
   }
