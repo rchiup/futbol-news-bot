@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 11,
+      "attempts": 35,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -16,7 +16,8 @@
         5154,
         3668,
         2381,
-        2705
+        2705,
+        2917
       ],
       "quality": [
         100,
@@ -25,6 +26,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -122,7 +124,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -225,7 +227,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -257,7 +258,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -354,28 +356,6 @@
     }
   },
   "cache": {
-    "901557f885b4222d7a082568": {
-      "at": 1797929860,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool aprieta por Lamine Camara",
-        "caption": "Lamine Camara es el objetivo de Liverpool para enero. El mediocampista de AS Monaco estuvo cerca de unirse a Chelsea en verano, pero el traspaso no se concretó. Ahora, el técnico Andoni Iraola estaría presionando para ficharlo. Según el periodista David Lynch, Liverpool ya había expresado interés en Camara al final del mercado de verano pasado.",
-        "visual_subject": "Lamine Camara",
-        "personas": [
-          "Lamine Camara",
-          "Andoni Iraola",
-          "David Lynch"
-        ],
-        "clubes": [
-          "Liverpool",
-          "AS Monaco",
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b9d0c01bdb4ccb75c173eb36": {
       "at": 1797930502,
       "provider": "groq",
@@ -4898,6 +4878,27 @@
         ],
         "clubes": [
           "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c1af2b98f829175094e2c6b4": {
+      "at": 1798292511,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Marotta confirma que Barcelona contactó a Lautaro",
+        "caption": "Giuseppe Marotta, presidente del Inter, reveló que el Barcelona buscó al goleador Lautaro, pero desde Milán frenaron cualquier negociación. El club catalán intentó su contratación, aunque el Inter no estaba dispuesto a vender.",
+        "cover": "No estaba a la venta",
+        "visual_subject": "Lautaro",
+        "personas": [
+          "Giuseppe Marotta",
+          "Lautaro"
+        ],
+        "clubes": [
+          "Inter",
+          "Barcelona"
         ],
         "competicion": [],
         "ciudad": []
