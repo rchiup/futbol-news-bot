@@ -1,118 +1,7 @@
 {
-  "date_utc": "2026-12-25",
+  "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 11,
-      "failures": 0,
-      "latencies_ms": [
-        3671,
-        4125,
-        4213,
-        3517,
-        2525,
-        2639,
-        2958,
-        3537,
-        3358,
-        3898,
-        2897
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 49,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 8,
-      "failures": 10,
-      "latencies_ms": [
-        1002,
-        1091,
-        899,
-        5448,
-        1163,
-        3282,
-        1004,
-        1045
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100
-      ],
-      "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "groq": {
-      "attempts": 83,
-      "success": 14,
-      "failures": 23,
-      "latencies_ms": [
-        1692,
-        1868,
-        1713,
-        2231,
-        1710,
-        2649,
-        3240,
-        1616,
-        1465,
-        1331,
-        1291,
-        1617,
-        1431,
-        1330
-      ],
-      "quality": [
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        100,
-        100,
-        100,
-        70,
-        100,
-        85,
-        100
-      ],
-      "rejections": 46,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798200651
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798188477
-    },
-    "zai": {
       "attempts": 1,
       "success": 0,
       "failures": 0,
@@ -121,32 +10,20 @@
       "rejections": 1,
       "last_error": "content_rejected"
     },
-    "openrouter": {
-      "attempts": 38,
-      "success": 4,
-      "failures": 16,
-      "latencies_ms": [
-        710419,
-        227118,
-        260833,
-        206543
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 18,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798250479
+    "groq": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
+      "last_error": "content_rejected"
     }
   },
-  "last_success": "groq",
+  "last_success": null,
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -184,6 +61,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -239,7 +117,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -263,6 +140,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",

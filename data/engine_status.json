@@ -1,27 +1,27 @@
 {
-  "checked_at_utc": "2026-12-26T00:03:11.288707+00:00",
+  "checked_at_utc": "2026-12-26T00:05:07.610227+00:00",
   "local_hour": 21,
   "community_replies": "waiting",
   "statuses": {
     "published": 1030,
     "draft": 356,
     "awaiting_ai": 21,
-    "needs_review": 831,
+    "needs_review": 832,
     "publish_error": 39,
     "duplicate": 222
   },
-  "draft_candidates_scanned": 0,
-  "draft_attempts": 0,
+  "draft_candidates_scanned": 1,
+  "draft_attempts": 1,
   "single_rejections": 0,
   "llm_unavailable": false,
   "fresh_candidates": 160,
-  "queued_new": 0,
+  "queued_new": 1,
   "ai_generated": 0,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 0,
   "no_photo_deferred": 0,
-  "total_queue": 4247,
+  "total_queue": 4248,
   "per_run_cap": 3,
   "morning_day_cap": 32,
   "auto_publish_enabled": true,
@@ -40,10 +40,26 @@
     "date_utc": "2026-12-26",
     "last_success": null,
     "providers": {
-      "groq": {
-        "attempts": 0,
+      "cloudflare": {
+        "attempts": 1,
         "success": 0,
         "failures": 0,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
+        "recent_availability": 0.8,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "groq": {
+        "attempts": 1,
+        "success": 0,
+        "failures": 0,
+        "avg_latency_ms": null,
+        "avg_readability": null,
+        "rejections": 1,
+        "last_error": "content_rejected",
         "recent_availability": 0.69,
         "circuit_open": false,
         "demoted": false
@@ -53,14 +69,6 @@
         "success": 0,
         "failures": 0,
         "recent_availability": 0.39,
-        "circuit_open": false,
-        "demoted": false
-      },
-      "cloudflare": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.8,
         "circuit_open": false,
         "demoted": false
       },
