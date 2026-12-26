@@ -55,9 +55,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 66,
+      "attempts": 67,
       "success": 22,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         1491,
         1884,
@@ -107,12 +107,12 @@
         85
       ],
       "rejections": 34,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798302076
+      "last_error": "http_429",
+      "blocked_until_utc": 1798313129
     },
     "gemini": {
-      "attempts": 17,
-      "success": 8,
+      "attempts": 18,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         1006,
@@ -122,7 +122,8 @@
         953,
         4095,
         1022,
-        1292
+        1292,
+        992
       ],
       "quality": [
         100,
@@ -132,7 +133,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected",
@@ -171,12 +173,11 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -214,17 +215,17 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798313129
     },
     "gemini": {
       "recent": [
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "err",
@@ -260,6 +261,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -403,26 +405,6 @@
     }
   },
   "cache": {
-    "5c7cac3b5da2b0183bd24919": {
-      "at": 1797960872,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chiqui Tapia culpa a la Ciudad por impedir tres partidos simultáneos",
-        "caption": "Chiqui Tapia, presidente de la AFA, criticó a la Ciudad de Buenos Aires durante el sorteo del fixture de la Liga Profesional 2027 por no permitir tres partidos simultáneos con público visitante. El dirigente recordó que la administración de Jorge Macri promocionó al distrito como Capital Mundial del Deporte y cuestionó la falta de flexibilidad en la organización. La bronca del presidente reaviva el debate sobre la seguridad y la logística de los encuentros con hinchadas foráneas en la capital.",
-        "visual_subject": "Chiqui Tapia",
-        "personas": [
-          "Chiqui Tapia"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "bdb685c54670ee1156a76c48": {
       "at": 1797964187,
       "provider": "groq",
@@ -5033,6 +5015,29 @@
           "F1"
         ],
         "ciudad": []
+      }
+    },
+    "793ae27118e79f9f6e452c19": {
+      "at": 1798312525,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Aston Villa venció 2-0 a Leeds tras un insólito blooper de Gruev",
+        "caption": "Aston Villa se metió en la pelea por la Champions League tras aprovechar un error fatal de Ilia Gruev, quien marcó en contra al intentar jugar con su arquero. Nicolas Jackson abrió el marcador para el equipo de Unai Emery, que acumula 13 partidos invicto en la Premier League. Con este resultado, el conjunto de Birmingham superó a Leeds en la tabla y quedó quinto, a un punto de Liverpool.",
+        "cover": "Blooper de Gruev",
+        "visual_subject": "Ilia Gruev",
+        "personas": [
+          "Ilia Gruev",
+          "Nicolas Jackson",
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Leeds",
+          "Liverpool"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Birmingham"
       }
     }
   }
