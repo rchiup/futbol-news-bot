@@ -2,16 +2,20 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 2,
-      "success": 0,
+      "attempts": 3,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        3517
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -22,7 +26,7 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -38,11 +42,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "ok",
@@ -81,7 +84,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -134,7 +138,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -173,7 +176,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -268,38 +272,6 @@
     }
   },
   "cache": {
-    "59ba3750953ade7f8b6272f7": {
-      "at": 1797907389,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Echeverri brilla en el Benfica",
-        "caption": "Claudio Echeverri anotó el cuarto tanto del Benfica en la goleada 5-2 ante Río Ave. El mediocampista argentino recibió un centro y definió a ras del suelo. Con este gol, Echeverri se afirma en el equipo portugués y crece el interés para la compra de su pase.",
-        "visual_subject": "Claudio Echeverri",
-        "personas": [
-          "Claudio Echeverri",
-          "Vangelis Pavlidis",
-          "Marco Silva",
-          "Gianluca Prestianni",
-          "Tamble Monteiro",
-          "Alexander Bah",
-          "Georgiy Sudakov",
-          "Malik Sellouki"
-        ],
-        "clubes": [
-          "Benfica",
-          "River Plate",
-          "Río Ave",
-          "Porto"
-        ],
-        "competicion": [
-          "Primeira Liga"
-        ],
-        "ciudad": [
-          "Vila do Conde"
-        ]
-      }
-    },
     "60272252280df14cf09e8f59": {
       "at": 1797907395,
       "provider": "gemini",
@@ -4842,6 +4814,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "fcd38026b17ed11269fb6ee6": {
+      "at": 1798250394,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "LeBron James supera a su hijo Bronny",
+        "caption": "LeBron James anotó 24 puntos y los 76ers derrotaron a los Lakers 126-104. Bronny James defendió a su padre en un cuarto período. LeBron James se convirtió en el primer padre en enfrentar a su hijo en un partido de la NBA.",
+        "cover": "126-104",
+        "visual_subject": "LeBron James",
+        "personas": [
+          "LeBron James",
+          "Bronny James"
+        ],
+        "clubes": [
+          "Philadelphia 76ers",
+          "Los Angeles Lakers"
+        ],
+        "competicion": "NBA",
+        "ciudad": "Los Angeles"
       }
     }
   }
