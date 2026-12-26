@@ -39,8 +39,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 49,
-      "success": 14,
+      "attempts": 50,
+      "success": 15,
       "failures": 5,
       "latencies_ms": [
         1491,
@@ -56,7 +56,8 @@
         1977,
         1671,
         1173,
-        1435
+        1435,
+        1252
       ],
       "quality": [
         100,
@@ -72,6 +73,7 @@
         100,
         100,
         100,
+        70,
         70
       ],
       "rejections": 30,
@@ -134,14 +136,13 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -177,10 +178,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798295600
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -366,26 +368,6 @@
     }
   },
   "cache": {
-    "12f63cf6f0a4880eeb48703f": {
-      "at": 1797935478,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Man Utd descarta fichar a Victor Osimhen",
-        "caption": "Victor Osimhen declaró que su sueño es jugar para Manchester United, pero un oficial del club confirmó que no planean ficharlo. Osimhen anotó diez goles en once partidos esta temporada con Galatasaray. Patrice Evra reveló que un oficial del club rechazó la propuesta de fichar a Osimhen porque no es lo que buscan.",
-        "visual_subject": "Victor Osimhen",
-        "personas": [
-          "Victor Osimhen",
-          "Patrice Evra"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Galatasaray"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "20e77cbf95e33f15f5f278fb": {
       "at": 1797935980,
       "provider": "cloudflare",
@@ -4945,6 +4927,33 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c814a0e227c4f2c0bbb47a9f": {
+      "at": 1798296554,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          85,
+          80,
+          30,
+          85,
+          70,
+          80,
+          20,
+          30
+        ],
+        "titular": [
+          80,
+          75,
+          30,
+          75,
+          60,
+          80,
+          20,
+          25
+        ]
       }
     }
   }
