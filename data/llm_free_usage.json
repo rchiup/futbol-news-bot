@@ -19,20 +19,28 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
-      "success": 4,
+      "attempts": 13,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         1491,
         1884,
         1434,
-        1604
+        1604,
+        864,
+        890,
+        1405,
+        707
       ],
       "quality": [
         100,
         100,
         100,
-        100
+        100,
+        70,
+        70,
+        70,
+        70
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -90,10 +98,6 @@
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -126,6 +130,10 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -315,122 +323,6 @@
     }
   },
   "cache": {
-    "6e5cd9afd4d9b71e8fdc7276": {
-      "at": 1797907717,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alonso critica a Chelsea tras caer 0-2 ante Aston Villa",
-        "caption": "Xabi Alonso cree que su equipo podría haber hecho mejor en el partido. Dos goles de Chelsea fueron anulados por offside en la segunda mitad. La derrota se produjo contra un Aston Villa con un jugador menos.",
-        "visual_subject": "Xabi Alonso",
-        "personas": [
-          "Xabi Alonso",
-          "Danny Welbeck",
-          "Joao Pedro",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c1cafc812878d6e613edd025": {
-      "at": 1797907720,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Emery elogia la resistencia de Aston Villa",
-        "caption": "Unai Emery destacó la 'resiliencia' de su equipo después de ganar 2-0 a Chelsea en Stamford Bridge. A pesar de que Joao Gomes fue expulsado en la segunda mitad, Aston Villa logró la victoria. Emery valoró el espíritu de su equipo en este partido de la Premier League.",
-        "visual_subject": "Unai Emery",
-        "personas": [
-          "Unai Emery",
-          "Joao Gomes"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "060a6ad0197482bbb675c43d": {
-      "at": 1797907724,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alysson dobleta y Villa vence a Chelsea con 10",
-        "caption": "Alysson anotó dos goles para Aston Villa, que extendió su racha invicta a 12 partidos en la Premier League. Joao Gomes fue expulsado por doble amarilla, mientras que dos goles de Chelsea fueron anulados por offside tras revisión del VAR. La victoria de Villa ocurrió en un dramático partido en Stamford Bridge.",
-        "visual_subject": "Alysson",
-        "personas": [
-          "Alysson",
-          "Danny Welbeck",
-          "Joao Pedro",
-          "Joao Gomes"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Stamford Bridge"
-        ]
-      }
-    },
-    "d7ac9904222f91928cb1112a": {
-      "at": 1797907728,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Troy Deeney elige su equipo de la semana",
-        "caption": "Troy Deeney seleccionó a James Trafford como arquero y a Erling Haaland como delantero. Ben White y Piero Hincapie también entraron en su equipo por sus destacadas actuaciones. Unai Emery fue elegido como DT de la semana tras la victoria de Aston Villa sobre Chelsea.",
-        "visual_subject": "Troy Deeney",
-        "personas": [
-          "Troy Deeney",
-          "James Trafford",
-          "Ben White",
-          "Antonio Silva",
-          "Piero Hincapie",
-          "Lewis Hall",
-          "Diego Gomez",
-          "Bruno Fernandes",
-          "Cody Gakpo",
-          "Harvey Barnes",
-          "Dario Osorio",
-          "Erling Haaland",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Leeds United",
-          "Aston Villa",
-          "Brighton",
-          "Bournemouth",
-          "Arsenal",
-          "Newcastle United",
-          "Manchester United",
-          "Liverpool",
-          "Manchester City",
-          "Crystal Palace",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "96e2a69f26e24c204b8fad21": {
       "at": 1797907737,
       "provider": "cloudflare",
@@ -4872,6 +4764,94 @@
         "competicion": [],
         "ciudad": [
           "Buenos Aires"
+        ]
+      }
+    },
+    "9e84828613acccbeefeec1db": {
+      "at": 1798263693,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          30,
+          25,
+          10,
+          20,
+          15,
+          5,
+          5,
+          10
+        ],
+        "titular": [
+          20,
+          15,
+          5,
+          15,
+          10,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "d4727e689e19bded1eb4b6c8": {
+      "at": 1798263694,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "giro": [
+          70,
+          60,
+          30,
+          40,
+          35,
+          10,
+          20,
+          20
+        ]
+      }
+    },
+    "c51af1367ae9532cb0dd20f5": {
+      "at": 1798263736,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          80,
+          70,
+          30,
+          65,
+          70,
+          20,
+          40,
+          30
+        ],
+        "titular": [
+          40,
+          50,
+          20,
+          35,
+          30,
+          15,
+          20,
+          10
+        ]
+      }
+    },
+    "f040ff58d568269fa5b355ad": {
+      "at": 1798263737,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "giro": [
+          70,
+          65,
+          40,
+          50,
+          55,
+          20,
+          30,
+          45
         ]
       }
     }
