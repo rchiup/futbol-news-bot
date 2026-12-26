@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
-      "success": 24,
+      "attempts": 57,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -29,7 +29,9 @@
         3009,
         3382,
         5881,
-        7413
+        7413,
+        3224,
+        3435
       ],
       "quality": [
         100,
@@ -55,15 +57,17 @@
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 31,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 70,
+      "attempts": 72,
       "success": 24,
-      "failures": 12,
+      "failures": 13,
       "latencies_ms": [
         1491,
         1884,
@@ -116,9 +120,9 @@
         85,
         100
       ],
-      "rejections": 34,
+      "rejections": 35,
       "last_error": "http_429",
-      "blocked_until_utc": 1798316633
+      "blocked_until_utc": 1798317918
     },
     "gemini": {
       "attempts": 19,
@@ -189,8 +193,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -226,10 +228,12 @@
         "err",
         "ok",
         "ok",
+        "err",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798316633
+      "consecutive_errors": 2,
+      "open_until_utc": 1798317918
     },
     "gemini": {
       "recent": [
@@ -286,8 +290,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -318,6 +320,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -415,57 +419,6 @@
     }
   },
   "cache": {
-    "5f3ce8f3b357283ab8fe110c": {
-      "at": 1797984624,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca Juniors ofrece 4,5 millones y a Milton Giménez por Tiago Palacios",
-        "caption": "Boca Juniors presentó una propuesta formal a Estudiantes de La Plata para contratar a Tiago Palacios, incluyendo el pase de Milton Giménez en la operación. El delantero uruguayo es un pedido expreso de Rodolfo Arruabarrena para el plantel 2027. La dirigencia xeneize valora a Milton Giménez en 2 millones de dólares, mientras que Estudiantes busca un atacante ante las posibles salidas de Lucas Alario y Adolfo Gaich. La negociación sigue abierta entre ambos clubes.",
-        "visual_subject": "Tiago Palacios",
-        "personas": [
-          "Tiago Palacios",
-          "Rodolfo Arruabarrena",
-          "Juan Román Riquelme",
-          "Milton Giménez",
-          "Lucas Alario",
-          "Adolfo Gaich",
-          "Cacique Medina",
-          "Germán García Grova"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Estudiantes de La Plata",
-          "Banfield"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Copa Sudamericana"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
-    "c121bd8db89a470a10f3ed5e": {
-      "at": 1797984628,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Guillermo Barros Schelotto deja Vélez y firma con Racing",
-        "caption": "Guillermo Barros Schelotto acordó su salida de Vélez y firmará por dos años con Racing. El Mellizo asumirá al frente del plantel de la Academia. La presentación de Barros Schelotto como nuevo DT de Racing está pendiente de confirmación de fecha.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Vélez",
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e531d81932298062767d573b": {
       "at": 1797984631,
       "provider": "gemini",
@@ -5079,6 +5032,56 @@
         ],
         "ciudad": [
           "Hull"
+        ]
+      }
+    },
+    "2b5df8c69a530e5612c09b43": {
+      "at": 1798316752,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mateta en la mira de Manchester United y Barcelona",
+        "caption": "Jean-Philippe Mateta, delantero de Crystal Palace, es seguido por Manchester United y Barcelona con su contrato a punto de expirar. El jugador francés de 29 años podría cambiar de equipo en el mercado de pases. Newcastle también busca refuerzos en el ataque.",
+        "cover": "Mateta",
+        "visual_subject": "Jean-Philippe Mateta",
+        "personas": [
+          "Jean-Philippe Mateta",
+          "Alejandro Balde"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Barcelona",
+          "Crystal Palace",
+          "Liverpool",
+          "Newcastle"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "803842deab007a9a9b0b420a": {
+      "at": 1798316757,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Australian Open 2027 arranca el 17 de enero",
+        "caption": "El español Carlos Alcaraz y la kazaja Elena Rybakina son los campeones defensores. El sorteo oficial será el 14 de enero y se espera la participación de las principales figuras del tenis. La ausencia de Jannik Sinner, campeón en 2024 y 2025, será la más resonante.",
+        "cover": "17 de enero",
+        "visual_subject": "Carlos Alcaraz",
+        "personas": [
+          "Carlos Alcaraz",
+          "Novak Djokovic",
+          "Elena Rybakina",
+          "Aryna Sabalenka",
+          "Jannik Sinner"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open 2027",
+          "United Cup"
+        ],
+        "ciudad": [
+          "Melbourne"
         ]
       }
     }
