@@ -67,8 +67,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 73,
-      "success": 24,
+      "attempts": 74,
+      "success": 25,
       "failures": 14,
       "latencies_ms": [
         1491,
@@ -94,7 +94,8 @@
         1732,
         1503,
         1985,
-        1297
+        1297,
+        1394
       ],
       "quality": [
         100,
@@ -120,6 +121,7 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 35,
@@ -189,11 +191,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -232,10 +233,11 @@
         "err",
         "rej",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798318408
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -421,27 +423,6 @@
     }
   },
   "cache": {
-    "67ee4d06c811b5b1f6f3a22a": {
-      "at": 1797984640,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Luifa Artime: imposible contra River",
-        "caption": "Luifa Artime, presidente de Belgrano, habló sobre la final perdida con River. El Millonario se impuso por 4-0 en el Trofeo de Campeones. Artime considera que es imposible ganar si no se hace un partido perfecto. La derrota por 4-0 muestra la brecha entre ambos equipos.",
-        "visual_subject": "Luifa Artime",
-        "personas": [
-          "Luifa Artime"
-        ],
-        "clubes": [
-          "Belgrano",
-          "River"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
     "cdf078412f34e161bf740942": {
       "at": 1797984791,
       "provider": "gemini",
@@ -5087,6 +5068,23 @@
         "ciudad": [
           "Río Cuarto"
         ]
+      }
+    },
+    "7e52259546f27a281ab73273": {
+      "at": 1798319851,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate lidera asistencia mundial con 85.018 espectadores",
+        "caption": "River Plate registró un promedio de 85.018 espectadores por partido en casa. Con ese número, el club volvió a encabezar el ranking global de asistencia por cuarto año consecutivo, según ESPN.",
+        "cover": "85.018",
+        "visual_subject": "River Plate",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
