@@ -19,8 +19,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
-      "success": 9,
+      "attempts": 21,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         1491,
@@ -31,7 +31,8 @@
         890,
         1405,
         707,
-        1965
+        1965,
+        1501
       ],
       "quality": [
         100,
@@ -42,6 +43,7 @@
         70,
         70,
         70,
+        85,
         85
       ],
       "rejections": 11,
@@ -101,7 +103,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -136,7 +137,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -325,22 +327,6 @@
     }
   },
   "cache": {
-    "2b1232b98e97d1a9a380994b": {
-      "at": 1797907870,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barcelona se mudará temporalmente en 2027",
-        "caption": "Barcelona planea reanudar las obras en el Spotify Camp Nou al final de esta temporada y jugará en el Estadi Olímpic. Se espera que su cancha esté lista a principios de 2028. El equipo jugará en el Estadi Olímpic hasta que su cancha esté lista. La obra se reanudará después de esta temporada.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "5796a29a66053441753c62c9": {
       "at": 1797907872,
       "provider": "cloudflare",
@@ -4868,6 +4854,33 @@
         ],
         "ciudad": [
           "Liverpool"
+        ]
+      }
+    },
+    "312ac82a9e0618cde5cbde51": {
+      "at": 1798273041,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Batacazo de Liverpool: Barcelona pide 30 M por Balde",
+        "caption": "Liverpool recibió respuesta de Barcelona tras su oferta por el lateral izquierdo Alejandro Balde. El club catalán exigió una venta definitiva por 30 millones, mientras que los Reds buscaban un préstamo con opción de compra, según informó Nicolo Schira. El doble acuerdo también contempla la posible compra del defensa Ronald Araujo, quien ya está en préstamo con opción de compra.",
+        "cover": "30 M Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Ronald Araujo",
+          "Nicolo Schira"
+        ],
+        "clubes": [
+          "Liverpool",
+          "FC Barcelona"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Barcelona"
         ]
       }
     }
