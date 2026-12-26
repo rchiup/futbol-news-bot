@@ -2,29 +2,32 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
       "failures": 0,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 2,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1491
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 1,
       "last_error": "content_rejected"
     }
   },
-  "last_success": null,
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -63,7 +66,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -116,7 +120,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -140,6 +143,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -250,25 +254,6 @@
     }
   },
   "cache": {
-    "7ecaa834302045fc338d7fc2": {
-      "at": 1797881001,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Dibu es titular ante Aston Villa, su ex club, Premier League",
-        "caption": "Dibu arquero titular de Chelsea ante Aston Villa, su ex club. Según Olé, desde su llegada a Londres, es la primera vez que se cruza ante su antiguo equipo en la Premier League.",
-        "visual_subject": "Dibu",
-        "personas": [
-          "Dibu"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
     "77d7e29539e596a5e206b329": {
       "at": 1797907377,
       "provider": "groq",
@@ -4827,6 +4812,25 @@
         "clubes": [
           "Liverpool"
         ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "7db6bca24f4af0f7c64e0af2": {
+      "at": 1798243632,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Hazard afirma que no le faltó nada a Cristiano Ronaldo",
+        "caption": "Eden Hazard declaró que en sus mejores años no le faltó nada a Cristiano Ronaldo. Según Olé Argentina, la frase encendió el debate con Lionel Messi, quien también fue mencionado en la comparación.",
+        "cover": "No le faltó nada",
+        "visual_subject": "Eden Hazard",
+        "personas": [
+          "Eden Hazard",
+          "Cristiano Ronaldo",
+          "Lionel Messi"
+        ],
+        "clubes": [],
         "competicion": [],
         "ciudad": []
       }
