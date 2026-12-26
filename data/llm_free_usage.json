@@ -2,7 +2,7 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,12 +15,12 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 10,
+      "attempts": 23,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         1491,
@@ -32,7 +32,8 @@
         1405,
         707,
         1965,
-        1501
+        1501,
+        1977
       ],
       "quality": [
         100,
@@ -44,9 +45,10 @@
         70,
         70,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -101,8 +103,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -137,6 +137,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -203,7 +205,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -225,6 +226,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -327,25 +329,6 @@
     }
   },
   "cache": {
-    "5796a29a66053441753c62c9": {
-      "at": 1797907872,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nike rompe con Kevin Durant",
-        "caption": "Kevin Durant llamó 'desgarrador' el fin de su vínculo con Nike. La empresa cortó relaciones con el astro de los Rockets por invertir en una liga juvenil rival. Ahora Nike negocia con LeBron James.",
-        "visual_subject": "Kevin Durant",
-        "personas": [
-          "Kevin Durant",
-          "LeBron James"
-        ],
-        "clubes": [
-          "Rockets"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "22467ddd7fe05f98ed50971e": {
       "at": 1797907882,
       "provider": "cloudflare",
@@ -4882,6 +4865,27 @@
           "Liverpool",
           "Barcelona"
         ]
+      }
+    },
+    "71b04817b6aaedbf8d8abf66": {
+      "at": 1798274630,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "McGlynn lamenta exclusión de EE.UU. y renace en Stoke",
+        "caption": "Jack McGlynn, mediocampista de Stoke City, lamentó su exclusión de la lista de la Copa del Mundo 2026 de EE.UU. Sin embargo, aseguró que el fichaje en la Championship le devolvió la confianza y revitalizó su carrera.",
+        "cover": "Exclusión",
+        "visual_subject": "Jack McGlynn",
+        "personas": [
+          "Jack McGlynn"
+        ],
+        "clubes": [
+          "Stoke City"
+        ],
+        "competicion": [
+          "World Cup 2026"
+        ],
+        "ciudad": []
       }
     }
   }
