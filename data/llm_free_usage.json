@@ -37,8 +37,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
-      "success": 13,
+      "attempts": 43,
+      "success": 14,
       "failures": 3,
       "latencies_ms": [
         1491,
@@ -53,7 +53,8 @@
         1501,
         1977,
         1671,
-        1173
+        1173,
+        1435
       ],
       "quality": [
         100,
@@ -68,7 +69,8 @@
         85,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 26,
       "last_error": "http_429",
@@ -124,11 +126,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -167,6 +168,7 @@
         "rej",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -356,25 +358,6 @@
     }
   },
   "cache": {
-    "b9d0c01bdb4ccb75c173eb36": {
-      "at": 1797930502,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal apunta a Victor Froholdt del Porto",
-        "caption": "Arsenal está considerando fichar a Victor Froholdt, mediocampista del FC Porto, según informa Transfer Talk. El noruego, que ha sido titular en la Primeira Liga, sería una opción para reforzar el centro del campo londinense. El rumor llega mientras el club busca reforzar su plantel antes del cierre del mercado de pases, lo que podría mover la balanza en la Premier.",
-        "visual_subject": "Victor Froholdt",
-        "personas": [
-          "Victor Froholdt"
-        ],
-        "clubes": [
-          "Arsenal",
-          "FC Porto"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4f920111795ba15579effea8": {
       "at": 1797930504,
       "provider": "cloudflare",
@@ -4902,6 +4885,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "acb4ce7552add2340202d7e2": {
+      "at": 1798292620,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          75,
+          30,
+          80,
+          70,
+          85,
+          20,
+          25
+        ],
+        "titular": [
+          65,
+          70,
+          30,
+          75,
+          65,
+          80,
+          20,
+          20
+        ]
       }
     }
   }
