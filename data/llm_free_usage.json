@@ -39,9 +39,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 51,
+      "attempts": 53,
       "success": 15,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         1491,
         1884,
@@ -76,13 +76,13 @@
         70,
         70
       ],
-      "rejections": 30,
+      "rejections": 31,
       "last_error": "http_429",
-      "blocked_until_utc": 1798297202
+      "blocked_until_utc": 1798298588
     },
     "gemini": {
-      "attempts": 11,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         1006,
@@ -90,7 +90,8 @@
         864,
         1224,
         953,
-        4095
+        4095,
+        1022
       ],
       "quality": [
         100,
@@ -98,9 +99,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -136,12 +138,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -179,15 +179,15 @@
         "err",
         "rej",
         "ok",
+        "err",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798297202
+      "consecutive_errors": 2,
+      "open_until_utc": 1798298588
     },
     "gemini": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "err",
         "err",
@@ -225,7 +225,9 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,29 +370,6 @@
     }
   },
   "cache": {
-    "20e77cbf95e33f15f5f278fb": {
-      "at": 1797935980,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ailín Pérez gana por detención médica",
-        "caption": "Ailín Fiona Pérez derribó a Alejandra Lara, quien sufrió una fractura en el brazo izquierdo. El combate se detuvo por lesión y Pérez ganó por TKO por detención médica. La victoria fue la última actividad competitiva de Pérez en 2026.",
-        "visual_subject": "Ailín Fiona Pérez",
-        "personas": [
-          "Ailín Fiona Pérez",
-          "Alejandra Azul Lara"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Grappling Superfights",
-          "UFC"
-        ],
-        "ciudad": [
-          "Monterrey",
-          "México"
-        ]
-      }
-    },
     "de9b6a5985bc5e6acbe289b2": {
       "at": 1797937905,
       "provider": "cloudflare",
@@ -4954,6 +4933,23 @@
           20,
           25
         ]
+      }
+    },
+    "ce2c915c73211b883c08fdf2": {
+      "at": 1798297409,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Kylian Mbappé queda noveno en la elección del deportista francés del año",
+        "caption": "La prensa francesa eligió a un ciclista como el mejor deportista del 2026, relegando a Kylian Mbappé al noveno puesto. La decisión generó controversia en medio del debate por los criterios de premiación en el deporte argentino.",
+        "cover": "Mbappé noveno",
+        "visual_subject": "Kylian Mbappé",
+        "personas": [
+          "Kylian Mbappé"
+        ],
+        "clubes": [],
+        "competicion": "Deportista francés del año",
+        "ciudad": "París"
       }
     }
   }
