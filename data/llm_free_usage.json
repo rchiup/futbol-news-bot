@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 10,
+      "attempts": 31,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -15,7 +15,8 @@
         2868,
         5154,
         3668,
-        2381
+        2381,
+        2705
       ],
       "quality": [
         100,
@@ -24,6 +25,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -221,7 +223,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -244,6 +245,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -346,31 +348,6 @@
     }
   },
   "cache": {
-    "322519c3c317e0db0a4b5152": {
-      "at": 1797921713,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Leonardo Ponzio contradice al presidente y apunta a bajas",
-        "caption": "Leonardo Ponzio, DT de River Plate, dijo que la prioridad es mantener la base del plantel tras el Clausura. El presidente Stéfano Di Carlo señaló que el mercado será cualitativo y habrá correcciones en dos o tres puestos. Estas decisiones definirán el plantel que River presentará en la Copa Libertadores 2027 y en el próximo mercado de pases. Ponzio dejó clara su intención de no desprenderse de jóvenes como Santiago Espíndola y Tobías Andrada.",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio",
-          "Stéfano Di Carlo",
-          "Santiago Espíndola",
-          "Tobías Andrada"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Trofeo de Campeones",
-          "Torneo Clausura",
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "80eb90269c4ef522d3d66ed7": {
       "at": 1797924507,
       "provider": "cloudflare",
@@ -4900,6 +4877,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "6bd3d3c1e55a0b36e4fd54ce": {
+      "at": 1798287685,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Nikola Jokic lidera victoria 116-108",
+        "caption": "Nikola Jokic brilló con un triple-doble en San Francisco, lideró la gran victoria de Denver frente a los Warriors de Curry. El pívot serbio quedó a tiro en una tabla histórica de la NBA que no se rompía hace más de 60 años.",
+        "cover": "116-108",
+        "visual_subject": "Nikola Jokic",
+        "personas": [
+          "Nikola Jokic",
+          "Curry"
+        ],
+        "clubes": [
+          "Denver",
+          "Warriors"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "San Francisco"
+        ]
       }
     }
   }
