@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 46,
-      "success": 18,
+      "attempts": 47,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -23,7 +23,8 @@
         4179,
         3934,
         3435,
-        3238
+        3238,
+        2953
       ],
       "quality": [
         100,
@@ -43,15 +44,16 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 57,
+      "attempts": 58,
       "success": 17,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         1491,
         1884,
@@ -92,7 +94,7 @@
       ],
       "rejections": 31,
       "last_error": "http_429",
-      "blocked_until_utc": 1798300503
+      "blocked_until_utc": 1798302076
     },
     "gemini": {
       "attempts": 16,
@@ -153,13 +155,12 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -196,10 +197,11 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798302076
     },
     "gemini": {
       "recent": [
@@ -254,7 +256,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -287,6 +288,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -385,24 +387,6 @@
     }
   },
   "cache": {
-    "165d04fa6cc13b2acb42e116": {
-      "at": 1797945806,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Acoso a Kimmich: stalker escapa de psiquiátrico y llega a su casa",
-        "caption": "El hombre que escaló una torre de 10 m para exigir hablar con Joshua Kimmich escapó de un centro psiquiátrico y se presentó en su casa. La esposa del volante llamó a la policía, que lo detuvo. El caso reaviva la polémica sobre la seguridad de los futbolistas y la justicia abrirá una investigación, informó Olé Argentina.",
-        "visual_subject": "Joshua Kimmich",
-        "personas": [
-          "Joshua Kimmich"
-        ],
-        "clubes": [
-          "Bayern Munich"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7e4a1e6485751733e038d432": {
       "at": 1797946079,
       "provider": "groq",
@@ -4983,6 +4967,26 @@
         "ciudad": [
           "Montevideo"
         ]
+      }
+    },
+    "7b57a47252462c510c41a24b": {
+      "at": 1798301604,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hull City enfrenta a Liverpool",
+        "caption": "Hull City, noveno en la tabla, recibe a Liverpool en el MKM Stadium. Hull tiene un 32% de posesión en promedio, el más bajo de la Premier. A pesar de esto, Hull sigue invicto en casa.",
+        "cover": "Hull-Liverpool",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Hull City",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
