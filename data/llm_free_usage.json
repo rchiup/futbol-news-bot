@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 12,
+      "attempts": 36,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -17,7 +17,8 @@
         3668,
         2381,
         2705,
-        2917
+        2917,
+        3261
       ],
       "quality": [
         100,
@@ -26,6 +27,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -126,7 +128,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -228,7 +230,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -261,6 +262,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -358,24 +360,6 @@
     }
   },
   "cache": {
-    "4f920111795ba15579effea8": {
-      "at": 1797930504,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Man City espera decisión sobre apelación",
-        "caption": "Manchester City presentó su apelación contra la sanción por incumplimiento financiero. La audiencia ha finalizado y ahora esperan la decisión. El club había sido declarado culpable de graves irregularidades financieras.",
-        "visual_subject": "Manchester City",
-        "personas": [],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "f6611a2c730455789f16f1e6": {
       "at": 1797930906,
       "provider": "cloudflare",
@@ -4912,6 +4896,26 @@
           20,
           20
         ]
+      }
+    },
+    "98ca24e08e9403203622aa82": {
+      "at": 1798293695,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ezequiel Barco tiene avanzada su salida de River",
+        "caption": "Llegó hace seis meses por pedido de Eduardo Coudet, pero sumó apenas 213 minutos en ocho partidos. Busca relanzar su carrera en el fútbol europeo.",
+        "cover": "Salida de River",
+        "visual_subject": "Ezequiel Barco",
+        "personas": [
+          "Ezequiel Barco",
+          "Eduardo Coudet"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
