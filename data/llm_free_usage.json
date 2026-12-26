@@ -69,8 +69,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 76,
-      "success": 26,
+      "attempts": 77,
+      "success": 27,
       "failures": 14,
       "latencies_ms": [
         1491,
@@ -98,7 +98,8 @@
         1985,
         1297,
         1394,
-        1648
+        1648,
+        1304
       ],
       "quality": [
         100,
@@ -124,6 +125,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100
@@ -195,11 +197,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "rej",
@@ -238,7 +239,8 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -427,25 +429,6 @@
     }
   },
   "cache": {
-    "294b649567ae2c41d03fdea5": {
-      "at": 1797984799,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Colapinto compartió anécdota en kiosco",
-        "caption": "Colapinto fue a un kiosco en San Andrés de Giles, la dueña no lo reconoció y él mismo ofreció una foto. Gladys, la dueña, contó a Olé cómo fue el gesto que convirtió una compra en un recuerdo inolvidable. Colapinto salió a andar en bicicleta durante sus vacaciones en Argentina.",
-        "visual_subject": "Colapinto",
-        "personas": [
-          "Colapinto",
-          "Gladys"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "San Andrés de Giles"
-        ]
-      }
-    },
     "1e6fb6e7670dbd72f60c5c6f": {
       "at": 1797984808,
       "provider": "cloudflare",
@@ -5103,6 +5086,26 @@
           "Liga Nacional",
           "NBA"
         ],
+        "ciudad": []
+      }
+    },
+    "3afc52075a78eb5fe5abddc0": {
+      "at": 1798324533,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca rechaza oferta de Tigres por Merentiel",
+        "caption": "Boca Juniors desestimó la propuesta de Tigres de cuatro millones de dólares por el delantero uruguayo Merentiel, considerándola insuficiente. El club mexicano prepara un nuevo acercamiento mientras la renovación del atacante sigue como tema pendiente.",
+        "cover": "Oferta rechazada",
+        "visual_subject": "Merentiel",
+        "personas": [
+          "Merentiel"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Tigres"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
