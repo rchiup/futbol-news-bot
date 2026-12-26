@@ -35,7 +35,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 12,
       "failures": 2,
       "latencies_ms": [
@@ -66,18 +66,20 @@
         100,
         100
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798285337
     },
     "gemini": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1006
+        1006,
+        987
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 2,
@@ -116,12 +118,11 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -158,6 +159,7 @@
         "err",
         "rej",
         "err",
+        "rej",
         "rej",
         "rej"
       ],
@@ -166,7 +168,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "err",
         "ok",
@@ -205,7 +206,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -348,31 +350,6 @@
     }
   },
   "cache": {
-    "80eb90269c4ef522d3d66ed7": {
-      "at": 1797924507,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Fahad Al Harifi cuestiona logro de Cristiano Ronaldo",
-        "caption": "Fahad Al Harifi, ex futbolista saudita, lanzó una crítica directa contra Cristiano Ronaldo, cuestionando el mérito del delantero portugués en su búsqueda del gol número 1.000 de su carrera. Al Harifi afirmó que sin Al Nassr, Ronaldo no llegaría a los 1.000 goles y se preguntó quién quiere a un jugador de 42 años. Las declaraciones se produjeron tras la victoria de Al Nassr por 2-0 sobre Al Kholood, que clasificó al equipo a la final de la Supercopa de Arabia Saudita. Al Harifi reconoció que la popularidad de Ronaldo es grande, pero también destacó la popularidad del Al-Nassr en todas partes.",
-        "visual_subject": "Fahad Al Harifi",
-        "personas": [
-          "Fahad Al Harifi",
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [
-          "Al Nassr",
-          "Al Kholood"
-        ],
-        "competicion": [
-          "Supercopa de Arabia Saudita"
-        ],
-        "ciudad": [
-          "Riad",
-          "Kuwait"
-        ]
-      }
-    },
     "56774b5bc01072240f7b5876": {
       "at": 1797927738,
       "provider": "groq",
@@ -4901,6 +4878,34 @@
         ],
         "ciudad": [
           "San Francisco"
+        ]
+      }
+    },
+    "4af5675c239ff42650562292": {
+      "at": 1798289154,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "William Gallas sugiere que William Saliba debe irse si Arsenal campeona",
+        "caption": "William Gallas afirmó que sería el momento perfecto para que William Saliba abandone Arsenal si el club gana la Premier League o la Champions League esta temporada. El exjugador señaló que el defensor francés tendría dificultades para rechazar una oferta de Real Madrid debido a la jerarquía histórica del club español.",
+        "cover": "Saliba debe irse",
+        "visual_subject": "William Saliba",
+        "personas": [
+          "William Saliba",
+          "William Gallas",
+          "Gabriel Magalhães"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres",
+          "Madrid"
         ]
       }
     }
