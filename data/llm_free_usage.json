@@ -49,8 +49,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 56,
-      "success": 16,
+      "attempts": 57,
+      "success": 17,
       "failures": 9,
       "latencies_ms": [
         1491,
@@ -68,7 +68,8 @@
         1173,
         1435,
         1252,
-        1467
+        1467,
+        1904
       ],
       "quality": [
         100,
@@ -86,6 +87,7 @@
         100,
         70,
         70,
+        100,
         100
       ],
       "rejections": 31,
@@ -151,11 +153,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -194,10 +195,11 @@
         "err",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798300503
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -383,26 +385,6 @@
     }
   },
   "cache": {
-    "f599e899dc5104ae8b074fa8": {
-      "at": 1797942840,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Franco Colapinto sorprendió a una kiosquera durante su salida en bicicleta",
-        "caption": "Franco Colapinto aprovechó su estadía en San Andrés de Giles para entrenar en bicicleta y tuvo un gesto amable con una vecina al detenerse en un kiosco. El piloto de Alpine, que visitó a su familia, accedió a sacarse fotos con los vecinos en la esquina de Scully y Chacabuco. Este gesto ocurrió antes de participar en el partido de despedida de Carlos Tevez en La Bombonera.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Carlos Tevez",
-          "Aníbal Colapinto"
-        ],
-        "clubes": [
-          "Alpine"
-        ],
-        "competicion": "Fórmula 1",
-        "ciudad": "San Andrés de Giles"
-      }
-    },
     "165d04fa6cc13b2acb42e116": {
       "at": 1797945806,
       "provider": "groq",
@@ -4973,6 +4955,34 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "9aa4f260ac6221b0c9c109b0": {
+      "at": 1798300764,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Flamengo nombra a Joaquín Papa como nuevo DT",
+        "caption": "Joaquín Papa, de 40 años, fue anunciado como nuevo director técnico de Flamengo con contrato de dos años. El ex‑entrenador del Independiente del Valle, que logró una triple corona inédita en Ecuador, llega tras dirigir en la segunda división uruguaya.",
+        "cover": "Papa Flamengo",
+        "visual_subject": "Joaquín Papa",
+        "personas": [
+          "Joaquín Papa"
+        ],
+        "clubes": [
+          "Flamengo",
+          "Independiente del Valle",
+          "Liverpool",
+          "Racing de Montevideo",
+          "Valladolid"
+        ],
+        "competicion": [
+          "Campeonato uruguayo",
+          "Torneo Apertura"
+        ],
+        "ciudad": [
+          "Montevideo"
+        ]
       }
     }
   }
