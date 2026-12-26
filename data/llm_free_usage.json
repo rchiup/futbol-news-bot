@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 23,
+      "attempts": 55,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -28,7 +28,8 @@
         9282,
         3009,
         3382,
-        5881
+        5881,
+        7413
       ],
       "quality": [
         100,
@@ -53,7 +54,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 31,
       "last_error": "content_rejected"
@@ -286,7 +288,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -316,7 +317,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -413,27 +415,6 @@
     }
   },
   "cache": {
-    "9c5c8d9f5656b5af5d0eb8de": {
-      "at": 1797984620,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Romero sobre el cruce con Boca",
-        "caption": "Federico Romero habló del cruce histórico con Boca en la Copa Argentina. Se refirió a los cambios en el equipo para llegar en condiciones. El presidente de Atenas se prepara para el debut.",
-        "visual_subject": "Federico Romero",
-        "personas": [
-          "Federico Romero"
-        ],
-        "clubes": [
-          "Atenas",
-          "Boca"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
     "5f3ce8f3b357283ab8fe110c": {
       "at": 1797984624,
       "provider": "gemini",
@@ -5059,6 +5040,45 @@
         "competicion": [],
         "ciudad": [
           "East Yorkshire"
+        ]
+      }
+    },
+    "1ca5dc3f88084ddef3cd2404": {
+      "at": 1798316602,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Iraola apunta contra el arbitraje tras empate de Liverpool",
+        "caption": "Andoni Iraola se enfureció con los árbitros después de que Liverpool empatara 1-1 con Hull City. El técnico de Liverpool debería culpar también a sus jugadores, especialmente al delantero Alexander Isak, que sigue sin encontrar su forma. Isak tuvo varias oportunidades de gol, pero no pudo concretar. El empate permitió a Hull mantener su racha invicta en casa.",
+        "cover": "1-1",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Alexander Isak",
+          "Sergej Jakirovic",
+          "Dominik Szoboszlai",
+          "Florian Wirtz",
+          "Trey Nyonyi",
+          "Alexis Mac Allister",
+          "Victor Munoz",
+          "Rio Ngumoha",
+          "Bradley Barcola",
+          "Cody Gakpo",
+          "Jamie Carragher",
+          "Joe Gomez",
+          "Jeremy Jacquet",
+          "Sorba Thomas",
+          "John Egan"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Hull"
         ]
       }
     }
