@@ -35,9 +35,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
+      "attempts": 41,
       "success": 12,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         1491,
         1884,
@@ -67,18 +67,20 @@
         100
       ],
       "rejections": 26,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798285337
+      "last_error": "http_429",
+      "blocked_until_utc": 1798289866
     },
     "gemini": {
-      "attempts": 4,
-      "success": 2,
+      "attempts": 5,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1006,
-        987
+        987,
+        864
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -122,7 +124,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -161,15 +162,15 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798285337
+      "consecutive_errors": 3,
+      "open_until_utc": 1798289866
     },
     "gemini": {
       "recent": [
         "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -207,6 +208,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -350,40 +352,6 @@
     }
   },
   "cache": {
-    "56774b5bc01072240f7b5876": {
-      "at": 1797927738,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Balde prefiere Liverpool y critica la falta de minutos en Barcelona",
-        "caption": "Alejandro Balde, el lateral izquierdo de 23 años del Barcelona, declaró que su prioridad es jugar en la Premier League y que prefiere firmar por Liverpool. Según informes, el agente Jorge Mendes está negociando con los Reds mientras Hansi Flick sigue insistiendo en que Balde luche por su puesto en el club catalán. El interés también llega de Manchester United y de varios equipos italianos, aunque un posible puja de 20 millones de euros de Napoli fue descartada por Fabrizio Romano. Si se concreta el traspaso, Barcelona perdería a su único lateral natural y Liverpool ganaría una pieza clave para reforzar su defensa antes del cierre del mercado de pases.",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Hansi Flick",
-          "Jorge Mendes",
-          "Fabrizio Romano",
-          "David Ornstein"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester United",
-          "Napoli"
-        ],
-        "competicion": [
-          "Premier League",
-          "LaLiga",
-          "Serie A"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester",
-          "Nápoles"
-        ]
-      }
-    },
     "e3ff143b34aa3f4c48a74966": {
       "at": 1797927864,
       "provider": "groq",
@@ -4907,6 +4875,30 @@
           "Londres",
           "Madrid"
         ]
+      }
+    },
+    "1d0394fd147752bbd9e51541": {
+      "at": 1798289231,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Matthias Jaissle pide a Thomas Tuchel convocar a Harvey Barnes",
+        "caption": "El DT de Newcastle confía en que Thomas Tuchel llamará a Harvey Barnes tras su gran presente. El extremo suma 11 participaciones en goles durante 16 partidos de Premier League y acumula seis tantos en sus últimas seis presentaciones.",
+        "cover": "Harvey Barnes",
+        "visual_subject": "Harvey Barnes",
+        "personas": [
+          "Matthias Jaissle",
+          "Thomas Tuchel",
+          "Harvey Barnes"
+        ],
+        "clubes": [
+          "Newcastle",
+          "Leicester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
