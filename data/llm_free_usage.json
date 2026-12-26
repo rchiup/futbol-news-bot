@@ -55,8 +55,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 63,
-      "success": 19,
+      "attempts": 64,
+      "success": 20,
       "failures": 10,
       "latencies_ms": [
         1491,
@@ -77,7 +77,8 @@
         1467,
         1904,
         1477,
-        2049
+        2049,
+        1553
       ],
       "quality": [
         100,
@@ -98,7 +99,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 34,
       "last_error": "content_rejected",
@@ -165,7 +167,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -173,7 +175,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -208,7 +209,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -397,27 +399,6 @@
     }
   },
   "cache": {
-    "3c0d3ab732e289e6bafabb41": {
-      "at": 1797954929,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "La AFA sorteó el fixture 2027: Superclásico en la fecha 10",
-        "caption": "La AFA sorteó el fixture 2027 en Ezeiza y programó el Superclásico Boca-River para la fecha 10. El nuevo formato elimina las zonas y establece un todos contra todos con playoffs para el Apertura y el Clausura. La medida modifica la estructura del torneo tras años de zonificación.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Liga Profesional 2027"
-        ],
-        "ciudad": [
-          "Ezeiza"
-        ]
-      }
-    },
     "a2d5d976fa8eb70d2b6bfde8": {
       "at": 1797955073,
       "provider": "openrouter",
@@ -5013,6 +4994,32 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Londres"
+      }
+    },
+    "3194115b79be05b34573f3e8": {
+      "at": 1798309635,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bombos 2027 de la Libertadores: River, Boca y Rosario lideran",
+        "caption": "River Plate, Boca Juniors y Palmeiras encabezan los bombos de la fase de grupos de la Libertadores 2027. Rosario Central quedó como cabeza de serie del copón 2, mientras Argentinos Juniors, Platense y Belgrano de Córdoba ocupan los bombos 3 y 4, según la Conmebol. El sorteo se realizará el miércoles 17 de marzo, definiendo los grupos de la competición continental.",
+        "cover": "Bombos 2027",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Palmeiras",
+          "Rosario Central",
+          "Argentinos Juniors",
+          "Platense",
+          "Belgrano de Córdoba",
+          "Independiente Rivadavia"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
