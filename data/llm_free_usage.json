@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 40,
-      "success": 14,
+      "attempts": 41,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -19,7 +19,8 @@
         2705,
         2917,
         3261,
-        4505
+        4505,
+        4179
       ],
       "quality": [
         100,
@@ -28,6 +29,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -238,7 +240,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -276,6 +277,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -373,26 +375,6 @@
     }
   },
   "cache": {
-    "d904e0947478e3c5f40268bb": {
-      "at": 1797941059,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca y River reviven la historia de su primera final de 1976",
-        "caption": "Boca venció 1-0 a River en la final de 1976 disputada en la cancha de Racing con un recordado tiro libre de Rubén Suñé. Aquel encuentro fue el único cruce definitorio entre ambos durante 104 años. En 2027 se jugarán dos nuevas finales.",
-        "visual_subject": "Rubén Suñé",
-        "personas": [
-          "Rubén Suñé"
-        ],
-        "clubes": [
-          "Boca",
-          "River",
-          "Racing"
-        ],
-        "competicion": "Finales",
-        "ciudad": "Avellaneda"
-      }
-    },
     "8e920addb34549338db32f57": {
       "at": 1797941061,
       "provider": "groq",
@@ -4958,6 +4940,34 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "dacc944ab75c1512e0e49cbc": {
+      "at": 1798298492,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Leeds United tropieza en su carrera por la Champions",
+        "caption": "Leeds United cayó 2-0 ante Aston Villa en un partido donde la ausencia de Ethan Ampadu y Gabriel Gudmundsson se hizo notar. Ilia Gruev, quien reemplazó a Ampadu, anotó un gol en contra que aumentó la ventaja de Villa. La derrota deja a Leeds en una posición complicada para alcanzar la Champions League.",
+        "cover": "2-0",
+        "visual_subject": "Ilia Gruev",
+        "personas": [
+          "Ilia Gruev",
+          "Ethan Ampadu",
+          "Gabriel Gudmundsson",
+          "Daniel Farke"
+        ],
+        "clubes": [
+          "Leeds United",
+          "Aston Villa",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Birmingham"
         ]
       }
     }
