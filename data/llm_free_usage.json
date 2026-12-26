@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 15,
+      "attempts": 42,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -20,7 +20,8 @@
         2917,
         3261,
         4505,
-        4179
+        4179,
+        3934
       ],
       "quality": [
         100,
@@ -37,15 +38,16 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 26,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 53,
+      "attempts": 54,
       "success": 15,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         1491,
         1884,
@@ -82,7 +84,7 @@
       ],
       "rejections": 31,
       "last_error": "http_429",
-      "blocked_until_utc": 1798298588
+      "blocked_until_utc": 1798299455
     },
     "gemini": {
       "attempts": 14,
@@ -149,7 +151,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -186,10 +187,11 @@
         "ok",
         "err",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798298588
+      "consecutive_errors": 3,
+      "open_until_utc": 1798299455
     },
     "gemini": {
       "recent": [
@@ -239,7 +241,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -277,6 +278,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -375,39 +377,6 @@
     }
   },
   "cache": {
-    "8e920addb34549338db32f57": {
-      "at": 1797941061,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nick Cushing asume el mando de Arsenal Women y genera debate",
-        "caption": "Nick Cushing es el nuevo entrenador del Arsenal femenino, llega tras su paso por Manchester City. La hinchada se pregunta si podrá devolver al club a la lucha por títulos locales, tras una temporada irregular. Mientras tanto, Tottenham Women anotó su primera victoria histórica contra Manchester United, rompiendo una sequía de derrotas.",
-        "visual_subject": "Nick Cushing",
-        "personas": [
-          "Nick Cushing",
-          "Faye Carruthers",
-          "Sophie Downey",
-          "Ayisha Gulati",
-          "Sonia Bompastor"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Tottenham",
-          "Manchester United",
-          "Chelsea",
-          "Manchester City",
-          "Everton",
-          "Birmingham",
-          "West Ham",
-          "London City Lionesses",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "WSL"
-        ],
-        "ciudad": ""
-      }
-    },
     "663d63832c136dea3485900e": {
       "at": 1797941157,
       "provider": "groq",
@@ -4969,6 +4938,30 @@
         "ciudad": [
           "Birmingham"
         ]
+      }
+    },
+    "99884444cad7e4ffaec4e41a": {
+      "at": 1798298978,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pochettino dice que el partido contra Forest es clave",
+        "caption": "Mauricio Pochettino considera que el partido de Manchester United contra Nottingham Forest es un 'debe ganar' para salir de la última posición en la tabla. El equipo de Pochettino ha mejorado en rendimiento, pero ha sufrido cinco derrotas en seis partidos de Premier League bajo su dirección. Pochettino busca levantar al equipo y cree que la victoria es crucial para generar momentum antes de enfrentar a rivales de descenso como Sunderland.",
+        "cover": "debe ganar",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Oliver Glasner"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Nottingham Forest",
+          "Sunderland"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
