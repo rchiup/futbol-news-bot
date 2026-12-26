@@ -2,20 +2,22 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3517
+        3517,
+        3321
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 6,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -26,11 +28,11 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -39,14 +41,46 @@
       "quality": [
         100
       ],
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1798272613
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1798275017
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        25899
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "zai",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "ok",
@@ -85,6 +119,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -92,7 +127,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -131,14 +165,14 @@
         "rej",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -177,6 +211,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -185,7 +220,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -219,14 +253,15 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798250479
+      "consecutive_errors": 9,
+      "open_until_utc": 1798272613
     },
     "nvidia": {
       "recent": [
@@ -244,10 +279,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 15,
-      "open_until_utc": 1798188477
+      "consecutive_errors": 16,
+      "open_until_utc": 1798275017
     },
     "zai": {
       "recent": [
@@ -265,37 +301,14 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "60272252280df14cf09e8f59": {
-      "at": 1797907395,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Claudio Echeverri brilla en la goleada de Benfica ante Rio Ave",
-        "caption": "Claudio Echeverri marcó el cuarto tanto en el 5-2 de Benfica frente a Rio Ave por la fecha 15 de la Primeira Liga. El mediocampista también participó en la jugada del primer gol tras ejecutar un tiro de esquina que terminó en el tanto de Alexander Bah. Con este resultado, el equipo se mantiene firme en la pelea por el título del torneo portugués tras revertir un marcador adverso.",
-        "visual_subject": "Claudio Echeverri",
-        "personas": [
-          "Claudio Echeverri",
-          "Vangelis Pavlidis",
-          "João Tomé",
-          "Ennio van der Gouw",
-          "Tomás Araújo",
-          "Alexander Bah"
-        ],
-        "clubes": [
-          "Benfica",
-          "Rio Ave"
-        ],
-        "competicion": "Primeira Liga",
-        "ciudad": "Vila do Conde"
-      }
-    },
     "51c609165b68e60900ba5dd0": {
       "at": 1797907399,
       "provider": "cloudflare",
@@ -4835,6 +4848,27 @@
         ],
         "competicion": "NBA",
         "ciudad": "Los Angeles"
+      }
+    },
+    "7cc9b3cee3cf984c0e6747de": {
+      "at": 1798253443,
+      "provider": "zai",
+      "model": "glm-4.5-flash",
+      "data": {
+        "headline": "LeBron y Bronny, primer padre e hijo en enfrentarse en NBA",
+        "caption": "LeBron James anotó 24 puntos pero su hijo Bronny le hizo una defensa clave en la victoria de Sixers sobre Lakers 126-104. 'No ni siquiera sueñas con ese tipo de cosas', dijo LeBron tras el histórico duelo familiar. El partido marcó el regreso de LeBron a Los Ángeles tras dejar a los Lakers en la temporada baja.",
+        "cover": "Padre e hijo",
+        "visual_subject": "LeBron James",
+        "personas": [
+          "LeBron James",
+          "Bronny James"
+        ],
+        "clubes": [
+          "Philadelphia 76ers",
+          "Los Angeles Lakers"
+        ],
+        "competicion": "NBA",
+        "ciudad": "Los Ángeles"
       }
     }
   }

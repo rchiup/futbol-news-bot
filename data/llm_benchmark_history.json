@@ -2553,5 +2553,148 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2026-12-26T02:42:25.670121+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 3337,
+        "headline": "LeBron James supera a su hijo Bronny en duelo histórico",
+        "caption": "LeBron James anotó 24 puntos y los 76ers derrotaron a los Lakers 126-104. Bronny James defendió a su padre en un cuarto período y logró una parada. LeBron James se convirtió en el primer padre en enfrentar a su hijo en un partido de la NBA.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "ok",
+        "latency_ms": 25916,
+        "headline": "LeBron y Bronny, primer padre e hijo en enfrentarse en NBA",
+        "caption": "LeBron James anotó 24 puntos pero su hijo Bronny le hizo una defensa clave en la victoria de Sixers sobre Lakers 126-104. 'No ni siquiera sueñas con ese tipo de cosas', dijo LeBron tras el histórico duelo familiar. El partido marcó el regreso de LeBron a Los Ángeles tras dejar a los Lakers en la temporada baja.",
+        "readability_score": 100
+      }
+    ],
+    "source_title": "‘You don’t even dream about that’: LeBron and Bronny James become first father and son to face off in NBA",
+    "sport": "NBA",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2026-12-26",
+      "last_success": "zai",
+      "providers": {
+        "cloudflare": {
+          "attempts": 4,
+          "success": 2,
+          "failures": 0,
+          "avg_latency_ms": 3419,
+          "avg_readability": 100.0,
+          "rejections": 2,
+          "last_error": "content_rejected",
+          "recent_availability": 0.83,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 6,
+          "success": 2,
+          "failures": 0,
+          "avg_latency_ms": 1688,
+          "avg_readability": 100.0,
+          "rejections": 4,
+          "last_error": "content_rejected",
+          "recent_availability": 0.92,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 2,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 1006,
+          "avg_readability": 100.0,
+          "rejections": 1,
+          "last_error": "content_rejected",
+          "recent_availability": 0.42,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "invalid_output",
+          "recent_availability": 0.21,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.06,
+          "circuit_open": true,
+          "demoted": true
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 1,
+          "failures": 0,
+          "avg_latency_ms": 25899,
+          "avg_readability": 100.0,
+          "rejections": 0,
+          "last_error": null,
+          "recent_availability": 0.33,
+          "circuit_open": false,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
