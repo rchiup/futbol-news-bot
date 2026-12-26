@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 27,
+      "attempts": 60,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -32,7 +32,8 @@
         7413,
         3224,
         3435,
-        4522
+        4522,
+        3769
       ],
       "quality": [
         100,
@@ -61,13 +62,14 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 32,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 75,
+      "attempts": 76,
       "success": 26,
       "failures": 14,
       "latencies_ms": [
@@ -126,8 +128,8 @@
         100,
         100
       ],
-      "rejections": 35,
-      "last_error": "http_429",
+      "rejections": 36,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798318408
     },
     "gemini": {
@@ -161,14 +163,14 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 0,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [],
       "quality": [],
       "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1798319489
+      "blocked_until_utc": 1798344125
     },
     "nvidia": {
       "attempts": 1,
@@ -193,11 +195,10 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -236,7 +237,8 @@
         "err",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -293,7 +295,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -328,6 +329,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -335,7 +337,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "err",
         "rej",
@@ -368,6 +369,7 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
@@ -376,8 +378,8 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 10,
-      "open_until_utc": 1798319489
+      "consecutive_errors": 11,
+      "open_until_utc": 1798344125
     },
     "nvidia": {
       "recent": [
@@ -425,27 +427,6 @@
     }
   },
   "cache": {
-    "480fc85c0a1b65d85501c34b": {
-      "at": 1797984794,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Gustavo Álvarez borra a Rodrigo Rey de Independiente para 2027",
-        "caption": "El arquero Rodrigo Rey dejará Independiente al finalizar su contrato tras cuatro años en el club. La decisión fue tomada por el DT Gustavo Álvarez, quien comunicó que el futbolista no forma parte de su proyecto deportivo para la temporada 2027. El jugador de 35 años se irá libre del Rojo al no ser tenido en cuenta por el cuerpo técnico.",
-        "visual_subject": "Rodrigo Rey",
-        "personas": [
-          "Rodrigo Rey",
-          "Gustavo Álvarez"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
     "294b649567ae2c41d03fdea5": {
       "at": 1797984799,
       "provider": "cloudflare",
@@ -5091,6 +5072,36 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "57359c61c9bbc93561a49ce9": {
+      "at": 1798322529,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Nación Deportes ofrece programación deportiva",
+        "caption": "La Nación Deportes presenta la programación de televisión y streaming para el domingo 27 de diciembre de 2026, con partidos de la Premier League, Liga Nacional y NBA. Se destacan los partidos Coventry vs. Chelsea, Manchester United vs. Nottingham Forest y Crystal Palace vs. Arsenal en la Premier League, mientras que en la NBA se enfrentarán Houston Rockets vs. Oklahoma City Thunder y New York Knicks vs. Brooklyn Nets.",
+        "cover": "Premier y NBA",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Chelsea",
+          "Manchester United",
+          "Arsenal",
+          "Coventry",
+          "Nottingham Forest",
+          "Crystal Palace",
+          "Houston Rockets",
+          "Oklahoma City Thunder",
+          "New York Knicks",
+          "Brooklyn Nets"
+        ],
+        "competicion": [
+          "Premier League",
+          "Liga Nacional",
+          "NBA"
         ],
         "ciudad": []
       }
