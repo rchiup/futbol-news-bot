@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 19,
+      "attempts": 48,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -24,7 +24,8 @@
         3934,
         3435,
         3238,
-        2953
+        2953,
+        9282
       ],
       "quality": [
         100,
@@ -45,7 +46,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 28,
       "last_error": "content_rejected"
@@ -255,7 +257,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -288,6 +289,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -387,30 +389,6 @@
     }
   },
   "cache": {
-    "7e4a1e6485751733e038d432": {
-      "at": 1797946079,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Juan Peinipil defiende a Mauro ante amenazas de la hinchada de Colón",
-        "caption": "Juan Peinipil, futbolista de Deportivo Madryn, defendió a su primo Mauro, defensor de Colón, ante las amenazas de la hinchada colonicista por su expulsión en la final del Reducido de Primera Nacional. Peinipil afirmó que Mauro “ha dejado la vida en cada partido” y criticó la decisión que le impide volver a Santa Fe, avivando la polémica entre la dirigencia y la afición. Los hinchas de Colón, indignados, pidieron sanciones más duras contra el árbitro.",
-        "visual_subject": "Juan Peinipil",
-        "personas": [
-          "Juan Peinipil",
-          "Mauro"
-        ],
-        "clubes": [
-          "Deportivo Madryn",
-          "Colón"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": [
-          "Santa Fe"
-        ]
-      }
-    },
     "df5cd9a5a81d496c0b4e9e1c": {
       "at": 1797946172,
       "provider": "gemini",
@@ -4987,6 +4965,34 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "7ab944e840ca39dd4dbfd815": {
+      "at": 1798301985,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea considera préstamo para Geovany Quenda",
+        "caption": "Geovany Quenda podría salir a préstamo en enero, según talkSPORT. El jugador de 19 años ha hecho solo ocho apariciones en la Premier League desde su llegada al club en verano. Quenda se unió a Chelsea por £40 millones en marzo de 2025, pero ha fallado en registrar una sola contribución goleadora. El entrenador Xabi Alonso considera a Quenda un talento a largo plazo, pero parece haber caído en desgracia en el equipo.",
+        "cover": "Préstamo",
+        "visual_subject": "Geovany Quenda",
+        "personas": [
+          "Geovany Quenda",
+          "Kendry Paez",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Sporting CP",
+          "Tottenham Hotspur",
+          "Nottingham Forest"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
