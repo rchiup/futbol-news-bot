@@ -21,8 +21,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
-      "success": 11,
+      "attempts": 29,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         1491,
@@ -35,7 +35,8 @@
         707,
         1965,
         1501,
-        1977
+        1977,
+        1671
       ],
       "quality": [
         100,
@@ -48,6 +49,7 @@
         70,
         85,
         85,
+        100,
         100
       ],
       "rejections": 17,
@@ -99,7 +101,7 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -111,7 +113,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -142,7 +143,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -331,33 +333,6 @@
     }
   },
   "cache": {
-    "90fad66f69be2b558a3a7f8c": {
-      "at": 1797908699,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ollie Watkins descarta unirse a Manchester United",
-        "caption": "Ollie Watkins, delantero de Al-Hilal, ha expresado que no tiene interés en unirse a Manchester United en el mercado de pases de enero. A pesar de que Manchester United y Tottenham Hotspur han mostrado interés en él, Watkins ha afirmado que es feliz en Al-Hilal y no desea regresar a la Premier League. Watkins ha anotado 16 goles en 18 partidos con Al-Hilal después de unirse al club en agosto.",
-        "visual_subject": "Ollie Watkins",
-        "personas": [
-          "Ollie Watkins",
-          "Mauricio Pochettino",
-          "Ben Jacobs",
-          "Gary Neville",
-          "Rooney"
-        ],
-        "clubes": [
-          "Al-Hilal",
-          "Manchester United",
-          "Tottenham Hotspur",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "c1e6ce33d85beccec4f5a736": {
       "at": 1797908842,
       "provider": "cloudflare",
@@ -4879,6 +4854,29 @@
           "Liverpool"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "125a89335bff3b3fabf6d7a5": {
+      "at": 1798276993,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Man United apunta a Jarell Quansah, según reportes",
+        "caption": "Manchester United está evaluando al ex‑Liverpool Jarell Quansah como refuerzo defensivo, según informa Football365. El club inglés, que quedó último en la tabla navideña, busca un central o lateral con experiencia en Premier y 11 selecciones, mientras Bayer Leverkusen se muestra reacio a vender.",
+        "cover": "Quansah",
+        "visual_subject": "Jarell Quansah",
+        "personas": [
+          "Jarell Quansah"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Bayer Leverkusen"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
