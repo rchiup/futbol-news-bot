@@ -2,8 +2,8 @@
   "date_utc": "2026-12-26",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
-      "success": 8,
+      "attempts": 30,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3517,
@@ -13,7 +13,9 @@
         3526,
         3651,
         2868,
-        5154
+        5154,
+        3668,
+        2381
       ],
       "quality": [
         100,
@@ -22,6 +24,8 @@
         100,
         85,
         85,
+        100,
+        100,
         100,
         100
       ],
@@ -218,8 +222,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -242,6 +244,8 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -342,56 +346,6 @@
     }
   },
   "cache": {
-    "f8b7f23bc85c7b312bdd7827": {
-      "at": 1797916325,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Neymar extiende contrato con Santos hasta 2027",
-        "caption": "Neymar firmó una extensión de contrato con Santos hasta 2027. El astro de 34 años se mantendrá en su club de origen. La noticia fue confirmada por ESPN.",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar"
-        ],
-        "clubes": [
-          "Santos"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "3357a50fd46337e2041f2a96": {
-      "at": 1797918521,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Aston Villa cambia cuatro titulares",
-        "caption": "Aston Villa hace cuatro cambios en su equipo luego de golear 6-0 a Coventry City. Alysson, Pau Torres, Matty Cash y João Gomes entran en la alineación titular. Tyrone Mings e Ibrahim Mbaye pasan al banco, mientras que Victor Lindelöf y Leon Goretzka no están en el equipo. El partido es contra Chelsea en la Premier League.",
-        "visual_subject": "",
-        "personas": [
-          "Alysson",
-          "Pau Torres",
-          "Matty Cash",
-          "João Gomes",
-          "Tyrone Mings",
-          "Ibrahim Mbaye",
-          "Victor Lindelöf",
-          "Leon Goretzka",
-          "David James",
-          "Roberto Di Matteo",
-          "David Lacey"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea",
-          "Coventry City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "322519c3c317e0db0a4b5152": {
       "at": 1797921713,
       "provider": "groq",
@@ -4896,6 +4850,54 @@
         "competicion": [
           "Premier League",
           "Saudi Pro League"
+        ],
+        "ciudad": []
+      }
+    },
+    "5abe08eb44ef2076679be04d": {
+      "at": 1798287188,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Evra le pide a Riquelme seis meses en Boca",
+        "caption": "Patrice Evra, exdefensor francés, le pidió a Juan Román Riquelme sumarse a Boca Juniors por seis meses. El pedido fue en tono de broma después de su visita a la despedida de Carlos Tevez en La Bombonera. Evra compartió plantel con Tevez en Manchester United y Juventus.",
+        "cover": "Seis meses",
+        "visual_subject": "Patrice Evra",
+        "personas": [
+          "Patrice Evra",
+          "Juan Román Riquelme",
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Manchester United",
+          "Juventus"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires",
+          "Dubái"
+        ]
+      }
+    },
+    "d9c5c5600144a224ed971c0e": {
+      "at": 1798287191,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Buendía titular en Aston Villa",
+        "caption": "Buendía estará en la titularidad del Aston Villa para enfrentar a Leeds United en el Boxing Day de la Premier League. El partido es parte de la tradicional jornada de fútbol inglés.",
+        "cover": "Boxing Day",
+        "visual_subject": "Buendía",
+        "personas": [
+          "Buendía"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Leeds United"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
