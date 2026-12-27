@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 21,
+      "attempts": 43,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -26,7 +26,8 @@
         3447,
         4254,
         3825,
-        8425
+        8425,
+        3124
       ],
       "quality": [
         100,
@@ -49,7 +50,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "content_rejected"
@@ -82,7 +84,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -101,7 +103,7 @@
         70,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -125,9 +127,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         174015
       ],
@@ -135,7 +137,7 @@
         100
       ],
       "rejections": 1,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
@@ -143,7 +145,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -181,6 +182,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -235,7 +237,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -274,6 +275,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -281,7 +283,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "err",
@@ -320,9 +321,10 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -373,32 +375,6 @@
     }
   },
   "cache": {
-    "23fabd013428dafa4c86fb5a": {
-      "at": 1798023225,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal sacrifica a Zubimendi para intentar fichar a Alex Scott",
-        "caption": "Arsenal abriría la puerta a vender a Martin Zubimendi para financiar la llegada del mediocampista de £100 millones Alex Scott. El objetivo es superar a Liverpool y Chelsea en la carrera por el joven de 23 años, según Sky Sports. Arteta, quien asegura que el plantel busca oportunidades, indicó que el fichaje podría llegar en enero o el próximo verano. Si se concreta, los Gunners tendrían que rearmar su mediocampo, lo que avivaría el debate entre la hinchada sobre sacrificar a un jugador por un talento de £100 millones.",
-        "visual_subject": "Martin Zubimendi",
-        "personas": [
-          "Martin Zubimendi",
-          "Alex Scott",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Liverpool",
-          "Chelsea",
-          "Bournemouth",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "7c610ca3bd059461b18f9bf5": {
       "at": 1798023228,
       "provider": "groq",
@@ -5087,6 +5063,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f6599ad2289d1cb5b2f700e2": {
+      "at": 1798388379,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Yan Diomande sufre tumulto en concierto",
+        "caption": "Yan Diomande, delantero del Real Madrid, debió ser evacuado por policías y personal de seguridad luego de quedar rodeado por asistentes en el estadio olímpico de Ébimpé, en Abiyán. La situación se descontroló cuando una multitud logró aproximarse al futbolista durante un concierto del rapero marfileño Himra. Diomande había subido al escenario para saludar al público y recibió una ovación antes de que la situación cambiara.",
+        "cover": "Tumulto en concierto",
+        "visual_subject": "Yan Diomande",
+        "personas": [
+          "Yan Diomande",
+          "Himra"
+        ],
+        "clubes": [
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Abiyán"
+        ]
       }
     }
   }
