@@ -104,8 +104,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 12,
+      "attempts": 31,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -119,7 +119,8 @@
         1912,
         1292,
         2119,
-        1508
+        1508,
+        2071
       ],
       "quality": [
         100,
@@ -133,9 +134,10 @@
         100,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -159,15 +161,17 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 11,
-      "success": 3,
+      "attempts": 12,
+      "success": 4,
       "failures": 4,
       "latencies_ms": [
         174015,
         108387,
-        198761
+        198761,
+        148809
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -177,12 +181,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "err",
         "rej",
         "err",
@@ -220,7 +222,9 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -319,7 +323,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "rej",
@@ -358,9 +361,10 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -411,44 +415,6 @@
     }
   },
   "cache": {
-    "93d04225862f0d9fadc21dd6": {
-      "at": 1798071501,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River: sanciones para dos jugadores expulsados",
-        "caption": "River Plate goleó 4-0 a Belgrano y festejó el título, pero terminó con 10 jugadores y un suplente expulsado. La expulsión de dos jugadores generó sanciones. El equipo de River sufrió las consecuencias de las rojas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Belgrano"
-        ],
-        "competicion": [
-          "Trofeo de Campeones"
-        ],
-        "ciudad": []
-      }
-    },
-    "2a0820b6f74d7ff3934cdb20": {
-      "at": 1798074248,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Martín Palermo lloró en la cancha de Boca",
-        "caption": "Martín Palermo se emocionó en la despedida de Carlos Tevez en la Bombonera. El máximo goleador histórico de Boca recibió una ovación inolvidable de los hinchas xeneizes. La emoción de Palermo conmovió al planeta fútbol.",
-        "visual_subject": "Martín Palermo",
-        "personas": [
-          "Martín Palermo",
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "39b9e5c625324e2d95d0f7c2": {
       "at": 1798074257,
       "provider": "cloudflare",
@@ -5190,6 +5156,52 @@
           "Nottingham Forest"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "489dcab943edfa034a5452e3": {
+      "at": 1798407319,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Joao Pedro hunde a Coventry con hat-trick y deja a Chelsea 3-1",
+        "caption": "Joao Pedro anotó tres goles y le dio la victoria a Chelsea ante Coventry (3-1). Con los tres puntos, Chelsea se acerca al grupo de los cuatro primeros de la Premier.",
+        "cover": "Hat-trick 3-1",
+        "visual_subject": "Joao Pedro",
+        "personas": [
+          "Joao Pedro"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Coventry"
+        ]
+      }
+    },
+    "53a57aac821463285d486350": {
+      "at": 1798407470,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Disasi empató para el Crystal Palace y Arsenal quedó a cuatro puntos",
+        "caption": "Disasi marcó de cabeza para el Crystal Palace y el Arsenal empató en Selhurst Park. Según BBC Sport, el empate dejó al Arsenal con una ventaja de cuatro puntos en la Premier League.",
+        "cover": "Cuatro puntos",
+        "visual_subject": "Disasi",
+        "personas": [
+          "Disasi"
+        ],
+        "clubes": [
+          "Crystal Palace",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
