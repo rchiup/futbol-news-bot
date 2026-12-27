@@ -2,17 +2,19 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 9,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         5349,
         7775,
         2588,
         2817,
-        2051
+        2051,
+        2185
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -77,7 +79,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -175,7 +177,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -212,7 +213,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -311,33 +313,6 @@
     }
   },
   "cache": {
-    "4475d11269664473b69f827d": {
-      "at": 1797985125,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lautaro Di Lollo disfruta vacaciones en Miami y Bahamas",
-        "caption": "El defensor de Boca Juniors Lautaro Di Lollo compartió imágenes de sus vacaciones en Miami y Bahamas junto a su pareja. Publicó en Instagram escenas de sus recorridos, compras, playas y paseos en un lujoso auto deportivo. Di Lollo acumuló 4.122 minutos en cancha en 2026, contribuyendo a los títulos de Tabla Anual, Copa Sudamericana y Copa Argentina.",
-        "visual_subject": "Lautaro Di Lollo",
-        "personas": [
-          "Lautaro Di Lollo",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "River"
-        ],
-        "competicion": [
-          "Tabla Anual",
-          "Copa Sudamericana",
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Miami",
-          "Bahamas"
-        ]
-      }
-    },
     "5b33a8ae7b5b952772c56662": {
       "at": 1797985279,
       "provider": "cloudflare",
@@ -4987,6 +4962,26 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "cd7bea504ba4fa9e7da10a80": {
+      "at": 1798344699,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca define plantel para 2027",
+        "caption": "Leandro Paredes y Miguel Merentiel son fundamentales para el Xeneize. Algunos jugadores podrían irse.",
+        "cover": "",
+        "visual_subject": "",
+        "personas": [
+          "Leandro Paredes",
+          "Miguel Merentiel"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
