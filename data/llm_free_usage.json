@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 26,
       "failures": 0,
       "latencies_ms": [
@@ -61,12 +61,12 @@
         85,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 17,
-      "success": 9,
+      "attempts": 18,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         897,
@@ -77,7 +77,8 @@
         2582,
         1062,
         949,
-        2845
+        2845,
+        909
       ],
       "quality": [
         100,
@@ -85,6 +86,7 @@
         85,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -159,7 +161,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -209,7 +211,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "ok",
@@ -248,6 +249,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -256,7 +258,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -294,7 +295,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -393,26 +395,6 @@
     }
   },
   "cache": {
-    "4769af3acdcf30dee71d5c3a": {
-      "at": 1798049144,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca Juniors apunta a argentino de 29 años del Cruz Azul",
-        "caption": "El Xeneize recibió la oferta de un delantero argentino de 29 años que milita en Cruz Azul. El jugador sería la alternativa de Boca si no se concretan las negociaciones por Tiago Palacios. En México, el argentino acaba de levantar su segundo título de liga, lo que lo convierte en una pieza con experiencia de campeón. La llegada podría reforzar al plantel de la roja en la próxima temporada.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Cruz Azul"
-        ],
-        "competicion": [
-          "Liga MX",
-          "Primera División"
-        ],
-        "ciudad": []
-      }
-    },
     "330966f93ce7f4c64f14d4e3": {
       "at": 1798050212,
       "provider": "groq",
@@ -5123,6 +5105,31 @@
           "Champions League de Asia"
         ],
         "ciudad": []
+      }
+    },
+    "9cb2fafa313d4a307f86e164": {
+      "at": 1798400016,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Gabriel Heinze arenga a los jugadores del Arsenal en español",
+        "caption": "Gabriel Heinze motivó al plantel del Arsenal en su idioma natal antes del duelo frente al Crystal Palace por la Premier League. El argentino integra actualmente el cuerpo técnico encabezado por Mikel Arteta en el equipo londinense.",
+        "cover": "Heinze arenga Arsenal",
+        "visual_subject": "Gabriel Heinze",
+        "personas": [
+          "Gabriel Heinze",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
