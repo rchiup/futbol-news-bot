@@ -69,7 +69,7 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 10,
       "failures": 0,
       "latencies_ms": [
@@ -96,12 +96,12 @@
         100,
         100
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
-      "success": 8,
+      "attempts": 25,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -111,7 +111,8 @@
         869,
         1615,
         1767,
-        1668
+        1668,
+        1912
       ],
       "quality": [
         100,
@@ -121,6 +122,7 @@
         70,
         100,
         70,
+        100,
         100
       ],
       "rejections": 16,
@@ -165,12 +167,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -208,14 +209,14 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "rej",
@@ -254,7 +255,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -399,35 +401,6 @@
     }
   },
   "cache": {
-    "814d117b3383bb306a21f50c": {
-      "at": 1798063801,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Crisis de Franco Mastantuono en la Fiorentina: futuro incierto",
-        "caption": "Franco Mastantuono, mediocampista argentino de 19 años, manifestó su descontento por la escasa participación en la Fiorentina. El club violeta, sorprendido y molesto, hizo que el director deportivo Fabio Paratici contactara al Real Madrid. Mastantuono no fue titular en la Copa Italia contra el Napoli y solo jugó 16 minutos en el empate 2-2 frente al Bologna, rompiendo una racha de 15 partidos como titular. Con el jugador de vacaciones en Argentina, su futuro en la Serie A sigue sin claridad.",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Fabio Paratici"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "Napoli",
-          "Bologna",
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Italia",
-          "Serie A"
-        ],
-        "ciudad": [
-          "Argentina",
-          "Azul"
-        ]
-      }
-    },
     "24864dd6d88c75f1b9871f3b": {
       "at": 1798064881,
       "provider": "groq",
@@ -5138,6 +5111,36 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "45e4f584c788c57ee77a852c": {
+      "at": 1798404110,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alonso obliga a Fofana a disculparse tras abucheos de la hinchada",
+        "caption": "Wesley Fofana recibió la orden de Xabi Alonso de disculparse tras ser abucheado por la hinchada del Chelsea. El defensa, que volvió a jugar tras un mes y participó en la victoria 3-1 ante Coventry, había sido vilipendiado por los fans tras su falta de penal en la derrota por penales contra Liverpool y una entrevista polémica con el youtuber Zack Nani.",
+        "cover": "Abucheos",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso",
+          "Zack Nani"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry City",
+          "Nottingham Forest",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League",
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Coventry",
+          "Nottingham"
+        ]
       }
     }
   }
