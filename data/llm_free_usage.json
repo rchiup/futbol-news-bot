@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 18,
       "failures": 0,
       "latencies_ms": [
@@ -45,12 +45,12 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
-      "success": 6,
+      "attempts": 14,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         897,
@@ -58,7 +58,8 @@
         998,
         914,
         9814,
-        2582
+        2582,
+        1062
       ],
       "quality": [
         100,
@@ -66,6 +67,7 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 7,
@@ -107,7 +109,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -159,7 +161,6 @@
       "recent": [
         "err",
         "err",
-        "err",
         "ok",
         "rej",
         "err",
@@ -196,7 +197,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -205,7 +207,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -241,6 +242,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -341,29 +343,6 @@
     }
   },
   "cache": {
-    "f1f214c7d47924c92d3dbacd": {
-      "at": 1797996171,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Verstappen supera a Fangio y Senna en polémico ranking",
-        "caption": "Un portal especializado posicionó a Max Verstappen como el mejor piloto de la historia de la Fórmula 1, por delante de Juan Manuel Fangio y Michael Schumacher. El sistema empleado generó polémica porque dejó afuera del top diez a Ayrton Senna. El ranking utilizó una versión adaptada del sistema Elo para comparar pilotos de distintas épocas.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Juan Manuel Fangio",
-          "Michael Schumacher",
-          "Ayrton Senna",
-          "Kimi Antonelli",
-          "Fernando Alonso"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "5ecc57e71559977a08e9f9af": {
       "at": 1797996176,
       "provider": "cloudflare",
@@ -5025,6 +5004,48 @@
         "ciudad": [
           "Rio de Janeiro"
         ]
+      }
+    },
+    "73930966aacd89960f812c45": {
+      "at": 1798381753,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal busca ampliar su ventaja ante un Crystal Palace diezmado",
+        "caption": "Arsenal visita a Crystal Palace en Selhurst Park con el objetivo de recuperar seis puntos de ventaja en la cima de la Premier League. El equipo local llega con múltiples bajas, incluyendo a Jean-Philippe Mateta por una lesión en el isquiotibial y la duda de Jorgen Strand Larsen.",
+        "cover": "Arsenal busca ventaja",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Jean-Philippe Mateta",
+          "Jorgen Strand Larsen",
+          "Eddie Nketiah",
+          "Jaydee Canvot",
+          "Jefferson Lerma",
+          "Ben Chilwell",
+          "Tyrick Mitchell",
+          "Quinten Timber",
+          "Chadi Riad",
+          "Honest Ahanor",
+          "Ismaila Sarr",
+          "Walter Benitez",
+          "Cheick Doucoure",
+          "Bukayo Saka",
+          "Mikel Arteta",
+          "Ezri Konsa",
+          "William Saliba",
+          "Eberechi Eze",
+          "Christos Tzolis"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester United",
+          "Manchester City",
+          "Sunderland",
+          "Bayern Munich"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
       }
     }
   }
