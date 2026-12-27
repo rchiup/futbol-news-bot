@@ -53,8 +53,8 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 14,
-      "success": 7,
+      "attempts": 15,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         897,
@@ -63,7 +63,8 @@
         914,
         9814,
         2582,
-        1062
+        1062,
+        949
       ],
       "quality": [
         100,
@@ -71,6 +72,7 @@
         85,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -135,7 +137,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -186,7 +188,6 @@
     "gemini": {
       "recent": [
         "err",
-        "err",
         "ok",
         "rej",
         "err",
@@ -224,6 +225,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -369,20 +371,6 @@
     }
   },
   "cache": {
-    "7cee41f0aff3163fcf6c175d": {
-      "at": 1798021160,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "AFA firmó acuerdo para tres amistosos de la Selección en Asia",
-        "caption": "La AFA firmó un acuerdo para que la Selección Argentina dispute tres amistosos en Asia. El pacto, que busca expandir la marca albiceleste en China y otros países asiáticos, llega tras dos giras frustradas en 2024 y este año. Sin embargo, los partidos solo se jugarán una vez que la FIFA otorgue el aval definitivo, lo que mantiene la fecha en el aire.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1c9f89a763d7c942538ba0bf": {
       "at": 1798023222,
       "provider": "groq",
@@ -5068,6 +5056,31 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8b0cce8247520dcd70ad2599": {
+      "at": 1798386040,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Dibu Martínez salva a Chelsea con una atajada espectacular ante Coventry",
+        "caption": "Emiliano Martínez evitó el empate parcial de Coventry City tras un desvío accidental de su compañero Morgan Rogers. La intervención del arquero argentino permitió que Chelsea mantuviera su ventaja y terminara sentenciando el 3-0 con un hat-trick de João Pedro.",
+        "cover": "Dibu Martínez",
+        "visual_subject": "Emiliano Martínez",
+        "personas": [
+          "Emiliano Martínez",
+          "João Pedro",
+          "Gustavo Hamer",
+          "Morgan Rogers",
+          "Xabi Alonso",
+          "Cole Palmer"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Coventry"
       }
     }
   }
