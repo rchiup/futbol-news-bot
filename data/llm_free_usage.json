@@ -76,7 +76,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -93,7 +93,7 @@
         70,
         70
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -115,13 +115,24 @@
       "rejections": 0,
       "last_error": "timeout",
       "blocked_until_utc": 0
+    },
+    "openrouter": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        174015
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -160,7 +171,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -260,7 +272,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "rej",
         "err",
         "rej",
@@ -298,10 +309,11 @@
         "err",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 11,
-      "open_until_utc": 1798344125
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -351,28 +363,6 @@
     }
   },
   "cache": {
-    "d26dc0fac009f26ff9644c31": {
-      "at": 1798020384,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Guillermo Barros Schelotto rescindió con Vélez y tiene vía libre para Racing",
-        "caption": "Guillermo Barros Schelotto, “El Profesor”, firmó la rescisión con Vélez y quedó libre para volver a Racing. El sábado 26 dirigirá su primera práctica en el equipo de Avellaneda, donde también vuelve a entrenar a Quinteros en el Fortín. El regreso del campeón de 2024 refuerza al plantel de Racing y deja al Mellizo sin DT, avivando la discusión entre ambas hinchadas.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto",
-          "Quinteros"
-        ],
-        "clubes": [
-          "Vélez Sarsfield",
-          "Racing Club"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
     "2d65ff7ce8f15029a1cf6506": {
       "at": 1798020688,
       "provider": "groq",
@@ -5058,6 +5048,25 @@
           20,
           55
         ]
+      }
+    },
+    "f6ceab9c0a4a18fd2395cba4": {
+      "at": 1798384474,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "El convencimiento atroz de Claudio Ubeda dio el título a Racing 2001",
+        "caption": "Claudio Ubeda, capitán de Racing, recordó el convencimiento atroz que gestó el título 2001. Sufrió etapas muy duras en su club anterior antes de la consagración.",
+        "cover": "Convencimiento atroz",
+        "visual_subject": "Claudio Ubeda",
+        "personas": [
+          "Claudio Ubeda"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
