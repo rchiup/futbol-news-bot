@@ -1,203 +1,22 @@
 {
-  "date_utc": "2026-12-26",
+  "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 28,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        3517,
-        3321,
-        4902,
-        2556,
-        3526,
-        3651,
-        2868,
-        5154,
-        3668,
-        2381,
-        2705,
-        2917,
-        3261,
-        4505,
-        4179,
-        3934,
-        3435,
-        3238,
-        2953,
-        9282,
-        3009,
-        3382,
-        5881,
-        7413,
-        3224,
-        3435,
-        4522,
-        3769
+        5349,
+        7775
       ],
       "quality": [
         100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85
-      ],
-      "rejections": 32,
-      "last_error": "content_rejected"
-    },
-    "groq": {
-      "attempts": 87,
-      "success": 27,
-      "failures": 19,
-      "latencies_ms": [
-        1491,
-        1884,
-        1434,
-        1604,
-        864,
-        890,
-        1405,
-        707,
-        1965,
-        1501,
-        1977,
-        1671,
-        1173,
-        1435,
-        1252,
-        1467,
-        1904,
-        1477,
-        2049,
-        1553,
-        1732,
-        1503,
-        1985,
-        1297,
-        1394,
-        1648,
-        1304
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        70,
-        70,
-        70,
-        70,
-        85,
-        85,
-        100,
-        100,
-        100,
-        70,
-        70,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 41,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798330548
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 9,
-      "failures": 3,
-      "latencies_ms": [
-        1006,
-        987,
-        864,
-        1224,
-        953,
-        4095,
-        1022,
-        1292,
-        992
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85
-      ],
-      "rejections": 8,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 3,
-      "success": 0,
-      "failures": 3,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798344125
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798275017
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 1,
-      "failures": 0,
-      "latencies_ms": [
-        25899
-      ],
-      "quality": [
         100
       ],
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -295,8 +114,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -331,6 +148,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -429,45 +248,6 @@
     }
   },
   "cache": {
-    "1e6fb6e7670dbd72f60c5c6f": {
-      "at": 1797984808,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gimnasia de Mendoza pierde a sus dos arqueros",
-        "caption": "El Lobo tendrá que buscar refuerzos en el mercado de pases para el 2027. Los dos arqueros que formaron parte del plantel en la última temporada dejarán el club, según informa Olé Argentina. Esto obligará a Gimnasia a renovar su arco por completo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Gimnasia de Mendoza"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Mendoza"
-        ]
-      }
-    },
-    "a4e04b5054638b39987dfa07": {
-      "at": 1797984810,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River podría perder a uno de sus fichajes estrella",
-        "caption": "La propuesta del conjunto de Pamplona consiste en una cesión por seis meses con una opción de compra de tres millones de euros por la mitad del pase. River invirtió millones en este jugador y ahora podría recuperar parte de esa inversión. La cláusula de compra se volverá obligatoria si la entidad española finaliza entre las diez mejores posiciones de La Liga.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": [
-          "Pamplona",
-          "Núñez"
-        ]
-      }
-    },
     "ef91aca4608cc24daf4a9bf0": {
       "at": 1797984815,
       "provider": "cloudflare",
@@ -5106,6 +4886,54 @@
           "Tigres"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "6cfeca0abad284aa4bc1999d": {
+      "at": 1798329721,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta ve a Crystal Palace como muy peligroso",
+        "caption": "Mikel Arteta advierte que Crystal Palace es un rival muy peligroso para Arsenal. El DT demanda a sus jugadores que mantengan el ritmo en la búsqueda de su segundo título consecutivo en la Premier League.",
+        "cover": "Peligroso",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ba7d18aec999210e0d2b25fe": {
+      "at": 1798329729,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta busca el control total en defensa",
+        "caption": "Mikel Arteta prefiere ganar 3-2 que 1-0, pero Arsenal no mantiene la valla invicta desde noviembre. El equipo visitará a Crystal Palace el domingo. Arteta busca el equilibrio perfecto entre defensa y ataque.",
+        "cover": "Sin valla invicta",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester United",
+          "Hull",
+          "Fulham",
+          "Ipswich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
