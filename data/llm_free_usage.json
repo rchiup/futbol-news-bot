@@ -88,8 +88,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
-      "success": 6,
+      "attempts": 19,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -97,7 +97,8 @@
         1623,
         1138,
         869,
-        1615
+        1615,
+        1767
       ],
       "quality": [
         100,
@@ -105,7 +106,8 @@
         100,
         70,
         70,
-        100
+        100,
+        70
       ],
       "rejections": 12,
       "last_error": "content_rejected"
@@ -149,11 +151,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -192,7 +193,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -383,28 +385,6 @@
     }
   },
   "cache": {
-    "445374185052c7c9bcc5a821": {
-      "at": 1798034731,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Conmebol revela ingresos de Boca en Sudamericana y los compara con Palmeiras",
-        "caption": "Conmebol confirmó la cifra exacta que Boca Juniors recibió tras alzarse campeón de la Copa Sudamericana en Barranquilla. El mismo informe mostró cuánto sumó Palmeiras como campeón de la Libertadores, generando debate sobre la brecha económica entre ambos torneos. Los hinchas de ambos lados cuestionan si la distribución actual favorece a los clubes sudamericanos más grandes y piden mayor transparencia.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa Sudamericana",
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
     "399c832ad875a31242000f77": {
       "at": 1798038750,
       "provider": "groq",
@@ -5109,6 +5089,32 @@
         ],
         "competicion": [
           "Champions League de Asia"
+        ],
+        "ciudad": []
+      }
+    },
+    "8431117058968ae4d6db081d": {
+      "at": 1798394126,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Montoya señala subestimación de Leclerc a Hamilton, desata bronca en Ferrari",
+        "caption": "Juan Pablo Montoya afirmó que Charles Leclerc se subestimó a Lewis Hamilton, lo que tensionó la convivencia en la Scuderia. El ex piloto colombiano dijo que la presión del británico eclipsó a Leclerc y perjudicó el funcionamiento colectivo durante la temporada pasada. Sus declaraciones llegan cuando Ferrari busca reemplazar a Fred Vasseur y se rumorea la posible llegada de Christian Horner.",
+        "cover": "Bronca Ferrari",
+        "visual_subject": "Juan Pablo Montoya",
+        "personas": [
+          "Juan Pablo Montoya",
+          "Charles Leclerc",
+          "Lewis Hamilton",
+          "Fred Vasseur",
+          "Christian Horner"
+        ],
+        "clubes": [
+          "Ferrari",
+          "Mercedes"
+        ],
+        "competicion": [
+          "Formula 1"
         ],
         "ciudad": []
       }
