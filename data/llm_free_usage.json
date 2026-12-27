@@ -84,7 +84,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
+      "attempts": 18,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -103,7 +103,7 @@
         70,
         100
       ],
-      "rejections": 10,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -127,13 +127,17 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 5,
-      "success": 1,
+      "attempts": 7,
+      "success": 3,
       "failures": 2,
       "latencies_ms": [
-        174015
+        174015,
+        108387,
+        198761
       ],
       "quality": [
+        100,
+        100,
         100
       ],
       "rejections": 2,
@@ -141,13 +145,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -181,6 +183,8 @@
         "ok",
         "rej",
         "ok",
+        "rej",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -284,8 +288,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "err",
-        "rej",
         "ok",
         "err",
         "ok",
@@ -322,9 +324,11 @@
         "err",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -375,55 +379,6 @@
     }
   },
   "cache": {
-    "7c610ca3bd059461b18f9bf5": {
-      "at": 1798023228,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chelsea apuesta al riesgo y vuelve a fichar a Sam Kerr",
-        "caption": "Sam Kerr firmó con Chelsea por tres años y medio, volviendo a Stamford Bridge solo seis meses después de su paso por Gotham FC. El fichaje, anunciado tras el fracaso de la negociación con Khadija Shaw, genera polémica porque el club apuesta a una delantera de 33 años sin garantías físicas. Chelsea, líder de la WSL con 36 goles en 13 partidos, busca un rematador clínico para suplir ausencias como Mayra Ramírez y Melvine Malard. Los hinchas celebran el regreso, pero la escasez de delanteras de élite convierte la contratación en un golpe durísimo al plan de ataque.",
-        "visual_subject": "Sam Kerr",
-        "personas": [
-          "Sam Kerr"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Gotham FC"
-        ],
-        "competicion": [
-          "Women's Super League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "4b8342e460b8375a25845f29": {
-      "at": 1798023697,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ian Wright critica a Arteta y pide que deje a Bruno Guimaraes",
-        "caption": "Ian Wright pidió a Mikel Arteta que deje fuera a Bruno Guimaraes tras la victoria 3‑2 de Arsenal ante Manchester United. Wright asegura que Myles Lewis‑Skelly, con Rice y Odegaard, daría un mediocampo más sólido. Su crítica aviva el debate sobre la alineación del centro del campo de los Gunners.",
-        "visual_subject": "Ian Wright",
-        "personas": [
-          "Ian Wright",
-          "Mikel Arteta",
-          "Bruno Guimaraes",
-          "Myles Lewis‑Skelly",
-          "Rice",
-          "Martin Odegaard"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "e298e16c4a2f75d7a3540b1e": {
       "at": 1798030050,
       "provider": "groq",
@@ -5085,6 +5040,63 @@
         "ciudad": [
           "Abiyán"
         ]
+      }
+    },
+    "d6b536d58233c6ae1692b68c": {
+      "at": 1798389059,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Szoboszlai presiona salida de Liverpool ante Real Madrid",
+        "caption": "Dominik Szoboszlai, de 26 años, firmó extensión de cinco años en julio pero ahora presiona salida. Real Madrid y Bayern Munich lo monitorizan mientras cae en la jerarquía bajo Andoni Iraola. Liverpool cuenta con Wirtz, Mac Allister y la emergente Trey Nyoni como opciones en el centro.",
+        "cover": "Salida Real Madrid",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Dominik Szoboszlai",
+          "Andoni Iraola",
+          "Arne Slot",
+          "Ronald Araujo",
+          "Trey Nyoni",
+          "Florian Wirtz",
+          "Alexis Mac Allister",
+          "Cascarino"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "Bayern Munich",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Liverpool",
+          "Madrid",
+          "Múnich",
+          "Barcelona"
+        ]
+      }
+    },
+    "cad97bfc281b8422c34f93a4": {
+      "at": 1798389261,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Joao Pedro regresa al Chelsea, anota tres y se lesiona",
+        "caption": "Joao Pedro regreso al Chelsea tras meses fuera y anotó tres goles contra Coventry. Sin embargo, salió lesionado poco después del tercer gol, según el reporte del partido.",
+        "cover": "Joao Pedro lesión",
+        "visual_subject": "Joao Pedro",
+        "personas": [
+          "Joao Pedro",
+          "Cole Palmer",
+          "Maxence Lacroix",
+          "Emiliano Martinez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Coventry"
       }
     }
   }
