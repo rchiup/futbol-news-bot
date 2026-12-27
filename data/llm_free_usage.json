@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
-      "success": 27,
+      "attempts": 53,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -32,7 +32,8 @@
         2258,
         3698,
         2332,
-        2401
+        2401,
+        4498
       ],
       "quality": [
         100,
@@ -60,6 +61,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -261,7 +263,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -298,7 +299,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -397,29 +399,6 @@
     }
   },
   "cache": {
-    "7312a3d3cd782cfd81ad7380": {
-      "at": 1798061456,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal renueva a Piero Hincapié hasta 2032",
-        "caption": "Arsenal firmó una extensión de contrato con el central ecuatoriano Piero Hincapié hasta 2032. La renovación garantiza la continuidad de la columna defensiva junto a Declan Rice y aleja los rumores del Barcelona. El Gunners aseguró la base del líder inglés en el mercado, reforzando su proyecto a largo plazo.",
-        "visual_subject": "Piero Hincapié",
-        "personas": [
-          "Piero Hincapié",
-          "Declan Rice"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Barcelona",
-          "Talleres de Córdoba"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "814d117b3383bb306a21f50c": {
       "at": 1798063801,
       "provider": "groq",
@@ -5132,6 +5111,30 @@
         ],
         "clubes": [
           "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "72dc64429b691b9e5ec69343": {
+      "at": 1798403843,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca Juniors cede a préstamo a Renzo Giampaoli y Joaquín Ruiz",
+        "caption": "Renzo Giampaoli y Joaquín Ruiz continuarán sus carreras en Platense y Godoy Cruz respectivamente. La decisión responde al pedido del entrenador Rodolfo Arruabarrena de reducir el plantel. Giampaoli disputó 54 partidos en Gimnasia y Esgrima La Plata, mientras que Ruiz apenas jugó tres partidos oficiales en Boca Juniors.",
+        "cover": "Préstamo",
+        "visual_subject": "Renzo Giampaoli",
+        "personas": [
+          "Renzo Giampaoli",
+          "Joaquín Ruiz",
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Platense",
+          "Godoy Cruz",
+          "Gimnasia y Esgrima La Plata"
         ],
         "competicion": [],
         "ciudad": []
