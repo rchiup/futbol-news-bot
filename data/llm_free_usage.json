@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
+      "attempts": 30,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -41,28 +41,30 @@
         100,
         100
       ],
-      "rejections": 12,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 10,
-      "success": 5,
+      "attempts": 12,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         897,
         871,
         998,
         914,
-        9814
+        9814,
+        2582
       ],
       "quality": [
         100,
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -101,7 +103,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -155,8 +157,6 @@
         "err",
         "err",
         "err",
-        "err",
-        "err",
         "ok",
         "rej",
         "err",
@@ -190,6 +190,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -197,8 +199,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -236,6 +236,8 @@
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -335,35 +337,6 @@
     }
   },
   "cache": {
-    "03b3f27284a2f70cd798cc12": {
-      "at": 1797995254,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham contrata a Piero Ausilio como director deportivo",
-        "caption": "Piero Ausilio se une a Tottenham como director deportivo después de 28 años en Inter Milan. Ausilio ayudó a construir equipos que ganaron múltiples títulos domésticos y europeos en el San Siro. El club londinense enfrentó una dura competencia para asegurar su fichaje.",
-        "visual_subject": "Piero Ausilio",
-        "personas": [
-          "Piero Ausilio",
-          "Roberto De Zerbi",
-          "Fabio Paratici",
-          "Johan Lange"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Inter Milan",
-          "Man United"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": [
-          "Londres",
-          "Milán"
-        ]
-      }
-    },
     "c7308c276f609166ba45f6b3": {
       "at": 1797995257,
       "provider": "cloudflare",
@@ -5009,6 +4982,34 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "413b18f2aeb01d32c16ed6bd": {
+      "at": 1798376958,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca debuta ante Atenas de Río Cuarto en la Copa Argentina 2027",
+        "caption": "Boca Juniors iniciará la defensa de su título frente a Atenas de Río Cuarto en los 32avos de final. El campeón vigente buscará revalidar su corona en el torneo que otorga un cupo directo a la Copa Libertadores 2028.",
+        "cover": "Boca debuta",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "Atenas de Río Cuarto",
+          "River Plate",
+          "Sol de América",
+          "Independiente",
+          "Defensores de Villa Ramallo",
+          "San Lorenzo",
+          "Kimberley",
+          "Racing Club",
+          "Cipolletti"
+        ],
+        "competicion": [
+          "Copa Argentina 2027"
         ],
         "ciudad": []
       }
