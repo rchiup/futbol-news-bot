@@ -2,11 +2,10 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
-      "success": 31,
+      "attempts": 59,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        7775,
         2588,
         2817,
         2051,
@@ -35,7 +34,8 @@
         4498,
         5136,
         3909,
-        3735
+        3735,
+        3629
       ],
       "quality": [
         100,
@@ -57,7 +57,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,7 +66,8 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 27,
       "last_error": "content_rejected"
@@ -185,7 +185,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -281,7 +281,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -320,7 +319,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -419,32 +419,6 @@
     }
   },
   "cache": {
-    "90b491a2f1dca62ed5eda3ec": {
-      "at": 1798077351,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Kimi Antonelli renuncia al dorsal 1",
-        "caption": "Kimi Antonelli decidió conservar el número 12 en su Mercedes y no utilizar el dorsal 1 que le corresponde como campeón. El piloto italiano explicó que el 12 tiene un valor especial por su vínculo con Ayrton Senna. Antonelli iniciará la defensa del título en el Gran Premio de Baréin el 14 de marzo.",
-        "visual_subject": "Kimi Antonelli",
-        "personas": [
-          "Kimi Antonelli",
-          "Ayrton Senna",
-          "Max Verstappen",
-          "Lando Norris"
-        ],
-        "clubes": [
-          "Mercedes",
-          "McLaren"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Baréin"
-        ]
-      }
-    },
     "67a45a3d4de9a6aeaf5cd69d": {
       "at": 1798077354,
       "provider": "cloudflare",
@@ -5208,6 +5182,30 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "12f3124500ae12dc02cea171": {
+      "at": 1798412385,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Incidentes en la final de la Copa de Turquía",
+        "caption": "Hinchas de Galatasaray y Fenerbahçe lanzaron bengalas encendidas a la cancha, lo que provocó daños en el parquet y obligó a desalojar el estadio. El partido se detuvo con 1 minuto y 42 segundos por jugarse del tercer cuarto, mientras Galatasaray Çağdaş Faktoring ganaba 42 a 35 frente a Fenerbahçe Tarfin. Los árbitros ordenaron un cuarto anuncio por megafonía ante los disturbios y las consignas hostiles provenientes de las tribunas.",
+        "cover": "Incendio en la cancha",
+        "visual_subject": "",
+        "personas": [
+          "Aziz Yıldırım"
+        ],
+        "clubes": [
+          "Galatasaray",
+          "Fenerbahçe"
+        ],
+        "competicion": [
+          "Copa de Turquía de básquet femenino"
+        ],
+        "ciudad": [
+          "Çayırova"
+        ]
       }
     }
   }
