@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 19,
-      "success": 10,
+      "attempts": 20,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         897,
@@ -86,7 +86,8 @@
         1062,
         949,
         2845,
-        909
+        909,
+        842
       ],
       "quality": [
         100,
@@ -94,6 +95,7 @@
         85,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -181,7 +183,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -231,7 +233,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -270,7 +271,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -415,33 +417,6 @@
     }
   },
   "cache": {
-    "39b9e5c625324e2d95d0f7c2": {
-      "at": 1798074257,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Boca debutan en enero",
-        "caption": "River Plate debutará contra Gimnasia de La Plata en el Monumental, mientras que Boca Juniors visitará a Estudiantes de La Plata. El Superclásico está previsto para abril en la Bombonera.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Gimnasia de La Plata",
-          "Estudiantes de La Plata"
-        ],
-        "competicion": [
-          "Torneo Apertura"
-        ],
-        "ciudad": [
-          "Buenos Aires",
-          "La Plata",
-          "Córdoba",
-          "Santiago del Estero",
-          "Rosario"
-        ]
-      }
-    },
     "2d0f2dcab781f513bb2b03f9": {
       "at": 1798077347,
       "provider": "cloudflare",
@@ -5203,6 +5178,30 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "921d7fc0538ee01f81abddea": {
+      "at": 1798408540,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Thomas Frank acusa mano en el gol de Arsenal ante Crystal Palace",
+        "caption": "El DT Thomas Frank calificó como clara la mano previa al tanto de Arsenal en el empate 1-1. El entrenador destacó la reacción de su plantel para rescatar un punto en Selhurst Park tras la polémica decisión arbitral.",
+        "cover": "Mano en gol",
+        "visual_subject": "Thomas Frank",
+        "personas": [
+          "Thomas Frank"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
