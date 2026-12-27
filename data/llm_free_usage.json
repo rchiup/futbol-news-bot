@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 9,
+      "attempts": 20,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -14,9 +14,11 @@
         2185,
         2747,
         4248,
-        3414
+        3414,
+        3228
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -185,7 +187,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -222,7 +223,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -321,31 +323,6 @@
     }
   },
   "cache": {
-    "c78c9e99fe8bce4ae4a108e3": {
-      "at": 1797985291,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Kylian Mbappé lidera la victoria de Francia ante Senegal en el Mundial",
-        "caption": "Kylian Mbappé marcó un doblete y se convirtió en el máximo goleador histórico de Francia en Copas del Mundo tras el 3-1 ante Senegal. Bradley Barcola sentenció el debut en Nueva Jersey con un tanto tras ingresar desde el banco. El equipo galo sufrió el dominio inicial de los africanos, quienes estrellaron un remate en el palo antes de que el delantero del Real Madrid sellara el resultado con un misil desde 28 metros.",
-        "visual_subject": "Kylian Mbappé",
-        "personas": [
-          "Kylian Mbappé",
-          "Bradley Barcola",
-          "Nicolas Jackson",
-          "Sadio Mané",
-          "Jules Koundé",
-          "Ismaïla Sarr"
-        ],
-        "clubes": [
-          "Francia",
-          "Senegal",
-          "Real Madrid"
-        ],
-        "competicion": "Mundial 2026",
-        "ciudad": "East Rutherford"
-      }
-    },
     "c944b53d8bcf85585e2a5e83": {
       "at": 1797985647,
       "provider": "cloudflare",
@@ -4995,6 +4972,28 @@
         ],
         "competicion": [
           "La Liga",
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "873eadf0e450d43c0dc88be0": {
+      "at": 1798370125,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ellery Balcombe debuta en Premier League",
+        "caption": "Ellery Balcombe, arquero de Brentford, hizo su debut en la Premier League 19 años después de unirse al club y mantuvo la valla invicta en un empate sin goles con Ipswich. Según ESPN, el partido terminó 0-0 el sábado.",
+        "cover": "Debut a los 19 años",
+        "visual_subject": "Ellery Balcombe",
+        "personas": [
+          "Ellery Balcombe"
+        ],
+        "clubes": [
+          "Brentford",
+          "Ipswich"
+        ],
+        "competicion": [
           "Premier League"
         ],
         "ciudad": []
