@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -15,19 +15,22 @@
         100,
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         897,
-        871
+        871,
+        998
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 0
     },
@@ -44,7 +47,7 @@
       "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -94,7 +97,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -132,6 +134,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -140,7 +143,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -179,7 +181,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -276,29 +279,6 @@
     }
   },
   "cache": {
-    "ea1a9b5b5a4ba88fcb29ea35": {
-      "at": 1797985112,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Messi comparte fotos de la boda de De Paul y Tini",
-        "caption": "Lionel Messi publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de Rodrigo De Paul y Tini Stoessel. En la celebración, participó en un partido de truco con amigos de su compañero de Inter Miami. También asistió a la despedida de Carlos Tevez en la Bombonera.",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi",
-          "Rodrigo De Paul",
-          "Tini Stoessel",
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Inter Miami"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "a28603f81d60487f99dd1af9": {
       "at": 1797985117,
       "provider": "cloudflare",
@@ -4959,6 +4939,30 @@
         "ciudad": [
           "Manchester",
           "Newcastle"
+        ]
+      }
+    },
+    "c5accf891eb142419b663690": {
+      "at": 1798333933,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Alfredo Berti advierte que Independiente Rivadavia enfrentará una llave difícil",
+        "caption": "Alfredo Berti analizó el cruce de Independiente Rivadavia ante The Strongest por la Fase 2 de la Copa Libertadores. El entrenador de la Lepra mendocina destacó la complejidad de la serie que marcará el inicio temprano de su temporada oficial.",
+        "cover": "Berti advierte",
+        "visual_subject": "Alfredo Berti",
+        "personas": [
+          "Alfredo Berti"
+        ],
+        "clubes": [
+          "Independiente Rivadavia",
+          "The Strongest"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Mendoza"
         ]
       }
     }
