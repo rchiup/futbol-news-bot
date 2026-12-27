@@ -76,18 +76,20 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
-      "success": 3,
+      "attempts": 9,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         1877,
         1709,
-        1623
+        1623,
+        1138
       ],
       "quality": [
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 5,
       "last_error": "content_rejected"
@@ -117,7 +119,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -156,6 +157,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -347,30 +349,6 @@
     }
   },
   "cache": {
-    "3b9aae315b253ee7dd7a68f8": {
-      "at": 1798020195,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca Juniors: siete hinchas reciben golpe durísimo de 2 años",
-        "caption": "Siete hinchas de Boca Juniors fueron sancionados con una prohibición de 24 meses para asistir a cualquier evento deportivo del país. La medida, firmada por la Ministra Alejandra Monteoliva tras la denuncia del chofer del micro en la Terminal de Ómnibus Mariano Moreno (Rosario), sanciona el disturbio del 1 de diciembre. El grupo viajaba a Santiago del Estero para la final de la Copa Argentina contra Platense; la Resolución 1318/2026 entró en vigencia el 21 de diciembre.",
-        "visual_subject": "",
-        "personas": [
-          "Alejandra Susana Monteoliva"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Rosario",
-          "Santiago del Estero"
-        ]
-      }
-    },
     "694a22ae8524f76a2e70719c": {
       "at": 1798020197,
       "provider": "groq",
@@ -5051,6 +5029,33 @@
           "Fórmula 1"
         ],
         "ciudad": []
+      }
+    },
+    "9598a52a4fad65f9cf0a0448": {
+      "at": 1798383089,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          65,
+          30,
+          80,
+          75,
+          85,
+          20,
+          40
+        ],
+        "titular": [
+          55,
+          50,
+          30,
+          70,
+          60,
+          80,
+          20,
+          35
+        ]
       }
     }
   }
