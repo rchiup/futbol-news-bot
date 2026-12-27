@@ -2,15 +2,17 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         5349,
         7775,
-        2588
+        2588,
+        2817
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -19,39 +21,62 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         897,
         871,
-        998
+        998,
+        914
       ],
       "quality": [
         100,
         100,
+        85,
         85
       ],
       "rejections": 0
     },
     "groq": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        1877
+        1877,
+        1709
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1798358559
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "rej",
@@ -90,6 +115,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -97,7 +123,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "ok",
@@ -134,6 +159,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -149,7 +175,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -182,7 +207,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -250,10 +276,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 16,
-      "open_until_utc": 1798275017
+      "consecutive_errors": 17,
+      "open_until_utc": 1798358559
     },
     "zai": {
       "recent": [
@@ -272,9 +299,10 @@
         "ok",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     }
   },
@@ -4943,27 +4971,25 @@
       }
     },
     "c5accf891eb142419b663690": {
-      "at": 1798333933,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
+      "at": 1798336959,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "data": {
-        "headline": "Alfredo Berti advierte que Independiente Rivadavia enfrentará una llave difícil",
-        "caption": "Alfredo Berti analizó el cruce de Independiente Rivadavia ante The Strongest por la Fase 2 de la Copa Libertadores. El entrenador de la Lepra mendocina destacó la complejidad de la serie que marcará el inicio temprano de su temporada oficial.",
-        "cover": "Berti advierte",
-        "visual_subject": "Alfredo Berti",
+        "headline": "Berti prevé llave difícil para Independiente Rivadavia",
+        "caption": "El DT de la Lepra Mendocina, Berti, considera que el cruce en la Fase Previa de Libertadores ante The Strongest será complicado. La temporada de Independiente Rivadavia comenzará temprano con este partido clave.",
+        "cover": "Llave difícil",
+        "visual_subject": "Berti",
         "personas": [
-          "Alfredo Berti"
+          "Berti"
         ],
         "clubes": [
           "Independiente Rivadavia",
           "The Strongest"
         ],
         "competicion": [
-          "Copa Libertadores"
+          "Fase Previa de Libertadores"
         ],
-        "ciudad": [
-          "Mendoza"
-        ]
+        "ciudad": []
       }
     }
   }
