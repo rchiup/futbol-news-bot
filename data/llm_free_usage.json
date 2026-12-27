@@ -106,8 +106,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
-      "success": 15,
+      "attempts": 38,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -124,7 +124,8 @@
         1508,
         2071,
         1441,
-        1568
+        1568,
+        1663
       ],
       "quality": [
         100,
@@ -138,6 +139,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -187,11 +189,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -230,7 +231,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -421,27 +423,6 @@
     }
   },
   "cache": {
-    "ccb5c40b2436c561344dd03d": {
-      "at": 1798078839,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca rechaza oferta de Tigres por Merentiel y desata bronca",
-        "caption": "Miguel Merentiel, delantero de Boca, vio rechazada la oferta de $4 millones que Tigres hizo por el 70 % de sus derechos. Boca la descartó como insuficiente, aunque Merentiel tiene contrato hasta 2027 y el 30 % restante pertenece a Palmeiras. El agente Marcelo Tejera, que había reclamado una mejora salarial, calificó la decisión de la dirigencia como una falta de respuesta. El rechazo abre la discusión sobre el valor real del uruguayo y la posibilidad de que Tigres vuelva a presentar una propuesta.",
-        "visual_subject": "Miguel Merentiel",
-        "personas": [
-          "Miguel Merentiel",
-          "Marcelo Tejera"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Tigres de México",
-          "Palmeiras"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d1377d25f539f9b8258f7920": {
       "at": 1798080097,
       "provider": "groq",
@@ -5204,6 +5185,34 @@
           "River Plate"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "79e35493b16d645edb9c3c26": {
+      "at": 1798415079,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal sufre papelón defensivo: nueve partidos sin valla invicta",
+        "caption": "Arsenal acumuló nueve partidos consecutivos sin valla invicta, lo que alimenta la esperanza de sus rivales. El plantel ha pasado de encajar 0,65 goles por partido a 1,67 en esa racha, y Arteta admitió que la falta de detalle defensivo debe corregirse urgentemente.",
+        "cover": "Sin valla invicta",
+        "visual_subject": "",
+        "personas": [
+          "Mikel Arteta",
+          "David Raya",
+          "Roy Keane",
+          "William Saliba",
+          "Ezri Konsa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester City",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
