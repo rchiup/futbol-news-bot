@@ -2,16 +2,18 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         5349,
         7775,
         2588,
-        2817
+        2817,
+        2051
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -174,7 +176,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -208,6 +209,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -307,27 +309,6 @@
     }
   },
   "cache": {
-    "a28603f81d60487f99dd1af9": {
-      "at": 1797985117,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River arranca 2027 como visitante ante Boca",
-        "caption": "River visitará a Boca en el primer partido de 2027. El fixture de la Liga Profesional también incluye un viaje a Madryn. La curiosidad está en las localías, según Olé Argentina.",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Madryn"
-        ]
-      }
-    },
     "85433943629129b030cf9ff4": {
       "at": 1797985120,
       "provider": "cloudflare",
@@ -4989,6 +4970,23 @@
         "competicion": [
           "Fase Previa de Libertadores"
         ],
+        "ciudad": []
+      }
+    },
+    "43cf9b2d925c53589ef9df4e": {
+      "at": 1798339068,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Argentinos Juniors presenta su primer refuerzo",
+        "caption": "Argentinos Juniors confirmó un fichaje para el primer semestre de 2027, según Olé Argentina. El club no dio detalles sobre el jugador.",
+        "cover": "",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Argentinos Juniors"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
