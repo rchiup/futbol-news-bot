@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 28,
+      "attempts": 54,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -33,7 +33,8 @@
         3698,
         2332,
         2401,
-        4498
+        4498,
+        5136
       ],
       "quality": [
         100,
@@ -63,7 +64,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 25,
       "last_error": "content_rejected"
@@ -167,7 +169,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -264,7 +266,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -302,6 +303,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -401,27 +403,6 @@
     }
   },
   "cache": {
-    "24864dd6d88c75f1b9871f3b": {
-      "at": 1798064881,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mastantuono en la mira de la Fiorentina tras ida y vuelta",
-        "caption": "Mastantuono, ex River, está bajo la lupa de la Fiorentina tras un ida y vuelta con la directiva que puso en duda su continuidad. El equipo de Florencia atraviesa una mala racha y, según fuentes italianas, la incertidumbre sobre el jugador podría complicar aún más la situación. Si decide marcharse, la escuadra tendría que buscar un reemplazo en pleno mercado de pases, aunque aún no hay ofertas concretas.",
-        "visual_subject": "Mastantuono",
-        "personas": [
-          "Mastantuono"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "fb072beba71de057ed786178": {
       "at": 1798067262,
       "provider": "groq",
@@ -5141,6 +5122,34 @@
           "Coventry",
           "Nottingham"
         ]
+      }
+    },
+    "0ebb76377fdb70999f9f9b84": {
+      "at": 1798405310,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool prepara oferta por Alejandro Balde",
+        "caption": "Alejandro Balde es el objetivo principal de Liverpool para el lateral izquierdo. El club utiliza la misma estructura que con Ronald Araujo. Barça prefiere vender, pero pide condiciones para hacer la opción de compra obligatoria. Balde ha jugado solo cuatro veces en LaLiga esta temporada y ha recibido más minutos recientemente, lo que ha hecho que se sienta más cómodo en el equipo.",
+        "cover": "Oferta por Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Ronald Araujo",
+          "Juan Jesus",
+          "Hansi Flick",
+          "Joan Laporta"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona",
+          "Manchester United"
+        ],
+        "competicion": [
+          "LaLiga",
+          "Champions League"
+        ],
+        "ciudad": []
       }
     }
   }
