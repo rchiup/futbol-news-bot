@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 16,
+      "attempts": 31,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -21,9 +21,11 @@
         2804,
         3479,
         2818,
-        3522
+        3522,
+        13466
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -103,7 +105,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -199,7 +201,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -238,7 +239,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,28 +339,6 @@
     }
   },
   "cache": {
-    "c7308c276f609166ba45f6b3": {
-      "at": 1797995257,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius Jr. anotó dos goles y Brasil goleó a Escocia",
-        "caption": "Vinicius Jr. marcó dos veces y Matheus Cunha sumó el tercero para que Brasil se clasifique con siete puntos. Neymar regresó a la cancha después de más de 1.000 días de ausencia. La Verdeamarela combinó efectividad en ataque con la fragilidad defensiva de Escocia.",
-        "visual_subject": "Vinicius Jr.",
-        "personas": [
-          "Vinicius Jr.",
-          "Neymar",
-          "Matheus Cunha"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial 2026"
-        ],
-        "ciudad": [
-          "Miami"
-        ]
-      }
-    },
     "f0f7c2d92e67f62ef0fd1139": {
       "at": 1797995921,
       "provider": "openrouter",
@@ -5012,6 +4992,33 @@
           "Copa Argentina 2027"
         ],
         "ciudad": []
+      }
+    },
+    "506abe75b90842d8bf9f01c9": {
+      "at": 1798377709,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Donnarumma podría dejar Manchester City",
+        "caption": "Gianluigi Donnarumma, arquero de Manchester City, cometió otro error y podría emigrar a Inter en enero. El italiano falló con las manos ante Newcastle y el equipo inglés ganó 2-1. La prensa italiana afirma que Inter lo considera para la próxima temporada.",
+        "cover": "Error de Donnarumma",
+        "visual_subject": "Gianluigi Donnarumma",
+        "personas": [
+          "Gianluigi Donnarumma",
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Inter",
+          "Hull City",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
