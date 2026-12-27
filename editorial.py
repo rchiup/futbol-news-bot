@@ -289,8 +289,13 @@ def story_weight(item):
         return -1
     stakes = bool(re.search(r"\b(?:arbitraje|arbitro|var|expulsion|expulsado|penal|remontada|elimina\w*|clasifica\w*|campeon|superclasico|clasico|goleada|cuestiona|critica|apunta contra|polemica|escandalo|bronca|papelon|crisis|despid\w*|renuncia\w*)\b", text))
     # Argentine stories lead the queue: they are what this audience shares.
-    local = bool(ARGENTINA.search(text))
+    local = argentine_story(item)
     return int(stakes) + int(bool(item.get("fixture_final"))) + int(local)
+
+
+def argentine_story(item):
+    """Argentine clubs or figures, judged only by the headline."""
+    return bool(ARGENTINA.search(norm(str(item.get("headline") or item.get("title") or ""))))
 
 
 def audience_order(item, reference):
@@ -314,7 +319,11 @@ def editorial_angle(item):
 
 
 def publishing_order(queue, reference, platforms):
-    """Soft 30/25/20/15/10 mix across recent distinct stories. Keep finals and approvals first."""
+    """Soft 30/25/20/15/10 mix across recent distinct stories. Keep finals and approvals first.
+
+    On YouTube, Argentine stories lead until they hold the last two slots; the
+    third is open to every story, so other football keeps a place.
+    """
     def last_delivery(row):
         stamps = [parse_iso(row.get("posted_at" if p == "instagram" else p + "_attempt_at"))
                   for p in platforms if (row.get("instagram_media_id") if p == "instagram"
@@ -323,15 +332,19 @@ def publishing_order(queue, reference, platforms):
 
     recent = [(s, row) for row in queue if (s := last_delivery(row))]
     remaining = {"debate": 6, "dato": 5, "actualidad": 4, "historia": 3, "comparacion": 2}
-    for _, row in sorted(recent, key=lambda pair: pair[0], reverse=True)[:19]:
+    recent.sort(key=lambda pair: pair[0], reverse=True)
+    for _, row in recent[:19]:
         remaining[editorial_angle(row)] -= 1
 
     platform = platforms[0]
+    argentina_leads = platform == "youtube" and not (
+        len(recent) >= 2 and all(argentine_story(row) for _, row in recent[:2]))
     weights = learning.preferences(platform, reference)
     mode = learning.lane(len(recent))
 
     def rank(row):
         return (editor_approval.approved(row, platforms) or bool(row.get("manual_requested")),
+                argentina_leads and argentine_story(row),
                 bool(row.get("fixture_final")), remaining[editorial_angle(row)],
                 learning.boost(row, platform, weights, mode), audience_order(row, reference))
     return sorted(queue, key=rank, reverse=True)

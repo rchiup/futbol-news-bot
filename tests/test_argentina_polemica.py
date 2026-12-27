@@ -31,6 +31,28 @@ class ArgentineFocusTests(unittest.TestCase):
         self.assertGreaterEqual(editorial.audience_focus({"title": "Colapinto suma puntos y Alpine lo confirma", "sport": "F1"}), 90)
         self.assertEqual(editorial.audience_focus({"title": "Palermo vence al Bari en la Serie B", "sport": "FUTBOL"}), 0)
 
+    def test_youtube_gives_argentina_two_of_every_three_slots(self):
+        now = datetime(2026, 12, 27, 12, tzinfo=timezone.utc)
+
+        def sent(headline, hours):
+            return {"id": headline, "headline": headline, "direct_youtube_id": headline,
+                    "direct_youtube_status": "published",
+                    "youtube_attempt_at": (now - timedelta(hours=hours)).isoformat()}
+
+        boca = {"id": "b", "headline": "Riquelme recibe a Evra en Boca"}
+        final = {"id": "f", "headline": "Newcastle 1-2 Manchester City", "fixture_final": True}
+
+        def first(history, platform="youtube"):
+            ranked = editorial.publishing_order(history + [final, boca], now, (platform,))
+            return next(row["id"] for row in ranked if row in (final, boca))
+
+        river, racing = sent("River presenta un refuerzo", 4), sent("Racing vende a su figura", 8)
+        arsenal = sent("Arsenal busca un delantero", 4)
+        self.assertEqual(first([]), "b")
+        self.assertEqual(first([arsenal, racing]), "b")
+        self.assertEqual(first([river, racing]), "f")
+        self.assertEqual(first([], "tiktok"), "f")
+
     def test_prompt_is_rioplatense_and_keeps_fact_rules(self):
         prompt = editorial.ai_messages({"title": "x", "description": "y"})[0]["content"]
         for needle in ("rioplatense", "arquero (no portero)", "MUY POLÉMICO", "Nunca inventes", "handball = mano",
