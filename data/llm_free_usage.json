@@ -78,22 +78,24 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
-      "success": 5,
+      "attempts": 12,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         1877,
         1709,
         1623,
         1138,
-        869
+        869,
+        1615
       ],
       "quality": [
         100,
         100,
         100,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -131,11 +133,10 @@
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -174,7 +175,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -365,38 +367,6 @@
     }
   },
   "cache": {
-    "e627d54a144c482478db935c": {
-      "at": 1798020801,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Guillermo Barros Schelotto abandona Vélez y se rumorea en Racing",
-        "caption": "Guillermo Barros Schelotto dejó la dirección técnica de Vélez tras la eliminación en cuartos de final del Torneo Clausura contra Independiente. Según informes, tendría todo acordado para asumir el cargo en Racing, aunque el club aún no confirmó el nombramiento. Su salida deja a Vélez sin DT de cara al inicio del Torneo Apertura 2027, mientras Racing busca reforzar su plantel técnico antes del comienzo de la campaña.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto",
-          "Matías Biscay",
-          "Nelson Vivas",
-          "Pedro Troglio",
-          "Carlos Matheu",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Vélez",
-          "Racing",
-          "Huracán",
-          "Tigre",
-          "Atlético Tucumán",
-          "Banfield",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Torneo Apertura 2027"
-        ],
-        "ciudad": []
-      }
-    },
     "7cee41f0aff3163fcf6c175d": {
       "at": 1798021160,
       "provider": "groq",
@@ -5076,6 +5046,25 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "350f2e084082d432ce50f5dc": {
+      "at": 1798385005,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sebastián Driussi supera seis lesiones y marca 11 goles",
+        "caption": "Sebastián Driussi, delantero de River, anotó 11 veces en la temporada a pesar de haber sufrido seis lesiones. El exjugador de San Justo celebró el bicampeonato y apuntó que en 2027 buscará la Copa Libertadores.",
+        "cover": "11 goles",
+        "visual_subject": "Sebastián Driussi",
+        "personas": [
+          "Sebastián Driussi"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
