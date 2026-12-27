@@ -14,9 +14,21 @@
         100
       ],
       "rejections": 0
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        897
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -66,7 +78,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "err",
@@ -105,9 +116,10 @@
         "ok",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -248,23 +260,6 @@
     }
   },
   "cache": {
-    "ef91aca4608cc24daf4a9bf0": {
-      "at": 1797984815,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Racing ofrece jugador a Lanús",
-        "caption": "Racing acercó el nombre de un futbolista negociable a Lanús. La respuesta del Granate llegó rápido. La Academia busca cerrar un acuerdo, pero Lanús ya dio su respuesta.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Racing",
-          "Lanús"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c53ebad16fd2b592e7458caa": {
       "at": 1797984950,
       "provider": "cloudflare",
@@ -4935,6 +4930,27 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "a5a06d532cd05bd9e44bc6c6": {
+      "at": 1798330441,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca busca salida para dos jugadores que no tendrá en cuenta",
+        "caption": "Boca Juniors analiza ofertas por dos futbolistas que regresaron de sus préstamos y no figuran en los planes del DT. Uno de los jugadores es pretendido por un club que disputará la próxima Copa Libertadores.",
+        "cover": "Boca busca salida",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
