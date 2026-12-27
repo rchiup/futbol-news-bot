@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T23:57:08.865565+00:00",
+  "checked_at_utc": "2026-12-26T23:59:37.111451+00:00",
   "local_hour": 20,
   "community_replies": "waiting",
   "statuses": {
@@ -14,7 +14,7 @@
   "draft_attempts": 1,
   "single_rejections": 0,
   "llm_unavailable": true,
-  "fresh_candidates": 216,
+  "fresh_candidates": 248,
   "queued_new": 0,
   "ai_generated": 0,
   "preview_images": 5,
@@ -37,77 +37,53 @@
     "openrouter"
   ],
   "free_llm_metrics": {
-    "date_utc": "2026-12-26",
-    "last_success": "groq",
+    "date_utc": "2026-12-27",
+    "last_success": null,
     "providers": {
-      "cloudflare": {
-        "attempts": 60,
-        "success": 28,
-        "failures": 0,
-        "avg_latency_ms": 3950,
-        "avg_readability": 96.8,
-        "rejections": 32,
-        "last_error": "content_rejected",
-        "recent_availability": 0.96,
-        "circuit_open": false,
-        "demoted": false
-      },
       "groq": {
-        "attempts": 87,
-        "success": 27,
-        "failures": 19,
-        "avg_latency_ms": 1502,
-        "avg_readability": 90.6,
-        "rejections": 41,
-        "last_error": "http_429",
+        "attempts": 0,
+        "success": 0,
+        "failures": 0,
         "recent_availability": 0.47,
         "circuit_open": true,
         "demoted": false
       },
       "gemini": {
-        "attempts": 20,
-        "success": 9,
-        "failures": 3,
-        "avg_latency_ms": 1382,
-        "avg_readability": 98.3,
-        "rejections": 8,
-        "last_error": "invalid_output",
+        "attempts": 0,
+        "success": 0,
+        "failures": 0,
         "recent_availability": 0.56,
         "circuit_open": false,
         "demoted": false
       },
-      "openrouter": {
-        "attempts": 3,
+      "cloudflare": {
+        "attempts": 0,
         "success": 0,
-        "failures": 3,
-        "avg_latency_ms": null,
-        "avg_readability": null,
-        "rejections": 0,
-        "last_error": "http_429",
+        "failures": 0,
+        "recent_availability": 0.96,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "openrouter": {
+        "attempts": 0,
+        "success": 0,
+        "failures": 0,
         "recent_availability": 0.17,
         "circuit_open": true,
         "demoted": false
       },
       "nvidia": {
-        "attempts": 1,
+        "attempts": 0,
         "success": 0,
-        "failures": 1,
-        "avg_latency_ms": null,
-        "avg_readability": null,
-        "rejections": 0,
-        "last_error": "http_410",
+        "failures": 0,
         "recent_availability": 0.06,
         "circuit_open": false,
         "demoted": true
       },
       "zai": {
-        "attempts": 1,
-        "success": 1,
+        "attempts": 0,
+        "success": 0,
         "failures": 0,
-        "avg_latency_ms": 25899,
-        "avg_readability": 100.0,
-        "rejections": 0,
-        "last_error": null,
         "recent_availability": 0.33,
         "circuit_open": false,
         "demoted": false
