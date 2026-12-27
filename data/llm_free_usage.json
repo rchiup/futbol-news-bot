@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 18,
+      "attempts": 38,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -23,7 +23,8 @@
         2818,
         3522,
         13466,
-        3447
+        3447,
+        4254
       ],
       "quality": [
         100,
@@ -43,9 +44,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 18,
+      "rejections": 19,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -74,7 +76,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -85,7 +87,7 @@
         100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -109,11 +111,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -149,6 +150,7 @@
         "err",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -206,8 +208,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -244,6 +244,8 @@
         "rej",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -343,28 +345,6 @@
     }
   },
   "cache": {
-    "5ecc57e71559977a08e9f9af": {
-      "at": 1797996176,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Kai Havertz iguala a Van Persie",
-        "caption": "Kai Havertz ha igualado a Robin van Persie en goles en Premier League contra equipos del Big Six para Arsenal. Havertz ha anotado 3 goles en estos partidos, igualando el récord de Van Persie. La lista de goleadores de Arsenal contra el Big Six incluye a varios jugadores, con Theo Walcott como líder con 17 goles.",
-        "visual_subject": "Kai Havertz",
-        "personas": [
-          "Kai Havertz",
-          "Robin van Persie",
-          "Theo Walcott"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "9e970cbe83efe1c3ba5a64c0": {
       "at": 1797996180,
       "provider": "cloudflare",
@@ -5046,6 +5026,29 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Londres"
+      }
+    },
+    "2b28a809cf23c41307a7b525": {
+      "at": 1798382006,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Liga Profesional fija el inicio del Torneo Apertura 2027",
+        "caption": "La pelota empezará a rodar el fin de semana del 24 de enero. El Torneo Apertura será el primero en ponerse en marcha, con un nuevo formato y dos equipos nuevos: Godoy Cruz y Deportivo Madryn. La Copa Argentina podría programar un partido para días previos y ser la primera competencia de la temporada.",
+        "cover": "24 de enero",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Godoy Cruz",
+          "Deportivo Madryn",
+          "Aldosivi",
+          "Estudiantes de Río Cuarto"
+        ],
+        "competicion": [
+          "Torneo Apertura",
+          "Copa Argentina"
+        ],
+        "ciudad": []
       }
     }
   }
