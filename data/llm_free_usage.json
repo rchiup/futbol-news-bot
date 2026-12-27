@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 19,
+      "attempts": 40,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -24,9 +24,11 @@
         3522,
         13466,
         3447,
-        4254
+        4254,
+        3825
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -129,7 +131,7 @@
       "rejections": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -228,7 +230,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -264,7 +265,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -363,27 +365,6 @@
     }
   },
   "cache": {
-    "2d65ff7ce8f15029a1cf6506": {
-      "at": 1798020688,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca lanza oferta formal por Tiago Palacios; Estudiantes se resiste",
-        "caption": "Boca Juniors hizo una oferta formal por el delantero Tiago Palacios para reforzar su ataque en la Libertadores 2027. Estudiantes respondió que no venderá al jugador y que evaluará cualquier propuesta concreta. Palacios, de 22 años, es pieza clave en Estudiantes y su posible salida genera debate sobre la ofensiva de Boca. Perfil Deportes indica que es la primera oferta oficial del Xeneize en este mercado.",
-        "visual_subject": "Tiago Palacios",
-        "personas": [
-          "Tiago Palacios"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": ""
-      }
-    },
     "e627d54a144c482478db935c": {
       "at": 1798020801,
       "provider": "groq",
@@ -5066,6 +5047,35 @@
           "Racing"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8d8aed0399798b6248c66ebf": {
+      "at": 1798384893,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Xabi Alonso descarta traspasos de Malo Gusto y Mike Penders",
+        "caption": "Xabi Alonso confirmó que Malo Gusto y Mike Penders no serán transferidos en enero. El técnico de Chelsea aseguró que ambos jugadores están en sus planes para la segunda mitad de la temporada. Malo Gusto había sido objeto de abucheos en el partido contra Aston Villa.",
+        "cover": "No traspasos",
+        "visual_subject": "Xabi Alonso",
+        "personas": [
+          "Xabi Alonso",
+          "Malo Gusto",
+          "Mike Penders",
+          "Emiliano Martinez",
+          "Liam Rosenior",
+          "Gary O’Neil"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Aston Villa",
+          "Genk",
+          "RC Strasbourg"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
