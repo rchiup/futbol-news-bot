@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 16,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -12,9 +12,11 @@
         2817,
         2051,
         2185,
-        2747
+        2747,
+        4248
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -179,7 +181,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -218,7 +219,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -317,27 +319,6 @@
     }
   },
   "cache": {
-    "0c406c3dc0b19baaf84d1eb3": {
-      "at": 1797985284,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bernardo Silva defiende a Vinicius",
-        "caption": "Bernardo Silva salió en defensa de Vinicius en medio de críticas. Recordó los cruces por Champions League y destacó la importancia del brasileño para el equipo. El portugués dejó en claro su apoyo a su compañero de equipo.",
-        "visual_subject": "Bernardo Silva",
-        "personas": [
-          "Bernardo Silva",
-          "Vinicius"
-        ],
-        "clubes": [
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "4aa60aaebf1873c8f9056351": {
       "at": 1797985287,
       "provider": "cloudflare",
@@ -4985,6 +4966,30 @@
           "Argentino de Quilmes",
           "Guillermo Brown",
           "Defensa y Justicia"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "304d05e841ae10d8ebb342bd": {
+      "at": 1798364368,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chelsea no paga 100 millones por Alex Scott",
+        "caption": "Chelsea, Arsenal y Liverpool están interesados en el mediocampista Alex Scott, pero según Fabrizio Romano, Chelsea no quiere pagar el precio de 100 millones que pide Bournemouth. Romano agregó que Liverpool y Arsenal podrían tener prioridades diferentes en el mercado de pases de enero.",
+        "cover": "100 millones",
+        "visual_subject": "Alex Scott",
+        "personas": [
+          "Alex Scott",
+          "Fabrizio Romano",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool",
+          "Arsenal",
+          "Bournemouth"
         ],
         "competicion": [],
         "ciudad": []
