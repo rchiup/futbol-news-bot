@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 20,
+      "attempts": 42,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -25,9 +25,11 @@
         13466,
         3447,
         4254,
-        3825
+        3825,
+        8425
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -137,7 +139,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -234,7 +236,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -272,7 +273,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -371,26 +373,6 @@
     }
   },
   "cache": {
-    "1c9f89a763d7c942538ba0bf": {
-      "at": 1798023222,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pochettino apunta a romper récord de fichajes en enero para salvar al United",
-        "caption": "Mauricio Pochettino, entrenador del Manchester United, reconoce que el club necesitará romper el récord de fichajes de enero para intentar salir de la zona de descenso. Un periodista de Football365 indica que United recibirá dinero para invertir, aunque el gasto parezca imposible. Ejemplos como Swansea (Andre Ayew 18 M) o Southampton (Kamaldeen Sulemana 22 M) mostraron que esas cifras no bastaron para evitar el descenso. El debate se abre entre la inversión millonaria y la confianza en la reestructuración táctica del plantel.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "23fabd013428dafa4c86fb5a": {
       "at": 1798023225,
       "provider": "groq",
@@ -5081,6 +5063,30 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Coventry"
+      }
+    },
+    "db979efc04b98d4a2c63d818": {
+      "at": 1798387302,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man Utd persigue a Jarell Quansah",
+        "caption": "Jarell Quansah es un jugador muy apreciado por Manchester United, según Fabrizio Romano. El defensor de 23 años tiene una cláusula de recompra de £54m con Liverpool. Bayer Leverkusen no quiere vender al jugador en enero, pero Romano cree que el traspaso se concretará en verano. Manchester United y Chelsea también están interesados en Quansah.",
+        "cover": "Quansah",
+        "visual_subject": "Jarell Quansah",
+        "personas": [
+          "Jarell Quansah",
+          "Fabrizio Romano",
+          "Christopher Vivell"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Liverpool",
+          "Bayer Leverkusen",
+          "Chelsea"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
