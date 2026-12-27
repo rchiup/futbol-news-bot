@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -19,22 +19,24 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 4,
-      "success": 4,
+      "attempts": 5,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         897,
         871,
         998,
-        914
+        914,
+        9814
       ],
       "quality": [
         100,
         100,
+        85,
         85,
         85
       ],
@@ -75,7 +77,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -127,7 +129,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -161,6 +162,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -174,7 +176,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -210,6 +211,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -309,31 +311,6 @@
     }
   },
   "cache": {
-    "85433943629129b030cf9ff4": {
-      "at": 1797985120,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River y Boca conocen rivales en Copa Argentina",
-        "caption": "River Plate se enfrentará a Sol de América de Formosa, mientras que Boca Juniors chocará con Atenas de Río Cuarto. Ambos partidos serán en la primera ronda de la Copa Argentina 2027. Los rivales de River y Boca militan en el Federal A, la tercera categoría del fútbol argentino.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Sol de América",
-          "Atenas de Río Cuarto"
-        ],
-        "competicion": [
-          "Copa Argentina 2027",
-          "Federal A"
-        ],
-        "ciudad": [
-          "Formosa",
-          "Río Cuarto"
-        ]
-      }
-    },
     "4475d11269664473b69f827d": {
       "at": 1797985125,
       "provider": "cloudflare",
@@ -4988,6 +4965,28 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "ef537f0070eaaa9a171cf250": {
+      "at": 1798344256,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River Plate lidera el ranking mundial de asistencia en el Monumental",
+        "caption": "River Plate alcanzó un promedio de 85.018 hinchas por partido durante 2026, consolidándose como el club más convocante del planeta según Transfermarkt. El estadio Monumental superó al Signal Iduna Park de Borussia Dortmund, que registró 81.365 espectadores por encuentro. La institución rojiblanca es el único club argentino que reporta sus datos de asistencia a dicha plataforma estadística.",
+        "cover": "85.018 hinchas",
+        "visual_subject": "River Plate",
+        "personas": [],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors",
+          "Borussia Dortmund",
+          "Inter"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
