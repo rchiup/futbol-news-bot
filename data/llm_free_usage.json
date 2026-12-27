@@ -2,11 +2,10 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 32,
+      "attempts": 60,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        2588,
         2817,
         2051,
         2185,
@@ -35,7 +34,8 @@
         5136,
         3909,
         3735,
-        3629
+        3629,
+        3683
       ],
       "quality": [
         100,
@@ -56,7 +56,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -67,6 +66,7 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 27,
@@ -187,7 +187,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -286,7 +286,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -322,6 +321,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -421,24 +421,6 @@
     }
   },
   "cache": {
-    "e45811f9192ea4458d4043e0": {
-      "at": 1798077356,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG descarta fichar a Julián y cierra su futuro",
-        "caption": "El delantero argentino Julián, citado como opción del Paris Saint‑Germain para cubrir las bajas de Khvicha Kvaratskhelia y Désiré Doué, quedó fuera del mercado. Según Olé Argentina, el club parisino habría descartado su fichaje, dejando al jugador sin proyecto inmediato. La decisión abre la incógnita sobre el próximo destino del atacante, que seguirá buscando equipo antes del cierre del mercado de pases.",
-        "visual_subject": "Julián",
-        "personas": [
-          "Julián"
-        ],
-        "clubes": [
-          "Paris Saint-Germain"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ccb5c40b2436c561344dd03d": {
       "at": 1798078839,
       "provider": "groq",
@@ -5204,6 +5186,24 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "1e73b8673bc0bfea2a74edda": {
+      "at": 1798413852,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Bombonera y el Monumental reciben reconocimientos mundiales",
+        "caption": "La Bombonera fue incluida entre los 11 estadios más icónicos del planeta según OneFootball, mientras que el Monumental lideró la tabla global de convocatoria por cuarto año consecutivo según Transfermarkt. La Bombonera encabezó la lista de OneFootball y compartió la presencia sudamericana con el Maracaná de Río de Janeiro. El Monumental volvió a ser reconocido como el escenario con mayor promedio de asistencia del mundo.",
+        "cover": "Reconocimientos mundiales",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
