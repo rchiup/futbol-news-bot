@@ -223,8 +223,17 @@ jobs:
             git commit -m "Refresh football headlines and editorial queue"
             git stash push -u --keep-index -m "Temporary editorial outputs" || true
             for attempt in 1 2 3 4; do
-              git pull --rebase origin "${GITHUB_REF_NAME:-main}" &&
-              git push && break
+              # The diagnostics workflows also commit health_v2.json. It is a regenerated
+              # report, so keep this run's copy; "--theirs" is our commit during a rebase.
+              git pull --rebase origin "${GITHUB_REF_NAME:-main}" || {
+                if [ "$(git diff --name-only --diff-filter=U)" = "data/health_v2.json" ]; then
+                  git checkout --theirs data/health_v2.json && git add data/health_v2.json &&
+                  GIT_EDITOR=true git rebase --continue
+                else
+                  git rebase --abort
+                  false
+                fi
+              } && git push && break
               if [ "$attempt" -eq 4 ]; then
                 echo "Failed to persist published media IDs after concurrent commits"
                 exit 1
