@@ -106,8 +106,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 13,
+      "attempts": 32,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -122,7 +122,8 @@
         1292,
         2119,
         1508,
-        2071
+        2071,
+        1441
       ],
       "quality": [
         100,
@@ -136,6 +137,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -183,11 +185,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "rej",
@@ -226,7 +227,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -417,22 +419,6 @@
     }
   },
   "cache": {
-    "2d0f2dcab781f513bb2b03f9": {
-      "at": 1798077347,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jugador de River rescinde contrato",
-        "caption": "Uno de los exjugadores de River vivió un año complicado en Brasil. Quedó libre por su rendimiento y busca un nuevo club. Su futuro es incierto después de esta rescisión de contrato.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "90b491a2f1dca62ed5eda3ec": {
       "at": 1798077351,
       "provider": "cloudflare",
@@ -5202,6 +5188,26 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "a71f608f2e73201f9c352810": {
+      "at": 1798408645,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca reconoce a Álvaro Montero tras tres títulos en 25 días",
+        "caption": "Álvaro Montero, arquero colombiano, recibió el reconocimiento de Boca por ser pieza clave en los tres títulos conseguidos en 25 días. El técnico Vasco Arruabarrena destacó su actuación como determinante para la conquista de los trofeos. El reconocimiento llega tras una temporada que consolidó a Montero como una de las grandes figuras del plantel.",
+        "cover": "Reconocimiento",
+        "visual_subject": "Álvaro Montero",
+        "personas": [
+          "Álvaro Montero",
+          "Vasco Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
