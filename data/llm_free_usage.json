@@ -30,13 +30,24 @@
         100
       ],
       "rejections": 0
+    },
+    "groq": {
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        1877
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "err",
@@ -75,10 +86,11 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798330548
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -264,27 +276,6 @@
     }
   },
   "cache": {
-    "b65507db16a83f6c34039c76": {
-      "at": 1797985109,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca arranca 2027 contra River",
-        "caption": "Boca jugará su primer partido en 2027 contra River en condición de local. La Liga Profesional dio a conocer el cronograma de partidos para el Apertura y el Clausura, que incluye varios clásicos en casa para el equipo xeneize. El fixture también muestra varios viajes largos para Boca en la segunda parte del año.",
-        "visual_subject": "Boca",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Liga Profesional",
-          "Apertura",
-          "Clausura"
-        ],
-        "ciudad": []
-      }
-    },
     "ea1a9b5b5a4ba88fcb29ea35": {
       "at": 1797985112,
       "provider": "cloudflare",
@@ -4941,6 +4932,34 @@
         "clubes": [],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "3b5f10a262c35c1156d24a00": {
+      "at": 1798332441,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Maresca critica a Donnarumma y baraja a Rulli en el City",
+        "caption": "Enzo Maresca señaló que el error de Gianluigi Donnarumma puso en riesgo el 2-1 ante Newcastle. El entrenador admitió que podrían darle descanso y evaluar a Gerónimo Rulli, quien destacó en la Copa de la Liga.",
+        "cover": "Crítica a Donnarumma",
+        "visual_subject": "Enzo Maresca",
+        "personas": [
+          "Enzo Maresca",
+          "Gianluigi Donnarumma",
+          "Gerónimo Rulli",
+          "Jacob Murphy"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Newcastle United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Newcastle"
+        ]
       }
     }
   }
