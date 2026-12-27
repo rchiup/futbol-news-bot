@@ -16,13 +16,15 @@
       "rejections": 0
     },
     "gemini": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        897
+        897,
+        871
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 0
@@ -79,7 +81,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -117,6 +118,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -260,35 +262,6 @@
     }
   },
   "cache": {
-    "c53ebad16fd2b592e7458caa": {
-      "at": 1797984950,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Falleció Alberto Poletti, el arquero campeón con Estudiantes",
-        "caption": "Alberto Poletti, el legendario arquero de Estudiantes de La Plata, falleció a los 80 años. Fue campeón de la Copa Intercontinental en 1968 y atajó en la final contra Manchester United. Poletti se retiró con 27 años por problemas físicos y mantuvo su vínculo con el club hasta sus últimos años.",
-        "visual_subject": "Alberto Poletti",
-        "personas": [
-          "Alberto Poletti",
-          "Osvaldo Zubeldía"
-        ],
-        "clubes": [
-          "Estudiantes de La Plata",
-          "Manchester United",
-          "Huracán",
-          "Olympiacos de Grecia"
-        ],
-        "competicion": [
-          "Copa Intercontinental",
-          "Copa Libertadores",
-          "Interamericana"
-        ],
-        "ciudad": [
-          "La Plata",
-          "Buenos Aires"
-        ]
-      }
-    },
     "e6899cbeb32dd63d8b73819c": {
       "at": 1797985091,
       "provider": "cloudflare",
@@ -4951,6 +4924,28 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "ccaf7af3f806b1330312a25b": {
+      "at": 1798330553,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Glenn Murray y Wayne Rooney cuestionan la salida de Joe Gomez",
+        "caption": "Glenn Murray y Wayne Rooney criticaron la decisión de retirar a Joe Gomez tras una falta, argumentando que el tiempo en el suelo fue insuficiente para obligarlo a salir de la cancha. Liverpool sufrió el empate 1-1 ante Hull City mientras defendía con un hombre menos debido a esta regla.",
+        "cover": "Joe Gomez",
+        "visual_subject": "Joe Gomez",
+        "personas": [
+          "Joe Gomez",
+          "Glenn Murray",
+          "Wayne Rooney"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Hull City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": ""
       }
     }
   }
