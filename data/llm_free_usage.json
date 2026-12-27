@@ -2,11 +2,10 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 29,
+      "attempts": 56,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        5349,
         7775,
         2588,
         2817,
@@ -34,7 +33,9 @@
         2332,
         2401,
         4498,
-        5136
+        5136,
+        3909,
+        3735
       ],
       "quality": [
         100,
@@ -57,7 +58,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -65,7 +65,9 @@
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
       "rejections": 25,
       "last_error": "content_rejected"
@@ -102,7 +104,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 9,
       "failures": 0,
       "latencies_ms": [
@@ -127,7 +129,7 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -151,9 +153,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 3,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         174015,
         108387,
@@ -165,7 +167,7 @@
         100
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
@@ -173,7 +175,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "rej",
@@ -212,7 +213,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -265,8 +267,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -303,6 +303,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -311,7 +313,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -350,9 +351,10 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -403,50 +405,6 @@
     }
   },
   "cache": {
-    "fb072beba71de057ed786178": {
-      "at": 1798067262,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Vélez reincorpora a Gustavo Quinteros tras marcha de Barros Schelotto",
-        "caption": "Vélez anunció a Gustavo Quinteros como nuevo director técnico en un video emotivo, luego de confirmar la marcha de Guillermo Barros Schelotto al Racing. Quinteros, quien le dio la Liga Profesional 2024, vuelve para intentar estabilizar el plantel y buscar nuevos títulos. El regreso genera debate entre la hinchada, que se pregunta si la fórmula ganadora basta para superar la inesperada salida del DT.",
-        "visual_subject": "Gustavo Quinteros",
-        "personas": [
-          "Gustavo Quinteros",
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Vélez Sarsfield",
-          "Racing Club"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
-    "6c84eab63db91ba8083759c8": {
-      "at": 1798068332,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Estudiantes negocia con Marchesín y confirma regreso de Corcho Rodríguez",
-        "caption": "Estudiantes avanzó en el mercado de pases al iniciar negociaciones con el arquero argentino Emiliano Marchesín. Al mismo tiempo, el club selló el regreso del volante Corcho Rodríguez, campeón con la camiseta de la institución. La medida busca reforzar el plantel tras la baja del veterano arquero Fernando Muslera, que dejó libre el arco.",
-        "visual_subject": "Corcho Rodríguez",
-        "personas": [
-          "Marchesín",
-          "Corcho Rodríguez",
-          "Muslera"
-        ],
-        "clubes": [
-          "Estudiantes"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "62fe39ad86d47580e44ab239": {
       "at": 1798070429,
       "provider": "cloudflare",
@@ -5149,6 +5107,63 @@
           "LaLiga",
           "Champions League"
         ],
+        "ciudad": []
+      }
+    },
+    "8dafc498977f39186ceffb34": {
+      "at": 1798406604,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Havertz anota con ayuda del VAR",
+        "caption": "Kai Havertz anotó para Arsenal con una jugada revisada por el VAR. El equipo no logró vencer a Crystal Palace pese a la ayuda. Havertz falló en varias ocasiones más, lo que genera dudas sobre su papel como delantero.",
+        "cover": "VAR",
+        "visual_subject": "Kai Havertz",
+        "personas": [
+          "Kai Havertz",
+          "Viktor Gyokeres",
+          "Martin Odegaard",
+          "Mikel Arteta",
+          "Axel Disasi",
+          "Daichi Kamada",
+          "Max Dowman",
+          "Dean Henderson"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester City",
+          "Manchester United",
+          "Nottingham Forest",
+          "Bournemouth",
+          "Fulham",
+          "Ipswich"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "4a063fb906387d1285903387": {
+      "at": 1798406652,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ismael Saibari recibe mensajes de odio",
+        "caption": "Ismael Saibari, delantero de Bayern Munich, recibió mensajes de odio después de no cantar un villancico navideño. El club bávaro había difundido un saludo navideño en el que participó todo el plantel, pero Saibari, musulmán, no se unió al canto. La respuesta del club y del jugador aún no se conoce.",
+        "cover": "Mensajes de odio",
+        "visual_subject": "Ismael Saibari",
+        "personas": [
+          "Ismael Saibari"
+        ],
+        "clubes": [
+          "Bayern Munich"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
