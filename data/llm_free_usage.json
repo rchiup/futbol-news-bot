@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 13,
+      "attempts": 25,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -18,9 +18,11 @@
         3228,
         3119,
         2967,
-        2804
+        2804,
+        3479
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -195,7 +197,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -230,7 +231,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -329,31 +331,6 @@
     }
   },
   "cache": {
-    "af2b97ff75a66d4362f968bd": {
-      "at": 1797991072,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Sam Kerr vuelve a Chelsea desde Gotham por tres años y medio",
-        "caption": "Sam Kerr vuelve a Chelsea procedente de Gotham FC tras firmar un contrato de tres años y medio, según The Guardian. La delantera australiana iguala el récord de Chelsea con 116 goles en su primera etapa en el club. Sam Kerr ganó el NWSL Shield con Gotham en seis meses, pero perdió la semifinal de playoffs ante Kansas City Current. Chelsea lidera la Superliga Femenina de Inglaterra y podría jugar ante Manchester City el 10 de enero.",
-        "visual_subject": "Sam Kerr",
-        "personas": [
-          "Sam Kerr",
-          "Sonia Bompastor"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Gotham FC"
-        ],
-        "competicion": [
-          "Women’s Super League",
-          "NWSL"
-        ],
-        "ciudad": [
-          "London"
-        ]
-      }
-    },
     "dc97be10b76138883888ea99": {
       "at": 1797991660,
       "provider": "openrouter",
@@ -5009,6 +4986,30 @@
         "clubes": [],
         "competicion": [
           "Fórmula 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "bf2de8e53cd6ced570db1b27": {
+      "at": 1798374690,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso decide que Malo Gusto se queda en Chelsea",
+        "caption": "El entrenador de Chelsea, Xabi Alonso, confirmó que Malo Gusto no será vendido en el mercado de pases de enero a pesar del interés de Liverpool y Man Utd. Gusto ha hecho solo cinco titularidades en la Premier League esta temporada. Alonso dijo a los reporteros que Gusto se queda con el equipo.",
+        "cover": "Se queda",
+        "visual_subject": "Malo Gusto",
+        "personas": [
+          "Xabi Alonso",
+          "Malo Gusto"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Liverpool",
+          "Man Utd"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
