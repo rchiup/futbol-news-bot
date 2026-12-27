@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 11,
+      "attempts": 22,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -16,9 +16,11 @@
         4248,
         3414,
         3228,
-        3119
+        3119,
+        2967
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -187,7 +189,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -225,6 +226,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -325,22 +327,6 @@
     }
   },
   "cache": {
-    "a6d0661c066f26d14b5d772b": {
-      "at": 1797989174,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "San Lorenzo: la oposición rechazó el cogobierno y la incertidumbre crece",
-        "caption": "San Lorenzo reunió a su CD por más de tres horas, pero la oposición rechazó el cogobierno para calmar las aguas. Según Olé Argentina, el intento de compartir la gestión fracasó y crece la incertidumbre en el club. La dirigencia buscó sumar otras agrupaciones al manejo del club, pero el rechazo opositor cerró la puerta a un acuerdo.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "San Lorenzo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f0decc25c0e98743290f9dfb": {
       "at": 1797989249,
       "provider": "openrouter",
@@ -5007,6 +4993,25 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "38fc72a7168096430f38c90b": {
+      "at": 1798371930,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pep analiza cambio de arquero en Manchester City",
+        "caption": "El entrenador del City reconoció que analizará darle descanso al arquero italiano después de otro error que terminó en gol. La transmisión enfocó al argentino en el banco y la posibilidad de un cambio empieza a tomar fuerza.",
+        "cover": "Cambio de arquero",
+        "visual_subject": "Pep",
+        "personas": [
+          "Pep"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
