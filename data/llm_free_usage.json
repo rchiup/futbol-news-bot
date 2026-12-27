@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 10,
+      "attempts": 21,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -15,9 +15,11 @@
         2747,
         4248,
         3414,
-        3228
+        3228,
+        3119
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -186,7 +188,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -224,6 +225,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -323,26 +325,6 @@
     }
   },
   "cache": {
-    "c944b53d8bcf85585e2a5e83": {
-      "at": 1797985647,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rodrigo Rey se queda fuera de Independiente",
-        "caption": "La dirigencia y el cuerpo técnico de Independiente decidieron no renovarle el contrato al arquero Rodrigo Rey. Llegó en 2023 y se convirtió en símbolo del equipo, pero este año perdió el puesto con Santiago Mele. Ahora, varios clubes están interesados en contratarlo.",
-        "visual_subject": "Rodrigo Rey",
-        "personas": [
-          "Rodrigo Rey",
-          "Gustavo Álvarez",
-          "Santiago Mele"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a6d0661c066f26d14b5d772b": {
       "at": 1797989174,
       "provider": "openrouter",
@@ -4992,6 +4974,35 @@
         "clubes": [
           "Brentford",
           "Ipswich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "e6d9c49d5a7d2d17c5cdfb5a": {
+      "at": 1798370845,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal ofrece 84 millones por Kenan Yildiz",
+        "caption": "Arsenal hizo una nueva consulta por el delantero de Juventus Kenan Yildiz, quien podría unirse al equipo en lugar de Antonio Nusa. El precio de Yildiz se estima en 100 millones de euros. Arsenal también considera a Vinicius Junior como opción.",
+        "cover": "84 millones",
+        "visual_subject": "Kenan Yildiz",
+        "personas": [
+          "Kenan Yildiz",
+          "Antonio Nusa",
+          "Mikel Arteta",
+          "Andrea Berta",
+          "Vinicius Junior"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Juventus",
+          "RB Leipzig",
+          "Real Madrid",
+          "Paris Saint-Germain"
         ],
         "competicion": [
           "Premier League"
