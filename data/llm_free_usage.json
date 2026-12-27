@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 43,
-      "success": 22,
+      "attempts": 46,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -27,7 +27,9 @@
         4254,
         3825,
         8425,
-        3124
+        3124,
+        5519,
+        2258
       ],
       "quality": [
         100,
@@ -51,13 +53,15 @@
         100,
         100,
         100,
-        85
+        85,
+        100,
+        100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 8,
       "failures": 0,
       "latencies_ms": [
@@ -80,7 +84,7 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -145,7 +149,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -195,7 +199,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "err",
@@ -234,7 +237,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -242,9 +246,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -280,7 +281,10 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -379,50 +383,6 @@
     }
   },
   "cache": {
-    "e298e16c4a2f75d7a3540b1e": {
-      "at": 1798030050,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Independiente corta vínculo con arquero Rodrigo Rey",
-        "caption": "El arquero Rodrigo Rey dejará Independiente al finalizar su contrato tras cuatro años defendiendo la portería del Rojo. El club comunicó que no renovará su vínculo, una decisión que se confirmó tras la llegada del uruguayo Santiago Mele en préstamo con opción de compra de 3 millones de dólares. Rey, quien ostenta el récord de vallas invictas del siglo en Independiente, buscará nuevo destino mientras la hinchada debate si su marcha fue justificada. El Rojo, que incorporó a Mele como suplente de Fernando Muslera para el Mundial 2026, cerró el ciclo de Rey sin avances en la renovación.",
-        "visual_subject": "Rodrigo Rey",
-        "personas": [
-          "Rodrigo Rey",
-          "Santiago Mele",
-          "Jadson Vi",
-          "Fernando Muslera"
-        ],
-        "clubes": [
-          "Independiente",
-          "Monterrey"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
-    "431414eb1e52ec5d4f9d76fe": {
-      "at": 1798030781,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Simeone celebra 15 años con récord absoluto y posible renovación",
-        "caption": "Diego Simeone, DT argentino del Atlético de Madrid, celebra 15 años al mando desde su llegada el 23 de diciembre de 2011. El plantel ha batido un récord absoluto, consolidando la época más gloriosa del club. La dirigencia ya vislumbra una renovación que podría extender su continuidad hasta 2029.",
-        "visual_subject": "Diego Simeone",
-        "personas": [
-          "Diego Simeone"
-        ],
-        "clubes": [
-          "Atlético de Madrid"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Madrid"
-        ]
-      }
-    },
     "445374185052c7c9bcc5a821": {
       "at": 1798034731,
       "provider": "groq",
@@ -5097,6 +5057,60 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Coventry"
+      }
+    },
+    "1f7652ccfd50a489730755e4": {
+      "at": 1798393645,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lautaro Martínez, el mejor pago del calcio",
+        "caption": "Lautaro Martínez cobra 9 millones de euros por año en Inter. Nicolás Paz, una debilidad de Real Madrid, puede regresar al club por 80 millones de euros en 2027.",
+        "cover": "9 millones",
+        "visual_subject": "Lautaro Martínez",
+        "personas": [
+          "Lautaro Martínez",
+          "Nicolás Paz",
+          "Lionel Scaloni",
+          "Lionel Messi",
+          "Césc Fábregas",
+          "Raúl González",
+          "Florentino Pérez"
+        ],
+        "clubes": [
+          "Inter",
+          "Real Madrid",
+          "Racing",
+          "Como",
+          "Lazio",
+          "Sassuolo"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": [
+          "Milán"
+        ]
+      }
+    },
+    "3c992ecb8c0fe543f1fdea31": {
+      "at": 1798393647,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arquero de Al Nassr falla en Champions League de Asia",
+        "caption": "El arquero de Al Nassr cometió un error grave en el partido ante Al Wasl. El partido era por la tercera fecha de la competencia continental. Olé Argentina informa sobre el blooper.",
+        "cover": "Blooper",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Al Nassr",
+          "Al Wasl"
+        ],
+        "competicion": [
+          "Champions League de Asia"
+        ],
+        "ciudad": []
       }
     }
   }
