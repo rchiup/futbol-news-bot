@@ -92,8 +92,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
-      "success": 7,
+      "attempts": 22,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -102,7 +102,8 @@
         1138,
         869,
         1615,
-        1767
+        1767,
+        1668
       ],
       "quality": [
         100,
@@ -111,7 +112,8 @@
         70,
         70,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 14,
       "last_error": "content_rejected"
@@ -155,11 +157,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -198,7 +199,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -389,26 +391,6 @@
     }
   },
   "cache": {
-    "51d148f4598e89122aa0ef1a": {
-      "at": 1798043520,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Marcelo Culotta desmiente renuncia y arremete contra Lammens y Tinelli",
-        "caption": "Marcelo Culotta, presidente de San Lorenzo, tuvo que salir a desmentir su supuesta renuncia en una entrevista. Además, lanzó duras críticas contra los exdirigentes Hugo Lammens y Marcelo Tinelli, acusándolos de la crisis económica que ahoga al club. Culotta asumió la presidencia en junio y ya enfrenta una situación financiera límite que pone en riesgo la continuidad del plantel. La polémica abre la discusión sobre la gestión del club y la responsabilidad de los exmandatarios.",
-        "visual_subject": "Marcelo Culotta",
-        "personas": [
-          "Marcelo Culotta",
-          "Hugo Lammens",
-          "Marcelo Tinelli"
-        ],
-        "clubes": [
-          "San Lorenzo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b522b9f0d6bb711ad563bffc": {
       "at": 1798046712,
       "provider": "groq",
@@ -5122,6 +5104,25 @@
           "La Bombonera",
           "El Calafate",
           "Mendoza"
+        ]
+      }
+    },
+    "00e9c94817323953595a57c5": {
+      "at": 1798397240,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Chicos de River 2017 agradecen a la Virgen en Luján",
+        "caption": "Un grupo de la cantera River 2017 visitó la Basílica de Luján para agradecer a la Virgen los títulos obtenidos en 2026. La visita siguió a la reciente muestra de agradecimiento de miembros del cuerpo técnico de Ponzio, celebrando un año récord para el club.",
+        "cover": "Luján",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Luján"
         ]
       }
     }
