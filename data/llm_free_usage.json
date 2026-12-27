@@ -104,8 +104,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 26,
-      "success": 9,
+      "attempts": 29,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         1877,
@@ -116,7 +116,10 @@
         1615,
         1767,
         1668,
-        1912
+        1912,
+        1292,
+        2119,
+        1508
       ],
       "quality": [
         100,
@@ -127,6 +130,9 @@
         100,
         70,
         100,
+        100,
+        100,
+        85,
         100
       ],
       "rejections": 17,
@@ -171,14 +177,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "err",
         "rej",
@@ -214,7 +217,10 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -405,67 +411,6 @@
     }
   },
   "cache": {
-    "62fe39ad86d47580e44ab239": {
-      "at": 1798070429,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rodrigo Rey se despide de Independiente",
-        "caption": "Rodrigo Rey dejará Independiente después de cuatro años. El arquero publicó una emotiva carta recordando su recorrido y saludando a la institución y a sus hinchas. Su salida genera un cambio en el plantel de Avellaneda.",
-        "visual_subject": "Rodrigo Rey",
-        "personas": [
-          "Rodrigo Rey"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
-    "f168113dc4e0b6f848584bc2": {
-      "at": 1798070708,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Barracas Central y Platense con muchos contratos por vencer",
-        "caption": "Barracas Central y Platense deben rearmarse para 2027. Ambos clubes, junto con Gimnasia de Mendoza y Central Córdoba, afrontan una masiva salida de jugadores el próximo 31 de diciembre. La Liga Profesional arranca el 24 de enero.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Barracas Central",
-          "Platense",
-          "Gimnasia de Mendoza",
-          "Central Córdoba"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
-    "c7af700036315a1d882083fa": {
-      "at": 1798070711,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Simeone sufre críticas en Atlético de Madrid",
-        "caption": "Diego Simeone lleva 15 años en el club y ha ganado ocho títulos oficiales. Su contrato vence en junio de 2027 y enfrenta un fin de año con incertidumbre. Ha dirigido 825 partidos, con 485 victorias y 168 derrotas.",
-        "visual_subject": "Diego Simeone",
-        "personas": [
-          "Diego Simeone",
-          "Gregorio Manzano"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Racing de Avellaneda"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "93d04225862f0d9fadc21dd6": {
       "at": 1798071501,
       "provider": "cloudflare",
@@ -5162,6 +5107,87 @@
         ],
         "clubes": [
           "Bayern Munich"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "47e2cf9b900d0b0ec1d7745e": {
+      "at": 1798406766,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Kai Havertz anula gol con polémica VAR y Arsenal pierde punto",
+        "caption": "Kai Havertz marcó el 71' con un gol polémico que el VAR no revisó y el Arsenal se quedó con un punto ante Crystal Palace. El empate 1-1, con el cabezazo de Axel Disasi al 80', redujo la ventaja del líder a cuatro puntos. Los palmeirenses alegan injusticia y la polémica alimenta la discusión sobre el uso del VAR en la Premier League.",
+        "cover": "Polémica VAR",
+        "visual_subject": "Kai Havertz",
+        "personas": [
+          "Kai Havertz",
+          "Axel Disasi"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ea7766fee8ebc6ed062c0529": {
+      "at": 1798406769,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal y Arteta sufren papelón al empatar 1-1 con Palace",
+        "caption": "Mikel Arteta vio cómo su Arsenal dejó escapar la valla invicta al empatar 1-1 con Crystal Palace en Selhurst Park. Axel Disasi anotó de cabeza el gol de la visita tras el tanto de Kai Havertz, manteniendo a los Gunners a solo cuatro puntos del líder Manchester City. El empate también salvó a Palace de la última posición, quedando segundo de abajo por diferencia de goles.",
+        "cover": "Papelón 1-1",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Axel Disasi",
+          "Dean Henderson",
+          "Max Dowman",
+          "Riccardo Calafiori",
+          "William Saliba",
+          "Mikel Merino",
+          "Thomas Frank",
+          "Eddie Nketiah",
+          "Tyrick Mitchell",
+          "Jaydee Canvot",
+          "Anan Khalaili",
+          "Yéremy Pino",
+          "Ben White",
+          "Christos Tzolis",
+          "Daichi Kamada",
+          "Darío Osorio",
+          "Eberechi Eze"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "London"
+      }
+    },
+    "e6af9d3fdf7fb8049654331d": {
+      "at": 1798406770,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United gana a Nottingham Forest y sigue con miedo a descenso",
+        "caption": "Manchester United venció a Nottingham Forest con una victoria contundente. Sin embargo, según ESPN, el equipo sigue temiendo el descenso.",
+        "cover": "Gran victoria",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Nottingham Forest"
         ],
         "competicion": [],
         "ciudad": []
