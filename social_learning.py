@@ -71,6 +71,17 @@ def lane(count):
             "experiment", "core", "variation", "core", "core")[count % 10]
 
 
+def concrete_request(row):
+    """A named speaker making a concrete request or offer, as in the Evra Short."""
+    title = str(row.get("headline") or row.get("title") or "").strip()
+    if not title or len(title) > 100 or "?" in title or row.get("fixture_final") or row.get("archive_era"):
+        return False
+    text = norm(title)
+    return bool(re.match(r"^[A-ZÁÉÍÓÚÑÜ][\w'-]+(?:\s+[A-ZÁÉÍÓÚÑÜ][\w'-]+){0,2}\s+", title)
+                and re.match(r"^(?:[\w'-]+\s+){1,3}(?:le |se )?(?:pide|pidio|ofrece|ofrecio|propone|propuso|exige|exigio)\b", text)
+                and re.search(r"\b(?:\d+|un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce)\s+(?:dias?|mes(?:es)?|anos?|temporadas?|partidos?|millon(?:es)?)\b", text))
+
+
 def boost(row, platform, weights, mode):
     key = topic(row)
     if mode == "variation":
@@ -79,6 +90,9 @@ def boost(row, platform, weights, mode):
         return int(key not in weights and key != "otros")
     # Initial, modest YouTube tie-breaker based on December subscriber conversion.
     prior = weights.get(key, int(platform == "youtube" and key == "boca_river"))
+    # Small YouTube-only prior until comparable observations replace it.
+    if platform == "youtube" and key == "boca_river" and prior >= 0 and concrete_request(row):
+        prior += .25 * weights.get("concrete_request", 1)
     return prior + prediction(row,weights.get("_model"))
 
 
@@ -96,6 +110,7 @@ def remember(data, platform, media_id, row, snap, now, age):
     title = str(row.get("headline") or "")
     data.setdefault("observations", {}).setdefault(platform + ":" + str(media_id), {
         **trial_labels(row, platform),
+        **({"concrete_request": concrete_request(row)} if platform == "youtube" else {}),
         "ig_audio": audio, "watch_fraction": fraction,
         "platform": platform, "topic": topic(row), "section": section(row),
         "at": now.isoformat(), "age_h": age, "views": views,
@@ -162,6 +177,14 @@ def weekly(data, now, external):
             signal = compare(groups[key], other)
             if signal is not None:
                 weights[key] = signal
+        if platform == "youtube":
+            peers = [r for r in pool if r["topic"] == "boca_river"]
+            arms = [summarize([r for r in peers if r.get("concrete_request") is flag])
+                    for flag in (True, False)]
+            groups["concrete_request"], groups["other_boca_river"] = arms
+            signal = compare(*arms)
+            if signal is not None:
+                weights["concrete_request"] = signal
         prediction = candidate_model(pool)
         for key, effect in prediction.get("effects", {}).items():
             if weights.get(key) == 0 and abs(effect) >= .15:
