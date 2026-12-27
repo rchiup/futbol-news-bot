@@ -2,8 +2,8 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 24,
+      "attempts": 48,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         5349,
@@ -29,7 +29,8 @@
         8425,
         3124,
         5519,
-        2258
+        2258,
+        3698
       ],
       "quality": [
         100,
@@ -55,7 +56,8 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 23,
       "last_error": "content_rejected"
@@ -90,7 +92,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -111,7 +113,7 @@
         100,
         70
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "nvidia": {
@@ -135,9 +137,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 3,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         174015,
         108387,
@@ -149,16 +151,15 @@
         100
       ],
       "rejections": 3,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "err",
@@ -196,6 +197,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -249,7 +251,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -288,14 +289,14 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -334,9 +335,10 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -387,34 +389,6 @@
     }
   },
   "cache": {
-    "dc00ebaf35a00419be0db4d7": {
-      "at": 1798040013,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca adelanta a River en la carrera por Francisco Álvarez",
-        "caption": "Boca Juniors está a la cabeza de la negociación por el zaguero de Argentinos, Francisco Álvarez, según declaró el presidente de Argentinos, Cristian Malaspina. El xeneize habría superado a River, que ya había presentado una oferta en el mercado pasado, intensificando la disputa por el defensor. La llegada de Álvarez, junto al mediocampista Tiago Palacios de Estudiantes, busca reforzar un plantel que perderá varios titulares antes de iniciar la pretemporada el 2 de enero. Malaspina adelantó que en los próximos días habrá novedades y que el acuerdo beneficiará tanto a Boca como a Argentinos.",
-        "visual_subject": "Francisco Álvarez",
-        "personas": [
-          "Francisco Álvarez",
-          "Tiago Palacios",
-          "Cristian Malaspina",
-          "Román Riquelme"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Argentinos Juniors",
-          "River Plate",
-          "Estudiantes de La Plata"
-        ],
-        "competicion": [
-          "campeonato 2027"
-        ],
-        "ciudad": [
-          "Ezeiza"
-        ]
-      }
-    },
     "51d148f4598e89122aa0ef1a": {
       "at": 1798043520,
       "provider": "groq",
@@ -5123,6 +5097,31 @@
           "Madrid",
           "Londres",
           "Milán"
+        ]
+      }
+    },
+    "bad5856dd2d0b528ed6cbfb9": {
+      "at": 1798396362,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van der Sar se maravilla con la Patagonia",
+        "caption": "El exarquero de la selección de Países Bajos y Manchester United, Edwin van der Sar, recorrió la Patagonia argentina después de la despedida de Carlos Tevez. Van der Sar realizó excursiones de trekking y escalada en el Glaciar Perito Moreno y calificó a la Patagonia como \"una parte verdaderamente notable e impresionante de Argentina para explorar\". El exfutbolista compartió fotografías de su visita en sus redes sociales.",
+        "cover": "Patagonia",
+        "visual_subject": "Edwin van der Sar",
+        "personas": [
+          "Edwin van der Sar",
+          "Carlos Tevez"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "La Bombonera",
+          "El Calafate",
+          "Mendoza"
         ]
       }
     }
