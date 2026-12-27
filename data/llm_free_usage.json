@@ -76,19 +76,21 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
-      "success": 4,
+      "attempts": 10,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         1877,
         1709,
         1623,
-        1138
+        1138,
+        869
       ],
       "quality": [
         100,
         100,
         100,
+        70,
         70
       ],
       "rejections": 5,
@@ -119,7 +121,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "rej",
@@ -157,6 +158,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -349,33 +351,6 @@
     }
   },
   "cache": {
-    "694a22ae8524f76a2e70719c": {
-      "at": 1798020197,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pochettino presiona a United para fichar a Darwin Nunez",
-        "caption": "El entrenador argentino Mauricio Pochettino está presionando a los Red Devils para que incorporen a Darwin Nunez en el mercado de pases de enero. United, último en la Premier League, necesita un delantero que aporte energía y presión, y Pochettino ve en Nunez el ‘X‑factor’ que falta. El ex‑Liverpool, con 25 goles en 95 partidos y actualmente en préstamo en Al‑Diriyah, vuelve a la Premier, mientras Mick Brown sugiere que Amad Diallo podría salir para financiar la compra.",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Darwin Nunez",
-          "Mick Brown",
-          "Amad Diallo"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Al-Hilal",
-          "Al-Diriyah"
-        ],
-        "competicion": [
-          "Premier League",
-          "Saudi Pro League"
-        ],
-        "ciudad": []
-      }
-    },
     "d26dc0fac009f26ff9644c31": {
       "at": 1798020384,
       "provider": "groq",
@@ -5055,6 +5030,33 @@
           80,
           20,
           35
+        ]
+      }
+    },
+    "764d465966c6bea31bd7daf1": {
+      "at": 1798383557,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          65,
+          30,
+          85,
+          80,
+          90,
+          20,
+          60
+        ],
+        "titular": [
+          60,
+          55,
+          30,
+          70,
+          65,
+          80,
+          20,
+          55
         ]
       }
     }
