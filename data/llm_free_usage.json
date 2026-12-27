@@ -2,7 +2,7 @@
   "date_utc": "2026-12-27",
   "providers": {
     "cloudflare": {
-      "attempts": 38,
+      "attempts": 39,
       "success": 19,
       "failures": 0,
       "latencies_ms": [
@@ -47,7 +47,7 @@
         100,
         100
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -76,14 +76,16 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 2,
+      "attempts": 8,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         1877,
-        1709
+        1709,
+        1623
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -111,11 +113,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -154,7 +155,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -211,7 +213,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -246,6 +247,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -345,25 +347,6 @@
     }
   },
   "cache": {
-    "9e970cbe83efe1c3ba5a64c0": {
-      "at": 1797996180,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinícius Júnior denuncia racismo y presión",
-        "caption": "Vinícius Júnior recordó el insulto que más lo dañó y reclamó igualdad de oportunidades para las personas negras. El delantero del Real Madrid admitió que a veces se cansa de ser Vini y que la exposición mediática le generó un costo emocional. Vinícius Júnior habló sobre el hostigamiento racista en estadios de España, como en Mestalla.",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Flamengo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "3b9aae315b253ee7dd7a68f8": {
       "at": 1798020195,
       "provider": "groq",
@@ -5047,6 +5030,25 @@
         "competicion": [
           "Torneo Apertura",
           "Copa Argentina"
+        ],
+        "ciudad": []
+      }
+    },
+    "9016a69e12b33c3434927ce4": {
+      "at": 1798382982,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Kimi Antonelli se corona campeón mundial más joven de F1",
+        "caption": "Kimi Antonelli, de 20 años, ganó el título mundial de Fórmula 1 en 2026, convirtiéndose en el campeón más joven de la historia. Superó en más de tres años el récord de Sebastian Vettel, que tenía 23 cuando se alzó con la corona en 2010. Sin embargo, según otra estadística de precocidad, no es el piloto más precoz, informó Motorsport F1.",
+        "cover": "Más joven",
+        "visual_subject": "Kimi Antonelli",
+        "personas": [
+          "Kimi Antonelli"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
         ],
         "ciudad": []
       }
