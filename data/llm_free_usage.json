@@ -53,8 +53,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 33,
-      "success": 8,
+      "attempts": 34,
+      "success": 9,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -64,13 +64,15 @@
         2588,
         2103,
         1972,
-        1760
+        1760,
+        1908
       ],
       "quality": [
         100,
         100,
         70,
         70,
+        100,
         100,
         100,
         100,
@@ -140,11 +142,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -183,7 +184,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -376,24 +378,6 @@
     }
   },
   "cache": {
-    "e3ac670896307100f4c62c15": {
-      "at": 1798154974,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Paredes, único argentino entre los 100 mejores del planeta",
-        "caption": "Paredes, capitán de Boca Juniors, quedó en el puesto 74 del ranking mundial de 2026 de The Guardian. Con esa posición es el único futbolista argentino y el mejor ubicado de Sudamérica en la lista de los 100 mejores del planeta. El dato aviva la discusión entre la hinchada sobre la valoración del plantel local frente a los europeos.",
-        "visual_subject": "Paredes",
-        "personas": [
-          "Paredes"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "535cd4b27a3875e9e3780d0c": {
       "at": 1798156909,
       "provider": "cloudflare",
@@ -5216,6 +5200,28 @@
           "Manchester City"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e866ae3fa1a62e5fb5e7e151": {
+      "at": 1798469727,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Aranda y Flores encabezan ranking mundial de sus puestos",
+        "caption": "Aranda y Flores, los jóvenes de Boca Juniors, encabezan el ranking mundial de sus puestos según el último informe. Debutaron en Primera en 2026, fueron convocados a la Selección Argentina y cerraron el año con tres títulos, lo que respalda su posición de número uno.",
+        "cover": "Ranking mundial",
+        "visual_subject": "Aranda",
+        "personas": [
+          "Aranda",
+          "Flores"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Primera División"
+        ],
         "ciudad": []
       }
     }
