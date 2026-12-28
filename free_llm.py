@@ -374,7 +374,7 @@ def generate(messages, session=requests, env=None, validator=None,
                 "unsupported_golpe": "Quita 'golpe durísimo de' y cuenta el hecho con palabras simples.",
                 "unsupported_papelon": "Quita 'papelón' y cuenta el resultado con palabras simples.",
                 "unsupported_crisis": "Quita 'crisis' y cuenta el hecho que la fuente sí documenta.",
-                "Headline overstates or misdates source facts": "El titular afirma más que la fuente. Si algo es posible o tiene una condición, escribe 'podría', 'escucharía ofertas' o 'está dispuesto a'.",
+                "Headline overstates or misdates source facts": "El titular afirma más que la fuente. Si algo es posible o tiene una condición, escribe 'podría', 'escucharía ofertas' o 'está dispuesto a'. Tampoco digas que un club no vende si aceptaría una buena oferta.",
                 "unsupported_amount": "Omite cifras que no aparezcan literalmente en el material.",
             }.get(str(exc))
             if repair:

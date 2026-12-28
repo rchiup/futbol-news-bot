@@ -99,6 +99,13 @@ class HeadlineTests(unittest.TestCase):
         for headline in ("El United podría vender a Amad Diallo, que casi no juega", "El United no venderá a Amad Diallo"):
             self.assertEqual(certainty_error(dict(row, headline=headline)), "", headline)
 
+    def test_open_door_is_not_a_refusal(self):
+        row = {"title": "Romano reveals Man Utd calls", "description": SOURCE, "caption": "Romano contó que PSG preguntó por Amad Diallo."}
+        self.assertEqual(certainty_error(dict(row, headline="Romano dice que United no vende a Amad Diallo, pero PSG llama")), "open_sale_as_refusal")
+        self.assertEqual(certainty_error(dict(row, headline="El United no vende a Amad Diallo, salvo que llegue una gran oferta")), "")
+        self.assertEqual(certainty_error({"title": "Liverpool will not sell Gravenberch", "caption": "El club no negocia.",
+                                          "headline": "Liverpool descarta vender a Gravenberch en enero"}), "")
+
     def test_goal_that_stood_was_not_disallowed(self):
         row = {"title": "Premier League explain why Kai Havertz's controversial goal stood", "caption": "El VAR no intervino."}
         self.assertEqual(certainty_error(dict(row, headline="Kai Havertz anula su gol por VAR y Arsenal empata")), "valid_goal_as_disallowed")
