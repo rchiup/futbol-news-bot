@@ -79,6 +79,15 @@ class ReviewTests(unittest.TestCase):
         self.assertFalse(copy_lint.translated(GOOD["headline"], GOOD["caption"]))
 
 
+class NicknameTests(unittest.TestCase):
+    def test_vasco_is_the_coach(self):
+        source = "La chance de que Tiago Palacios refuerce al equipo del Vasco Arruabarrena. Lo de Boca hoy no está."
+        self.assertEqual(copy_lint.lint_error("Agustín Alayes descarta Boca y apunta a Vasco para Tiago Palacios",
+                                              "Palacios podría sumarse al Vasco.", source), "nickname_as_club")
+        self.assertFalse(copy_lint.nickname_as_club("Boca busca a Tiago Palacios", "Es uno de los que pidió el Vasco Arruabarrena.", source))
+        self.assertFalse(copy_lint.nickname_as_club("Arsenal ofertó por Breno Sales", "Vasco dijo que no.", "Vasco da Gama reject Arsenal bid"))
+
+
 class PhotoCreditTests(unittest.TestCase):
     def test_credit_is_short_and_names_author_and_licence(self):
         self.assertEqual(portraits.photo_credit_on_image(PHOTO), "Foto: Ronnie Macdonald · CC BY 2.0 · Wikimedia Commons · editada")

@@ -159,6 +159,14 @@ def translated(headline, caption) -> bool:
     return bool(TRANSLATED.search(str(headline or "")) or CALQUE.search(f"{headline or ''} {caption or ''}"))
 
 
+def nickname_as_club(headline, caption, source) -> bool:
+    """"El equipo del Vasco Arruabarrena" is Boca. Drafts kept sending players to "Vasco"."""
+    copy, raw = _plain(f"{headline or ''}. {caption or ''}"), _plain(source)
+    if not re.search(r"\bvasco\b", copy) or "da gama" in raw or not re.search(r"\bboca\b|arruabarrena", raw):
+        return False
+    return "arruabarrena" not in copy or bool(re.search(r"\b(?:tecnico|entrenador|dt) del vasco\b", copy))
+
+
 def lint_error(headline: str, caption: str, source: str = "", people=()) -> str:
     """A reason to reject the draft, or an empty string."""
     if not _balanced(headline) or not _balanced(caption):
@@ -174,4 +182,6 @@ def lint_error(headline: str, caption: str, source: str = "", people=()) -> str:
         return "english_leftover"
     if translated(headline, caption):
         return "translated_phrase"
+    if nickname_as_club(headline, caption, source):
+        return "nickname_as_club"
     return hype_error(headline, caption, source)
