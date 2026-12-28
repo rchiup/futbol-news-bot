@@ -43,7 +43,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 6,
       "failures": 1,
       "latencies_ms": [
@@ -62,19 +62,21 @@
         100,
         100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798417152
     },
     "gemini": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 4,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        932
+        932,
+        1183
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -114,11 +116,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -151,51 +152,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok"
-      ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
-    },
-    "gemini": {
-      "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "err",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -204,6 +160,52 @@
         "rej",
         "ok",
         "rej"
+      ],
+      "consecutive_errors": 0,
+      "open_until_utc": 0
+    },
+    "gemini": {
+      "recent": [
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "err",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "err",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -350,28 +352,6 @@
     }
   },
   "cache": {
-    "84c21cf9ede46786faccd8eb": {
-      "at": 1798127010,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Incógnita de Mastantuono: Fiorentina evalúa su salida",
-        "caption": "Mastantuono, ex River, perdió protagonismo en Italia y la dirigencia de la Fiorentina se pondría en contacto con el Real Madrid para valorar su continuidad, según informó Olé Argentina. La posible salida genera debate entre la hinchada florentina y los directivos, que buscan una solución antes del cierre del mercado. Mientras tanto, el exaurado técnico sigue sin definir su futuro en la Serie A.",
-        "visual_subject": "Mastantuono",
-        "personas": [
-          "Mastantuono"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "c811ccde5fa1dcc285399064": {
       "at": 1798127012,
       "provider": "groq",
@@ -5157,6 +5137,40 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "43880e9c5a8c8518068df8cd": {
+      "at": 1798460362,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Bayern Munich busca el préstamo de Marcus Rashford para reforzar su ataque",
+        "caption": "El club alemán explora la incorporación de Marcus Rashford ante las lesiones de Harry Kane e Ismael Saibari. Según talkSPORT, el delantero de Manchester United es visto como una opción versátil para cubrir tanto la banda como el centro del ataque. El jugador viene de anotar en la victoria por 2-0 frente a Nottingham Forest, cortando una larga racha sin goles.",
+        "cover": "Rashford a Bayern",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Harry Kane",
+          "Vincent Kompany",
+          "Ismael Saibari",
+          "Andy Brassell"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Manchester United",
+          "Nottingham Forest",
+          "Barcelona",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
+        ],
+        "ciudad": [
+          "Munich",
+          "Manchester",
+          "Nottingham"
+        ]
       }
     }
   }
