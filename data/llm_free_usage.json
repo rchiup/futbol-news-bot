@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
+      "attempts": 30,
       "success": 13,
       "failures": 0,
       "latencies_ms": [
@@ -35,25 +35,27 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 5,
+      "attempts": 20,
+      "success": 6,
       "failures": 1,
       "latencies_ms": [
         1384,
         1158,
         1774,
         1259,
-        2588
+        2588,
+        2103
       ],
       "quality": [
         100,
         100,
         70,
         70,
+        100,
         100
       ],
       "rejections": 13,
@@ -112,7 +114,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -151,7 +152,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -204,7 +206,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -242,6 +243,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -344,27 +346,6 @@
     }
   },
   "cache": {
-    "64ddebf72474cff53e15f81a": {
-      "at": 1798122318,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Franco Colapinto realizó su primera prueba en Turismo Carretera en San Nicolás",
-        "caption": "Franco Colapinto piloto de Alpine realizó su primera prueba en Turismo Carretera. dio más de 20 vueltas en San Nicolás con su padre Aníbal y Gabriel Gandulia, pero un fallo en el palier cortó la sesión. Gabriel Gandulia usará el Ford Mustang número 43 en su debut en Turismo Carretera 2027 con Moriatis Competición.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Gabriel Gandulia",
-          "Aníbal Colapinto"
-        ],
-        "clubes": [
-          "Alpine",
-          "Moriatis Competición"
-        ],
-        "competicion": "Turismo Carretera",
-        "ciudad": "San Nicolás"
-      }
-    },
     "68275fa0dc6d3313d838e690": {
       "at": 1798123378,
       "provider": "openrouter",
@@ -5131,6 +5112,27 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "ea0a2ee369cc839927f5c736": {
+      "at": 1798457768,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Paratici rompe el silencio y aclara futuro de Mastantuono",
+        "caption": "Fabio Paratici, director deportivo de la Fiorentina, rompió el silencio sobre el argentino Mastantuono. En medio de los rumores de una posible interrupción del préstamo al Real Madrid, el dirigente abordó la situación sin dar una decisión definitiva.",
+        "cover": "Silencio roto",
+        "visual_subject": "Fabio Paratici",
+        "personas": [
+          "Fabio Paratici",
+          "Mastantuono"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
