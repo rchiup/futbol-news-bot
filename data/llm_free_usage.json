@@ -63,7 +63,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 12,
       "failures": 2,
       "latencies_ms": [
@@ -94,7 +94,7 @@
         100,
         70
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
@@ -126,15 +126,17 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         154848,
-        57581
+        57581,
+        24642
       ],
       "quality": [
         70,
+        100,
         100
       ],
       "rejections": 0
@@ -160,12 +162,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "err",
         "ok",
@@ -203,7 +204,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -302,7 +304,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -340,6 +341,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -396,22 +398,6 @@
     }
   },
   "cache": {
-    "0d73f12870b9a7f8044795fe": {
-      "at": 1798158448,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "AFA aumenta entradas en un 66,7%",
-        "caption": "La AFA dispuso un aumento en el precio de las entradas generales. La popular para mayores de 12 años pasará a costar $60.000. Los jubilados y pensionados deberán abonar $30.000 y los menores, $15.000. Una familia necesitará desembolsar al menos $150.000 para asistir a un partido.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Liga Profesional de Fútbol"
-        ],
-        "ciudad": []
-      }
-    },
     "844350cd50e78106d25ffec5": {
       "at": 1798158590,
       "provider": "cloudflare",
@@ -5270,6 +5256,23 @@
           10,
           35
         ]
+      }
+    },
+    "72a413257eb257ce44a6e231": {
+      "at": 1798481105,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Inglaterra prohíbe publicidad de casas de apuestas en Premier League",
+        "caption": "El Gobierno británico prohibió acuerdos con operadores sin licencia desde agosto de 2027. Esta medida amplía las restricciones de auspicio de juego online que ya regulan entre los clubes de la Premier League. Se implementa a partir de agosto de 2027 y afecta a marcas de apuestas. Detalles del Perfil Deportes.",
+        "cover": "Prohíbe apuestas",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
