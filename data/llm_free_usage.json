@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 16,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -12,7 +12,8 @@
         3419,
         3991,
         6008,
-        3490
+        3490,
+        2106
       ],
       "quality": [
         100,
@@ -21,6 +22,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 8,
@@ -186,7 +188,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -225,7 +226,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -326,45 +328,6 @@
     }
   },
   "cache": {
-    "f256c571a12a8189555dda61": {
-      "at": 1798097422,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal se corona en tabla anual mientras Chelsea se hunde",
-        "caption": "Arsenal ya asegura el título de la tabla anual 2026 con 83 puntos, pese a que le quedan dos partidos contra Crystal Palace y Fulham. El plantel londinense podría terminar la campaña con una ventaja de dos dígitos sobre el Manchester City, que quedó muy atrás. En contraste, la defensa del Chelsea sigue siendo la peor de la liga, solo superada por Crystal Palace, y su nuevo DT Xabi Alonso no ha logrado revertir la crisis. Los hinchas del Chelsea reclaman cambios urgentes mientras la hinchada del Arsenal celebra el dominio del club.",
-        "visual_subject": "",
-        "personas": [
-          "Enzo Maresca",
-          "Liam Rosenior",
-          "Xabi Alonso",
-          "Marco Rose",
-          "Andoni Iraola",
-          "Unai Emery",
-          "Oliver Glasner",
-          "Thomas Frank"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Leeds United",
-          "Brighton",
-          "Bournemouth",
-          "Brentford",
-          "Liverpool",
-          "Manchester City",
-          "Chelsea",
-          "Manchester United",
-          "Crystal Palace",
-          "Newcastle",
-          "Aston Villa",
-          "Wolves"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "888edf9154224c1db46b657c": {
       "at": 1798099038,
       "provider": "groq",
@@ -5116,6 +5079,23 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "42ed6d8baa523359acf114db": {
+      "at": 1798447302,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hinchas del Manchester United protestan",
+        "caption": "Los hinchas del Manchester United coparon las tribunas con carteles verdes y dorados para exigir un cambio en la conducción del club. La protesta también apunta contra el proyecto de construir un nuevo estadio y reclama que se escuche a los simpatizantes.",
+        "cover": "Protesta",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
