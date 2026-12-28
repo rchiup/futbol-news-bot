@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 31,
-      "success": 14,
+      "attempts": 32,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -19,7 +19,8 @@
         2520,
         7445,
         4711,
-        11899
+        11899,
+        8119
       ],
       "quality": [
         100,
@@ -32,6 +33,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -208,7 +210,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -247,6 +248,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -348,27 +350,6 @@
     }
   },
   "cache": {
-    "da867961922ce616709970b6": {
-      "at": 1798123393,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Campazzo se fracturó una costilla y se pierde el clásico ante Barcelona",
-        "caption": "Facundo Campazzo se fracturó una costilla y se perderá el clásico del Real Madrid ante Barcelona. El base cordobés estará entre tres y seis semanas de baja, según informó Olé. La lesión se suma a la ausencia de Gabriel Deck, aunque ambos apuntan a llegar a la próxima ventana de Eliminatorias con la Selección Argentina.",
-        "visual_subject": "Facundo Campazzo",
-        "personas": [
-          "Facundo Campazzo",
-          "Gabriel Deck"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Barcelona",
-          "Selección Argentina"
-        ],
-        "competicion": "Eliminatorias",
-        "ciudad": ""
-      }
-    },
     "84c21cf9ede46786faccd8eb": {
       "at": 1798127010,
       "provider": "groq",
@@ -5145,6 +5126,37 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "2f75f5e002deec5ac3f0fd18": {
+      "at": 1798459776,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "McNulty evalúa a los equipos de Premier League",
+        "caption": "Phil McNulty, jefe de escritores de fútbol de BBC Sport, da su veredicto sobre cada equipo de la Premier League hasta el momento. Arsenal lidera la tabla, pero ha mostrado vulnerabilidad en la defensa. Mikel Arteta y Enzo Maresca de Manchester City luchan por el título.",
+        "cover": "Premier League",
+        "visual_subject": "Phil McNulty",
+        "personas": [
+          "Phil McNulty",
+          "Mikel Arteta",
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Manchester United",
+          "Brighton",
+          "Hull City",
+          "Aston Villa",
+          "Bournemouth",
+          "Tottenham Hotspur",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
