@@ -71,8 +71,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 52,
-      "success": 17,
+      "attempts": 53,
+      "success": 18,
       "failures": 3,
       "latencies_ms": [
         1384,
@@ -91,7 +91,8 @@
         1637,
         1299,
         2175,
-        3191
+        3191,
+        1404
       ],
       "quality": [
         100,
@@ -106,6 +107,7 @@
         70,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -189,11 +191,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -232,10 +233,11 @@
         "rej",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798491135
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -425,33 +427,6 @@
     }
   },
   "cache": {
-    "bc5e524db135612ee34bb717": {
-      "at": 1798177648,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Clarisa Huber: por ser mujer no tuvieron las mismas oportunidades",
-        "caption": "Clarisa Huber, exjugadora de Boca Juniors y actual asistente de campo de las juveniles argentinas, recordó que en su época el fútbol femenino se jugaba sin contratos ni estructura. Huber, que ganó 20 títulos con Boca y disputó dos Mundiales, afirmó que por ser mujer no tuvieron las mismas oportunidades que los hombres. Su mensaje busca impulsar que más mujeres ocupen cargos de formación y liderazgo en el fútbol argentino. El cuerpo técnico nacional reconoce la necesidad de cambiar esa brecha.",
-        "visual_subject": "Clarisa Huber",
-        "personas": [
-          "Clarisa Huber",
-          "Christian Meloni"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Mundial 2003",
-          "Mundial 2007",
-          "Copa América 2006"
-        ],
-        "ciudad": [
-          "Tandil",
-          "Mar del Plata",
-          "Zaragoza"
-        ]
-      }
-    },
     "cc7f045f61e2dcd69d174ced": {
       "at": 1798178587,
       "provider": "openrouter",
@@ -5301,6 +5276,32 @@
           "Miami",
           "Porto Alegre"
         ]
+      }
+    },
+    "d19369ddbfbc84d183e194ee": {
+      "at": 1798491290,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca Juniors avanza en fichaje de Mateo Del Blanco",
+        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que los clubes están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027.",
+        "cover": "Del Blanco",
+        "visual_subject": "Mateo Del Blanco",
+        "personas": [
+          "Mateo Del Blanco",
+          "Rodolfo Arruabarrena",
+          "Juan Román Riquelme",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Racing de Estrasburgo",
+          "Unión de Santa Fe"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
