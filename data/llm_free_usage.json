@@ -33,16 +33,20 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
-      "success": 2,
+      "attempts": 16,
+      "success": 4,
       "failures": 1,
       "latencies_ms": [
         1384,
-        1158
+        1158,
+        1774,
+        1259
       ],
       "quality": [
         100,
-        100
+        100,
+        70,
+        70
       ],
       "rejections": 11,
       "last_error": "content_rejected",
@@ -96,12 +100,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -139,7 +141,9 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -332,51 +336,6 @@
     }
   },
   "cache": {
-    "548ce29f6d01b4086fc5acb4": {
-      "at": 1798103747,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Racing apunta a Enzo Díaz tras polémico paso por São Paulo",
-        "caption": "Racing confirmó a Barros Schelotto como entrenador y, horas después, anunció un acuerdo de palabra con el lateral izquierdo Enzo Díaz. Díaz llegará con el pase en su poder tras un paso conflictivo por San Pablo, donde su salida generó polémica. El club busca reforzar la banda izquierda antes de que cierre el mercado de pases, aunque el fichaje aún depende de la firma oficial.",
-        "visual_subject": "Enzo Díaz",
-        "personas": [
-          "Barros Schelotto",
-          "Enzo Díaz"
-        ],
-        "clubes": [
-          "Racing",
-          "San Pablo",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "b2aa37c2e2d007273609a2e5": {
-      "at": 1798104872,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Schelotto, el DT que Milito soñaba, asume Racing con contrato 2028",
-        "caption": "Guillermo Barros Schelotto fue presentado como nuevo DT de Racing y firmó contrato hasta diciembre de 2028. El Mellizo llegó tras un año que Milito calificó de inadmisible y sin clasificación a torneos internacionales. Schelotto contará con su hermano Gustavo en el cuerpo técnico y tomará las riendas del plantel desde el próximo lunes, con la misión de devolver al club a los primeros puestos. La presentación se realizó en el Cilindro de Avellaneda ante medios y una fuerte presencia de la hinchada, mientras Milito ofreció disculpas a los hinchas por la temporada.",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto",
-          "Gustavo Schelotto",
-          "Diego Milito"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [
-          "Primera División"
-        ],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
     "1f41ac112b90681d049e3384": {
       "at": 1798106251,
       "provider": "groq",
@@ -5108,6 +5067,60 @@
           "La Liga"
         ],
         "ciudad": []
+      }
+    },
+    "73251ded8c3602379591790d": {
+      "at": 1798453541,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          75,
+          30,
+          70,
+          65,
+          60,
+          70,
+          50
+        ],
+        "debate": [
+          75,
+          78,
+          30,
+          65,
+          68,
+          60,
+          85,
+          45
+        ],
+        "titular": [
+          40,
+          50,
+          20,
+          55,
+          45,
+          50,
+          30,
+          30
+        ]
+      }
+    },
+    "3b4784cfc6d464d84cad82fd": {
+      "at": 1798453543,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "giro": [
+          70,
+          65,
+          30,
+          70,
+          75,
+          40,
+          20,
+          35
+        ]
       }
     }
   }
