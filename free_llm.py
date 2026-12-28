@@ -358,6 +358,7 @@ def generate(messages, session=requests, env=None, validator=None,
             # Give the next provider a specific repair task, never rejected copy.
             repair = {
                 "unsourced_year": "Elimina los años no documentados.",
+                "unsourced_person": "Nombraste a alguien que la fuente no nombra. Quita ese nombre y usa el club o el cargo tal como aparece.",
                 "missing_named_subject": "Identifica en portada la jugada o costumbre por su nombre original.",
                 "unsourced_tournament": "Elimina torneos que la fuente no menciona.",
                 "missing_key_fact": "Pon la cifra y su unidad o la sanción exacta en la primera frase. Si no consta, descarta.",
