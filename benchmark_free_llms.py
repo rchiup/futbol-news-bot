@@ -1,10 +1,14 @@
 """Temporary trial: do real models take the player's name from the link? Publishes nothing."""
-import json, time
+import json, time, functools
+print = functools.partial(print, flush=True)
+START = time.time()
 import editorial, free_llm
 q = editorial.load_queue()
-keys = ("Tras el descenso, Botafogo sum", "Atento, Boca: desde M", "Oficial: Argentinos Juniors present", "Atención, Boca: Palmeiras tiene cerrado",
-        "Central Córdoba metió un refuerzo", "Mourinho reaches decision on selling Vinicius")
+keys = ("Tras el descenso, Botafogo sum", "Mourinho reaches decision on selling Vinicius", "Atento, Boca: desde M", "Atención, Boca: Palmeiras tiene cerrado",
+        "Oficial: Argentinos Juniors present")
 for k in keys:
+    if time.time() - START > 360:
+        print("TRIAL out of time"); break
     x = next((r for r in q if str(r.get("title", "")).startswith(k)), None)
     if not x:
         print("TRIAL missing", k); continue
