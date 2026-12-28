@@ -45,8 +45,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 23,
-      "success": 6,
+      "attempts": 24,
+      "success": 7,
       "failures": 1,
       "latencies_ms": [
         1384,
@@ -54,13 +54,15 @@
         1774,
         1259,
         2588,
-        2103
+        2103,
+        1972
       ],
       "quality": [
         100,
         100,
         70,
         70,
+        100,
         100,
         100
       ],
@@ -118,11 +120,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -161,7 +162,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -354,26 +356,6 @@
     }
   },
   "cache": {
-    "57e2e8f419207ab20dcb6981": {
-      "at": 1798127246,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Antonelli de Mercedes rompe récord y se proclama campeón más joven",
-        "caption": "Andrea Kimi Antonelli, de 20 años, se consagró campeón del mundo de Fórmula 1 2026 con Mercedes, batiendo el récord de edad. Superó en más de tres años la marca que Sebastian Vettel había establecido en 2010, convirtiéndose en el campeón más joven de la historia. El dato curioso es que, a su edad, Antonelli supera también al campeón de la F2 2026, que tiene un año menos, según Motorsport F1.",
-        "visual_subject": "Andrea Kimi Antonelli",
-        "personas": [
-          "Andrea Kimi Antonelli"
-        ],
-        "clubes": [
-          "Mercedes"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "970c73c8cb9c186b63ea71fe": {
       "at": 1798127247,
       "provider": "groq",
@@ -5169,6 +5151,32 @@
         ],
         "competicion": [
           "Recopa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "8690182a7c8731794d95f499": {
+      "at": 1798461098,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Romano advierte batacazo: United venderá a Amad Diallo si llega oferta",
+        "caption": "Fabrizio Romano dijo que el Manchester United podría vender a Amad Diallo si llega una propuesta importante. Según el reportero, PSG, el Atlético de Madrid y el AC Milan han contactado al club, pero aún no hay ofertas ni negociaciones. Diallo apenas ha jugado tres minutos en los últimos cuatro partidos bajo Mauricio Pochettino.",
+        "cover": "Diallo venta",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Fabrizio Romano",
+          "Mauricio Pochettino",
+          "Ruben Amorim"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Paris Saint-Germain",
+          "Atlético de Madrid",
+          "AC Milan"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
