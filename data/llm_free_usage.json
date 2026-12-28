@@ -2,11 +2,15 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 0,
+      "attempts": 4,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        3723
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 3,
       "last_error": "content_rejected"
     },
@@ -52,7 +56,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -148,7 +152,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -187,7 +190,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -286,25 +290,6 @@
     }
   },
   "cache": {
-    "c7e8695c5a5ec140ed8ef1ce": {
-      "at": 1798088839,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Robaron la casa de Cole Palmer mientras jugaba ante Aston Villa",
-        "caption": "Delincuentes ingresaron a la propiedad de Cole Palmer durante el partido que Chelsea perdió contra Aston Villa. El mediocampista se enteró del hecho al finalizar el encuentro disputado el lunes por la noche. Fuentes confirmaron el suceso a ESPN mientras el plantel se encontraba en plena competencia. La investigación sobre el robo en el domicilio del futbolista sigue en curso.",
-        "visual_subject": "Cole Palmer",
-        "personas": [
-          "Cole Palmer"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Aston Villa"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "2dcf42df294172eaacf4b99e": {
       "at": 1798088840,
       "provider": "gemini",
@@ -5062,6 +5047,36 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "6ea9505bbb9a85a4830a599a": {
+      "at": 1798421677,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lanús venderá entradas a hinchas visitantes",
+        "caption": "Nicolás Russo anunció la medida para cubrir pérdidas. La veda se mantenía desde 2013.",
+        "cover": "Sin veda",
+        "visual_subject": "Nicolás Russo",
+        "personas": [
+          "Nicolás Russo",
+          "Javier Gerez"
+        ],
+        "clubes": [
+          "Lanús",
+          "Estudiantes",
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Torneo Apertura",
+          "Copa Libertadores",
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "La Plata",
+          "Buenos Aires"
         ]
       }
     }
