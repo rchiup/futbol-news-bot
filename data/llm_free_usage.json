@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 56,
-      "success": 29,
+      "attempts": 57,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -34,7 +34,8 @@
         3625,
         3636,
         4029,
-        5072
+        5072,
+        5222
       ],
       "quality": [
         100,
@@ -65,7 +66,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 27,
       "last_error": "content_rejected"
@@ -151,7 +153,7 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 9,
       "failures": 2,
       "latencies_ms": [
@@ -176,7 +178,7 @@
         100,
         85
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -201,7 +203,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -298,7 +300,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -336,14 +337,14 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "rej",
@@ -382,7 +383,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -437,25 +439,6 @@
     }
   },
   "cache": {
-    "11b62c15e67facc4b0480f0b": {
-      "at": 1798194198,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Argentina se consagró campeona de la Copa América 1925 ante Brasil",
-        "caption": "Argentina se consagró campeona de la Copa América 1925 ante Brasil en una edición atípica. El torneo se disputó el 25 de diciembre, fecha atípica para el fútbol argentino y sudamericano en el calendario. Según reporte, Olé Argentina indica que la competencia no tuvo precedentes en la fecha festiva.",
-        "visual_subject": "",
-        "personas": [
-          "Argentina",
-          "Brasil"
-        ],
-        "clubes": [
-          "Argentina"
-        ],
-        "competicion": "Copa América",
-        "ciudad": []
-      }
-    },
     "4eb2d9c91afc2f3f415a29f6": {
       "at": 1798203385,
       "provider": "groq",
@@ -5269,6 +5252,35 @@
       "data": {
         "headline": "Tottenham acelera por Samu Omorodion para enero",
         "caption": "Tottenham Hotspur planea acelerar la operación para fichar al delantero de Porto Samu Omorodion, que se convirtió en su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de rescisión de 100 millones de euros. A pesar de esto, Tottenham sigue firme en la idea de explorar la posibilidad de un fichaje."
+      }
+    },
+    "28afb773fe49c98ff662dba1": {
+      "at": 1798494300,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pochettino sigue con Shaw y Dorgu fuera de posición",
+        "caption": "Mauricio Pochettino ha sido aconsejado para seguir jugando a Luke Shaw y Dorgu fuera de su posición habitual en los próximos partidos. Shaw jugó de central y Dorgu de lateral izquierdo en la victoria 2-0 contra Nottingham Forest. El exjugador del Arsenal, Martin Keown, considera que esta alineación es clave para que el Manchester United se aleje de la zona de descenso.",
+        "cover": "2-0",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Luke Shaw",
+          "Dorgu",
+          "Martin Keown"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Nottingham Forest",
+          "Sunderland",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
       }
     }
   }
