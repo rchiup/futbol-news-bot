@@ -55,8 +55,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
-      "success": 10,
+      "attempts": 36,
+      "success": 11,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -68,7 +68,8 @@
         1972,
         1760,
         1908,
-        702
+        702,
+        1342
       ],
       "quality": [
         100,
@@ -80,7 +81,8 @@
         100,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 23,
       "last_error": "content_rejected",
@@ -146,11 +148,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -188,6 +189,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -382,29 +384,6 @@
     }
   },
   "cache": {
-    "39ce5c0c461224c29866a283": {
-      "at": 1798157632,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mastantuono en duda en la Fiorentina",
-        "caption": "Franco Mastantuono no estaría contento con su presente en la Fiorentina. Real Madrid evalúa cortar su préstamo por falta de minutos. La Fiorentina se mostró sorprendida y molesta por la postura del jugador.",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Fabio Paratici"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "5d61167da91e5d646c0ac86e": {
       "at": 1798157635,
       "provider": "cloudflare",
@@ -5252,6 +5231,25 @@
         "ciudad": [
           "Alicante"
         ]
+      }
+    },
+    "a9a16bc6c52ab51230f67b37": {
+      "at": 1798471704,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barros Schelotto dirige su primera práctica en Racing y aguarda refuerzo",
+        "caption": "Guillermo Barros Schelotto dirigió su primera práctica con el plantel de Racing este lunes, según informó Olé Argentina. El club tiene prevista la revisión médica del nuevo fichaje para este martes, que sería su primer refuerzo bajo su mando.",
+        "cover": "Primera práctica",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
