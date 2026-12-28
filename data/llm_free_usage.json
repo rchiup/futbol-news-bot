@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 20,
+      "attempts": 40,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -25,7 +25,8 @@
         3834,
         3436,
         4618,
-        4546
+        4546,
+        3970
       ],
       "quality": [
         100,
@@ -47,7 +48,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "content_rejected"
@@ -144,7 +146,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -240,7 +242,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -279,7 +280,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -380,20 +382,6 @@
     }
   },
   "cache": {
-    "434f03ca3ad625b02b99b014": {
-      "at": 1798157627,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jóvenes argentinos destacan en 2026",
-        "caption": "En 2026, varios jóvenes del fútbol argentino dieron el salto a Primera. Según Olé, aprovecharon sus oportunidades y se hicieron notar. Entre ellos, destacan varios nombres que podrían ser figuras en el futuro.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "39ce5c0c461224c29866a283": {
       "at": 1798157632,
       "provider": "cloudflare",
@@ -5229,6 +5217,40 @@
           80,
           5,
           35
+        ]
+      }
+    },
+    "28e2378b070ba239b1388117": {
+      "at": 1798471570,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chacho Coudet pide intensidad en Elche",
+        "caption": "Eduardo Chacho Coudet dirigió su primer entrenamiento en Elche, pidió mayor intensidad a los jugadores. Elche está 19° en la liga española, en zona de descenso. Debutará oficialmente el domingo ante Málaga.",
+        "cover": "Elche",
+        "visual_subject": "Eduardo Chacho Coudet",
+        "personas": [
+          "Eduardo Chacho Coudet",
+          "Facundo Buonanotte",
+          "Federico Redondo",
+          "Kevin Lomónaco",
+          "Matías Dituro",
+          "Ezequiel Ponce",
+          "Abiel Osorio",
+          "Marcelo Gallardo"
+        ],
+        "clubes": [
+          "Elche",
+          "River",
+          "Celta",
+          "Alavés",
+          "Málaga"
+        ],
+        "competicion": [
+          "liga española"
+        ],
+        "ciudad": [
+          "Alicante"
         ]
       }
     }
