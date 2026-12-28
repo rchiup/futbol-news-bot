@@ -2,19 +2,21 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 10,
-      "success": 4,
+      "attempts": 11,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3723,
         1390,
         720,
-        3419
+        3419,
+        3991
       ],
       "quality": [
         100,
         70,
         70,
+        100,
         100
       ],
       "rejections": 6,
@@ -181,7 +183,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -217,6 +218,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -320,31 +322,6 @@
     }
   },
   "cache": {
-    "bbe2cf7dff8cd9919c5505b7": {
-      "at": 1798090895,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Liverpool apunta a Lamine Camara y Lens acepta 33,5 m por Ganiou",
-        "caption": "Liverpool ha puesto la mira en el mediocampista defensivo Lamine Camara como sustituto de Joe Gomez. Al mismo tiempo, el Lens está dispuesto a ceder al defensa Ismaelo Ganiou por una oferta de £33,5 millones. Camara, valorado cerca de €70 millones y bajo contrato hasta 2029, podría llegar en enero si el club vende a algún jugador, mientras que AC Milan también muestra interés en Ganiou. El fichaje definiría cómo Anfield refuerza su plantel antes de la segunda mitad de la temporada.",
-        "visual_subject": "",
-        "personas": [
-          "Lamine Camara",
-          "Ismaelo Ganiou",
-          "Joe Gomez",
-          "Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "RC Lens",
-          "Monaco",
-          "Chelsea",
-          "AC Milan"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8affe33c4b295fc9faed7846": {
       "at": 1798090899,
       "provider": "groq",
@@ -5101,6 +5078,32 @@
         "ciudad": [
           "Alemania"
         ]
+      }
+    },
+    "f95b92a288975d52232a1687": {
+      "at": 1798443954,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Roy Keane le pide a Arsenal que corte la complacencia",
+        "caption": "Roy Keane criticó a Arsenal por su empate 1-1 con Crystal Palace. Keane dijo que el equipo debe 'cut that out' y no darle esperanza a los rivales. Ian Wright también criticó a los suplentes Eberechi Eze y Noni Madueke, y pidió un refuerzo en el área de ataque en enero.",
+        "cover": "1-1",
+        "visual_subject": "Roy Keane",
+        "personas": [
+          "Roy Keane",
+          "Ian Wright",
+          "Mikel Arteta",
+          "Eberechi Eze",
+          "Noni Madueke"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
