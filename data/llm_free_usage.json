@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
-      "success": 16,
+      "attempts": 34,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -21,7 +21,8 @@
         4711,
         11899,
         8119,
-        3065
+        3065,
+        3834
       ],
       "quality": [
         100,
@@ -34,6 +35,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -120,7 +122,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -218,7 +220,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -253,6 +254,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -356,26 +358,6 @@
     }
   },
   "cache": {
-    "970c73c8cb9c186b63ea71fe": {
-      "at": 1798127247,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Laporta admite facturación récord pero Barcelona sigue en déficit",
-        "caption": "El club dirigido por Joan Laporta recibió una importante suma de dinero en el último ejercicio, según informa Olé Argentina. Aun así, la entidad continúa con un déficit que preocupa a la dirigencia. El contraste entre ingresos récord y pérdidas abre el debate sobre la gestión financiera del catalán y la necesidad de ajustes en el plantel y la valla invicta.",
-        "visual_subject": "Joan Laporta",
-        "personas": [
-          "Joan Laporta"
-        ],
-        "clubes": [
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Barcelona"
-        ]
-      }
-    },
     "6297b6de5d13daf9fdd6dee9": {
       "at": 1798128798,
       "provider": "groq",
@@ -5177,6 +5159,26 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "6aab4f7de6b5ac45d7b2f8b2": {
+      "at": 1798462407,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River lidera en penales a favor",
+        "caption": "River recibió 129 penales a favor en la Liga Profesional, según Olé. Boca no recibió rojas en todo el año. El VAR cambió 211 fallos desde la cabina de Ezeiza.",
+        "cover": "Penales a favor",
+        "visual_subject": "River",
+        "personas": [],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Liga Profesional"
         ],
         "ciudad": []
       }
