@@ -17,6 +17,17 @@ def response(payload):
     return r
 
 
+class ModerationTests(unittest.TestCase):
+    @patch.object(t, "MODERATION_HOLD", True)
+    @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"test", "THREADS_ENABLED":"true"})
+    def test_hold_stops_all_submissions(self):
+        session = Mock()
+        self.assertFalse(t.ready([], now, session))
+        t.submit({}, "Partido", now, Mock(), session)
+        session.request.assert_not_called()
+
+
+@patch.object(t, "MODERATION_HOLD", False)
 @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test", "THREADS_ENABLED":"true"})
 class ThreadsTests(unittest.TestCase):
     def test_identity_and_clock(self):
