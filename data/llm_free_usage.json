@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 17,
       "failures": 0,
       "latencies_ms": [
@@ -43,13 +43,13 @@
         100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
+      "attempts": 27,
       "success": 7,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1384,
         1158,
@@ -68,22 +68,26 @@
         100,
         100
       ],
-      "rejections": 17,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798417152
+      "rejections": 18,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 9,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         932,
         1183,
-        7300
+        7300,
+        1332,
+        1078
       ],
       "quality": [
         100,
         85,
+        100,
+        100,
         100
       ],
       "rejections": 4,
@@ -130,8 +134,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -167,16 +169,16 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798464412
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -213,6 +215,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -221,7 +225,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -259,7 +262,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -360,68 +364,6 @@
     }
   },
   "cache": {
-    "b8e6ba027ea4846db222ed36": {
-      "at": 1798136276,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Franco Colapinto probó un Ford Mustang de TC en San Nicolás",
-        "caption": "Franco Colapinto, piloto de Alpine, dio unas 20 vueltas en un Ford Mustang de Turismo Carretera en el Autódromo Juan María Traverso de San Nicolás. El coche corría con neumáticos usados y motor de prueba, sin registrar tiempos oficiales. El test, organizado por Moriatis Competición, avivó la expectativa de la hinchada del automovilismo argentino.",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Gabriel Gandulia",
-          "Emanuel Moriatis",
-          "Sebastian Collo"
-        ],
-        "clubes": [
-          "Moriatis Competición",
-          "Alpine"
-        ],
-        "competicion": [
-          "Turismo Carretera"
-        ],
-        "ciudad": [
-          "San Nicolás"
-        ]
-      }
-    },
-    "92d1375c595cd0750b35f595": {
-      "at": 1798140111,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Riquelme choca con precios y pone en riesgo Álvarez y Palacios",
-        "caption": "Juan Román Riquelme, presidente de Boca, anunció que el club está a punto de cerrar a Francisco Álvarez y Tiago Palacios como sus primeros refuerzos para 2027. Sin embargo, la brecha económica –más de tres millones frente a los seis que pide Argentinos por Álvarez y cuatro contra los ocho de Estudiantes por Palacios– pone en riesgo el cierre. Arruabarrena ya lo vio como prioridad y barajó a Figal o Blondel como parte de pago, descartando a Milton Giménez.",
-        "visual_subject": "Juan Román Riquelme",
-        "personas": [
-          "Juan Román Riquelme",
-          "Vasco Arruabarrena",
-          "Francisco Álvarez",
-          "Tiago Palacios",
-          "Nicolás Figal",
-          "Lucas Blondel",
-          "Jabes Saralegui",
-          "Cristian Malaspina",
-          "Milton Giménez"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Argentinos Juniors",
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Recopa Sudamericana",
-          "Copa Argentina",
-          "Copa Libertadores",
-          "Apertura",
-          "Liga Argentina"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "3d6c96e489ff50c503033bb7": {
       "at": 1798142729,
       "provider": "groq",
@@ -5181,6 +5123,65 @@
         ],
         "clubes": [
           "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "e809ab3efa021c243fc7b4ab": {
+      "at": 1798464293,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Beau Greaves hace historia al clasificar a octavos del Mundial",
+        "caption": "Beau Greaves se convirtió en la primera mujer en alcanzar los octavos de final del Campeonato Mundial de la PDC tras vencer 4-2 a Jack Drayton. La inglesa remontó un 1-2 en sets y enfrentará en la próxima instancia a Rob Cross.",
+        "cover": "Beau Greaves",
+        "visual_subject": "Beau Greaves",
+        "personas": [
+          "Beau Greaves",
+          "Jack Drayton",
+          "Rob Cross",
+          "Fallon Sherrock",
+          "James Wade",
+          "Gabriel Clemens",
+          "Luke Littler",
+          "Gary Anderson",
+          "Michael Smith"
+        ],
+        "clubes": [],
+        "competicion": "Campeonato Mundial de la PDC",
+        "ciudad": "Londres"
+      }
+    },
+    "4a0fc4f67610704e2eb52f1f": {
+      "at": 1798464294,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "David Raya admite que Arsenal sufre para sostener el nivel actual",
+        "caption": "El arquero David Raya se mostró furioso tras el empate 1-1 ante Crystal Palace, el quinto en siete partidos. Arsenal acumula siete encuentros consecutivos sin valla invicta en la Premier League, complicando su ventaja en la cima.",
+        "cover": "Arsenal empata",
+        "visual_subject": "David Raya",
+        "personas": [
+          "David Raya",
+          "Kai Havertz",
+          "Dean Henderson",
+          "Noni Madueke",
+          "Jaydee Canvot",
+          "Axel Disasi",
+          "Daichi Kamada"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Manchester City",
+          "Manchester United",
+          "Fulham",
+          "Ipswich"
         ],
         "competicion": [
           "Premier League"
