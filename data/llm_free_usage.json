@@ -2,14 +2,18 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 1,
+      "attempts": 9,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        3723
+        3723,
+        1390,
+        720
       ],
       "quality": [
-        100
+        100,
+        70,
+        70
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -78,7 +82,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -175,8 +179,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -213,7 +215,9 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -314,74 +318,6 @@
     }
   },
   "cache": {
-    "0dc73463a5502578486e63bc": {
-      "at": 1798088841,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jack Rudoni planea festejar con una máscara si le marca al Chelsea",
-        "caption": "El mediocampista de Coventry City, Jack Rudoni, solicitó una máscara de Jason Cundy para celebrar un posible gol ante Chelsea este domingo. El jugador busca imitar la tendencia de sus colegas que usaron caretas en festejos recientes. Jack Rudoni acumula cuatro goles y tres asistencias en 16 partidos de la presente Premier League.",
-        "visual_subject": "Jack Rudoni",
-        "personas": [
-          "Jack Rudoni",
-          "Jason Cundy",
-          "Matt Crooks",
-          "Oli McBurnie",
-          "Jamie O'Hara",
-          "Luke Littler"
-        ],
-        "clubes": [
-          "Coventry City",
-          "Chelsea",
-          "Hull City",
-          "Tottenham Hotspur",
-          "Huddersfield Town"
-        ],
-        "competicion": [
-          "Premier League",
-          "PDC World Darts Championship"
-        ],
-        "ciudad": [
-          "Coventry"
-        ]
-      }
-    },
-    "002cb65e88e104c33e1ca387": {
-      "at": 1798088842,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jake Paul enfrenta a Cédric Doumbé en una pelea de boxeo",
-        "caption": "Jake Paul vuelve al ring este 24 de diciembre para medirse ante Cédric Doumbé en el Coca-Cola Arena de Dubái. El combate a ocho rounds en peso crucero se transmitirá por Prime Video y DAZN. El estadounidense busca recuperarse tras su derrota por nocaut técnico ante Anthony Joshua en diciembre de 2025.",
-        "visual_subject": "Jake Paul",
-        "personas": [
-          "Jake Paul",
-          "Cédric Doumbé",
-          "Anthony Joshua",
-          "LeBron James",
-          "Victor Wembanyama"
-        ],
-        "clubes": [
-          "New York Knicks",
-          "San Antonio Spurs",
-          "Philadelphia 76ers"
-        ],
-        "competicion": [
-          "Boxeo",
-          "Premier League",
-          "NBA",
-          "Abierto de Australia",
-          "Mundial de Dardos",
-          "Copa Mundial de Esquí Alpino"
-        ],
-        "ciudad": [
-          "Dubái",
-          "Nueva York",
-          "Los Ángeles",
-          "Bormio"
-        ]
-      }
-    },
     "ba931087765a95e2aaa41c64": {
       "at": 1798088843,
       "provider": "gemini",
@@ -5106,6 +5042,60 @@
         ],
         "competicion": "Recopa Sudamericana",
         "ciudad": ""
+      }
+    },
+    "fc9924ccdfbdc03427a34ccf": {
+      "at": 1798437299,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "dato": [
+          70,
+          60,
+          80,
+          85,
+          80,
+          70,
+          60,
+          70
+        ],
+        "debate": [
+          80,
+          70,
+          85,
+          80,
+          85,
+          75,
+          70,
+          75
+        ],
+        "contraste": [
+          75,
+          65,
+          80,
+          80,
+          80,
+          70,
+          65,
+          70
+        ]
+      }
+    },
+    "a4aa2c2e694a16683e666fca": {
+      "at": 1798437299,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "giro": [
+          70,
+          60,
+          80,
+          80,
+          80,
+          70,
+          60,
+          70
+        ]
       }
     }
   }
