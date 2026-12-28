@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 13,
+      "attempts": 31,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -18,7 +18,8 @@
         3950,
         2520,
         7445,
-        4711
+        4711,
+        11899
       ],
       "quality": [
         100,
@@ -31,6 +32,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -110,7 +112,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -206,7 +208,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -245,7 +246,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -346,22 +348,6 @@
     }
   },
   "cache": {
-    "68275fa0dc6d3313d838e690": {
-      "at": 1798123378,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Albiceleste gestó campeón y se volvió mundial",
-        "caption": "El gesto de celebración, una costumbre de los futbolistas, nació en Argentina y se expandió por todo el planeta. La vieja práctica, que empezó en los albicelestes, se volvió viral entre hinchas de diferentes ligas. Su popularidad creció tras la victoria de la selección en la Copa América 2021, donde el gesto se replicó en todas las celebraciones.",
-        "visual_subject": "",
-        "personas": [
-          "Olé Argentina"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "da867961922ce616709970b6": {
       "at": 1798123393,
       "provider": "openrouter",
@@ -5134,6 +5120,31 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "a79f680e0343b0980039baaf": {
+      "at": 1798459430,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham acelera por Samu Omorodion",
+        "caption": "Tottenham Hotspur planea acelerar su movimiento por el delantero de Porto Samu Omorodion, quien ha surgido como su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de liberación de 100 millones de euros. A pesar de esto, Tottenham sigue comprometido con la posibilidad de un trato.",
+        "cover": "Samu Omorodion",
+        "visual_subject": "Samu Omorodion",
+        "personas": [
+          "Samu Omorodion",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham Hotspur",
+          "Porto"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
