@@ -2,11 +2,10 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 30,
+      "attempts": 58,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        3723,
         1390,
         720,
         3419,
@@ -35,10 +34,10 @@
         3636,
         4029,
         5072,
-        5222
+        5222,
+        3626
       ],
       "quality": [
-        100,
         70,
         70,
         100,
@@ -67,15 +66,16 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 27,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 60,
+      "attempts": 61,
       "success": 19,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         1384,
         1158,
@@ -120,7 +120,7 @@
       ],
       "rejections": 36,
       "last_error": "http_429",
-      "blocked_until_utc": 1798495237
+      "blocked_until_utc": 1798496589
     },
     "gemini": {
       "attempts": 20,
@@ -153,9 +153,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 12,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         154848,
         57581,
@@ -185,7 +185,7 @@
         100
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "nvidia": {
@@ -209,13 +209,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -251,11 +250,12 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798495237
+      "consecutive_errors": 3,
+      "open_until_utc": 1798496589
     },
     "gemini": {
       "recent": [
@@ -305,7 +305,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -344,6 +343,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -358,7 +358,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "err",
         "rej",
@@ -390,9 +389,10 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -445,28 +445,6 @@
     }
   },
   "cache": {
-    "ada4aa05fbfe93466f10fe01": {
-      "at": 1798216668,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Scheckter exige a Ferrari despedir a Leclerc y retener a Hamilton",
-        "caption": "El campeón de 1979 Jody Scheckter dijo que Ferrari debe cesar a Charles Leclerc y mantener a Lewis Hamilton en la escudería. El comentario surgió en el podcast Road To Success, donde explicó cómo habría gestionado las tensiones entre ambos pilotos en 2026.",
-        "visual_subject": "Jody Scheckter",
-        "personas": [
-          "Jody Scheckter",
-          "Charles Leclerc",
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
     "067ed77029dc6e778539d133": {
       "at": 1798222642,
       "provider": "groq",
@@ -5271,6 +5249,26 @@
       "data": {
         "headline": "Boca Juniors avanza en el fichaje de Mateo Del Blanco",
         "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que las conversaciones están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027."
+      }
+    },
+    "0b26c9138a70b4b5dfbcbddd": {
+      "at": 1798495793,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Marcos Llorente defiende a Julián Álvarez",
+        "caption": "Marcos Llorente calificó a Julián Álvarez como un compañero maravilloso. El mediocampista destacó la calidad humana del delantero argentino y su disponibilidad en el vestuario. Llorente también se refirió a los errores que pudo haber cometido Álvarez en lo deportivo, pero sentenció que las cosas ya están hechas.",
+        "cover": "Defensa de Llorente",
+        "visual_subject": "Marcos Llorente",
+        "personas": [
+          "Marcos Llorente",
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
