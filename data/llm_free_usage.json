@@ -2,18 +2,20 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 3,
+      "attempts": 10,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3723,
         1390,
-        720
+        720,
+        3419
       ],
       "quality": [
         100,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -178,7 +180,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -216,6 +217,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -318,27 +320,6 @@
     }
   },
   "cache": {
-    "ba931087765a95e2aaa41c64": {
-      "at": 1798088843,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "LeBron James corta su vínculo con la Futures League de Nike",
-        "caption": "LeBron James confirmó su salida definitiva del circuito juvenil tras años de colaboración directa. El astro de la NBA aseguró que no habrá cambios en su relación comercial con Nike, despejando rumores sobre una posible ruptura. La decisión marca el fin de su participación en la gestión de este torneo de promesas.",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James"
-        ],
-        "clubes": [
-          "Nike"
-        ],
-        "competicion": [
-          "NBA",
-          "Futures League"
-        ],
-        "ciudad": []
-      }
-    },
     "bbe2cf7dff8cd9919c5505b7": {
       "at": 1798090895,
       "provider": "groq",
@@ -5095,6 +5076,30 @@
           70,
           60,
           70
+        ]
+      }
+    },
+    "e40319b760295d10bf0aea69": {
+      "at": 1798440486,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Demichelis analiza la derrota de Argentina ante España",
+        "caption": "Martín Demichelis destacó la actuación de España en el Mundial y habló del desgaste emocional de Argentina después de vencer a Inglaterra. Demichelis subrayó la importancia de la victoria de la Furia Roja. El entrenador del RB Leipzig habló en una rueda de prensa en Alemania.",
+        "cover": "Derrota de Argentina",
+        "visual_subject": "Martín Demichelis",
+        "personas": [
+          "Martín Demichelis"
+        ],
+        "clubes": [
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Mundial",
+          "Copa Alemana"
+        ],
+        "ciudad": [
+          "Alemania"
         ]
       }
     }
