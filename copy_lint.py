@@ -69,10 +69,16 @@ HYPE = (
      r"furious|fuming|angry|anger|rage|fury|blast|slam|lash|rant|furia|furios|bronca|enoj|enfurec|estall|explot|calent|indign|criti|cuestion|apunt|quej|reclam|protest"),
     ("crisis", r"\bcrisis\b", r"crisis|winless|without a win|sin ganar|losing (?:run|streak)|racha negativa|derrotas? consecutiv|tercera derrota|cuarta derrota|consecutive (?:defeat|loss)|straight (?:defeat|loss)|bajo presion|under pressure|en duda|ultimatum|renunci|despid|sacked"),
     ("batacazo", r"\bbatacazo\b", r"upset|shock|stun|giant|sorpres|batacazo|historic|historica|historico|underdog|nadie esperaba"),
+    # "Golpe durísimo de Arsenal: aprueba un fichaje" says nothing. Someone has to receive the blow.
+    ("golpe", r"\bgolpe dur[ií]simo de\b", r"$^"),
     ("papelon", r"\bpapel[oó]n\b", r"defeat|lost|lose|beaten|thrash|humiliat|blunder|howler|error|derrota|perdi|cayo|cae |goleado|papelon|vergüenza|verguenza|ridicul|eliminad|eliminated|knocked out|fracaso"),
     ("renuncia", r"\brenunci\w*", r"resign|quit|step(?:s|ped)? down|renunci|dimit"),
     ("silbidos", r"\b(?:silb\w*|abuche\w*)", r"boo|jeer|whistl|silb|abuche|insult"),
 )
+# A batacazo is the small side beating the big one. "Shock transfer" in an English
+# source is not one, so the sentence itself has to tell a result.
+UPSET = re.compile(r"\b\d{1,2}\s*[-–]\s*\d{1,2}\b|\b(?:gan[oóa]|vencio|vence|derroto|derrota|elimin\w*|perdio|pierde|cayo|cae|"
+                   r"empat\w*|igualo|bajo a|dejo afuera|busca|suena|va por|quiere)\b")
 SCORE = re.compile(r"\b(\d{1,2})\s*[-–]\s*(\d{1,2})\b")
 
 
@@ -127,6 +133,10 @@ def hype_error(headline: str, caption: str, source: str) -> str:
             continue
         if re.search(pattern, raw):
             continue  # The source itself uses the word.
+        if name == "batacazo" and not all(
+                UPSET.search(part) for part in [_plain(headline), *re.split(r"(?<=[.!?])\s+", _plain(caption))]
+                if "batacazo" in part):
+            return "unsupported_batacazo"
         if name in {"baile", "goleada", "humillacion"}:
             if _margin(raw) >= 3 or re.search(r"thrash|hammer|\brout|demolish|golea|goleada|thump|humiliat", raw):
                 continue
