@@ -2,22 +2,24 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
-      "success": 5,
+      "attempts": 12,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3723,
         1390,
         720,
         3419,
-        3991
+        3991,
+        6008
       ],
       "quality": [
         100,
         70,
         70,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -182,7 +184,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -218,6 +219,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -322,31 +324,6 @@
     }
   },
   "cache": {
-    "8affe33c4b295fc9faed7846": {
-      "at": 1798090899,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho exige a United: Real Madrid cierra la puerta a Militao",
-        "caption": "Jose Mourinho, entrenador del Real Madrid, envió a Manchester United un mensaje para fichar a Eder Militao en enero. El periodista Eduardo Burgos (Diario AS) dice que el club blanco bloquea la salida del defensa, pese a la urgencia de United. Romano confirmó el mensaje y advirtió que la posible marcha de Antonio Rudiger en 2027 obligaría a Madrid a retener a Militao.",
-        "visual_subject": "Jose Mourinho",
-        "personas": [
-          "Jose Mourinho",
-          "Eder Militao",
-          "Fabrizio Romano",
-          "Eduardo Burgos",
-          "Antonio Rudiger"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "04f638ad4806277f5ce027d4": {
       "at": 1798092779,
       "provider": "groq",
@@ -5103,6 +5080,34 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "ee9e5ec100a2ba5c9c431f86": {
+      "at": 1798444772,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alexander Isak no convence en Liverpool",
+        "caption": "Alexander Isak, el delantero sueco, no ha logrado recuperar su nivel en Liverpool después de una lesión y un cambio de rol en el equipo. Ha marcado solo siete goles, tres de ellos contra equipos en los puestos 19 y 20 de la liga. Su nuevo rol en el equipo, donde se despliega hacia atrás para recibir el balón, no le permite aprovechar al máximo sus habilidades. El entrenador Iraola debe encontrar la forma de sacar lo mejor de él.",
+        "cover": "Isak no convence",
+        "visual_subject": "Alexander Isak",
+        "personas": [
+          "Alexander Isak",
+          "Iraola",
+          "Jurgen Klopp",
+          "Arne Slot",
+          "Eddie Howe",
+          "Florian Wirtz",
+          "Thierry Henry"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Newcastle United",
+          "Nottingham Forest",
+          "Man Utd"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
