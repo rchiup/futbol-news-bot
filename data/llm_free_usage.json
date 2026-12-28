@@ -63,8 +63,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 46,
-      "success": 14,
+      "attempts": 47,
+      "success": 15,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -80,7 +80,8 @@
         1342,
         958,
         1616,
-        1637
+        1637,
+        1299
       ],
       "quality": [
         100,
@@ -95,6 +96,7 @@
         70,
         100,
         70,
+        100,
         100,
         100
       ],
@@ -183,7 +185,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -215,6 +216,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -408,22 +410,6 @@
     }
   },
   "cache": {
-    "a65971a32ccc72bb8fc30d7f": {
-      "at": 1798176148,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Conmebol define los 47 clasificados para la Copa Libertadores 2027",
-        "caption": "La Conmebol confirmó la lista de los 47 equipos que disputarán la Copa Libertadores 2027. Actualmente, 28 clubes ya tienen su lugar asegurado en la fase de grupos, mientras que otros 19 deberán pelear por los cuatro cupos restantes en la fase previa. El sorteo determinará el camino de cada institución hacia el título continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "90620061269d893b092fb8f1": {
       "at": 1798176150,
       "provider": "gemini",
@@ -5314,6 +5300,30 @@
           "Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "80a46362d545575f4c761223": {
+      "at": 1798483637,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lanús evalúa futuro de Yoshan Valois tras riesgo en torneo barrial",
+        "caption": "Yoshan Valois, delantero de Lanús, disputó la Copa Videojuegos 2026 en Colombia y estuvo a punto de lesionarse al jugar la final con \"La Timba\". El club, que invirtió 1.300.000 dólares en su pase, ahora analiza los pasos a seguir tras su campeonato y el peligro de haber jugado en una cancha de dimensiones reglamentarias fuera de la pretemporada.",
+        "cover": "Riesgo en Colombia",
+        "visual_subject": "Yoshan Valois",
+        "personas": [
+          "Yoshan Valois"
+        ],
+        "clubes": [
+          "Lanús",
+          "La Timba"
+        ],
+        "competicion": [
+          "Copa Videojuegos 2026"
+        ],
+        "ciudad": [
+          "Cértegui"
+        ]
       }
     }
   }
