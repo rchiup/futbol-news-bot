@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 8,
+      "attempts": 17,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -13,7 +13,8 @@
         3991,
         6008,
         3490,
-        2106
+        2106,
+        6440
       ],
       "quality": [
         100,
@@ -22,6 +23,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -188,7 +190,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -227,6 +228,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -328,29 +330,6 @@
     }
   },
   "cache": {
-    "888edf9154224c1db46b657c": {
-      "at": 1798099038,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papélón de United: Alexis Sánchez, el fichaje más caro por gol",
-        "caption": "Alexis Sánchez, fichado por United en enero, anotó cinco goles en 45 partidos y le costó £11.9 millones por cada tanto, según el ranking de Football365. El informe lo ubica como el peor fichaje de la lista de 32 incorporaciones de mitad de temporada, superando a otros como Zoran Tošić y Wout Weghorst. Este dato reaviva la polémica sobre la política de mercado de pases del club, que sigue gastando sumas millonarias sin garantías de rendimiento. Los hinchas ahora exigen mayor rigor a la directiva antes del próximo cierre de ventana.",
-        "visual_subject": "Alexis Sánchez",
-        "personas": [
-          "Alexis Sánchez"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "b3b01727cbad7b0034cbd009": {
       "at": 1798100852,
       "provider": "groq",
@@ -5096,6 +5075,35 @@
           "Manchester United"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e3fa2bdd47759e7cbb09f48e": {
+      "at": 1798448683,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal defiende mal su corona",
+        "caption": "Arsenal está haciendo un pobre trabajo defendiendo su título de la Premier League. Podrían ser alcanzados por City, Brighton o Villa. Si no obtienen 9 puntos de los próximos 9 partidos, podrían tener un enero difícil.",
+        "cover": "Título en juego",
+        "visual_subject": "Arsenal",
+        "personas": [
+          "Thomas Frank",
+          "Jamie Carragher",
+          "Alexander Isak",
+          "Gigi Donnarumma"
+        ],
+        "clubes": [
+          "Arsenal",
+          "City",
+          "Brighton",
+          "Villa",
+          "Liverpool",
+          "Man United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
