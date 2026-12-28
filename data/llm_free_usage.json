@@ -63,8 +63,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
-      "success": 12,
+      "attempts": 42,
+      "success": 13,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -78,7 +78,8 @@
         1908,
         702,
         1342,
-        958
+        958,
+        1616
       ],
       "quality": [
         100,
@@ -92,7 +93,8 @@
         100,
         70,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 27,
       "last_error": "content_rejected",
@@ -164,11 +166,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "rej",
@@ -207,7 +208,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -400,22 +402,6 @@
     }
   },
   "cache": {
-    "95bc26b58a20b70e3b9405d4": {
-      "at": 1798160615,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Georgina Melatini falleció a los 27 años",
-        "caption": "Georgina Melatini, doble medallista mundial de surf adaptado, murió a los 27 años. La atleta había conquistado dos bronces en el Mundial ISA y fundó una escuela para acercar a personas con discapacidad al deporte acuático. La Asociación de Surf Argentina informó su fallecimiento en sus redes sociales.",
-        "visual_subject": "Georgina Melatini",
-        "personas": [
-          "Georgina Melatini"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d8f22060bbbe1bcb0fb7b4b7": {
       "at": 1798162550,
       "provider": "groq",
@@ -5287,6 +5273,28 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c4eb35e00b6d77805c018800": {
+      "at": 1798481681,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Central Córdoba incorpora a Ramiro Carrera, campeón de la Sudamericana",
+        "caption": "Ramiro Carrera firmó con Central Córdoba hasta diciembre de 2028. El mediocampista ofensivo, campeón de la Sudamericana, se suma al plantel que Juan Manuel Azcónzábal está armando para pelear por la permanencia en Primera.",
+        "cover": "Ramiro Carrera",
+        "visual_subject": "Ramiro Carrera",
+        "personas": [
+          "Ramiro Carrera",
+          "Juan Manuel Azcónzábal"
+        ],
+        "clubes": [
+          "Central Córdoba"
+        ],
+        "competicion": [
+          "Primera"
         ],
         "ciudad": []
       }
