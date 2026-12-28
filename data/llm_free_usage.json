@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
-      "success": 12,
+      "attempts": 27,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -17,7 +17,8 @@
         6440,
         3950,
         2520,
-        7445
+        7445,
+        4711
       ],
       "quality": [
         100,
@@ -31,13 +32,14 @@
         100,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 4,
       "failures": 1,
       "latencies_ms": [
@@ -52,7 +54,7 @@
         70,
         70
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798417152
     },
@@ -111,7 +113,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -147,7 +148,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -200,8 +202,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -239,6 +239,8 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -340,31 +342,6 @@
     }
   },
   "cache": {
-    "1ab0feb2b14a6498d6866ba6": {
-      "at": 1798120341,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Mastantuono Fiorentina contacta al Real Madrid por futuro tras perder espacio",
-        "caption": "Mastantuono, ex River en Fiorentina, perdió protagonismo y no logró ganarse la confianza del cuerpo técnico · La dirigencia de la Fiorentina habría contactado al Real Madrid para evaluar su continuidad en el mercado de pases · Su rendimiento no fue suficiente para ser figura indiscutida en la última campaña · Se definirá en las próximas semanas si el volante sigue en la Viola o recibe una oferta definitiva",
-        "visual_subject": "Mastantuono",
-        "personas": [
-          "Mastantuono",
-          "Fiorentina",
-          "Real Madrid",
-          "River"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "066ba4112ea2d22b7db99f01": {
       "at": 1798120921,
       "provider": "openrouter",
@@ -5115,6 +5092,35 @@
           "Leeds",
           "Everton",
           "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "8f9f169ed36eeeef1a25ba06": {
+      "at": 1798456685,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool puede fichar a Yankuba Minteh",
+        "caption": "Liverpool tendría una nueva chance de fichar al extremo de Brighton Yankuba Minteh en enero. Minteh es un objetivo a largo plazo de Liverpool, y los Reds lo buscaron en el mercado de verano. Brighton podría estar abierto a venderlo si tienen un mes para reemplazarlo.",
+        "cover": "Yankuba Minteh",
+        "visual_subject": "Yankuba Minteh",
+        "personas": [
+          "Yankuba Minteh",
+          "Mohamed Salah",
+          "Andoni Iraola",
+          "Federico Chiesa",
+          "Ismaila Sarr"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Brighton",
+          "Crystal Palace",
+          "Manchester City",
+          "Tottenham Hotspur"
         ],
         "competicion": [
           "Premier League"
