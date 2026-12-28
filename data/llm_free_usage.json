@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 27,
+      "attempts": 55,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -32,7 +32,9 @@
         3923,
         3452,
         3625,
-        3636
+        3636,
+        4029,
+        5072
       ],
       "quality": [
         100,
@@ -61,15 +63,17 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
       "rejections": 26,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
-      "success": 16,
-      "failures": 2,
+      "attempts": 52,
+      "success": 17,
+      "failures": 3,
       "latencies_ms": [
         1384,
         1158,
@@ -86,7 +90,8 @@
         1616,
         1637,
         1299,
-        2175
+        2175,
+        3191
       ],
       "quality": [
         100,
@@ -104,15 +109,16 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 32,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798464412
+      "last_error": "http_429",
+      "blocked_until_utc": 1798491135
     },
     "gemini": {
-      "attempts": 18,
-      "success": 8,
+      "attempts": 19,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         932,
@@ -122,7 +128,8 @@
         1078,
         1339,
         960,
-        2165
+        2165,
+        1060
       ],
       "quality": [
         100,
@@ -132,14 +139,15 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 9,
       "last_error": "timeout",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 5,
       "failures": 2,
       "latencies_ms": [
@@ -156,7 +164,7 @@
         100,
         85
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -187,8 +195,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -224,61 +230,61 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798491135
     },
     "gemini": {
       "recent": [
         "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
         "err",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "err"
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -316,7 +322,9 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -329,7 +337,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -362,6 +369,7 @@
         "ok",
         "err",
         "err",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 2,
@@ -417,88 +425,6 @@
     }
   },
   "cache": {
-    "0934e6e648690e8b26ea12ec": {
-      "at": 1798176160,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Max Verstappen dispara la venta de entradas en las 24 horas de Daytona",
-        "caption": "La presencia de Max Verstappen en la competencia generó un incremento del 70% en la venta de tickets. Ante la demanda masiva, el circuito habilitó por primera vez pases exclusivos para las tribunas. El efecto del tetracampeón de Fórmula 1 marca un hito histórico en la organización del evento.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen"
-        ],
-        "clubes": [],
-        "competicion": [
-          "24 horas de Daytona",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Daytona"
-        ]
-      }
-    },
-    "75eb7ecd7843841250d132ab": {
-      "at": 1798176161,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Karl-Anthony Towns firma extension con New York Knicks por 220 millones",
-        "caption": "Karl-Anthony Towns acordó un vínculo por cuatro años que lo mantendrá en New York Knicks hasta 2031. El pivote aceptó ganar 56 millones menos que su salario máximo para asegurar su continuidad en un equipo que registra un irregular inicio de temporada con 15 victorias y 15 derrotas. La decisión llega tras el histórico récord de 28 doble-dobles consecutivos del jugador.",
-        "visual_subject": "Karl-Anthony Towns",
-        "personas": [
-          "Karl-Anthony Towns",
-          "Josh Hart",
-          "James Dolan"
-        ],
-        "clubes": [
-          "New York Knicks",
-          "San Antonio Spurs",
-          "Utah Jazz",
-          "Minnesota Timberwolves"
-        ],
-        "competicion": "NBA",
-        "ciudad": "New York"
-      }
-    },
-    "d71cff3248fee0372fdba02a": {
-      "at": 1798176299,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jean-Philippe Mateta será baja en Crystal Palace por varias semanas",
-        "caption": "El DT Thomas Frank confirmó que Jean-Philippe Mateta sufrió una lesión en el isquiotibial durante el empate frente a Sunderland. El delantero estará fuera de las canchas por varias semanas, lo que representa una baja sensible para el plantel de Crystal Palace. Su tiempo de recuperación dependerá de la evolución de la molestia muscular.",
-        "visual_subject": "Jean-Philippe Mateta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Thomas Frank"
-        ],
-        "clubes": [
-          "Crystal Palace",
-          "Sunderland"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
-    "3119fe487b2ee9194ba66bb1": {
-      "at": 1798176300,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Marruecos despide a Jorge Vilda tras solo dos meses en el cargo",
-        "caption": "La Federación Marroquí de Fútbol confirmó la salida de Jorge Vilda como DT de la selección femenina. El entrenador español había asumido el puesto hace apenas ocho semanas tras consagrarse campeón del mundo en 2023. La decisión pone fin a un ciclo breve y marcado por la incertidumbre en el plantel.",
-        "visual_subject": "Jorge Vilda",
-        "personas": [
-          "Jorge Vilda"
-        ],
-        "clubes": [
-          "Federación Marroquí de Fútbol"
-        ],
-        "competicion": "Selección femenina de fútbol",
-        "ciudad": "Rabat"
-      }
-    },
     "bc5e524db135612ee34bb717": {
       "at": 1798177648,
       "provider": "groq",
@@ -5279,6 +5205,102 @@
           "Liga Nacional"
         ],
         "ciudad": []
+      }
+    },
+    "7cc1bdad17444376e73f7782": {
+      "at": 1798491011,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Al Ahly supera a River y Boca",
+        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Fue elegido por los hinchas de todo el mundo, imponiéndose ante 17 equipos. La noticia fue informada por Olé Argentina.",
+        "cover": "Al Ahly",
+        "visual_subject": "Al Ahly",
+        "personas": [],
+        "clubes": [
+          "Al Ahly",
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Globe Soccer Awards"
+        ],
+        "ciudad": []
+      }
+    },
+    "c15dcff55c54a3710a18bba4": {
+      "at": 1798491015,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodolfo Arruabarrena apunta a un lateral que rivalizará con Lautaro Blanco",
+        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca.",
+        "cover": "Lateral",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena",
+          "Lautaro Blanco"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Racing de Estrasburgo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b593ed2e3aaf198d47eb7154": {
+      "at": 1798491016,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
+        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto.",
+        "cover": "Fallas en Alpine",
+        "visual_subject": "Pierre Gasly",
+        "personas": [
+          "Pierre Gasly",
+          "Franco Colapinto"
+        ],
+        "clubes": [
+          "Alpine",
+          "Racing Bulls",
+          "Red Bull"
+        ],
+        "competicion": "Fórmula 1",
+        "ciudad": "Enstone"
+      }
+    },
+    "ce9aab567a3bb8182342e13f": {
+      "at": 1798491170,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Sergio Rochet se une al Inter Miami",
+        "caption": "Sergio Rochet, arquero uruguayo que estuvo cerca de jugar en River y Boca, se incorporará al Inter Miami de Lionel Messi. El guardameta de 33 años llegará como agente libre y firmará por 18 meses. Rochet jugó dos Mundiales y dejará Internacional de Porto Alegre.",
+        "cover": "Inter Miami",
+        "visual_subject": "Sergio Rochet",
+        "personas": [
+          "Sergio Rochet",
+          "Lionel Messi",
+          "Luis Suárez",
+          "Fernando Muslera",
+          "Marcelo Bielsa"
+        ],
+        "clubes": [
+          "Inter Miami",
+          "River Plate",
+          "Boca Juniors",
+          "Internacional de Porto Alegre"
+        ],
+        "competicion": [
+          "MLS",
+          "Mundial"
+        ],
+        "ciudad": [
+          "Miami",
+          "Porto Alegre"
+        ]
       }
     }
   }
