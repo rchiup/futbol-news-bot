@@ -96,8 +96,8 @@ class HeadlineTests(unittest.TestCase):
     def test_possible_sale_is_not_a_decision(self):
         row = {"title": "Romano reveals Man Utd calls", "caption": CAPTION}
         self.assertEqual(certainty_error(dict(row, headline="United venderá a Amad Diallo si llega oferta")), "possible_transfer_as_fact")
-        for headline in ("El United podría vender a Amad Diallo, que casi no juega", "El United no venderá a Amad Diallo"):
-            self.assertEqual(certainty_error(dict(row, headline=headline)), "", headline)
+        self.assertEqual(certainty_error(dict(row, headline="El United podría vender a Amad Diallo, que casi no juega")), "")
+        self.assertEqual(certainty_error(dict(row, headline="El United no venderá a Amad Diallo")), "open_sale_as_refusal")
 
     def test_open_door_is_not_a_refusal(self):
         row = {"title": "Romano reveals Man Utd calls", "description": SOURCE, "caption": "Romano contó que PSG preguntó por Amad Diallo."}
