@@ -51,8 +51,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 7,
+      "attempts": 32,
+      "success": 8,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -61,13 +61,15 @@
         1259,
         2588,
         2103,
-        1972
+        1972,
+        1760
       ],
       "quality": [
         100,
         100,
         70,
         70,
+        100,
         100,
         100,
         100
@@ -136,11 +138,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -179,10 +180,11 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798464412
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -372,32 +374,6 @@
     }
   },
   "cache": {
-    "0adc2b8d081e6083a0ba1cd5": {
-      "at": 1798148603,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Mastantuono contra Fiorentina por minutos perdidos",
-        "caption": "Franco Mastantuono criticó a la Fiorentina por la escasez de minutos, pese a sus 16 partidos y 4 goles en Serie A. El club florentino consultará al Real Madrid para cortar el préstamo, tras no jugar contra Napoli y apenas 16 minutos en la derrota 3‑1 a Bologna. Con 12 puntos en 16 jornadas y el puesto 17, la Fiorentina quiere mover el plantel antes del mercado de enero.",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Paolo Vanoli",
-          "Matteo Moretto"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Serie A",
-          "Coppa Italia"
-        ],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "9efb7c31fb888d9c37936b2f": {
       "at": 1798154734,
       "provider": "groq",
@@ -5215,6 +5191,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "6b251a45fb59f71f5f3d8d91": {
+      "at": 1798467561,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Colo Barco asegura que volverá a Boca desde Chelsea",
+        "caption": "Colo Barco, lateral izquierdo de Chelsea, declaró que su objetivo es regresar a Boca Juniors. El jugador, que se instaló en Londres junto al arquero Dibu Martínez, habló del regreso al Xeneize mientras espera a su segundo hijo.",
+        "cover": "Volverá a Boca",
+        "visual_subject": "Colo Barco",
+        "personas": [
+          "Colo Barco",
+          "Dibu Martínez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
