@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 21,
+      "attempts": 42,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -26,7 +26,8 @@
         3436,
         4618,
         4546,
-        3970
+        3970,
+        4711
       ],
       "quality": [
         100,
@@ -49,13 +50,14 @@
         85,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 11,
       "failures": 2,
       "latencies_ms": [
@@ -84,12 +86,12 @@
         70,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -110,7 +112,7 @@
         100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -148,12 +150,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -191,6 +192,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -198,7 +200,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "ok",
@@ -230,6 +231,53 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej"
+      ],
+      "consecutive_errors": 0,
+      "open_until_utc": 0
+    },
+    "cloudflare": {
+      "recent": [
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej",
         "ok",
         "ok",
@@ -238,52 +286,6 @@
         "ok",
         "rej",
         "ok"
-      ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
-    },
-    "cloudflare": {
-      "recent": [
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -384,29 +386,6 @@
     }
   },
   "cache": {
-    "5d61167da91e5d646c0ac86e": {
-      "at": 1798157635,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Romano: Liverpool insiste con Ngumoha",
-        "caption": "Rio Ngumoha busca más minutos en Liverpool. Andoni Iraola dice que el jugador está feliz y quiere mejorar. Bayern Munich espera para hacer una oferta si Ngumoha no renueva.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "Andoni Iraola",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "c300249f542d569d1f3d5c32": {
       "at": 1798157638,
       "provider": "cloudflare",
@@ -5250,6 +5229,27 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "649c9da613711cb7ba284238": {
+      "at": 1798473917,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso le pide a Fofana que se disculpe",
+        "caption": "Wesley Fofana fue abucheado por los hinchas de Chelsea después de ingresar en el partido contra Coventry. Xabi Alonso cree que Fofana debe aceptar su responsabilidad y disculparse por sus errores. Sin embargo, un minuto después de ingresar, Fofana cometió otro error que permitió el gol de Ephron Mason-Clark. La solución para Alonso es que Fofana se disculpe, pero para los hinchas, la solución es más simple: no jugarlo.",
+        "cover": "Abucheado",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry"
+        ],
+        "competicion": null,
+        "ciudad": null
       }
     }
   }
