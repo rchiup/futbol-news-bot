@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
+      "attempts": 59,
       "success": 31,
       "failures": 0,
       "latencies_ms": [
@@ -69,12 +69,12 @@
         85,
         100
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 62,
-      "success": 20,
+      "attempts": 63,
+      "success": 21,
       "failures": 6,
       "latencies_ms": [
         1384,
@@ -96,7 +96,8 @@
         3191,
         1404,
         1140,
-        651
+        651,
+        1441
       ],
       "quality": [
         100,
@@ -111,6 +112,7 @@
         70,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -219,7 +221,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -258,6 +259,7 @@
         "err",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -315,7 +317,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -350,7 +351,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -451,25 +453,6 @@
     }
   },
   "cache": {
-    "e5801d560b3d9fc9f23a2656": {
-      "at": 1798239324,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Polémica de Salah: críticas turcas y defensa de ex Liverpool",
-        "caption": "Salah compartió una foto navideña con su familia y recibió críticas en Turquía. Un excompañero del Liverpool salió a respaldarlo en redes. El caso reaviva la tensión entre jugadores y aficionados por expresiones religiosas.",
-        "cover": "Polémica Salah",
-        "visual_subject": "Salah",
-        "personas": [
-          "Salah"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "7db6bca24f4af0f7c64e0af2": {
       "at": 1798243632,
       "provider": "groq",
@@ -5255,6 +5238,27 @@
       "data": {
         "headline": "El Al Ahly supera a River y Boca",
         "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Lo eligieron los hinchas de todo el mundo, imponiéndose ante 15 equipos más. La noticia la dio Olé Argentina."
+      }
+    },
+    "b6efbbd5df9dcfca38ac7d3d": {
+      "at": 1798499022,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jannik Sinner se retira del Australian Open 2027 por lesión",
+        "caption": "El italiano Jannik Sinner, número 2 del ranking ATP, anunció su baja del Australian Open 2027 por lesión. Su ausencia deja el cuadro abierto y complica la defensa del título para los favoritos, mientras 10 argentinos competirán en el cuadro masculino.",
+        "cover": "Sinner baja",
+        "visual_subject": "Jannik Sinner",
+        "personas": [
+          "Jannik Sinner"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open 2027"
+        ],
+        "ciudad": [
+          "Melbourne"
+        ]
       }
     }
   }
