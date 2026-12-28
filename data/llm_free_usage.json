@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 32,
-      "success": 15,
+      "attempts": 33,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -20,7 +20,8 @@
         7445,
         4711,
         11899,
-        8119
+        8119,
+        3065
       ],
       "quality": [
         100,
@@ -37,13 +38,14 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 17,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 21,
+      "attempts": 22,
       "success": 6,
       "failures": 1,
       "latencies_ms": [
@@ -62,12 +64,12 @@
         100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798417152
     },
     "gemini": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -78,7 +80,7 @@
         100,
         85
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -116,11 +118,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -154,6 +155,53 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej"
+      ],
+      "consecutive_errors": 0,
+      "open_until_utc": 0
+    },
+    "gemini": {
+      "recent": [
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "err",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "err",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -164,58 +212,11 @@
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
-    "gemini": {
-      "recent": [
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "err",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "err",
-        "err",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok"
-      ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
-    },
     "cloudflare": {
       "recent": [
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -250,6 +251,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -352,28 +354,6 @@
     }
   },
   "cache": {
-    "c811ccde5fa1dcc285399064": {
-      "at": 1798127012,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Frank Darío Kudelka vuelve a dirigir a Talleres",
-        "caption": "Frank Darío Kudelka volvió a la dirección técnica de Talleres, según anunció el club este jueves. La institución compartió un video emotivo donde declaró que “la historia nos vuelve a encontrar y tenemos un nuevo camino por recorrer”. La información fue difundida por Olé Argentina.",
-        "visual_subject": "Frank Darío Kudelka",
-        "personas": [
-          "Frank Darío Kudelka"
-        ],
-        "clubes": [
-          "Talleres"
-        ],
-        "competicion": [
-          "T"
-        ],
-        "ciudad": [
-          "Córdoba"
-        ]
-      }
-    },
     "57e2e8f419207ab20dcb6981": {
       "at": 1798127246,
       "provider": "groq",
@@ -5171,6 +5151,26 @@
           "Manchester",
           "Nottingham"
         ]
+      }
+    },
+    "5226a4a71b62e14822c3c0e6": {
+      "at": 1798460881,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Palmeiras enfrenta 11 partidos en un mes y medio",
+        "caption": "El Verdao disputará 11 compromisos oficiales en apenas mes y medio, lo que puede generar un fuerte desgaste antes de enfrentar a Boca por la Recopa Sudamericana, según Olé Argentina. Este calendario apretado puede afectar su rendimiento en la serie contra el Xeneize.",
+        "cover": "11 partidos",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Boca"
+        ],
+        "competicion": [
+          "Recopa Sudamericana"
+        ],
+        "ciudad": []
       }
     }
   }
