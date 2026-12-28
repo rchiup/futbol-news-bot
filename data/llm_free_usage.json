@@ -63,8 +63,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 45,
-      "success": 13,
+      "attempts": 46,
+      "success": 14,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -79,7 +79,8 @@
         702,
         1342,
         958,
-        1616
+        1616,
+        1637
       ],
       "quality": [
         100,
@@ -94,6 +95,7 @@
         70,
         100,
         70,
+        100,
         100
       ],
       "rejections": 30,
@@ -170,11 +172,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -213,7 +214,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -406,31 +408,6 @@
     }
   },
   "cache": {
-    "c5da07f926d2392649d5a57b": {
-      "at": 1798173080,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Biscay arranca con cuatro piezas clave de River en Huracán",
-        "caption": "Matías Biscay, nuevo DT de Huracán, tomó a cuatro integrantes clave de las inferiores de River Plate para armar su cuerpo técnico. Entre los fichajes están Rodrigo Mora, Diego Rendo, Maximiliano Sperandini e Ignacio Basanta Crespo, más el preparador de arqueros Dardo Rubina. El movimiento genera polémica porque River pierde piezas estratégicas de su cantera, mientras la dirigencia de Huracán apuesta a replicar el modelo de Gallardo. Infobae Deportes informó que el plantel comenzará a entrenar en La Quemita este sábado.",
-        "visual_subject": "Matías Biscay",
-        "personas": [
-          "Matías Biscay",
-          "Rodrigo Mora",
-          "Diego Rendo",
-          "Maximiliano Sperandini",
-          "Ignacio Basanta Crespo",
-          "Dardo Rubina",
-          "Marcelo Gallardo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Huracán"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a65971a32ccc72bb8fc30d7f": {
       "at": 1798176148,
       "provider": "gemini",
@@ -5316,6 +5293,27 @@
           "Ciudad de Buenos Aires",
           "Córdoba"
         ]
+      }
+    },
+    "6d3b3a4e1a2d71cec497543e": {
+      "at": 1798483534,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Botafogo incorpora a exfinalista de Libertadores de Estudiantes",
+        "caption": "Botafogo cerró la incorporación de un exfinalista de la Libertadores que jugó en Estudiantes. El refuerzo busca ayudar al Fogão a volver a la Serie A tras el descenso.",
+        "cover": "Exfinalista",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Botafogo",
+          "Estudiantes"
+        ],
+        "competicion": [
+          "Serie B",
+          "Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
