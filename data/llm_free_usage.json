@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 18,
+      "attempts": 37,
+      "success": 19,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -23,7 +23,8 @@
         8119,
         3065,
         3834,
-        3436
+        3436,
+        4618
       ],
       "quality": [
         100,
@@ -43,7 +44,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -231,7 +233,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -269,6 +270,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -370,25 +372,6 @@
     }
   },
   "cache": {
-    "f00d039c05beab12bf42d37c": {
-      "at": 1798147099,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mauro Coronel sigue en la carpeta de River, asegura su representante",
-        "caption": "Mauro Coronel sigue vivo en la carpeta de River, según confirmó su representante. El negociador informó que mantiene charlas con Núñez, encargado del mercado del club, y que la operación no se enfrió. El jugador, considerado una joya de la selección, podría reforzar al plantel si se concreta el traspaso. River busca reforzar su ataque antes del cierre del mercado de pases, avivando la expectativa de la hinchada.",
-        "visual_subject": "Mauro Coronel",
-        "personas": [
-          "Mauro Coronel",
-          "Núñez"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": ""
-      }
-    },
     "0adc2b8d081e6083a0ba1cd5": {
       "at": 1798148603,
       "provider": "groq",
@@ -5206,6 +5189,31 @@
           "River Plate"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "beab1e57a33d497bd0a0f98a": {
+      "at": 1798467321,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Perry Groves critica a Arsenal",
+        "caption": "Perry Groves dice que Arsenal necesita más 'swagger' en su ataque. El ex futbolista destacó la falta de brillo en el ataque del equipo después del empate 1-1 con Crystal Palace. Arsenal tiene cuatro puntos de ventaja en la tabla de la Premier League.",
+        "cover": "1-1",
+        "visual_subject": "Perry Groves",
+        "personas": [
+          "Perry Groves",
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Axel Disasi"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
