@@ -24,6 +24,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 from graphics import render_card
 import copy_lint
+import copy_review
 import named_people
 import key_facts
 from ai_art import generate_illustration, ai_image_provider_configured, resolve_athlete
@@ -739,7 +740,7 @@ def ai_messages(item: dict) -> list[dict]:
         "En el caption contrasta las dos posturas documentadas o cierra con la consecuencia concreta que abre el debate. Prohibido insultar, burlarse de lesiones, muertes o tragedias, usar apodos discriminatorios, cantos racistas, xenófobos u homofóbicos, o atacar nacionalidades; en lesiones, muertes y tragedias, tono sobrio. Distingue opinión de hechos.\n"
         "PROTAGONISTA: nombra SIEMPRE con nombre y apellido a la persona o club central en titular y caption. Prohibido 'Ex Xeneize', 'un exjugador', 'el delantero' o 'el DT' sin su nombre. Si comparas cifras, que sean coherentes: nadie supera a otro con la misma cifra. "
         "Si la fuente da solo el cargo ('el entrenador del City', 'Liverpool boss'), NO completes el nombre de memoria: los técnicos cambian y tu memoria está vieja. En ese caso el protagonista es el club: 'Manchester City evalúa cambiar de arquero'.\n"
-        "GLOSARIO (traducciones correctas): handball = mano (nunca 'manejó'); set pieces = pelota parada; clean sheet = valla invicta; equaliser = empate; stoppage time = descuento; own goal = gol en contra; goal stood = el gol valió (no fue anulado); ruled out o disallowed = anulado; top four = los cuatro primeros; shoot-out = definición por penales; booking = amarilla; sent off = expulsado; sacked = despedido; manager o head coach = DT; goalkeeper = arquero; pitch = cancha; transfer window = mercado de pases; loan = préstamo; relegation = descenso; promoted = ascendido; Big Six = los seis grandes de la Premier; fixture = partido; squad = plantel; to bench = mandar al banco.\n"
+        "GLOSARIO (traducciones correctas): handball = mano (nunca 'manejó'); set pieces = pelota parada; clean sheet = valla invicta; equaliser = empate; stoppage time = descuento; own goal = gol en contra; goal stood = el gol valió (no fue anulado); ruled out o disallowed = anulado; top four = los cuatro primeros; the basics = lo básico; bury a chance = meterla; cause problems = complicar al rival; shoot-out = definición por penales; booking = amarilla; sent off = expulsado; sacked = despedido; manager o head coach = DT; goalkeeper = arquero; pitch = cancha; transfer window = mercado de pases; loan = préstamo; relegation = descenso; promoted = ascendido; Big Six = los seis grandes de la Premier; fixture = partido; squad = plantel; to bench = mandar al banco.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
         "cover: 1 a 3 palabras tomadas del headline o caption, que muestren lo que pasa y se entiendan sin leer el titular ('0-3', 'Dos años afuera', 'Se va Kudelka'). Vacía si es rumor.\n"
@@ -1019,8 +1020,13 @@ def usable_photo(info, item):
     return reusable_rights(info) and photo_safe(info, item)
 
 
-def video_caption(row, caption):
-    credits = (row.get("reel_quality") or {}).get("extra_credits") or []
+def video_caption(row, caption, credits=False):
+    """Photo credits are printed on the picture. YouTube descriptions also keep the full links."""
+    lines = []
+    if credits:
+        main = photo_attribution(row.get("portrait_info")) if row.get("photo_used") else ""
+        lines = [main] * bool(main) + ((row.get("reel_quality") or {}).get("extra_credits") or [])
+    credits = lines
     result = "\n\n".join([platform_strategy.public_copy(caption), *credits])
     if len(result) > 1820:
         raise ValueError("Video attribution would be truncated")
@@ -1029,7 +1035,7 @@ def video_caption(row, caption):
 
 def video_signature(item):
     photo = (item.get("portrait_info") or {}) if item.get("photo_used") else {}
-    inputs = ["scene-photos-v3", item.get("video_style"), item.get("ig_audio") if item.get("video_style") == "instagram" else None, BRAND, reels.QUALITY_VERSION, reels.narration(item), retention.cover(item), item.get("headline"),
+    inputs = ["scene-photos-v4-credit", item.get("video_style"), item.get("ig_audio") if item.get("video_style") == "instagram" else None, BRAND, reels.QUALITY_VERSION, reels.narration(item), retention.cover(item), item.get("headline"),
               item.get("sport"), item.get("match_result"), photo.get("image_url"), photo.get("license")]
     return hashlib.sha256(json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
@@ -1261,9 +1267,6 @@ def deliver_tiktok(candidate, queue, reference):
                          ROOT / "output" / "reels" / (cut["id"] + "-tt.mp4"), BRAND)
     url = upload_public_video(video, cut["id"] + "-tt-" + video_signature(cut)[:12])
     caption = clean_public_caption(strip_filler(cut["caption"]))
-    credit = photo_attribution(cut.get("portrait_info")) if photo else ""
-    if credit:
-        caption += "\n\n" + credit
     if photo and (cut.get("portrait_info") or {}).get("entity_kind") == "club":
         caption += "\nFoto de archivo del estadio."
     candidate.update(tiktok_video_url=url, tiktok_quality=cut["reel_quality"],
@@ -1630,6 +1633,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 and same_story(candidate, other, reference) for other in reversed(queue))]
             if not destinations:
                 continue
+            held = copy_review.run(candidate, session or requests)
+            save_queue(queue)
+            if held:
+                print("[COPY] Held: " + candidate["id"] + " " + held)
+                continue
             if "threads" in destinations:
                 destinations.remove("threads")
                 if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
@@ -1679,9 +1687,6 @@ def run(reference: datetime | None = None, session=None) -> dict:
                                 paths.append(render_fb_detail({**card, "headline":detail},
                                              brand=BRAND, destination=folder/(card["id"]+"-2.jpg")))
                     copy = clean_public_caption(strip_filler(card["caption"]))
-                    credit = photo_attribution(card.get("portrait_info")) if card.get("photo_used") else ""
-                    if credit:
-                        copy += "\n\n" + credit
                     due_platforms.remove("facebook")
                     facebook_direct.publish_cards(candidate, paths, platform_strategy.discussion_text(card, copy),
                                                   fb_access, iso(reference), lambda: save_queue(queue))
@@ -1702,14 +1707,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     candidate["reel_video_url"]=upload_public_video(video,candidate["id"]+"-"+candidate["video_signature"][:12])
                 save_queue(queue)
                 caption=clean_public_caption(strip_filler(candidate["caption"]))
-                credit=photo_attribution(candidate.get("portrait_info")) if candidate.get("photo_used") else ""
-                if credit:
-                    caption+="\n\n"+credit
+                described=video_caption(candidate,caption,credits="youtube" in destinations)
                 caption=video_caption(candidate,caption)
                 if "facebook" in destinations:
                     candidate["facebook_format"] = "reel"
                     facebook_direct.submit(candidate, candidate["reel_video_url"], platform_strategy.discussion_text(candidate, caption), fb_access, persist=lambda:save_queue(queue))
-                buffer_publish.crosspost(candidate,candidate["reel_video_url"],caption,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
+                buffer_publish.crosspost(candidate,candidate["reel_video_url"],described,persist=lambda:save_queue(queue),platforms=[p for p in destinations if p != "facebook"])
                 for platform in destinations:
                     if any(candidate.get(provider+"_"+platform+"_status") for provider in ("buffer","zernio","direct")):
                         candidate[platform+"_attempt_at"]=iso(reference)
@@ -1826,6 +1829,12 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not date or not 0 <= (reference - date).total_seconds() <= MAX_POST_AGE_HOURS * 3600:
                 item["status"] = "expired"
                 continue
+            held = copy_review.run(item, session or requests)
+            save_queue(queue)
+            if held:
+                item["quality_hold"], item["status"] = held, "needs_review"
+                print("[COPY] Held: " + item["id"] + " " + held)
+                continue
             sending = False
             try:
                 can_generate_art = (
@@ -1866,9 +1875,6 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 # Keep AI provenance in queue metadata; the caption stays news-focused.
                 if item.get("photo_used"):
                     item["photo_credit_full"] = photo_attribution(item.get("portrait_info"))
-                    credit = item["photo_credit_full"]
-                    if credit:
-                        caption += "\n\n" + credit
                     if (item.get("portrait_info") or {}).get("entity_kind") == "club":
                         caption += "\nFoto de archivo: estadio asociado al club; no corresponde necesariamente al encuentro."
                 item.pop("photo_deferred_reason", None)

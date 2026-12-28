@@ -235,6 +235,23 @@ def photo_attribution_compact(info: dict | None) -> str:
     return f"📷 Foto: {author} · {licence}{note}"
 
 
+def photo_credit_on_image(info: dict | None) -> str:
+    """Author, licence and edit notice as printed on the picture itself.
+
+    Creative Commons lets the credit go wherever is reasonable for the medium.
+    Burned into the image it survives reposts and keeps the caption clean.
+    """
+    if not info or not info.get("credit_required"):
+        return ""
+    photo_attribution(info)  # Same validation of author, page and licence.
+    # Flickr imports read "Name from Town, Country": the author is the name.
+    author = re.split(r"\s+from\s+", " ".join(str(info.get("photographer") or "").split()))[0]
+    if indexed_free(info):
+        return f"Foto de archivo: {author or 'Wikimedia Commons'} · editada"
+    provider = "Wikimedia Commons" if "wikimedia.org" in str(info.get("file_page")) else "Flickr"
+    return f"Foto: {author} · {str(info.get('license')).upper()} · {provider} · editada"
+
+
 def download_portrait(info: dict, destination: Path, session=requests) -> Path:
     """Download licensed Commons media; respect origin denials and rate limits."""
     url = str(info.get("image_url", ""))
