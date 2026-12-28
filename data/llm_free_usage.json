@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 17,
+      "attempts": 36,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -22,7 +22,8 @@
         11899,
         8119,
         3065,
-        3834
+        3834,
+        3436
       ],
       "quality": [
         100,
@@ -41,7 +42,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -132,7 +134,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -228,7 +230,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -267,7 +268,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,27 +370,6 @@
     }
   },
   "cache": {
-    "1b1246ff17f156611c29590f": {
-      "at": 1798144806,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "La U quiere fichar a Camilo Rey Domenech, debutado por Gago",
-        "caption": "Camilo Rey Domenech, el juvenil que debutó bajo la dirección de Gago en Boca, está en la mira de la Universidad de Chile. La U, dirigida por el ex xeneize, negociaría su fichaje pese a que el delantero jugó poco en 2026, según Olé. Si el traspaso se concreta, el club chileno sumaría a una promesa que aún no se consolidó en la primera división, avivando la disputa por talentos entre ambos países.",
-        "visual_subject": "Camilo Rey Domenech",
-        "personas": [
-          "Camilo Rey Domenech",
-          "Gago",
-          "Pintita"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Universidad de Chile"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f00d039c05beab12bf42d37c": {
       "at": 1798147099,
       "provider": "groq",
@@ -5204,6 +5185,28 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Londres"
+      }
+    },
+    "2236a8acfd0fa24c4128c66f": {
+      "at": 1798466009,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Paratici condiciona la continuidad de Mastantuono",
+        "caption": "Fabio Paratici, director deportivo de la Fiorentina, confirmó que el club abrió conversaciones con el Real Madrid por el futuro de Franco Mastantuono. El directivo aseguró que la entidad italiana considera importante al mediocampista, pero remarcó que el compromiso con el equipo será determinante. “Para nosotros es un jugador importante, pero él también tiene que estar contento de quedarse, creer en el proyecto y estar convencido de lo que hay que hacer por el bien del equipo”, expresó Paratici.",
+        "cover": "Mastantuono",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Fabio Paratici",
+          "Franco Mastantuono"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid",
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
