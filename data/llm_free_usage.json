@@ -63,7 +63,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
+      "attempts": 41,
       "success": 12,
       "failures": 2,
       "latencies_ms": [
@@ -94,7 +94,7 @@
         100,
         70
       ],
-      "rejections": 26,
+      "rejections": 27,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
@@ -126,16 +126,18 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         154848,
         57581,
-        24642
+        24642,
+        337351
       ],
       "quality": [
         70,
+        100,
         100,
         100
       ],
@@ -166,7 +168,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "ok",
@@ -205,6 +206,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -304,7 +306,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -341,6 +342,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -398,20 +400,6 @@
     }
   },
   "cache": {
-    "844350cd50e78106d25ffec5": {
-      "at": 1798158590,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "FIFA invertirá US$ 6.400 millones en fútbol",
-        "caption": "La FIFA destinará US$ 6.400 millones al desarrollo del fútbol mundial desde 2027. Cada una de sus 211 federaciones accederá a hasta US$ 25 millones para infraestructura, divisiones formativas y fútbol femenino. El aumento presupuestario es histórico y se aplicará en el ciclo 2027-2030.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "95bc26b58a20b70e3b9405d4": {
       "at": 1798160615,
       "provider": "cloudflare",
@@ -5269,6 +5257,34 @@
         "visual_subject": "",
         "personas": [],
         "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "32846a029eec77be8daf41f4": {
+      "at": 1798481575,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ian Wright acusa a Max Dowman de no hacer los básicos",
+        "caption": "Ian Wright acusó a Max Dowman de no hacer los básicos en el 1-1 del Arsenal. Ian Wright dijo en Sky Sports que Havertz y los otros delanteros deberían burlear oportunidades simples, y que Eze y Madueke no llegaron a causar problemas al entrar.",
+        "cover": "Max Dowman",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright",
+          "Max Dowman",
+          "Kai Havertz",
+          "Eberechi Eze",
+          "Noni Madueke",
+          "Martin Odegaard",
+          "Dean Henderson"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
         "competicion": [
           "Premier League"
         ],
