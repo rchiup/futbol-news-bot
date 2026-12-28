@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,12 +59,12 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 47,
-      "success": 15,
+      "attempts": 48,
+      "success": 16,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -81,7 +81,8 @@
         958,
         1616,
         1637,
-        1299
+        1299,
+        2175
       ],
       "quality": [
         100,
@@ -96,6 +97,7 @@
         70,
         100,
         70,
+        100,
         100,
         100,
         100
@@ -184,7 +186,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -216,6 +217,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -273,7 +275,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -306,6 +307,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -410,56 +412,6 @@
     }
   },
   "cache": {
-    "90620061269d893b092fb8f1": {
-      "at": 1798176150,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal reactiva su interés por Vinicius Jr para el mercado invernal",
-        "caption": "Arsenal buscará concretar el fichaje de Vinicius Jr en enero tras fallar en el mercado de pases de verano. Según Sky Sports, Real Madrid estaría dispuesto a escuchar ofertas por el delantero brasileño de 26 años. El club londinense intenta reforzar su plantel con una figura de jerarquía internacional.",
-        "visual_subject": "Vinicius Jr",
-        "personas": [
-          "Vinicius Jr",
-          "Jamie Gittens",
-          "Louis Page",
-          "Amad Diallo",
-          "Patrick Dorgu",
-          "Luis Suarez",
-          "Fares Ghedjemis",
-          "Harvey Elliott",
-          "Kaio Jorge",
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid",
-          "Roma",
-          "Chelsea",
-          "Manchester United",
-          "Leicester City",
-          "Everton",
-          "Sporting",
-          "Frosinone",
-          "Monaco",
-          "Valencia",
-          "Liverpool",
-          "Cruzeiro",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Madrid",
-          "Roma",
-          "Manchester",
-          "Liverpool",
-          "Valencia",
-          "Leipzig"
-        ]
-      }
-    },
     "80206c34dd6548fc38dcf700": {
       "at": 1798176154,
       "provider": "groq",
@@ -5324,6 +5276,28 @@
         "ciudad": [
           "Cértegui"
         ]
+      }
+    },
+    "ee15d2b7a1d5cd87cbebb855": {
+      "at": 1798485841,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Alayes descarta Boca y apunta a Vasco para Tiago Palacios",
+        "caption": "Agustín Alayes aseguró que Boca no está interesado en Tiago Palacios y que el volante podría sumarse al Vasco. El exjugador de Estudiantes habló a una semana de la primera charla oficial entre los clubes, indicando que la negociación con el Vasco avanza mientras Boca sigue sin presentar una oferta.",
+        "cover": "Boca fuera",
+        "visual_subject": "Agustín Alayes",
+        "personas": [
+          "Agustín Alayes",
+          "Tiago Palacios"
+        ],
+        "clubes": [
+          "Estudiantes",
+          "Vasco",
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
