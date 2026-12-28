@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 17,
-      "success": 9,
+      "attempts": 18,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -14,7 +14,8 @@
         6008,
         3490,
         2106,
-        6440
+        6440,
+        3950
       ],
       "quality": [
         100,
@@ -25,7 +26,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected"
@@ -191,7 +193,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -228,6 +229,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -330,32 +332,6 @@
     }
   },
   "cache": {
-    "b3b01727cbad7b0034cbd009": {
-      "at": 1798100852,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Raphinha lidera la carrera por el Pichichi y amenaza récord de Messi",
-        "caption": "Raphinha lleva 24 goles en 17 partidos y encabeza la lista de goleadores de La Liga. Con una media de 1,4 por juego, su ritmo lo proyecta a superar los 50 de Messi en 2011‑12 y a romper el récord con unos 54 tantos. El brasileño, ahora número nueve bajo Hansi Flick, ha puesto a Barcelona ocho puntos por delante del Real Madrid.",
-        "visual_subject": "Raphinha",
-        "personas": [
-          "Raphinha",
-          "Hansi Flick"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Real Madrid",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Madrid"
-        ]
-      }
-    },
     "548ce29f6d01b4086fc5acb4": {
       "at": 1798103747,
       "provider": "groq",
@@ -5103,6 +5079,33 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "f7475eb7c0bd294d1f0c8fad": {
+      "at": 1798451012,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca a Roberto Fernandez",
+        "caption": "Roberto Fernandez, delantero de Espanyol, es objetivo de Arsenal para enero. El jugador tiene una cláusula de rescisión de 29 millones de libras y también ha sido vinculado con Manchester United y Tottenham. Según fuentes, Fernandez está interesado en unirse a los Gunners y trabajar con Mikel Arteta. Sin embargo, el periodista Fabrizio Romano afirma que no hay conversaciones concretas entre Arsenal y el jugador por ahora.",
+        "cover": "Roberto Fernandez",
+        "visual_subject": "Roberto Fernandez",
+        "personas": [
+          "Roberto Fernandez",
+          "Mikel Arteta",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Espanyol",
+          "Tottenham Hotspur",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga"
         ],
         "ciudad": []
       }
