@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T02:02:33.436828+00:00",
+  "checked_at_utc": "2026-12-28T02:28:26.105838+00:00",
   "method": "same dated RSS title and summary",
   "readability_is_not_fact_checking": true,
   "configured_free_providers": [
@@ -14,20 +14,14 @@
     {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "status": "ok",
-      "latency_ms": 1733,
-      "headline": "Berti advierte llave difícil contra The Strongest",
-      "caption": "Berti, director técnico de Independiente Rivadavia, advirtió que el cruce contra The Strongest será una llave difícil. El duelo, correspondiente a la fase 2 de la Gloria Eterna, marca el inicio temprano de la temporada para la Lepra Mendocina.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
-      "status": "ok",
-      "latency_ms": 929,
-      "headline": "Alfredo Berti advierte que Independiente Rivadavia enfrentará una llave difícil",
-      "caption": "Alfredo Berti analizó el cruce de Independiente Rivadavia ante The Strongest por la Fase 2 de la Copa Libertadores. El entrenador de la Lepra mendocina destacó la complejidad del desafío internacional que marcará el inicio de la temporada oficial.",
-      "readability_score": 85
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "cerebras",
@@ -37,17 +31,17 @@
     {
       "provider": "openrouter",
       "model": "openrouter/free",
-      "status": "failed",
-      "reason": "invalid_output"
+      "status": "ok",
+      "latency_ms": 57601,
+      "headline": "Lucas Barbosa refuerza Palmeiras para Recopa Sudamericana",
+      "caption": "Lucas Barbosa firma contrato de cinco temporadas con Palmeiras, tras aprobar examen médico. La oferta suma casi ocho millones de dólares, cubriendo 80% de los derechos del atacante. También se cede a Erick Belé, pero el club conserva opción para recomprarlo.",
+      "readability_score": 100
     },
     {
       "provider": "cloudflare",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "status": "ok",
-      "latency_ms": 2831,
-      "headline": "Berti prevé llave difícil para Independiente Rivadavia",
-      "caption": "El DT de la Lepra Mendocina, Berti, considera que el cruce en la Fase Previa de Libertadores ante The Strongest será complicado. La temporada de Independiente Rivadavia comenzará temprano con este partido clave.",
-      "readability_score": 100
+      "status": "failed",
+      "reason": "invalid_output"
     },
     {
       "provider": "nvidia",
@@ -62,46 +56,58 @@
       "reason": "timeout"
     }
   ],
-  "source_title": "Berti palpitó el cruce de Independiente Rivadavia en la Fase Previa de Libertadores: \"Va a ser una llave difícil\"",
+  "source_title": "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
   "sport": "FUTBOL",
   "status": "complete",
   "usage_summary": {
-    "date_utc": "2026-12-27",
-    "last_success": "cloudflare",
+    "date_utc": "2026-12-28",
+    "last_success": "openrouter",
     "providers": {
       "cloudflare": {
-        "attempts": 5,
-        "success": 4,
+        "attempts": 7,
+        "success": 1,
         "failures": 0,
-        "avg_latency_ms": 4632,
+        "avg_latency_ms": 3723,
         "avg_readability": 100.0,
-        "rejections": 1,
+        "rejections": 6,
         "last_error": "content_rejected",
-        "recent_availability": 0.97,
-        "circuit_open": false,
-        "demoted": false
-      },
-      "gemini": {
-        "attempts": 4,
-        "success": 4,
-        "failures": 0,
-        "avg_latency_ms": 920,
-        "avg_readability": 92.5,
-        "rejections": 0,
-        "last_error": null,
-        "recent_availability": 0.62,
+        "recent_availability": 0.95,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
+        "attempts": 8,
+        "success": 2,
+        "failures": 1,
+        "avg_latency_ms": 1271,
+        "avg_readability": 100.0,
+        "rejections": 5,
+        "last_error": "content_rejected",
+        "recent_availability": 0.89,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "gemini": {
+        "attempts": 3,
+        "success": 1,
+        "failures": 0,
+        "avg_latency_ms": 932,
+        "avg_readability": 100.0,
+        "rejections": 2,
+        "last_error": "content_rejected",
+        "recent_availability": 0.84,
+        "circuit_open": false,
+        "demoted": false
+      },
+      "openrouter": {
         "attempts": 2,
         "success": 2,
         "failures": 0,
-        "avg_latency_ms": 1793,
-        "avg_readability": 100.0,
+        "avg_latency_ms": 106214,
+        "avg_readability": 85.0,
         "rejections": 0,
         "last_error": null,
-        "recent_availability": 0.52,
+        "recent_availability": 0.32,
         "circuit_open": false,
         "demoted": false
       },
@@ -125,16 +131,8 @@
         "avg_readability": null,
         "rejections": 0,
         "last_error": "timeout",
-        "recent_availability": 0.31,
+        "recent_availability": 0.29,
         "circuit_open": false,
-        "demoted": false
-      },
-      "openrouter": {
-        "attempts": 0,
-        "success": 0,
-        "failures": 0,
-        "recent_availability": 0.17,
-        "circuit_open": true,
         "demoted": false
       }
     }

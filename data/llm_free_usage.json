@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -11,11 +11,11 @@
       "quality": [
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 2,
       "failures": 1,
       "latencies_ms": [
@@ -26,12 +26,12 @@
         100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798417152
     },
     "gemini": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 1,
       "failures": 0,
       "latencies_ms": [
@@ -40,27 +40,48 @@
       "quality": [
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 1,
-      "success": 1,
+      "attempts": 2,
+      "success": 2,
       "failures": 0,
       "latencies_ms": [
-        154848
+        154848,
+        57581
       ],
       "quality": [
-        70
+        70,
+        100
       ],
       "rejections": 0
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1798446571
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -97,6 +118,7 @@
         "rej",
         "err",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -106,7 +128,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -145,14 +166,14 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -190,6 +211,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -199,7 +221,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "ok",
         "err",
         "rej",
@@ -237,6 +258,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -260,10 +282,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 17,
-      "open_until_utc": 1798358559
+      "consecutive_errors": 18,
+      "open_until_utc": 1798446571
     },
     "zai": {
       "recent": [
@@ -283,31 +306,14 @@
         "err",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     }
   },
   "cache": {
-    "2dcf42df294172eaacf4b99e": {
-      "at": 1798088840,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jannik Sinner rompe con su médico tras una polémica cirugía de rodilla",
-        "caption": "Jannik Sinner cortó su vínculo profesional con Alberto Zangrillo luego de diferencias irreconciliables sobre el tratamiento de su rodilla derecha. El tenista ignoró la recomendación de operarse en Milán y eligió al cirujano Lasse Lempainen en Finlandia. Según Quotidiano Sportivo, esta decisión médica podría postergar su regreso a las canchas hasta fines de 2027.",
-        "visual_subject": "Jannik Sinner",
-        "personas": [
-          "Jannik Sinner",
-          "Alberto Zangrillo",
-          "Lasse Lempainen"
-        ],
-        "clubes": [],
-        "competicion": "ATP",
-        "ciudad": "Turku"
-      }
-    },
     "0dc73463a5502578486e63bc": {
       "at": 1798088841,
       "provider": "gemini",
@@ -5078,6 +5084,28 @@
           "La Plata",
           "Buenos Aires"
         ]
+      }
+    },
+    "828172fc115a3fa1c4003c2c": {
+      "at": 1798424966,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Lucas Barbosa refuerza Palmeiras para Recopa Sudamericana",
+        "caption": "Lucas Barbosa firma contrato de cinco temporadas con Palmeiras, tras aprobar examen médico. La oferta suma casi ocho millones de dólares, cubriendo 80% de los derechos del atacante. También se cede a Erick Belé, pero el club conserva opción para recomprarlo.",
+        "cover": "Recopa Sudamericana",
+        "visual_subject": "Lucas Barbosa",
+        "personas": [
+          "Lucas Barbosa",
+          "Erick Belé",
+          "Abel Ferreira"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "Red Bull Bragantino"
+        ],
+        "competicion": "Recopa Sudamericana",
+        "ciudad": ""
       }
     }
   }
