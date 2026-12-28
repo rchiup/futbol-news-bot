@@ -47,7 +47,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 24,
+      "attempts": 25,
       "success": 7,
       "failures": 1,
       "latencies_ms": [
@@ -68,21 +68,23 @@
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 17,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798417152
     },
     "gemini": {
-      "attempts": 6,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         932,
-        1183
+        1183,
+        7300
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected"
@@ -122,11 +124,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -165,14 +166,14 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -211,7 +212,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -358,25 +360,6 @@
     }
   },
   "cache": {
-    "6297b6de5d13daf9fdd6dee9": {
-      "at": 1798128798,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Gustavo Álvarez asume como DT de Independiente hasta 2027",
-        "caption": "Gustavo Álvarez fue presentado como nuevo DT de Independiente y firmó contrato hasta diciembre de 2027. En la rueda de prensa, junto al presidente Luciano Nakis, prometió “ofrecer un equipo protagonista” y aseguró que no dejará a ningún jugador fuera de cuenta. Álvarez indicó que tendrá en cuenta a todos los jugadores del plantel para armar la nueva estrategia.",
-        "visual_subject": "Gustavo Álvarez",
-        "personas": [
-          "Gustavo Álvarez",
-          "Luciano Nakis"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "b8e6ba027ea4846db222ed36": {
       "at": 1798136276,
       "provider": "groq",
@@ -5181,6 +5164,30 @@
           "Liga Profesional"
         ],
         "ciudad": []
+      }
+    },
+    "e7f6b3d6b85f71318a85e5c2": {
+      "at": 1798463069,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Thierry Henry sigue siendo la cara del Arsenal sobre Mikel Arteta",
+        "caption": "Thierry Henry mantiene su estatus como el referente histórico del Arsenal en la Premier League. El plantel actual de Mikel Arteta no logra desplazar la imagen del francés en la lucha por el título.",
+        "cover": "Thierry Henry",
+        "visual_subject": "Thierry Henry",
+        "personas": [
+          "Thierry Henry",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
