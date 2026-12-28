@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -11,7 +11,8 @@
         720,
         3419,
         3991,
-        6008
+        6008,
+        3490
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         70,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
@@ -187,7 +189,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -219,6 +220,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -324,30 +326,6 @@
     }
   },
   "cache": {
-    "04f638ad4806277f5ce027d4": {
-      "at": 1798092779,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jakirovic arriesga la racha de Hull sin McBurnie",
-        "caption": "El entrenador Sergej Jakirovic pierde a su goleador Oli McBurnie, quien lleva siete tantos y está fuera tres‑cuatro semanas por una lesión en el muslo. Sin el máximo artillero, el Tigers pone en riesgo su racha invicta en casa, la única del campeonato. Liverpool llega con Ronald Araujo suspendido y dudas en la defensa, lo que abre la pelea por la victoria en el MKM Stadium.",
-        "visual_subject": "Sergej Jakirovic",
-        "personas": [
-          "Sergej Jakirovic",
-          "Oli McBurnie",
-          "Ronald Araujo",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Hull City",
-          "Liverpool"
-        ],
-        "competicion": "Premier League",
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "f256c571a12a8189555dda61": {
       "at": 1798097422,
       "provider": "groq",
@@ -5108,6 +5086,36 @@
           "Man Utd"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f50ed43c26f25491178fcd3f": {
+      "at": 1798445716,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool ficharía a Alejandro Balde",
+        "caption": "Alejandro Balde dejaría el FC Barcelona en enero. Liverpool y Manchester United lo querían, pero el jugador habría acordado un préstamo con opción a compra con los Reds. Falta definir con el Barcelona, que prefiere vender.",
+        "cover": "Alejandro Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Andoni Iraola",
+          "Lamine Camara",
+          "Juan Jesus",
+          "Don Hutchinson",
+          "Rio Ngumoha"
+        ],
+        "clubes": [
+          "Liverpool",
+          "FC Barcelona",
+          "Manchester United",
+          "AS Monaco",
+          "Bayern Munich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
