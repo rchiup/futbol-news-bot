@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
+      "attempts": 56,
       "success": 29,
       "failures": 0,
       "latencies_ms": [
@@ -67,13 +67,13 @@
         100,
         100
       ],
-      "rejections": 26,
+      "rejections": 27,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 54,
-      "success": 18,
-      "failures": 3,
+      "attempts": 59,
+      "success": 19,
+      "failures": 4,
       "latencies_ms": [
         1384,
         1158,
@@ -92,7 +92,8 @@
         1299,
         2175,
         3191,
-        1404
+        1404,
+        1140
       ],
       "quality": [
         100,
@@ -112,16 +113,17 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 33,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798491135
+      "rejections": 36,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798494453
     },
     "gemini": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 9,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         932,
         1183,
@@ -149,18 +151,26 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 10,
-      "success": 5,
+      "attempts": 14,
+      "success": 9,
       "failures": 2,
       "latencies_ms": [
         154848,
         57581,
         24642,
         337351,
-        186685
+        186685,
+        54214,
+        90002,
+        14946,
+        10403
       ],
       "quality": [
         70,
+        100,
+        100,
+        100,
+        85,
         100,
         100,
         100,
@@ -191,16 +201,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -234,14 +239,18 @@
         "ok",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798494453
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "ok",
@@ -280,16 +289,16 @@
         "rej",
         "rej",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -326,7 +335,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -334,10 +344,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -372,9 +378,13 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -427,133 +437,6 @@
     }
   },
   "cache": {
-    "cc7f045f61e2dcd69d174ced": {
-      "at": 1798178587,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Fernando Bocha Batista está cerca de reemplazar a Gabriel Rodríguez",
-        "caption": "Fernando Bocha Batista está cerca de asumir la coordinación de divisiones inferiores de River Plate, en reemplazo de Gabriel Rodríguez. Gabriel Rodríguez dejó el puesto por motivos personales tras 27 años. La designación aún no fue oficializada, y el arribo de Batista está previsto para 2027 en una reorganización del fútbol juvenil.",
-        "visual_subject": "Fernando Bocha Batista",
-        "personas": [
-          "Fernando Bocha Batista",
-          "Gabriel Rodríguez",
-          "Stefano Di Carlo",
-          "Pablo Longoria",
-          "Reinaldo Mostaza Merlo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Argentinos Juniors"
-        ],
-        "competicion": [
-          "Primera División",
-          "fútbol juvenil"
-        ],
-        "ciudad": []
-      }
-    },
-    "73d68097f5b3b3835f847f68": {
-      "at": 1798186959,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Johnny Nic acierta a Man United, Hull cae a descenso",
-        "caption": "Johnny Nic fue el único que predijo que Manchester United se alzaría campeón de la Premier League, mientras que Hull City quedó condenado al descenso. El resto de los analistas de Football365 se equivocaron en la mayoría de sus pronósticos, desde Arsenal como favorito hasta Chelsea en la zona de descenso. El título de United confirma la audacia de la apuesta de Nic y la caída de Hull reaviva el debate sobre la fiabilidad de los pronósticos pretemporada.",
-        "visual_subject": "Johnny Nic",
-        "personas": [
-          "Johnny Nic",
-          "Sarah Winterburn",
-          "Dave Tickner",
-          "Lewis Oldham",
-          "Samuel Bannister",
-          "Nicholson",
-          "Lee",
-          "Stead",
-          "Soutar",
-          "Nestor Watach",
-          "Winty"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Hull City",
-          "Arsenal",
-          "Chelsea",
-          "Brighton",
-          "Aston Villa",
-          "Liverpool",
-          "Manchester City",
-          "Leeds",
-          "Newcastle",
-          "Crystal Palace",
-          "Bournemouth",
-          "Brentford",
-          "Fulham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "aefa07c2c236c92598992ba9": {
-      "at": 1798189485,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal busca concretar el préstamo de Vinícius Júnior en enero",
-        "caption": "Arsenal mantiene vivo su interés por sumar a Vinícius Júnior mediante una cesión durante el próximo mercado de pases. Según reportes de ESPN, el delantero brasileño podría abandonar Real Madrid en enero ante la posibilidad de un préstamo. La operación dependerá de las negociaciones entre ambos clubes durante las próximas semanas.",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Londres"
-      }
-    },
-    "9d61855bfb27a5a392bc2c01": {
-      "at": 1798190471,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Espn fc votó los mejores kits del Manchester United",
-        "caption": "ESPN FC votó los kits favoritos de los clubes más grandes de la Premier League. La decisión se basó en la votación de los clubes y resalta la importancia del diseño del uniforme. Los resultados indican que el diseño del uniforme influye en la identidad del club y la lealtad de sus hinchas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5d0f9a5b2b459b8bdd7ab041": {
-      "at": 1798191424,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arteta y Arsenal perdían ventaja de 6 puntos al Tottenham en abril",
-        "caption": "Mikel Arteta y el Arsenal lideraban la tabla de Navidad con 6 puntos de ventaja sobre el Tottenham. Pero el equipo colapsó en abril, perdiendo la cuarta plaza y las aspiraciones de Champions. Se recuerda como un bottle job navideño.",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "Antonio Conte",
-          "Victor Moses"
-        ],
-        "clubes": [
-          "Man Utd",
-          "Arsenal",
-          "Tottenham",
-          "Chelsea"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
     "11b62c15e67facc4b0480f0b": {
       "at": 1798194198,
       "provider": "openrouter",
@@ -5302,6 +5185,90 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "ce7debef73662f1ba56be927": {
+      "at": 1798493734,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ignacio Ovando supera a Valentin Zabransky y roza 200 millones",
+        "caption": "El estudio del CIES ubicó a 14 futbolistas argentinos entre los mejores Sub 20 sin jugar en ligas europeas, con Ignacio Ovando liderando con 857 puntos y una posible transferencia de 186 a 226 millones de euros. Ovando, marcador central de Rosario Central, supera a Valentin Zabransky en 66 puntos y podría convertirse en la venta más cara del club rosarino.",
+        "cover": "200 millones",
+        "visual_subject": "Ignacio Ovando",
+        "personas": [
+          "Ignacio Ovando",
+          "Valentin Zabransky",
+          "Tomás Aranda",
+          "Leonel Flores",
+          "Tobías Andrada",
+          "Álvaro Montoro",
+          "Giovanni Cantizano",
+          "Giovanni Baroni",
+          "Valentín Dávila"
+        ],
+        "clubes": [
+          "Boca",
+          "River",
+          "Rosario Central",
+          "Racing",
+          "Independiente",
+          "Botafogo",
+          "Talleres",
+          "Salzburgo"
+        ],
+        "competicion": "Sub 20",
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "428c1e6e01a23a984d25ca6b": {
+      "at": 1798493825,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Manchester City visita a Everton buscando descontar puntos al Arsenal",
+        "caption": "Manchester City visita a Everton buscando ganar y descontar puntos al Arsenal, con Enzo Fernández liderando el plantel. Se esperan las probables formaciones de ambos equipos, con posibles cambios en la defensa de City y la portería de Everton.",
+        "cover": "Probables formaciones",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton",
+          "Arsenal"
+        ],
+        "competicion": "Premier League",
+        "ciudad": []
+      }
+    },
+    "7c15fb6206351a491c42a3f7": {
+      "at": 1798493873,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho decide vender a Vinicius al Arsenal",
+        "caption": "Jose Mourinho decidió vender a Vinicius Junior al Arsenal, aunque el club quiere que quede para la segunda mitad de la temporada. Arsenal también mira a Kenan Yildiz, pero la Juventus pide £100 millones por su traspaso."
+      }
+    },
+    "536054069b0857f68dddb59d": {
+      "at": 1798493889,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal descarta vender a Myles Lewis-Skelly en el mercado invernal",
+        "caption": "Fabrizio Romano confirmó que el club no planea vender al mediocampista pese a quedar fuera de las últimas convocatorias de Mikel Arteta. El entrenador justificó la ausencia del jugador por una decisión técnica ante la limitación de cupos en el plantel."
+      }
+    },
+    "fe410823749b78d5eee604b0": {
+      "at": 1798493899,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Tottenham acelera por Samu Omorodion para enero",
+        "caption": "Tottenham Hotspur planea acelerar la operación para fichar al delantero de Porto Samu Omorodion, que se convirtió en su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de rescisión de 100 millones de euros. A pesar de esto, Tottenham sigue firme en la idea de explorar la posibilidad de un fichaje."
       }
     }
   }
