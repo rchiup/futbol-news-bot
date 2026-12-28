@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 19,
+      "attempts": 38,
+      "success": 20,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -24,7 +24,8 @@
         3065,
         3834,
         3436,
-        4618
+        4618,
+        4546
       ],
       "quality": [
         100,
@@ -45,7 +46,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 18,
       "last_error": "content_rejected"
@@ -138,7 +140,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -234,7 +236,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -272,6 +273,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -374,27 +376,6 @@
     }
   },
   "cache": {
-    "9efb7c31fb888d9c37936b2f": {
-      "at": 1798154734,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca rechaza 100.000 dólares de Universidad de Chile por Rey Domenech",
-        "caption": "Boca Juniors rechazó la oferta de la Universidad de Chile de 100.000 dólares por el préstamo de Camilo Rey Domenech. El club volvió a proponer 100.000 dólares más una opción de compra de 2,3 millones por el 50 % del pase. Infobae indica que solo falta acordar el pago inicial, que Boca quiere mayor antes de descontarlo del total si se concreta la compra.",
-        "visual_subject": "Camilo Rey Domenech",
-        "personas": [
-          "Camilo Rey Domenech",
-          "Fernando Gago",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Universidad de Chile"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e3ac670896307100f4c62c15": {
       "at": 1798154974,
       "provider": "groq",
@@ -5214,6 +5195,28 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "c1eba5e99c864fe2eab18d76": {
+      "at": 1798467940,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham insistirá con ofertas por Cody Gakpo",
+        "caption": "Tottenham planea hacer una nueva oferta por el delantero de Liverpool Cody Gakpo en el mercado de invierno. Si no se logra un acuerdo, el club volverá a intentarlo en el verano. Gakpo había acordado términos personales con Tottenham el verano pasado, pero el traspaso fue frustrado por Manchester City. Liverpool solo venderá si encuentra un reemplazo adecuado.",
+        "cover": "Gakpo",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Liverpool",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
