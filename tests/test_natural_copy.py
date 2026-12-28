@@ -23,6 +23,7 @@ class QuestionTests(unittest.TestCase):
     def test_question_fits_what_happened(self):
         for headline, question in (
             (AMAD, "¿Lo venderías o se queda?"),
+            ("El United escucharía ofertas por Amad Diallo, que casi no juega", "¿Lo venderías o se queda?"),
             ("Liverpool descarta vender a Gravenberch en enero", "¿Hacen bien o lo venderías?"),
             ("Boca rechaza oferta de Tigres por Merentiel", "¿Hacen bien o lo venderías?"),
             ("Racing vendió a Maravilla Martínez", "¿Buen negocio o lo regalaron?"),
@@ -90,6 +91,11 @@ class HeadlineTests(unittest.TestCase):
         self.assertEqual(certainty_error(dict(row, headline="United venderá a Amad Diallo si llega oferta")), "possible_transfer_as_fact")
         for headline in ("El United podría vender a Amad Diallo, que casi no juega", "El United no venderá a Amad Diallo"):
             self.assertEqual(certainty_error(dict(row, headline=headline)), "", headline)
+
+    def test_goal_that_stood_was_not_disallowed(self):
+        row = {"title": "Premier League explain why Kai Havertz's controversial goal stood", "caption": "El VAR no intervino."}
+        self.assertEqual(certainty_error(dict(row, headline="Kai Havertz anula su gol por VAR y Arsenal empata")), "valid_goal_as_disallowed")
+        self.assertEqual(certainty_error(dict(row, headline="La Premier explica por qué no anuló el gol de Havertz")), "")
 
     def test_prompt_explains_the_words(self):
         prompt = editorial.ai_messages({"title": "x", "description": "y"})[0]["content"]
