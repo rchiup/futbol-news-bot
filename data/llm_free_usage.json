@@ -11,25 +11,31 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 3,
-      "success": 1,
+      "attempts": 5,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        1384
+        1384,
+        1158
+      ],
+      "quality": [
+        100,
+        100
+      ],
+      "rejections": 2,
+      "last_error": "content_rejected",
+      "blocked_until_utc": 1798417152
+    },
+    "gemini": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 0,
+      "latencies_ms": [
+        932
       ],
       "quality": [
         100
       ],
-      "rejections": 1,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798417152
-    },
-    "gemini": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
       "rejections": 1,
       "last_error": "content_rejected"
     },
@@ -46,12 +52,10 @@
       "rejections": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -89,15 +93,16 @@
         "ok",
         "ok",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798417152
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -135,7 +140,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -280,61 +286,6 @@
     }
   },
   "cache": {
-    "035412642fa3e1ec22d40115": {
-      "at": 1798084241,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nüremberg arrebata a la joya del Ascenso, Felipe Obradovich",
-        "caption": "Felipe Obradovich, la joya de 19 años de Ferro Carril Oeste, firmó con el FC Nüremberg de Alemania un contrato de tres años y medio por un millón de dólares. El club alemán superó a Racing, Estudiantes, el León de México y al Norwich, que también habían mostrado interés, al mejorar las condiciones de pago tras una primera oferta de 800 mil dólares. Obradovich, de 1,91 m, disputó 38 partidos y anotó dos goles en la temporada 2026 de la Primera Nacional antes de dar el salto al fútbol europeo. El traspaso reaviva la discusión sobre la fuga de talentos locales y la capacidad de los clubes argentinos para retener a sus promesas.",
-        "visual_subject": "Felipe Obradovich",
-        "personas": [
-          "Felipe Obradovich",
-          "Patricio Baigorrotegui"
-        ],
-        "clubes": [
-          "Ferro Carril Oeste",
-          "FC Nüremberg",
-          "Racing",
-          "Estudiantes de La Plata",
-          "León de México",
-          "Norwich"
-        ],
-        "competicion": [
-          "Primera Nacional"
-        ],
-        "ciudad": [
-          "Caballito"
-        ]
-      }
-    },
-    "1f91baebe285fd9903904892": {
-      "at": 1798088838,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Rory Jennings advierte que la salida de Erling Haaland hundiría la Premier",
-        "caption": "Rory Jennings sostiene que la Premier League se quedaría sin figuras de clase mundial si Erling Haaland abandona Manchester City. El analista de talkSPORT asegura que el nivel del torneo caería drásticamente ante una posible partida del noruego. Esta preocupación surge por la incertidumbre sobre el futuro de Manchester City ante las sanciones por irregularidades financieras. Según Jennings, la liga perdería a su mejor jugador y Declan Rice quedaría como la máxima figura del certamen.",
-        "visual_subject": "Erling Haaland",
-        "personas": [
-          "Erling Haaland",
-          "Rory Jennings",
-          "Jude Bellingham",
-          "Vinicius Junior",
-          "Kylian Mbappe",
-          "Declan Rice"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League",
-          "LaLiga"
-        ],
-        "ciudad": []
-      }
-    },
     "c7e8695c5a5ec140ed8ef1ce": {
       "at": 1798088839,
       "provider": "gemini",
@@ -5071,6 +5022,46 @@
         "competicion": [],
         "ciudad": [
           "Florencia"
+        ]
+      }
+    },
+    "5ababa9f4faa0441889c5ca5": {
+      "at": 1798417351,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Almada iguala su marca europea con seis goles en River",
+        "caption": "Almada, campeón del mundo, anotó seis goles en sus primeros cuatro meses con River, cifra igual a la que marcó en un año y medio en Francia y España. Lo logró en 41 partidos menos, lo que subraya su explosiva adaptación al fútbol argentino.",
+        "cover": "Seis goles",
+        "visual_subject": "Almada",
+        "personas": [
+          "Almada"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "797a7e584073c8c324aebf74": {
+      "at": 1798417353,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "La defensa de Arsenal muestra grietas y preocupa a sus hinchas",
+        "caption": "La solidez defensiva que llevó a Arsenal a conquistar la Premier League empieza a desmoronarse esta temporada. El equipo que supo ser casi inexpugnable ahora permite llegadas que ponen en duda su candidatura al título.",
+        "cover": "Defensa de Arsenal",
+        "visual_subject": "Arsenal",
+        "personas": [],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
