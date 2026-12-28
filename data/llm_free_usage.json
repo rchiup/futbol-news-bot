@@ -47,7 +47,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 29,
       "success": 7,
       "failures": 2,
       "latencies_ms": [
@@ -68,29 +68,31 @@
         100,
         100
       ],
-      "rejections": 18,
-      "last_error": "http_429",
+      "rejections": 20,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 9,
-      "success": 5,
+      "attempts": 11,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         932,
         1183,
         7300,
         1332,
-        1078
+        1078,
+        1339
       ],
       "quality": [
         100,
         85,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -132,8 +134,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -171,15 +171,15 @@
         "ok",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1798464412
     },
     "gemini": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "err",
@@ -217,6 +217,8 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -364,33 +366,6 @@
     }
   },
   "cache": {
-    "3d6c96e489ff50c503033bb7": {
-      "at": 1798142729,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jack Doohan pierde asiento en Alpine y apunta al Super GT500 2027",
-        "caption": "Jack Doohan confirmó que, tras ser reemplazado por Franco Colapinto en Alpine para 2025, competirá en el Super GT500 con el equipo SARD de Toyota en 2027. El australiano también mantiene conversaciones con Haas para seguir como piloto reserva en la Fórmula 1, mientras sigue activo en la European Le Mans Series y debutó en Le Mans 24 h. Este cambio marca su salida del máximo nivel europeo y abre la puerta a una posible reaparición en la F1 si el acuerdo con Haas se concreta.",
-        "visual_subject": "Jack Doohan",
-        "personas": [
-          "Jack Doohan",
-          "Franco Colapinto",
-          "Yuhi Sekiguchi"
-        ],
-        "clubes": [
-          "Alpine",
-          "Haas",
-          "Toyota Racing Team SARD"
-        ],
-        "competicion": [
-          "Super GT500",
-          "Formula 1",
-          "European Le Mans Series",
-          "24 Horas de Le Mans"
-        ],
-        "ciudad": []
-      }
-    },
     "49d149157cf7e7d9c43b7e6d": {
       "at": 1798143146,
       "provider": "groq",
@@ -5188,6 +5163,43 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "26903545608a89bfa78b4235": {
+      "at": 1798464522,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Alejandro Balde prefiere a Liverpool por sobre Manchester United en enero",
+        "caption": "Alejandro Balde considera más atractiva la propuesta de Liverpool ante su falta de minutos en Barcelona bajo la conducción de Hansi Flick. El lateral español condicionó su continuidad en el club catalán a un aumento real en su participación en el primer equipo.",
+        "cover": "Balde prefiere Liverpool",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Alejandro Balde",
+          "Hansi Flick",
+          "Deco",
+          "Xavi Espart",
+          "Joao Cancelo",
+          "Gerard Martin",
+          "Kostas Tsimikas",
+          "Bruno Fernandes"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Liverpool",
+          "Manchester United",
+          "Newcastle",
+          "Brighton"
+        ],
+        "competicion": [
+          "LaLiga",
+          "Premier League"
+        ],
+        "ciudad": [
+          "Barcelona",
+          "Liverpool",
+          "Manchester"
         ]
       }
     }
