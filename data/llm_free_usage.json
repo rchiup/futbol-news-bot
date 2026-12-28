@@ -153,8 +153,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 9,
+      "attempts": 16,
+      "success": 10,
       "failures": 2,
       "latencies_ms": [
         154848,
@@ -165,7 +165,8 @@
         54214,
         90002,
         14946,
-        10403
+        10403,
+        498014
       ],
       "quality": [
         70,
@@ -176,7 +177,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "content_rejected",
@@ -203,7 +205,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -345,7 +347,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "err",
@@ -384,7 +385,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -439,30 +441,6 @@
     }
   },
   "cache": {
-    "4eb2d9c91afc2f3f415a29f6": {
-      "at": 1798203385,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Iraola defiende a Szoboszlai y niega castigo por lateral en Liverpool",
-        "caption": "Andoni Iraola afirmó que Dominik Szoboszlai sigue siendo clave en el medio campo del Liverpool pese a jugar de lateral contra el Tottenham. El irlandés capitaneó la victoria 2-0 y el DT elogió su versatilidad frente a las críticas. Iraola señaló que el jugador nunca ha rechazado un puesto y que su capacidad ayuda al plantel ante bajas como la de Virgil van Dijk. El técnico dejó claro que Szoboszlai seguirá disputando la banda media en los próximos compromisos.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham Hotspur",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
     "1140b974934bc1652349d628": {
       "at": 1798210148,
       "provider": "groq",
@@ -5281,6 +5259,30 @@
         "ciudad": [
           "Manchester"
         ]
+      }
+    },
+    "d5e3c786d9e49ce7b995a012": {
+      "at": 1798494895,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Djokovic eliminó a Zverev para ir por el millonario premio",
+        "caption": "Djokovic derrotó a Zverev para ir por el millonario premio en Arabia Saudita. El número 27 del mundo venció a Carlitos en el otro lado de la llave.",
+        "cover": "Djokovic derrotó",
+        "visual_subject": "Djokovic",
+        "personas": [
+          "Djokovic",
+          "Zverev",
+          "Musetti",
+          "Alcaraz",
+          "Carlitos",
+          "Nole"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Six Kings Slam"
+        ],
+        "ciudad": []
       }
     }
   }
