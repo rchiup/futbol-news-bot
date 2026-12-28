@@ -73,8 +73,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 61,
-      "success": 19,
+      "attempts": 62,
+      "success": 20,
       "failures": 6,
       "latencies_ms": [
         1384,
@@ -95,7 +95,8 @@
         2175,
         3191,
         1404,
-        1140
+        1140,
+        651
       ],
       "quality": [
         100,
@@ -110,6 +111,7 @@
         70,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -213,12 +215,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -256,10 +257,11 @@
         "ok",
         "err",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798496589
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -449,32 +451,6 @@
     }
   },
   "cache": {
-    "dc85e404b2caf093fb1d20f5": {
-      "at": 1798231519,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Wembanyama sella victoria 93-91 y hunde a los Knicks bajo .500",
-        "caption": "Victor Wembanyama anotó 41 puntos y 13 rebotes para que los Spurs vencieran 93-91 a los Knicks. El alero francés selló el triunfo con una jugada de cuatro puntos en el último minuto, dejando a Nueva York bajo .500 por primera vez en la temporada. Jalen Brunson sumó 32 puntos, pero la remontada quedó frustrada tras el empate 79-79 y la última canasta de Wembanyama.",
-        "portada": "93-91",
-        "visual_subject": "Victor Wembanyama",
-        "personas": [
-          "Victor Wembanyama",
-          "Jalen Brunson",
-          "Karl-Anthony Towns"
-        ],
-        "clubes": [
-          "San Antonio Spurs",
-          "New York Knicks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "New York"
-        ]
-      }
-    },
     "e5801d560b3d9fc9f23a2656": {
       "at": 1798239324,
       "provider": "groq",
@@ -5270,6 +5246,15 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "3357c3f5c13da95b6e684dc2": {
+      "at": 1798497851,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "El Al Ahly supera a River y Boca",
+        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Lo eligieron los hinchas de todo el mundo, imponiéndose ante 15 equipos más. La noticia la dio Olé Argentina."
       }
     }
   }
