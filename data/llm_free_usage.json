@@ -53,8 +53,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 9,
+      "attempts": 35,
+      "success": 10,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -65,7 +65,8 @@
         2103,
         1972,
         1760,
-        1908
+        1908,
+        702
       ],
       "quality": [
         100,
@@ -76,7 +77,8 @@
         100,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 23,
       "last_error": "content_rejected",
@@ -147,7 +149,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -185,6 +186,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -378,28 +380,6 @@
     }
   },
   "cache": {
-    "535cd4b27a3875e9e3780d0c": {
-      "at": 1798156909,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca Juniors ganó 16.280.000 dólares",
-        "caption": "La Conmebol informó que Boca Juniors obtuvo 13.350.000 dólares por la Copa Sudamericana. El club sumó 16.280.000 dólares entre ambas competencias. También recibirá 3.000.000 dólares adicionales por su clasificación a la Libertadores 2027.",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Atlético Mineiro"
-        ],
-        "competicion": [
-          "Copa Sudamericana",
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
     "434f03ca3ad625b02b99b014": {
       "at": 1798157627,
       "provider": "cloudflare",
@@ -5223,6 +5203,33 @@
           "Primera División"
         ],
         "ciudad": []
+      }
+    },
+    "7b81be3500735d7b5f58f122": {
+      "at": 1798469848,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          60,
+          55,
+          10,
+          70,
+          65,
+          80,
+          5,
+          30
+        ],
+        "titular": [
+          65,
+          60,
+          10,
+          75,
+          70,
+          80,
+          5,
+          35
+        ]
       }
     }
   }
