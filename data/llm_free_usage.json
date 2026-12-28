@@ -47,7 +47,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 7,
       "failures": 2,
       "latencies_ms": [
@@ -68,13 +68,13 @@
         100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         932,
@@ -82,11 +82,13 @@
         7300,
         1332,
         1078,
-        1339
+        1339,
+        960
       ],
       "quality": [
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -135,7 +137,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -171,6 +172,7 @@
         "rej",
         "rej",
         "err",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -180,7 +182,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -219,7 +220,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -366,28 +368,6 @@
     }
   },
   "cache": {
-    "49d149157cf7e7d9c43b7e6d": {
-      "at": 1798143146,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Abel Ferreira estrenó kartcross del Palmeiras en Portugal",
-        "caption": "Abel Ferreira, técnico del Palmeiras, condujo un kartcross pintado con los colores del club en Lousada durante sus vacaciones navideñas. El exjugador brasileño lo hizo justo después de levantar la Libertadores, mostrando su pasión por la velocidad. La acción generó opiniones divididas entre la hinchada: algunos la celebran como muestra de orgullo, mientras que otros la critican por distraer al plantel. (Olé Argentina)",
-        "visual_subject": "Abel Ferreira",
-        "personas": [
-          "Abel Ferreira"
-        ],
-        "clubes": [
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": [
-          "Lousada"
-        ]
-      }
-    },
     "1b1246ff17f156611c29590f": {
       "at": 1798144806,
       "provider": "groq",
@@ -5201,6 +5181,29 @@
           "Liverpool",
           "Manchester"
         ]
+      }
+    },
+    "496410fea0128623e327ed70": {
+      "at": 1798464712,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal descarta vender a Myles Lewis-Skelly en el mercado invernal",
+        "caption": "Fabrizio Romano confirmó que el club no planea transferir al mediocampista pese a quedar fuera de las últimas convocatorias de Mikel Arteta. El entrenador justificó la ausencia del jugador por una decisión técnica ante la limitación de cupos en el plantel.",
+        "cover": "No se vende",
+        "visual_subject": "Myles Lewis-Skelly",
+        "personas": [
+          "Myles Lewis-Skelly",
+          "Mikel Arteta",
+          "Fabrizio Romano",
+          "Ian Wright"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
       }
     }
   }
