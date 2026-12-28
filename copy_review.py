@@ -16,6 +16,7 @@ import requests
 import copy_lint
 import editor_approval
 import free_llm
+import named_people
 
 MAX_PER_RUN = 3
 _calls = 0
@@ -24,7 +25,7 @@ PROMPT = (
     "Eres corrector de un medio de fútbol para hinchas argentinos y chilenos. Recibes la FUENTE y un BORRADOR en español. "
     "Corrige solo cómo está escrito el borrador para que lo entienda y lo diga un hincha. Responde SOLO JSON con headline y caption.\n"
     "Busca: palabras que no existen en español ('burlear'), traducciones literales del inglés, frases sin sentido, "
-    "artículos o preposiciones que faltan y nombres repetidos sin necesidad. Compara cada frase con la fuente: si la traducción cambió el sentido, corrígela.\n"
+    "artículos o preposiciones que faltan y nombres repetidos sin necesidad. No cambies lo que el borrador afirma: si dice que un club NO vende a alguien, tu versión también.\n"
     "Modismos: the basics = lo básico (nunca 'los básicos'); bury chances = meter los goles que hay que meter; miss a sitter = errar un gol hecho; "
     "drop points = dejar puntos en el camino; hit out at = criticar; slam = criticar con dureza; snub = dejar afuera; eye a player = seguir a un jugador; "
     "green light = visto bueno; cause problems = complicar al rival; go through the motions = jugar sin ganas; pariah = marginado.\n"
@@ -44,8 +45,30 @@ def _names(text):
     return {copy_lint._plain(w) for w in re.findall(r"(?<![.!?:¿¡\"“] )(?<!^)\b[A-ZÁÉÍÓÚÑ][\wáéíóúñ'’-]{2,}", text)}
 
 
+# Turning one of these around, or adding it, changes the news and not the Spanish.
+_FACTS = {"vender": r"vend(?!aj)\w+|ventas?", "renovar": r"renov\w+|renueva\w*", "echar": r"despid\w+|despedid[oa]|echa(?:n|r|ron)?|echo",
+          "lesion": r"lesion\w*", "retiro": r"se retira\w*|retiro", "sancion": r"sancion\w*|suspend\w*",
+          "fichar": r"fich\w+", "anular": r"anul\w+", "ganar": r"gan(?:o|a|aron|an)|vencio", "perder": r"perd\w+|pierde\w*"}
+_ONLY_IF_PRESENT = {"fichar", "ganar", "perder", "anular"}
+_DENIAL = r"\b(?:no|nunca|jamas|sin|tampoco|descart\w*|rechaz\w*|nieg\w*|nego|evita\w*)(?: \w+){0,3} $"
+
+
+def _stances(text):
+    plain = " ".join(re.findall(r"\w+|[.;,]", copy_lint._plain(text)))
+    found = {}
+    for fact, pattern in _FACTS.items():
+        for match in re.finditer(rf"\b(?:{pattern})\b", plain):
+            found.setdefault(fact, set()).add(not re.search(_DENIAL, plain[:match.start()]))
+    return found
+
+
+def meaning_changed(before, after):
+    old, new = _stances(before), _stances(after)
+    return any(stances - old.get(fact, set()) and (fact in old or fact not in _ONLY_IF_PRESENT) for fact, stances in new.items())
+
+
 def _source(item):
-    return " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))
+    return " ".join(str(item.get(k) or "") for k in ("title", "description", "article_context")) + " " + named_people.link_words(item)
 
 
 def _check(raw, item):
@@ -61,6 +84,8 @@ def _check(raw, item):
         raise ValueError("new_number")
     if any(name not in known for name in _names(after)):
         raise ValueError("new_name")
+    if meaning_changed(item["headline"], result["headline"]) or meaning_changed(before, after):
+        raise ValueError("meaning_changed")
     if len(after) < len(before) * .5 or len(after) > len(before) * 1.6:
         raise ValueError("rewritten")
     return {"headline": result["headline"], "caption": result["caption"], "cover_text": result["cover_text"]}

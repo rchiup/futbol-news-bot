@@ -193,6 +193,9 @@ def copy_error(item):
                                          ("se pierde la temporada", r"resto de la temporada|out for the season")):
                     if marker in claim and not re.search(evidence, source):
                         return "unsupported_injury_severity"
+    from named_people import hidden_protagonist
+    if hidden_protagonist(item):
+        return "hidden_protagonist"
     return key_facts.error(item)
 
 
@@ -288,6 +291,14 @@ def certainty_error(item):
     if (re.search(refusal,headline) and re.search(door,body+" "+raw)
             and not re.search(r"\b(?:salvo|a menos|podria|aceptaria|escucharia|si (?:llega|recibe|aparece))\b",headline)):
         return "open_sale_as_refusal"
+    # "Reaches decision on selling X" hides which one. The article says the coach wants him to stay.
+    keeps=(r"\b(?:wants? (?:him|her) (?:around|to stay)|wants? to keep (?:him|her)|not for sale|no (?:plans?|intention) (?:to sell|of selling)|"
+           r"(?:don t|doesn t|do not|does not|won t|will not) (?:plan to |want to |intend to )?sell)\b")
+    sale=r"\b(?:vende|vender|vendera|venderan|venta|vendio)\b"
+    if (re.search(r"\b(?:decision|verdict|mind|stance)\b.{0,60}\bsell",source) and re.search(keeps,raw)
+            and not re.search(r"\b(?:willing|ready|prepared|happy) to sell\b",raw) and re.search(sale,headline)
+            and not re.search(r"\b(?:no|descart\w*|rechaz\w*|nieg\w*|se opone)\b(?: \w+){0,4} "+sale[2:],headline)):
+        return "sale_against_source"
     # "United venderá a Amad si llega oferta" over a caption that says "podría vender".
     move=r"\b(?:vendera|cedera|fichara|comprara|dejara|se ira|renovara)\b"
     if (re.search(move,headline) and not re.search(r"\bno (?:lo |la |se )?"+move[2:],headline)
