@@ -91,8 +91,8 @@
       "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 14,
-      "success": 7,
+      "attempts": 15,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         932,
@@ -101,7 +101,8 @@
         1332,
         1078,
         1339,
-        960
+        960,
+        2165
       ],
       "quality": [
         100,
@@ -110,7 +111,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 7,
       "last_error": "content_rejected"
@@ -150,7 +152,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -201,7 +203,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "err",
@@ -239,7 +240,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -386,25 +388,6 @@
     }
   },
   "cache": {
-    "c300249f542d569d1f3d5c32": {
-      "at": 1798157638,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius podría dejar el Real Madrid",
-        "caption": "Vinicius Junior es objetivo del Arsenal, que volvería a ofrecer por el brasileño. El Real Madrid evaluaría propuestas que beneficien a todas las partes. El mercado de enero podría tener al brasileño como una de las bombas.",
-        "visual_subject": "Vinicius Junior",
-        "personas": [
-          "Vinicius Junior"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "0e75f11a60f32ef85aaea6d1": {
       "at": 1798157641,
       "provider": "groq",
@@ -5250,6 +5233,26 @@
         ],
         "competicion": null,
         "ciudad": null
+      }
+    },
+    "dd04f35f7b82ee97aa847c77": {
+      "at": 1798474068,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Desmienten rumores sobre el supuesto traspaso de Vinícius Júnior a Barcelona",
+        "caption": "La prensa catalana instaló la versión de que Vinícius Júnior habría sido ofrecido al Barcelona, pero la información carece de sustento real. El extremo brasileño mantiene contrato vigente con Real Madrid y no existen negociaciones formales entre los clubes rivales.",
+        "cover": "Desmienten rumores",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Barcelona"
+        ],
+        "competicion": "La Liga",
+        "ciudad": "Madrid"
       }
     }
   }
