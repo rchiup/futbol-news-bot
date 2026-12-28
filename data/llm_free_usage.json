@@ -73,9 +73,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 19,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1384,
         1158,
@@ -120,7 +120,7 @@
       ],
       "rejections": 36,
       "last_error": "http_429",
-      "blocked_until_utc": 1798494453
+      "blocked_until_utc": 1798495237
     },
     "gemini": {
       "attempts": 20,
@@ -153,8 +153,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 16,
-      "success": 10,
+      "attempts": 18,
+      "success": 12,
       "failures": 2,
       "latencies_ms": [
         154848,
@@ -166,7 +166,9 @@
         90002,
         14946,
         10403,
-        498014
+        498014,
+        42102,
+        96305
       ],
       "quality": [
         70,
@@ -178,6 +180,8 @@
         100,
         100,
         85,
+        100,
+        100,
         100
       ],
       "rejections": 4,
@@ -209,7 +213,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -248,10 +251,11 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798494453
+      "consecutive_errors": 2,
+      "open_until_utc": 1798495237
     },
     "gemini": {
       "recent": [
@@ -347,8 +351,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
         "err",
         "err",
         "err",
@@ -386,6 +388,8 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -441,53 +445,6 @@
     }
   },
   "cache": {
-    "1140b974934bc1652349d628": {
-      "at": 1798210148,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Detienen a Mario Nadalich y reaviva la lucha por el Libertadores",
-        "caption": "Mario Nadalich, jefe de Los Dueños de Avellaneda, fue detenido por robo y privación ilegítima de la libertad. El arresto reabre la pulseada interna por el control del Libertadores de América entre facciones de la barra. La medida podría limitar la presencia de la hinchada en la competición y avivar tensiones con la directiva del club.",
-        "visual_subject": "Mario Nadalich",
-        "personas": [
-          "Mario Nadalich"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [
-          "Libertadores de América"
-        ],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
-    "2985e305c014bda5e7201d66": {
-      "at": 1798214744,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina confirmada en el Mundial femenino 2027 en Brasil",
-        "caption": "Argentina ya está confirmada para el Mundial femenino 2027, que se jugará del 24 de junio al 25 de julio en Brasil. El certamen reunirá a 32 selecciones, divididas en ocho grupos, y los dos primeros de cada zona avanzarán a octavos de final en el estadio Maracaná.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial femenino 2027"
-        ],
-        "ciudad": [
-          "Brasilia",
-          "Belo Horizonte",
-          "Fortaleza",
-          "Porto Alegre",
-          "San Pablo",
-          "Salvador",
-          "Recife",
-          "Rio de Janeiro"
-        ]
-      }
-    },
     "ada4aa05fbfe93466f10fe01": {
       "at": 1798216668,
       "provider": "groq",
@@ -5283,6 +5240,37 @@
           "Six Kings Slam"
         ],
         "ciudad": []
+      }
+    },
+    "b2281b5f347f2a09f7622fd2": {
+      "at": 1798495039,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Candela Francisco fue 15ª con 7,5 puntos en el Mundial de rápidas",
+        "caption": "Candela Francisco, ajedrecista argentina, finalizó 15ª con 7,5 puntos tras 11 rondas en el Mundial de rápidas de Estambul. Mejoró ampliamente su actuación de 2025 y este martes arranca en el Mundial de Blitz.",
+        "cover": "7,5 puntos",
+        "visual_subject": "Candela Francisco",
+        "personas": [
+          "Candela Francisco"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de rápidas de Estambul",
+          "Mundial de Blitz"
+        ],
+        "ciudad": [
+          "Estambul"
+        ]
+      }
+    },
+    "43599c2ded542c4d7e36cc02": {
+      "at": 1798495140,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca Juniors avanza en el fichaje de Mateo Del Blanco",
+        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que las conversaciones están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027."
       }
     }
   }
