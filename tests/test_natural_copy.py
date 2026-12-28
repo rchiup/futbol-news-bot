@@ -25,6 +25,7 @@ class QuestionTests(unittest.TestCase):
             (AMAD, "¿Lo venderías o se queda?"),
             ("El United escucharía ofertas por Amad Diallo, que casi no juega", "¿Lo venderías o se queda?"),
             ("Liverpool descarta vender a Gravenberch en enero", "¿Hacen bien o lo venderías?"),
+            ("Romano dice que United no vende a Amad Diallo, pero PSG llama", "¿Hacen bien o lo venderías?"),
             ("Boca rechaza oferta de Tigres por Merentiel", "¿Hacen bien o lo venderías?"),
             ("Racing vendió a Maravilla Martínez", "¿Buen negocio o lo regalaron?"),
             ("Liverpool puede fichar a Yankuba Minteh", "¿Lo traerías o ni regalado?"),
@@ -78,9 +79,15 @@ class QuestionTests(unittest.TestCase):
 
 class HeadlineTests(unittest.TestCase):
     def test_batacazo_is_a_result(self):
-        self.assertEqual(copy_lint.lint_error(AMAD, CAPTION, SOURCE), "unsupported_batacazo")
+        self.assertEqual(copy_lint.hype_error(AMAD, CAPTION, SOURCE), "unsupported_batacazo")
         self.assertEqual(copy_lint.lint_error("Batacazo de Riestra: le ganó 2-1 a Racing", "Riestra ganó 2-1.",
                                               "Riestra stunned Racing 2-1"), "")
+
+    def test_translated_headline_goes_back(self):
+        self.assertEqual(copy_lint.lint_error("Liverpool recibe respuesta de Barcelona a su oferta por Alejandro Balde",
+                                              "Barcelona pide 30 millones.", ""), "translated_phrase")
+        self.assertEqual(copy_lint.lint_error("Barcelona le pide 30 millones al Liverpool por Balde",
+                                              "Barcelona pide 30 millones.", ""), "")
 
     def test_blow_needs_a_victim(self):
         self.assertEqual(copy_lint.lint_error("Golpe durísimo de Arsenal: aprueba fichaje de Nusa", "Arsenal aprobó el fichaje.",

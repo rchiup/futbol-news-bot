@@ -51,6 +51,9 @@ VOCABULARY = (
 # Lowercase only: media names such as "The Athletic" are legitimate attributions.
 ENGLISH = re.compile(r"\b(?:the|and|with|against|after|before|manager|head coach|striker|goalkeeper|sacked|"
                      r"transfer window|stoppage time|own goal|shoot-?out|booking|equaliser|equalizer)\b")
+# Calques seen in real drafts that no fan would say. Headline only, kept short on purpose.
+TRANSLATED = re.compile(r"\b(?:recibe(?:n)? respuesta|bajo presi[oó]n de .{2,40} por|infructuos[oa]s?|top (?:four|six)|error grosero|"
+                        r"advierte (?:batacazo|bombazo|papel[oó]n))\b", re.I)
 UNNAMED = re.compile(
     r"^(?:el |la |un |una )?(?:ex(?:-| )?(?:xeneize|millonario|jugador|futbolista|delantero|arquero|dt|entrenador|crack|figura)"
     r"|exjugador|exfutbolista|un exjugador|el delantero|el arquero|el defensor|el volante|el dt|el entrenador|el t[eé]cnico|el crack|la figura)\b",
@@ -162,4 +165,6 @@ def lint_error(headline: str, caption: str, source: str = "", people=()) -> str:
         return "caption_cut_mid_phrase"
     if len(ENGLISH.findall(headline)) >= 1 or len(ENGLISH.findall(caption)) >= 2:
         return "english_leftover"
+    if TRANSLATED.search(headline):
+        return "translated_phrase"
     return hype_error(headline, caption, source)

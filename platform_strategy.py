@@ -134,7 +134,7 @@ def youtube_title(item):
 # Two short sides joined by "o" become the vote panel (graphics.debate_options).
 _CLUB_OR_NAME = r"(?-i:[A-ZÁÉÍÓÚÑ])\w*"
 MARKET_QUESTIONS = (
-    (r"(?:descarta|rechaza|se niega a|no (?:quiere|piensa|va a)|no)\b.{0,25}\b(?:vender\w* a|ceder a|ofertas? (?:de|por))", "¿Hacen bien o lo venderías?"),
+    (r"(?:descarta|rechaza|se niega a|no (?:quiere|piensa|va a)|no)\b.{0,25}\b(?:vend\w* a|ceder a|ofertas? (?:de|por))", "¿Hacen bien o lo venderías?"),
     (r"pide \S+ (?:millones|M)\b", "¿Lo vale o están locos?"),
     (r"(?:vendi[oó]|vende) a(?:l)? (?:su |" + _CLUB_OR_NAME + r")", "¿Buen negocio o lo regalaron?"),
     (r"(?:vender|vender[aá]|vender[ií]a) a(?:l)? (?:su |" + _CLUB_OR_NAME + r")|escucha(?:r[aá]|r[ií]a)? ofertas", "¿Lo venderías o se queda?"),
