@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 42,
-      "success": 22,
+      "attempts": 43,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -27,7 +27,8 @@
         4618,
         4546,
         3970,
-        4711
+        4711,
+        2541
       ],
       "quality": [
         100,
@@ -51,7 +52,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 20,
       "last_error": "content_rejected"
@@ -152,7 +154,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -248,7 +250,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -287,6 +288,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -388,26 +390,6 @@
     }
   },
   "cache": {
-    "0e75f11a60f32ef85aaea6d1": {
-      "at": 1798157641,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Richarlison abandona el Tottenham y se vuelve compañero de Salah",
-        "caption": "Richarlison, quien estuvo cuatro meses sin minutos en el primer equipo del Tottenham, pidió al entrenador su salida y cerró su fichaje por el Liverpool. El delantero brasileño pasará a compartir la cancha con Mohamed Salah, lo que reaviva su carrera y genera polémica entre la hinchada del Tottenham por la gestión del plantel. Según Olé Argentina, el traspaso se concreta tras la falta de oportunidades y el jugador busca recuperar protagonismo en la Premier League.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "cd3fbf7f45ac5e93937173af": {
       "at": 1798157644,
       "provider": "cloudflare",
@@ -5253,6 +5235,29 @@
         ],
         "competicion": "La Liga",
         "ciudad": "Madrid"
+      }
+    },
+    "d1ce444a95d5493eb5a0f2e4": {
+      "at": 1798476849,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tres argentinos nominados a Globe Soccer Awards",
+        "caption": "La gala se lleva a cabo desde Dubái. Mirá los ganadores de la Liga de España 2025/26.",
+        "cover": "Globe Soccer",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Liga de España",
+          "Globe Soccer Awards"
+        ],
+        "ciudad": [
+          "Dubái"
+        ]
       }
     }
   }
