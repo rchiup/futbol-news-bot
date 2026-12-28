@@ -279,4 +279,19 @@ def certainty_error(item):
         return "unconfirmed_lineup_as_fact"
     if re.search(r"\b(?:last summer|last season|last year|el verano pasado|la temporada pasada|el ano pasado)\b",raw) and re.search(r"\b(?:ficha por|se va a|deja .{1,45} y se va|acaba de fichar)\b",headline) and not re.search(r"\b(?:pasad[oa]|recuerda|analiza|recordo|balance|tras su salida)\b",headline):
         return "historical_transfer_as_current"
+    if re.search(r"\bgoal (?:stood|stands|was allowed to stand|should stand)\b",source) and re.search(r"\banul\w*",headline+" "+body) and not re.search(r"\bno (?:lo |se |le |fue |debio )?(?:ser )?anul\w*",headline+" "+body):
+        return "valid_goal_as_disallowed"
+    # The opposite slip: "no vende" when the story says a good offer would change that.
+    refusal=r"\b(?:no (?:lo |la )?(?:vende|vendera|quiere vender|piensa vender)|descarta vender|rechaza vender|se niega a vender)\b"
+    door=(r"\b(?:(?:podria|podrian) (?:venderl[oa]|vender|aceptar)|aceptaria|escucharia ofertas|si (?:llega|recibe|aparece) una (?:buena |gran )?(?:propuesta|oferta))\b"
+          r"|\bif (?:a|an) (?:good|important|big|suitable|acceptable) (?:proposal|offer|bid)\b")
+    if (re.search(refusal,headline) and re.search(door,body+" "+raw)
+            and not re.search(r"\b(?:salvo|a menos|podria|aceptaria|escucharia|si (?:llega|recibe|aparece))\b",headline)):
+        return "open_sale_as_refusal"
+    # "United venderá a Amad si llega oferta" over a caption that says "podría vender".
+    move=r"\b(?:vendera|cedera|fichara|comprara|dejara|se ira|renovara)\b"
+    if (re.search(move,headline) and not re.search(r"\bno (?:lo |la |se )?"+move[2:],headline)
+            and not re.search(r"\b(?:segun|podria|asegura|afirma|promete)\b",headline)
+            and re.search(r"\b(?:podria|estaria dispuest[oa]|esta dispuest[oa]|evalua|consideraria|si (?:llega|recibe|aparece))\b",headline+" "+body)):
+        return "possible_transfer_as_fact"
     return ""
