@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 11,
+      "attempts": 25,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -16,7 +16,8 @@
         2106,
         6440,
         3950,
-        2520
+        2520,
+        7445
       ],
       "quality": [
         100,
@@ -29,6 +30,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 13,
@@ -198,7 +200,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -237,6 +238,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -338,32 +340,6 @@
     }
   },
   "cache": {
-    "c32307ea92b719bc58fb9463": {
-      "at": 1798107802,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Real Madrid bloquea salida de Eder Militao a Manchester United",
-        "caption": "Real Madrid confirmó que Eder Militao seguirá en el club a pesar del interés del Manchester United. Los Red Devils, últimos en la Premier con 11 puntos en 16 partidos, ven al brasileño como solución defensiva. Militao, que solo sumó 238 minutos en cinco encuentros por lesiones, es considerado por el madridista como uno de sus mejores defensores. Según Fabrizio Romano, el club blanco cerró la puerta a cualquier salida en la ventana de enero, pese a rumores de una oferta de £50 millones.",
-        "visual_subject": "Eder Militao",
-        "personas": [
-          "Eder Militao",
-          "Fabrizio Romano",
-          "Mauricio Pochettino",
-          "Jose Mourinho",
-          "Eduardo Burgos"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Manchester United",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1ab0feb2b14a6498d6866ba6": {
       "at": 1798120341,
       "provider": "openrouter",
@@ -5116,6 +5092,33 @@
           "San Lorenzo"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "324b8c581793cef5d23b2a1b": {
+      "at": 1798455708,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fulham tiene cuatro jugadores en el once peor de la Premier",
+        "caption": "Fulham es el equipo con más representantes en el once peor de la Premier League, con David Affungruber, Calvin Bassey, Macaulay Zepa y Rodrigo Muniz. Duos de Leeds, Everton y Coventry también figuran en la lista. Según los ratings de WhoScored, estos jugadores tuvieron un desempeño pobre en la jornada 17.",
+        "cover": "Once peor",
+        "visual_subject": "",
+        "personas": [
+          "David Affungruber",
+          "Calvin Bassey",
+          "Macaulay Zepa",
+          "Rodrigo Muniz"
+        ],
+        "clubes": [
+          "Fulham",
+          "Leeds",
+          "Everton",
+          "Coventry"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
