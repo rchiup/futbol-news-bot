@@ -1,201 +1,55 @@
 {
-  "date_utc": "2026-12-27",
+  "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 33,
+      "attempts": 2,
+      "success": 0,
       "failures": 0,
-      "latencies_ms": [
-        2817,
-        2051,
-        2185,
-        2747,
-        4248,
-        3414,
-        3228,
-        3119,
-        2967,
-        2804,
-        3479,
-        2818,
-        3522,
-        13466,
-        3447,
-        4254,
-        3825,
-        8425,
-        3124,
-        5519,
-        2258,
-        3698,
-        2332,
-        2401,
-        4498,
-        5136,
-        3909,
-        3735,
-        3629,
-        3683
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        85
-      ],
-      "rejections": 27,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 11,
-      "failures": 0,
-      "latencies_ms": [
-        897,
-        871,
-        998,
-        914,
-        9814,
-        2582,
-        1062,
-        949,
-        2845,
-        909,
-        842
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 9,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 16,
-      "failures": 0,
+      "attempts": 3,
+      "success": 1,
+      "failures": 1,
       "latencies_ms": [
-        1877,
-        1709,
-        1623,
-        1138,
-        869,
-        1615,
-        1767,
-        1668,
-        1912,
-        1292,
-        2119,
-        1508,
-        2071,
-        1441,
-        1568,
-        1663
+        1384
       ],
       "quality": [
-        100,
-        100,
-        100,
-        70,
-        70,
-        100,
-        70,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
         100
       ],
-      "rejections": 22,
+      "rejections": 1,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798417152
+    },
+    "gemini": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 0,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
       "last_error": "content_rejected"
     },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798358559
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
-    },
     "openrouter": {
-      "attempts": 14,
-      "success": 4,
-      "failures": 4,
+      "attempts": 1,
+      "success": 1,
+      "failures": 0,
       "latencies_ms": [
-        174015,
-        108387,
-        198761,
-        148809
+        154848
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100
+        70
       ],
-      "rejections": 6,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
         "ok",
         "rej",
         "rej",
@@ -232,14 +86,16 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798417152
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -278,7 +134,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -286,8 +143,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -324,14 +179,15 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "err",
         "ok",
@@ -370,7 +226,8 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -423,48 +280,6 @@
     }
   },
   "cache": {
-    "d1377d25f539f9b8258f7920": {
-      "at": 1798080097,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ferrari denuncia desinformación tras su paso de Central a River",
-        "caption": "Ferrari afirmó que hubo desinformación que le dolió y que se dijeron pavadas tras su salida de Central y su llegada a River para trabajar con Ponzio. El ex futbolista dejó su cargo de coordinador de las divisiones inferiores del Canalla para sumarse al cuerpo técnico del León. El anuncio reaviva la discusión entre ambas hinchadas sobre su gestión en la cantera.",
-        "visual_subject": "Ferrari",
-        "personas": [
-          "Ferrari"
-        ],
-        "clubes": [
-          "Central",
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "494381f1f397fe8ab178563f": {
-      "at": 1798081577,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Platense reincorpora a la dupla técnica Orsi y Gómez",
-        "caption": "Favio Orsi y Sergio Gómez vuelven a dirigir a Platense tras la salida del \"Calamar\" Martín Palermo. La dupla, que conquistó el histórico Torneo Apertura 2025, asume el desafío de la temporada 2027 y la Copa Libertadores. El club confía en que su experiencia devuelva la competitividad que se perdió con la marcha del ex DT.",
-        "visual_subject": "Favio Orsi",
-        "personas": [
-          "Favio Orsi",
-          "Sergio Gómez"
-        ],
-        "clubes": [
-          "Platense"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Torneo Apertura 2025",
-          "temporada 2027"
-        ],
-        "ciudad": ""
-      }
-    },
     "035412642fa3e1ec22d40115": {
       "at": 1798084241,
       "provider": "groq",
@@ -5214,6 +5029,49 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "1814210d12f342f540ad5239": {
+      "at": 1798417027,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Palmeiras cierra refuerzo millonario para la Recopa",
+        "caption": "Palmeiras confirmó la llegada de un refuerzo millonario de cara a la Recopa. El fichaje, sin revelar nombre, llega mientras Abel Ferreira prepara al plantel para los partidos finales del 18 y 25 de febrero.",
+        "cover": "Refuerzo millonario",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Palmeiras",
+          "Boca"
+        ],
+        "competicion": [
+          "Recopa"
+        ],
+        "ciudad": []
+      }
+    },
+    "a0b6edd27aa1884f6cbf2bfb": {
+      "at": 1798417187,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Franco Mastantuono tiene conflicto con Paolo Vanoli y podría cambiar de club",
+        "caption": "Franco Mastantuono choca con Paolo Vanoli en Fiorentina y Real Madrid observa, según Sky Sport. El préstamo en Fiorentina buscaba continuidad tras su falta de minutos en Valdebebas, pero Vanoli le exige más trabajo defensivo y sin pelota. Mastantuono busca protagonismo y Vanoli prioriza el compromiso colectivo; ninguna de las partes consigue lo que busca y el argentino podría cambiar de club.",
+        "cover": "Choca con Vanoli",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Franco Mastantuono",
+          "Paolo Vanoli"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Real Madrid"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Florencia"
+        ]
       }
     }
   }
