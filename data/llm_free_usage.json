@@ -2,8 +2,8 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 25,
+      "attempts": 51,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3723,
@@ -30,7 +30,8 @@
         4711,
         2541,
         3923,
-        3452
+        3452,
+        3625
       ],
       "quality": [
         100,
@@ -55,6 +56,7 @@
         85,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -176,7 +178,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -274,7 +276,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -311,7 +312,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -412,55 +414,6 @@
     }
   },
   "cache": {
-    "80206c34dd6548fc38dcf700": {
-      "at": 1798176154,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papélón de Manchester United: sin estrategia mientras Forest avanza",
-        "caption": "Manchester United sigue sin una estrategia de fichajes, gastó £155 m en mediocampo y dejó pasar a Elliot Anderson por £15 m, mientras el City Ground reforzó su plantel con talento barato. Forest, bajo Oliver Glasner, compró a Anderson, lo vendió a Manchester City por £100 m y sumó a Xaver Schlager sin costo, consolidando una política de valor que United aún no imita. El conjunto de Old Trafford está en zona de descenso a Navidad, con la presión sobre Christopher Vivell para corregir la falta de refuerzos en defensa y ataque. El contraste alimenta la bronca de la hinchada, que exige a United adoptar la misma agilidad y rigor que ha llevado a Forest a la Europa League.",
-        "visual_subject": "",
-        "personas": [
-          "Elliot Anderson",
-          "Vítor Pereira",
-          "Oliver Glasner",
-          "Michael Carrick",
-          "Jason Wilcox",
-          "Christopher Vivell",
-          "George Syrianos",
-          "Liam Delap",
-          "Mahamadou Nagida",
-          "Mohamed Sima"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest",
-          "Newcastle United",
-          "Manchester City",
-          "Crystal Palace",
-          "Chelsea",
-          "Aston Villa",
-          "Leeds United",
-          "Brighton & Hove Albion",
-          "RB Leipzig",
-          "Al-Nassr",
-          "Rennes"
-        ],
-        "competicion": [
-          "Premier League",
-          "Europa League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Nottingham",
-          "Newcastle",
-          "Manchester",
-          "Leipzig",
-          "Riyadh",
-          "Rennes"
-        ]
-      }
-    },
     "05e76a544d9dc3004006fa74": {
       "at": 1798176155,
       "provider": "gemini",
@@ -5295,6 +5248,31 @@
           "Estudiantes",
           "Vasco",
           "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "eaf344e52f6b70a359ff6c0e": {
+      "at": 1798488827,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool y Chelsea quieren a Carreras",
+        "caption": "Liverpool, Chelsea y Roma están interesados en el lateral izquierdo del Real Madrid, Alvaro Carreras. El jugador de 23 años es objetivo de varios clubes para el mercado de pases. AC Milan y Atletico Madrid también siguen al extremo derecho de Manchester United, Amad Diallo.",
+        "cover": "Carreras",
+        "visual_subject": "Alvaro Carreras",
+        "personas": [
+          "Alvaro Carreras",
+          "Amad Diallo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Real Madrid",
+          "Manchester United",
+          "AC Milan",
+          "Atletico Madrid"
         ],
         "competicion": [],
         "ciudad": []
