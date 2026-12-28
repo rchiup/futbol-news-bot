@@ -2,11 +2,10 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
-      "success": 31,
+      "attempts": 60,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        1390,
         720,
         3419,
         3991,
@@ -35,11 +34,11 @@
         4029,
         5072,
         5222,
-        3626
+        3626,
+        3411
       ],
       "quality": [
         70,
-        70,
         100,
         100,
         85,
@@ -67,14 +66,15 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 28,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 63,
-      "success": 21,
+      "attempts": 66,
+      "success": 24,
       "failures": 6,
       "latencies_ms": [
         1384,
@@ -97,7 +97,10 @@
         1404,
         1140,
         651,
-        1441
+        1441,
+        1441,
+        1264,
+        885
       ],
       "quality": [
         100,
@@ -112,6 +115,9 @@
         70,
         100,
         70,
+        100,
+        100,
+        100,
         100,
         100,
         100,
@@ -221,9 +227,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -259,6 +262,9 @@
         "err",
         "err",
         "err",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -316,7 +322,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -352,7 +357,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -453,90 +459,6 @@
     }
   },
   "cache": {
-    "7db6bca24f4af0f7c64e0af2": {
-      "at": 1798243632,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Hazard afirma que no le faltó nada a Cristiano Ronaldo",
-        "caption": "Eden Hazard declaró que en sus mejores años no le faltó nada a Cristiano Ronaldo. Según Olé Argentina, la frase encendió el debate con Lionel Messi, quien también fue mencionado en la comparación.",
-        "cover": "No le faltó nada",
-        "visual_subject": "Eden Hazard",
-        "personas": [
-          "Eden Hazard",
-          "Cristiano Ronaldo",
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "66103f7a5356aaf7bebfce9d": {
-      "at": 1798243904,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Zhizhen Zhang queda fuera del Abierto de Australia por error administrativo",
-        "caption": "El agente de Zhizhen Zhang olvidó inscribirlo en la etapa clasificatoria del primer Grand Slam de 2027. El tenista chino, medallista olímpico en París 2024, no podrá competir en el torneo que comienza el 17 de enero tras este descuido administrativo reportado por el periodista Zhang Bendou.",
-        "cover": "Zhizhen Zhang",
-        "visual_subject": "Zhizhen Zhang",
-        "personas": [
-          "Zhizhen Zhang",
-          "Zhang Bendou",
-          "Novak Djokovic"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia",
-          "ATP Tour",
-          "Juegos Olímpicos"
-        ],
-        "ciudad": [
-          "París"
-        ]
-      }
-    },
-    "476148b04c9156b50a99d013": {
-      "at": 1798245952,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barros Schelotto decidirá si incorpora a los retornos de cesiones",
-        "caption": "Barros Schelotto, nuevo DT de Racing, asumirá este lunes y evaluará a los jugadores que vuelven de cesiones. El futuro de varios de esos futbolistas sigue incierto, lo que genera dudas entre la hinchada.",
-        "cover": "Retornos de cesiones",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "fcd38026b17ed11269fb6ee6": {
-      "at": 1798250394,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "LeBron James supera a su hijo Bronny",
-        "caption": "LeBron James anotó 24 puntos y los 76ers derrotaron a los Lakers 126-104. Bronny James defendió a su padre en un cuarto período. LeBron James se convirtió en el primer padre en enfrentar a su hijo en un partido de la NBA.",
-        "cover": "126-104",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James",
-          "Bronny James"
-        ],
-        "clubes": [
-          "Philadelphia 76ers",
-          "Los Angeles Lakers"
-        ],
-        "competicion": "NBA",
-        "ciudad": "Los Angeles"
-      }
-    },
     "7cc9b3cee3cf984c0e6747de": {
       "at": 1798253443,
       "provider": "zai",
@@ -5259,6 +5181,73 @@
         "ciudad": [
           "Melbourne"
         ]
+      }
+    },
+    "8de80f8c633e4c6e08a3c0bc": {
+      "at": 1798500244,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Bombonera es uno de los estadios más icónicos",
+        "caption": "La Bombonera fue incluida por OneFootball entre los 11 estadios más icónicos del mundo. Es el único representante argentino de la lista, que incluye estadios como el Giuseppe Meazza y el Camp Nou. La elección se basa en la historia, tradición y ambiente de cada estadio.",
+        "cover": "La Bombonera",
+        "visual_subject": "La Bombonera",
+        "personas": [
+          "Carlos Tevez",
+          "Edwin Van der Sar",
+          "Patrice Evra",
+          "Gianluigi Buffon"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Inter",
+          "Milan",
+          "Manchester United",
+          "Barcelona",
+          "Flamengo",
+          "Fluminense"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "88d0bbde03e50b80a95a0c8b": {
+      "at": 1798500245,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ian Wright arremete contra los delanteros del Arsenal y exige fichaje",
+        "caption": "Ian Wright, exdelantero del Arsenal, denunció que la línea ofensiva del equipo ha sumado solo 15 goles y cinco asistencias en la campaña. Exigió que el club busque un delantero de referencia en el mercado de enero para cambiar la mentalidad y evitar que la delantera sea la peor de los campeones de este siglo.",
+        "cover": "Ian Wright fichaje",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "147f7d83bd19bc0c2f315022": {
+      "at": 1798500251,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodolfo Arruabarrena apunta a un lateral que competirá con Lautaro Blanco",
+        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca."
+      }
+    },
+    "59e502a0865230b5e26b1480": {
+      "at": 1798500256,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
+        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto."
       }
     }
   }
