@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,12 +59,12 @@
         100,
         100
       ],
-      "rejections": 20,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 11,
+      "attempts": 39,
+      "success": 12,
       "failures": 2,
       "latencies_ms": [
         1384,
@@ -77,7 +77,8 @@
         1760,
         1908,
         702,
-        1342
+        1342,
+        958
       ],
       "quality": [
         100,
@@ -90,14 +91,15 @@
         100,
         100,
         70,
-        100
+        100,
+        70
       ],
       "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798464412
     },
     "gemini": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 8,
       "failures": 0,
       "latencies_ms": [
@@ -120,7 +122,7 @@
         100,
         85
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "openrouter": {
@@ -158,11 +160,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -201,14 +202,14 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -247,7 +248,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -255,7 +257,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -293,7 +294,8 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -394,32 +396,6 @@
     }
   },
   "cache": {
-    "5c3d8093f014fa7fbbdfa5ed": {
-      "at": 1798157743,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Richarlison deja Tottenham por Trabzonspor",
-        "caption": "Richarlison se va del Tottenham al Trabzonspor turco por 8 millones de euros. El delantero brasileño firmará hasta 2029 y se unirá a Fabinho. Trabzonspor pagará en 12 plazos con bonificaciones condicionales.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Fabinho",
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Trabzonspor",
-          "Everton",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League",
-          "Superliga turca"
-        ],
-        "ciudad": []
-      }
-    },
     "0d73f12870b9a7f8044795fe": {
       "at": 1798158448,
       "provider": "cloudflare",
@@ -5267,6 +5243,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "31f66e57c567bdec64ded26f": {
+      "at": 1798480731,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          60,
+          55,
+          20,
+          80,
+          70,
+          90,
+          10,
+          30
+        ],
+        "titular": [
+          65,
+          60,
+          20,
+          78,
+          68,
+          88,
+          10,
+          35
+        ]
       }
     }
   }
