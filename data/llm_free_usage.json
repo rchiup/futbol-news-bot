@@ -2,7 +2,7 @@
   "date_utc": "2026-12-28",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 13,
       "failures": 0,
       "latencies_ms": [
@@ -35,24 +35,26 @@
         100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 17,
-      "success": 4,
+      "attempts": 18,
+      "success": 5,
       "failures": 1,
       "latencies_ms": [
         1384,
         1158,
         1774,
-        1259
+        1259,
+        2588
       ],
       "quality": [
         100,
         100,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 12,
       "last_error": "content_rejected",
@@ -106,11 +108,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -149,7 +150,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -203,7 +205,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -241,7 +242,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -342,26 +344,6 @@
     }
   },
   "cache": {
-    "066ba4112ea2d22b7db99f01": {
-      "at": 1798120921,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "boca hinchas ratifican con cifras su dominio en la final sudamericana",
-        "caption": "las cifras oficiales de hinchas de boca superan el promedio histórico en la final sudamericana. el relevamiento turístico de la alcaldía de barranquilla, según datos oficiales, muestra una masiva presencia. esto legitima la expectativa de un evento sin precedentes que marcará la historia del fútbol sudamericano",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Sudamericana"
-        ],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
     "64ddebf72474cff53e15f81a": {
       "at": 1798122318,
       "provider": "openrouter",
@@ -5121,6 +5103,30 @@
           "Crystal Palace",
           "Manchester City",
           "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a9ee5bb1b24f918b5c224773": {
+      "at": 1798456780,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Emery afirma que Garnacho quiere irse; Chelsea lo margina",
+        "caption": "El DT Unai Emery aseguró que está claro que Alejandro Garnacho quiere irse del Aston Villa. El club inglés rehúsa activar la cláusula de compra obligatoria de 425 millones de libras, y el Chelsea, dueño del pase, tampoco lo incluye en sus planes, según informó Clarín Deportes.",
+        "cover": "Cláusula 425 mln",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Unai Emery",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea"
         ],
         "competicion": [
           "Premier League"
