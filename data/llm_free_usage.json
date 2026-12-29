@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 54,
-      "success": 26,
+      "attempts": 55,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -31,7 +31,8 @@
         7987,
         5851,
         5031,
-        3359
+        3359,
+        4969
       ],
       "quality": [
         100,
@@ -59,6 +60,7 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 28,
@@ -134,9 +136,9 @@
       "blocked_until_utc": 1798563166
     },
     "openrouter": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 9,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         70375,
         49130,
@@ -161,7 +163,7 @@
       ],
       "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1798562747
+      "blocked_until_utc": 1798563210
     }
   },
   "last_success": "cloudflare",
@@ -260,7 +262,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -299,6 +300,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -306,7 +308,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -345,10 +346,11 @@
         "rej",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798562747
+      "consecutive_errors": 2,
+      "open_until_utc": 1798563210
     },
     "nvidia": {
       "recent": [
@@ -400,36 +402,6 @@
     }
   },
   "cache": {
-    "57359c61c9bbc93561a49ce9": {
-      "at": 1798322529,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Nación Deportes ofrece programación deportiva",
-        "caption": "La Nación Deportes presenta la programación de televisión y streaming para el domingo 27 de diciembre de 2026, con partidos de la Premier League, Liga Nacional y NBA. Se destacan los partidos Coventry vs. Chelsea, Manchester United vs. Nottingham Forest y Crystal Palace vs. Arsenal en la Premier League, mientras que en la NBA se enfrentarán Houston Rockets vs. Oklahoma City Thunder y New York Knicks vs. Brooklyn Nets.",
-        "cover": "Premier y NBA",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Manchester United",
-          "Arsenal",
-          "Coventry",
-          "Nottingham Forest",
-          "Crystal Palace",
-          "Houston Rockets",
-          "Oklahoma City Thunder",
-          "New York Knicks",
-          "Brooklyn Nets"
-        ],
-        "competicion": [
-          "Premier League",
-          "Liga Nacional",
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
     "3afc52075a78eb5fe5abddc0": {
       "at": 1798324533,
       "provider": "groq",
@@ -5116,6 +5088,44 @@
           "Carabao Cup"
         ],
         "ciudad": []
+      }
+    },
+    "b5fd00a1a9be6d54248d1886": {
+      "at": 1798562975,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Independiente negocia por Borré y Marchesín",
+        "caption": "Independiente busca contratar al delantero Rafael Santos Borré de River Plate y al arquero Agustín Marchesín, que queda libre de Boca Juniors. Marchesín se recupera de una lesión en la rodilla y busca nuevos horizontes después de ocho meses de inactividad. Estudiantes de La Plata también está interesado en el arquero de 38 años.",
+        "cover": "Borré y Marchesín",
+        "visual_subject": "Rafael Santos Borré",
+        "personas": [
+          "Rafael Santos Borré",
+          "Agustín Marchesín",
+          "Gustavo Álvarez",
+          "Álvaro Montero",
+          "Fernando Muslera"
+        ],
+        "clubes": [
+          "Independiente",
+          "River Plate",
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Palmeiras",
+          "América de México",
+          "Porto",
+          "Celta de Vigo",
+          "Santos Laguna",
+          "Gremio",
+          "Lanús"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Avellaneda",
+          "Montevideo"
+        ]
       }
     }
   }
