@@ -25,25 +25,27 @@
       "rejections": 0
     },
     "groq": {
-      "attempts": 1,
+      "attempts": 2,
       "success": 0,
       "failures": 1,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 0,
-      "last_error": "http_429",
+      "rejections": 1,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798503950
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 3,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         70375,
-        49130
+        49130,
+        553214
       ],
       "quality": [
         85,
+        100,
         100
       ],
       "rejections": 0
@@ -56,7 +58,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -92,7 +93,8 @@
         "ok",
         "ok",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1798503950
@@ -193,7 +195,6 @@
       "recent": [
         "err",
         "err",
-        "err",
         "ok",
         "err",
         "rej",
@@ -227,6 +228,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -285,33 +287,6 @@
     }
   },
   "cache": {
-    "9e84828613acccbeefeec1db": {
-      "at": 1798263693,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          30,
-          25,
-          10,
-          20,
-          15,
-          5,
-          5,
-          10
-        ],
-        "titular": [
-          20,
-          15,
-          5,
-          15,
-          10,
-          5,
-          5,
-          5
-        ]
-      }
-    },
     "d4727e689e19bded1eb4b6c8": {
       "at": 1798263694,
       "provider": "groq",
@@ -5089,6 +5064,40 @@
         ],
         "competicion": [
           "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "717bcf0618a9d7eed5c8172c": {
+      "at": 1798505240,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Manchester City no juega en el Championship ni en el basquet",
+        "caption": "Manchester City juega Everton en la Premier League a las 17:00. La agenda del martes muestra Wrexham vs. Blackburn Rovers en el Championship y San Martín de Corrientes vs. Regatas de Corrientes en el basquet.",
+        "cover": "Manchester City",
+        "visual_subject": "Manchester City",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Tottenham",
+          "Brighton",
+          "Everton",
+          "Wrexham",
+          "Blackburn Rovers",
+          "Southampton",
+          "West Ham",
+          "Benfica",
+          "Sporting de Lisboa",
+          "San Martín de Corrientes",
+          "Regatas de Corrientes"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship",
+          "Liga de Portugal",
+          "Mundial 2026",
+          "Liga Nacional de basquet"
         ],
         "ciudad": []
       }
