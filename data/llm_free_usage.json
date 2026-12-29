@@ -80,29 +80,33 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 4,
+      "attempts": 22,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         1655,
         743,
         1430,
-        2149
+        2149,
+        1806,
+        1726
       ],
       "quality": [
         70,
         100,
         100,
-        100
+        100,
+        100,
+        70
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798553128
     },
     "openrouter": {
-      "attempts": 16,
+      "attempts": 19,
       "success": 7,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         70375,
         49130,
@@ -121,18 +125,15 @@
         100,
         100
       ],
-      "rejections": 6,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798553295
+      "rejections": 8,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 1798556181
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -169,7 +170,10 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -269,9 +273,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -307,10 +308,13 @@
         "rej",
         "err",
         "err",
-        "rej"
+        "rej",
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798553295
+      "consecutive_errors": 4,
+      "open_until_utc": 1798556181
     },
     "nvidia": {
       "recent": [
@@ -362,58 +366,6 @@
     }
   },
   "cache": {
-    "7ab944e840ca39dd4dbfd815": {
-      "at": 1798301985,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea considera préstamo para Geovany Quenda",
-        "caption": "Geovany Quenda podría salir a préstamo en enero, según talkSPORT. El jugador de 19 años ha hecho solo ocho apariciones en la Premier League desde su llegada al club en verano. Quenda se unió a Chelsea por £40 millones en marzo de 2025, pero ha fallado en registrar una sola contribución goleadora. El entrenador Xabi Alonso considera a Quenda un talento a largo plazo, pero parece haber caído en desgracia en el equipo.",
-        "cover": "Préstamo",
-        "visual_subject": "Geovany Quenda",
-        "personas": [
-          "Geovany Quenda",
-          "Kendry Paez",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Sporting CP",
-          "Tottenham Hotspur",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "8d78d6a14ab761454a6399c8": {
-      "at": 1798304238,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Deportivo Madryn incorpora a Fernando Valenzuela, ex‑Racing",
-        "caption": "Deportivo Madryn presentó a Fernando Valenzuela, de 29 años, como su primer refuerzo tras ascender a Primera. El ex‑Racing, que jugó con la Selección y en los Juegos Olímpicos, llega con una larga trayectoria.",
-        "cover": "Valenzuela",
-        "visual_subject": "Fernando Valenzuela",
-        "personas": [
-          "Fernando Valenzuela"
-        ],
-        "clubes": [
-          "Deportivo Madryn",
-          "Racing",
-          "Selección Argentina"
-        ],
-        "competicion": [
-          "Primera División",
-          "Juegos Olímpicos"
-        ],
-        "ciudad": []
-      }
-    },
     "3c45f878b9cd985cb25771f2": {
       "at": 1798305686,
       "provider": "cloudflare",
@@ -5132,6 +5084,50 @@
         ],
         "ciudad": [
           "Seattle"
+        ]
+      }
+    },
+    "535ca582a62a67f02532bc3d": {
+      "at": 1798554922,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gerard Deulofeu entrena con Udinese tras 4 años sin jugar",
+        "caption": "Gerard Deulofeu, de 32 años, volvió a entrenar con el grupo de Udinese tras casi cuatro años sin disputar un minuto. El expromesa del Barcelona había jugado su último partido en enero de 2023, y su reincorporación abre la incógnita de cuándo volverá a la cancha.",
+        "cover": "Deulofeu entrena",
+        "visual_subject": "Gerard Deulofeu",
+        "personas": [
+          "Gerard Deulofeu"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Udinese"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f7d9d4e3dcbfa54ad70a57e9": {
+      "at": 1798555582,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Wesley Fofana se disculpa ante la hinchada del Chelsea por entrevista polémica",
+        "caption": "Wesley Fofana pidió perdón a los hinchas del Chelsea tras la bronca generada por su entrevista con un youtuber francés. El defensa de 25 años había minimizado el penalti que falló en la derrota por penales contra Liverpool en la Carabao Cup, lo que provocó abucheos y cánticos de ‘no te queremos’ cuando salió en el minuto 75 contra el Coventry. El DT Xabi Alonso le pidió que asuma su error y la disculpa fue difundida en redes.",
+        "cover": "Disculpa Fofana",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Londres"
         ]
       }
     }
