@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 56,
-      "success": 21,
-      "failures": 14,
+      "attempts": 58,
+      "success": 22,
+      "failures": 15,
       "latencies_ms": [
         1655,
         743,
@@ -126,7 +126,8 @@
         2534,
         1038,
         1997,
-        1896
+        1896,
+        1493
       ],
       "quality": [
         70,
@@ -149,11 +150,12 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798574646
+      "blocked_until_utc": 1798576061
     },
     "openrouter": {
       "attempts": 34,
@@ -197,8 +199,6 @@
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -226,13 +226,15 @@
         "err",
         "err",
         "ok",
+        "ok",
+        "err",
         "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798574646
+      "open_until_utc": 1798576061
     },
     "gemini": {
       "recent": [
@@ -422,26 +424,6 @@
     }
   },
   "cache": {
-    "cd7bea504ba4fa9e7da10a80": {
-      "at": 1798344699,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca define plantel para 2027",
-        "caption": "Leandro Paredes y Miguel Merentiel son fundamentales para el Xeneize. Algunos jugadores podrían irse.",
-        "cover": "",
-        "visual_subject": "",
-        "personas": [
-          "Leandro Paredes",
-          "Miguel Merentiel"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1eb1d1ee473785228a81c231": {
       "at": 1798349995,
       "provider": "cloudflare",
@@ -5139,6 +5121,29 @@
         ],
         "competicion": [
           "Copa de Campeones Argentina-Uruguay"
+        ],
+        "ciudad": []
+      }
+    },
+    "088f02435a0459f754fd18da": {
+      "at": 1798574667,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alexis Mac Allister compara pasión de Liverpool y Boca",
+        "caption": "Alexis Mac Allister dijo que los hinchas de Liverpool y Boca comparten un enorme sentido de pertenencia. En la entrevista, el mediocampista también analizó el Mundial, el recambio generacional y la alegría de haber jugado junto a su hermano Kevin, según Perfil Deportes.",
+        "cover": "Pasión Liverpool",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Alexis Mac Allister",
+          "Kevin Mac Allister"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Mundial"
         ],
         "ciudad": []
       }
