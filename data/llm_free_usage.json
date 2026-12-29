@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -21,22 +21,24 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 6,
-      "success": 4,
+      "attempts": 7,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         921,
         2435,
         1016,
-        1078
+        1078,
+        682
       ],
       "quality": [
         100,
         70,
+        100,
         100,
         100
       ],
@@ -81,7 +83,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -134,7 +136,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -170,7 +171,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -179,7 +181,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -216,7 +217,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -317,32 +319,6 @@
     }
   },
   "cache": {
-    "5abe08eb44ef2076679be04d": {
-      "at": 1798287188,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Evra le pide a Riquelme seis meses en Boca",
-        "caption": "Patrice Evra, exdefensor francés, le pidió a Juan Román Riquelme sumarse a Boca Juniors por seis meses. El pedido fue en tono de broma después de su visita a la despedida de Carlos Tevez en La Bombonera. Evra compartió plantel con Tevez en Manchester United y Juventus.",
-        "cover": "Seis meses",
-        "visual_subject": "Patrice Evra",
-        "personas": [
-          "Patrice Evra",
-          "Juan Román Riquelme",
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Manchester United",
-          "Juventus"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires",
-          "Dubái"
-        ]
-      }
-    },
     "d9c5c5600144a224ed971c0e": {
       "at": 1798287191,
       "provider": "cloudflare",
@@ -5139,6 +5115,15 @@
           "F1"
         ],
         "ciudad": []
+      }
+    },
+    "6fa430360473a6d0d4d6470b": {
+      "at": 1798533305,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mikel Arteta busca refuerzos para el Arsenal en enero",
+        "caption": "El Arsenal necesita un atacante izquierdo de jerarquía tras no concretar los fichajes de Morgan Rogers y Vinicius Jr. El director deportivo Andrea Berta tiene un desafío difícil por la falta de opciones en el mercado. Además, el plantel es el tercero más veterano de la Premier League."
       }
     }
   }
