@@ -66,6 +66,26 @@ def score_error(item, queue=()):
         return "unverified_numeric_score"
     return ""
 
+def subject_in_article(subject, item):
+    """The feed only gave a surname: accept the full name from the article or the headline."""
+    if len(subject.split()) < 2 or not item.get("headline"):
+        return False
+    surname = subject.split()[-1]
+    headline = " " + norm(item["headline"]) + " "
+    source = " " + norm(" ".join(str(item.get(k) or "") for k in ("title", "description", "article_context"))) + " "
+    if f" {surname} " not in source:
+        return False
+    if f" {subject} " in headline:
+        return True
+    # "Davinson Sánchez" in the headline is not the Alexis Sánchez of paragraph four.
+    words = re.findall(r"[\w'’\-]+", str(item["headline"]))
+    for before, word in zip(words, words[1:]):
+        if (norm(word) == surname and before[0].isupper() and not before.isupper()
+                and norm(before) not in {"para", "segun", "con", "el", "sin", "de", "por", "como", "entrenador", "tecnico"}):
+            return False
+    return f" {subject} " in source
+
+
 def photo_safe(info, item):
     if not isinstance(info,dict) or not info.get("image_url") or info.get("reference_only"):
         return False
@@ -94,7 +114,7 @@ def photo_safe(info, item):
         chosen = pick_curated(info.get("subject", ""), item.get("title", ""), item.get("description", ""))
         if not chosen or chosen.get("commons_filename") != info.get("commons_filename"):
             return False
-    if info.get("photo_provider")!="Curated Commons" and (not subject or (" "+subject+" ") not in (" "+story+" ")):
+    if info.get("photo_provider")!="Curated Commons" and (not subject or (" "+subject+" ") not in (" "+story+" ")) and not subject_in_article(subject, item):
         return False
     # Historical photos cannot illustrate a current story unless the source
     # actually discusses that historical period.

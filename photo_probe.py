@@ -1,67 +1,54 @@
-"""Verify real licence-approved portraits from Wikimedia CDN; no IG publishing."""
+"""Re-run photo selection on recently published stories and compare. Never publishes."""
 from __future__ import annotations
+import copy
 import json
+import shutil
+import time
 from datetime import datetime, timezone
 from pathlib import Path
-from PIL import Image
-from curated_portraits import pick_curated, generic_football_photo
-from portraits import download_portrait, photo_attribution
-from graphics import render_card
 
-SAMPLES = (
-    ("Gianni Infantino", "Infantino habla del futuro de la FIFA"),
-    ("Lionel Messi", "Messi marca otro gol con Argentina"),
-    ("Kylian Mbappé", "Mbappé vuelve a marcar con Francia"),
-    ("Erling Haaland", "Haaland sigue goleando"),
-    ("Leandro Paredes", "Boca celebra con Paredes"),
-    ("Nicolás Otamendi", "Otamendi dejó un mensaje a hinchas"),
-    ("Cancha referencial", "Instituto se enfrenta a River"),
-)
+import editorial
+import photo_bank
+
 OUT = Path("data/photo_diagnostics.json")
 PREVIEWS = Path("output/photo-proof")
+STORIES = 60
+BUDGET_SECONDS = 780
+
+
+def describe(info):
+    info = info or {}
+    return {k: info.get(k) for k in ("subject", "commons_filename", "taken", "width", "height", "license", "entity_kind")}
 
 
 def main():
-    found = []
-    for idx, (subject, title) in enumerate(SAMPLES):
-        status = {"name": subject, "valid_metadata": False,
-                  "download_ok": False, "render_ok": False}
+    queue = json.loads(Path("data/queue.json").read_text(encoding="utf-8"))
+    stories = [x for x in queue if x.get("instagram_media_id") and not x.get("match_result")]
+    stories = sorted(stories, key=lambda x: x.get("posted_at") or "")[-STORIES:]
+    PREVIEWS.mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + BUDGET_SECONDS
+    results = []
+    for story in reversed(stories):
+        if time.monotonic() >= deadline:
+            break
+        item = copy.deepcopy(story)
+        for key in ("portrait_info", "photo_checked_at"):
+            item.pop(key, None)
+        row = {"headline": item.get("headline"), "before": describe(story.get("portrait_info")) if story.get("photo_used") else None}
         try:
-            photo = generic_football_photo() if subject == "Cancha referencial" else pick_curated("", title, subject)
-            if not photo:
-                raise ValueError("Not found in curated library")
-            status.update({
-                "valid_metadata": True, "credit_required": True,
-                "filename": photo["commons_filename"],
-                "license": photo["license"],
-                "artist": photo["photographer"],
-            })
-            tmp = PREVIEWS / f"{idx}-{subject.replace(' ', '_')}.jpg"
-            image = download_portrait(photo, tmp)
-            with Image.open(image) as downloaded:
-                status["dimensions"] = list(downloaded.size)
-            status["download_ok"] = True
-            sample = {"id": f"portrait-check-{idx}", "title": title,
-                      "headline": title, "category": "ACTUALIDAD"}
-            output = PREVIEWS / f"{idx}-{subject.replace(' ', '_')}-graphic.jpg"
-            render_card(sample, destination=output, portrait_path=image)
-            with Image.open(output) as posted:
-                status["render_ok"] = posted.size == (1080, 1350)
-            status["has_photographer_attribution"] = bool(photo_attribution(photo))
+            card = editorial.make_card(item, lookup=True, network_lookup=True)
+            shutil.copyfile(card, PREVIEWS / (item["id"] + ".jpg"))
+            row["after"] = describe(item.get("portrait_info")) if item.get("photo_used") else None
+            row["quality"] = photo_bank.quality(item["portrait_info"]) if item.get("photo_used") else None
         except Exception as exc:
-            status["error"] = type(exc).__name__
-            status["http_status"] = getattr(getattr(exc, "response", None),
-                                            "status_code", None)
-        found.append(status)
-        print("PHOTO CHECK:", subject, status["download_ok"], status["render_ok"])
-    data = {
-        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
-        "found": sum(1 for x in found if x["download_ok"] and x["render_ok"]),
-        "results": found,
-    }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
+            row["error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
+        results.append(row)
+        print("PHOTO CHECK:", json.dumps(row, ensure_ascii=False))
+    data = {"checked_at_utc": datetime.now(timezone.utc).isoformat(), "stories": len(results),
+            "with_photo_before": sum(bool(r["before"]) for r in results),
+            "with_photo_after": sum(bool(r.get("after")) for r in results), "results": results}
     OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print("Verified real portraits:", data["found"], "/", len(found))
+    print("With photo:", data["with_photo_before"], "->", data["with_photo_after"], "of", len(results))
 
 
 if __name__ == "__main__":

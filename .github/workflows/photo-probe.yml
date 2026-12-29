@@ -12,7 +12,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,14 +20,24 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Cache local cutout model
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-u2netp-v1
+      - name: Install optional CPU photo cutout
+        continue-on-error: true
+        run: pip install 'rembg[cpu]>=2.0.66,<3'
       - name: Probe Wikidata and Commons image availability without publishing
         run: python photo_probe.py
+        env:
+          ENABLE_REMBG: 'true'
       - name: Upload real portrait sample previews
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: licensed-football-portrait-samples
-          path: output/photo-proof/*-graphic.jpg
+          path: output/photo-proof/*.jpg
           if-no-files-found: ignore
           retention-days: 3
       - name: Save safe diagnostic results

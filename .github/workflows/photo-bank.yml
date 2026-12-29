@@ -20,7 +20,22 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python warm_photo_bank.py
+      - name: Restore downloaded photos
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/chao-photos
+          key: chao-photos-${{ github.run_id }}
+          restore-keys: chao-photos-
+      - id: warm
+        run: python warm_photo_bank.py
+        env:
+          PHOTO_CACHE: ~/.cache/chao-photos
+      - name: Keep downloaded photos for the news engine
+        if: always() && steps.warm.outputs.new_photos == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/chao-photos
+          key: chao-photos-${{ github.run_id }}
       - name: Persist verified photo metadata
         run: |
           git config user.name "github-actions[bot]"
