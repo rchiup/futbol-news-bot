@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 9,
+      "attempts": 22,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -14,7 +14,8 @@
         11575,
         4782,
         3305,
-        6218
+        6218,
+        5211
       ],
       "quality": [
         100,
@@ -25,13 +26,14 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 11,
+      "rejections": 12,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -50,7 +52,7 @@
         100,
         70
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -142,7 +144,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -180,15 +181,14 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -224,6 +224,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok"
@@ -327,25 +329,6 @@
     }
   },
   "cache": {
-    "a8f1aed298784fd18570418b": {
-      "at": 1798289990,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mauro Arambarri abandona River y regresa al fútbol español",
-        "caption": "Mauro Arambarri dejó River Plate tras solo ocho partidos oficiales y una titularidad, en una estadía de apenas seis meses. El mediocampista uruguayo no se incorporará a la pretemporada y volverá a jugar en España, según informó Perfil Deportes.",
-        "cover": "Arambarri se va",
-        "visual_subject": "Mauro Arambarri",
-        "personas": [
-          "Mauro Arambarri"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c1af2b98f829175094e2c6b4": {
       "at": 1798292511,
       "provider": "cloudflare",
@@ -5135,6 +5118,43 @@
           "Sporting",
           "Brighton",
           "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "acf1892e306994522b0cb512": {
+      "at": 1798541806,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal se interesa por Johan Manzambi",
+        "caption": "Arsenal hizo contacto para una posible transferencia en enero del mediocampista ofensivo de Aston Villa Johan Manzambi. El jugador de 21 años ha anotado tres goles y dado ocho asistencias en 14 partidos de la Premier League esta temporada. Además de Arsenal, Bayern Munich, Barcelona, Paris Saint-Germain, Liverpool y Real Madrid también están monitoreando su progreso.",
+        "cover": "Johan Manzambi",
+        "visual_subject": "Johan Manzambi",
+        "personas": [
+          "Johan Manzambi",
+          "Morgan Rogers",
+          "Julian Alvarez",
+          "Vinicius Junior",
+          "Bruno Guimaraes",
+          "Martin Zubimendi",
+          "Mikel Arteta",
+          "Ross Barkley"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Aston Villa",
+          "Chelsea",
+          "Atletico Madrid",
+          "Real Madrid",
+          "Bayern Munich",
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Liverpool",
+          "Newcastle United"
         ],
         "competicion": [
           "Premier League"
