@@ -60,6 +60,8 @@ def evaluate(queue, engine, llm, now):
             add(f"{platform}_quota", "warning", f"Cuota de {platform} agotada en las últimas 24 h.")
         if states and states.count("rejected") >= max(3, len(states) // 2):
             add(f"{platform}_failing", "error", f"Más de la mitad de los envíos a {platform} fallaron en 24 h.")
+    if any(r.get("threads_removed_at") for r in queue):
+        add("threads_post_removed", "error", "Un post de Threads ya no aparece en el perfil. Threads quedó detenido hasta que alguien lo revise.")
     reel_fail = [r for r in queue if r.get("publish_format") == "image" and str(r.get("format_reason", "")).startswith(("below_target", "video_priority"))
                  and (_dt(r.get("format_attempt_at")) or now - timedelta(days=9)) > now - timedelta(hours=6)]
     if len(reel_fail) >= 3:
