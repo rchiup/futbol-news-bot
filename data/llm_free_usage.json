@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
+      "attempts": 8,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -13,61 +13,63 @@
         100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 3,
-      "success": 3,
+      "attempts": 4,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         921,
         2435,
-        1016
+        1016,
+        1078
       ],
       "quality": [
         100,
         70,
+        100,
         100
       ],
       "rejections": 0
     },
     "groq": {
-      "attempts": 5,
+      "attempts": 7,
       "success": 0,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [],
       "quality": [],
-      "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798503950
+      "rejections": 5,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 4,
-      "success": 4,
+      "attempts": 5,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         70375,
         49130,
         553214,
-        42847
+        42847,
+        90569
       ],
       "quality": [
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -104,15 +106,16 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798503950
+      "consecutive_errors": 2,
+      "open_until_utc": 1798510733
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -148,6 +151,7 @@
         "err",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -159,7 +163,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -196,6 +199,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -203,7 +207,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -237,6 +240,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -297,54 +301,6 @@
     }
   },
   "cache": {
-    "312ac82a9e0618cde5cbde51": {
-      "at": 1798273041,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Batacazo de Liverpool: Barcelona pide 30 M por Balde",
-        "caption": "Liverpool recibió respuesta de Barcelona tras su oferta por el lateral izquierdo Alejandro Balde. El club catalán exigió una venta definitiva por 30 millones, mientras que los Reds buscaban un préstamo con opción de compra, según informó Nicolo Schira. El doble acuerdo también contempla la posible compra del defensa Ronald Araujo, quien ya está en préstamo con opción de compra.",
-        "cover": "30 M Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Ronald Araujo",
-          "Nicolo Schira"
-        ],
-        "clubes": [
-          "Liverpool",
-          "FC Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Barcelona"
-        ]
-      }
-    },
-    "71b04817b6aaedbf8d8abf66": {
-      "at": 1798274630,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "McGlynn lamenta exclusión de EE.UU. y renace en Stoke",
-        "caption": "Jack McGlynn, mediocampista de Stoke City, lamentó su exclusión de la lista de la Copa del Mundo 2026 de EE.UU. Sin embargo, aseguró que el fichaje en la Championship le devolvió la confianza y revitalizó su carrera.",
-        "cover": "Exclusión",
-        "visual_subject": "Jack McGlynn",
-        "personas": [
-          "Jack McGlynn"
-        ],
-        "clubes": [
-          "Stoke City"
-        ],
-        "competicion": [
-          "World Cup 2026"
-        ],
-        "ciudad": []
-      }
-    },
     "51abf7724121e38e64f0a4ab": {
       "at": 1798274708,
       "provider": "cloudflare",
@@ -5118,6 +5074,62 @@
           "Liga de Portugal"
         ],
         "ciudad": []
+      }
+    },
+    "df2f6bc72346729c350ff724": {
+      "at": 1798509810,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca ofreció cuatro millones por Tiago Palacios y Estudiantes pide cinco",
+        "caption": "Tiago Palacios se estanca en Boca y Estudiantes pide cinco millones. El Xeneize ofreció cuatro millones brutos por el pase y no acepta incluir a Milton Giménez. Agustín Alayes, mánager de Estudiantes, dijo que el tema está muy frío aunque no descartó reflotarlo.",
+        "cover": "Palacios se estanca",
+        "visual_subject": "Tiago Palacios",
+        "personas": [
+          "Tiago Palacios",
+          "Agustín Alayes",
+          "Francisco Álvarez",
+          "Lucas Blondel",
+          "Mateo del Blanco",
+          "Milton Giménez"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Argentinos Juniors",
+          "Lanús",
+          "Independiente",
+          "Panathinaikos"
+        ],
+        "competicion": [
+          "Copa Libertadores 2027"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "a43d6afc8264199bddb3d764": {
+      "at": 1798509816,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Promesas del Paris Saint-Germain se burlan de juveniles del Barcelona",
+        "caption": "Los chicos del Paris Saint-Germain eliminaron al Barcelona por 2-1 en LaLiga FC Futures y desataron la bronca por sus gestos antideportivos al final. El árbitro tuvo que intervenir en la cancha tras el pitazo que selló la clasificación francesa a semifinales.",
+        "cover": "Burlas en cancha",
+        "visual_subject": "",
+        "personas": [
+          "Bagayoko",
+          "Destiny Kosiso",
+          "Lenny Ainon"
+        ],
+        "clubes": [
+          "Paris Saint-Germain",
+          "Barcelona",
+          "Real Betis"
+        ],
+        "competicion": "LaLiga FC Futures",
+        "ciudad": "Gran Canaria"
       }
     }
   }
