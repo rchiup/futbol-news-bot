@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 29,
-      "success": 14,
+      "attempts": 32,
+      "success": 16,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -19,7 +19,9 @@
         1406,
         6878,
         2943,
-        1272
+        1272,
+        2831,
+        5469
       ],
       "quality": [
         100,
@@ -35,9 +37,11 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 15,
+      "rejections": 16,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -78,8 +82,8 @@
       "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 9,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         70375,
@@ -87,7 +91,8 @@
         553214,
         42847,
         90569,
-        316831
+        316831,
+        547790
       ],
       "quality": [
         85,
@@ -95,13 +100,14 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 2,
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -205,9 +211,6 @@
         "ok",
         "rej",
         "ok",
-        "ok",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -236,14 +239,16 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "ok",
         "ok",
@@ -282,7 +287,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,84 +343,6 @@
     }
   },
   "cache": {
-    "08bc28bcfdc511c63493aeb8": {
-      "at": 1798295361,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Alejandro Balde prioriza su salida de Barcelona hacia la Premier League",
-        "caption": "Alejandro Balde busca una oportunidad en Inglaterra tras sumar pocos minutos en el inicio de la temporada con Barcelona. Según reportes, el lateral prefiere un destino en la Premier League por encima de Italia, mientras su agente Jorge Mendes explora opciones de préstamo o venta definitiva.",
-        "cover": "Alejandro Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Jorge Mendes",
-          "Andoni Iraola",
-          "Ronald Araujo",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "FC Barcelona",
-          "Liverpool",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester"
-        ]
-      }
-    },
-    "1bf09f82457de22d7b4c4a97": {
-      "at": 1798295986,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Tottenham recibe a Bournemouth en una nueva jornada de Premier League",
-        "caption": "Tottenham se enfrenta a Bournemouth en el tradicional Boxing Day del fútbol inglés. El encuentro forma parte de la programación de la Premier League para este sábado.",
-        "cover": "Tottenham Bournemouth",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Tottenham",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c814a0e227c4f2c0bbb47a9f": {
-      "at": 1798296554,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          85,
-          80,
-          30,
-          85,
-          70,
-          80,
-          20,
-          30
-        ],
-        "titular": [
-          80,
-          75,
-          30,
-          75,
-          60,
-          80,
-          20,
-          25
-        ]
-      }
-    },
     "ce2c915c73211b883c08fdf2": {
       "at": 1798297409,
       "provider": "gemini",
@@ -5115,6 +5043,71 @@
       "data": {
         "headline": "Agbonlahor cree que Arsenal venderá a Gyokeres",
         "caption": "Gyokeres no ha marcado en la Premier, solo una asistencia en 13 partidos. Agbonlahor dice que 'no ha funcionado' y probablemente se irá en enero."
+      }
+    },
+    "198abad3257c91863a5e004f": {
+      "at": 1798547273,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Deportivo Madryn suma refuerzo para Primera",
+        "caption": "El equipo de Luis García contrató a un delantero uruguayo con experiencia en Central, Huracán y Barracas. Es el segundo refuerzo para su debut en Primera.",
+        "cover": "Segundo refuerzo",
+        "visual_subject": "",
+        "personas": [
+          "Luis García"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Central",
+          "Huracán",
+          "Barracas"
+        ],
+        "competicion": [
+          "Primera"
+        ],
+        "ciudad": []
+      }
+    },
+    "48a153ef06456a5784b53fba": {
+      "at": 1798547279,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jorge Mendes descarta que Alejandro Balde deje el Barcelona en enero",
+        "caption": "Jorge Mendes, agente de Alejandro Balde, confirmó que el jugador se quedará en el Barcelona después de una reunión con el presidente del club, Joan Laporta. Liverpool estaba interesado en fichar al lateral izquierdo, pero ahora deberá buscar otras opciones. Mendes dijo que 'no hay chance' de que Balde deje el Barcelona en enero.",
+        "cover": "Se queda Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Jorge Mendes",
+          "Alejandro Balde",
+          "Joan Laporta"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5904c1fdbf386c6bb9a75297": {
+      "at": 1798547834,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Chukwu supera los 40 goles juveniles, récord de Sinclair con Canadá",
+        "caption": "Chukwu, delantera de Canadá, bate el récord de 40 goles juveniles. Tuvo papel importante en el éxito de su selección.",
+        "cover": "40 goles",
+        "visual_subject": "Chukwu",
+        "personas": [
+          "Chukwu"
+        ],
+        "clubes": [
+          "Notre Dame"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
