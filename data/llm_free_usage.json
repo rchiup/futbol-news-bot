@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 24,
       "failures": 0,
       "latencies_ms": [
@@ -57,7 +57,7 @@
         100,
         85
       ],
-      "rejections": 25,
+      "rejections": 26,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -86,9 +86,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
+      "attempts": 40,
       "success": 15,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1655,
         743,
@@ -125,11 +125,11 @@
       ],
       "rejections": 20,
       "last_error": "http_429",
-      "blocked_until_utc": 1798560074
+      "blocked_until_utc": 1798562508
     },
     "openrouter": {
-      "attempts": 23,
-      "success": 8,
+      "attempts": 25,
+      "success": 9,
       "failures": 6,
       "latencies_ms": [
         70375,
@@ -139,7 +139,8 @@
         90569,
         316831,
         547790,
-        199883
+        199883,
+        113166
       ],
       "quality": [
         85,
@@ -149,18 +150,18 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 9,
-      "last_error": "invalid_output",
+      "rejections": 10,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "rej",
@@ -199,10 +200,11 @@
         "rej",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798562508
     },
     "gemini": {
       "recent": [
@@ -253,7 +255,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -291,15 +292,14 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "rej",
         "rej",
@@ -337,9 +337,11 @@
         "ok",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -392,32 +394,6 @@
     }
   },
   "cache": {
-    "803842deab007a9a9b0b420a": {
-      "at": 1798316757,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Australian Open 2027 arranca el 17 de enero",
-        "caption": "El español Carlos Alcaraz y la kazaja Elena Rybakina son los campeones defensores. El sorteo oficial será el 14 de enero y se espera la participación de las principales figuras del tenis. La ausencia de Jannik Sinner, campeón en 2024 y 2025, será la más resonante.",
-        "cover": "17 de enero",
-        "visual_subject": "Carlos Alcaraz",
-        "personas": [
-          "Carlos Alcaraz",
-          "Novak Djokovic",
-          "Elena Rybakina",
-          "Aryna Sabalenka",
-          "Jannik Sinner"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open 2027",
-          "United Cup"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
     "917189e21335960f28bf32f4": {
       "at": 1798318032,
       "provider": "cloudflare",
@@ -5093,6 +5069,37 @@
         "clubes": [],
         "competicion": [
           "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "68ed045f32617a15f4ecadfd": {
+      "at": 1798561515,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arteta dice que Arsenal debe usar a Max Dowman, de 16 años",
+        "caption": "Max Dowman, de 16 años, es el jugador más joven en iniciar un partido de Premier League y Arteta dice que Arsenal debe usarlo. El entrenador lo defendió aunque el equipo ganó solo dos de sus últimos nueve partidos y Bukayo Saka está lesionado. Dowman suma 11 apariciones en la temporada y cumple 17 años. Arteta afirmó que tiene un talento especial y que el equipo lo necesita.",
+        "cover": "Max Dowman, 16 años",
+        "visual_subject": "Max Dowman",
+        "personas": [
+          "Mikel Arteta",
+          "Max Dowman",
+          "Bukayo Saka",
+          "Noni Madueke"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Fulham",
+          "Ipswich",
+          "Fleetwood",
+          "Manchester City",
+          "Brighton"
+        ],
+        "competicion": [
+          "Premier League",
+          "EFL Cup"
         ],
         "ciudad": []
       }
