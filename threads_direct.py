@@ -219,7 +219,9 @@ def opinion(row, queue, now, session=requests):
             "contexto": str(row.get("article_context") or "")[:4000], "nota_publicada": row.get("caption"),
         }, ensure_ascii=False)}]
     try:
-        output = free_llm.generate(messages, session=session, validator=lambda raw: {"texto": check_opinion(raw, row, queue)})
+        # The openrouter free pool can take minutes. The day can go without a post instead.
+        env = {**os.environ, "FREE_LLM_ORDER": "groq,gemini,cloudflare"}
+        output = free_llm.generate(messages, session=session, env=env, validator=lambda raw: {"texto": check_opinion(raw, row, queue)})
     except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
         print("[THREADS] No opinion for this story: " + type(exc).__name__)
         return ""
