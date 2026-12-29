@@ -84,8 +84,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 9,
+      "attempts": 32,
+      "success": 10,
       "failures": 3,
       "latencies_ms": [
         1655,
@@ -96,7 +96,8 @@
         1726,
         1995,
         569,
-        1736
+        1736,
+        1806
       ],
       "quality": [
         70,
@@ -107,7 +108,8 @@
         70,
         70,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "content_rejected",
@@ -146,7 +148,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
@@ -185,6 +186,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -378,29 +380,6 @@
     }
   },
   "cache": {
-    "793ae27118e79f9f6e452c19": {
-      "at": 1798312525,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Aston Villa venció 2-0 a Leeds tras un insólito blooper de Gruev",
-        "caption": "Aston Villa se metió en la pelea por la Champions League tras aprovechar un error fatal de Ilia Gruev, quien marcó en contra al intentar jugar con su arquero. Nicolas Jackson abrió el marcador para el equipo de Unai Emery, que acumula 13 partidos invicto en la Premier League. Con este resultado, el conjunto de Birmingham superó a Leeds en la tabla y quedó quinto, a un punto de Liverpool.",
-        "cover": "Blooper de Gruev",
-        "visual_subject": "Ilia Gruev",
-        "personas": [
-          "Ilia Gruev",
-          "Nicolas Jackson",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Leeds",
-          "Liverpool"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Birmingham"
-      }
-    },
     "6f61424f57a956395b4731db": {
       "at": 1798313604,
       "provider": "groq",
@@ -5106,6 +5085,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "5945937d438885497be8cb8e": {
+      "at": 1798559046,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julián Álvarez vuelve al once titular del Atlético ante Rayo Vallecano",
+        "caption": "Julián Álvarez, delantero argentino del Atlético, está listo para iniciar el primer partido de 2027 contra el Rayo Vallecano. El jugador se perdió los últimos tres compromisos de 2026 por una lesión en el pie y ahora vuelve al once inicial, según Olé Argentina. Su regreso refuerza la delantera del conjunto de Simeone, que busca mejorar su rendimiento tras la racha sin victorias.",
+        "cover": "Álvarez vuelve",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
