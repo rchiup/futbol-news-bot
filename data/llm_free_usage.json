@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 61,
-      "success": 23,
-      "failures": 17,
+      "attempts": 63,
+      "success": 24,
+      "failures": 18,
       "latencies_ms": [
         1655,
         743,
@@ -128,7 +128,8 @@
         1997,
         1896,
         1493,
-        2208
+        2208,
+        1522
       ],
       "quality": [
         70,
@@ -153,11 +154,12 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798577882
+      "blocked_until_utc": 1798579598
     },
     "openrouter": {
       "attempts": 34,
@@ -196,8 +198,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -231,12 +231,14 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798577882
+      "open_until_utc": 1798579598
     },
     "gemini": {
       "recent": [
@@ -426,30 +428,6 @@
     }
   },
   "cache": {
-    "304d05e841ae10d8ebb342bd": {
-      "at": 1798364368,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea no paga 100 millones por Alex Scott",
-        "caption": "Chelsea, Arsenal y Liverpool están interesados en el mediocampista Alex Scott, pero según Fabrizio Romano, Chelsea no quiere pagar el precio de 100 millones que pide Bournemouth. Romano agregó que Liverpool y Arsenal podrían tener prioridades diferentes en el mercado de pases de enero.",
-        "cover": "100 millones",
-        "visual_subject": "Alex Scott",
-        "personas": [
-          "Alex Scott",
-          "Fabrizio Romano",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Liverpool",
-          "Arsenal",
-          "Bournemouth"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "5251d56c6c2db489f1a27a00": {
       "at": 1798368679,
       "provider": "cloudflare",
@@ -5145,6 +5123,30 @@
         ],
         "competicion": [
           "Liga Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "b6c8f52f5ca12b4ef04e9819": {
+      "at": 1798578075,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lionel Messi llama a Martín Pino para ficharlo por CD Eldense",
+        "caption": "Lionel Messi llamó personalmente a Martín Pino, goleador del Ascenso, para incorporarlo al CD Eldense. El entrenador de Godoy Cruz, Pablo De Muner, confirmó la intervención del astro y describió la negociación apresurada con papeles aún pendientes. Messi es propietario del club español desde octubre, lo que le permite influir en fichajes de la segunda división.",
+        "cover": "Messi llama",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi",
+          "Martín Pino",
+          "Pablo De Muner"
+        ],
+        "clubes": [
+          "CD Eldense",
+          "Godoy Cruz"
+        ],
+        "competicion": [
+          "segunda división española"
         ],
         "ciudad": []
       }
