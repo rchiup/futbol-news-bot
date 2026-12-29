@@ -2,11 +2,15 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 0,
+      "attempts": 4,
+      "success": 1,
       "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        3870
+      ],
+      "quality": [
+        100
+      ],
       "rejections": 3,
       "last_error": "content_rejected"
     },
@@ -51,7 +55,7 @@
       "rejections": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -148,7 +152,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -186,7 +189,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -287,23 +291,6 @@
     }
   },
   "cache": {
-    "d4727e689e19bded1eb4b6c8": {
-      "at": 1798263694,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          60,
-          30,
-          40,
-          35,
-          10,
-          20,
-          20
-        ]
-      }
-    },
     "c51af1367ae9532cb0dd20f5": {
       "at": 1798263736,
       "provider": "groq",
@@ -5098,6 +5085,26 @@
           "Liga de Portugal",
           "Mundial 2026",
           "Liga Nacional de basquet"
+        ],
+        "ciudad": []
+      }
+    },
+    "358024bec91c5325b568e9a6": {
+      "at": 1798505355,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Quimsa le ganó a Olímpico",
+        "caption": "Quimsa derrotó a Olímpico por 72-67 en el Estadio Vicente Rosales. La Fusión se quedó con el clásico santiagueño de básquet.",
+        "cover": "72-67",
+        "visual_subject": "Quimsa",
+        "personas": [],
+        "clubes": [
+          "Quimsa",
+          "Olímpico"
+        ],
+        "competicion": [
+          "Liga Nacional"
         ],
         "ciudad": []
       }
