@@ -28,10 +28,11 @@ import copy_review
 import named_people
 import key_facts
 from ai_art import generate_illustration, ai_image_provider_configured, resolve_athlete
+import portraits
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
-from photo_bank import entities, choose_photo, cached_options, load_bank, save_bank, remember, wiki_portrait
+from photo_bank import entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
 import narrative
@@ -1031,7 +1032,19 @@ def missing_promised_media(item):
     return bool(re.search(r"\b(?:v[ií]deos?|galer[ií]a|mir[aá]|watch|highlights|en im[aá]genes)\b", title, re.I))
 
 def usable_photo(info, item):
-    return reusable_rights(info) and photo_safe(info, item)
+    return (reusable_rights(info) and photo_safe(info, item)
+            and (club_photo_fits(info, item) if info.get("entity_kind") == "club" else good_enough(info)))
+
+
+def wait_for_photo(item, throttled, limit=3):
+    """Hold a story about a named person for a few runs when only the download failed."""
+    people = (item.get("visual_entities") or {}).get("personas") or item.get("portrait_info")
+    if (not throttled or item.get("photo_used") or item.get("match_result") or item.get("manual_requested")
+            or not people or item.get("photo_waits", 0) >= limit):
+        return False
+    item["photo_waits"] = item.get("photo_waits", 0) + 1
+    item.pop("photo_checked_at", None)
+    return True
 
 
 def video_caption(row, caption, credits=False):
@@ -1103,7 +1116,7 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
         if network_lookup:
             item["photo_checked_at"] = iso(now_utc())
             groups = entities(item, item.get("visual_entities") or item)
-            names = list(dict.fromkeys(([subject] if subject and name_in_story(subject, title, summary) else []) + groups["personas"]))
+            names = list(dict.fromkeys(([subject] if subject and name_in_story(subject, title, summary) and norm(subject) not in map(norm, groups["clubes"]) else []) + groups["personas"]))
             if not item.get("portrait_info"):
                 for name in names[:2]:
                     try:
@@ -1121,17 +1134,17 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                 except (requests.RequestException, KeyError, TypeError, ValueError):
                     pass
             if not item.get("portrait_info"):
-                for kind, candidates in (("person", names[:2]), ("club", groups["clubes"][:2])):
-                    for name in candidates:
-                        try:
-                            photo = find_openverse_photo(name, kind=kind, sport=sport)
-                            if usable_photo(photo, item):
-                                item["portrait_info"] = photo
-                                break
-                        except (requests.RequestException, KeyError, ValueError) as exc:
-                            print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__}")
-                    if item.get("portrait_info"):
-                        break
+                for name in names[:2]:
+                    # Flickr titles prove nothing about names we only inferred.
+                    if not name_in_story(name, title, summary):
+                        continue
+                    try:
+                        photo = find_openverse_photo(name, sport=sport)
+                        if usable_photo(photo, item):
+                            item["portrait_info"] = photo
+                            break
+                    except (requests.RequestException, KeyError, ValueError) as exc:
+                        print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__} {str(exc)[:60]}")
 
         bank = load_bank()
         first = item.get("portrait_info")
@@ -1153,7 +1166,7 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                     photo_path = download_portrait(info, dest)
             except (requests.RequestException, OSError, ValueError) as exc:
                 dest.unlink(missing_ok=True)
-                print(f"[PHOTO] Relevant portrait unavailable: {type(exc).__name__}")
+                print(f"[PHOTO] Relevant portrait unavailable: {type(exc).__name__} {str(exc)[:60]}")
                 continue
             item["portrait_info"] = info
             if network_lookup and remember(bank, info):
@@ -1863,6 +1876,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     < reference - timedelta(minutes=20)
                 )
                 allow_network_photo = network_photo_lookups < 6 and photo_is_unchecked
+                throttled_before = len(portraits.THROTTLED)
                 path = make_card(
                     item, allow_ai=False, lookup=True,
                     network_lookup=allow_network_photo,
@@ -1873,6 +1887,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     network_photo_lookups += 1
                 if item.get("ai_art_used"):
                     item["status"] = "needs_review"
+                    continue
+                if wait_for_photo(item, len(portraits.THROTTLED) > throttled_before):
+                    print(f"[PHOTO] Commons is throttling this run, next run retries: {item['id']}")
                     continue
                 item["visual_mode"] = "scorecard" if item.get("match_result") else ("licensed_photo" if item.get("photo_used") else "editorial_typography")
                 if not item.get("photo_used"):

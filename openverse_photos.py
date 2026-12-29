@@ -45,7 +45,7 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
     res = session.get(
         SEARCH_API,
         params={"q": subject + (" stadium" if kind == "club" else " " + sport_query), "license_type": "commercial,modification",
-                "page_size": 30},
+                "page_size": 20},
         headers={"User-Agent": "ChaoFelicevichFootballBot/2.1 (open photos; contact via GitHub)"},
         timeout=12,
     )
@@ -61,7 +61,9 @@ def find_openverse_photo(subject: str, session=requests, kind="person", sport="F
                 continue
             if not any(w in norm for w in ("stadium", "estadio", "arena", "ground", "stade")):
                 continue
-            if any(w in norm for w in ("model", "render", "illustration", "logo", "drawing")):
+            if any(w in norm for w in ("model", "render", "illustration", "logo", "drawing", "construction",
+                                       "demolition", "dolphins", "jaguars", "nfl", "rugby", "concert", "cricket",
+                                       "boxing", "baseball", "tour", "parking", "station")):
                 continue
         elif not title_matches_person(title, subject):
             continue

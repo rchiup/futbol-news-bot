@@ -8,11 +8,12 @@ The fallback drawn from scratch is an original image safe to auto-publish.
 from __future__ import annotations
 
 from functools import lru_cache
+import math
 import os
 import re
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter, ImageStat
 
 WIDTH, HEIGHT = 1080, 1350
 BASE = (8, 16, 27)
@@ -130,6 +131,51 @@ def _photo_background(path: Path):
 
 _SEGMENT_SESSION = None
 
+def _bright(colour):
+    """Club colour light enough to glow behind a person on a dark card."""
+    lift = max(0.0, (150 - max(colour)) / 255)
+    return tuple(min(255, int(c + (255 - c) * lift)) for c in colour)
+
+
+def _stage(accent):
+    """Club-coloured backdrop: a black one swallowed hair, suits and dark shirts."""
+    strong = _bright(accent)
+    column = Image.new("RGB", (1, HEIGHT))
+    for y in range(HEIGHT):
+        mix = max(0.0, 1 - y / 1050) * .62 + .10
+        column.putpixel((0, y), tuple(int(b + (a - b) * mix) for a, b in zip(strong, BASE)))
+    canvas = column.resize((WIDTH, HEIGHT)).convert("RGBA")
+    rays = Image.new("RGBA", canvas.size)
+    layer = ImageDraw.Draw(rays)
+    for x in range(-300, WIDTH, 270):
+        layer.polygon([(x, HEIGHT), (x + 110, HEIGHT), (x + 610, 0), (x + 500, 0)], fill=(255, 255, 255, 13))
+    return Image.alpha_composite(canvas, rays)
+
+
+def _lift_shadows(cut):
+    """Brighten underexposed people with one gamma. Colours and features stay as shot."""
+    mask = cut.getchannel("A").point(lambda v: 255 if v > 110 else 0)
+    mean = ImageStat.Stat(cut.convert("L"), mask).mean[0]
+    if mean >= 105:
+        return cut
+    gamma = max(.62, math.log(110 / 255) / math.log(max(mean, 20) / 255))
+    table = [round(255 * (v / 255) ** gamma) for v in range(256)]
+    return cut.point(table * 3 + list(range(256)))
+
+
+def _frame_person(cut):
+    """Head and torso fill the space above the headline, whatever the original framing."""
+    if cut.height > 1.35 * cut.width:
+        cut = cut.crop((0, 0, cut.width, int(1.35 * cut.width)))
+        cut = cut.crop(cut.getchannel("A").point(lambda v: 255 if v > 110 else 0).getbbox())
+    scale = min(2.2, 1000 / cut.height, 1180 / cut.width)
+    cut = cut.resize((max(1, int(cut.width * scale)), max(1, int(cut.height * scale))), Image.Resampling.LANCZOS)
+    if cut.width > WIDTH:
+        left = (cut.width - WIDTH) // 2
+        cut = cut.crop((left, 0, left + WIDTH, cut.height))
+    return cut
+
+
 def _cutout_background(path, accent):
     """Local CPU background removal. Safe fallback on bad masks or missing model."""
     global _SEGMENT_SESSION
@@ -150,12 +196,13 @@ def _cutout_background(path, accent):
         coverage = sum(alpha.histogram()[110:]) / (cut.width * cut.height)
         if not 0.12 <= coverage <= 0.88:
             return None
-        cut = cut.crop(bounds)
-        cut.thumbnail((1010, 1100), Image.Resampling.LANCZOS)
-        canvas = _original_background(accent)
-        x = (WIDTH - cut.width) // 2
-        y = max(140, 1120 - cut.height)
-        canvas.alpha_composite(cut, (x, y))
+        cut = _frame_person(_lift_shadows(cut.crop(bounds)))
+        canvas = _stage(accent)
+        x, y = (WIDTH - cut.width) // 2, max(120, 1120 - cut.height)
+        glow = Image.new("RGBA", canvas.size)
+        glow.paste((*_bright(accent), 150), (x, y), cut.getchannel("A"))
+        canvas.alpha_composite(glow.resize((WIDTH // 4, HEIGHT // 4)).filter(ImageFilter.GaussianBlur(9)).resize(canvas.size))
+        canvas.paste(cut, (x, y), cut)
         return canvas
     except Exception as exc:
         print(f"[DESIGN] Cutout fallback: {type(exc).__name__}")
@@ -168,12 +215,12 @@ def _cinematic_shade(canvas):
     overlay = ImageDraw.Draw(mask, "RGBA")
     for y in range(HEIGHT):
         if y < 210:
-            opacity = int(135 * (1-y/210) + 33)
-        elif y < 510:
-            opacity = 37
+            opacity = int(135 * (1-y/210))
+        elif y < 540:
+            opacity = 0
         else:
-            t = (y - 510) / (HEIGHT - 510)
-            opacity = int(40 + 213 * (t**1.4))
+            t = (y - 540) / (HEIGHT - 540)
+            opacity = int(250 * min(1, 1.55 * t) ** 1.1)
         overlay.line((0, y, WIDTH, y), fill=(4, 11, 21, min(252, opacity)), width=1)
     return Image.alpha_composite(canvas, mask)
 

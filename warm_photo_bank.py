@@ -1,12 +1,13 @@
 """Bounded, rotating SPARQL roster warmup plus recent newsroom entities."""
 import json
+import os
 import time
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import requests
-from photo_bank import entities, load_bank, save_bank, find_entity_photo, remember, wiki_portrait
+from photo_bank import entities, load_bank, save_bank, find_entity_photo, remember, wiki_portrait, SEARCH_VERSION, good_enough
 from openverse_photos import find_openverse_photo
-from portraits import normalize, _check_commons_file, USER_AGENT
+from portraits import normalize, _check_commons_file, download_portrait, USER_AGENT
 
 # League IDs resolved by exact labels through Wikidata, not guessed identifiers.
 LEAGUES = ("Argentine Primera División", "Primera División de Chile", "Premier League", "La Liga",
@@ -121,9 +122,87 @@ def warm_one_league(bank, deadline):
     CURSOR.parent.mkdir(parents=True,exist_ok=True)
     CURSOR.write_text(json.dumps(cursor,indent=2)+"\n")
 
+def upgrade_old_entries(bank, limit=40, budget_seconds=300):
+    """People saved before the wider search keep one old photo: look again, a few per run."""
+    deadline = time.monotonic() + budget_seconds
+    pending = [k for k, v in bank.items() if k.startswith("person:") and v.get("search_version") != SEARCH_VERSION]
+    # Whoever has the worst photo goes first.
+    pending.sort(key=lambda k: good_enough(bank[k]))
+    better = postponed = 0
+    for key in pending[:limit]:
+        if time.monotonic() >= deadline:
+            break
+        before = bank[key]["image_url"]
+        try:
+            photo = find_entity_photo(bank[key].get("subject", ""), "person",
+                                      qid=bank[key].get("entity_qid") or bank[key].get("wikidata_id"))
+            if photo:
+                remember(bank, photo)
+        except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            print("[BANK] Upgrade postponed:", key, type(exc).__name__)
+            postponed += 1
+            if postponed >= 4 and not better:
+                break
+            time.sleep(5)
+            continue
+        bank[key]["search_version"] = SEARCH_VERSION
+        better += bank[key]["image_url"] != before
+        time.sleep(1)
+    save_bank(bank)
+    print(f"[BANK] Upgraded {better} photos, {max(0, len(pending) - limit)} people left")
+
+
+def fill_cache(bank, limit=80, budget_seconds=300):
+    """Download each photo once, slowly, so the news engine does not hit Commons limits."""
+    root = os.getenv("PHOTO_CACHE", "").strip()
+    if not root:
+        return
+    from portraits import photo_cache_path
+    deadline = time.monotonic() + budget_seconds
+    wanted = {}
+    for entry in bank.values():
+        for photo in (entry, *entry.get("alternatives", [])):
+            if str(photo.get("image_url")).startswith("https://upload.wikimedia.org/wikipedia/commons/"):
+                wanted[photo_cache_path(photo["image_url"])] = photo
+    folder = Path(root).expanduser()
+    for old in folder.glob("*.jpg"):
+        if old not in wanted:
+            old.unlink()
+    done = failed = 0
+    scratch = Path("output/portraits/cache-fill.jpg")
+    for path, photo in wanted.items():
+        if done + failed >= limit or time.monotonic() >= deadline:
+            break
+        if path.exists() or (photo.get("entity_kind") != "club" and not good_enough(photo)):
+            continue
+        try:
+            download_portrait(photo, scratch)
+            done += 1
+        except (requests.RequestException, OSError, ValueError) as exc:
+            failed += 1
+            print("[CACHE]", photo.get("subject"), type(exc).__name__, str(exc)[:70])
+            if failed >= 4 and not done:
+                print("[CACHE] Commons is throttling this runner; the next run gets another IP")
+                break
+        time.sleep(1.5)
+    scratch.unlink(missing_ok=True)
+    if done and os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            output.write("new_photos=true\n")
+    print(f"[CACHE] +{done} photos, {failed} failed, {len(list(folder.glob('*.jpg')))} stored")
+
+
 def main():
     bank=load_bank()
-    warm_rosters(bank)
+    try:
+        warm(bank)
+    finally:
+        fill_cache(bank)
+
+
+def warm(bank):
+    warm_rosters(bank, budget_seconds=600)
+    upgrade_old_entries(bank)
     queue=json.loads(Path("data/queue.json").read_text())
     from quality_gate import photo_safe
     for item in queue:
@@ -141,7 +220,7 @@ def main():
         for kind,names in (("person",groups["personas"]),("club",groups["clubes"])):
             for name in names:
                 key=kind+":"+normalize(name)
-                if key in seen or (key in bank and (kind=="club" or len(bank[key].get("alternatives",[])) >= 3)):
+                if key in seen or (key in bank and (kind=="club" or bank[key].get("search_version")==SEARCH_VERSION)):
                     continue
                 if kind == "person" and len(normalize(name).split()) < 2:
                     continue
@@ -152,7 +231,7 @@ def main():
                 lookups = [lambda: find_entity_photo(name,kind)]
                 if kind == "person":
                     lookups.append(lambda: wiki_portrait(name))
-                lookups.append(lambda: find_openverse_photo(name,kind=kind))
+                    lookups.append(lambda: find_openverse_photo(name,kind=kind))
                 for lookup in lookups:
                     try:
                         photo=lookup()

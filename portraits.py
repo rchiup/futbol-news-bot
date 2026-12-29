@@ -9,8 +9,12 @@ If any validation is uncertain, the caller gets None and renders custom art.
 """
 from __future__ import annotations
 
+import hashlib
 import io
+import os
 import re
+import shutil
+import time
 from html import unescape
 from urllib.parse import quote, urlsplit
 import unicodedata
@@ -31,7 +35,7 @@ MAX_DOWNLOAD_BYTES = 8 * 1024 * 1024
 
 
 def normalize(value: str) -> str:
-    text = unicodedata.normalize("NFKD", value.casefold())
+    text = unicodedata.normalize("NFKD", value.casefold().replace("ı", "i").replace("ø", "o").replace("ł", "l").replace("đ", "d"))
     text = "".join(c for c in text if not unicodedata.combining(c))
     return " ".join(re.findall(r"[a-z0-9]+", text))
 
@@ -46,10 +50,31 @@ def name_in_story(name: str, title: str, summary: str) -> bool:
 
 
 def _get_json(session, endpoint: str, params: dict) -> dict:
-    response = session.get(endpoint, params={**params, "format": "json"},
-                           headers={"User-Agent": USER_AGENT}, timeout=13)
+    for attempt in range(3):
+        response = session.get(endpoint, params={**params, "format": "json"},
+                               headers={"User-Agent": USER_AGENT}, timeout=13)
+        asked = str((getattr(response, "headers", None) or {}).get("Retry-After") or "6")
+        if getattr(response, "status_code", 200) != 429 or attempt == 2 or not asked.isdigit() or int(asked) > 20:
+            break
+        time.sleep(max(1, int(asked)))
+    if getattr(response, "status_code", 200) == 429:
+        THROTTLED.append(endpoint)
     response.raise_for_status()
     return response.json()
+
+
+# "Argentine football club" also contains "football".
+NOT_A_PERSON = re.compile(r"\b(?:club|team|season|stadium|competition|tournament|league|rivalry|venue|match|"
+                          r"equipo|estadio|torneo|temporada|disambiguation)\b(?! (?:player|manager|coach))")
+
+
+# Requests Wikimedia refused in this process. Another run gets another IP.
+THROTTLED: list[str] = []
+
+
+def photo_year(text: str) -> int | None:
+    years = [int(y) for y in re.findall(r"(?<!\d)(?:19|20)\d{2}(?!\d)", re.sub(r"<[^>]+>", " ", text))]
+    return min(years) if years else None
 
 
 def _check_commons_file(subject: str, qid: str, filename: str, session=requests, *, free_index=False) -> dict | None:
@@ -61,61 +86,72 @@ def _check_commons_file(subject: str, qid: str, filename: str, session=requests,
         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "1920",
     })
     for page in commons.get("query", {}).get("pages", {}).values():
-        for record in page.get("imageinfo", []):
-            meta = record.get("extmetadata", {})
-            license_name = str(meta.get("LicenseShortName", {}).get("value", "")).strip().lower()
-            license_url = str(meta.get("LicenseUrl", {}).get("value", ""))
-            rights = str(meta.get("Copyrighted", {}).get("value", "")).strip().lower()
-            inferred = []
-            license_url = license_url.strip().replace("http://creativecommons.org/", "https://creativecommons.org/")
-            match = re.fullmatch(r"https://creativecommons.org/licenses/(by(?:-sa)?)/(2[.]0|2[.]5|3[.]0|4[.]0)/?", license_url)
-            if not license_name and match:
-                license_name = "cc " + match[1] + " " + match[2]
-                inferred.append("name_from_url")
-            if match:
-                license_url = license_url.rstrip("/") + "/"
-            normalized_license = re.sub(r"\s+", " ", license_name.replace("-", " ").replace("_", " "))
-            public_domain = normalized_license in ALLOWED_LICENSES
-            credited = normalized_license in ATTRIBUTION_LICENSES
-            indexed = (free_index and not license_name and not license_url and rights in {"", "0", "false"}
-                       and not any(meta.get(k,{}).get("value") for k in ("Restrictions","Permission","UsageTerms","License")))
-            if indexed:
-                inferred.append("free_index")
-                license_name = "unspecified"
-            if not (public_domain or credited or indexed):
+        photo = photo_from_page(subject, qid, filename, page, free_index=free_index)
+        if photo:
+            return photo
+    return None
+
+
+def photo_from_page(subject: str, qid: str, filename: str, page: dict, *, free_index=False) -> dict | None:
+    """Licence, credit and size checks for one Commons file already looked up."""
+    if not filename or len(filename) > 200 or "/" in filename or "|" in filename:
+        return None
+    for record in page.get("imageinfo", []):
+        meta = record.get("extmetadata", {})
+        license_name = str(meta.get("LicenseShortName", {}).get("value", "")).strip().lower()
+        license_url = str(meta.get("LicenseUrl", {}).get("value", ""))
+        rights = str(meta.get("Copyrighted", {}).get("value", "")).strip().lower()
+        inferred = []
+        license_url = license_url.strip().replace("http://creativecommons.org/", "https://creativecommons.org/")
+        match = re.fullmatch(r"https://creativecommons.org/licenses/(by(?:-sa)?)/(2[.]0|2[.]5|3[.]0|4[.]0)/?", license_url)
+        if not license_name and match:
+            license_name = "cc " + match[1] + " " + match[2]
+            inferred.append("name_from_url")
+        if match:
+            license_url = license_url.rstrip("/") + "/"
+        normalized_license = re.sub(r"\s+", " ", license_name.replace("-", " ").replace("_", " "))
+        public_domain = normalized_license in ALLOWED_LICENSES
+        credited = normalized_license in ATTRIBUTION_LICENSES
+        indexed = (free_index and not license_name and not license_url and rights in {"", "0", "false"}
+                   and not any(meta.get(k,{}).get("value") for k in ("Restrictions","Permission","UsageTerms","License")))
+        if indexed:
+            inferred.append("free_index")
+            license_name = "unspecified"
+        if not (public_domain or credited or indexed):
+            continue
+        artist_html = str(meta.get("Artist", {}).get("value", ""))
+        artist = " ".join(unescape(re.sub(r"<[^>]+>", " ", artist_html)).split())[:95]
+        share_alike = normalized_license.startswith("cc by sa ")
+        if credited:
+            expected = "by-sa" if share_alike else "by"
+            version = normalized_license.split()[-1]
+            if len(artist) < 3:
                 continue
-            artist_html = str(meta.get("Artist", {}).get("value", ""))
-            artist = " ".join(unescape(re.sub(r"<[^>]+>", " ", artist_html)).split())[:95]
-            share_alike = normalized_license.startswith("cc by sa ")
-            if credited:
-                expected = "by-sa" if share_alike else "by"
-                version = normalized_license.split()[-1]
-                if len(artist) < 3:
-                    continue
-                canonical = f"https://creativecommons.org/licenses/{expected}/{version}/"
-                if not license_url:
-                    license_url = canonical
-                    inferred.append("url_from_name")
-                if not license_url.startswith(canonical):
-                    continue
-            elif normalized_license != "cc0" and rights not in {"", "false", "0"}:
+            canonical = f"https://creativecommons.org/licenses/{expected}/{version}/"
+            if not license_url:
+                license_url = canonical
+                inferred.append("url_from_name")
+            if not license_url.startswith(canonical):
                 continue
-            if record.get("mime", "") not in {"image/jpeg", "image/png", "image/webp"}:
-                continue
-            if int(record.get("width", 0)) < 400 or int(record.get("height", 0)) < 400:
-                continue
-            url = record.get("thumburl") or record.get("url") or ""
-            if not url.startswith("https://upload.wikimedia.org/"):
-                continue
-            return {
-                "subject": subject, "wikidata_id": qid, "inferred_metadata": inferred,
-                "image_url": url, "license": license_name,
-                "license_url": license_url, "commons_filename": filename,
-                "photographer": artist if credited or indexed else "",
-                "credit_required": credited or indexed, "share_alike": share_alike,
-                "width": int(record.get("width", 0)), "height": int(record.get("height", 0)),
-                "file_page": "https://commons.wikimedia.org/wiki/File:" + quote(filename.replace(" ", "_")),
-            }
+        elif normalized_license != "cc0" and rights not in {"", "false", "0"}:
+            continue
+        if record.get("mime", "") not in {"image/jpeg", "image/png", "image/webp"}:
+            continue
+        if int(record.get("width", 0)) < 400 or int(record.get("height", 0)) < 400:
+            continue
+        url = record.get("thumburl") or record.get("url") or ""
+        if not url.startswith("https://upload.wikimedia.org/"):
+            continue
+        return {
+            "subject": subject, "wikidata_id": qid, "inferred_metadata": inferred,
+            "image_url": url, "license": license_name,
+            "license_url": license_url, "commons_filename": filename,
+            "photographer": artist if credited or indexed else "",
+            "credit_required": credited or indexed, "share_alike": share_alike,
+            "width": int(record.get("width", 0)), "height": int(record.get("height", 0)),
+            "taken": photo_year(str(meta.get("DateTimeOriginal", {}).get("value", "")) or filename),
+            "file_page": "https://commons.wikimedia.org/wiki/File:" + quote(filename.replace(" ", "_")),
+        }
     return None
 
 
@@ -129,6 +165,7 @@ def find_portrait(subject: str, session=requests) -> dict | None:
         row for row in search.get("search", [])
         if normalize(row.get("label", "")) == normalize(subject)
         and any(w in row.get("description", "").lower() for w in FOOTBALL_DESCRIPTIONS)
+        and not NOT_A_PERSON.search(row.get("description", "").lower())
     ]
     if len(exact) != 1:
         return None
@@ -257,17 +294,19 @@ def download_portrait(info: dict, destination: Path, session=requests) -> Path:
     url = str(info.get("image_url", ""))
     if not url.startswith("https://upload.wikimedia.org/wikipedia/commons/"):
         raise ValueError("Untrusted Commons upload host")
-    parsed = urlsplit(url)
-    bits = parsed.path.removeprefix("/wikipedia/commons/").split("/")
-    thumb = ""
-    if len(bits) == 3 and bits[0] and bits[1] and bits[2]:
-        thumb = ("https://thumb.wikimedia.org/wikipedia/commons/thumb/"
-                 + "/".join(bits) + "/1920px-" + bits[2])
-    response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
-    if getattr(response, "status_code", 200) in (404, 502, 503, 504) and thumb:
-        response = session.get(thumb, headers={"User-Agent": USER_AGENT}, timeout=10)
+    cached = photo_cache_path(url)
+    if cached and cached.exists():
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(cached, destination)
+        return destination
+    response = None
+    for source_url in download_urls(url, int(info.get("width") or 0)):
+        response = _patient_get(session, source_url)
+        if getattr(response, "status_code", 200) not in (400, 404, 500, 502, 503, 504):
+            break
     if getattr(response, "status_code", 200) in (401, 403, 429):
-        raise ValueError("Commons photo temporarily unavailable or restricted")
+        raise ValueError(f"Commons photo unavailable: HTTP {response.status_code}, retry after "
+                         + str(getattr(response, "headers", {}).get("Retry-After")))
     response.raise_for_status()
     if len(response.content) > MAX_DOWNLOAD_BYTES:
         raise ValueError("Portrait is too large")
@@ -278,4 +317,44 @@ def download_portrait(info: dict, destination: Path, session=requests) -> Path:
         img.thumbnail((1920, 1920))
         destination.parent.mkdir(parents=True, exist_ok=True)
         img.save(destination, "JPEG", quality=89, optimize=True)
+    if cached:
+        cached.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(destination, cached)
     return destination
+
+
+def download_urls(url: str, width: int = 0) -> list[str]:
+    """Standard Commons thumbnail first: originals are heavier and throttled sooner."""
+    path = urlsplit(url).path.removeprefix("/wikipedia/commons/").removeprefix("thumb/").split("/")
+    if len(path) < 3 or not all(path[:3]):
+        return [url]
+    file = "/".join(path[:3])
+    original = "https://upload.wikimedia.org/wikipedia/commons/" + file
+    size = 1280 if not width or width > 1280 else 960 if width > 960 else 0
+    thumb = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{file}/{size}px-{path[2]}"
+    mirror = f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{file}/{size or 960}px-{path[2]}"
+    return ([thumb] if size else []) + [original, mirror]
+
+
+def _patient_get(session, url: str):
+    """GitHub runners share IPs, so Commons often answers 429. Wait as asked, then retry."""
+    for attempt in range(3):
+        response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
+        if getattr(response, "status_code", 200) != 429:
+            break
+        asked = str(getattr(response, "headers", {}).get("Retry-After") or "")
+        wait = int(asked) if asked.isdigit() else 6
+        if wait > 25 or attempt == 2:
+            break
+        time.sleep(max(1, wait))
+    if getattr(response, "status_code", 200) == 429:
+        THROTTLED.append(url)
+    return response
+
+
+def photo_cache_path(url: str) -> Path | None:
+    """Downloaded originals kept between runs, so publishing never waits on Commons."""
+    root = os.getenv("PHOTO_CACHE", "").strip()
+    if not root:
+        return None
+    return Path(root).expanduser() / (hashlib.sha256(url.split("?")[0].encode()).hexdigest()[:32] + ".jpg")

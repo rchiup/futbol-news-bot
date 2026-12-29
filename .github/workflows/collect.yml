@@ -39,6 +39,12 @@ jobs:
       - name: Install optional CPU photo cutout
         continue-on-error: true
         run: pip install 'rembg[cpu]>=2.0.66,<3'
+      - name: Restore photos already downloaded by the photo bank
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/chao-photos
+          key: chao-photos-${{ github.run_id }}
+          restore-keys: chao-photos-
       - name: Cache Spanish voice model
         uses: actions/cache@v4
         with:
@@ -94,6 +100,7 @@ jobs:
           set -o pipefail
           python -u editorial.py 2>&1 | tee output/logs/editorial.log
         env:
+          PHOTO_CACHE: ~/.cache/chao-photos
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
           # EXCLUSIVELY free LLM providers. Paid OpenAI is not connected.
