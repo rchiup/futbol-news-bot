@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 51,
-      "success": 18,
-      "failures": 12,
+      "attempts": 54,
+      "success": 20,
+      "failures": 13,
       "latencies_ms": [
         1655,
         743,
@@ -123,7 +123,9 @@
         1623,
         1072,
         1089,
-        2534
+        2534,
+        1038,
+        1997
       ],
       "quality": [
         70,
@@ -143,11 +145,13 @@
         85,
         100,
         85,
+        100,
+        100,
         100
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798571530
+      "blocked_until_utc": 1798573024
     },
     "openrouter": {
       "attempts": 33,
@@ -180,13 +184,10 @@
       "blocked_until_utc": 1798573450
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -223,10 +224,13 @@
         "err",
         "err",
         "err",
+        "err",
+        "ok",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798571530
+      "consecutive_errors": 1,
+      "open_until_utc": 1798573024
     },
     "gemini": {
       "recent": [
@@ -416,45 +420,6 @@
     }
   },
   "cache": {
-    "c5accf891eb142419b663690": {
-      "at": 1798336959,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Berti prevé llave difícil para Independiente Rivadavia",
-        "caption": "El DT de la Lepra Mendocina, Berti, considera que el cruce en la Fase Previa de Libertadores ante The Strongest será complicado. La temporada de Independiente Rivadavia comenzará temprano con este partido clave.",
-        "cover": "Llave difícil",
-        "visual_subject": "Berti",
-        "personas": [
-          "Berti"
-        ],
-        "clubes": [
-          "Independiente Rivadavia",
-          "The Strongest"
-        ],
-        "competicion": [
-          "Fase Previa de Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "43cf9b2d925c53589ef9df4e": {
-      "at": 1798339068,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Argentinos Juniors presenta su primer refuerzo",
-        "caption": "Argentinos Juniors confirmó un fichaje para el primer semestre de 2027, según Olé Argentina. El club no dio detalles sobre el jugador.",
-        "cover": "",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Argentinos Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "ef537f0070eaaa9a171cf250": {
       "at": 1798344256,
       "provider": "gemini",
@@ -5135,6 +5100,48 @@
           "Liverpool",
           "Buenos Aires"
         ]
+      }
+    },
+    "047806bf7b5fe4b44b4dc1a4": {
+      "at": 1798571624,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Diego Martínez se incorpora a Independiente del Valle para 2027",
+        "caption": "Diego Martínez, ex DT de Huracán, posó con la camiseta de Independiente del Valle. El club ecuatoriano lo presentó de cara a la temporada 2027, reforzando su plantel técnico.",
+        "cover": "Nuevo DT",
+        "visual_subject": "Diego Martínez",
+        "personas": [
+          "Diego Martínez"
+        ],
+        "clubes": [
+          "Huracán",
+          "Independiente del Valle"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d6c0c78009e6db1e87a800c5": {
+      "at": 1798571626,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Max Verstappen critica nuevo reglamento y se compara con Tadej Pogacar",
+        "caption": "Max Verstappen dijo que el nuevo reglamento de Fórmula 1 le parece injusto y comparó su forma de trabajar con la del ciclista Tadej Pogacar. El piloto holandés expresó su postura en una entrevista publicada por Olé Argentina, generando debate entre la comunidad de la máxima categoría.",
+        "cover": "Reglamento",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Tadej Pogacar"
+        ],
+        "clubes": [
+          "Red Bull Racing"
+        ],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": []
       }
     }
   }
