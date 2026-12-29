@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 65,
-      "success": 25,
-      "failures": 19,
+      "attempts": 67,
+      "success": 26,
+      "failures": 20,
       "latencies_ms": [
         1655,
         743,
@@ -130,7 +130,8 @@
         1493,
         2208,
         1522,
-        2226
+        2226,
+        1504
       ],
       "quality": [
         70,
@@ -157,16 +158,17 @@
         100,
         100,
         85,
+        85,
         85
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798581166
+      "blocked_until_utc": 1798582853
     },
     "openrouter": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 9,
-      "failures": 13,
+      "failures": 14,
       "latencies_ms": [
         70375,
         49130,
@@ -191,7 +193,7 @@
       ],
       "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1798581159
+      "blocked_until_utc": 1798596687
     }
   },
   "last_success": "groq",
@@ -199,8 +201,6 @@
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -231,6 +231,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -240,7 +242,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798581166
+      "open_until_utc": 1798582853
     },
     "gemini": {
       "recent": [
@@ -338,7 +340,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -369,6 +370,7 @@
         "rej",
         "rej",
         "rej",
+        "err",
         "err",
         "err",
         "err",
@@ -377,8 +379,8 @@
         "err",
         "err"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1798581159
+      "consecutive_errors": 8,
+      "open_until_utc": 1798596687
     },
     "nvidia": {
       "recent": [
@@ -430,28 +432,6 @@
     }
   },
   "cache": {
-    "873eadf0e450d43c0dc88be0": {
-      "at": 1798370125,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ellery Balcombe debuta en Premier League",
-        "caption": "Ellery Balcombe, arquero de Brentford, hizo su debut en la Premier League 19 años después de unirse al club y mantuvo la valla invicta en un empate sin goles con Ipswich. Según ESPN, el partido terminó 0-0 el sábado.",
-        "cover": "Debut a los 19 años",
-        "visual_subject": "Ellery Balcombe",
-        "personas": [
-          "Ellery Balcombe"
-        ],
-        "clubes": [
-          "Brentford",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "e6d9c49d5a7d2d17c5cdfb5a": {
       "at": 1798370845,
       "provider": "cloudflare",
@@ -5149,6 +5129,26 @@
         "ciudad": [
           "Montevideo"
         ]
+      }
+    },
+    "4287d79da68b984a102cb979": {
+      "at": 1798581326,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Al Hilal lanza oferta de 300 M€ a Simeone del Atlético",
+        "caption": "Diego Simeone, técnico del Atlético de Madrid, recibió una supuesta oferta del Al Hilal de Arabia Saudí de 300 millones de euros en cuatro años. Según Infobae, la propuesta incluiría 50 millones netos por temporada más 100 millones para cubrir la cláusula de rescisión, aunque el club saudí aún no ha presentado una oferta oficial. De concretarse, lo convertiría en el entrenador mejor pagado de la historia del fútbol.",
+        "cover": "300 M€",
+        "visual_subject": "Diego Simeone",
+        "personas": [
+          "Diego Simeone"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Al Hilal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
