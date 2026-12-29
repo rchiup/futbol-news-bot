@@ -82,6 +82,21 @@ class MeaningTests(unittest.TestCase):
         self.assertTrue(copy_review.meaning_changed("Mourinho decidió mantener a Vinicius", "Mourinho decidió vender a Vinicius"))
         self.assertTrue(copy_review.meaning_changed("El Arsenal ganó el clásico", "El Arsenal no ganó el clásico"))
 
+    def test_proofreader_cannot_summarise(self):
+        # Published on 29 Dec 2026 after "fixes" that threw away names and facts.
+        self.assertTrue(copy_review._dropped("Konate deja Liverpool por Real Madrid. Ibrahima Konate jugó 183 partidos con Liverpool.",
+                                             "Konate se va de Liverpool. Busca ser el mejor en Real Madrid."))
+        self.assertTrue(copy_review._dropped("Gabby Agbonlahor cree que Arsenal venderá a Viktor Gyokeres.",
+                                             "Agbonlahor cree que Arsenal venderá a Gyokeres."))
+        self.assertFalse(copy_review._dropped("Boca avanza en fichaje de Mateo Del Blanco, de 23 años.",
+                                              "Boca avanza en el fichaje de Mateo Del Blanco, de 23 años."))
+
+    def test_summer_exit_is_not_news_in_december(self):
+        konate = {"title": "Konate on Liverpool exit and wanting to become best in the world", "description": "",
+                  "article_context": "Ibrahima Konate left Liverpool to join Real Madrid in the summer."}
+        self.assertEqual(certainty_error({**konate, "headline": "Konate se va de Liverpool"}), "historical_transfer_as_current")
+        self.assertEqual(certainty_error({**konate, "headline": "Konate explica por qué salió de Liverpool"}), "")
+
     def test_wording_fixes_are_allowed(self):
         self.assertFalse(copy_review.meaning_changed("Arsenal no vende a Lewis-Skelly", "Arsenal descarta vender a Lewis-Skelly en enero"))
         self.assertFalse(copy_review.meaning_changed("Boca avanza en fichaje de Del Blanco", "Boca avanza en el fichaje de Del Blanco"))
