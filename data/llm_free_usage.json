@@ -98,8 +98,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 43,
-      "success": 16,
+      "attempts": 44,
+      "success": 17,
       "failures": 7,
       "latencies_ms": [
         1655,
@@ -117,7 +117,8 @@
         895,
         2041,
         1623,
-        1072
+        1072,
+        1089
       ],
       "quality": [
         70,
@@ -135,7 +136,8 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 20,
       "last_error": "http_429",
@@ -172,13 +174,12 @@
       "blocked_until_utc": 1798563918
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -215,10 +216,11 @@
         "err",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798564033
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -408,27 +410,6 @@
     }
   },
   "cache": {
-    "a5a06d532cd05bd9e44bc6c6": {
-      "at": 1798330441,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca busca salida para dos jugadores que no tendrá en cuenta",
-        "caption": "Boca Juniors analiza ofertas por dos futbolistas que regresaron de sus préstamos y no figuran en los planes del DT. Uno de los jugadores es pretendido por un club que disputará la próxima Copa Libertadores.",
-        "cover": "Boca busca salida",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "ccaf7af3f806b1330312a25b": {
       "at": 1798330553,
       "provider": "gemini",
@@ -5122,6 +5103,15 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "e7e8d8f98195497413bad58b": {
+      "at": 1798564904,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal podría cancelar el traspaso de Antonio Nusa",
+        "caption": "Antonio Nusa es el objetivo principal de Arsenal para el mercado de enero, pero el club podría anular el traspaso por la competencia del Paris Saint‑Germain y el precio de 83,5 millones de libras que le pone el RB Leipzig. Aunque ya tienen un acuerdo personal con el jugador, Arsenal cree que el mercado de verano será más fácil de manejar y que cuenta con jugadores para cubrir el ala izquierda. El especialista en fichajes Fabrizio Romano asegura que Arsenal seguirá intentando fichar a Nusa en enero o en verano."
       }
     }
   }
