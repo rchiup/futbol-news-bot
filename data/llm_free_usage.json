@@ -1,174 +1,173 @@
 {
-  "date_utc": "2026-12-28",
+  "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 18,
+      "attempts": 48,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
-        3723,
-        1390,
-        720,
-        3419,
-        3991,
-        6008,
-        3490,
-        2106,
-        6440,
-        3950,
-        2520,
-        7445,
-        4711,
-        11899,
-        8119,
-        3065,
-        3834,
-        3436
+        3870,
+        3575,
+        4895,
+        3841,
+        3970,
+        11575,
+        4782,
+        3305,
+        6218,
+        5211,
+        1406,
+        6878,
+        2943,
+        1272,
+        2831,
+        5469,
+        10953,
+        4242,
+        2797,
+        4452,
+        4171,
+        4048,
+        7987
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        85,
+        100,
+        100,
+        85,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "rejections": 25,
+      "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 15,
+      "success": 7,
+      "failures": 0,
+      "latencies_ms": [
+        921,
+        2435,
+        1016,
+        1078,
+        682,
+        817,
+        1165
       ],
       "quality": [
         100,
         70,
+        100,
+        100,
+        100,
         70,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85
+        100
       ],
-      "rejections": 18,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 31,
-      "success": 7,
-      "failures": 2,
+      "attempts": 36,
+      "success": 13,
+      "failures": 3,
       "latencies_ms": [
-        1384,
-        1158,
-        1774,
-        1259,
-        2588,
-        2103,
-        1972
+        1655,
+        743,
+        1430,
+        2149,
+        1806,
+        1726,
+        1995,
+        569,
+        1736,
+        1806,
+        1701,
+        1359,
+        895
       ],
       "quality": [
+        70,
+        100,
+        100,
         100,
         100,
         70,
         70,
         100,
+        100,
+        85,
+        85,
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 20,
       "last_error": "content_rejected",
-      "blocked_until_utc": 1798464412
+      "blocked_until_utc": 1798553128
     },
-    "gemini": {
-      "attempts": 13,
-      "success": 7,
-      "failures": 0,
+    "openrouter": {
+      "attempts": 22,
+      "success": 8,
+      "failures": 5,
       "latencies_ms": [
-        932,
-        1183,
-        7300,
-        1332,
-        1078,
-        1339,
-        960
+        70375,
+        49130,
+        553214,
+        42847,
+        90569,
+        316831,
+        547790,
+        199883
       ],
       "quality": [
+        85,
+        100,
         100,
         85,
         100,
         100,
         100,
-        100,
         100
       ],
-      "rejections": 6,
-      "last_error": "content_rejected"
-    },
-    "openrouter": {
-      "attempts": 2,
-      "success": 2,
-      "failures": 0,
-      "latencies_ms": [
-        154848,
-        57581
-      ],
-      "quality": [
-        70,
-        100
-      ],
-      "rejections": 0
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798446571
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
+      "rejections": 9,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "ok",
         "ok",
+        "ok",
+        "err",
+        "rej",
+        "rej",
+        "rej",
+        "rej",
         "rej",
         "err",
         "ok",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -176,85 +175,78 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
         "rej"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798464412
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
         "err",
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "err",
-        "err",
-        "ok",
         "ok",
         "ok",
         "ok",
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
         "ok",
         "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok"
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -262,12 +254,36 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
         "rej",
         "rej",
         "ok",
         "ok",
         "ok",
+        "rej",
+        "rej",
+        "rej",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
         "rej",
         "ok"
       ],
@@ -276,48 +292,48 @@
     },
     "openrouter": {
       "recent": [
-        "err",
+        "ok",
         "ok",
         "err",
-        "rej",
         "err",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "err",
-        "rej",
-        "rej",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "err",
-        "ok",
-        "err",
-        "rej",
-        "err",
         "rej",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
         "ok",
         "rej",
         "err",
         "rej",
+        "rej",
+        "err",
+        "err",
+        "rej",
+        "rej",
+        "rej",
         "err",
         "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok"
+        "err",
+        "rej"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -370,2264 +386,6 @@
     }
   },
   "cache": {
-    "f00d039c05beab12bf42d37c": {
-      "at": 1798147099,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mauro Coronel sigue en la carpeta de River, asegura su representante",
-        "caption": "Mauro Coronel sigue vivo en la carpeta de River, según confirmó su representante. El negociador informó que mantiene charlas con Núñez, encargado del mercado del club, y que la operación no se enfrió. El jugador, considerado una joya de la selección, podría reforzar al plantel si se concreta el traspaso. River busca reforzar su ataque antes del cierre del mercado de pases, avivando la expectativa de la hinchada.",
-        "visual_subject": "Mauro Coronel",
-        "personas": [
-          "Mauro Coronel",
-          "Núñez"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": ""
-      }
-    },
-    "0adc2b8d081e6083a0ba1cd5": {
-      "at": 1798148603,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Mastantuono contra Fiorentina por minutos perdidos",
-        "caption": "Franco Mastantuono criticó a la Fiorentina por la escasez de minutos, pese a sus 16 partidos y 4 goles en Serie A. El club florentino consultará al Real Madrid para cortar el préstamo, tras no jugar contra Napoli y apenas 16 minutos en la derrota 3‑1 a Bologna. Con 12 puntos en 16 jornadas y el puesto 17, la Fiorentina quiere mover el plantel antes del mercado de enero.",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Paolo Vanoli",
-          "Matteo Moretto"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Serie A",
-          "Coppa Italia"
-        ],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
-    "9efb7c31fb888d9c37936b2f": {
-      "at": 1798154734,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca rechaza 100.000 dólares de Universidad de Chile por Rey Domenech",
-        "caption": "Boca Juniors rechazó la oferta de la Universidad de Chile de 100.000 dólares por el préstamo de Camilo Rey Domenech. El club volvió a proponer 100.000 dólares más una opción de compra de 2,3 millones por el 50 % del pase. Infobae indica que solo falta acordar el pago inicial, que Boca quiere mayor antes de descontarlo del total si se concreta la compra.",
-        "visual_subject": "Camilo Rey Domenech",
-        "personas": [
-          "Camilo Rey Domenech",
-          "Fernando Gago",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Universidad de Chile"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "e3ac670896307100f4c62c15": {
-      "at": 1798154974,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Paredes, único argentino entre los 100 mejores del planeta",
-        "caption": "Paredes, capitán de Boca Juniors, quedó en el puesto 74 del ranking mundial de 2026 de The Guardian. Con esa posición es el único futbolista argentino y el mejor ubicado de Sudamérica en la lista de los 100 mejores del planeta. El dato aviva la discusión entre la hinchada sobre la valoración del plantel local frente a los europeos.",
-        "visual_subject": "Paredes",
-        "personas": [
-          "Paredes"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "535cd4b27a3875e9e3780d0c": {
-      "at": 1798156909,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca Juniors ganó 16.280.000 dólares",
-        "caption": "La Conmebol informó que Boca Juniors obtuvo 13.350.000 dólares por la Copa Sudamericana. El club sumó 16.280.000 dólares entre ambas competencias. También recibirá 3.000.000 dólares adicionales por su clasificación a la Libertadores 2027.",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "Atlético Mineiro"
-        ],
-        "competicion": [
-          "Copa Sudamericana",
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Barranquilla"
-        ]
-      }
-    },
-    "434f03ca3ad625b02b99b014": {
-      "at": 1798157627,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Jóvenes argentinos destacan en 2026",
-        "caption": "En 2026, varios jóvenes del fútbol argentino dieron el salto a Primera. Según Olé, aprovecharon sus oportunidades y se hicieron notar. Entre ellos, destacan varios nombres que podrían ser figuras en el futuro.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "39ce5c0c461224c29866a283": {
-      "at": 1798157632,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mastantuono en duda en la Fiorentina",
-        "caption": "Franco Mastantuono no estaría contento con su presente en la Fiorentina. Real Madrid evalúa cortar su préstamo por falta de minutos. La Fiorentina se mostró sorprendida y molesta por la postura del jugador.",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Fabio Paratici"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
-    "5d61167da91e5d646c0ac86e": {
-      "at": 1798157635,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Romano: Liverpool insiste con Ngumoha",
-        "caption": "Rio Ngumoha busca más minutos en Liverpool. Andoni Iraola dice que el jugador está feliz y quiere mejorar. Bayern Munich espera para hacer una oferta si Ngumoha no renueva.",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Rio Ngumoha",
-          "Andoni Iraola",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c300249f542d569d1f3d5c32": {
-      "at": 1798157638,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Vinicius podría dejar el Real Madrid",
-        "caption": "Vinicius Junior es objetivo del Arsenal, que volvería a ofrecer por el brasileño. El Real Madrid evaluaría propuestas que beneficien a todas las partes. El mercado de enero podría tener al brasileño como una de las bombas.",
-        "visual_subject": "Vinicius Junior",
-        "personas": [
-          "Vinicius Junior"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "0e75f11a60f32ef85aaea6d1": {
-      "at": 1798157641,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Richarlison abandona el Tottenham y se vuelve compañero de Salah",
-        "caption": "Richarlison, quien estuvo cuatro meses sin minutos en el primer equipo del Tottenham, pidió al entrenador su salida y cerró su fichaje por el Liverpool. El delantero brasileño pasará a compartir la cancha con Mohamed Salah, lo que reaviva su carrera y genera polémica entre la hinchada del Tottenham por la gestión del plantel. Según Olé Argentina, el traspaso se concreta tras la falta de oportunidades y el jugador busca recuperar protagonismo en la Premier League.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "cd3fbf7f45ac5e93937173af": {
-      "at": 1798157644,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alisson Becker vuelve a ofrecer su mansión en venta",
-        "caption": "El arquero brasileño Alisson Becker ofrece su residencia en Cheshire por USD 5 millones. La propiedad cuenta con seis dormitorios y siete baños. La venta se produce en medio de especulaciones sobre su continuidad en Liverpool.",
-        "visual_subject": "Alisson Becker",
-        "personas": [
-          "Alisson Becker"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Juventus"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Cheshire"
-        ]
-      }
-    },
-    "4bcf4ee9ca61d7d8afa522b4": {
-      "at": 1798157647,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Maresca: City debe recuperar forma para challenger a Arsenal",
-        "caption": "Enzo Maresca, DT de Manchester City, admite que su equipo necesita recuperar la consistencia de principios de temporada para pelear por títulos. La temporada empezó con un buen ritmo, pero ahora necesitan mejorar para desafiar a Arsenal. Maresca busca la forma de revertir la situación y volver a la senda del éxito.",
-        "visual_subject": "Enzo Maresca",
-        "personas": [
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "5c3d8093f014fa7fbbdfa5ed": {
-      "at": 1798157743,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Richarlison deja Tottenham por Trabzonspor",
-        "caption": "Richarlison se va del Tottenham al Trabzonspor turco por 8 millones de euros. El delantero brasileño firmará hasta 2029 y se unirá a Fabinho. Trabzonspor pagará en 12 plazos con bonificaciones condicionales.",
-        "visual_subject": "Richarlison",
-        "personas": [
-          "Richarlison",
-          "Fabinho",
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Trabzonspor",
-          "Everton",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League",
-          "Superliga turca"
-        ],
-        "ciudad": []
-      }
-    },
-    "0d73f12870b9a7f8044795fe": {
-      "at": 1798158448,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "AFA aumenta entradas en un 66,7%",
-        "caption": "La AFA dispuso un aumento en el precio de las entradas generales. La popular para mayores de 12 años pasará a costar $60.000. Los jubilados y pensionados deberán abonar $30.000 y los menores, $15.000. Una familia necesitará desembolsar al menos $150.000 para asistir a un partido.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Liga Profesional de Fútbol"
-        ],
-        "ciudad": []
-      }
-    },
-    "844350cd50e78106d25ffec5": {
-      "at": 1798158590,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "FIFA invertirá US$ 6.400 millones en fútbol",
-        "caption": "La FIFA destinará US$ 6.400 millones al desarrollo del fútbol mundial desde 2027. Cada una de sus 211 federaciones accederá a hasta US$ 25 millones para infraestructura, divisiones formativas y fútbol femenino. El aumento presupuestario es histórico y se aplicará en el ciclo 2027-2030.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "95bc26b58a20b70e3b9405d4": {
-      "at": 1798160615,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Georgina Melatini falleció a los 27 años",
-        "caption": "Georgina Melatini, doble medallista mundial de surf adaptado, murió a los 27 años. La atleta había conquistado dos bronces en el Mundial ISA y fundó una escuela para acercar a personas con discapacidad al deporte acuático. La Asociación de Surf Argentina informó su fallecimiento en sus redes sociales.",
-        "visual_subject": "Georgina Melatini",
-        "personas": [
-          "Georgina Melatini"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "d8f22060bbbe1bcb0fb7b4b7": {
-      "at": 1798162550,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de David Moyes con Thierno Barry tras derrota de Everton",
-        "caption": "David Moyes soltó una bronca contra Thierno Barry tras la derrota de Everton ante Nottingham Forest. El entrenador exigió que el delantero dejara de caerse, se mantuviera en pie y jugara como un centrodelantero de 1,95 m. Con seis partidos sin ganar y solo cuatro puntos de diferencia con el Sunderland de la zona de descenso, Moyes barajó a Brennan Johnson como posible sustituto, aunque también atraviesa una mala racha. El crítico discurso alimenta la discusión entre la hinchada, que exige respuestas inmediatas para evitar una caída peligrosa.",
-        "visual_subject": "David Moyes",
-        "personas": [
-          "David Moyes",
-          "Thierno Barry",
-          "Brennan Johnson"
-        ],
-        "clubes": [
-          "Everton",
-          "Nottingham Forest",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Nottingham"
-        ]
-      }
-    },
-    "c5da07f926d2392649d5a57b": {
-      "at": 1798173080,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Biscay arranca con cuatro piezas clave de River en Huracán",
-        "caption": "Matías Biscay, nuevo DT de Huracán, tomó a cuatro integrantes clave de las inferiores de River Plate para armar su cuerpo técnico. Entre los fichajes están Rodrigo Mora, Diego Rendo, Maximiliano Sperandini e Ignacio Basanta Crespo, más el preparador de arqueros Dardo Rubina. El movimiento genera polémica porque River pierde piezas estratégicas de su cantera, mientras la dirigencia de Huracán apuesta a replicar el modelo de Gallardo. Infobae Deportes informó que el plantel comenzará a entrenar en La Quemita este sábado.",
-        "visual_subject": "Matías Biscay",
-        "personas": [
-          "Matías Biscay",
-          "Rodrigo Mora",
-          "Diego Rendo",
-          "Maximiliano Sperandini",
-          "Ignacio Basanta Crespo",
-          "Dardo Rubina",
-          "Marcelo Gallardo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Huracán"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "a65971a32ccc72bb8fc30d7f": {
-      "at": 1798176148,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Conmebol define los 47 clasificados para la Copa Libertadores 2027",
-        "caption": "La Conmebol confirmó la lista de los 47 equipos que disputarán la Copa Libertadores 2027. Actualmente, 28 clubes ya tienen su lugar asegurado en la fase de grupos, mientras que otros 19 deberán pelear por los cuatro cupos restantes en la fase previa. El sorteo determinará el camino de cada institución hacia el título continental.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "90620061269d893b092fb8f1": {
-      "at": 1798176150,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal reactiva su interés por Vinicius Jr para el mercado invernal",
-        "caption": "Arsenal buscará concretar el fichaje de Vinicius Jr en enero tras fallar en el mercado de pases de verano. Según Sky Sports, Real Madrid estaría dispuesto a escuchar ofertas por el delantero brasileño de 26 años. El club londinense intenta reforzar su plantel con una figura de jerarquía internacional.",
-        "visual_subject": "Vinicius Jr",
-        "personas": [
-          "Vinicius Jr",
-          "Jamie Gittens",
-          "Louis Page",
-          "Amad Diallo",
-          "Patrick Dorgu",
-          "Luis Suarez",
-          "Fares Ghedjemis",
-          "Harvey Elliott",
-          "Kaio Jorge",
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid",
-          "Roma",
-          "Chelsea",
-          "Manchester United",
-          "Leicester City",
-          "Everton",
-          "Sporting",
-          "Frosinone",
-          "Monaco",
-          "Valencia",
-          "Liverpool",
-          "Cruzeiro",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Madrid",
-          "Roma",
-          "Manchester",
-          "Liverpool",
-          "Valencia",
-          "Leipzig"
-        ]
-      }
-    },
-    "80206c34dd6548fc38dcf700": {
-      "at": 1798176154,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Papélón de Manchester United: sin estrategia mientras Forest avanza",
-        "caption": "Manchester United sigue sin una estrategia de fichajes, gastó £155 m en mediocampo y dejó pasar a Elliot Anderson por £15 m, mientras el City Ground reforzó su plantel con talento barato. Forest, bajo Oliver Glasner, compró a Anderson, lo vendió a Manchester City por £100 m y sumó a Xaver Schlager sin costo, consolidando una política de valor que United aún no imita. El conjunto de Old Trafford está en zona de descenso a Navidad, con la presión sobre Christopher Vivell para corregir la falta de refuerzos en defensa y ataque. El contraste alimenta la bronca de la hinchada, que exige a United adoptar la misma agilidad y rigor que ha llevado a Forest a la Europa League.",
-        "visual_subject": "",
-        "personas": [
-          "Elliot Anderson",
-          "Vítor Pereira",
-          "Oliver Glasner",
-          "Michael Carrick",
-          "Jason Wilcox",
-          "Christopher Vivell",
-          "George Syrianos",
-          "Liam Delap",
-          "Mahamadou Nagida",
-          "Mohamed Sima"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest",
-          "Newcastle United",
-          "Manchester City",
-          "Crystal Palace",
-          "Chelsea",
-          "Aston Villa",
-          "Leeds United",
-          "Brighton & Hove Albion",
-          "RB Leipzig",
-          "Al-Nassr",
-          "Rennes"
-        ],
-        "competicion": [
-          "Premier League",
-          "Europa League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Nottingham",
-          "Newcastle",
-          "Manchester",
-          "Leipzig",
-          "Riyadh",
-          "Rennes"
-        ]
-      }
-    },
-    "05e76a544d9dc3004006fa74": {
-      "at": 1798176155,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jack Draper se baja del Australian Open por quinta vez consecutiva",
-        "caption": "Jack Draper confirmó su ausencia en el Australian Open, sumando cinco torneos de Grand Slam seguidos sin participar. Según ESPN Tennis, el tenista británico decidió no competir en el certamen australiano por motivos físicos. Esta baja prolonga su prolongada inactividad en los torneos más importantes del circuito profesional.",
-        "visual_subject": "Jack Draper",
-        "personas": [
-          "Jack Draper"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
-    "0934e6e648690e8b26ea12ec": {
-      "at": 1798176160,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Max Verstappen dispara la venta de entradas en las 24 horas de Daytona",
-        "caption": "La presencia de Max Verstappen en la competencia generó un incremento del 70% en la venta de tickets. Ante la demanda masiva, el circuito habilitó por primera vez pases exclusivos para las tribunas. El efecto del tetracampeón de Fórmula 1 marca un hito histórico en la organización del evento.",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen"
-        ],
-        "clubes": [],
-        "competicion": [
-          "24 horas de Daytona",
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Daytona"
-        ]
-      }
-    },
-    "75eb7ecd7843841250d132ab": {
-      "at": 1798176161,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Karl-Anthony Towns firma extension con New York Knicks por 220 millones",
-        "caption": "Karl-Anthony Towns acordó un vínculo por cuatro años que lo mantendrá en New York Knicks hasta 2031. El pivote aceptó ganar 56 millones menos que su salario máximo para asegurar su continuidad en un equipo que registra un irregular inicio de temporada con 15 victorias y 15 derrotas. La decisión llega tras el histórico récord de 28 doble-dobles consecutivos del jugador.",
-        "visual_subject": "Karl-Anthony Towns",
-        "personas": [
-          "Karl-Anthony Towns",
-          "Josh Hart",
-          "James Dolan"
-        ],
-        "clubes": [
-          "New York Knicks",
-          "San Antonio Spurs",
-          "Utah Jazz",
-          "Minnesota Timberwolves"
-        ],
-        "competicion": "NBA",
-        "ciudad": "New York"
-      }
-    },
-    "d71cff3248fee0372fdba02a": {
-      "at": 1798176299,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Jean-Philippe Mateta será baja en Crystal Palace por varias semanas",
-        "caption": "El DT Thomas Frank confirmó que Jean-Philippe Mateta sufrió una lesión en el isquiotibial durante el empate frente a Sunderland. El delantero estará fuera de las canchas por varias semanas, lo que representa una baja sensible para el plantel de Crystal Palace. Su tiempo de recuperación dependerá de la evolución de la molestia muscular.",
-        "visual_subject": "Jean-Philippe Mateta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Thomas Frank"
-        ],
-        "clubes": [
-          "Crystal Palace",
-          "Sunderland"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
-    "3119fe487b2ee9194ba66bb1": {
-      "at": 1798176300,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Marruecos despide a Jorge Vilda tras solo dos meses en el cargo",
-        "caption": "La Federación Marroquí de Fútbol confirmó la salida de Jorge Vilda como DT de la selección femenina. El entrenador español había asumido el puesto hace apenas ocho semanas tras consagrarse campeón del mundo en 2023. La decisión pone fin a un ciclo breve y marcado por la incertidumbre en el plantel.",
-        "visual_subject": "Jorge Vilda",
-        "personas": [
-          "Jorge Vilda"
-        ],
-        "clubes": [
-          "Federación Marroquí de Fútbol"
-        ],
-        "competicion": "Selección femenina de fútbol",
-        "ciudad": "Rabat"
-      }
-    },
-    "bc5e524db135612ee34bb717": {
-      "at": 1798177648,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bronca de Clarisa Huber: por ser mujer no tuvieron las mismas oportunidades",
-        "caption": "Clarisa Huber, exjugadora de Boca Juniors y actual asistente de campo de las juveniles argentinas, recordó que en su época el fútbol femenino se jugaba sin contratos ni estructura. Huber, que ganó 20 títulos con Boca y disputó dos Mundiales, afirmó que por ser mujer no tuvieron las mismas oportunidades que los hombres. Su mensaje busca impulsar que más mujeres ocupen cargos de formación y liderazgo en el fútbol argentino. El cuerpo técnico nacional reconoce la necesidad de cambiar esa brecha.",
-        "visual_subject": "Clarisa Huber",
-        "personas": [
-          "Clarisa Huber",
-          "Christian Meloni"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Mundial 2003",
-          "Mundial 2007",
-          "Copa América 2006"
-        ],
-        "ciudad": [
-          "Tandil",
-          "Mar del Plata",
-          "Zaragoza"
-        ]
-      }
-    },
-    "cc7f045f61e2dcd69d174ced": {
-      "at": 1798178587,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Fernando Bocha Batista está cerca de reemplazar a Gabriel Rodríguez",
-        "caption": "Fernando Bocha Batista está cerca de asumir la coordinación de divisiones inferiores de River Plate, en reemplazo de Gabriel Rodríguez. Gabriel Rodríguez dejó el puesto por motivos personales tras 27 años. La designación aún no fue oficializada, y el arribo de Batista está previsto para 2027 en una reorganización del fútbol juvenil.",
-        "visual_subject": "Fernando Bocha Batista",
-        "personas": [
-          "Fernando Bocha Batista",
-          "Gabriel Rodríguez",
-          "Stefano Di Carlo",
-          "Pablo Longoria",
-          "Reinaldo Mostaza Merlo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Argentinos Juniors"
-        ],
-        "competicion": [
-          "Primera División",
-          "fútbol juvenil"
-        ],
-        "ciudad": []
-      }
-    },
-    "73d68097f5b3b3835f847f68": {
-      "at": 1798186959,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Johnny Nic acierta a Man United, Hull cae a descenso",
-        "caption": "Johnny Nic fue el único que predijo que Manchester United se alzaría campeón de la Premier League, mientras que Hull City quedó condenado al descenso. El resto de los analistas de Football365 se equivocaron en la mayoría de sus pronósticos, desde Arsenal como favorito hasta Chelsea en la zona de descenso. El título de United confirma la audacia de la apuesta de Nic y la caída de Hull reaviva el debate sobre la fiabilidad de los pronósticos pretemporada.",
-        "visual_subject": "Johnny Nic",
-        "personas": [
-          "Johnny Nic",
-          "Sarah Winterburn",
-          "Dave Tickner",
-          "Lewis Oldham",
-          "Samuel Bannister",
-          "Nicholson",
-          "Lee",
-          "Stead",
-          "Soutar",
-          "Nestor Watach",
-          "Winty"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Hull City",
-          "Arsenal",
-          "Chelsea",
-          "Brighton",
-          "Aston Villa",
-          "Liverpool",
-          "Manchester City",
-          "Leeds",
-          "Newcastle",
-          "Crystal Palace",
-          "Bournemouth",
-          "Brentford",
-          "Fulham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "aefa07c2c236c92598992ba9": {
-      "at": 1798189485,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal busca concretar el préstamo de Vinícius Júnior en enero",
-        "caption": "Arsenal mantiene vivo su interés por sumar a Vinícius Júnior mediante una cesión durante el próximo mercado de pases. Según reportes de ESPN, el delantero brasileño podría abandonar Real Madrid en enero ante la posibilidad de un préstamo. La operación dependerá de las negociaciones entre ambos clubes durante las próximas semanas.",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Londres"
-      }
-    },
-    "9d61855bfb27a5a392bc2c01": {
-      "at": 1798190471,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Espn fc votó los mejores kits del Manchester United",
-        "caption": "ESPN FC votó los kits favoritos de los clubes más grandes de la Premier League. La decisión se basó en la votación de los clubes y resalta la importancia del diseño del uniforme. Los resultados indican que el diseño del uniforme influye en la identidad del club y la lealtad de sus hinchas.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5d0f9a5b2b459b8bdd7ab041": {
-      "at": 1798191424,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arteta y Arsenal perdían ventaja de 6 puntos al Tottenham en abril",
-        "caption": "Mikel Arteta y el Arsenal lideraban la tabla de Navidad con 6 puntos de ventaja sobre el Tottenham. Pero el equipo colapsó en abril, perdiendo la cuarta plaza y las aspiraciones de Champions. Se recuerda como un bottle job navideño.",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "Antonio Conte",
-          "Victor Moses"
-        ],
-        "clubes": [
-          "Man Utd",
-          "Arsenal",
-          "Tottenham",
-          "Chelsea"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
-    "11b62c15e67facc4b0480f0b": {
-      "at": 1798194198,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Argentina se consagró campeona de la Copa América 1925 ante Brasil",
-        "caption": "Argentina se consagró campeona de la Copa América 1925 ante Brasil en una edición atípica. El torneo se disputó el 25 de diciembre, fecha atípica para el fútbol argentino y sudamericano en el calendario. Según reporte, Olé Argentina indica que la competencia no tuvo precedentes en la fecha festiva.",
-        "visual_subject": "",
-        "personas": [
-          "Argentina",
-          "Brasil"
-        ],
-        "clubes": [
-          "Argentina"
-        ],
-        "competicion": "Copa América",
-        "ciudad": []
-      }
-    },
-    "4eb2d9c91afc2f3f415a29f6": {
-      "at": 1798203385,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Iraola defiende a Szoboszlai y niega castigo por lateral en Liverpool",
-        "caption": "Andoni Iraola afirmó que Dominik Szoboszlai sigue siendo clave en el medio campo del Liverpool pese a jugar de lateral contra el Tottenham. El irlandés capitaneó la victoria 2-0 y el DT elogió su versatilidad frente a las críticas. Iraola señaló que el jugador nunca ha rechazado un puesto y que su capacidad ayuda al plantel ante bajas como la de Virgil van Dijk. El técnico dejó claro que Szoboszlai seguirá disputando la banda media en los próximos compromisos.",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Tottenham Hotspur",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": ""
-      }
-    },
-    "1140b974934bc1652349d628": {
-      "at": 1798210148,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Detienen a Mario Nadalich y reaviva la lucha por el Libertadores",
-        "caption": "Mario Nadalich, jefe de Los Dueños de Avellaneda, fue detenido por robo y privación ilegítima de la libertad. El arresto reabre la pulseada interna por el control del Libertadores de América entre facciones de la barra. La medida podría limitar la presencia de la hinchada en la competición y avivar tensiones con la directiva del club.",
-        "visual_subject": "Mario Nadalich",
-        "personas": [
-          "Mario Nadalich"
-        ],
-        "clubes": [
-          "Independiente"
-        ],
-        "competicion": [
-          "Libertadores de América"
-        ],
-        "ciudad": [
-          "Avellaneda"
-        ]
-      }
-    },
-    "2985e305c014bda5e7201d66": {
-      "at": 1798214744,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Argentina confirmada en el Mundial femenino 2027 en Brasil",
-        "caption": "Argentina ya está confirmada para el Mundial femenino 2027, que se jugará del 24 de junio al 25 de julio en Brasil. El certamen reunirá a 32 selecciones, divididas en ocho grupos, y los dos primeros de cada zona avanzarán a octavos de final en el estadio Maracaná.",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Mundial femenino 2027"
-        ],
-        "ciudad": [
-          "Brasilia",
-          "Belo Horizonte",
-          "Fortaleza",
-          "Porto Alegre",
-          "San Pablo",
-          "Salvador",
-          "Recife",
-          "Rio de Janeiro"
-        ]
-      }
-    },
-    "ada4aa05fbfe93466f10fe01": {
-      "at": 1798216668,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Scheckter exige a Ferrari despedir a Leclerc y retener a Hamilton",
-        "caption": "El campeón de 1979 Jody Scheckter dijo que Ferrari debe cesar a Charles Leclerc y mantener a Lewis Hamilton en la escudería. El comentario surgió en el podcast Road To Success, donde explicó cómo habría gestionado las tensiones entre ambos pilotos en 2026.",
-        "visual_subject": "Jody Scheckter",
-        "personas": [
-          "Jody Scheckter",
-          "Charles Leclerc",
-          "Lewis Hamilton"
-        ],
-        "clubes": [
-          "Ferrari"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "067ed77029dc6e778539d133": {
-      "at": 1798222642,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          55,
-          60,
-          30,
-          65,
-          60,
-          40,
-          35,
-          30
-        ],
-        "titular": [
-          45,
-          55,
-          25,
-          60,
-          50,
-          35,
-          30,
-          25
-        ]
-      }
-    },
-    "188490a907fdd3b7c637070e": {
-      "at": 1798230936,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Enner Valencia envió regalo a compatriota que sonó para Boca",
-        "caption": "Enner Valencia le mandó un presente a un compatriota que estuvo cerca de fichar por Boca Juniors. El detalle, anunciado por Olé, aviva la expectativa de la hinchada sobre el posible refuerzo.",
-        "portada": "Regalo",
-        "visual_subject": "Enner Valencia",
-        "personas": [
-          "Enner Valencia"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "dc85e404b2caf093fb1d20f5": {
-      "at": 1798231519,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Wembanyama sella victoria 93-91 y hunde a los Knicks bajo .500",
-        "caption": "Victor Wembanyama anotó 41 puntos y 13 rebotes para que los Spurs vencieran 93-91 a los Knicks. El alero francés selló el triunfo con una jugada de cuatro puntos en el último minuto, dejando a Nueva York bajo .500 por primera vez en la temporada. Jalen Brunson sumó 32 puntos, pero la remontada quedó frustrada tras el empate 79-79 y la última canasta de Wembanyama.",
-        "portada": "93-91",
-        "visual_subject": "Victor Wembanyama",
-        "personas": [
-          "Victor Wembanyama",
-          "Jalen Brunson",
-          "Karl-Anthony Towns"
-        ],
-        "clubes": [
-          "San Antonio Spurs",
-          "New York Knicks"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "New York"
-        ]
-      }
-    },
-    "e5801d560b3d9fc9f23a2656": {
-      "at": 1798239324,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Polémica de Salah: críticas turcas y defensa de ex Liverpool",
-        "caption": "Salah compartió una foto navideña con su familia y recibió críticas en Turquía. Un excompañero del Liverpool salió a respaldarlo en redes. El caso reaviva la tensión entre jugadores y aficionados por expresiones religiosas.",
-        "cover": "Polémica Salah",
-        "visual_subject": "Salah",
-        "personas": [
-          "Salah"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "7db6bca24f4af0f7c64e0af2": {
-      "at": 1798243632,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Hazard afirma que no le faltó nada a Cristiano Ronaldo",
-        "caption": "Eden Hazard declaró que en sus mejores años no le faltó nada a Cristiano Ronaldo. Según Olé Argentina, la frase encendió el debate con Lionel Messi, quien también fue mencionado en la comparación.",
-        "cover": "No le faltó nada",
-        "visual_subject": "Eden Hazard",
-        "personas": [
-          "Eden Hazard",
-          "Cristiano Ronaldo",
-          "Lionel Messi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "66103f7a5356aaf7bebfce9d": {
-      "at": 1798243904,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Zhizhen Zhang queda fuera del Abierto de Australia por error administrativo",
-        "caption": "El agente de Zhizhen Zhang olvidó inscribirlo en la etapa clasificatoria del primer Grand Slam de 2027. El tenista chino, medallista olímpico en París 2024, no podrá competir en el torneo que comienza el 17 de enero tras este descuido administrativo reportado por el periodista Zhang Bendou.",
-        "cover": "Zhizhen Zhang",
-        "visual_subject": "Zhizhen Zhang",
-        "personas": [
-          "Zhizhen Zhang",
-          "Zhang Bendou",
-          "Novak Djokovic"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Abierto de Australia",
-          "ATP Tour",
-          "Juegos Olímpicos"
-        ],
-        "ciudad": [
-          "París"
-        ]
-      }
-    },
-    "476148b04c9156b50a99d013": {
-      "at": 1798245952,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barros Schelotto decidirá si incorpora a los retornos de cesiones",
-        "caption": "Barros Schelotto, nuevo DT de Racing, asumirá este lunes y evaluará a los jugadores que vuelven de cesiones. El futuro de varios de esos futbolistas sigue incierto, lo que genera dudas entre la hinchada.",
-        "cover": "Retornos de cesiones",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "fcd38026b17ed11269fb6ee6": {
-      "at": 1798250394,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "LeBron James supera a su hijo Bronny",
-        "caption": "LeBron James anotó 24 puntos y los 76ers derrotaron a los Lakers 126-104. Bronny James defendió a su padre en un cuarto período. LeBron James se convirtió en el primer padre en enfrentar a su hijo en un partido de la NBA.",
-        "cover": "126-104",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James",
-          "Bronny James"
-        ],
-        "clubes": [
-          "Philadelphia 76ers",
-          "Los Angeles Lakers"
-        ],
-        "competicion": "NBA",
-        "ciudad": "Los Angeles"
-      }
-    },
-    "7cc9b3cee3cf984c0e6747de": {
-      "at": 1798253443,
-      "provider": "zai",
-      "model": "glm-4.5-flash",
-      "data": {
-        "headline": "LeBron y Bronny, primer padre e hijo en enfrentarse en NBA",
-        "caption": "LeBron James anotó 24 puntos pero su hijo Bronny le hizo una defensa clave en la victoria de Sixers sobre Lakers 126-104. 'No ni siquiera sueñas con ese tipo de cosas', dijo LeBron tras el histórico duelo familiar. El partido marcó el regreso de LeBron a Los Ángeles tras dejar a los Lakers en la temporada baja.",
-        "cover": "Padre e hijo",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James",
-          "Bronny James"
-        ],
-        "clubes": [
-          "Philadelphia 76ers",
-          "Los Angeles Lakers"
-        ],
-        "competicion": "NBA",
-        "ciudad": "Los Ángeles"
-      }
-    },
-    "f12e003801602236214679b3": {
-      "at": 1798256130,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "LeBron James pone fin a su participación en Futures League",
-        "caption": "LeBron James anunció que dejará de jugar en la Futures League. El anuncio, hecho el miércoles, también reafirma su compromiso con Nike.",
-        "cover": "Fin Futures",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Futures League"
-        ],
-        "ciudad": []
-      }
-    },
-    "37d93ab2b49c66c3e20d210c": {
-      "at": 1798260090,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Perro intenta morder a árbitro en San Lorenzo-Independiente",
-        "caption": "Daniel Giménez sufrió el ataque de un perro llamado 220 durante el Torneo Apertura 2005. El árbitro había expulsado a dos jugadores del Ciclón y dio por terminado el partido después del incidente. Al día siguiente, el perro 'habló' en conferencia de prensa y dijo 'Le tiré a los tobillos'.",
-        "cover": "Perro ataca",
-        "visual_subject": "Daniel Giménez",
-        "personas": [
-          "Daniel Giménez",
-          "Gustavo Alfaro",
-          "Nicolás Frutos",
-          "Kun Agüero",
-          "Juan Fernández"
-        ],
-        "clubes": [
-          "San Lorenzo",
-          "Independiente"
-        ],
-        "competicion": [
-          "Torneo Apertura 2005"
-        ],
-        "ciudad": []
-      }
-    },
-    "c313282393b38f0849d17e25": {
-      "at": 1798260092,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate mudará su base a Cantilo en 2027",
-        "caption": "Leonardo Ponzio confirmó que River Plate trasladará su centro de entrenamiento al predio de Cantilo a partir de enero de 2027. El antiguo River Camp de Ezeiza quedará destinado a las divisiones juveniles, infantiles y al fútbol femenino, mientras el nuevo Centro de Alto Rendimiento concentrará al plantel principal cerca del Monumental.",
-        "cover": "Cantilo 2027",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
-    "9e84828613acccbeefeec1db": {
-      "at": 1798263693,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          30,
-          25,
-          10,
-          20,
-          15,
-          5,
-          5,
-          10
-        ],
-        "titular": [
-          20,
-          15,
-          5,
-          15,
-          10,
-          5,
-          5,
-          5
-        ]
-      }
-    },
-    "d4727e689e19bded1eb4b6c8": {
-      "at": 1798263694,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          60,
-          30,
-          40,
-          35,
-          10,
-          20,
-          20
-        ]
-      }
-    },
-    "c51af1367ae9532cb0dd20f5": {
-      "at": 1798263736,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          80,
-          70,
-          30,
-          65,
-          70,
-          20,
-          40,
-          30
-        ],
-        "titular": [
-          40,
-          50,
-          20,
-          35,
-          30,
-          15,
-          20,
-          10
-        ]
-      }
-    },
-    "f040ff58d568269fa5b355ad": {
-      "at": 1798263737,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          65,
-          40,
-          50,
-          55,
-          20,
-          30,
-          45
-        ]
-      }
-    },
-    "d7274784149a1df1e1839b4f": {
-      "at": 1798267016,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Iraola bajo fuego: Liverpool corre menos pero sprinta más",
-        "caption": "Andoni Iraola explicó que Liverpool lidera la Premier en sprints pero está último en distancia total recorrida. El técnico señaló que su presión híbrida obliga a los jugadores a hacer saltos verticales intensos, reduciendo los recorridos pero aumentando los sprintes. A los 16 partidos, la estrategia ha generado debate entre la hinchada y analistas que cuestionan si el estilo sacrifica el control del juego.",
-        "cover": "Menos distancia",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Florian Wirtz",
-          "Ronald Araujo",
-          "James Maddison"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Manchester City",
-          "Barcelona",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
-    "312ac82a9e0618cde5cbde51": {
-      "at": 1798273041,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Batacazo de Liverpool: Barcelona pide 30 M por Balde",
-        "caption": "Liverpool recibió respuesta de Barcelona tras su oferta por el lateral izquierdo Alejandro Balde. El club catalán exigió una venta definitiva por 30 millones, mientras que los Reds buscaban un préstamo con opción de compra, según informó Nicolo Schira. El doble acuerdo también contempla la posible compra del defensa Ronald Araujo, quien ya está en préstamo con opción de compra.",
-        "cover": "30 M Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Ronald Araujo",
-          "Nicolo Schira"
-        ],
-        "clubes": [
-          "Liverpool",
-          "FC Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Barcelona"
-        ]
-      }
-    },
-    "71b04817b6aaedbf8d8abf66": {
-      "at": 1798274630,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "McGlynn lamenta exclusión de EE.UU. y renace en Stoke",
-        "caption": "Jack McGlynn, mediocampista de Stoke City, lamentó su exclusión de la lista de la Copa del Mundo 2026 de EE.UU. Sin embargo, aseguró que el fichaje en la Championship le devolvió la confianza y revitalizó su carrera.",
-        "cover": "Exclusión",
-        "visual_subject": "Jack McGlynn",
-        "personas": [
-          "Jack McGlynn"
-        ],
-        "clubes": [
-          "Stoke City"
-        ],
-        "competicion": [
-          "World Cup 2026"
-        ],
-        "ciudad": []
-      }
-    },
-    "51abf7724121e38e64f0a4ab": {
-      "at": 1798274708,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool busca reemplazar a Salah",
-        "caption": "El club tiene varias opciones para el lado izquierdo, pero necesita un reemplazo a largo plazo para Mohamed Salah en el lado derecho. Según ESPN, se analiza a varios jugadores para ocupar ese lugar.",
-        "cover": "Salah",
-        "visual_subject": "Mohamed Salah",
-        "personas": [
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "125a89335bff3b3fabf6d7a5": {
-      "at": 1798276993,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Man United apunta a Jarell Quansah, según reportes",
-        "caption": "Manchester United está evaluando al ex‑Liverpool Jarell Quansah como refuerzo defensivo, según informa Football365. El club inglés, que quedó último en la tabla navideña, busca un central o lateral con experiencia en Premier y 11 selecciones, mientras Bayer Leverkusen se muestra reacio a vender.",
-        "cover": "Quansah",
-        "visual_subject": "Jarell Quansah",
-        "personas": [
-          "Jarell Quansah"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Bayer Leverkusen"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "a379e13c7eff5332251ecbd0": {
-      "at": 1798284819,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mostaza Merlo recuerda título de Racing",
-        "caption": "Mostaza Merlo, entrenador del equipo de Racing que cortó una racha de 35 años sin salir campeón, recuerda aquel momento histórico. A 25 años del título, Merlo mantiene frescos los momentos trascendentales de aquella campaña. Identificado con un momento de inflexión en la vida de Racing Club, Merlo se alista para nuevas evocaciones y repasar imágenes felices de aquella campaña.",
-        "cover": "25 años",
-        "visual_subject": "Reinaldo Carlos Merlo",
-        "personas": [
-          "Reinaldo Carlos Merlo"
-        ],
-        "clubes": [
-          "Racing Club",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "d5e18a7b4dab1fefddab48b5": {
-      "at": 1798284823,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Joe Gomez podría dejar Liverpool",
-        "caption": "Joe Gomez, defensor de Liverpool, podría dejar el club en enero si llega una buena oferta. Sus conversaciones para renovar contrato han llegado a un punto muerto y el jugador está dispuesto a dejar el club como agente libre en junio de 2027. El periodista Nicolo Schira informó que Liverpool aceptará una oferta por Gomez en enero si es lo suficientemente buena.",
-        "cover": "En enero",
-        "visual_subject": "Joe Gomez",
-        "personas": [
-          "Joe Gomez",
-          "Nicolo Schira",
-          "Michael Owen"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
-    "bb6045e5ee955fd314f8be66": {
-      "at": 1798284826,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Aston Villa y Leeds empatan 2-2",
-        "caption": "Aston Villa y Leeds igualaron 2-2 en Villa Park. Ambos equipos llegaban con buena forma, Leeds con solo una derrota en siete partidos y Villa con seis encuentros sin perder.",
-        "cover": "2-2",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Aston Villa",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Villa Park"
-        ]
-      }
-    },
-    "d98d610759396f28537557e4": {
-      "at": 1798285402,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Man Utd descarta a Darwin Nunez",
-        "caption": "Darwin Nunez no se mudará a Manchester United en enero, según Fabrizio Romano. El ex delantero de Liverpool está actualmente en préstamo en Al-Diriyah y se espera que permanezca en Arabia Saudita. Romano explicó que Nunez conoce la Premier League después de su tiempo en Liverpool, pero no se espera que haga ningún movimiento en el mercado de pases de enero.",
-        "cover": "No ficha",
-        "visual_subject": "Darwin Nunez",
-        "personas": [
-          "Darwin Nunez",
-          "Fabrizio Romano",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Al-Hilal",
-          "Al-Diriyah",
-          "Espanyol"
-        ],
-        "competicion": [
-          "Premier League",
-          "Saudi Pro League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5abe08eb44ef2076679be04d": {
-      "at": 1798287188,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Evra le pide a Riquelme seis meses en Boca",
-        "caption": "Patrice Evra, exdefensor francés, le pidió a Juan Román Riquelme sumarse a Boca Juniors por seis meses. El pedido fue en tono de broma después de su visita a la despedida de Carlos Tevez en La Bombonera. Evra compartió plantel con Tevez en Manchester United y Juventus.",
-        "cover": "Seis meses",
-        "visual_subject": "Patrice Evra",
-        "personas": [
-          "Patrice Evra",
-          "Juan Román Riquelme",
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Manchester United",
-          "Juventus"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires",
-          "Dubái"
-        ]
-      }
-    },
-    "d9c5c5600144a224ed971c0e": {
-      "at": 1798287191,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Buendía titular en Aston Villa",
-        "caption": "Buendía estará en la titularidad del Aston Villa para enfrentar a Leeds United en el Boxing Day de la Premier League. El partido es parte de la tradicional jornada de fútbol inglés.",
-        "cover": "Boxing Day",
-        "visual_subject": "Buendía",
-        "personas": [
-          "Buendía"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "6bd3d3c1e55a0b36e4fd54ce": {
-      "at": 1798287685,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nikola Jokic lidera victoria 116-108",
-        "caption": "Nikola Jokic brilló con un triple-doble en San Francisco, lideró la gran victoria de Denver frente a los Warriors de Curry. El pívot serbio quedó a tiro en una tabla histórica de la NBA que no se rompía hace más de 60 años.",
-        "cover": "116-108",
-        "visual_subject": "Nikola Jokic",
-        "personas": [
-          "Nikola Jokic",
-          "Curry"
-        ],
-        "clubes": [
-          "Denver",
-          "Warriors"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "San Francisco"
-        ]
-      }
-    },
-    "4af5675c239ff42650562292": {
-      "at": 1798289154,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "William Gallas sugiere que William Saliba debe irse si Arsenal campeona",
-        "caption": "William Gallas afirmó que sería el momento perfecto para que William Saliba abandone Arsenal si el club gana la Premier League o la Champions League esta temporada. El exjugador señaló que el defensor francés tendría dificultades para rechazar una oferta de Real Madrid debido a la jerarquía histórica del club español.",
-        "cover": "Saliba debe irse",
-        "visual_subject": "William Saliba",
-        "personas": [
-          "William Saliba",
-          "William Gallas",
-          "Gabriel Magalhães"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Madrid"
-        ]
-      }
-    },
-    "1d0394fd147752bbd9e51541": {
-      "at": 1798289231,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Matthias Jaissle pide a Thomas Tuchel convocar a Harvey Barnes",
-        "caption": "El DT de Newcastle confía en que Thomas Tuchel llamará a Harvey Barnes tras su gran presente. El extremo suma 11 participaciones en goles durante 16 partidos de Premier League y acumula seis tantos en sus últimas seis presentaciones.",
-        "cover": "Harvey Barnes",
-        "visual_subject": "Harvey Barnes",
-        "personas": [
-          "Matthias Jaissle",
-          "Thomas Tuchel",
-          "Harvey Barnes"
-        ],
-        "clubes": [
-          "Newcastle",
-          "Leicester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "a8f1aed298784fd18570418b": {
-      "at": 1798289990,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mauro Arambarri abandona River y regresa al fútbol español",
-        "caption": "Mauro Arambarri dejó River Plate tras solo ocho partidos oficiales y una titularidad, en una estadía de apenas seis meses. El mediocampista uruguayo no se incorporará a la pretemporada y volverá a jugar en España, según informó Perfil Deportes.",
-        "cover": "Arambarri se va",
-        "visual_subject": "Mauro Arambarri",
-        "personas": [
-          "Mauro Arambarri"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "c1af2b98f829175094e2c6b4": {
-      "at": 1798292511,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Marotta confirma que Barcelona contactó a Lautaro",
-        "caption": "Giuseppe Marotta, presidente del Inter, reveló que el Barcelona buscó al goleador Lautaro, pero desde Milán frenaron cualquier negociación. El club catalán intentó su contratación, aunque el Inter no estaba dispuesto a vender.",
-        "cover": "No estaba a la venta",
-        "visual_subject": "Lautaro",
-        "personas": [
-          "Giuseppe Marotta",
-          "Lautaro"
-        ],
-        "clubes": [
-          "Inter",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "acb4ce7552add2340202d7e2": {
-      "at": 1798292620,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          70,
-          75,
-          30,
-          80,
-          70,
-          85,
-          20,
-          25
-        ],
-        "titular": [
-          65,
-          70,
-          30,
-          75,
-          65,
-          80,
-          20,
-          20
-        ]
-      }
-    },
-    "98ca24e08e9403203622aa82": {
-      "at": 1798293695,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ezequiel Barco tiene avanzada su salida de River",
-        "caption": "Llegó hace seis meses por pedido de Eduardo Coudet, pero sumó apenas 213 minutos en ocho partidos. Busca relanzar su carrera en el fútbol europeo.",
-        "cover": "Salida de River",
-        "visual_subject": "Ezequiel Barco",
-        "personas": [
-          "Ezequiel Barco",
-          "Eduardo Coudet"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "a40eacd9e9a87575095d7fe7": {
-      "at": 1798295360,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River y Boca ya conocen su camino en el Torneo Apertura 2027",
-        "caption": "River debuta como local ante Gimnasia de La Plata, mientras que Boca visita a Estudiantes en el inicio del campeonato. El certamen comenzará el 24 de enero y definirá el recorrido inicial de ambos equipos en la temporada.",
-        "cover": "Torneo Apertura 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca",
-          "Gimnasia de La Plata",
-          "Estudiantes",
-          "Belgrano",
-          "Huracán",
-          "Deportivo Riestra",
-          "Defensa y Justicia",
-          "Central Córdoba",
-          "Central",
-          "Banfield",
-          "Unión",
-          "Talleres",
-          "San Lorenzo",
-          "Barracas Central",
-          "Sarmiento",
-          "Atlético Tucumán",
-          "Newell’s"
-        ],
-        "competicion": [
-          "Torneo Apertura 2027",
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires",
-          "La Plata",
-          "Córdoba",
-          "Santiago del Estero",
-          "Rosario",
-          "Santa Fe",
-          "Junín",
-          "Tucumán"
-        ]
-      }
-    },
-    "08bc28bcfdc511c63493aeb8": {
-      "at": 1798295361,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Alejandro Balde prioriza su salida de Barcelona hacia la Premier League",
-        "caption": "Alejandro Balde busca una oportunidad en Inglaterra tras sumar pocos minutos en el inicio de la temporada con Barcelona. Según reportes, el lateral prefiere un destino en la Premier League por encima de Italia, mientras su agente Jorge Mendes explora opciones de préstamo o venta definitiva.",
-        "cover": "Alejandro Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Jorge Mendes",
-          "Andoni Iraola",
-          "Ronald Araujo",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "FC Barcelona",
-          "Liverpool",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester"
-        ]
-      }
-    },
-    "1bf09f82457de22d7b4c4a97": {
-      "at": 1798295986,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Tottenham recibe a Bournemouth en una nueva jornada de Premier League",
-        "caption": "Tottenham se enfrenta a Bournemouth en el tradicional Boxing Day del fútbol inglés. El encuentro forma parte de la programación de la Premier League para este sábado.",
-        "cover": "Tottenham Bournemouth",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Tottenham",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c814a0e227c4f2c0bbb47a9f": {
-      "at": 1798296554,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          85,
-          80,
-          30,
-          85,
-          70,
-          80,
-          20,
-          30
-        ],
-        "titular": [
-          80,
-          75,
-          30,
-          75,
-          60,
-          80,
-          20,
-          25
-        ]
-      }
-    },
-    "ce2c915c73211b883c08fdf2": {
-      "at": 1798297409,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Kylian Mbappé queda noveno en la elección del deportista francés del año",
-        "caption": "La prensa francesa eligió a un ciclista como el mejor deportista del 2026, relegando a Kylian Mbappé al noveno puesto. La decisión generó controversia en medio del debate por los criterios de premiación en el deporte argentino.",
-        "cover": "Mbappé noveno",
-        "visual_subject": "Kylian Mbappé",
-        "personas": [
-          "Kylian Mbappé"
-        ],
-        "clubes": [],
-        "competicion": "Deportista francés del año",
-        "ciudad": "París"
-      }
-    },
-    "60d3c1b7669e8970f0636615": {
-      "at": 1798297894,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal cuestionado por interés en Robert Fernandez",
-        "caption": "El equipo londinense está monitoreando al delantero de Espanyol, quien también es objetivo de Hull City y Everton. Arsenal ya cuenta con Viktor Gyokeres y Kai Havertz, y se cuestiona la necesidad de fichar a un jugador con 30 goles en 107 partidos. El club debería priorizar la búsqueda de un jugador de mayor calidad para reforzar su ataque.",
-        "cover": "Interés en Fernandez",
-        "visual_subject": "Robert Fernandez",
-        "personas": [
-          "Robert Fernandez",
-          "Mikel Arteta",
-          "Ian Wright",
-          "Marcel Schafer",
-          "David Ornstein",
-          "Guillem Balague",
-          "David Moyes",
-          "Andrea Berta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Hull City",
-          "Everton",
-          "Manchester United",
-          "Espanyol",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "dacc944ab75c1512e0e49cbc": {
-      "at": 1798298492,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Leeds United tropieza en su carrera por la Champions",
-        "caption": "Leeds United cayó 2-0 ante Aston Villa en un partido donde la ausencia de Ethan Ampadu y Gabriel Gudmundsson se hizo notar. Ilia Gruev, quien reemplazó a Ampadu, anotó un gol en contra que aumentó la ventaja de Villa. La derrota deja a Leeds en una posición complicada para alcanzar la Champions League.",
-        "cover": "2-0",
-        "visual_subject": "Ilia Gruev",
-        "personas": [
-          "Ilia Gruev",
-          "Ethan Ampadu",
-          "Gabriel Gudmundsson",
-          "Daniel Farke"
-        ],
-        "clubes": [
-          "Leeds United",
-          "Aston Villa",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
-    "99884444cad7e4ffaec4e41a": {
-      "at": 1798298978,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pochettino dice que el partido contra Forest es clave",
-        "caption": "Mauricio Pochettino considera que el partido de Manchester United contra Nottingham Forest es un 'debe ganar' para salir de la última posición en la tabla. El equipo de Pochettino ha mejorado en rendimiento, pero ha sufrido cinco derrotas en seis partidos de Premier League bajo su dirección. Pochettino busca levantar al equipo y cree que la victoria es crucial para generar momentum antes de enfrentar a rivales de descenso como Sunderland.",
-        "cover": "debe ganar",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Oliver Glasner"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "d6b03770e8a3ddfd810cd84c": {
-      "at": 1798300040,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rotherham suspende el partido tras fan hospitalizado",
-        "caption": "A los 20 minutos de juego, la contienda entre Rotherham United y Rochdale se detuvo porque un hincha necesitó atención médica y fue trasladado al hospital. Ambos planteles abandonaron la cancha y se anunció un calentamiento de 15 minutos antes de reanudar el encuentro, según informó talkSPORT.",
-        "cover": "Fan hospitalizado",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Rotherham United",
-          "Rochdale"
-        ],
-        "competicion": "League Two",
-        "ciudad": "Rotherham"
-      }
-    },
-    "328c086adc6a7421474dad3a": {
-      "at": 1798300365,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Garnacho quiere salir de Aston Villa",
-        "caption": "Alejandro Garnacho no ha estado en un equipo desde el 3 de noviembre y Unai Emery confirmó que quiere dejar el club. Su préstamo incluye una cláusula de obligación de compra condicional de alrededor de £42 millones, pero no tiene una cláusula para dejar el club antes de tiempo.",
-        "cover": "Sale Garnacho",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "ca0f2cde88af0194badac1c5": {
-      "at": 1798300473,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Premier League cortará con apuestas no licenciadas",
-        "caption": "Los clubes de la Premier League deberán terminar sus acuerdos de patrocinio con firmas de apuestas no licenciadas para la próxima temporada, según la Secretaria de Cultura Lisa Nandy. La medida busca regular las apuestas en el fútbol inglés. La Premier League sigue las regulaciones del gobierno para la próxima temporada.",
-        "cover": "Apuestas no licenciadas",
-        "visual_subject": "Lisa Nandy",
-        "personas": [
-          "Lisa Nandy"
-        ],
-        "clubes": [
-          "Premier League"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9aa4f260ac6221b0c9c109b0": {
-      "at": 1798300764,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Flamengo nombra a Joaquín Papa como nuevo DT",
-        "caption": "Joaquín Papa, de 40 años, fue anunciado como nuevo director técnico de Flamengo con contrato de dos años. El ex‑entrenador del Independiente del Valle, que logró una triple corona inédita en Ecuador, llega tras dirigir en la segunda división uruguaya.",
-        "cover": "Papa Flamengo",
-        "visual_subject": "Joaquín Papa",
-        "personas": [
-          "Joaquín Papa"
-        ],
-        "clubes": [
-          "Flamengo",
-          "Independiente del Valle",
-          "Liverpool",
-          "Racing de Montevideo",
-          "Valladolid"
-        ],
-        "competicion": [
-          "Campeonato uruguayo",
-          "Torneo Apertura"
-        ],
-        "ciudad": [
-          "Montevideo"
-        ]
-      }
-    },
-    "7b57a47252462c510c41a24b": {
-      "at": 1798301604,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull City enfrenta a Liverpool",
-        "caption": "Hull City, noveno en la tabla, recibe a Liverpool en el MKM Stadium. Hull tiene un 32% de posesión en promedio, el más bajo de la Premier. A pesar de esto, Hull sigue invicto en casa.",
-        "cover": "Hull-Liverpool",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Hull City",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "7ab944e840ca39dd4dbfd815": {
-      "at": 1798301985,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chelsea considera préstamo para Geovany Quenda",
-        "caption": "Geovany Quenda podría salir a préstamo en enero, según talkSPORT. El jugador de 19 años ha hecho solo ocho apariciones en la Premier League desde su llegada al club en verano. Quenda se unió a Chelsea por £40 millones en marzo de 2025, pero ha fallado en registrar una sola contribución goleadora. El entrenador Xabi Alonso considera a Quenda un talento a largo plazo, pero parece haber caído en desgracia en el equipo.",
-        "cover": "Préstamo",
-        "visual_subject": "Geovany Quenda",
-        "personas": [
-          "Geovany Quenda",
-          "Kendry Paez",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Sporting CP",
-          "Tottenham Hotspur",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "8d78d6a14ab761454a6399c8": {
-      "at": 1798304238,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Deportivo Madryn incorpora a Fernando Valenzuela, ex‑Racing",
-        "caption": "Deportivo Madryn presentó a Fernando Valenzuela, de 29 años, como su primer refuerzo tras ascender a Primera. El ex‑Racing, que jugó con la Selección y en los Juegos Olímpicos, llega con una larga trayectoria.",
-        "cover": "Valenzuela",
-        "visual_subject": "Fernando Valenzuela",
-        "personas": [
-          "Fernando Valenzuela"
-        ],
-        "clubes": [
-          "Deportivo Madryn",
-          "Racing",
-          "Selección Argentina"
-        ],
-        "competicion": [
-          "Primera División",
-          "Juegos Olímpicos"
-        ],
-        "ciudad": []
-      }
-    },
-    "3c45f878b9cd985cb25771f2": {
-      "at": 1798305686,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mac Allister titular en Liverpool",
-        "caption": "Alexis Mac Allister es titular en Liverpool para enfrentar a Hull City. El equipo de Iraola busca sumar tres puntos en la Premier League.",
-        "cover": "Premier League",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "Iraola"
-        ],
-        "clubes": [
-          "Hull City",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9734ba2609bfe87ad40d36c4": {
-      "at": 1798306762,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alpine retiene a Franco Colapinto y elimina GP de Países Bajos",
-        "caption": "Franco Colapinto volverá a correr para Alpine en la temporada 2027. Los organizadores del calendario descartaron el Gran Premio de Países Bajos por falta de inversión privada, sustituyéndolo por Portugal y Turquía.",
-        "cover": "GP Países Bajos",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [
-          "Alpine"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Bahréin",
-          "Portimão",
-          "Estambul"
-        ]
-      }
-    },
-    "02cb13ef6a2f4a209defa309": {
-      "at": 1798309294,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Brighton aplastó 4-0 a Fulham y se acomoda como escolta",
-        "caption": "Brighton goleó de visitante en el Craven Cottage y alcanzó la segunda posición en la Premier League. El equipo quedó como único perseguidor del Arsenal tras una actuación contundente.",
-        "cover": "Brighton goleó",
-        "visual_subject": "Brighton",
-        "personas": [],
-        "clubes": [
-          "Brighton",
-          "Fulham",
-          "Arsenal"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
-    "3194115b79be05b34573f3e8": {
-      "at": 1798309635,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bombos 2027 de la Libertadores: River, Boca y Rosario lideran",
-        "caption": "River Plate, Boca Juniors y Palmeiras encabezan los bombos de la fase de grupos de la Libertadores 2027. Rosario Central quedó como cabeza de serie del copón 2, mientras Argentinos Juniors, Platense y Belgrano de Córdoba ocupan los bombos 3 y 4, según la Conmebol. El sorteo se realizará el miércoles 17 de marzo, definiendo los grupos de la competición continental.",
-        "cover": "Bombos 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors",
-          "Palmeiras",
-          "Rosario Central",
-          "Argentinos Juniors",
-          "Platense",
-          "Belgrano de Córdoba",
-          "Independiente Rivadavia"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "b98db2ab8a72cc2d52faf785": {
-      "at": 1798310826,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern apunta a Rashford y United se niega a ceder",
-        "caption": "Bayern Munich ha señalado a Marcus Rashford como objetivo de un préstamo de enero, según informa talkSPORT. United no ha recibido ninguna oferta formal y, según el medio, sólo aceptaría la salida si asegura un reemplazo permanente. El delantero, que lleva una temporada irregular y una lesión de cadera, sería la tercera cesión del inglés en tres campañas.",
-        "cover": "Bayern apunta",
-        "visual_subject": "Marcus Rashford",
-        "personas": [
-          "Marcus Rashford",
-          "Vincent Kompany"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Manchester United",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Munich",
-          "Manchester"
-        ]
-      }
-    },
-    "572bb405a6bff34fd1459496": {
-      "at": 1798312284,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Steiner apuesta por Max Verstappen y Red Bull en 2027",
-        "caption": "Günther Steiner, exdirector del equipo Haas, declaró en el podcast “The Red Flags” que apuesta por Max Verstappen y la escudería Red Bull para la temporada 2027. Según Steiner, la reorganización de la dirección ha devuelto a los de las bebidas energéticas al camino del éxito, lo que refuerza la confianza de los hinchas en la continuidad del dominio de la escudería.",
-        "cover": "Apuesta 2027",
-        "visual_subject": "Günther Steiner",
-        "personas": [
-          "Günther Steiner",
-          "Max Verstappen"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
-    "793ae27118e79f9f6e452c19": {
-      "at": 1798312525,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Aston Villa venció 2-0 a Leeds tras un insólito blooper de Gruev",
-        "caption": "Aston Villa se metió en la pelea por la Champions League tras aprovechar un error fatal de Ilia Gruev, quien marcó en contra al intentar jugar con su arquero. Nicolas Jackson abrió el marcador para el equipo de Unai Emery, que acumula 13 partidos invicto en la Premier League. Con este resultado, el conjunto de Birmingham superó a Leeds en la tabla y quedó quinto, a un punto de Liverpool.",
-        "cover": "Blooper de Gruev",
-        "visual_subject": "Ilia Gruev",
-        "personas": [
-          "Ilia Gruev",
-          "Nicolas Jackson",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Leeds",
-          "Liverpool"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Birmingham"
-      }
-    },
-    "6f61424f57a956395b4731db": {
-      "at": 1798313604,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Carragher culpa a Jeremy Jacquet y denuncia regla absurda",
-        "caption": "Jamie Carragher criticó a Jeremy Jacquet por su error en el empate 1-1 de Liverpool contra Hull y tachó de absurda la norma que obliga a retirar al jugador lesionado durante un minuto. Según Carragher, la sanción a Joe Gomez por una entrada de Ilyas Ansah cambió la dinámica del partido, permitiendo a Hull empatar con un gol de John Egan tras la ventaja numérica.",
-        "cover": "Regla absurda",
-        "visual_subject": "Jamie Carragher",
-        "personas": [
-          "Jamie Carragher",
-          "Jeremy Jacquet",
-          "Joe Gomez",
-          "Ilyas Ansah",
-          "John Egan"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4d450bc1d7a6b7ee05d6222b": {
-      "at": 1798315164,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mac Allister marca y la renovación de Liverpool sigue en el limbo",
-        "caption": "Mac Allister anotó para Liverpool en el empate 1-1 contra Hull City, pero la negociación de su contrato sigue sin avances. Según Perfil Deportes, la extensión del vínculo está en un punto muerto y su futuro en Anfield es incierto, a pesar de ser una pieza clave del plantel.",
-        "cover": "Renovación limbo",
-        "visual_subject": "Mac Allister",
-        "personas": [
-          "Mac Allister"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "983bde8b62e569caeb6f5ee2": {
-      "at": 1798315167,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "John Egan empata para Hull",
-        "caption": "John Egan anotó el empate para Hull en un partido que Liverpool dominó pero no pudo ganar. El equipo de Sergej Jakirovic sigue sin perder en su estadio y Liverpool no gana en Hull desde 2009. La igualdad llegó después de que Alexis Mac Allister abriera el marcador para Liverpool.",
-        "cover": "1-1",
-        "visual_subject": "John Egan",
-        "personas": [
-          "John Egan",
-          "Alexis Mac Allister",
-          "Sergej Jakirovic"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "2870212a6d017c85e804b7b8": {
       "at": 1798315929,
       "provider": "cloudflare",
@@ -5207,6 +2965,2150 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "beab1e57a33d497bd0a0f98a": {
+      "at": 1798467321,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Perry Groves critica a Arsenal",
+        "caption": "Perry Groves dice que Arsenal necesita más 'swagger' en su ataque. El ex futbolista destacó la falta de brillo en el ataque del equipo después del empate 1-1 con Crystal Palace. Arsenal tiene cuatro puntos de ventaja en la tabla de la Premier League.",
+        "cover": "1-1",
+        "visual_subject": "Perry Groves",
+        "personas": [
+          "Perry Groves",
+          "Mikel Arteta",
+          "Kai Havertz",
+          "Axel Disasi"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "6b251a45fb59f71f5f3d8d91": {
+      "at": 1798467561,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Colo Barco asegura que volverá a Boca desde Chelsea",
+        "caption": "Colo Barco, lateral izquierdo de Chelsea, declaró que su objetivo es regresar a Boca Juniors. El jugador, que se instaló en Londres junto al arquero Dibu Martínez, habló del regreso al Xeneize mientras espera a su segundo hijo.",
+        "cover": "Volverá a Boca",
+        "visual_subject": "Colo Barco",
+        "personas": [
+          "Colo Barco",
+          "Dibu Martínez"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "c1eba5e99c864fe2eab18d76": {
+      "at": 1798467940,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tottenham insistirá con ofertas por Cody Gakpo",
+        "caption": "Tottenham planea hacer una nueva oferta por el delantero de Liverpool Cody Gakpo en el mercado de invierno. Si no se logra un acuerdo, el club volverá a intentarlo en el verano. Gakpo había acordado términos personales con Tottenham el verano pasado, pero el traspaso fue frustrado por Manchester City. Liverpool solo venderá si encuentra un reemplazo adecuado.",
+        "cover": "Gakpo",
+        "visual_subject": "Cody Gakpo",
+        "personas": [
+          "Cody Gakpo",
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Tottenham",
+          "Liverpool",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "e866ae3fa1a62e5fb5e7e151": {
+      "at": 1798469727,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Aranda y Flores encabezan ranking mundial de sus puestos",
+        "caption": "Aranda y Flores, los jóvenes de Boca Juniors, encabezan el ranking mundial de sus puestos según el último informe. Debutaron en Primera en 2026, fueron convocados a la Selección Argentina y cerraron el año con tres títulos, lo que respalda su posición de número uno.",
+        "cover": "Ranking mundial",
+        "visual_subject": "Aranda",
+        "personas": [
+          "Aranda",
+          "Flores"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Primera División"
+        ],
+        "ciudad": []
+      }
+    },
+    "7b81be3500735d7b5f58f122": {
+      "at": 1798469848,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          60,
+          55,
+          10,
+          70,
+          65,
+          80,
+          5,
+          30
+        ],
+        "titular": [
+          65,
+          60,
+          10,
+          75,
+          70,
+          80,
+          5,
+          35
+        ]
+      }
+    },
+    "28e2378b070ba239b1388117": {
+      "at": 1798471570,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chacho Coudet pide intensidad en Elche",
+        "caption": "Eduardo Chacho Coudet dirigió su primer entrenamiento en Elche, pidió mayor intensidad a los jugadores. Elche está 19° en la liga española, en zona de descenso. Debutará oficialmente el domingo ante Málaga.",
+        "cover": "Elche",
+        "visual_subject": "Eduardo Chacho Coudet",
+        "personas": [
+          "Eduardo Chacho Coudet",
+          "Facundo Buonanotte",
+          "Federico Redondo",
+          "Kevin Lomónaco",
+          "Matías Dituro",
+          "Ezequiel Ponce",
+          "Abiel Osorio",
+          "Marcelo Gallardo"
+        ],
+        "clubes": [
+          "Elche",
+          "River",
+          "Celta",
+          "Alavés",
+          "Málaga"
+        ],
+        "competicion": [
+          "liga española"
+        ],
+        "ciudad": [
+          "Alicante"
+        ]
+      }
+    },
+    "a9a16bc6c52ab51230f67b37": {
+      "at": 1798471704,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Barros Schelotto dirige su primera práctica en Racing y aguarda refuerzo",
+        "caption": "Guillermo Barros Schelotto dirigió su primera práctica con el plantel de Racing este lunes, según informó Olé Argentina. El club tiene prevista la revisión médica del nuevo fichaje para este martes, que sería su primer refuerzo bajo su mando.",
+        "cover": "Primera práctica",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "649c9da613711cb7ba284238": {
+      "at": 1798473917,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alonso le pide a Fofana que se disculpe",
+        "caption": "Wesley Fofana fue abucheado por los hinchas de Chelsea después de ingresar en el partido contra Coventry. Xabi Alonso cree que Fofana debe aceptar su responsabilidad y disculparse por sus errores. Sin embargo, un minuto después de ingresar, Fofana cometió otro error que permitió el gol de Ephron Mason-Clark. La solución para Alonso es que Fofana se disculpe, pero para los hinchas, la solución es más simple: no jugarlo.",
+        "cover": "Abucheado",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Coventry"
+        ],
+        "competicion": null,
+        "ciudad": null
+      }
+    },
+    "dd04f35f7b82ee97aa847c77": {
+      "at": 1798474068,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Desmienten rumores sobre el supuesto traspaso de Vinícius Júnior a Barcelona",
+        "caption": "La prensa catalana instaló la versión de que Vinícius Júnior habría sido ofrecido al Barcelona, pero la información carece de sustento real. El extremo brasileño mantiene contrato vigente con Real Madrid y no existen negociaciones formales entre los clubes rivales.",
+        "cover": "Desmienten rumores",
+        "visual_subject": "Vinícius Júnior",
+        "personas": [
+          "Vinícius Júnior"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Barcelona"
+        ],
+        "competicion": "La Liga",
+        "ciudad": "Madrid"
+      }
+    },
+    "d1ce444a95d5493eb5a0f2e4": {
+      "at": 1798476849,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Tres argentinos nominados a Globe Soccer Awards",
+        "caption": "La gala se lleva a cabo desde Dubái. Mirá los ganadores de la Liga de España 2025/26.",
+        "cover": "Globe Soccer",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Liga de España",
+          "Globe Soccer Awards"
+        ],
+        "ciudad": [
+          "Dubái"
+        ]
+      }
+    },
+    "e4ed1240d73c989ceeaef9f4": {
+      "at": 1798478984,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Yoshan Valois jugó torneo barrial en Colombia",
+        "caption": "Yoshan Valois, delantero de Lanús, disputó la Copa Videojuegos 2026 en Cértegui, Colombia, y se coronó campeón con su equipo La Timba. El jugador de 22 años, por cuyo pase Lanús pagó 1.300.000 dólares, estuvo cerca de lesionarse en el torneo. El club evalúa los pasos a seguir después de que el episodio saliera a la luz.",
+        "cover": "Torneo barrial",
+        "visual_subject": "Yoshan Valois",
+        "personas": [
+          "Yoshan Valois"
+        ],
+        "clubes": [
+          "Lanús"
+        ],
+        "competicion": [
+          "Copa Videojuegos 2026"
+        ],
+        "ciudad": [
+          "Cértegui",
+          "Istmina"
+        ]
+      }
+    },
+    "b4849adc288c095fb6bb256d": {
+      "at": 1798479235,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mourinho decide no vender a Vinicius",
+        "caption": "Jose Mourinho decidió mantener a Vinicius Junior en el Real Madrid para la segunda mitad de la temporada. Arsenal también considera a Kenan Yildiz como opción, pero Juventus pide £100m por su transferencia.",
+        "cover": "No venta",
+        "visual_subject": "Jose Mourinho",
+        "personas": [
+          "Jose Mourinho",
+          "Vinicius Junior",
+          "Kenan Yildiz"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Arsenal",
+          "Juventus"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "31f66e57c567bdec64ded26f": {
+      "at": 1798480731,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          60,
+          55,
+          20,
+          80,
+          70,
+          90,
+          10,
+          30
+        ],
+        "titular": [
+          65,
+          60,
+          20,
+          78,
+          68,
+          88,
+          10,
+          35
+        ]
+      }
+    },
+    "72a413257eb257ce44a6e231": {
+      "at": 1798481105,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Inglaterra prohíbe publicidad de casas de apuestas en Premier League",
+        "caption": "El Gobierno británico prohibió acuerdos con operadores sin licencia desde agosto de 2027. Esta medida amplía las restricciones de auspicio de juego online que ya regulan entre los clubes de la Premier League. Se implementa a partir de agosto de 2027 y afecta a marcas de apuestas. Detalles del Perfil Deportes.",
+        "cover": "Prohíbe apuestas",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "32846a029eec77be8daf41f4": {
+      "at": 1798481575,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ian Wright acusa a Max Dowman de no hacer los básicos",
+        "caption": "Ian Wright acusó a Max Dowman de no hacer los básicos en el 1-1 del Arsenal. Ian Wright dijo en Sky Sports que Havertz y los otros delanteros deberían burlear oportunidades simples, y que Eze y Madueke no llegaron a causar problemas al entrar.",
+        "cover": "Max Dowman",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright",
+          "Max Dowman",
+          "Kai Havertz",
+          "Eberechi Eze",
+          "Noni Madueke",
+          "Martin Odegaard",
+          "Dean Henderson"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c4eb35e00b6d77805c018800": {
+      "at": 1798481681,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Central Córdoba incorpora a Ramiro Carrera, campeón de la Sudamericana",
+        "caption": "Ramiro Carrera firmó con Central Córdoba hasta diciembre de 2028. El mediocampista ofensivo, campeón de la Sudamericana, se suma al plantel que Juan Manuel Azcónzábal está armando para pelear por la permanencia en Primera.",
+        "cover": "Ramiro Carrera",
+        "visual_subject": "Ramiro Carrera",
+        "personas": [
+          "Ramiro Carrera",
+          "Juan Manuel Azcónzábal"
+        ],
+        "clubes": [
+          "Central Córdoba"
+        ],
+        "competicion": [
+          "Primera"
+        ],
+        "ciudad": []
+      }
+    },
+    "5591eca7d9e61053dec04bf7": {
+      "at": 1798481957,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Nicolás Russo apunta contra la Ciudad y pide visitantes en 2027",
+        "caption": "Nicolás Russo, presidente de Lanús, quiere recibir a las hinchadas rivales en La Fortaleza durante 2027 porque el club pierde 65 millones de pesos más 15 millones de concentración cada vez que juega de local sin visitantes. Nicolás Russo apuntó contra los organismos de seguridad de la Ciudad de Buenos Aires y pidió que la AFA obligue a los clubes porteños a mudar sus localías si no hay reciprocidad. Claudio Tapia dijo que retomará las conversaciones con las autoridades porteñas, mientras Lanús cerró noviembre con un superávit superior a 4.037 millones de pesos.",
+        "cover": "Visitantes en 2027",
+        "visual_subject": "Nicolás Russo",
+        "personas": [
+          "Nicolás Russo",
+          "Claudio Tapia",
+          "Cristian Malaspina",
+          "Alberto Lecchi"
+        ],
+        "clubes": [
+          "Lanús",
+          "Banfield",
+          "Talleres",
+          "River",
+          "Boca",
+          "Racing",
+          "Rosario Central",
+          "Argentinos Juniors",
+          "Colegiales",
+          "Almagro",
+          "Temperley",
+          "Nueva Chicago",
+          "Estudiantes",
+          "San Lorenzo",
+          "Huracán"
+        ],
+        "competicion": [
+          "fútbol argentino"
+        ],
+        "ciudad": [
+          "Ciudad de Buenos Aires",
+          "Córdoba"
+        ]
+      }
+    },
+    "6d3b3a4e1a2d71cec497543e": {
+      "at": 1798483534,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Botafogo incorpora a exfinalista de Libertadores de Estudiantes",
+        "caption": "Botafogo cerró la incorporación de un exfinalista de la Libertadores que jugó en Estudiantes. El refuerzo busca ayudar al Fogão a volver a la Serie A tras el descenso.",
+        "cover": "Exfinalista",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Botafogo",
+          "Estudiantes"
+        ],
+        "competicion": [
+          "Serie B",
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "80a46362d545575f4c761223": {
+      "at": 1798483637,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lanús evalúa futuro de Yoshan Valois tras riesgo en torneo barrial",
+        "caption": "Yoshan Valois, delantero de Lanús, disputó la Copa Videojuegos 2026 en Colombia y estuvo a punto de lesionarse al jugar la final con \"La Timba\". El club, que invirtió 1.300.000 dólares en su pase, ahora analiza los pasos a seguir tras su campeonato y el peligro de haber jugado en una cancha de dimensiones reglamentarias fuera de la pretemporada.",
+        "cover": "Riesgo en Colombia",
+        "visual_subject": "Yoshan Valois",
+        "personas": [
+          "Yoshan Valois"
+        ],
+        "clubes": [
+          "Lanús",
+          "La Timba"
+        ],
+        "competicion": [
+          "Copa Videojuegos 2026"
+        ],
+        "ciudad": [
+          "Cértegui"
+        ]
+      }
+    },
+    "ee15d2b7a1d5cd87cbebb855": {
+      "at": 1798485841,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Alayes descarta Boca y apunta a Vasco para Tiago Palacios",
+        "caption": "Agustín Alayes aseguró que Boca no está interesado en Tiago Palacios y que el volante podría sumarse al Vasco. El exjugador de Estudiantes habló a una semana de la primera charla oficial entre los clubes, indicando que la negociación con el Vasco avanza mientras Boca sigue sin presentar una oferta.",
+        "cover": "Boca fuera",
+        "visual_subject": "Agustín Alayes",
+        "personas": [
+          "Agustín Alayes",
+          "Tiago Palacios"
+        ],
+        "clubes": [
+          "Estudiantes",
+          "Vasco",
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "eaf344e52f6b70a359ff6c0e": {
+      "at": 1798488827,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool y Chelsea quieren a Carreras",
+        "caption": "Liverpool, Chelsea y Roma están interesados en el lateral izquierdo del Real Madrid, Alvaro Carreras. El jugador de 23 años es objetivo de varios clubes para el mercado de pases. AC Milan y Atletico Madrid también siguen al extremo derecho de Manchester United, Amad Diallo.",
+        "cover": "Carreras",
+        "visual_subject": "Alvaro Carreras",
+        "personas": [
+          "Alvaro Carreras",
+          "Amad Diallo"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Chelsea",
+          "Real Madrid",
+          "Manchester United",
+          "AC Milan",
+          "Atletico Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "27ba33b06cbca5ab02472683": {
+      "at": 1798489188,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Quimsa derrota a Olímpico 72-67",
+        "caption": "Quimsa le ganó a Olímpico en el Estadio Vicente Rosales. La Fusión se impuso por 72-67.",
+        "cover": "72-67",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Quimsa",
+          "Olímpico"
+        ],
+        "competicion": [
+          "Liga Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "7cc1bdad17444376e73f7782": {
+      "at": 1798491011,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Al Ahly supera a River y Boca",
+        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Fue elegido por los hinchas de todo el mundo, imponiéndose ante 17 equipos. La noticia fue informada por Olé Argentina.",
+        "cover": "Al Ahly",
+        "visual_subject": "Al Ahly",
+        "personas": [],
+        "clubes": [
+          "Al Ahly",
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Globe Soccer Awards"
+        ],
+        "ciudad": []
+      }
+    },
+    "c15dcff55c54a3710a18bba4": {
+      "at": 1798491015,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodolfo Arruabarrena apunta a un lateral que rivalizará con Lautaro Blanco",
+        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca.",
+        "cover": "Lateral",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena",
+          "Lautaro Blanco"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Racing de Estrasburgo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b593ed2e3aaf198d47eb7154": {
+      "at": 1798491016,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
+        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto.",
+        "cover": "Fallas en Alpine",
+        "visual_subject": "Pierre Gasly",
+        "personas": [
+          "Pierre Gasly",
+          "Franco Colapinto"
+        ],
+        "clubes": [
+          "Alpine",
+          "Racing Bulls",
+          "Red Bull"
+        ],
+        "competicion": "Fórmula 1",
+        "ciudad": "Enstone"
+      }
+    },
+    "ce9aab567a3bb8182342e13f": {
+      "at": 1798491170,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Sergio Rochet se une al Inter Miami",
+        "caption": "Sergio Rochet, arquero uruguayo que estuvo cerca de jugar en River y Boca, se incorporará al Inter Miami de Lionel Messi. El guardameta de 33 años llegará como agente libre y firmará por 18 meses. Rochet jugó dos Mundiales y dejará Internacional de Porto Alegre.",
+        "cover": "Inter Miami",
+        "visual_subject": "Sergio Rochet",
+        "personas": [
+          "Sergio Rochet",
+          "Lionel Messi",
+          "Luis Suárez",
+          "Fernando Muslera",
+          "Marcelo Bielsa"
+        ],
+        "clubes": [
+          "Inter Miami",
+          "River Plate",
+          "Boca Juniors",
+          "Internacional de Porto Alegre"
+        ],
+        "competicion": [
+          "MLS",
+          "Mundial"
+        ],
+        "ciudad": [
+          "Miami",
+          "Porto Alegre"
+        ]
+      }
+    },
+    "d19369ddbfbc84d183e194ee": {
+      "at": 1798491290,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca Juniors avanza en fichaje de Mateo Del Blanco",
+        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que los clubes están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027.",
+        "cover": "Del Blanco",
+        "visual_subject": "Mateo Del Blanco",
+        "personas": [
+          "Mateo Del Blanco",
+          "Rodolfo Arruabarrena",
+          "Juan Román Riquelme",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Racing de Estrasburgo",
+          "Unión de Santa Fe"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "ce7debef73662f1ba56be927": {
+      "at": 1798493734,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ignacio Ovando supera a Valentin Zabransky y roza 200 millones",
+        "caption": "El estudio del CIES ubicó a 14 futbolistas argentinos entre los mejores Sub 20 sin jugar en ligas europeas, con Ignacio Ovando liderando con 857 puntos y una posible transferencia de 186 a 226 millones de euros. Ovando, marcador central de Rosario Central, supera a Valentin Zabransky en 66 puntos y podría convertirse en la venta más cara del club rosarino.",
+        "cover": "200 millones",
+        "visual_subject": "Ignacio Ovando",
+        "personas": [
+          "Ignacio Ovando",
+          "Valentin Zabransky",
+          "Tomás Aranda",
+          "Leonel Flores",
+          "Tobías Andrada",
+          "Álvaro Montoro",
+          "Giovanni Cantizano",
+          "Giovanni Baroni",
+          "Valentín Dávila"
+        ],
+        "clubes": [
+          "Boca",
+          "River",
+          "Rosario Central",
+          "Racing",
+          "Independiente",
+          "Botafogo",
+          "Talleres",
+          "Salzburgo"
+        ],
+        "competicion": "Sub 20",
+        "ciudad": [
+          "Rosario"
+        ]
+      }
+    },
+    "428c1e6e01a23a984d25ca6b": {
+      "at": 1798493825,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Manchester City visita a Everton buscando descontar puntos al Arsenal",
+        "caption": "Manchester City visita a Everton buscando ganar y descontar puntos al Arsenal, con Enzo Fernández liderando el plantel. Se esperan las probables formaciones de ambos equipos, con posibles cambios en la defensa de City y la portería de Everton.",
+        "cover": "Probables formaciones",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton",
+          "Arsenal"
+        ],
+        "competicion": "Premier League",
+        "ciudad": []
+      }
+    },
+    "7c15fb6206351a491c42a3f7": {
+      "at": 1798493873,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mourinho decide vender a Vinicius al Arsenal",
+        "caption": "Jose Mourinho decidió vender a Vinicius Junior al Arsenal, aunque el club quiere que quede para la segunda mitad de la temporada. Arsenal también mira a Kenan Yildiz, pero la Juventus pide £100 millones por su traspaso."
+      }
+    },
+    "536054069b0857f68dddb59d": {
+      "at": 1798493889,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal descarta vender a Myles Lewis-Skelly en el mercado invernal",
+        "caption": "Fabrizio Romano confirmó que el club no planea vender al mediocampista pese a quedar fuera de las últimas convocatorias de Mikel Arteta. El entrenador justificó la ausencia del jugador por una decisión técnica ante la limitación de cupos en el plantel."
+      }
+    },
+    "fe410823749b78d5eee604b0": {
+      "at": 1798493899,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Tottenham acelera por Samu Omorodion para enero",
+        "caption": "Tottenham Hotspur planea acelerar la operación para fichar al delantero de Porto Samu Omorodion, que se convirtió en su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de rescisión de 100 millones de euros. A pesar de esto, Tottenham sigue firme en la idea de explorar la posibilidad de un fichaje."
+      }
+    },
+    "28afb773fe49c98ff662dba1": {
+      "at": 1798494300,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pochettino sigue con Shaw y Dorgu fuera de posición",
+        "caption": "Mauricio Pochettino ha sido aconsejado para seguir jugando a Luke Shaw y Dorgu fuera de su posición habitual en los próximos partidos. Shaw jugó de central y Dorgu de lateral izquierdo en la victoria 2-0 contra Nottingham Forest. El exjugador del Arsenal, Martin Keown, considera que esta alineación es clave para que el Manchester United se aleje de la zona de descenso.",
+        "cover": "2-0",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Luke Shaw",
+          "Dorgu",
+          "Martin Keown"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Nottingham Forest",
+          "Sunderland",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester"
+        ]
+      }
+    },
+    "d5e3c786d9e49ce7b995a012": {
+      "at": 1798494895,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Djokovic eliminó a Zverev para ir por el millonario premio",
+        "caption": "Djokovic derrotó a Zverev para ir por el millonario premio en Arabia Saudita. El número 27 del mundo venció a Carlitos en el otro lado de la llave.",
+        "cover": "Djokovic derrotó",
+        "visual_subject": "Djokovic",
+        "personas": [
+          "Djokovic",
+          "Zverev",
+          "Musetti",
+          "Alcaraz",
+          "Carlitos",
+          "Nole"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Six Kings Slam"
+        ],
+        "ciudad": []
+      }
+    },
+    "b2281b5f347f2a09f7622fd2": {
+      "at": 1798495039,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Candela Francisco fue 15ª con 7,5 puntos en el Mundial de rápidas",
+        "caption": "Candela Francisco, ajedrecista argentina, finalizó 15ª con 7,5 puntos tras 11 rondas en el Mundial de rápidas de Estambul. Mejoró ampliamente su actuación de 2025 y este martes arranca en el Mundial de Blitz.",
+        "cover": "7,5 puntos",
+        "visual_subject": "Candela Francisco",
+        "personas": [
+          "Candela Francisco"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Mundial de rápidas de Estambul",
+          "Mundial de Blitz"
+        ],
+        "ciudad": [
+          "Estambul"
+        ]
+      }
+    },
+    "43599c2ded542c4d7e36cc02": {
+      "at": 1798495140,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca Juniors avanza en el fichaje de Mateo Del Blanco",
+        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que las conversaciones están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027."
+      }
+    },
+    "0b26c9138a70b4b5dfbcbddd": {
+      "at": 1798495793,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Marcos Llorente defiende a Julián Álvarez",
+        "caption": "Marcos Llorente calificó a Julián Álvarez como un compañero maravilloso. El mediocampista destacó la calidad humana del delantero argentino y su disponibilidad en el vestuario. Llorente también se refirió a los errores que pudo haber cometido Álvarez en lo deportivo, pero sentenció que las cosas ya están hechas.",
+        "cover": "Defensa de Llorente",
+        "visual_subject": "Marcos Llorente",
+        "personas": [
+          "Marcos Llorente",
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "806bae5344a6aa371f7a5f56": {
+      "at": 1798496138,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Novak Djokovic vence a Alexander Zverev 6-3 y 6-4",
+        "caption": "Novak Djokovic venció a Alexander Zverev 6-3 y 6-4. Accede a la final del Six Kings Slam, donde enfrentará a Lorenzo Musetti por 6 millones de dólares y una raqueta dorada.",
+        "cover": "6-3 y 6-4",
+        "visual_subject": "Novak Djokovic",
+        "personas": [
+          "Novak Djokovic",
+          "Alexander Zverev",
+          "Lorenzo Musetti"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Six Kings Slam"
+        ],
+        "ciudad": [
+          "Riad"
+        ]
+      }
+    },
+    "8416a848a023d485ab34c8f4": {
+      "at": 1798496553,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Janson dijo que su paso por Boca no fue el mejor",
+        "caption": "Janson, con un préstamo en Gimnasia, dijo que su paso por Boca no fue el mejor, según Olé Argentina. Janson volvió a tener protagonismo al pasar a Gimnasia, según Olé Argentina. Las críticas lo siguen y al terminar su actual préstamo le espera un futuro, según Olé Argentina.",
+        "cover": "paso por Boca",
+        "visual_subject": "Janson",
+        "personas": [
+          "Janson"
+        ],
+        "clubes": [
+          "Boca",
+          "Gimnasia"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "3357c3f5c13da95b6e684dc2": {
+      "at": 1798497851,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "El Al Ahly supera a River y Boca",
+        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Lo eligieron los hinchas de todo el mundo, imponiéndose ante 15 equipos más. La noticia la dio Olé Argentina."
+      }
+    },
+    "b6efbbd5df9dcfca38ac7d3d": {
+      "at": 1798499022,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jannik Sinner se retira del Australian Open 2027 por lesión",
+        "caption": "El italiano Jannik Sinner, número 2 del ranking ATP, anunció su baja del Australian Open 2027 por lesión. Su ausencia deja el cuadro abierto y complica la defensa del título para los favoritos, mientras 10 argentinos competirán en el cuadro masculino.",
+        "cover": "Sinner baja",
+        "visual_subject": "Jannik Sinner",
+        "personas": [
+          "Jannik Sinner"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Australian Open 2027"
+        ],
+        "ciudad": [
+          "Melbourne"
+        ]
+      }
+    },
+    "8de80f8c633e4c6e08a3c0bc": {
+      "at": 1798500244,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Bombonera es uno de los estadios más icónicos",
+        "caption": "La Bombonera fue incluida por OneFootball entre los 11 estadios más icónicos del mundo. Es el único representante argentino de la lista, que incluye estadios como el Giuseppe Meazza y el Camp Nou. La elección se basa en la historia, tradición y ambiente de cada estadio.",
+        "cover": "La Bombonera",
+        "visual_subject": "La Bombonera",
+        "personas": [
+          "Carlos Tevez",
+          "Edwin Van der Sar",
+          "Patrice Evra",
+          "Gianluigi Buffon"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Inter",
+          "Milan",
+          "Manchester United",
+          "Barcelona",
+          "Flamengo",
+          "Fluminense"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "88d0bbde03e50b80a95a0c8b": {
+      "at": 1798500245,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ian Wright arremete contra los delanteros del Arsenal y exige fichaje",
+        "caption": "Ian Wright, exdelantero del Arsenal, denunció que la línea ofensiva del equipo ha sumado solo 15 goles y cinco asistencias en la campaña. Exigió que el club busque un delantero de referencia en el mercado de enero para cambiar la mentalidad y evitar que la delantera sea la peor de los campeones de este siglo.",
+        "cover": "Ian Wright fichaje",
+        "visual_subject": "Ian Wright",
+        "personas": [
+          "Ian Wright"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "147f7d83bd19bc0c2f315022": {
+      "at": 1798500251,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rodolfo Arruabarrena apunta a un lateral que competirá con Lautaro Blanco",
+        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca."
+      }
+    },
+    "59e502a0865230b5e26b1480": {
+      "at": 1798500256,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
+        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto."
+      }
+    },
+    "52231672db8b91ef38ac3d65": {
+      "at": 1798502567,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Gustavo Costas descarta a Agustín Almendra en Cerro Porteño",
+        "caption": "Agustín Almendra quedó fuera de los planes de Gustavo Costas en Cerro Porteño tras no lograr continuidad. El mediocampista, que venía de ganar la Copa Sudamericana, ya había perdido terreno con el mismo entrenador durante su paso por Racing.",
+        "cover": "Almendra descartado",
+        "visual_subject": "Agustín Almendra",
+        "personas": [
+          "Agustín Almendra",
+          "Gustavo Costas"
+        ],
+        "clubes": [
+          "Racing",
+          "Cerro Porteño"
+        ],
+        "competicion": [
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "10ad513b04c5ab3289a1b3a7": {
+      "at": 1798502573,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "dato": [
+          65,
+          70,
+          60,
+          85,
+          75,
+          90,
+          50,
+          60
+        ],
+        "titular": [
+          85,
+          80,
+          75,
+          90,
+          85,
+          95,
+          65,
+          75
+        ]
+      }
+    },
+    "a477c0efdc41cd004f365e54": {
+      "at": 1798503304,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Gastón Benedetti se va a préstamo a Botafogo por 150 mil euros",
+        "caption": "Gastón Benedetti deja Estudiantes y se va a préstamo a Botafogo por un año, con un cargo de 150 mil euros y una opción de compra del 70% de su ficha. Era titular con Alexander Medina en Estudiantes, aunque el DT también ubicó a Tomás Palacios en ese rol sobre el final del año. Botafogo, bajo la multipropiedad de John Textor, descendió a la Serie B de Brasil tras pelear la permanencia, dos años después de ser campeón del Brasileirao y la Copa Libertadores. La operación fue informada por la agencia NA y será la primera experiencia internacional del jugador de 25 años.",
+        "cover": "Préstamo a Botafogo",
+        "visual_subject": "Gastón Benedetti",
+        "personas": [
+          "Gastón Benedetti",
+          "Alexander Medina",
+          "Tomás Palacios",
+          "John Textor",
+          "Thiago Almada"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata",
+          "Botafogo"
+        ],
+        "competicion": [
+          "Serie B",
+          "Brasileirao",
+          "Copa Libertadores",
+          "Sudamericana"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "db9b8d51877b296b76e700ef": {
+      "at": 1798503353,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Santos no se desarma: Gabigol extiende su préstamo por un año",
+        "caption": "Gabigol extiende su préstamo en Santos por un año más, según Olé Argentina. El delantero, amigo y cuñado de Neymar, está a préstamo desde Cruzeiro y el anuncio será oficial en las próximas horas. Santos busca competir en la Libertadores sin desarmar su plantel.",
+        "cover": "Gabigol un año",
+        "visual_subject": "Gabigol",
+        "personas": [
+          "Gabigol",
+          "Neymar"
+        ],
+        "clubes": [
+          "Santos",
+          "Cruzeiro"
+        ],
+        "competicion": [
+          "Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "717bcf0618a9d7eed5c8172c": {
+      "at": 1798505240,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Manchester City no juega en el Championship ni en el basquet",
+        "caption": "Manchester City juega Everton en la Premier League a las 17:00. La agenda del martes muestra Wrexham vs. Blackburn Rovers en el Championship y San Martín de Corrientes vs. Regatas de Corrientes en el basquet.",
+        "cover": "Manchester City",
+        "visual_subject": "Manchester City",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Tottenham",
+          "Brighton",
+          "Everton",
+          "Wrexham",
+          "Blackburn Rovers",
+          "Southampton",
+          "West Ham",
+          "Benfica",
+          "Sporting de Lisboa",
+          "San Martín de Corrientes",
+          "Regatas de Corrientes"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship",
+          "Liga de Portugal",
+          "Mundial 2026",
+          "Liga Nacional de basquet"
+        ],
+        "ciudad": []
+      }
+    },
+    "358024bec91c5325b568e9a6": {
+      "at": 1798505355,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Quimsa le ganó a Olímpico",
+        "caption": "Quimsa derrotó a Olímpico por 72-67 en el Estadio Vicente Rosales. La Fusión se quedó con el clásico santiagueño de básquet.",
+        "cover": "72-67",
+        "visual_subject": "Quimsa",
+        "personas": [],
+        "clubes": [
+          "Quimsa",
+          "Olímpico"
+        ],
+        "competicion": [
+          "Liga Nacional"
+        ],
+        "ciudad": []
+      }
+    },
+    "13e0702b512a3e945a180583": {
+      "at": 1798508111,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River busca a Nicolas Tagliafico para sumarlo como refuerzo en 2027",
+        "caption": "Nicolas Tagliafico analiza ofertas de River, Independiente y clubes europeos mientras transita sus últimos seis meses de contrato en Lyon. El defensor campeón del mundo quedará libre a mitad de año y definirá su futuro club tras finalizar su vínculo en Francia.",
+        "cover": "Nicolas Tagliafico",
+        "visual_subject": "Nicolas Tagliafico",
+        "personas": [
+          "Nicolas Tagliafico"
+        ],
+        "clubes": [
+          "River Plate",
+          "Olympique de Lyon",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires",
+          "Lyon"
+        ]
+      }
+    },
+    "2ffa01cdcf93fff1f049d550": {
+      "at": 1798508156,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Gastón Benedetti abandona Estudiantes y pasa Botafogo",
+        "caption": "Gastón Benedetti, lateral izquierdo del Estudiantes de La Plata, se traslada al Botafogo. Según La Nación Deportes, el préstamo dura un año con cargo de 150000 euros y opción de compra del 70% de la ficha. A los 25 años, Benedetti tendrá su primera experiencia en el fútbol internacional, reforzando a un club brasileño. Botafogo, que descendió a la Serie B, pierde su categoría esta temporada.",
+        "cover": "Benedetti Botafogo",
+        "visual_subject": "Gastón Benedetti",
+        "personas": [
+          "Gastón Benedetti",
+          "Estudiantes de La Plata",
+          "Botafogo"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata",
+          "Botafogo"
+        ],
+        "competicion": "Serie B",
+        "ciudad": "La Plata"
+      }
+    },
+    "fd8f536d430e23241a5669d5": {
+      "at": 1798508467,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester City juega ante Everton",
+        "caption": "El Manchester City se enfrenta a Everton en la Premier League este martes. El partido se transmitirá por ESPN a las 17 horas.",
+        "cover": "Everton - Manchester City",
+        "visual_subject": "Manchester City",
+        "personas": [],
+        "clubes": [
+          "Manchester City",
+          "Everton",
+          "Tottenham",
+          "Brighton",
+          "Wrexham",
+          "Blackburn Rovers",
+          "Southampton",
+          "West Ham",
+          "Benfica",
+          "Sporting de Lisboa",
+          "San Martín de Corrientes",
+          "Regatas de Corrientes"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship",
+          "Liga Nacional",
+          "Liga de Portugal"
+        ],
+        "ciudad": []
+      }
+    },
+    "df2f6bc72346729c350ff724": {
+      "at": 1798509810,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Boca ofreció cuatro millones por Tiago Palacios y Estudiantes pide cinco",
+        "caption": "Tiago Palacios se estanca en Boca y Estudiantes pide cinco millones. El Xeneize ofreció cuatro millones brutos por el pase y no acepta incluir a Milton Giménez. Agustín Alayes, mánager de Estudiantes, dijo que el tema está muy frío aunque no descartó reflotarlo.",
+        "cover": "Palacios se estanca",
+        "visual_subject": "Tiago Palacios",
+        "personas": [
+          "Tiago Palacios",
+          "Agustín Alayes",
+          "Francisco Álvarez",
+          "Lucas Blondel",
+          "Mateo del Blanco",
+          "Milton Giménez"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Argentinos Juniors",
+          "Lanús",
+          "Independiente",
+          "Panathinaikos"
+        ],
+        "competicion": [
+          "Copa Libertadores 2027"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
+      }
+    },
+    "a43d6afc8264199bddb3d764": {
+      "at": 1798509816,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Promesas del Paris Saint-Germain se burlan de juveniles del Barcelona",
+        "caption": "Los chicos del Paris Saint-Germain eliminaron al Barcelona por 2-1 en LaLiga FC Futures y desataron la bronca por sus gestos antideportivos al final. El árbitro tuvo que intervenir en la cancha tras el pitazo que selló la clasificación francesa a semifinales.",
+        "cover": "Burlas en cancha",
+        "visual_subject": "",
+        "personas": [
+          "Bagayoko",
+          "Destiny Kosiso",
+          "Lenny Ainon"
+        ],
+        "clubes": [
+          "Paris Saint-Germain",
+          "Barcelona",
+          "Real Betis"
+        ],
+        "competicion": "LaLiga FC Futures",
+        "ciudad": "Gran Canaria"
+      }
+    },
+    "e7eaca89940dfa872ebef67f": {
+      "at": 1798510655,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hernán Walter Etman renuncia en San Lorenzo",
+        "caption": "Hernán Walter Etman, vocal 2° de la comisión directiva, presentó su renuncia debido a diferencias con el presidente Marcelo Culotta. Esta salida se suma a las renuncias previas de Guillermo Franco y Martín Saric. San Lorenzo necesita vender a Alexis Cuello y Nicolás Tripichio para pagar deudas y levantar las inhibiciones de la FIFA.",
+        "cover": "Crisis en San Lorenzo",
+        "visual_subject": "Hernán Walter Etman",
+        "personas": [
+          "Hernán Walter Etman",
+          "Marcelo Culotta",
+          "Guillermo Franco",
+          "Martín Saric",
+          "Alexis Cuello",
+          "Nicolás Tripichio"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Racing",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "781601f234bec0dc7c92d2b3": {
+      "at": 1798512959,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River busca a Nicolás Tagliafico para sumarlo como refuerzo en 2027",
+        "caption": "Nicolás Tagliafico analiza ofertas de Núñez, Avellaneda y Europa a seis meses de quedar libre en Lyon. El defensor campeón del mundo evalúa esas ofertas para definir su futuro club."
+      }
+    },
+    "f65050f23abc071ab2f2a797": {
+      "at": 1798514567,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alex Arce (Independiente Rivadavia) lidera con 20 goles, lejos del techo mundial",
+        "caption": "Alex Arce anotó 20 tantos con Independiente Rivadavia y se quedó con la tabla de goleadores del fútbol argentino 2026. En el plano internacional el top ten necesitó 40 o más goles, con Harry Kane liderando con 56. La diferencia evidencia la escasez de redes en las canchas locales. Además, Arce fue el máximo anotador de la Copa Libertadores con 9 goles en 7 partidos, pese a la eliminación de la Lepra en octavos.",
+        "cover": "20 goles",
+        "visual_subject": "Alex Arce",
+        "personas": [
+          "Alex Arce"
+        ],
+        "clubes": [
+          "Independiente Rivadavia"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Primera Nacional"
+        ],
+        "ciudad": [
+          "Mendoza"
+        ]
+      }
+    },
+    "468a3f49f0038c73ece971ae": {
+      "at": 1798524697,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Dortmund supera a Arsenal en dinero de Champions",
+        "caption": "Dortmund superó a Arsenal en la tabla de premios de la Champions League. Algunos equipos ya han ganado más de £50m en la temporada 2026/27. El sistema de distribución de premios de la UEFA asigna £2.1bn a los clubes de la Champions League y Super Cup.",
+        "cover": "£50m",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Dortmund",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ed23f7f0d15997e38d804850": {
+      "at": 1798528039,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mikel Arteta busca refuerzos en enero",
+        "caption": "Arsenal necesita un atacante izquierdo de elite después de no fichar a Morgan Rogers y Vinicius Jr en verano. El director deportivo Andrea Berta enfrenta un desafío para encontrar un jugador adecuado en un mercado con pocas opciones realistas. La edad promedio del plantel de Arsenal es la tercera más alta de la Premier League.",
+        "cover": "Refuerzos",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Andrea Berta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Brighton",
+          "Everton",
+          "Bournemouth",
+          "Lille",
+          "Paris St-Germain"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b932c1f02446029f666ef68f": {
+      "at": 1798530944,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Red Bull renueva a figuras clave",
+        "caption": "Red Bull ha renovado a otras dos figuras clave tras los anuncios de Max Verstappen y Laurent Mekies. Verstappen anunció su renovación hasta 2030, mientras que Mekies firmó hasta 2031.",
+        "cover": "Renovaciones",
+        "visual_subject": "",
+        "personas": [
+          "Max Verstappen",
+          "Laurent Mekies"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "6fa430360473a6d0d4d6470b": {
+      "at": 1798533305,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mikel Arteta busca refuerzos para el Arsenal en enero",
+        "caption": "El Arsenal necesita un atacante izquierdo de jerarquía tras no concretar los fichajes de Morgan Rogers y Vinicius Jr. El director deportivo Andrea Berta tiene un desafío difícil por la falta de opciones en el mercado. Además, el plantel es el tercero más veterano de la Premier League."
+      }
+    },
+    "0840949184de8eea4a96616e": {
+      "at": 1798533732,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Thomas Frank supera a Arsenal",
+        "caption": "Crystal Palace, dirigido por Thomas Frank, frustró a Arsenal con una táctica sólida. Palace se dispuso en un 5-3-2 y utilizó su mediocampista para marcar el pase interior, mientras que su defensa y mediocampo se unían para presionar a Arsenal cuando intentaba ir por la banda. Arsenal no pudo crear suficientes oportunidades claras de gol y se vio limitado por la disciplina táctica de Palace.",
+        "cover": "Táctica de Palace",
+        "visual_subject": "Thomas Frank",
+        "personas": [
+          "Thomas Frank",
+          "Pep Guardiola",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Crystal Palace",
+          "Arsenal",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c16ca2ffa2db59f7f4f6583e": {
+      "at": 1798539407,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Konate deja Liverpool por Real Madrid",
+        "caption": "Ibrahima Konate dice que su salida de Liverpool no fue lo que los hinchas creen. Ahora en Real Madrid, busca ser el mejor defensor central del mundo. Konate jugó 183 partidos con Liverpool y ganó la Premier League, la FA Cup y la League Cup dos veces.",
+        "cover": "Real Madrid",
+        "visual_subject": "Ibrahima Konate",
+        "personas": [
+          "Ibrahima Konate",
+          "Jose Mourinho",
+          "Diogo Jota"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Madrid",
+          "Dubai"
+        ]
+      }
+    },
+    "09d65580be45c9987c259ff4": {
+      "at": 1798539973,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "dato": [
+          45,
+          50,
+          40,
+          60,
+          55,
+          30,
+          40,
+          35
+        ],
+        "titular": [
+          75,
+          70,
+          65,
+          75,
+          70,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    "c41b492593579fa1a5b4bbae": {
+      "at": 1798541563,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gabby Agbonlahor cree que Arsenal venderá a Viktor Gyokeres",
+        "caption": "Viktor Gyokeres no ha marcado un gol en la Premier League esta temporada, con solo una asistencia en 13 partidos. Gabby Agbonlahor dijo que el delantero sueco 'no ha funcionado' en el Emirates y que probablemente dejará el club en enero. Agbonlahor habló en talkSPORT Breakfast sobre la posible salida de Gyokeres.",
+        "cover": "Sin gol",
+        "visual_subject": "Viktor Gyokeres",
+        "personas": [
+          "Viktor Gyokeres",
+          "Gabby Agbonlahor",
+          "Mikel Arteta",
+          "Kai Havertz"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Sporting",
+          "Brighton",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "acf1892e306994522b0cb512": {
+      "at": 1798541806,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal se interesa por Johan Manzambi",
+        "caption": "Arsenal hizo contacto para una posible transferencia en enero del mediocampista ofensivo de Aston Villa Johan Manzambi. El jugador de 21 años ha anotado tres goles y dado ocho asistencias en 14 partidos de la Premier League esta temporada. Además de Arsenal, Bayern Munich, Barcelona, Paris Saint-Germain, Liverpool y Real Madrid también están monitoreando su progreso.",
+        "cover": "Johan Manzambi",
+        "visual_subject": "Johan Manzambi",
+        "personas": [
+          "Johan Manzambi",
+          "Morgan Rogers",
+          "Julian Alvarez",
+          "Vinicius Junior",
+          "Bruno Guimaraes",
+          "Martin Zubimendi",
+          "Mikel Arteta",
+          "Ross Barkley"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Aston Villa",
+          "Chelsea",
+          "Atletico Madrid",
+          "Real Madrid",
+          "Bayern Munich",
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Liverpool",
+          "Newcastle United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "5178408d384ad75b28b09320": {
+      "at": 1798543065,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Konate se va de Liverpool",
+        "caption": "Konate dice que su salida de Liverpool no es lo que los hinchas piensan. Busca ser el mejor defensor central del mundo en Real Madrid."
+      }
+    },
+    "b3d0e4d03d18c1ed48570856": {
+      "at": 1798543825,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cushing debe decidir el puesto de Russo",
+        "caption": "Alessia Russo ha jugado como delantero y como número 10 en el Arsenal. El técnico Nick Cushing debe decidir dónde aprovecha mejor sus habilidades. Russo ha sido utilizado en un rol de mediocampista ofensivo en lugar de ser el referente en el ataque.",
+        "cover": "Russo",
+        "visual_subject": "Alessia Russo",
+        "personas": [
+          "Alessia Russo",
+          "Nick Cushing"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "df960bf2622341cf222a2d5a": {
+      "at": 1798545217,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "PSG elimina a Barcelona en LaLiga FC Futures",
+        "caption": "El equipo parisino se impuso 2-1 en cuartos de final, pero el triunfo quedó opacado por las burlas y los gestos posteriores contra los jugadores del Barcelona. Los jugadores del PSG acusaron provocaciones durante el partido.",
+        "cover": "2-1",
+        "visual_subject": "Bagayoko",
+        "personas": [
+          "Bagayoko",
+          "Destiny Kosiso"
+        ],
+        "clubes": [
+          "PSG",
+          "Barcelona"
+        ],
+        "competicion": [
+          "LaLiga FC Futures"
+        ],
+        "ciudad": []
+      }
+    },
+    "2ce91de71d04c6a59aacc357": {
+      "at": 1798545822,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Agbonlahor cree que Arsenal venderá a Gyokeres",
+        "caption": "Gyokeres no ha marcado en la Premier, solo una asistencia en 13 partidos. Agbonlahor dice que 'no ha funcionado' y probablemente se irá en enero."
+      }
+    },
+    "198abad3257c91863a5e004f": {
+      "at": 1798547273,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Deportivo Madryn suma refuerzo para Primera",
+        "caption": "El equipo de Luis García contrató a un delantero uruguayo con experiencia en Central, Huracán y Barracas. Es el segundo refuerzo para su debut en Primera.",
+        "cover": "Segundo refuerzo",
+        "visual_subject": "",
+        "personas": [
+          "Luis García"
+        ],
+        "clubes": [
+          "Deportivo Madryn",
+          "Central",
+          "Huracán",
+          "Barracas"
+        ],
+        "competicion": [
+          "Primera"
+        ],
+        "ciudad": []
+      }
+    },
+    "48a153ef06456a5784b53fba": {
+      "at": 1798547279,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jorge Mendes descarta que Alejandro Balde deje el Barcelona en enero",
+        "caption": "Jorge Mendes, agente de Alejandro Balde, confirmó que el jugador se quedará en el Barcelona después de una reunión con el presidente del club, Joan Laporta. Liverpool estaba interesado en fichar al lateral izquierdo, pero ahora deberá buscar otras opciones. Mendes dijo que 'no hay chance' de que Balde deje el Barcelona en enero.",
+        "cover": "Se queda Balde",
+        "visual_subject": "Alejandro Balde",
+        "personas": [
+          "Jorge Mendes",
+          "Alejandro Balde",
+          "Joan Laporta"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "5904c1fdbf386c6bb9a75297": {
+      "at": 1798547834,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Chukwu supera los 40 goles juveniles, récord de Sinclair con Canadá",
+        "caption": "Chukwu, delantera de Canadá, bate el récord de 40 goles juveniles. Tuvo papel importante en el éxito de su selección.",
+        "cover": "40 goles",
+        "visual_subject": "Chukwu",
+        "personas": [
+          "Chukwu"
+        ],
+        "clubes": [
+          "Notre Dame"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "798661ed78d53c3ad7c3dbd4": {
+      "at": 1798550268,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca a Amad Diallo",
+        "caption": "Arsenal se interesó en el extremo de Manchester United Amad Diallo para el mercado de pases de enero. Según reportes, el Arsenal busca un delantero y Diallo es una opción posible. Paris Saint-Germain, AC Milan y Atletico Madrid también han hecho contactos para fichar a Diallo.",
+        "cover": "Diallo",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Amad Diallo",
+          "Mikel Arteta",
+          "Morgan Rogers",
+          "Julian Alvarez",
+          "Vinicius Junior",
+          "Sacha Tavolieri",
+          "Luis Enrique",
+          "Luis Campos",
+          "Fabrizio Romano",
+          "Ruben Amorim"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Paris Saint-Germain",
+          "AC Milan",
+          "Atletico Madrid",
+          "Brighton",
+          "Aston Villa",
+          "Chelsea",
+          "Crystal Palace",
+          "Juventus",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9e159ae0060ebee4c83ed746": {
+      "at": 1798550269,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca aguarda por refuerzos y define salidas del plantel para 2027",
+        "caption": "El plantel de Boca finaliza sus vacaciones mientras la dirigencia trabaja en el mercado de pases. El club busca cerrar incorporaciones y concretar la salida de jugadores que no serán tenidos en cuenta.",
+        "cover": "Boca 2027",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "94c9384a17b5e84689c2985a": {
+      "at": 1798550531,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG elimina a Barcelona en LaLiga FC Futures",
+        "caption": "El equipo parisino se impuso 2-1 en cuartos de final, pero el triunfo quedó opacado por burlas y gestos posteriores contra los del Culé. Los del PSG acusaron provocaciones durante el partido."
+      }
+    },
+    "390f2eba2c682f86fbba169c": {
+      "at": 1798552102,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Juan Cruz Meza visita iglesia en Corrientes",
+        "caption": "Juan Cruz Meza, jugador de River, recorrió varios kilómetros para visitar una iglesia en Corrientes. El talento del plantel de Leo Ponzio cerró un año repleto de expectativa. Meza expresó: \"Vine a pedir...\".",
+        "cover": "Visita a iglesia",
+        "visual_subject": "Juan Cruz Meza",
+        "personas": [
+          "Juan Cruz Meza",
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Corrientes"
+        ]
+      }
+    },
+    "2c677959a2f276ccf96a9062": {
+      "at": 1798552830,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Roberto De Zerbi podría perder contra su ex‑equipo en el Tottenham",
+        "caption": "Football365 pronostica que Roberto De Zerbi, entrenador del Brighton, perderá al enfrentarse a su ex‑equipo, el Tottenham. El duelo se jugará el 29 de diciembre en el Tottenham Hotspur Stadium, donde los londinenses buscan seguir su racha tras vencer 4‑0 al Fulham.",
+        "cover": "De Zerbi pierde",
+        "visual_subject": "Roberto De Zerbi",
+        "personas": [
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Brighton",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "cc87d6656b82820e6be8a6c6": {
+      "at": 1798552971,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Miguel Merentiel rechazó oferta de México",
+        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación.",
+        "cover": "México",
+        "visual_subject": "Miguel Merentiel",
+        "personas": [
+          "Miguel Merentiel"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "México"
+        ]
+      }
+    },
+    "a6ae3eb974c28e2fc64b8748": {
+      "at": 1798553012,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Charalampos Kostoulas, el griego que brilla en la Premier",
+        "caption": "Charalampos Kostoulas, de 19 años, es una de las figuras de Brighton y suma 5 tantos en la Premier League. Lo llaman 'Babistuta' por su potencia y olfato goleador, aunque admira a otro delantero argentino. Tiene un valor de 70 millones de euros y es buscado por grandes de Europa.",
+        "cover": "Babistuta",
+        "visual_subject": "Charalampos Kostoulas",
+        "personas": [
+          "Charalampos Kostoulas",
+          "Gabriel Batistuta"
+        ],
+        "clubes": [
+          "Brighton",
+          "Arsenal",
+          "Manchester City",
+          "Manchester United",
+          "Inter de Milán",
+          "Olympiacos",
+          "River",
+          "Boca",
+          "Fiorentina",
+          "Roma"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Atenas"
+        ]
+      }
+    },
+    "b8b5b0e3a987bc809fe58f05": {
+      "at": 1798553029,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van der Sar pasa Navidad en El Calafate",
+        "caption": "El arquero neerlandés Edwin van der Sar disfrutó de la Nochebuena en el Cerro Castillo con su familia. Llegó al país para la despedida de Carlos Tevez y decidió recorrer Mendoza y la Patagonia. Publicó fotos en sus redes sociales destacando la bienvenida cálida en Cerro Castillo y la experiencia en familia.",
+        "cover": "Navidad en El Calafate",
+        "visual_subject": "Edwin van der Sar",
+        "personas": [
+          "Edwin van der Sar",
+          "Carlos Tevez",
+          "Annemarie van der Sar",
+          "Joe van der Sar",
+          "Lynn van der Sar"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "El Calafate",
+          "Mendoza"
+        ]
+      }
+    },
+    "2b7a89f5019fdd92cde1ed18": {
+      "at": 1798553313,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino culpa revocación de sanción a Balogun en derrota vs Bélgica",
+        "caption": "Mauricio Pochettino afirmó que la revocación de la sanción a Folarin Balogun perjudicó a EE.UU. en la eliminación contra Bélgica. La expulsión de Balogun en el partido de octavos contra Bosnia fue anulada después de que el presidente Donald Trump presionara a Gianni Infantino, lo que, según el entrenador, minó la energía del plantel en Seattle.",
+        "cover": "Balogun revocación",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Folarin Balogun",
+          "Donald Trump",
+          "Gianni Infantino",
+          "Youri Tielemans",
+          "Howard Webb",
+          "Romelu Lukaku"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Copa del Mundo 2026"
+        ],
+        "ciudad": [
+          "Seattle"
+        ]
+      }
+    },
+    "535ca582a62a67f02532bc3d": {
+      "at": 1798554922,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gerard Deulofeu entrena con Udinese tras 4 años sin jugar",
+        "caption": "Gerard Deulofeu, de 32 años, volvió a entrenar con el grupo de Udinese tras casi cuatro años sin disputar un minuto. El expromesa del Barcelona había jugado su último partido en enero de 2023, y su reincorporación abre la incógnita de cuándo volverá a la cancha.",
+        "cover": "Deulofeu entrena",
+        "visual_subject": "Gerard Deulofeu",
+        "personas": [
+          "Gerard Deulofeu"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Udinese"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "f7d9d4e3dcbfa54ad70a57e9": {
+      "at": 1798555582,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Wesley Fofana se disculpa ante la hinchada del Chelsea por entrevista polémica",
+        "caption": "Wesley Fofana pidió perdón a los hinchas del Chelsea tras la bronca generada por su entrevista con un youtuber francés. El defensa de 25 años había minimizado el penalti que falló en la derrota por penales contra Liverpool en la Carabao Cup, lo que provocó abucheos y cánticos de ‘no te queremos’ cuando salió en el minuto 75 contra el Coventry. El DT Xabi Alonso le pidió que asuma su error y la disculpa fue difundida en redes.",
+        "cover": "Disculpa Fofana",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "02604bf8fa9dc51305d02b13": {
+      "at": 1798555675,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Camilo Rey jugará en Chile",
+        "caption": "Camilo Rey, jugador de Boca, jugará en Chile en 2027. Desde 2025 alternó la titularidad y fue destacado por los referentes.",
+        "cover": "Chile 2027",
+        "visual_subject": "Camilo Rey",
+        "personas": [
+          "Camilo Rey"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Chile"
+        ]
+      }
+    },
+    "5ded2e9f85f58a738bc02366": {
+      "at": 1798555677,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Wesley Fofana se disculpa con la hinchada del Chelsea tras entrevista polémica",
+        "caption": "El defensa francés Wesley Fofana pidió perdón a la hinchada del Chelsea por sus comentarios en la entrevista con el youtuber Zach Nani. La charla, en la que bromeó sobre su fallido penal en la tanda contra Liverpool, provocó abucheos en la victoria 3-1 ante Coventry y la crítica del DT Xabi Alonso. Alonso aseguró que el tema quedó cerrado, pero los seguidores siguen cuestionando al jugador mientras el club lucha por estabilizar su temporada.",
+        "cover": "Fofana disculpa",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "64fd94b5d7fe1b31357240af": {
+      "at": 1798555814,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Juan Cruz Meza visita iglesia en Corrientes",
+        "caption": "Juan Cruz Meza, jugador de River, recorrió varios kilómetros para visitar una iglesia en Corrientes. El talento del plantel de Leo Ponzio cerró un año repleto de expectativa. Meza expresó: \"Vine a pedir...\"."
+      }
+    },
+    "a5ec95ae8cc04d3a92654bcf": {
+      "at": 1798557900,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Pochettino culpa revocación de sanción a Balogun en derrota contra Bélgica",
+        "caption": "Mauricio Pochettino afirmó que la revocación de la sanción a Folarin Balogun perjudicó a EE.UU. En la eliminación contra Bélgica. La expulsión de Balogun en el partido de octavos contra Bosnia fue anulada después de que el presidente Donald Trump presionara a Gianni Infantino, lo que, según el entrenador, minó la energía del plantel en Seattle."
+      }
+    },
+    "65dee4dee2558f2953c03792": {
+      "at": 1798558739,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United considera fichar a Kieran Trippier",
+        "caption": "Manchester United podría fichar al defensor de Wolves Kieran Trippier en el mercado de pases de enero si no encuentra otras opciones. Trippier es un jugador experimentado que podría cubrir la posición de Diogo Dalot en el lateral derecho. Aunque tiene 36 años y juega en la Championship, su ficha sería barata y de bajo riesgo para el equipo.",
+        "cover": "Fichaje de Trippier",
+        "visual_subject": "Kieran Trippier",
+        "personas": [
+          "Kieran Trippier",
+          "Mauricio Pochettino",
+          "Diogo Dalot"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Wolves",
+          "Tottenham Hotspur",
+          "Newcastle United",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "5692fdc744e5a1049f76a629": {
+      "at": 1798558946,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Soler, la promesa argentina, debutará como titular en la Premier League",
+        "caption": "Soler, la promesa argentina de la Scaloneta, será titular en su primer partido de la Premier League. El entrenador elogió su intensidad en los entrenamientos y su personalidad dentro del grupo, asegurando que está listo para el desafío.",
+        "cover": "Soler titular",
+        "visual_subject": "Soler",
+        "personas": [
+          "Soler"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "5945937d438885497be8cb8e": {
+      "at": 1798559046,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julián Álvarez vuelve al once titular del Atlético ante Rayo Vallecano",
+        "caption": "Julián Álvarez, delantero argentino del Atlético, está listo para iniciar el primer partido de 2027 contra el Rayo Vallecano. El jugador se perdió los últimos tres compromisos de 2026 por una lesión en el pie y ahora vuelve al once inicial, según Olé Argentina. Su regreso refuerza la delantera del conjunto de Simeone, que busca mejorar su rendimiento tras la racha sin victorias.",
+        "cover": "Álvarez vuelve",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "33675559318ddcce93656d54": {
+      "at": 1798559246,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal negocia a Kenan Yildiz y choca con PSG por €100 m",
+        "caption": "Arsenal abrió conversaciones con los padres de Kenan Yildiz, el delantero de Juventus, para un posible traspaso de €100 m. El club italiano habría quitado la cláusula ‘insolvente’ y ahora también recibe el interés del PSG, que podría lanzar una oferta similar. El director deportivo Andrea Berta debe decidir entre Yildiz y Antonio Nusa, su objetivo principal en la banda izquierda.",
+        "cover": "€100 m",
+        "visual_subject": "Kenan Yildiz",
+        "personas": [
+          "Kenan Yildiz",
+          "Andrea Berta",
+          "Luis Campos",
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Juventus",
+          "Paris Saint-Germain",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Ligue 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "f48d1335de24ae094434b77a": {
+      "at": 1798559247,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andoni Iraola teme que la enfermedad deje al Liverpool sin varios titulares",
+        "caption": "Andoni Iraola, director técnico del Liverpool, dijo que la enfermedad está dejando al plantel sin varios titulares de cara al duelo contra el Aston Villa. Barcola y Gakpo ya no podrán jugar, Wirtz solo entró en el minuto 71, Kerkez cumple suspensión y siguen como dudas serias Van Dijk y Gravenberch, lo que deja al conjunto con una plantilla muy limitada.",
+        "cover": "Enfermedad",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Bradley Barcola",
+          "Cody Gakpo",
+          "Florian Wirtz",
+          "Milos Kerkez",
+          "Ronald Araujo",
+          "Virgil van Dijk",
+          "Ryan Gravenberch"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Hull"
+        ]
+      }
+    },
+    "cde656ed0b9ecb041c2f5894": {
+      "at": 1798559522,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Miguel Merentiel rechazó una oferta de México",
+        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación."
       }
     }
   }

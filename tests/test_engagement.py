@@ -68,6 +68,6 @@ class EngagementTests(unittest.TestCase):
                    match_question="¿Qué falló?", fixture_final=True, competition_label="Liga Argentina",
                    caption="River 0-4 Boca. ¿Qué falló? Datos: ESPN.")
         copy = strategy.crosspost_caption(row, row["caption"], "tiktok")
-        self.assertTrue(copy.startswith("¿Papelón histórico de River?"))
+        self.assertTrue(copy.startswith("¿Papelón de River o baile de Boca?"))
         self.assertEqual(copy.count("?"), 1)
         self.assertNotIn("Datos: ESPN.", copy)

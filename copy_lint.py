@@ -51,6 +51,12 @@ VOCABULARY = (
 # Lowercase only: media names such as "The Athletic" are legitimate attributions.
 ENGLISH = re.compile(r"\b(?:the|and|with|against|after|before|manager|head coach|striker|goalkeeper|sacked|"
                      r"transfer window|stoppage time|own goal|shoot-?out|booking|equaliser|equalizer)\b")
+# Calques seen in real drafts that no fan would say. Headline only, kept short on purpose.
+TRANSLATED = re.compile(r"\b(?:recibe(?:n)? respuesta|bajo presi[oó]n de .{2,40} por|infructuos[oa]s?|top (?:four|six)|error grosero|"
+                        r"advierte (?:batacazo|bombazo|papel[oó]n))\b", re.I)
+# Never right in Spanish, wherever they appear.
+CALQUE = re.compile(r"\b(?:(?:hacer|cumplir|hace|hizo|con|en) los b[aá]sicos|burlear\w*|enterrar (?:oportunidades|ocasiones|chances)|"
+                    r"romper el banco)\b", re.I)
 UNNAMED = re.compile(
     r"^(?:el |la |un |una )?(?:ex(?:-| )?(?:xeneize|millonario|jugador|futbolista|delantero|arquero|dt|entrenador|crack|figura)"
     r"|exjugador|exfutbolista|un exjugador|el delantero|el arquero|el defensor|el volante|el dt|el entrenador|el t[eé]cnico|el crack|la figura)\b",
@@ -69,10 +75,16 @@ HYPE = (
      r"furious|fuming|angry|anger|rage|fury|blast|slam|lash|rant|furia|furios|bronca|enoj|enfurec|estall|explot|calent|indign|criti|cuestion|apunt|quej|reclam|protest"),
     ("crisis", r"\bcrisis\b", r"crisis|winless|without a win|sin ganar|losing (?:run|streak)|racha negativa|derrotas? consecutiv|tercera derrota|cuarta derrota|consecutive (?:defeat|loss)|straight (?:defeat|loss)|bajo presion|under pressure|en duda|ultimatum|renunci|despid|sacked"),
     ("batacazo", r"\bbatacazo\b", r"upset|shock|stun|giant|sorpres|batacazo|historic|historica|historico|underdog|nadie esperaba"),
+    # "Golpe durísimo de Arsenal: aprueba un fichaje" says nothing. Someone has to receive the blow.
+    ("golpe", r"\bgolpe dur[ií]simo de\b", r"$^"),
     ("papelon", r"\bpapel[oó]n\b", r"defeat|lost|lose|beaten|thrash|humiliat|blunder|howler|error|derrota|perdi|cayo|cae |goleado|papelon|vergüenza|verguenza|ridicul|eliminad|eliminated|knocked out|fracaso"),
     ("renuncia", r"\brenunci\w*", r"resign|quit|step(?:s|ped)? down|renunci|dimit"),
     ("silbidos", r"\b(?:silb\w*|abuche\w*)", r"boo|jeer|whistl|silb|abuche|insult"),
 )
+# A batacazo is the small side beating the big one. "Shock transfer" in an English
+# source is not one, so the sentence itself has to tell a result.
+UPSET = re.compile(r"\b\d{1,2}\s*[-–]\s*\d{1,2}\b|\b(?:gan[oóa]|vencio|vence|derroto|derrota|elimin\w*|perdio|pierde|cayo|cae|"
+                   r"empat\w*|igualo|bajo a|dejo afuera|busca|suena|va por|quiere)\b")
 SCORE = re.compile(r"\b(\d{1,2})\s*[-–]\s*(\d{1,2})\b")
 
 
@@ -127,6 +139,10 @@ def hype_error(headline: str, caption: str, source: str) -> str:
             continue
         if re.search(pattern, raw):
             continue  # The source itself uses the word.
+        if name == "batacazo" and not all(
+                UPSET.search(part) for part in [_plain(headline), *re.split(r"(?<=[.!?])\s+", _plain(caption))]
+                if "batacazo" in part):
+            return "unsupported_batacazo"
         if name in {"baile", "goleada", "humillacion"}:
             if _margin(raw) >= 3 or re.search(r"thrash|hammer|\brout|demolish|golea|goleada|thump|humiliat", raw):
                 continue
@@ -137,6 +153,18 @@ def hype_error(headline: str, caption: str, source: str) -> str:
             continue
         return "unsupported_" + name
     return ""
+
+
+def translated(headline, caption) -> bool:
+    return bool(TRANSLATED.search(str(headline or "")) or CALQUE.search(f"{headline or ''} {caption or ''}"))
+
+
+def nickname_as_club(headline, caption, source) -> bool:
+    """"El equipo del Vasco Arruabarrena" is Boca. Drafts kept sending players to "Vasco"."""
+    copy, raw = _plain(f"{headline or ''}. {caption or ''}"), _plain(source)
+    if not re.search(r"\bvasco\b", copy) or "da gama" in raw or not re.search(r"\bboca\b|arruabarrena", raw):
+        return False
+    return "arruabarrena" not in copy or bool(re.search(r"\b(?:tecnico|entrenador|dt) del vasco\b", copy))
 
 
 def lint_error(headline: str, caption: str, source: str = "", people=()) -> str:
@@ -152,4 +180,8 @@ def lint_error(headline: str, caption: str, source: str = "", people=()) -> str:
         return "caption_cut_mid_phrase"
     if len(ENGLISH.findall(headline)) >= 1 or len(ENGLISH.findall(caption)) >= 2:
         return "english_leftover"
+    if translated(headline, caption):
+        return "translated_phrase"
+    if nickname_as_club(headline, caption, source):
+        return "nickname_as_club"
     return hype_error(headline, caption, source)

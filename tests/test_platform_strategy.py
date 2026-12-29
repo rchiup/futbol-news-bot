@@ -9,7 +9,7 @@ class PlatformStrategyTests(unittest.TestCase):
     def setUp(self):
         self.item={"id":"sample","headline":"El VAR cambia el resultado del partido","caption":"El árbitro revisó el penal en el VAR. La decisión llegó en el último minuto del partido.","sport":"FUTBOL"}
     def test_platform_caption(self):
-        question = "¿Decisión justa o un error que condiciona el partido?"
+        question = "¿Bien cobrado o se equivocó el VAR?"
         instagram = s.instagram_caption(self.item,self.item["caption"])
         self.assertIn(question, instagram)
         self.assertEqual(instagram.count(question), 1)

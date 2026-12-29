@@ -11,11 +11,11 @@ class SocialCopy(unittest.TestCase):
             self.assertIn("#Arsenal", text)
             self.assertNotIn("Fuente: ESPN", text)
             self.assertEqual(text.count("?"), 1)
-            self.assertIn("regalo", text)
+            self.assertIn("¿Era penal o lo regalaron?", text)
 
     def test_focus(self):
         row = dict(headline="Redknapp critica a Madueke", caption="Arsenal necesita un refuerzo.")
-        self.assertIn("Crítica justa", social_text(row, True))
+        self.assertIn("¿Tiene razón o se pasó?", social_text(row, True))
         self.assertNotIn("titular", discussion_text(row))
 
     def test_sensitive_and_limits(self):

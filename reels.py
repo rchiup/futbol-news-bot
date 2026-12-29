@@ -258,7 +258,7 @@ def cover_block(d, text, bottom, accent):
         d.text((SAFE_LEFT + 32, top + 22 + line_h * i + line_h // 2), line, font=face, fill=_text_on(accent), anchor="lm")
 
 
-def text_layer(chunk, item, index, count, brand) -> Image.Image:
+def text_layer(chunk, item, index, count, brand, credit="") -> Image.Image:
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     hook = index == 0
@@ -268,6 +268,10 @@ def text_layer(chunk, item, index, count, brand) -> Image.Image:
     d.text((SAFE_LEFT + 29, SAFE_TOP + 30), "CF", font=ui_font(28), fill=INK, anchor="mm")
     d.text((SAFE_LEFT + 76, SAFE_TOP + 6), brand, font=ui_font(30), fill="white")
     d.text((SAFE_LEFT + 76, SAFE_TOP + 40), str(item.get("sport") or "DEPORTES").upper(), font=ui_font(22, "Bold"), fill=ACCENT)
+
+    if credit:
+        from graphics import _photo_credit
+        _photo_credit(d, credit, SAFE_LEFT, SAFE_TOP + 88, SAFE_RIGHT - SAFE_LEFT)
 
     teams = item.get("match_result")
     if item.get("fixture_final") and teams and len(teams) == 2:
@@ -520,7 +524,7 @@ def narrate_track(chunks, root, short):
 def scene_photos(item, root, count):
     """Use only additional verified photos of the same subject. Keep credits with the asset."""
     from photo_bank import cached_options, load_bank
-    from portraits import photo_attribution, download_portrait, normalize
+    from portraits import photo_attribution, photo_credit_on_image, download_portrait, normalize
     import requests
     primary = item.get("portrait_info") or {}
     subject = normalize(primary.get("subject", ""))
@@ -537,10 +541,10 @@ def scene_photos(item, root, count):
         seen.add(url)
         try:
             credit = photo_attribution(info)
-            if len(credit) + sum(len(c) for _,c in selected) > 680:
+            if len(credit) + sum(len(c) for _,c,_ in selected) > 680:
                 continue
             path = download_portrait(info, root / f"alternate-{len(seen)}.jpg")
-            selected.append((path, credit))
+            selected.append((path, credit, photo_credit_on_image(info)))
         except (requests.RequestException, OSError, ValueError):
             pass
         if len(selected) >= min(3,count-1) or len(seen) >= 5:
@@ -582,16 +586,20 @@ def render(item, cover, destination, brand):
         background(cover, item).save(bg_path)
         backgrounds = [bg_path]
         extras = scene_photos(item, root, len(chunks))
-        for idx, (photo, _) in enumerate(extras):
+        for idx, (photo, _, _) in enumerate(extras):
             path = root / f"bg-{idx}.png"
             background(photo, item).save(path)
             backgrounds.append(path)
+        from portraits import photo_credit_on_image
+        # Each scene names the author of the photo it shows.
+        credits = [photo_credit_on_image(item.get("portrait_info")) if item.get("photo_used") else "",
+                   *(line for _, _, line in extras)]
         clips = []
         elapsed = 0.0
         rendered_frames = 0
         for i, (chunk, seconds) in enumerate(zip(chunks, durations)):
             fg = root / f"fg{i}.png"
-            text_layer(chunk, item, i, len(chunks), brand).save(fg)
+            text_layer(chunk, item, i, len(chunks), brand, credits[i % len(credits)]).save(fg)
             elapsed += seconds
             frames = max(1, round(elapsed * FPS) - rendered_frames)
             rendered_frames += frames
@@ -620,7 +628,7 @@ def render(item, cover, destination, brand):
     quality.update({"tts_engine": engine, "caption_timing": alignment, "continuous_voice": arm != "music", "audio_mode": arm or "narration", "cover": retention.cover(item), "scenes": len(chunks),
                     "caption_bounds_s": [round(sum(durations[:i]), 2) for i in range(len(durations) + 1)]})
     quality["background_count"] = len(backgrounds)
-    quality["extra_credits"] = [credit for _,credit in extras if credit]
+    quality["extra_credits"] = [credit for _,credit,_ in extras if credit]
     item["reel_quality"] = quality
     return destination
 

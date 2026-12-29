@@ -193,6 +193,9 @@ def copy_error(item):
                                          ("se pierde la temporada", r"resto de la temporada|out for the season")):
                     if marker in claim and not re.search(evidence, source):
                         return "unsupported_injury_severity"
+    from named_people import hidden_protagonist
+    if hidden_protagonist(item):
+        return "hidden_protagonist"
     return key_facts.error(item)
 
 
@@ -279,4 +282,31 @@ def certainty_error(item):
         return "unconfirmed_lineup_as_fact"
     if re.search(r"\b(?:last summer|last season|last year|el verano pasado|la temporada pasada|el ano pasado)\b",raw) and re.search(r"\b(?:ficha por|se va a|deja .{1,45} y se va|acaba de fichar)\b",headline) and not re.search(r"\b(?:pasad[oa]|recuerda|analiza|recordo|balance|tras su salida)\b",headline):
         return "historical_transfer_as_current"
+    # Konate "se va de Liverpool" in December, when he left in June.
+    if (re.search(r"\bleft (?:\w+ ){1,4}(?:to join|for) (?:\w+ ){1,4}(?:in the summer|in june|in july|in august)\b|\bsummer (?:\w+ )?(?:departure|exit)\b",raw)
+            and re.search(r"\b(?:se va|se marcha|deja|abandona) (?:de |del |al |a )?\w+",headline)):
+        return "historical_transfer_as_current"
+    if re.search(r"\bgoal (?:stood|stands|was allowed to stand|should stand)\b",source) and re.search(r"\banul\w*",headline+" "+body) and not re.search(r"\bno (?:lo |se |le |fue |debio )?(?:ser )?anul\w*",headline+" "+body):
+        return "valid_goal_as_disallowed"
+    # The opposite slip: "no vende" when the story says a good offer would change that.
+    refusal=r"\b(?:no (?:lo |la )?(?:vende|vendera|quiere vender|piensa vender)|descarta vender|rechaza vender|se niega a vender)\b"
+    door=(r"\b(?:(?:podria|podrian) (?:venderl[oa]|vender|aceptar)|aceptaria|escucharia ofertas|si (?:llega|recibe|aparece) una (?:buena |gran )?(?:propuesta|oferta))\b"
+          r"|\bif (?:a|an) (?:good|important|big|suitable|acceptable) (?:proposal|offer|bid)\b")
+    if (re.search(refusal,headline) and re.search(door,body+" "+raw)
+            and not re.search(r"\b(?:salvo|a menos|podria|aceptaria|escucharia|si (?:llega|recibe|aparece))\b",headline)):
+        return "open_sale_as_refusal"
+    # "Reaches decision on selling X" hides which one. The article says the coach wants him to stay.
+    keeps=(r"\b(?:wants? (?:him|her) (?:around|to stay)|wants? to keep (?:him|her)|not for sale|no (?:plans?|intention) (?:to sell|of selling)|"
+           r"(?:don t|doesn t|do not|does not|won t|will not) (?:plan to |want to |intend to )?sell)\b")
+    sale=r"\b(?:vende|vender|vendera|venderan|venta|vendio)\b"
+    if (re.search(r"\b(?:decision|verdict|mind|stance)\b.{0,60}\bsell",source) and re.search(keeps,raw)
+            and not re.search(r"\b(?:willing|ready|prepared|happy) to sell\b",raw) and re.search(sale,headline)
+            and not re.search(r"\b(?:no|descart\w*|rechaz\w*|nieg\w*|se opone)\b(?: \w+){0,4} "+sale[2:],headline)):
+        return "sale_against_source"
+    # "United venderá a Amad si llega oferta" over a caption that says "podría vender".
+    move=r"\b(?:vendera|cedera|fichara|comprara|dejara|se ira|renovara)\b"
+    if (re.search(move,headline) and not re.search(r"\bno (?:lo |la |se )?"+move[2:],headline)
+            and not re.search(r"\b(?:segun|podria|asegura|afirma|promete)\b",headline)
+            and re.search(r"\b(?:podria|estaria dispuest[oa]|esta dispuest[oa]|evalua|consideraria|si (?:llega|recibe|aparece))\b",headline+" "+body)):
+        return "possible_transfer_as_fact"
     return ""

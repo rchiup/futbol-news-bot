@@ -391,6 +391,15 @@ def _footer(draw, item, accent, y=1262):
     draw.text((1016, y), HANDLE, font=font(30), anchor="rm", fill=(*accent, 255))
 
 
+def _photo_credit(draw, text, x, y, width):
+    """One quiet line. Shrinks before it ever drops the author or the licence."""
+    size = 18
+    while size > 12 and draw.textlength(text, font=font(size)) > width:
+        size -= 1
+    draw.text((x, y), text, font=font(size), anchor="lm", fill=(255, 255, 255, 150),
+              stroke_width=1, stroke_fill=(2, 6, 11, 140))
+
+
 def _watermark(canvas, word, accent):
     """Huge, faint protagonist name: texture from the story itself, no stock art."""
     if not word:
@@ -506,6 +515,11 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         _rich_line(draw, (64, y), line, title_font, (255, 255, 255, 255), (*highlight_colour(accent), 255), marks, stroke=2)
         y += line_h
     _footer(draw, item, accent, y=1272)
+    if portrait_path and not ai_art:
+        from portraits import photo_credit_on_image
+        credit = photo_credit_on_image(item.get("portrait_info"))
+        if credit:
+            _photo_credit(draw, credit, 64, 1276, 700)
     # AI-origin disclosure is handled in the caption, not burned into the image.
     canvas.convert("RGB").save(output, "JPEG", quality=91, optimize=True)
     return output

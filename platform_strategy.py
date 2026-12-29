@@ -26,29 +26,19 @@ def facts(item):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean(item.get("caption"))) if s.strip()]
 
 def debate_question(item):
-    if key_facts.social_dispute(item):
+    """Fallback for refereeing rows. Reads the headline only: a word deep in the
+    caption used to attach a question about something the cover did not say."""
+    if key_facts.social_dispute(item) or item.get("match_result"):
         return ""
-    text=headline(item)+" "+clean(item.get("caption"))
-    if SENSITIVE.search(text) or re.search(r"¿[^?]+\?",text):
+    h = headline(item)
+    text = h + " " + clean(item.get("caption"))
+    if SENSITIVE.search(text) or re.search(r"¿[^?]+\?", text):
         return ""
-    if item.get("match_result"):
-        return ""
-    if re.search(r"\b(?:critica|cuestiona)\b.*\barbitraje\b", headline(item), re.I):
-        return "¿Qué jugada le da la razón y cuál le discutirías?"
-    if re.search(r"\b(?:por penales|en penales|tanda de penales|desde los doce pasos)\b", text, re.I):
-        return ""
-    if re.search(r"\b(?:VAR|árbitr\w*|penal\w*|expuls\w*|tarjeta roja)\b",text,re.I):
-        return "¿Decisión justa o un error que condiciona el partido?"
-    if re.search(r"\brenov(?:aci[oó]n|ó|ar)\b", text, re.I):
-        return "¿Por cuántas temporadas le renovarías?"
-    if re.search(r"\b(?:fichaje|traspaso)\b",text,re.I):
-        return "¿Refuerzo de verdad o una apuesta que no vale la pena?"
-    if re.search(r"\b(?:partido de despedida|despedida de|homenaje a)\b", text, re.I):
-        return ""
-    if re.search(r"\b(?:despid\w*|destit\w*|crisis|renuncia|despedido|despedidos|despedir|despedida del cargo)\b",headline(item),re.I):
-        return "¿La responsabilidad es del entrenador o de la dirigencia?"
-    if re.search(r"\b(?:derrota|empate|cae|pierde|igual[oó]|golead\w*|elimin\w*)\b",headline(item),re.I):
-        return "¿Mérito del rival o fracaso propio?"
+    if re.search(r"\bVAR\b", h):
+        return "¿Bien cobrado o se equivocó el VAR?"
+    if (re.search(r"\b(?:árbitr\w*|arbitraje|penal|expuls\w*|tarjeta roja)\b", h, re.I)
+            and re.search(r"\b(?:pol[eé]mic\w*|discutid\w*|cuestion\w*|critic\w*|reclam\w*|anul\w*|insólit\w*)\b", h, re.I)):
+        return "¿Bien cobrado o se equivocó el árbitro?"
     return ""
 
 def variant(item):
@@ -138,6 +128,59 @@ def youtube_title(item):
     return title
 
 
+# Questions a fan would ask out loud, tried in order against the headline only.
+# Each trigger describes the event itself, never a loose keyword: "deja a Chelsea
+# 3-1" is not a departure and "analiza la derrota" is not a defeat.
+# Two short sides joined by "o" become the vote panel (graphics.debate_options).
+_CLUB_OR_NAME = r"(?-i:[A-ZÁÉÍÓÚÑ])\w*"
+MARKET_QUESTIONS = (
+    (r"(?:descarta|rechaza|se niega a|no (?:quiere|piensa|va a)|no)\b.{0,25}\b(?:vend\w* a|ceder a|ofertas? (?:de|por))", "¿Hacen bien o lo venderías?"),
+    (r"pide \S+ (?:millones|M)\b", "¿Lo vale o están locos?"),
+    (r"(?:vendi[oó]|vende) a(?:l)? (?:su |" + _CLUB_OR_NAME + r")", "¿Buen negocio o lo regalaron?"),
+    (r"(?:vender|vender[aá]|vender[ií]a) a(?:l)? (?:su |" + _CLUB_OR_NAME + r")|escucha(?:r[aá]|r[ií]a)? ofertas", "¿Lo venderías o se queda?"),
+    (r"(?:descarta|desiste|no fichar[aá]|se baja)\b.{0,45}\b(?:fichaj\w*|fichar\w*|traspaso|refuerzo)|no fichar[aá]|descarta a .{3,40}\bfichaje", "¿Hacen bien o se van a arrepentir?"),
+    (r"no (?:se )?(?:va a )?renovar\w*|decide no renovar", ""),
+    (r"renueva|renov[oó]", "¿Se lo ganó o era hora de cambiar?"),
+    (r"(?<!se )(?:fich[oó]|incorpor[aó]|contrató) a|cierra (?:el fichaje|un refuerzo|refuerzo)|presenta .{0,20}refuerzo|nuevo refuerzo|fichaje r[eé]cord|fichaje millonario", "¿Refuerzazo o plata tirada?"),
+    (r"(?:busca|quiere|negocia|apunta|acelera|prioriza|insiste|insistirá|prepara|avanza|trabaja|sondea|pregunta|ofrece|podr[ií]a|puede|ficharía)\b.{0,30}\b(?:fichar\w*|fichaje de|pr[eé]stamo|cesi[oó]n|oferta\w*|millones)"
+     r"|(?:busca|quiere|apunta|sondea|negocia) (?:a|por) " + _CLUB_OR_NAME + r"|fichar[ií]a a", "¿Lo traerías o ni regalado?"),
+    (r"se va de|se marcha de|abandona " + _CLUB_OR_NAME + r"|anuncia (?:su )?salida|(?:su|busca) salida(?! en\b)|quiere (?:irse|salir)|deja(?:r[aá]|r[ií]a)? " + _CLUB_OR_NAME
+     + r"|dejar " + _CLUB_OR_NAME, "¿Duele o ya era hora?"),
+)
+STORY_QUESTIONS = (
+    (r"(?:nuevo )?(?:sponsor|patrocinador|auspiciador)", "¿En qué debería invertir el club el dinero del acuerdo?"),
+    (r"papel[oó]n", "¿Papelón o exageran?"),
+    (r"batacazo", "¿Lo ganó el chico o lo perdió el grande?"),
+    (r"esc[aá]ndalo", "¿Escándalo o están exagerando?"),
+    (r"crisis econ[oó]mica", ""),
+    (r"crisis", "¿Crisis en serio o exageran?"),
+    (r"(?:critica|cuestiona|apunta contra|apunt[oó] contra|se queja|reclama|estall[oó] contra)\b.{0,20}\b(?:arbitraje|[aá]rbitro)", "¿Error arbitral o excusa barata?"),
+    (r"(?:bronca|furia) de|furios[oa]|se calent[oó]|explot[oó] contra|estall[oó]|enfurece|indignad[oa]", "¿Tiene razón o armó un show?"),
+    (r"apunt[oó] contra|apunta contra|le respondi[oó]|se cruz[oó]|cruce entre", "¿De qué lado estás?"),
+    (r"penal(?:ti)? (?:polémico|discutido|cuestionado)", "¿Era penal o lo regalaron?"),
+    (r"critic(?:a|ó)|cuestion(?:a|ó)|arremet(?:e|ió)|culp(?:a|ó) a", "¿Tiene razón o se pasó?"),
+    (r"(?:asegur|afirm|promet)(?:a|e|ó|ió) que", "¿Le creés o es puro verso?"),
+    (r"remontada|remont[oó]", "¿La ganaron ellos o la regaló el rival?"),
+    (r"gole[oó]|aplast[oó]|humill[aó]", "¿Fue un baile o el rival no existió?"),
+    (r"(?<!se )qued(?:a|ó) (?:eliminad[oa]|a?fuera de)", "¿Es un fracaso o exageramos?"),
+    (r"(?:es|fue) expulsad[oa]", "¿Era roja o exageró el árbitro?"),
+    (r"golazo|chilena espectacular", "¿Gol del año o exageramos?"),
+    (r"despid(?:e|ió) a(?:l)?|destituy(?:e|ó)|ech(?:a|ó) a(?:l)?", "¿Era culpa del DT o de los dirigentes?"),
+    (r"(?:se coron(?:a|ó)|sal(?:e|ió)) campe[oó]n|gan(?:a|ó) el t[ií]tulo", "¿Título merecido o con suerte?"),
+    (r"nuevo capit[aá]n|ser[aá] (?:el )?capit[aá]n|cinta de capit[aá]n", "¿Merece la cinta o había otro?"),
+    (r"ser[aá] titular", "¿Lo pondrías o va al banco?"),
+    (r"(?:empat|igual)(?:a|ó) (?:\d+-\d+|ante|con)", "¿Punto ganado o dos perdidos?"),
+)
+DEFEAT = re.compile(r"\b(?:perdi[oó]|pierde|cay[oó]|cae) (?:\d+-\d+ )?(?:ante|contra|con|en (?:semis|semifinal\w*|la final|cuartos|octavos|casa|su cancha))\b", re.I)
+
+
+def _ask(table, text):
+    for pattern, question in table:
+        if re.search(r"\b(?:" + pattern + r")(?!\w)", text, re.I):
+            return question
+    return None
+
+
 def hot_hook(item):
     """Editorial opinion only. Never invent a score, culprit or outcome."""
     if item.get("archive_era"):
@@ -151,6 +194,8 @@ def hot_hook(item):
         return ""
     if re.search(r"\b(?:mansi[oó]n|casa|propiedad|departamento|residencia)\b", h, re.I):
         return ""  # Selling a house is not a transfer.
+    if re.search(r"\bhace \d+ años\b", h, re.I):
+        return ""  # An anniversary is not today's news.
     teams = item.get("match_result")
     if teams:
         if not item.get("fixture_final") or len(teams) != 2 or not all(
@@ -158,18 +203,24 @@ def hot_hook(item):
             return ""
         a, b = teams
         if "penales" in text.lower():
-            return "¿Quién se banca esa presión?"
+            return "¿Los penales son mérito o lotería?"
         margin = abs(a["score"] - b["score"])
-        if margin >= 3:
-            loser = (a if a["score"] < b["score"] else b).get("name")
-            return f"¿Papelón histórico de {loser}?" if loser else "¿Baile o papelón?"
         if not margin:
-            return "¿Quién regaló el partido?" if a["score"] >= 2 else "¿A quién le sirve esto?"
-        return "¿Quién se lleva la culpa?" if margin == 1 else "¿Baile o puro resultado?"
+            return "¿Partidazo o desastre de las defensas?" if a["score"] >= 2 else "¿A quién le sirve más el empate?"
+        winner, loser = ((a, b) if a["score"] > b["score"] else (b, a))
+        winner, loser = winner.get("name"), loser.get("name")
+        if not winner or not loser:
+            return ""
+        if margin >= 3:
+            return f"¿Papelón de {loser} o baile de {winner}?"
+        return f"¿Ganó bien {winner} o la sacó barata?" if margin == 1 else f"¿Fue superior {winner} o engaña el resultado?"
+    market = _ask(MARKET_QUESTIONS, h)
+    if market is not None:
+        if re.search(r"\b(?:femenin\w*|jugadora|futbolista inglesa|NWSL|WSL)\b", text, re.I):
+            market = market.replace("¿Lo ", "¿La ").replace(" lo ", " la ").replace("regalado", "regalada")
+        return market
     if re.search(r"\b(?:podría|sería|rumor\w*|habría|posible|interés|negocia\w*)\b", text, re.I):
-        if re.search(r"vend\w+|venta", h, re.I):
-            return "¿Bien vendido o error grosero?"
-        return "¿Fichajazo o puro humo?" if re.search(r"fichaje|traspaso|refuerzo|negocia\w*|delantero|defensor|volante|arquero|lateral|central|extremo", h, re.I) else ""
+        return ""  # Nothing happened yet, so there is no outcome to judge.
     if re.search(r"\b(?:suplente|al banco)\b", h, re.I):
         return "¿Castigo justo o error del DT?"
     if re.search(r"\bracha de (?:\w+ )?victorias\b", h, re.I):
@@ -182,39 +233,11 @@ def hot_hook(item):
         return "¿Qué partido te hizo hincha de Boca?"
     if re.search(r"hinchas de River", text, re.I) and re.search(r"equipo ideal|once ideal|11 más votado", text, re.I):
         return "¿A quién pondrías sí o sí de titular en River?"
-    for pattern, question in (
-        (r"(?:nuevo )?(?:sponsor|patrocinador|auspiciador)", "¿En qué debería invertir el club el dinero del acuerdo?"),
-        (r"papel[oó]n", "¿Papelón o exageran?"),
-        (r"batacazo", "¿Batacazo o el grande regaló?"),
-        (r"esc[aá]ndalo", "¿Escándalo o exageración?"),
-        (r"bombazo", "¿Bombazo o puro humo?"),
-        (r"crisis", "¿Crisis real o se apuran?"),
-        (r"bronca|furia|furioso|se calent[oó]|explot[oó]", "¿Tiene razón o armó un show?"),
-        (r"apunt[oó] contra|apunta contra|le respondi[oó]|cruce|cruz[oó]", "¿De qué lado estás?"),
-        (r"penal(?:ti)? (?:polémico|discutido|cuestionado)", "¿Penal o regalo del año?"),
-        (r"arbitraje|árbitro|var polémico|polémica con el var", "¿Error arbitral o excusa barata?"),
-        (r"remontada|remontó", "¿Hazaña o regalo monumental?"),
-        (r"goleada|goleó|goleado", "¿Exhibición o papelón histórico?"),
-        (r"eliminado|eliminación|queda fuera", "¿Fracaso total o exageramos?"),
-        (r"enfurece|furioso|indignado", "¿Tiene razón o armó un show?"),
-        (r"expulsado|expulsión|tarjeta roja", "¿Roja clarísima o puro teatro?"),
-        (r"golazo|chilena espectacular", "¿Gol del año o exageramos?"),
-        (r"clásico|superclásico", "¿Quién llega con más miedo?"),
-        (r"fichaje|fichó|traspaso", "¿Bombazo o plata tirada?"),
-        (r"vend\w+|venta", "¿Bien vendido o error grosero?"),
-        (r"despide|destituye|destitución", "¿Era él o la dirigencia?"),
-        (r"critica|cuestiona|arremete", "¿Dijo la verdad o se pasó de rosca?"),
-        (r"derrota|perdió (?:ante|contra|en)|pierde (?:ante|contra|en)|cay[oó] (?:ante|contra|en)", "¿Quién pone la cara ahora?"),
-        (r"se corona|sale campeón|gana el título", "¿Ya entra en la historia?"),
-        (r"renov\w+", "¿Se ganó el contrato o vive del nombre?"),
-        (r"capit[aá]n", "¿Merece la cinta o había otro?"),
-        (r"titular|convocad\w*|lista", "¿Lo bancás o no va?"),
-        (r"declar\w+|afirm\w+|asegur\w+|reconoci\w+|admiti\w+|confes\w+", "¿Le creés o es puro verso?"),
-        (r"lleg\w+|refuerzo|incorpor\w+|negocia\w*|suma a", "¿Refuerzo de verdad o puro cartel?"),
-        (r"se va|deja (?:el|la|a)|salida|parte de", "¿Pérdida grande o mejor así?"),
-    ):
-        if re.search(r"\b(?:" + pattern + r")\b", h, re.I):
-            return question
+    question = _ask(STORY_QUESTIONS, h)
+    if question is not None:
+        return question
+    if DEFEAT.search(h) and str(item.get("sport") or "FUTBOL").upper() == "FUTBOL":
+        return "¿Culpa del DT o de los jugadores?"
     return debate_question(item)
 
 
@@ -318,23 +341,7 @@ def social_text(item, twitter=False):
             title += " (penales)"
     if item.get("match_question"):
         body = body.replace(item["match_question"], "").strip()
-    context = title + " " + body
     question = hot_hook(item)
-    if not item.get("archive_era") and not SENSITIVE.search(context) and not re.search(
-            r"acus|sanción|racismo|delito|violencia|menor|salud|investig|víctima|suicid|suspensi", context, re.I):
-        for pattern, prompt in (
-            (r"fallido fichaje|fichaje frustrado", "¿Error histórico o se salvaron de pagar de más?"),
-            (r"critica a |cuestiona a ", "¿Crítica justa o se equivocó de culpable?"),
-            (r"renovación|renovó", "¿Se ganó el contrato o vive del nombre?"),
-            (r"suplente|al banco", "¿Decisión futbolística o castigo injusto?"),
-            (r"récord", "¿Qué otro récord te parece más difícil de romper?"),
-            (r"refuerzo|fichaje|traspaso", "¿Lo traes de titular o es puro cartel?"),
-            (r"empate|empató", "¿Punto ganado o dos regalados?"),
-        ):
-            if re.search(pattern, title, re.I):
-                question = prompt
-                break
-
     labels = search_tags(item, "twitter" if twitter else "threads")
     if twitter:
         options = [title]
