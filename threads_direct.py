@@ -169,7 +169,7 @@ def check_opinion(raw, row, queue):
     # Stricter than for news: every proper name inside a sentence must come from the source.
     for sentence in re.split(r"(?<=[.!:])\s+", text):
         for word in re.findall(r"[^\W\d_]+", sentence)[1:]:
-            if word[0].isupper() and norm(word) not in given:
+            if len(word) > 1 and word[0].isupper() and norm(word) not in given:
                 print("[THREADS] Name not in the source: " + word)
                 raise ValueError("unsourced_person")
     people = raw.get("personas") if isinstance(raw.get("personas"), list) else []
