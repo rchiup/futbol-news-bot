@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 52,
+      "attempts": 53,
       "success": 25,
       "failures": 0,
       "latencies_ms": [
@@ -59,12 +59,12 @@
         85,
         85
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 16,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -73,7 +73,8 @@
         1078,
         682,
         817,
-        1165
+        1165,
+        1115
       ],
       "quality": [
         100,
@@ -82,15 +83,16 @@
         100,
         100,
         70,
+        100,
         100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
+      "attempts": 41,
       "success": 15,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         1655,
         743,
@@ -127,12 +129,12 @@
       ],
       "rejections": 20,
       "last_error": "http_429",
-      "blocked_until_utc": 1798562508
+      "blocked_until_utc": 1798563166
     },
     "openrouter": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 9,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         70375,
         49130,
@@ -156,15 +158,14 @@
         85
       ],
       "rejections": 12,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1798562747
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "rej",
@@ -203,14 +204,14 @@
         "ok",
         "err",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798562508
+      "consecutive_errors": 2,
+      "open_until_utc": 1798563166
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -249,14 +250,14 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -295,6 +296,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -303,7 +305,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -341,10 +342,11 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798562747
     },
     "nvidia": {
       "recent": [
@@ -396,23 +398,6 @@
     }
   },
   "cache": {
-    "7e52259546f27a281ab73273": {
-      "at": 1798319851,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate lidera asistencia mundial con 85.018 espectadores",
-        "caption": "River Plate registró un promedio de 85.018 espectadores por partido en casa. Con ese número, el club volvió a encabezar el ranking global de asistencia por cuarto año consecutivo, según ESPN.",
-        "cover": "85.018",
-        "visual_subject": "River Plate",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "9dcf2486f6912b1a828290a3": {
       "at": 1798319990,
       "provider": "groq",
@@ -5108,6 +5093,32 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c816399bc63d3243028785d7": {
+      "at": 1798562631,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Aldershot Town despide a Tyrese Dyce tras su segunda expulsión reciente",
+        "caption": "El club de la National League rescindió el contrato de Tyrese Dyce menos de 24 horas después de su roja ante Worthing. El defensor acumuló dos expulsiones y siete amarillas en 17 partidos de liga esta temporada. El DT Scott Davies también puso en lista de transferibles a otro jugador del plantel tras la derrota por 3-1.",
+        "cover": "Despido de Dyce",
+        "visual_subject": "Tyrese Dyce",
+        "personas": [
+          "Tyrese Dyce",
+          "Scott Davies"
+        ],
+        "clubes": [
+          "Aldershot Town",
+          "Worthing",
+          "Slough Town"
+        ],
+        "competicion": [
+          "National League"
+        ],
+        "ciudad": [
+          "Aldershot"
+        ]
       }
     }
   }
