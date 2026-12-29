@@ -2,14 +2,16 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 2,
+      "attempts": 9,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         3870,
-        3575
+        3575,
+        4895
       ],
       "quality": [
+        100,
         100,
         100
       ],
@@ -65,7 +67,7 @@
       "rejections": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -162,7 +164,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -200,7 +201,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -301,25 +303,6 @@
     }
   },
   "cache": {
-    "51abf7724121e38e64f0a4ab": {
-      "at": 1798274708,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool busca reemplazar a Salah",
-        "caption": "El club tiene varias opciones para el lado izquierdo, pero necesita un reemplazo a largo plazo para Mohamed Salah en el lado derecho. Según ESPN, se analiza a varios jugadores para ocupar ese lugar.",
-        "cover": "Salah",
-        "visual_subject": "Mohamed Salah",
-        "personas": [
-          "Mohamed Salah"
-        ],
-        "clubes": [
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "125a89335bff3b3fabf6d7a5": {
       "at": 1798276993,
       "provider": "groq",
@@ -5130,6 +5113,32 @@
         ],
         "competicion": "LaLiga FC Futures",
         "ciudad": "Gran Canaria"
+      }
+    },
+    "e7eaca89940dfa872ebef67f": {
+      "at": 1798510655,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Hernán Walter Etman renuncia en San Lorenzo",
+        "caption": "Hernán Walter Etman, vocal 2° de la comisión directiva, presentó su renuncia debido a diferencias con el presidente Marcelo Culotta. Esta salida se suma a las renuncias previas de Guillermo Franco y Martín Saric. San Lorenzo necesita vender a Alexis Cuello y Nicolás Tripichio para pagar deudas y levantar las inhibiciones de la FIFA.",
+        "cover": "Crisis en San Lorenzo",
+        "visual_subject": "Hernán Walter Etman",
+        "personas": [
+          "Hernán Walter Etman",
+          "Marcelo Culotta",
+          "Guillermo Franco",
+          "Martín Saric",
+          "Alexis Cuello",
+          "Nicolás Tripichio"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Racing",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
