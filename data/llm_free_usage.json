@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 59,
-      "success": 22,
-      "failures": 16,
+      "attempts": 61,
+      "success": 23,
+      "failures": 17,
       "latencies_ms": [
         1655,
         743,
@@ -127,7 +127,8 @@
         1038,
         1997,
         1896,
-        1493
+        1493,
+        2208
       ],
       "quality": [
         70,
@@ -151,11 +152,12 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798576335
+      "blocked_until_utc": 1798577882
     },
     "openrouter": {
       "attempts": 34,
@@ -196,8 +198,6 @@
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -231,10 +231,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798576335
+      "consecutive_errors": 1,
+      "open_until_utc": 1798577882
     },
     "gemini": {
       "recent": [
@@ -424,28 +426,6 @@
     }
   },
   "cache": {
-    "1eb1d1ee473785228a81c231": {
-      "at": 1798349995,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ramiro García queda libre en diciembre",
-        "caption": "Ramiro García, arquero de Boca Juniors, culmina su contrato el 31 de diciembre. Estuvo a préstamo en Argentino de Quilmes y lidera un emprendimiento de ropa. Busca un nuevo club para seguir su carrera.",
-        "cover": "Queda libre",
-        "visual_subject": "Ramiro García",
-        "personas": [
-          "Ramiro García"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Argentino de Quilmes",
-          "Guillermo Brown",
-          "Defensa y Justicia"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "304d05e841ae10d8ebb342bd": {
       "at": 1798364368,
       "provider": "cloudflare",
@@ -5144,6 +5124,27 @@
         ],
         "competicion": [
           "Mundial"
+        ],
+        "ciudad": []
+      }
+    },
+    "7d5bf27602a84dcf71f8bcf8": {
+      "at": 1798576345,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca, Ferro y Racing de Chivilcoy vencen en la Liga Nacional",
+        "caption": "Boca, Ferro y Racing de Chivilcoy ganaron sus encuentros en la jornada del lunes. Los triunfos se registraron en la élite del básquet argentino.",
+        "cover": "Triunfos",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Ferro",
+          "Racing de Chivilcoy"
+        ],
+        "competicion": [
+          "Liga Nacional"
         ],
         "ciudad": []
       }
