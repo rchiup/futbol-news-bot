@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 23,
+      "attempts": 49,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -28,7 +28,8 @@
         4452,
         4171,
         4048,
-        7987
+        7987,
+        5851
       ],
       "quality": [
         100,
@@ -53,7 +54,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 25,
       "last_error": "content_rejected"
@@ -84,9 +86,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 36,
-      "success": 13,
-      "failures": 3,
+      "attempts": 38,
+      "success": 14,
+      "failures": 4,
       "latencies_ms": [
         1655,
         743,
@@ -100,7 +102,8 @@
         1806,
         1701,
         1359,
-        895
+        895,
+        2041
       ],
       "quality": [
         70,
@@ -115,16 +118,17 @@
         85,
         85,
         100,
+        100,
         100
       ],
       "rejections": 20,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798553128
+      "last_error": "http_429",
+      "blocked_until_utc": 1798560074
     },
     "openrouter": {
-      "attempts": 22,
+      "attempts": 23,
       "success": 8,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         70375,
         49130,
@@ -146,18 +150,16 @@
         100
       ],
       "rejections": 9,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -193,10 +195,12 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798560074
     },
     "gemini": {
       "recent": [
@@ -246,7 +250,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -285,6 +288,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -293,7 +297,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "err",
         "rej",
@@ -331,9 +334,10 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -386,69 +390,6 @@
     }
   },
   "cache": {
-    "2870212a6d017c85e804b7b8": {
-      "at": 1798315929,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull empata 1-1 con Liverpool",
-        "caption": "Hull mantuvo su invicto en casa al empatar 1-1 con Liverpool en el MKM Stadium. Alexis Mac Allister abrió el marcador en el descuento del primer tiempo, pero John Egan igualó en el minuto 60. El empate mantiene la racha de Hull en casa.",
-        "cover": "1-1",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "John Egan",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Hull",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "East Yorkshire"
-        ]
-      }
-    },
-    "1ca5dc3f88084ddef3cd2404": {
-      "at": 1798316602,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola apunta contra el arbitraje tras empate de Liverpool",
-        "caption": "Andoni Iraola se enfureció con los árbitros después de que Liverpool empatara 1-1 con Hull City. El técnico de Liverpool debería culpar también a sus jugadores, especialmente al delantero Alexander Isak, que sigue sin encontrar su forma. Isak tuvo varias oportunidades de gol, pero no pudo concretar. El empate permitió a Hull mantener su racha invicta en casa.",
-        "cover": "1-1",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Sergej Jakirovic",
-          "Dominik Szoboszlai",
-          "Florian Wirtz",
-          "Trey Nyonyi",
-          "Alexis Mac Allister",
-          "Victor Munoz",
-          "Rio Ngumoha",
-          "Bradley Barcola",
-          "Cody Gakpo",
-          "Jamie Carragher",
-          "Joe Gomez",
-          "Jeremy Jacquet",
-          "Sorba Thomas",
-          "John Egan"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "2b5df8c69a530e5612c09b43": {
       "at": 1798316752,
       "provider": "cloudflare",
@@ -5109,6 +5050,54 @@
       "data": {
         "headline": "Miguel Merentiel rechazó una oferta de México",
         "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación."
+      }
+    },
+    "c5746526b85e88548f1b8ef6": {
+      "at": 1798559954,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lautaro Martínez compara su gol a Inglaterra con el de Diego en 86",
+        "caption": "Lautaro Martínez, delantero del Inter, afirmó que su cabezazo contra Inglaterra quedará como el gol de Diego en el 86. El tanto selló la clasificación de Argentina a la final del Mundial y generó elogios y críticas por la comparación con la hazaña del '86.",
+        "cover": "Gol histórico",
+        "visual_subject": "Lautaro Martínez",
+        "personas": [
+          "Lautaro Martínez"
+        ],
+        "clubes": [
+          "Inter",
+          "Argentina"
+        ],
+        "competicion": [
+          "Mundial",
+          "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "224b8bfbab6ace4ded24769f": {
+      "at": 1798560561,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal podría cancelar el traspaso de Antonio Nusa",
+        "caption": "Antonio Nusa es el objetivo principal de Arsenal para el mercado de enero, pero el club podría cancelar el traspaso debido a la competencia de Paris Saint-Germain y el valor de 83,5 millones de libras que le da RB Leipzig. A pesar de tener un acuerdo personal con el jugador, Arsenal considera que el mercado de verano será más fácil de operar y que tiene jugadores para solucionar sus problemas en el ala izquierda. El experto en transferencias Fabrizio Romano cree que Arsenal seguirá intentando fichar a Nusa en enero o en el verano.",
+        "cover": "Traspaso en duda",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig",
+          "Paris Saint-Germain",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
