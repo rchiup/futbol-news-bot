@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 17,
+      "attempts": 36,
+      "success": 18,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -22,7 +22,8 @@
         1272,
         2831,
         5469,
-        10953
+        10953,
+        4242
       ],
       "quality": [
         100,
@@ -35,6 +36,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -72,25 +74,27 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 2,
+      "attempts": 12,
+      "success": 3,
       "failures": 2,
       "latencies_ms": [
         1655,
-        743
+        743,
+        1430
       ],
       "quality": [
         70,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 12,
+      "attempts": 14,
       "success": 7,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         70375,
         49130,
@@ -109,8 +113,8 @@
         100,
         100
       ],
-      "rejections": 4,
-      "last_error": "content_rejected",
+      "rejections": 5,
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
@@ -118,8 +122,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -155,6 +157,8 @@
         "rej",
         "rej",
         "err",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok"
@@ -210,7 +214,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -249,6 +252,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -258,8 +262,6 @@
       "recent": [
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "rej",
         "rej",
@@ -295,9 +297,11 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -350,48 +354,6 @@
     }
   },
   "cache": {
-    "99884444cad7e4ffaec4e41a": {
-      "at": 1798298978,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pochettino dice que el partido contra Forest es clave",
-        "caption": "Mauricio Pochettino considera que el partido de Manchester United contra Nottingham Forest es un 'debe ganar' para salir de la última posición en la tabla. El equipo de Pochettino ha mejorado en rendimiento, pero ha sufrido cinco derrotas en seis partidos de Premier League bajo su dirección. Pochettino busca levantar al equipo y cree que la victoria es crucial para generar momentum antes de enfrentar a rivales de descenso como Sunderland.",
-        "cover": "debe ganar",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Oliver Glasner"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest",
-          "Sunderland"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "d6b03770e8a3ddfd810cd84c": {
-      "at": 1798300040,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rotherham suspende el partido tras fan hospitalizado",
-        "caption": "A los 20 minutos de juego, la contienda entre Rotherham United y Rochdale se detuvo porque un hincha necesitó atención médica y fue trasladado al hospital. Ambos planteles abandonaron la cancha y se anunció un calentamiento de 15 minutos antes de reanudar el encuentro, según informó talkSPORT.",
-        "cover": "Fan hospitalizado",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Rotherham United",
-          "Rochdale"
-        ],
-        "competicion": "League Two",
-        "ciudad": "Rotherham"
-      }
-    },
     "328c086adc6a7421474dad3a": {
       "at": 1798300365,
       "provider": "cloudflare",
@@ -5101,6 +5063,52 @@
       "data": {
         "headline": "PSG elimina a Barcelona en LaLiga FC Futures",
         "caption": "El equipo parisino se impuso 2-1 en cuartos de final, pero el triunfo quedó opacado por burlas y gestos posteriores contra los del Culé. Los del PSG acusaron provocaciones durante el partido."
+      }
+    },
+    "390f2eba2c682f86fbba169c": {
+      "at": 1798552102,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Juan Cruz Meza visita iglesia en Corrientes",
+        "caption": "Juan Cruz Meza, jugador de River, recorrió varios kilómetros para visitar una iglesia en Corrientes. El talento del plantel de Leo Ponzio cerró un año repleto de expectativa. Meza expresó: \"Vine a pedir...\".",
+        "cover": "Visita a iglesia",
+        "visual_subject": "Juan Cruz Meza",
+        "personas": [
+          "Juan Cruz Meza",
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Corrientes"
+        ]
+      }
+    },
+    "2c677959a2f276ccf96a9062": {
+      "at": 1798552830,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Roberto De Zerbi podría perder contra su ex‑equipo en el Tottenham",
+        "caption": "Football365 pronostica que Roberto De Zerbi, entrenador del Brighton, perderá al enfrentarse a su ex‑equipo, el Tottenham. El duelo se jugará el 29 de diciembre en el Tottenham Hotspur Stadium, donde los londinenses buscan seguir su racha tras vencer 4‑0 al Fulham.",
+        "cover": "De Zerbi pierde",
+        "visual_subject": "Roberto De Zerbi",
+        "personas": [
+          "Roberto De Zerbi"
+        ],
+        "clubes": [
+          "Brighton",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
