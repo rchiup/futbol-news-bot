@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 6,
+      "attempts": 17,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -11,7 +11,8 @@
         4895,
         3841,
         3970,
-        11575
+        11575,
+        4782
       ],
       "quality": [
         100,
@@ -19,7 +20,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected"
@@ -83,7 +85,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -180,7 +182,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -218,7 +219,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -319,28 +321,6 @@
     }
   },
   "cache": {
-    "d9c5c5600144a224ed971c0e": {
-      "at": 1798287191,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Buendía titular en Aston Villa",
-        "caption": "Buendía estará en la titularidad del Aston Villa para enfrentar a Leeds United en el Boxing Day de la Premier League. El partido es parte de la tradicional jornada de fútbol inglés.",
-        "cover": "Boxing Day",
-        "visual_subject": "Buendía",
-        "personas": [
-          "Buendía"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "6bd3d3c1e55a0b36e4fd54ce": {
       "at": 1798287685,
       "provider": "cloudflare",
@@ -5124,6 +5104,29 @@
       "data": {
         "headline": "Mikel Arteta busca refuerzos para el Arsenal en enero",
         "caption": "El Arsenal necesita un atacante izquierdo de jerarquía tras no concretar los fichajes de Morgan Rogers y Vinicius Jr. El director deportivo Andrea Berta tiene un desafío difícil por la falta de opciones en el mercado. Además, el plantel es el tercero más veterano de la Premier League."
+      }
+    },
+    "0840949184de8eea4a96616e": {
+      "at": 1798533732,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Thomas Frank supera a Arsenal",
+        "caption": "Crystal Palace, dirigido por Thomas Frank, frustró a Arsenal con una táctica sólida. Palace se dispuso en un 5-3-2 y utilizó su mediocampista para marcar el pase interior, mientras que su defensa y mediocampo se unían para presionar a Arsenal cuando intentaba ir por la banda. Arsenal no pudo crear suficientes oportunidades claras de gol y se vio limitado por la disciplina táctica de Palace.",
+        "cover": "Táctica de Palace",
+        "visual_subject": "Thomas Frank",
+        "personas": [
+          "Thomas Frank",
+          "Pep Guardiola",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Crystal Palace",
+          "Arsenal",
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
