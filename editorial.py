@@ -1116,7 +1116,7 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
         if network_lookup:
             item["photo_checked_at"] = iso(now_utc())
             groups = entities(item, item.get("visual_entities") or item)
-            names = list(dict.fromkeys(([subject] if subject and name_in_story(subject, title, summary) else []) + groups["personas"]))
+            names = list(dict.fromkeys(([subject] if subject and name_in_story(subject, title, summary) and norm(subject) not in map(norm, groups["clubes"]) else []) + groups["personas"]))
             if not item.get("portrait_info"):
                 for name in names[:2]:
                     try:

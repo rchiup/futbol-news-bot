@@ -22,6 +22,7 @@ NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
     r"statue|bust|mural|graffiti|painting|drawing|cartoon|caricature|poster|wax|stamp|plaque|jersey|shirt|kit|"
     r"boots|museum|trophy cabinet|uniforms?|locker|potm|fifa ?\d\d|ea ?fc|card|el equipo|squad|lineup|once inicial)\b")
+TWO_PEOPLE = re.compile(r"\b(?:and|y|und|et)\b|&")
 CAPITAL = r"[A-ZÁÉÍÓÚÜÑÇÖØŠŽ][\w'’\-]+"
 FULL_NAME = re.compile(CAPITAL + r"(?: (?:de|del|da|di|van|von|der|den|la|el|al|dos|mac))?(?: " + CAPITAL + r"){1,2}")
 
@@ -69,6 +70,8 @@ def entities(item, output=None):
     if isinstance(subject,str) and len(subject.split())>=2 and mentioned(subject,story):
         result["personas"] = list(dict.fromkeys([subject]+result["personas"]))
     clubs = list(dict.fromkeys(result["clubes"]+[c for c in CLUBS if mentioned(c, str(item.get("title","")) + " " + str(item.get("description","")))]))
+    club_names = {normalize(c) for c in clubs}  # A club sent as visual_subject is not a person.
+    result["personas"] = [p for p in result["personas"] if normalize(p) not in club_names]
     known = {normalize(p) for p in result["personas"]}
     result["personas"] += [p for p in headline_people(item, clubs + result["ciudad"] + result["competicion"]) if normalize(p) not in known]
     if item.get("headline"):
@@ -118,6 +121,12 @@ def usable_height(photo):
 
 def good_enough(photo):
     size = usable_height(photo)
+    filename = str(photo.get("commons_filename") or "")
+    year = photo.get("taken") or photo_year(filename)
+    if year and datetime.now(timezone.utc).year - year > 15:
+        return False  # A coach shown as the player he was decades ago.
+    if TWO_PEOPLE.search(filename):
+        return False  # The one in front may be the other player.
     return (size is None or size >= MIN_USABLE) and not NOT_A_PORTRAIT.search(normalize(photo.get("commons_filename", "")))
 
 
@@ -131,7 +140,7 @@ def quality(photo):
     points += 3 if age <= 1 else 2 if age <= 3 else 1 if age <= 6 else 0 if age <= 9 else -3  # Coaches in their playing days.
     if (photo.get("width") or 0) > 1.3 * (photo.get("height") or 1) and size is not None:
         points -= 1
-    if re.search(r"\b(?:and|y|with|con|und|et)\b|&", filename, re.I):
+    if re.search(r"\b(?:with|con)\b", filename, re.I):
         points -= 2
     return points
 

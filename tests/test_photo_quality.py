@@ -46,6 +46,14 @@ class QualityTests(unittest.TestCase):
         self.assertFalse(bank.good_enough(photo("X Y", "X Y.jpg", width=400, height=417)))
         self.assertTrue(bank.good_enough(photo("X Y", "X Y 2026.jpg")))
 
+    def test_other_player_or_decades_old_photo_is_rejected(self):
+        self.assertFalse(bank.good_enough(photo("Yankuba Minteh", "Carlos Baleba and Yankuba Minteh 24012026 (1).jpg")))
+        self.assertFalse(bank.good_enough(photo("Gustavo Costas", "Gustavo costas capitan.jpg", taken=1986)))
+
+    def test_club_as_visual_subject_is_not_a_person(self):
+        item = {"title": "Manchester City juega ante Everton", "visual_subject": "Manchester City"}
+        self.assertEqual(bank.entities(item)["personas"], [])
+
     def test_recent_sharp_photo_becomes_primary_and_old_one_is_not_rotated_in(self):
         old = photo("Mauricio Pochettino", "Mauricio Pochettino 2016.jpg", width=560, height=700)
         year = str(bank.datetime.now().year)
