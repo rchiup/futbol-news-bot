@@ -94,8 +94,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
-      "success": 15,
+      "attempts": 42,
+      "success": 16,
       "failures": 6,
       "latencies_ms": [
         1655,
@@ -112,7 +112,8 @@
         1359,
         895,
         2041,
-        1623
+        1623,
+        1072
       ],
       "quality": [
         70,
@@ -129,7 +130,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 20,
       "last_error": "http_429",
@@ -166,7 +168,7 @@
       "blocked_until_utc": 1798563210
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -174,7 +176,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -209,10 +210,11 @@
         "err",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798563166
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -402,26 +404,6 @@
     }
   },
   "cache": {
-    "3afc52075a78eb5fe5abddc0": {
-      "at": 1798324533,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca rechaza oferta de Tigres por Merentiel",
-        "caption": "Boca Juniors desestimó la propuesta de Tigres de cuatro millones de dólares por el delantero uruguayo Merentiel, considerándola insuficiente. El club mexicano prepara un nuevo acercamiento mientras la renovación del atacante sigue como tema pendiente.",
-        "cover": "Oferta rechazada",
-        "visual_subject": "Merentiel",
-        "personas": [
-          "Merentiel"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Tigres"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "6cfeca0abad284aa4bc1999d": {
       "at": 1798329721,
       "provider": "cloudflare",
@@ -5126,6 +5108,15 @@
           "Avellaneda",
           "Montevideo"
         ]
+      }
+    },
+    "d4e50a9d4e93d4854612c2e0": {
+      "at": 1798563228,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United baraja fichar a Kieran Trippier",
+        "caption": "Manchester United podría fichar al defensa de Wolves, Kieran Trippier, en la ventana de enero si no le aparecen otras opciones. Trippier es un jugador experimentado que podría cubrir a Diogo Dalot en el lateral derecho. Tiene 36 años y juega en la Championship, pero su fichaje sería barato y de bajo riesgo para el equipo."
       }
     }
   }
