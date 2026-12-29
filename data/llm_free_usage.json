@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 50,
-      "success": 24,
+      "attempts": 51,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -29,7 +29,8 @@
         4171,
         4048,
         7987,
-        5851
+        5851,
+        5031
       ],
       "quality": [
         100,
@@ -55,6 +56,7 @@
         100,
         100,
         100,
+        85,
         85
       ],
       "rejections": 26,
@@ -128,7 +130,7 @@
       "blocked_until_utc": 1798562508
     },
     "openrouter": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 9,
       "failures": 6,
       "latencies_ms": [
@@ -153,12 +155,12 @@
         100,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -254,7 +256,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -293,14 +294,14 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
         "rej",
         "rej",
         "rej",
@@ -339,6 +340,7 @@
         "rej",
         "err",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -394,27 +396,6 @@
     }
   },
   "cache": {
-    "917189e21335960f28bf32f4": {
-      "at": 1798318032,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Belluschi dueño de bar en Río Cuarto",
-        "caption": "Belluschi, ex campeón con San Lorenzo y jugador de la Selección, se alejó de las canchas en 2025 y ahora es dueño de un bar en Río Cuarto. Allí, el Club Atlético Rock and Roll recibe a figuras de la música nacional.",
-        "cover": "Bar en Río Cuarto",
-        "visual_subject": "Belluschi",
-        "personas": [
-          "Belluschi"
-        ],
-        "clubes": [
-          "San Lorenzo"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Río Cuarto"
-        ]
-      }
-    },
     "7e52259546f27a281ab73273": {
       "at": 1798319851,
       "provider": "groq",
@@ -5100,6 +5081,31 @@
         "competicion": [
           "Premier League",
           "EFL Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "7e3ed5b85efa19dc40fc651b": {
+      "at": 1798562046,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Stephen Warnock sugiere a Liverpool fichar a Jules Ahoka",
+        "caption": "El exjugador del Liverpool, Stephen Warnock, recomendó al equipo fichar al mediocampista de Sunderland, Jules Ahoka, como alternativa a Lamine Camara. Warnock destacó el potencial de Ahoka, quien tiene 19 o 20 años y es un atleta de 6'2 o 6'3 que puede cubrir todo el campo y ganar duelos. Warnock cree que Ahoka es un jugador de alto nivel que podría ser una excelente adición al equipo de Liverpool.",
+        "cover": "Jules Ahoka",
+        "visual_subject": "Jules Ahoka",
+        "personas": [
+          "Stephen Warnock",
+          "Jules Ahoka",
+          "Lamine Camara"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Sunderland",
+          "AS Monaco"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
