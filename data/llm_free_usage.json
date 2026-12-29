@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 10,
+      "attempts": 24,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -15,7 +15,8 @@
         4782,
         3305,
         6218,
-        5211
+        5211,
+        1406
       ],
       "quality": [
         100,
@@ -27,7 +28,8 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected"
@@ -190,7 +192,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -228,7 +229,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -329,27 +331,6 @@
     }
   },
   "cache": {
-    "c1af2b98f829175094e2c6b4": {
-      "at": 1798292511,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Marotta confirma que Barcelona contactó a Lautaro",
-        "caption": "Giuseppe Marotta, presidente del Inter, reveló que el Barcelona buscó al goleador Lautaro, pero desde Milán frenaron cualquier negociación. El club catalán intentó su contratación, aunque el Inter no estaba dispuesto a vender.",
-        "cover": "No estaba a la venta",
-        "visual_subject": "Lautaro",
-        "personas": [
-          "Giuseppe Marotta",
-          "Lautaro"
-        ],
-        "clubes": [
-          "Inter",
-          "Barcelona"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "acb4ce7552add2340202d7e2": {
       "at": 1798292620,
       "provider": "groq",
@@ -5160,6 +5141,15 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "5178408d384ad75b28b09320": {
+      "at": 1798543065,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Konate se va de Liverpool",
+        "caption": "Konate dice que su salida de Liverpool no es lo que los hinchas piensan. Busca ser el mejor defensor central del mundo en Real Madrid."
       }
     }
   }
