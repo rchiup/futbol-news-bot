@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 67,
-      "success": 26,
-      "failures": 20,
+      "attempts": 69,
+      "success": 27,
+      "failures": 21,
       "latencies_ms": [
         1655,
         743,
@@ -131,7 +131,8 @@
         2208,
         1522,
         2226,
-        1504
+        1504,
+        1903
       ],
       "quality": [
         70,
@@ -159,11 +160,12 @@
         100,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798582853
+      "blocked_until_utc": 1798584511
     },
     "openrouter": {
       "attempts": 35,
@@ -201,8 +203,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -231,6 +231,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -242,7 +244,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798582853
+      "open_until_utc": 1798584511
     },
     "gemini": {
       "recent": [
@@ -432,35 +434,6 @@
     }
   },
   "cache": {
-    "e6d9c49d5a7d2d17c5cdfb5a": {
-      "at": 1798370845,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal ofrece 84 millones por Kenan Yildiz",
-        "caption": "Arsenal hizo una nueva consulta por el delantero de Juventus Kenan Yildiz, quien podría unirse al equipo en lugar de Antonio Nusa. El precio de Yildiz se estima en 100 millones de euros. Arsenal también considera a Vinicius Junior como opción.",
-        "cover": "84 millones",
-        "visual_subject": "Kenan Yildiz",
-        "personas": [
-          "Kenan Yildiz",
-          "Antonio Nusa",
-          "Mikel Arteta",
-          "Andrea Berta",
-          "Vinicius Junior"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Juventus",
-          "RB Leipzig",
-          "Real Madrid",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "38fc72a7168096430f38c90b": {
       "at": 1798371930,
       "provider": "cloudflare",
@@ -5146,6 +5119,39 @@
         "clubes": [
           "Atlético de Madrid",
           "Al Hilal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "0b07966f76dde219bc605a21": {
+      "at": 1798582984,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Diez promesas argentinas abandonan el fútbol local en 2026",
+        "caption": "Diez jóvenes talentos que se consolidaban en Argentina dejaron el país durante 2026. Olé enumera a jugadores como ezequielzeballos, joaquinfreitas y mateodelblanco, que se fueron tras brillar en sus clubes. La salida de estas promesas alimenta el debate sobre la fuga de talento del fútbol argentino.",
+        "cover": "Promesas perdidas",
+        "visual_subject": "",
+        "personas": [
+          "dylanaquino",
+          "alanlescano",
+          "ezequielzeballos",
+          "mikelamondarain",
+          "joaquinfreitas",
+          "mahercarrizo",
+          "mateodelblanco",
+          "santinoandino"
+        ],
+        "clubes": [
+          "lanus",
+          "boca",
+          "argentinosjuniors",
+          "estudiantes",
+          "union",
+          "velez",
+          "godoycruz",
+          "river"
         ],
         "competicion": [],
         "ciudad": []
