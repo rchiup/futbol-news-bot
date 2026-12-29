@@ -47,27 +47,29 @@
       "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 5,
-      "success": 5,
+      "attempts": 6,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         70375,
         49130,
         553214,
         42847,
-        90569
+        90569,
+        316831
       ],
       "quality": [
         85,
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -209,7 +211,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -242,6 +243,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -303,29 +305,6 @@
     }
   },
   "cache": {
-    "125a89335bff3b3fabf6d7a5": {
-      "at": 1798276993,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Man United apunta a Jarell Quansah, según reportes",
-        "caption": "Manchester United está evaluando al ex‑Liverpool Jarell Quansah como refuerzo defensivo, según informa Football365. El club inglés, que quedó último en la tabla navideña, busca un central o lateral con experiencia en Premier y 11 selecciones, mientras Bayer Leverkusen se muestra reacio a vender.",
-        "cover": "Quansah",
-        "visual_subject": "Jarell Quansah",
-        "personas": [
-          "Jarell Quansah"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Bayer Leverkusen"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a379e13c7eff5332251ecbd0": {
       "at": 1798284819,
       "provider": "cloudflare",
@@ -5139,6 +5118,15 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "781601f234bec0dc7c92d2b3": {
+      "at": 1798512959,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River busca a Nicolás Tagliafico para sumarlo como refuerzo en 2027",
+        "caption": "Nicolás Tagliafico analiza ofertas de Núñez, Avellaneda y Europa a seis meses de quedar libre en Lyon. El defensor campeón del mundo evalúa esas ofertas para definir su futuro club."
       }
     }
   }
