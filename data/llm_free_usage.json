@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 34,
-      "success": 16,
+      "attempts": 35,
+      "success": 17,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -21,7 +21,8 @@
         2943,
         1272,
         2831,
-        5469
+        5469,
+        10953
       ],
       "quality": [
         100,
@@ -34,6 +35,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -45,8 +47,8 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 12,
-      "success": 6,
+      "attempts": 13,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -54,7 +56,8 @@
         1016,
         1078,
         682,
-        817
+        817,
+        1165
       ],
       "quality": [
         100,
@@ -62,27 +65,30 @@
         100,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 9,
-      "success": 1,
+      "attempts": 10,
+      "success": 2,
       "failures": 2,
       "latencies_ms": [
-        1655
+        1655,
+        743
       ],
       "quality": [
-        70
+        70,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 7,
       "failures": 1,
       "latencies_ms": [
@@ -103,16 +109,15 @@
         100,
         100
       ],
-      "rejections": 3,
-      "last_error": "invalid_output",
+      "rejections": 4,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -151,14 +156,14 @@
         "rej",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -197,14 +202,14 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -243,14 +248,14 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "rej",
@@ -289,7 +294,8 @@
         "rej",
         "ok",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -344,86 +350,6 @@
     }
   },
   "cache": {
-    "ce2c915c73211b883c08fdf2": {
-      "at": 1798297409,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Kylian Mbappé queda noveno en la elección del deportista francés del año",
-        "caption": "La prensa francesa eligió a un ciclista como el mejor deportista del 2026, relegando a Kylian Mbappé al noveno puesto. La decisión generó controversia en medio del debate por los criterios de premiación en el deporte argentino.",
-        "cover": "Mbappé noveno",
-        "visual_subject": "Kylian Mbappé",
-        "personas": [
-          "Kylian Mbappé"
-        ],
-        "clubes": [],
-        "competicion": "Deportista francés del año",
-        "ciudad": "París"
-      }
-    },
-    "60d3c1b7669e8970f0636615": {
-      "at": 1798297894,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal cuestionado por interés en Robert Fernandez",
-        "caption": "El equipo londinense está monitoreando al delantero de Espanyol, quien también es objetivo de Hull City y Everton. Arsenal ya cuenta con Viktor Gyokeres y Kai Havertz, y se cuestiona la necesidad de fichar a un jugador con 30 goles en 107 partidos. El club debería priorizar la búsqueda de un jugador de mayor calidad para reforzar su ataque.",
-        "cover": "Interés en Fernandez",
-        "visual_subject": "Robert Fernandez",
-        "personas": [
-          "Robert Fernandez",
-          "Mikel Arteta",
-          "Ian Wright",
-          "Marcel Schafer",
-          "David Ornstein",
-          "Guillem Balague",
-          "David Moyes",
-          "Andrea Berta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Hull City",
-          "Everton",
-          "Manchester United",
-          "Espanyol",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "dacc944ab75c1512e0e49cbc": {
-      "at": 1798298492,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Leeds United tropieza en su carrera por la Champions",
-        "caption": "Leeds United cayó 2-0 ante Aston Villa en un partido donde la ausencia de Ethan Ampadu y Gabriel Gudmundsson se hizo notar. Ilia Gruev, quien reemplazó a Ampadu, anotó un gol en contra que aumentó la ventaja de Villa. La derrota deja a Leeds en una posición complicada para alcanzar la Champions League.",
-        "cover": "2-0",
-        "visual_subject": "Ilia Gruev",
-        "personas": [
-          "Ilia Gruev",
-          "Ethan Ampadu",
-          "Gabriel Gudmundsson",
-          "Daniel Farke"
-        ],
-        "clubes": [
-          "Leeds United",
-          "Aston Villa",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
     "99884444cad7e4ffaec4e41a": {
       "at": 1798298978,
       "provider": "cloudflare",
@@ -5109,6 +5035,72 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "798661ed78d53c3ad7c3dbd4": {
+      "at": 1798550268,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal busca a Amad Diallo",
+        "caption": "Arsenal se interesó en el extremo de Manchester United Amad Diallo para el mercado de pases de enero. Según reportes, el Arsenal busca un delantero y Diallo es una opción posible. Paris Saint-Germain, AC Milan y Atletico Madrid también han hecho contactos para fichar a Diallo.",
+        "cover": "Diallo",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Amad Diallo",
+          "Mikel Arteta",
+          "Morgan Rogers",
+          "Julian Alvarez",
+          "Vinicius Junior",
+          "Sacha Tavolieri",
+          "Luis Enrique",
+          "Luis Campos",
+          "Fabrizio Romano",
+          "Ruben Amorim"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Paris Saint-Germain",
+          "AC Milan",
+          "Atletico Madrid",
+          "Brighton",
+          "Aston Villa",
+          "Chelsea",
+          "Crystal Palace",
+          "Juventus",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "9e159ae0060ebee4c83ed746": {
+      "at": 1798550269,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Boca aguarda por refuerzos y define salidas del plantel para 2027",
+        "caption": "El plantel de Boca finaliza sus vacaciones mientras la dirigencia trabaja en el mercado de pases. El club busca cerrar incorporaciones y concretar la salida de jugadores que no serán tenidos en cuenta.",
+        "cover": "Boca 2027",
+        "visual_subject": "Boca Juniors",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "94c9384a17b5e84689c2985a": {
+      "at": 1798550531,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "PSG elimina a Barcelona en LaLiga FC Futures",
+        "caption": "El equipo parisino se impuso 2-1 en cuartos de final, pero el triunfo quedó opacado por burlas y gestos posteriores contra los del Culé. Los del PSG acusaron provocaciones durante el partido."
       }
     }
   }
