@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 56,
-      "success": 27,
+      "attempts": 57,
+      "success": 28,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -32,7 +32,8 @@
         5851,
         5031,
         3359,
-        4969
+        4969,
+        3988
       ],
       "quality": [
         100,
@@ -60,6 +61,7 @@
         100,
         85,
         85,
+        100,
         100,
         100
       ],
@@ -170,7 +172,7 @@
       "blocked_until_utc": 1798563918
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -267,7 +269,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -305,7 +306,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -406,32 +408,6 @@
     }
   },
   "cache": {
-    "ba7d18aec999210e0d2b25fe": {
-      "at": 1798329729,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arteta busca el control total en defensa",
-        "caption": "Mikel Arteta prefiere ganar 3-2 que 1-0, pero Arsenal no mantiene la valla invicta desde noviembre. El equipo visitará a Crystal Palace el domingo. Arteta busca el equilibrio perfecto entre defensa y ataque.",
-        "cover": "Sin valla invicta",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester United",
-          "Hull",
-          "Fulham",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a5a06d532cd05bd9e44bc6c6": {
       "at": 1798330441,
       "provider": "gemini",
@@ -5121,6 +5097,30 @@
         ],
         "ciudad": [
           "Madrid"
+        ]
+      }
+    },
+    "4af83c7f67c2358ff3d88f79": {
+      "at": 1798564000,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca decide retener a Matías Satas",
+        "caption": "Matías Satas permanecerá con el plantel profesional de Boca Juniors a pesar de tener ofertas para irse a préstamo. El defensor central de 18 años jugó apenas 90 minutos en Primera y es considerado una pieza de recambio para el cuerpo técnico liderado por Rodolfo Arruabarrena.",
+        "cover": "Se queda",
+        "visual_subject": "Matías Satas",
+        "personas": [
+          "Matías Satas",
+          "Rodolfo Arruabarrena"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Torneo Clausura"
+        ],
+        "ciudad": [
+          "Buenos Aires"
         ]
       }
     }
