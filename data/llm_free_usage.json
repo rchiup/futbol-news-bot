@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 8,
+      "attempts": 20,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -13,7 +13,8 @@
         3970,
         11575,
         4782,
-        3305
+        3305,
+        6218
       ],
       "quality": [
         100,
@@ -23,6 +24,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 11,
@@ -89,7 +91,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -185,7 +187,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -224,7 +225,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -325,30 +327,6 @@
     }
   },
   "cache": {
-    "1d0394fd147752bbd9e51541": {
-      "at": 1798289231,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Matthias Jaissle pide a Thomas Tuchel convocar a Harvey Barnes",
-        "caption": "El DT de Newcastle confía en que Thomas Tuchel llamará a Harvey Barnes tras su gran presente. El extremo suma 11 participaciones en goles durante 16 partidos de Premier League y acumula seis tantos en sus últimas seis presentaciones.",
-        "cover": "Harvey Barnes",
-        "visual_subject": "Harvey Barnes",
-        "personas": [
-          "Matthias Jaissle",
-          "Thomas Tuchel",
-          "Harvey Barnes"
-        ],
-        "clubes": [
-          "Newcastle",
-          "Leicester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a8f1aed298784fd18570418b": {
       "at": 1798289990,
       "provider": "groq",
@@ -5135,6 +5113,33 @@
           50,
           60
         ]
+      }
+    },
+    "c41b492593579fa1a5b4bbae": {
+      "at": 1798541563,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gabby Agbonlahor cree que Arsenal venderá a Viktor Gyokeres",
+        "caption": "Viktor Gyokeres no ha marcado un gol en la Premier League esta temporada, con solo una asistencia en 13 partidos. Gabby Agbonlahor dijo que el delantero sueco 'no ha funcionado' en el Emirates y que probablemente dejará el club en enero. Agbonlahor habló en talkSPORT Breakfast sobre la posible salida de Gyokeres.",
+        "cover": "Sin gol",
+        "visual_subject": "Viktor Gyokeres",
+        "personas": [
+          "Viktor Gyokeres",
+          "Gabby Agbonlahor",
+          "Mikel Arteta",
+          "Kai Havertz"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Sporting",
+          "Brighton",
+          "Crystal Palace"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
