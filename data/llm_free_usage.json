@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 53,
-      "success": 25,
+      "attempts": 54,
+      "success": 26,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -30,7 +30,8 @@
         4048,
         7987,
         5851,
-        5031
+        5031,
+        3359
       ],
       "quality": [
         100,
@@ -57,7 +58,8 @@
         100,
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 28,
       "last_error": "content_rejected"
@@ -162,7 +164,7 @@
       "blocked_until_utc": 1798562747
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -258,7 +260,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -297,7 +298,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -398,32 +400,6 @@
     }
   },
   "cache": {
-    "9dcf2486f6912b1a828290a3": {
-      "at": 1798319990,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Iraola culpa al árbitro England de errores que permitieron el 1-1",
-        "caption": "Andoni Iraola dijo que el árbitro Darren England cometió varios errores que favorecieron el gol de John Egan y el empate 1-1 de Hull contra Liverpool. El DT también criticó la regla que obliga a los jugadores a abandonar la cancha por un minuto, que según él dejó a Liverpool con diez hombres y costó el punto.",
-        "cover": "Error árbitro",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Darren England",
-          "John Egan",
-          "Joe Gomez",
-          "Jamie Carragher"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "57359c61c9bbc93561a49ce9": {
       "at": 1798322529,
       "provider": "cloudflare",
@@ -5119,6 +5095,27 @@
         "ciudad": [
           "Aldershot"
         ]
+      }
+    },
+    "9acdcd94864766ddbaa7f03a": {
+      "at": 1798562747,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wesley Fofana pide disculpas a hinchas de Chelsea",
+        "caption": "Wesley Fofana se disculpó con los hinchas de Chelsea después de una entrevista no autorizada en la que pareció burlarse de la eliminación del club en la Carabao Cup. Fofana enfrentó una reacción enojada por sus comentarios.",
+        "cover": "Disculpas",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": []
       }
     }
   }
