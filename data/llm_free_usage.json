@@ -1,229 +1,31 @@
 {
-  "date_utc": "2026-12-28",
+  "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 60,
-      "success": 32,
+      "attempts": 1,
+      "success": 0,
       "failures": 0,
-      "latencies_ms": [
-        720,
-        3419,
-        3991,
-        6008,
-        3490,
-        2106,
-        6440,
-        3950,
-        2520,
-        7445,
-        4711,
-        11899,
-        8119,
-        3065,
-        3834,
-        3436,
-        4618,
-        4546,
-        3970,
-        4711,
-        2541,
-        3923,
-        3452,
-        3625,
-        3636,
-        4029,
-        5072,
-        5222,
-        3626,
-        3411
-      ],
-      "quality": [
-        70,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100
-      ],
-      "rejections": 28,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 1,
       "last_error": "content_rejected"
     },
-    "groq": {
-      "attempts": 66,
-      "success": 24,
-      "failures": 6,
-      "latencies_ms": [
-        1384,
-        1158,
-        1774,
-        1259,
-        2588,
-        2103,
-        1972,
-        1760,
-        1908,
-        702,
-        1342,
-        958,
-        1616,
-        1637,
-        1299,
-        2175,
-        3191,
-        1404,
-        1140,
-        651,
-        1441,
-        1441,
-        1264,
-        885
-      ],
-      "quality": [
-        100,
-        100,
-        70,
-        70,
-        100,
-        100,
-        100,
-        100,
-        100,
-        70,
-        100,
-        70,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 36,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798496589
-    },
     "gemini": {
-      "attempts": 20,
-      "success": 9,
-      "failures": 2,
+      "attempts": 2,
+      "success": 2,
+      "failures": 0,
       "latencies_ms": [
-        932,
-        1183,
-        7300,
-        1332,
-        1078,
-        1339,
-        960,
-        2165,
-        1060
+        921,
+        2435
       ],
       "quality": [
         100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100
+        70
       ],
-      "rejections": 9,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 21,
-      "success": 14,
-      "failures": 3,
-      "latencies_ms": [
-        154848,
-        57581,
-        24642,
-        337351,
-        186685,
-        54214,
-        90002,
-        14946,
-        10403,
-        498014,
-        42102,
-        96305,
-        166989,
-        296789
-      ],
-      "quality": [
-        70,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 4,
-      "last_error": "invalid_output",
-      "blocked_until_utc": 0
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798446571
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -276,8 +78,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -312,16 +112,17 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -358,7 +159,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -459,46 +261,6 @@
     }
   },
   "cache": {
-    "7cc9b3cee3cf984c0e6747de": {
-      "at": 1798253443,
-      "provider": "zai",
-      "model": "glm-4.5-flash",
-      "data": {
-        "headline": "LeBron y Bronny, primer padre e hijo en enfrentarse en NBA",
-        "caption": "LeBron James anotó 24 puntos pero su hijo Bronny le hizo una defensa clave en la victoria de Sixers sobre Lakers 126-104. 'No ni siquiera sueñas con ese tipo de cosas', dijo LeBron tras el histórico duelo familiar. El partido marcó el regreso de LeBron a Los Ángeles tras dejar a los Lakers en la temporada baja.",
-        "cover": "Padre e hijo",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James",
-          "Bronny James"
-        ],
-        "clubes": [
-          "Philadelphia 76ers",
-          "Los Angeles Lakers"
-        ],
-        "competicion": "NBA",
-        "ciudad": "Los Ángeles"
-      }
-    },
-    "f12e003801602236214679b3": {
-      "at": 1798256130,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "LeBron James pone fin a su participación en Futures League",
-        "caption": "LeBron James anunció que dejará de jugar en la Futures League. El anuncio, hecho el miércoles, también reafirma su compromiso con Nike.",
-        "cover": "Fin Futures",
-        "visual_subject": "LeBron James",
-        "personas": [
-          "LeBron James"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Futures League"
-        ],
-        "ciudad": []
-      }
-    },
     "37d93ab2b49c66c3e20d210c": {
       "at": 1798260090,
       "provider": "cloudflare",
@@ -5248,6 +5010,56 @@
       "data": {
         "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
         "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto."
+      }
+    },
+    "52231672db8b91ef38ac3d65": {
+      "at": 1798502567,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Gustavo Costas descarta a Agustín Almendra en Cerro Porteño",
+        "caption": "Agustín Almendra quedó fuera de los planes de Gustavo Costas en Cerro Porteño tras no lograr continuidad. El mediocampista, que venía de ganar la Copa Sudamericana, ya había perdido terreno con el mismo entrenador durante su paso por Racing.",
+        "cover": "Almendra descartado",
+        "visual_subject": "Agustín Almendra",
+        "personas": [
+          "Agustín Almendra",
+          "Gustavo Costas"
+        ],
+        "clubes": [
+          "Racing",
+          "Cerro Porteño"
+        ],
+        "competicion": [
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
+      }
+    },
+    "10ad513b04c5ab3289a1b3a7": {
+      "at": 1798502573,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "dato": [
+          65,
+          70,
+          60,
+          85,
+          75,
+          90,
+          50,
+          60
+        ],
+        "titular": [
+          85,
+          80,
+          75,
+          90,
+          85,
+          95,
+          65,
+          75
+        ]
       }
     }
   }
