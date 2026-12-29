@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 48,
-      "success": 23,
+      "attempts": 56,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -28,7 +28,11 @@
         4452,
         4171,
         4048,
-        7987
+        7987,
+        5851,
+        5031,
+        3359,
+        4969
       ],
       "quality": [
         100,
@@ -53,14 +57,18 @@
         100,
         100,
         100,
+        100,
+        85,
+        85,
+        100,
         100
       ],
-      "rejections": 25,
+      "rejections": 29,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 15,
-      "success": 7,
+      "attempts": 17,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -69,7 +77,9 @@
         1078,
         682,
         817,
-        1165
+        1165,
+        1115,
+        1173
       ],
       "quality": [
         100,
@@ -78,15 +88,17 @@
         100,
         100,
         70,
+        100,
+        100,
         100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 36,
-      "success": 13,
-      "failures": 3,
+      "attempts": 43,
+      "success": 16,
+      "failures": 7,
       "latencies_ms": [
         1655,
         743,
@@ -100,7 +112,10 @@
         1806,
         1701,
         1359,
-        895
+        895,
+        2041,
+        1623,
+        1072
       ],
       "quality": [
         70,
@@ -115,16 +130,19 @@
         85,
         85,
         100,
+        100,
+        100,
+        85,
         100
       ],
       "rejections": 20,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798553128
+      "last_error": "http_429",
+      "blocked_until_utc": 1798564033
     },
     "openrouter": {
-      "attempts": 22,
-      "success": 8,
-      "failures": 5,
+      "attempts": 30,
+      "success": 9,
+      "failures": 9,
       "latencies_ms": [
         70375,
         49130,
@@ -133,7 +151,8 @@
         90569,
         316831,
         547790,
-        199883
+        199883,
+        113166
       ],
       "quality": [
         85,
@@ -143,24 +162,18 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 9,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "rejections": 12,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798563918
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "err",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -193,15 +206,20 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "err",
+        "ok",
+        "err",
+        "err",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798564033
     },
     "gemini": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -239,7 +257,9 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -247,14 +267,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -285,7 +297,15 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -294,14 +314,6 @@
       "recent": [
         "ok",
         "ok",
-        "err",
-        "err",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -331,10 +343,18 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
+        "err",
+        "err",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798563918
     },
     "nvidia": {
       "recent": [
@@ -386,255 +406,6 @@
     }
   },
   "cache": {
-    "2870212a6d017c85e804b7b8": {
-      "at": 1798315929,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull empata 1-1 con Liverpool",
-        "caption": "Hull mantuvo su invicto en casa al empatar 1-1 con Liverpool en el MKM Stadium. Alexis Mac Allister abrió el marcador en el descuento del primer tiempo, pero John Egan igualó en el minuto 60. El empate mantiene la racha de Hull en casa.",
-        "cover": "1-1",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "John Egan",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Hull",
-          "Liverpool"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "East Yorkshire"
-        ]
-      }
-    },
-    "1ca5dc3f88084ddef3cd2404": {
-      "at": 1798316602,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Iraola apunta contra el arbitraje tras empate de Liverpool",
-        "caption": "Andoni Iraola se enfureció con los árbitros después de que Liverpool empatara 1-1 con Hull City. El técnico de Liverpool debería culpar también a sus jugadores, especialmente al delantero Alexander Isak, que sigue sin encontrar su forma. Isak tuvo varias oportunidades de gol, pero no pudo concretar. El empate permitió a Hull mantener su racha invicta en casa.",
-        "cover": "1-1",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Alexander Isak",
-          "Sergej Jakirovic",
-          "Dominik Szoboszlai",
-          "Florian Wirtz",
-          "Trey Nyonyi",
-          "Alexis Mac Allister",
-          "Victor Munoz",
-          "Rio Ngumoha",
-          "Bradley Barcola",
-          "Cody Gakpo",
-          "Jamie Carragher",
-          "Joe Gomez",
-          "Jeremy Jacquet",
-          "Sorba Thomas",
-          "John Egan"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
-    "2b5df8c69a530e5612c09b43": {
-      "at": 1798316752,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mateta en la mira de Manchester United y Barcelona",
-        "caption": "Jean-Philippe Mateta, delantero de Crystal Palace, es seguido por Manchester United y Barcelona con su contrato a punto de expirar. El jugador francés de 29 años podría cambiar de equipo en el mercado de pases. Newcastle también busca refuerzos en el ataque.",
-        "cover": "Mateta",
-        "visual_subject": "Jean-Philippe Mateta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Alejandro Balde"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Barcelona",
-          "Crystal Palace",
-          "Liverpool",
-          "Newcastle"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "803842deab007a9a9b0b420a": {
-      "at": 1798316757,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Australian Open 2027 arranca el 17 de enero",
-        "caption": "El español Carlos Alcaraz y la kazaja Elena Rybakina son los campeones defensores. El sorteo oficial será el 14 de enero y se espera la participación de las principales figuras del tenis. La ausencia de Jannik Sinner, campeón en 2024 y 2025, será la más resonante.",
-        "cover": "17 de enero",
-        "visual_subject": "Carlos Alcaraz",
-        "personas": [
-          "Carlos Alcaraz",
-          "Novak Djokovic",
-          "Elena Rybakina",
-          "Aryna Sabalenka",
-          "Jannik Sinner"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open 2027",
-          "United Cup"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
-    "917189e21335960f28bf32f4": {
-      "at": 1798318032,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Belluschi dueño de bar en Río Cuarto",
-        "caption": "Belluschi, ex campeón con San Lorenzo y jugador de la Selección, se alejó de las canchas en 2025 y ahora es dueño de un bar en Río Cuarto. Allí, el Club Atlético Rock and Roll recibe a figuras de la música nacional.",
-        "cover": "Bar en Río Cuarto",
-        "visual_subject": "Belluschi",
-        "personas": [
-          "Belluschi"
-        ],
-        "clubes": [
-          "San Lorenzo"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Río Cuarto"
-        ]
-      }
-    },
-    "7e52259546f27a281ab73273": {
-      "at": 1798319851,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate lidera asistencia mundial con 85.018 espectadores",
-        "caption": "River Plate registró un promedio de 85.018 espectadores por partido en casa. Con ese número, el club volvió a encabezar el ranking global de asistencia por cuarto año consecutivo, según ESPN.",
-        "cover": "85.018",
-        "visual_subject": "River Plate",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "9dcf2486f6912b1a828290a3": {
-      "at": 1798319990,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Iraola culpa al árbitro England de errores que permitieron el 1-1",
-        "caption": "Andoni Iraola dijo que el árbitro Darren England cometió varios errores que favorecieron el gol de John Egan y el empate 1-1 de Hull contra Liverpool. El DT también criticó la regla que obliga a los jugadores a abandonar la cancha por un minuto, que según él dejó a Liverpool con diez hombres y costó el punto.",
-        "cover": "Error árbitro",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Darren England",
-          "John Egan",
-          "Joe Gomez",
-          "Jamie Carragher"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "57359c61c9bbc93561a49ce9": {
-      "at": 1798322529,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Nación Deportes ofrece programación deportiva",
-        "caption": "La Nación Deportes presenta la programación de televisión y streaming para el domingo 27 de diciembre de 2026, con partidos de la Premier League, Liga Nacional y NBA. Se destacan los partidos Coventry vs. Chelsea, Manchester United vs. Nottingham Forest y Crystal Palace vs. Arsenal en la Premier League, mientras que en la NBA se enfrentarán Houston Rockets vs. Oklahoma City Thunder y New York Knicks vs. Brooklyn Nets.",
-        "cover": "Premier y NBA",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Chelsea",
-          "Manchester United",
-          "Arsenal",
-          "Coventry",
-          "Nottingham Forest",
-          "Crystal Palace",
-          "Houston Rockets",
-          "Oklahoma City Thunder",
-          "New York Knicks",
-          "Brooklyn Nets"
-        ],
-        "competicion": [
-          "Premier League",
-          "Liga Nacional",
-          "NBA"
-        ],
-        "ciudad": []
-      }
-    },
-    "3afc52075a78eb5fe5abddc0": {
-      "at": 1798324533,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca rechaza oferta de Tigres por Merentiel",
-        "caption": "Boca Juniors desestimó la propuesta de Tigres de cuatro millones de dólares por el delantero uruguayo Merentiel, considerándola insuficiente. El club mexicano prepara un nuevo acercamiento mientras la renovación del atacante sigue como tema pendiente.",
-        "cover": "Oferta rechazada",
-        "visual_subject": "Merentiel",
-        "personas": [
-          "Merentiel"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Tigres"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "6cfeca0abad284aa4bc1999d": {
-      "at": 1798329721,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arteta ve a Crystal Palace como muy peligroso",
-        "caption": "Mikel Arteta advierte que Crystal Palace es un rival muy peligroso para Arsenal. El DT demanda a sus jugadores que mantengan el ritmo en la búsqueda de su segundo título consecutivo en la Premier League.",
-        "cover": "Peligroso",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ba7d18aec999210e0d2b25fe": {
       "at": 1798329729,
       "provider": "cloudflare",
@@ -5109,6 +4880,248 @@
       "data": {
         "headline": "Miguel Merentiel rechazó una oferta de México",
         "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación."
+      }
+    },
+    "c5746526b85e88548f1b8ef6": {
+      "at": 1798559954,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lautaro Martínez compara su gol a Inglaterra con el de Diego en 86",
+        "caption": "Lautaro Martínez, delantero del Inter, afirmó que su cabezazo contra Inglaterra quedará como el gol de Diego en el 86. El tanto selló la clasificación de Argentina a la final del Mundial y generó elogios y críticas por la comparación con la hazaña del '86.",
+        "cover": "Gol histórico",
+        "visual_subject": "Lautaro Martínez",
+        "personas": [
+          "Lautaro Martínez"
+        ],
+        "clubes": [
+          "Inter",
+          "Argentina"
+        ],
+        "competicion": [
+          "Mundial",
+          "Serie A"
+        ],
+        "ciudad": []
+      }
+    },
+    "224b8bfbab6ace4ded24769f": {
+      "at": 1798560561,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal podría cancelar el traspaso de Antonio Nusa",
+        "caption": "Antonio Nusa es el objetivo principal de Arsenal para el mercado de enero, pero el club podría cancelar el traspaso debido a la competencia de Paris Saint-Germain y el valor de 83,5 millones de libras que le da RB Leipzig. A pesar de tener un acuerdo personal con el jugador, Arsenal considera que el mercado de verano será más fácil de operar y que tiene jugadores para solucionar sus problemas en el ala izquierda. El experto en transferencias Fabrizio Romano cree que Arsenal seguirá intentando fichar a Nusa en enero o en el verano.",
+        "cover": "Traspaso en duda",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Antonio Nusa",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig",
+          "Paris Saint-Germain",
+          "Manchester City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "53e879b565976f23d70bab0a": {
+      "at": 1798560677,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bruno Senna asegura que una mujer puede ser campeona de F1",
+        "caption": "El expiloto Bruno Senna declaró que no existe razón para que una mujer no pueda coronarse campeona del mundo de Fórmula 1. El comentario surge tras la ausencia de pilotos femeninas en la parrilla desde Lella Lombardi en 1976 y la reciente participación de Susie Wolff en la F1 Academy. Su postura reaviva el debate sobre la inclusión de mujeres en la máxima categoría del automovilismo.",
+        "cover": "Mujer campeón",
+        "visual_subject": "Bruno Senna",
+        "personas": [
+          "Bruno Senna"
+        ],
+        "clubes": [],
+        "competicion": [
+          "F1"
+        ],
+        "ciudad": []
+      }
+    },
+    "68ed045f32617a15f4ecadfd": {
+      "at": 1798561515,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arteta dice que Arsenal debe usar a Max Dowman, de 16 años",
+        "caption": "Max Dowman, de 16 años, es el jugador más joven en iniciar un partido de Premier League y Arteta dice que Arsenal debe usarlo. El entrenador lo defendió aunque el equipo ganó solo dos de sus últimos nueve partidos y Bukayo Saka está lesionado. Dowman suma 11 apariciones en la temporada y cumple 17 años. Arteta afirmó que tiene un talento especial y que el equipo lo necesita.",
+        "cover": "Max Dowman, 16 años",
+        "visual_subject": "Max Dowman",
+        "personas": [
+          "Mikel Arteta",
+          "Max Dowman",
+          "Bukayo Saka",
+          "Noni Madueke"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Fulham",
+          "Ipswich",
+          "Fleetwood",
+          "Manchester City",
+          "Brighton"
+        ],
+        "competicion": [
+          "Premier League",
+          "EFL Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "7e3ed5b85efa19dc40fc651b": {
+      "at": 1798562046,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Stephen Warnock sugiere a Liverpool fichar a Jules Ahoka",
+        "caption": "El exjugador del Liverpool, Stephen Warnock, recomendó al equipo fichar al mediocampista de Sunderland, Jules Ahoka, como alternativa a Lamine Camara. Warnock destacó el potencial de Ahoka, quien tiene 19 o 20 años y es un atleta de 6'2 o 6'3 que puede cubrir todo el campo y ganar duelos. Warnock cree que Ahoka es un jugador de alto nivel que podría ser una excelente adición al equipo de Liverpool.",
+        "cover": "Jules Ahoka",
+        "visual_subject": "Jules Ahoka",
+        "personas": [
+          "Stephen Warnock",
+          "Jules Ahoka",
+          "Lamine Camara"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Sunderland",
+          "AS Monaco"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "c816399bc63d3243028785d7": {
+      "at": 1798562631,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Aldershot Town despide a Tyrese Dyce tras su segunda expulsión reciente",
+        "caption": "El club de la National League rescindió el contrato de Tyrese Dyce menos de 24 horas después de su roja ante Worthing. El defensor acumuló dos expulsiones y siete amarillas en 17 partidos de liga esta temporada. El DT Scott Davies también puso en lista de transferibles a otro jugador del plantel tras la derrota por 3-1.",
+        "cover": "Despido de Dyce",
+        "visual_subject": "Tyrese Dyce",
+        "personas": [
+          "Tyrese Dyce",
+          "Scott Davies"
+        ],
+        "clubes": [
+          "Aldershot Town",
+          "Worthing",
+          "Slough Town"
+        ],
+        "competicion": [
+          "National League"
+        ],
+        "ciudad": [
+          "Aldershot"
+        ]
+      }
+    },
+    "9acdcd94864766ddbaa7f03a": {
+      "at": 1798562747,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Wesley Fofana pide disculpas a hinchas de Chelsea",
+        "caption": "Wesley Fofana se disculpó con los hinchas de Chelsea después de una entrevista no autorizada en la que pareció burlarse de la eliminación del club en la Carabao Cup. Fofana enfrentó una reacción enojada por sus comentarios.",
+        "cover": "Disculpas",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Carabao Cup"
+        ],
+        "ciudad": []
+      }
+    },
+    "b5fd00a1a9be6d54248d1886": {
+      "at": 1798562975,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Independiente negocia por Borré y Marchesín",
+        "caption": "Independiente busca contratar al delantero Rafael Santos Borré de River Plate y al arquero Agustín Marchesín, que queda libre de Boca Juniors. Marchesín se recupera de una lesión en la rodilla y busca nuevos horizontes después de ocho meses de inactividad. Estudiantes de La Plata también está interesado en el arquero de 38 años.",
+        "cover": "Borré y Marchesín",
+        "visual_subject": "Rafael Santos Borré",
+        "personas": [
+          "Rafael Santos Borré",
+          "Agustín Marchesín",
+          "Gustavo Álvarez",
+          "Álvaro Montero",
+          "Fernando Muslera"
+        ],
+        "clubes": [
+          "Independiente",
+          "River Plate",
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Palmeiras",
+          "América de México",
+          "Porto",
+          "Celta de Vigo",
+          "Santos Laguna",
+          "Gremio",
+          "Lanús"
+        ],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Avellaneda",
+          "Montevideo"
+        ]
+      }
+    },
+    "d4e50a9d4e93d4854612c2e0": {
+      "at": 1798563228,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United baraja fichar a Kieran Trippier",
+        "caption": "Manchester United podría fichar al defensa de Wolves, Kieran Trippier, en la ventana de enero si no le aparecen otras opciones. Trippier es un jugador experimentado que podría cubrir a Diogo Dalot en el lateral derecho. Tiene 36 años y juega en la Championship, pero su fichaje sería barato y de bajo riesgo para el equipo."
+      }
+    },
+    "da064af772084754cec68a44": {
+      "at": 1798563442,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Julián Álvarez vuelve a estar disponible para el Atlético de Madrid",
+        "caption": "Julián Álvarez se perfila como titular para enfrentar al Rayo Vallecano tras superar una lesión en el pie. El delantero argentino se perdió los últimos tres partidos del año pasado por esta dolencia.",
+        "cover": "Julián Álvarez",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez",
+          "Diego Simeone"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Madrid"
+        ]
       }
     }
   }

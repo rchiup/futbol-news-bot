@@ -1656,7 +1656,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if "threads" in destinations:
                 destinations.remove("threads")
                 if reference - date <= timedelta(hours=4) and not candidate.get("quality_hold"):
-                    text = threads_direct.original_text(candidate, queue, reference)
+                    text = threads_direct.opinion(candidate, queue, reference)
                     if text:
                         threads_direct.submit(candidate, text, reference, lambda: save_queue(queue))
                         due_platforms.remove("threads")
