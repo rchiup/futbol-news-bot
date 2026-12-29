@@ -37,11 +37,15 @@
       "rejections": 0
     },
     "groq": {
-      "attempts": 7,
-      "success": 0,
+      "attempts": 8,
+      "success": 1,
       "failures": 2,
-      "latencies_ms": [],
-      "quality": [],
+      "latencies_ms": [
+        1655
+      ],
+      "quality": [
+        70
+      ],
       "rejections": 5,
       "last_error": "http_429",
       "blocked_until_utc": 1798510733
@@ -70,13 +74,12 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -113,10 +116,11 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798510733
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -306,26 +310,6 @@
     }
   },
   "cache": {
-    "a379e13c7eff5332251ecbd0": {
-      "at": 1798284819,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mostaza Merlo recuerda título de Racing",
-        "caption": "Mostaza Merlo, entrenador del equipo de Racing que cortó una racha de 35 años sin salir campeón, recuerda aquel momento histórico. A 25 años del título, Merlo mantiene frescos los momentos trascendentales de aquella campaña. Identificado con un momento de inflexión en la vida de Racing Club, Merlo se alista para nuevas evocaciones y repasar imágenes felices de aquella campaña.",
-        "cover": "25 años",
-        "visual_subject": "Reinaldo Carlos Merlo",
-        "personas": [
-          "Reinaldo Carlos Merlo"
-        ],
-        "clubes": [
-          "Racing Club",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "d5e18a7b4dab1fefddab48b5": {
       "at": 1798284823,
       "provider": "cloudflare",
@@ -5128,6 +5112,30 @@
       "data": {
         "headline": "River busca a Nicolás Tagliafico para sumarlo como refuerzo en 2027",
         "caption": "Nicolás Tagliafico analiza ofertas de Núñez, Avellaneda y Europa a seis meses de quedar libre en Lyon. El defensor campeón del mundo evalúa esas ofertas para definir su futuro club."
+      }
+    },
+    "f65050f23abc071ab2f2a797": {
+      "at": 1798514567,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alex Arce (Independiente Rivadavia) lidera con 20 goles, lejos del techo mundial",
+        "caption": "Alex Arce anotó 20 tantos con Independiente Rivadavia y se quedó con la tabla de goleadores del fútbol argentino 2026. En el plano internacional el top ten necesitó 40 o más goles, con Harry Kane liderando con 56. La diferencia evidencia la escasez de redes en las canchas locales. Además, Arce fue el máximo anotador de la Copa Libertadores con 9 goles en 7 partidos, pese a la eliminación de la Lepra en octavos.",
+        "cover": "20 goles",
+        "visual_subject": "Alex Arce",
+        "personas": [
+          "Alex Arce"
+        ],
+        "clubes": [
+          "Independiente Rivadavia"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Primera Nacional"
+        ],
+        "ciudad": [
+          "Mendoza"
+        ]
       }
     }
   }
