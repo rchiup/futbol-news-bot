@@ -194,6 +194,7 @@ def fill_cache(bank, limit=80, budget_seconds=300):
 
 def main():
     bank=load_bank()
+    fill_cache(bank)  # First, before the lookups below spend this runner's allowance.
     try:
         warm(bank)
     finally:

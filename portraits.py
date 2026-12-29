@@ -25,7 +25,7 @@ from PIL import Image, ImageOps
 
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "ChaoFelicevichFootballBot/2.0 (educational automated newsroom; GitHub rchiup/futbol-news-bot)"
+USER_AGENT = "ChaoFelicevichFootballBot/2.1 (https://github.com/rchiup/futbol-news-bot) python-requests"
 ALLOWED_LICENSES = {"cc0", "public domain", "public domain mark"}
 ATTRIBUTION_LICENSES = {"cc by 4.0", "cc by 3.0", "cc by 2.0", "cc by 2.5", "cc by sa 2.5",
                         "cc by sa 4.0", "cc by sa 3.0", "cc by sa 2.0"}
