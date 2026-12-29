@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 13,
+      "attempts": 29,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -18,7 +18,8 @@
         5211,
         1406,
         6878,
-        2943
+        2943,
+        1272
       ],
       "quality": [
         100,
@@ -33,13 +34,14 @@
         85,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 14,
+      "rejections": 15,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 6,
       "failures": 0,
       "latencies_ms": [
@@ -58,7 +60,7 @@
         100,
         70
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -150,7 +152,6 @@
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -186,6 +187,7 @@
         "rej",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -196,8 +198,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -234,7 +234,9 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -335,52 +337,6 @@
     }
   },
   "cache": {
-    "a40eacd9e9a87575095d7fe7": {
-      "at": 1798295360,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River y Boca ya conocen su camino en el Torneo Apertura 2027",
-        "caption": "River debuta como local ante Gimnasia de La Plata, mientras que Boca visita a Estudiantes en el inicio del campeonato. El certamen comenzará el 24 de enero y definirá el recorrido inicial de ambos equipos en la temporada.",
-        "cover": "Torneo Apertura 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca",
-          "Gimnasia de La Plata",
-          "Estudiantes",
-          "Belgrano",
-          "Huracán",
-          "Deportivo Riestra",
-          "Defensa y Justicia",
-          "Central Córdoba",
-          "Central",
-          "Banfield",
-          "Unión",
-          "Talleres",
-          "San Lorenzo",
-          "Barracas Central",
-          "Sarmiento",
-          "Atlético Tucumán",
-          "Newell’s"
-        ],
-        "competicion": [
-          "Torneo Apertura 2027",
-          "Liga Profesional"
-        ],
-        "ciudad": [
-          "Buenos Aires",
-          "La Plata",
-          "Córdoba",
-          "Santiago del Estero",
-          "Rosario",
-          "Santa Fe",
-          "Junín",
-          "Tucumán"
-        ]
-      }
-    },
     "08bc28bcfdc511c63493aeb8": {
       "at": 1798295361,
       "provider": "gemini",
@@ -5150,6 +5106,15 @@
           "LaLiga FC Futures"
         ],
         "ciudad": []
+      }
+    },
+    "2ce91de71d04c6a59aacc357": {
+      "at": 1798545822,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Agbonlahor cree que Arsenal venderá a Gyokeres",
+        "caption": "Gyokeres no ha marcado en la Premier, solo una asistencia en 13 partidos. Agbonlahor dice que 'no ha funcionado' y probablemente se irá en enero."
       }
     }
   }
