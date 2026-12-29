@@ -86,8 +86,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
-      "success": 14,
+      "attempts": 39,
+      "success": 15,
       "failures": 4,
       "latencies_ms": [
         1655,
@@ -103,7 +103,8 @@
         1701,
         1359,
         895,
-        2041
+        2041,
+        1623
       ],
       "quality": [
         70,
@@ -119,7 +120,8 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 20,
       "last_error": "http_429",
@@ -154,12 +156,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "rej",
         "rej",
@@ -197,10 +198,11 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798560074
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -390,30 +392,6 @@
     }
   },
   "cache": {
-    "2b5df8c69a530e5612c09b43": {
-      "at": 1798316752,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mateta en la mira de Manchester United y Barcelona",
-        "caption": "Jean-Philippe Mateta, delantero de Crystal Palace, es seguido por Manchester United y Barcelona con su contrato a punto de expirar. El jugador francés de 29 años podría cambiar de equipo en el mercado de pases. Newcastle también busca refuerzos en el ataque.",
-        "cover": "Mateta",
-        "visual_subject": "Jean-Philippe Mateta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Alejandro Balde"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Barcelona",
-          "Crystal Palace",
-          "Liverpool",
-          "Newcastle"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "803842deab007a9a9b0b420a": {
       "at": 1798316757,
       "provider": "cloudflare",
@@ -5096,6 +5074,25 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "53e879b565976f23d70bab0a": {
+      "at": 1798560677,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Bruno Senna asegura que una mujer puede ser campeona de F1",
+        "caption": "El expiloto Bruno Senna declaró que no existe razón para que una mujer no pueda coronarse campeona del mundo de Fórmula 1. El comentario surge tras la ausencia de pilotos femeninas en la parrilla desde Lella Lombardi en 1976 y la reciente participación de Susie Wolff en la F1 Academy. Su postura reaviva el debate sobre la inclusión de mujeres en la máxima categoría del automovilismo.",
+        "cover": "Mujer campeón",
+        "visual_subject": "Bruno Senna",
+        "personas": [
+          "Bruno Senna"
+        ],
+        "clubes": [],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
