@@ -15,52 +15,55 @@
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 2,
-      "success": 2,
-      "failures": 0,
-      "latencies_ms": [
-        921,
-        2435
-      ],
-      "quality": [
-        100,
-        70
-      ],
-      "rejections": 0
-    },
-    "groq": {
-      "attempts": 3,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798503950
-    },
-    "openrouter": {
       "attempts": 3,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
+        921,
+        2435,
+        1016
+      ],
+      "quality": [
+        100,
+        70,
+        100
+      ],
+      "rejections": 0
+    },
+    "groq": {
+      "attempts": 4,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 3,
+      "last_error": "content_rejected",
+      "blocked_until_utc": 1798503950
+    },
+    "openrouter": {
+      "attempts": 4,
+      "success": 4,
+      "failures": 0,
+      "latencies_ms": [
         70375,
         49130,
-        553214
+        553214,
+        42847
       ],
       "quality": [
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -97,6 +100,7 @@
         "ok",
         "ok",
         "err",
+        "rej",
         "rej",
         "rej"
       ],
@@ -107,7 +111,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -143,6 +146,7 @@
         "err",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -198,7 +202,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "ok",
         "err",
         "rej",
@@ -232,6 +235,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -291,50 +295,6 @@
     }
   },
   "cache": {
-    "c51af1367ae9532cb0dd20f5": {
-      "at": 1798263736,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          80,
-          70,
-          30,
-          65,
-          70,
-          20,
-          40,
-          30
-        ],
-        "titular": [
-          40,
-          50,
-          20,
-          35,
-          30,
-          15,
-          20,
-          10
-        ]
-      }
-    },
-    "f040ff58d568269fa5b355ad": {
-      "at": 1798263737,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          65,
-          40,
-          50,
-          55,
-          20,
-          30,
-          45
-        ]
-      }
-    },
     "d7274784149a1df1e1839b4f": {
       "at": 1798267016,
       "provider": "groq",
@@ -5107,6 +5067,52 @@
           "Liga Nacional"
         ],
         "ciudad": []
+      }
+    },
+    "13e0702b512a3e945a180583": {
+      "at": 1798508111,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River busca a Nicolas Tagliafico para sumarlo como refuerzo en 2027",
+        "caption": "Nicolas Tagliafico analiza ofertas de River, Independiente y clubes europeos mientras transita sus últimos seis meses de contrato en Lyon. El defensor campeón del mundo quedará libre a mitad de año y definirá su futuro club tras finalizar su vínculo en Francia.",
+        "cover": "Nicolas Tagliafico",
+        "visual_subject": "Nicolas Tagliafico",
+        "personas": [
+          "Nicolas Tagliafico"
+        ],
+        "clubes": [
+          "River Plate",
+          "Olympique de Lyon",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires",
+          "Lyon"
+        ]
+      }
+    },
+    "2ffa01cdcf93fff1f049d550": {
+      "at": 1798508156,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Gastón Benedetti abandona Estudiantes y pasa Botafogo",
+        "caption": "Gastón Benedetti, lateral izquierdo del Estudiantes de La Plata, se traslada al Botafogo. Según La Nación Deportes, el préstamo dura un año con cargo de 150000 euros y opción de compra del 70% de la ficha. A los 25 años, Benedetti tendrá su primera experiencia en el fútbol internacional, reforzando a un club brasileño. Botafogo, que descendió a la Serie B, pierde su categoría esta temporada.",
+        "cover": "Benedetti Botafogo",
+        "visual_subject": "Gastón Benedetti",
+        "personas": [
+          "Gastón Benedetti",
+          "Estudiantes de La Plata",
+          "Botafogo"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata",
+          "Botafogo"
+        ],
+        "competicion": "Serie B",
+        "ciudad": "La Plata"
       }
     }
   }
