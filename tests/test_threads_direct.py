@@ -5,6 +5,7 @@ from unittest.mock import Mock, patch
 import requests
 
 import alerts
+import threads_check
 import threads_direct as t
 from platform_strategy import discussion_text
 from delivery_state import platform_state
@@ -19,6 +20,15 @@ def response(payload):
 
 
 class ModerationTests(unittest.TestCase):
+    @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"test", "THREADS_ENABLED":"true"})
+    def test_rests_until_the_resume_date(self):
+        with patch.dict(t.publish_cooldowns._state, {}, clear=True):
+            with patch.object(t, "RESUME_AT", (now + timedelta(hours=1)).isoformat()):
+                self.assertFalse(t.enabled())
+            with patch.object(t, "RESUME_AT", (now - timedelta(hours=1)).isoformat()):
+                self.assertTrue(t.enabled())
+
+    @patch.object(t, "RESUME_AT", "2026-01-01T00:00:00+00:00")
     @patch.object(t, "MODERATION_HOLD", True)
     @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN":"test", "THREADS_ENABLED":"true"})
     def test_hold_stops_all_submissions(self):
@@ -28,6 +38,7 @@ class ModerationTests(unittest.TestCase):
         session.request.assert_not_called()
 
 
+@patch.object(t, "RESUME_AT", "2026-01-01T00:00:00+00:00")
 @patch.object(t, "MODERATION_HOLD", False)
 @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test", "THREADS_ENABLED":"true"})
 class ThreadsTests(unittest.TestCase):
@@ -90,6 +101,7 @@ class ThreadsTests(unittest.TestCase):
         self.assertEqual(discussion_text(dict(row,caption="x"*501)),"")
 
 
+@patch.object(t, "RESUME_AT", "2026-01-01T00:00:00+00:00")
 @patch.object(t, "MODERATION_HOLD", False)
 @patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test", "THREADS_ENABLED":"true"})
 class RemovalTests(unittest.TestCase):
@@ -170,6 +182,20 @@ class OpinionTests(unittest.TestCase):
             self.assertEqual(t.opinion(row, [row], now), "")
             self.assertEqual(t.opinion(self.story(id="b"), [row], now), "")
             self.assertEqual(generate.call_count, 1)
+
+
+class CheckTests(unittest.TestCase):
+    def test_check_only_reads(self):
+        session = Mock()
+        session.request.return_value = response({"data": [{"id": threads_check.KNOWN_LIVE}]})
+        with patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "test"}):
+            threads_check.removals(session)
+        self.assertEqual([call.args[0] for call in session.request.call_args_list], ["GET"])
+        story = OpinionTests().story(published_at=now.isoformat())
+        with patch.object(t, "opinion", return_value="Para mí está bien."), patch.object(t, "submit") as submit:
+            threads_check.samples([story], now)
+        submit.assert_not_called()
+        self.assertNotIn("threads_opinion_at", story)
 
 
 if __name__ == "__main__":

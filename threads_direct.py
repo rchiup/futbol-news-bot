@@ -1,5 +1,5 @@
 """Text-only Threads lane. Never reuse Facebook or Instagram credentials."""
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import re
@@ -18,9 +18,10 @@ import publish_cooldowns
 ROOT = "https://graph.threads.net/v1.0"
 
 
-# Threads kept removing posts as spam (Dec 26-28) even at 3 a day. Nothing is
-# sent while this is True. Set it to False only after reviewing Account Status.
-MODERATION_HOLD = True
+# Threads kept removing posts as spam (Dec 26-28) even at 3 a day, so the lane rests
+# for a week. Set MODERATION_HOLD to True to stop it by hand at any time.
+MODERATION_HOLD = False
+RESUME_AT = "2027-01-04T15:00:00+00:00"
 
 # Dec 25 removals: confirmed Nadalich and probable Argentina-Brazil. Never resubmit.
 QUARANTINE = {"6cc4b157cb9ba999777f", "ec3132a363310f8c4eb4"}
@@ -40,7 +41,7 @@ DELICATE = re.compile(r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|e
 
 
 def enabled():
-    return (not MODERATION_HOLD
+    return (not MODERATION_HOLD and datetime.now(timezone.utc) >= timestamp(RESUME_AT)
             and os.getenv("THREADS_ENABLED", "true").lower() == "true"
             and bool(os.getenv("THREADS_ACCESS_TOKEN", "").strip())
             and publish_cooldowns.available("threads"))
