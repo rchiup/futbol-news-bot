@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 8,
       "failures": 0,
       "latencies_ms": [
@@ -25,26 +25,28 @@
         85,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 7,
-      "success": 5,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         921,
         2435,
         1016,
         1078,
-        682
+        682,
+        817
       ],
       "quality": [
         100,
         70,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 2,
       "last_error": "content_rejected"
@@ -87,7 +89,7 @@
       "last_error": "content_rejected"
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -139,7 +141,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -176,6 +177,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -183,7 +185,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -222,7 +223,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -323,34 +325,6 @@
     }
   },
   "cache": {
-    "4af5675c239ff42650562292": {
-      "at": 1798289154,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "William Gallas sugiere que William Saliba debe irse si Arsenal campeona",
-        "caption": "William Gallas afirmó que sería el momento perfecto para que William Saliba abandone Arsenal si el club gana la Premier League o la Champions League esta temporada. El exjugador señaló que el defensor francés tendría dificultades para rechazar una oferta de Real Madrid debido a la jerarquía histórica del club español.",
-        "cover": "Saliba debe irse",
-        "visual_subject": "William Saliba",
-        "personas": [
-          "William Saliba",
-          "William Gallas",
-          "Gabriel Magalhães"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres",
-          "Madrid"
-        ]
-      }
-    },
     "1d0394fd147752bbd9e51541": {
       "at": 1798289231,
       "provider": "gemini",
@@ -5133,6 +5107,33 @@
         "ciudad": [
           "Madrid",
           "Dubai"
+        ]
+      }
+    },
+    "09d65580be45c9987c259ff4": {
+      "at": 1798539973,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "dato": [
+          45,
+          50,
+          40,
+          60,
+          55,
+          30,
+          40,
+          35
+        ],
+        "titular": [
+          75,
+          70,
+          65,
+          75,
+          70,
+          40,
+          50,
+          60
         ]
       }
     }
