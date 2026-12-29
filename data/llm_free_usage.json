@@ -2,17 +2,19 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 14,
-      "success": 5,
+      "attempts": 15,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         3870,
         3575,
         4895,
         3841,
-        3970
+        3970,
+        11575
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -175,7 +177,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -214,7 +215,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -315,34 +317,6 @@
     }
   },
   "cache": {
-    "d98d610759396f28537557e4": {
-      "at": 1798285402,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Man Utd descarta a Darwin Nunez",
-        "caption": "Darwin Nunez no se mudará a Manchester United en enero, según Fabrizio Romano. El ex delantero de Liverpool está actualmente en préstamo en Al-Diriyah y se espera que permanezca en Arabia Saudita. Romano explicó que Nunez conoce la Premier League después de su tiempo en Liverpool, pero no se espera que haga ningún movimiento en el mercado de pases de enero.",
-        "cover": "No ficha",
-        "visual_subject": "Darwin Nunez",
-        "personas": [
-          "Darwin Nunez",
-          "Fabrizio Romano",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Liverpool",
-          "Al-Hilal",
-          "Al-Diriyah",
-          "Espanyol"
-        ],
-        "competicion": [
-          "Premier League",
-          "Saudi Pro League"
-        ],
-        "ciudad": []
-      }
-    },
     "5abe08eb44ef2076679be04d": {
       "at": 1798287188,
       "provider": "cloudflare",
@@ -5141,6 +5115,28 @@
         "competicion": [
           "Premier League",
           "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "b932c1f02446029f666ef68f": {
+      "at": 1798530944,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Red Bull renueva a figuras clave",
+        "caption": "Red Bull ha renovado a otras dos figuras clave tras los anuncios de Max Verstappen y Laurent Mekies. Verstappen anunció su renovación hasta 2030, mientras que Mekies firmó hasta 2031.",
+        "cover": "Renovaciones",
+        "visual_subject": "",
+        "personas": [
+          "Max Verstappen",
+          "Laurent Mekies"
+        ],
+        "clubes": [
+          "Red Bull"
+        ],
+        "competicion": [
+          "F1"
         ],
         "ciudad": []
       }
