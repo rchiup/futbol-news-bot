@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 17,
-      "success": 7,
+      "attempts": 18,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -12,7 +12,8 @@
         3841,
         3970,
         11575,
-        4782
+        4782,
+        3305
       ],
       "quality": [
         100,
@@ -21,7 +22,8 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 10,
       "last_error": "content_rejected"
@@ -181,7 +183,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -220,6 +221,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -321,31 +323,6 @@
     }
   },
   "cache": {
-    "6bd3d3c1e55a0b36e4fd54ce": {
-      "at": 1798287685,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Nikola Jokic lidera victoria 116-108",
-        "caption": "Nikola Jokic brilló con un triple-doble en San Francisco, lideró la gran victoria de Denver frente a los Warriors de Curry. El pívot serbio quedó a tiro en una tabla histórica de la NBA que no se rompía hace más de 60 años.",
-        "cover": "116-108",
-        "visual_subject": "Nikola Jokic",
-        "personas": [
-          "Nikola Jokic",
-          "Curry"
-        ],
-        "clubes": [
-          "Denver",
-          "Warriors"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "San Francisco"
-        ]
-      }
-    },
     "4af5675c239ff42650562292": {
       "at": 1798289154,
       "provider": "gemini",
@@ -5127,6 +5104,36 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "c16ca2ffa2db59f7f4f6583e": {
+      "at": 1798539407,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Konate deja Liverpool por Real Madrid",
+        "caption": "Ibrahima Konate dice que su salida de Liverpool no fue lo que los hinchas creen. Ahora en Real Madrid, busca ser el mejor defensor central del mundo. Konate jugó 183 partidos con Liverpool y ganó la Premier League, la FA Cup y la League Cup dos veces.",
+        "cover": "Real Madrid",
+        "visual_subject": "Ibrahima Konate",
+        "personas": [
+          "Ibrahima Konate",
+          "Jose Mourinho",
+          "Diogo Jota"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Real Madrid",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Madrid",
+          "Dubai"
+        ]
       }
     }
   }
