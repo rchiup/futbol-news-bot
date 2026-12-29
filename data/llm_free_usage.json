@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 47,
-      "success": 22,
+      "attempts": 48,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -27,7 +27,8 @@
         2797,
         4452,
         4171,
-        4048
+        4048,
+        7987
       ],
       "quality": [
         100,
@@ -40,6 +41,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -82,7 +84,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 8,
       "failures": 3,
       "latencies_ms": [
@@ -105,14 +107,14 @@
         70,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798553128
     },
     "openrouter": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 8,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         70375,
         49130,
@@ -135,16 +137,15 @@
       ],
       "rejections": 8,
       "last_error": "invalid_output",
-      "blocked_until_utc": 1798556181
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -181,6 +182,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -234,7 +236,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -273,7 +274,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -283,7 +285,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "err",
         "err",
         "rej",
@@ -319,9 +320,10 @@
         "rej",
         "rej",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -374,33 +376,6 @@
     }
   },
   "cache": {
-    "b98db2ab8a72cc2d52faf785": {
-      "at": 1798310826,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bayern apunta a Rashford y United se niega a ceder",
-        "caption": "Bayern Munich ha señalado a Marcus Rashford como objetivo de un préstamo de enero, según informa talkSPORT. United no ha recibido ninguna oferta formal y, según el medio, sólo aceptaría la salida si asegura un reemplazo permanente. El delantero, que lleva una temporada irregular y una lesión de cadera, sería la tercera cesión del inglés en tres campañas.",
-        "cover": "Bayern apunta",
-        "visual_subject": "Marcus Rashford",
-        "personas": [
-          "Marcus Rashford",
-          "Vincent Kompany"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Manchester United",
-          "Barcelona"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Munich",
-          "Manchester"
-        ]
-      }
-    },
     "572bb405a6bff34fd1459496": {
       "at": 1798312284,
       "provider": "groq",
@@ -5105,6 +5080,34 @@
       "data": {
         "headline": "Pochettino culpa revocación de sanción a Balogun en derrota contra Bélgica",
         "caption": "Mauricio Pochettino afirmó que la revocación de la sanción a Folarin Balogun perjudicó a EE.UU. En la eliminación contra Bélgica. La expulsión de Balogun en el partido de octavos contra Bosnia fue anulada después de que el presidente Donald Trump presionara a Gianni Infantino, lo que, según el entrenador, minó la energía del plantel en Seattle."
+      }
+    },
+    "65dee4dee2558f2953c03792": {
+      "at": 1798558739,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United considera fichar a Kieran Trippier",
+        "caption": "Manchester United podría fichar al defensor de Wolves Kieran Trippier en el mercado de pases de enero si no encuentra otras opciones. Trippier es un jugador experimentado que podría cubrir la posición de Diogo Dalot en el lateral derecho. Aunque tiene 36 años y juega en la Championship, su ficha sería barata y de bajo riesgo para el equipo.",
+        "cover": "Fichaje de Trippier",
+        "visual_subject": "Kieran Trippier",
+        "personas": [
+          "Kieran Trippier",
+          "Mauricio Pochettino",
+          "Diogo Dalot"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Wolves",
+          "Tottenham Hotspur",
+          "Newcastle United",
+          "Atletico Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "Championship"
+        ],
+        "ciudad": []
       }
     }
   }
