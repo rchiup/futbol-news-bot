@@ -84,8 +84,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
-      "success": 8,
+      "attempts": 31,
+      "success": 9,
       "failures": 3,
       "latencies_ms": [
         1655,
@@ -95,7 +95,8 @@
         1806,
         1726,
         1995,
-        569
+        569,
+        1736
       ],
       "quality": [
         70,
@@ -105,6 +106,7 @@
         100,
         70,
         70,
+        100,
         100
       ],
       "rejections": 19,
@@ -140,11 +142,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "err",
@@ -183,7 +184,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -376,28 +378,6 @@
     }
   },
   "cache": {
-    "572bb405a6bff34fd1459496": {
-      "at": 1798312284,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Steiner apuesta por Max Verstappen y Red Bull en 2027",
-        "caption": "Günther Steiner, exdirector del equipo Haas, declaró en el podcast “The Red Flags” que apuesta por Max Verstappen y la escudería Red Bull para la temporada 2027. Según Steiner, la reorganización de la dirección ha devuelto a los de las bebidas energéticas al camino del éxito, lo que refuerza la confianza de los hinchas en la continuidad del dominio de la escudería.",
-        "cover": "Apuesta 2027",
-        "visual_subject": "Günther Steiner",
-        "personas": [
-          "Günther Steiner",
-          "Max Verstappen"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
     "793ae27118e79f9f6e452c19": {
       "at": 1798312525,
       "provider": "gemini",
@@ -5106,6 +5086,25 @@
         "competicion": [
           "Premier League",
           "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "5692fdc744e5a1049f76a629": {
+      "at": 1798558946,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Soler, la promesa argentina, debutará como titular en la Premier League",
+        "caption": "Soler, la promesa argentina de la Scaloneta, será titular en su primer partido de la Premier League. El entrenador elogió su intensidad en los entrenamientos y su personalidad dentro del grupo, asegurando que está listo para el desafío.",
+        "cover": "Soler titular",
+        "visual_subject": "Soler",
+        "personas": [
+          "Soler"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
