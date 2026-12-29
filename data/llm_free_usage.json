@@ -80,16 +80,18 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 17,
-      "success": 3,
+      "attempts": 18,
+      "success": 4,
       "failures": 3,
       "latencies_ms": [
         1655,
         743,
-        1430
+        1430,
+        2149
       ],
       "quality": [
         70,
+        100,
         100,
         100
       ],
@@ -124,12 +126,11 @@
       "blocked_until_utc": 1798553295
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -167,10 +168,11 @@
         "rej",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798553128
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -360,26 +362,6 @@
     }
   },
   "cache": {
-    "7b57a47252462c510c41a24b": {
-      "at": 1798301604,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hull City enfrenta a Liverpool",
-        "caption": "Hull City, noveno en la tabla, recibe a Liverpool en el MKM Stadium. Hull tiene un 32% de posesión en promedio, el más bajo de la Premier. A pesar de esto, Hull sigue invicto en casa.",
-        "cover": "Hull-Liverpool",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Hull City",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "7ab944e840ca39dd4dbfd815": {
       "at": 1798301985,
       "provider": "cloudflare",
@@ -5121,6 +5103,35 @@
         "ciudad": [
           "El Calafate",
           "Mendoza"
+        ]
+      }
+    },
+    "2b7a89f5019fdd92cde1ed18": {
+      "at": 1798553313,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Pochettino culpa revocación de sanción a Balogun en derrota vs Bélgica",
+        "caption": "Mauricio Pochettino afirmó que la revocación de la sanción a Folarin Balogun perjudicó a EE.UU. en la eliminación contra Bélgica. La expulsión de Balogun en el partido de octavos contra Bosnia fue anulada después de que el presidente Donald Trump presionara a Gianni Infantino, lo que, según el entrenador, minó la energía del plantel en Seattle.",
+        "cover": "Balogun revocación",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino",
+          "Folarin Balogun",
+          "Donald Trump",
+          "Gianni Infantino",
+          "Youri Tielemans",
+          "Howard Webb",
+          "Romelu Lukaku"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [
+          "Copa del Mundo 2026"
+        ],
+        "ciudad": [
+          "Seattle"
         ]
       }
     }
