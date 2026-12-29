@@ -282,6 +282,10 @@ def certainty_error(item):
         return "unconfirmed_lineup_as_fact"
     if re.search(r"\b(?:last summer|last season|last year|el verano pasado|la temporada pasada|el ano pasado)\b",raw) and re.search(r"\b(?:ficha por|se va a|deja .{1,45} y se va|acaba de fichar)\b",headline) and not re.search(r"\b(?:pasad[oa]|recuerda|analiza|recordo|balance|tras su salida)\b",headline):
         return "historical_transfer_as_current"
+    # Konate "se va de Liverpool" in December, when he left in June.
+    if (re.search(r"\bleft (?:\w+ ){1,4}(?:to join|for) (?:\w+ ){1,4}(?:in the summer|in june|in july|in august)\b|\bsummer (?:\w+ )?(?:departure|exit)\b",raw)
+            and re.search(r"\b(?:se va|se marcha|deja|abandona) (?:de |del |al |a )?\w+",headline)):
+        return "historical_transfer_as_current"
     if re.search(r"\bgoal (?:stood|stands|was allowed to stand|should stand)\b",source) and re.search(r"\banul\w*",headline+" "+body) and not re.search(r"\bno (?:lo |se |le |fue |debio )?(?:ser )?anul\w*",headline+" "+body):
         return "valid_goal_as_disallowed"
     # The opposite slip: "no vende" when the story says a good offer would change that.
