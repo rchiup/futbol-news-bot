@@ -146,7 +146,7 @@ class RemovalTests(unittest.TestCase):
 
 class OpinionTests(unittest.TestCase):
     text = ("River le renovó a Juanfer Quintero por un año. Para mí es una decisión acertada: "
-            "el equipo pierde claridad cuando Quintero no está y encontrar otro jugador así cuesta mucho más que un año de contrato.")
+            "el equipo pierde claridad cuando falta Quintero y encontrar otro jugador así cuesta mucho más que un año de contrato.")
 
     def story(self, **changes):
         return {"id": "a", "title": "River renovó a Juanfer Quintero por un año",
@@ -161,6 +161,7 @@ class OpinionTests(unittest.TestCase):
     def test_rejects_unsafe_copy(self):
         for text in (self.text.replace("Para mí es", "Es"), self.text + " ¿Vos qué pensás?", self.text + " #River",
                      self.text + " Guardiola haría lo mismo.", self.text + " Vale 20 millones.",
+                     self.text + " Es un jugador clave.", self.text.replace("cuando falta", "sin"),
                      self.text + " Lo pidió el técnico Pérez.", "Para mí está bien."):
             with self.assertRaises(ValueError, msg=text):
                 t.check_opinion({"texto": text}, self.story(), [])

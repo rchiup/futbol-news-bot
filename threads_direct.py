@@ -36,6 +36,10 @@ WATCH_SINCE = "2026-12-28T14:00:00+00:00"
 GAP_MINUTES = 1440       # one post a day
 OPINION_ATTEMPTS = 4     # free-model requests a day
 OPINION = re.compile(r"\b(?:para mi|creo que|me parece|a mi juicio|en mi opinion|yo (?:no )?lo veo|mi lectura)\b")
+# Praise or doubt that fits any story says nothing.
+EMPTY = re.compile(r"\b(?:gran (?:refuerzo|potencial|jugador|incorporacion)|jugador clave|hito|llamado a la reflexion|"
+                   r"direccion correcta|complicar las cosas|(?:sera|seria|es) (?:clave|importante|interesante|fundamental)|"
+                   r"nivel mas alto|un poco|habra que ver|(?:para mi|creo que|me parece que) (?:el club )?podria)\b")
 DELICATE = re.compile(r"\b(?:acus\w*|racis\w*|delito|violencia|menor|suicid\w*|enferm\w*|salud|investig\w*|"
                       r"victimas?|discrimin\w*|machis\w*|det(?:en|uv|ien)\w*|arrest\w*|pres[oa]s?|robo\w*|barras?|abus\w*)\b")
 
@@ -155,6 +159,10 @@ def check_opinion(raw, row, queue):
         raise ValueError("opinion_format")
     if not OPINION.search(norm(text)):
         raise ValueError("opinion_not_marked")
+    if EMPTY.search(norm(text)):
+        raise ValueError("opinion_empty")
+    if not re.search(r"\b(?:porque|si|cuando|ya que|mientras|en vez de|antes que)\b", norm(text)):
+        raise ValueError("opinion_without_reason")
     given = set(norm(source + " " + str(row.get("caption") or "")).split())
     if set(re.findall(r"\d+", text)) - set(re.findall(r"\d+", source)):
         raise ValueError("unsupported_amount")
@@ -162,6 +170,7 @@ def check_opinion(raw, row, queue):
     for sentence in re.split(r"(?<=[.!:])\s+", text):
         for word in re.findall(r"[^\W\d_]+", sentence)[1:]:
             if word[0].isupper() and norm(word) not in given:
+                print("[THREADS] Name not in the source: " + word)
                 raise ValueError("unsourced_person")
     people = raw.get("personas") if isinstance(raw.get("personas"), list) else []
     if named_people.invented_person("", text, source, people):
@@ -195,7 +204,12 @@ def opinion(row, queue, now, session=requests):
             "Responde SOLO JSON con claves texto y personas. "
             "texto: 2 a 4 frases, entre 150 y 400 caracteres, en español rioplatense natural. "
             "La primera frase nombra al protagonista y el hecho. Después da una postura clara y el argumento, "
-            "marcada como opinión con 'para mí', 'creo que' o 'me parece'. Tiene que aportar una lectura, no repetir la noticia. "
+            "marcada una sola vez como opinión con 'para mí', 'creo que' o 'me parece'. Tiene que aportar una lectura, no repetir la noticia. "
+            "Toma partido: di si está bien o mal, quién tiene razón o qué harías tú, y apóyalo con un dato concreto de la fuente y un 'porque' o un 'si'. "
+            "Habla como un hincha que sabe, con frases cortas. "
+            "Prohibido el elogio o la duda que sirve para cualquier noticia: gran refuerzo, jugador clave, gran potencial, hito, puede complicar las cosas. "
+            "Ejemplo de forma, no de contenido: 'El club X paga 40 millones por un delantero que metió 5 goles. Para mí es tirar la plata, "
+            "porque el problema está atrás: recibió 30 goles en 16 partidos. Antes que un nueve, yo firmaba un central.' "
             "Usa SOLO hechos, nombres y cifras de la fuente: no agregues nada de memoria. Si es rumor, dilo. "
             "Sin preguntas, comillas, hashtags, emojis, menciones, enlaces ni pedidos de comentar o seguir. "
             "Sin insultos ni acusaciones. Si no hay una opinión con fundamento, devuelve texto vacío. "
