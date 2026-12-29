@@ -134,7 +134,8 @@ def upgrade_old_entries(bank, limit=40, budget_seconds=300):
             break
         before = bank[key]["image_url"]
         try:
-            photo = find_entity_photo(bank[key].get("subject", ""), "person")
+            photo = find_entity_photo(bank[key].get("subject", ""), "person",
+                                      qid=bank[key].get("entity_qid") or bank[key].get("wikidata_id"))
             if photo:
                 remember(bank, photo)
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
@@ -224,7 +225,7 @@ def warm(bank):
                 lookups = [lambda: find_entity_photo(name,kind)]
                 if kind == "person":
                     lookups.append(lambda: wiki_portrait(name))
-                lookups.append(lambda: find_openverse_photo(name,kind=kind))
+                    lookups.append(lambda: find_openverse_photo(name,kind=kind))
                 for lookup in lookups:
                     try:
                         photo=lookup()

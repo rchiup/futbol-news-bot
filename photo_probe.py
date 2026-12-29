@@ -1,11 +1,15 @@
 """Re-run photo selection on recently published stories and compare. Never publishes."""
 from __future__ import annotations
+import base64
 import copy
+import io
 import json
 import shutil
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+
+from PIL import Image
 
 import editorial
 import photo_bank
@@ -13,7 +17,7 @@ import photo_bank
 OUT = Path("data/photo_diagnostics.json")
 PREVIEWS = Path("output/photo-proof")
 STORIES = 60
-BUDGET_SECONDS = 780
+BUDGET_SECONDS = 1080
 
 
 def describe(info):
@@ -40,6 +44,22 @@ def check_sources():
                   r.text[:160].replace("\n", " ") if r.status_code >= 400 else "")
 
 
+def contact_sheet(cards, columns=6):
+    """Small overview, also printed to the log so it can be reviewed without the artifact."""
+    if not cards:
+        return
+    width, height = 270, 338
+    sheet = Image.new("RGB", (columns * width, -(-len(cards) // columns) * height))
+    for n, card in enumerate(sorted(cards)):
+        with Image.open(card) as image:
+            sheet.paste(image.resize((width, height)), (n % columns * width, n // columns * height))
+    data = io.BytesIO()
+    sheet.save(data, "JPEG", quality=72)
+    encoded = base64.b64encode(data.getvalue()).decode()
+    for start in range(0, len(encoded), 4000):
+        print("SHEET " + encoded[start:start + 4000])
+
+
 def main():
     check_sources()
     queue = json.loads(Path("data/queue.json").read_text(encoding="utf-8"))
@@ -47,7 +67,7 @@ def main():
     stories = sorted(stories, key=lambda x: x.get("posted_at") or "")[-STORIES:]
     PREVIEWS.mkdir(parents=True, exist_ok=True)
     deadline = time.monotonic() + BUDGET_SECONDS
-    results = []
+    results, with_photo = [], set()
     for story in reversed(stories):
         if time.monotonic() >= deadline:
             break
@@ -59,15 +79,19 @@ def main():
             card = editorial.make_card(item, lookup=True, network_lookup=True)
             shutil.copyfile(card, PREVIEWS / (item["id"] + ".jpg"))
             row["after"] = describe(item.get("portrait_info")) if item.get("photo_used") else None
+            if row["after"]:
+                with_photo.add(item["id"])
             row["quality"] = photo_bank.quality(item["portrait_info"]) if item.get("photo_used") else None
         except Exception as exc:
             row["error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
         results.append(row)
+        time.sleep(7)  # The live bot looks up a few stories per run, not sixty at once.
         print("PHOTO CHECK:", json.dumps(row, ensure_ascii=False))
     data = {"checked_at_utc": datetime.now(timezone.utc).isoformat(), "stories": len(results),
             "with_photo_before": sum(bool(r["before"]) for r in results),
             "with_photo_after": sum(bool(r.get("after")) for r in results), "results": results}
     OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    contact_sheet([p for p in PREVIEWS.glob("*.jpg") if p.stem in with_photo])
     print("With photo:", data["with_photo_before"], "->", data["with_photo_after"], "of", len(results))
 
 

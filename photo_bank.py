@@ -166,9 +166,10 @@ def commons_photos(name, qid, session=requests):
     return list(photos.values())
 
 
-def find_entity_photo(name, kind, session=requests, context=()):
-    qid=resolve(name,kind,session)
+def find_entity_photo(name, kind, session=requests, context=(), qid=None):
+    qid=qid or resolve(name,kind,session)
     if not qid:
+        print(f"[PHOTO] No single Wikidata match: {name} ({kind})")
         return None
     claims=claims_for(qid,session)
     if kind=="club":
@@ -191,6 +192,7 @@ def find_entity_photo(name, kind, session=requests, context=()):
             candidates=commons_photos(name,qid,session)
         except (requests.RequestException,ValueError) as exc:
             print(f"[PHOTO] Commons search unavailable: {type(exc).__name__} {str(exc)[:80]}")
+        print(f"[PHOTO] Commons search: {name}, {len(candidates)} usable")
     known={p["commons_filename"] for p in candidates}
     for filename in [f for f in dict.fromkeys(files) if f not in known][:4]:
         photo=_check_commons_file(name,image_qid,filename,session)
@@ -236,6 +238,8 @@ def remember(bank, info):
 def club_photo_fits(photo, item):
     """A stadium only illustrates news whose headline names that club, and only a finished football one."""
     name = normalize(photo.get("commons_filename", ""))
+    if photo.get("photo_provider") == "Openverse":
+        return False  # Searched by name only: "River stadium" returned the Ohio River.
     if re.search(r"\b(?:construction|demolition|dolphins|jaguars|nfl|rugby|concert|cricket|boxing|baseball)\b", name):
         return False
     return not item.get("headline") or mentioned(photo.get("subject", ""), item["headline"])
@@ -281,7 +285,9 @@ def choose_photo(item, network=False, session=requests):
                 return cached
             for name in names[:2]:
                 try:
-                    photo=find_entity_photo(name,kind,session,groups["clubes"] + groups["competicion"])
+                    saved=bank.get(kind+":"+normalize(name)) or {}
+                    photo=find_entity_photo(name,kind,session,groups["clubes"] + groups["competicion"],
+                                            qid=(saved.get("entity_qid") or saved.get("wikidata_id")) if kind=="person" else None)
                     choices = options(photo, item)
                     if choices:
                         if remember(bank, photo):
