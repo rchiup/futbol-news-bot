@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 59,
+      "attempts": 60,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -65,12 +65,12 @@
         100,
         100
       ],
-      "rejections": 31,
+      "rejections": 32,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 19,
-      "success": 10,
+      "attempts": 20,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -82,7 +82,8 @@
         1165,
         1115,
         1173,
-        2460
+        2460,
+        10001
       ],
       "quality": [
         100,
@@ -91,6 +92,7 @@
         100,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -228,7 +230,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -267,6 +268,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -274,7 +276,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -312,6 +313,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -414,34 +416,6 @@
     }
   },
   "cache": {
-    "3b5f10a262c35c1156d24a00": {
-      "at": 1798332441,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Maresca critica a Donnarumma y baraja a Rulli en el City",
-        "caption": "Enzo Maresca señaló que el error de Gianluigi Donnarumma puso en riesgo el 2-1 ante Newcastle. El entrenador admitió que podrían darle descanso y evaluar a Gerónimo Rulli, quien destacó en la Copa de la Liga.",
-        "cover": "Crítica a Donnarumma",
-        "visual_subject": "Enzo Maresca",
-        "personas": [
-          "Enzo Maresca",
-          "Gianluigi Donnarumma",
-          "Gerónimo Rulli",
-          "Jacob Murphy"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Newcastle United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Newcastle"
-        ]
-      }
-    },
     "c5accf891eb142419b663690": {
       "at": 1798336959,
       "provider": "cloudflare",
@@ -5133,6 +5107,33 @@
         ],
         "ciudad": [
           "Liverpool"
+        ]
+      }
+    },
+    "4d9e306e964ba4d59fbd7489": {
+      "at": 1798565654,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Alexis Mac Allister compara a Liverpool con Boca y elige a River",
+        "caption": "El volante argentino trazó un paralelismo entre su club actual y el Xeneize por la pasión de sus hinchas. Además, señaló que el Manchester United sería el equipo inglés que más se asemeja a River.",
+        "cover": "Mac Allister",
+        "visual_subject": "Alexis Mac Allister",
+        "personas": [
+          "Alexis Mac Allister"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Boca Juniors",
+          "River Plate",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Buenos Aires"
         ]
       }
     }
