@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 18,
+      "attempts": 42,
+      "success": 21,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -23,7 +23,10 @@
         2831,
         5469,
         10953,
-        4242
+        4242,
+        2797,
+        4452,
+        4171
       ],
       "quality": [
         100,
@@ -43,13 +46,16 @@
         100,
         100,
         100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 18,
+      "rejections": 21,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 13,
+      "attempts": 14,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -70,13 +76,13 @@
         70,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
+      "attempts": 15,
       "success": 3,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         1655,
         743,
@@ -87,14 +93,14 @@
         100,
         100
       ],
-      "rejections": 7,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798510733
+      "rejections": 9,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798553128
     },
     "openrouter": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 7,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         70375,
         49130,
@@ -115,19 +121,16 @@
       ],
       "rejections": 5,
       "last_error": "invalid_output",
-      "blocked_until_utc": 0
+      "blocked_until_utc": 1798553295
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "rej",
         "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -161,15 +164,17 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798553128
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -207,19 +212,14 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -253,6 +253,12 @@
         "rej",
         "rej",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -260,7 +266,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "rej",
@@ -299,10 +304,11 @@
         "err",
         "rej",
         "rej",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798553295
     },
     "nvidia": {
       "recent": [
@@ -354,79 +360,6 @@
     }
   },
   "cache": {
-    "328c086adc6a7421474dad3a": {
-      "at": 1798300365,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Garnacho quiere salir de Aston Villa",
-        "caption": "Alejandro Garnacho no ha estado en un equipo desde el 3 de noviembre y Unai Emery confirmó que quiere dejar el club. Su préstamo incluye una cláusula de obligación de compra condicional de alrededor de £42 millones, pero no tiene una cláusula para dejar el club antes de tiempo.",
-        "cover": "Sale Garnacho",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
-    "ca0f2cde88af0194badac1c5": {
-      "at": 1798300473,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Premier League cortará con apuestas no licenciadas",
-        "caption": "Los clubes de la Premier League deberán terminar sus acuerdos de patrocinio con firmas de apuestas no licenciadas para la próxima temporada, según la Secretaria de Cultura Lisa Nandy. La medida busca regular las apuestas en el fútbol inglés. La Premier League sigue las regulaciones del gobierno para la próxima temporada.",
-        "cover": "Apuestas no licenciadas",
-        "visual_subject": "Lisa Nandy",
-        "personas": [
-          "Lisa Nandy"
-        ],
-        "clubes": [
-          "Premier League"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9aa4f260ac6221b0c9c109b0": {
-      "at": 1798300764,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Flamengo nombra a Joaquín Papa como nuevo DT",
-        "caption": "Joaquín Papa, de 40 años, fue anunciado como nuevo director técnico de Flamengo con contrato de dos años. El ex‑entrenador del Independiente del Valle, que logró una triple corona inédita en Ecuador, llega tras dirigir en la segunda división uruguaya.",
-        "cover": "Papa Flamengo",
-        "visual_subject": "Joaquín Papa",
-        "personas": [
-          "Joaquín Papa"
-        ],
-        "clubes": [
-          "Flamengo",
-          "Independiente del Valle",
-          "Liverpool",
-          "Racing de Montevideo",
-          "Valladolid"
-        ],
-        "competicion": [
-          "Campeonato uruguayo",
-          "Torneo Apertura"
-        ],
-        "ciudad": [
-          "Montevideo"
-        ]
-      }
-    },
     "7b57a47252462c510c41a24b": {
       "at": 1798301604,
       "provider": "cloudflare",
@@ -5108,6 +5041,86 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "cc87d6656b82820e6be8a6c6": {
+      "at": 1798552971,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Miguel Merentiel rechazó oferta de México",
+        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación.",
+        "cover": "México",
+        "visual_subject": "Miguel Merentiel",
+        "personas": [
+          "Miguel Merentiel"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "México"
+        ]
+      }
+    },
+    "a6ae3eb974c28e2fc64b8748": {
+      "at": 1798553012,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Charalampos Kostoulas, el griego que brilla en la Premier",
+        "caption": "Charalampos Kostoulas, de 19 años, es una de las figuras de Brighton y suma 5 tantos en la Premier League. Lo llaman 'Babistuta' por su potencia y olfato goleador, aunque admira a otro delantero argentino. Tiene un valor de 70 millones de euros y es buscado por grandes de Europa.",
+        "cover": "Babistuta",
+        "visual_subject": "Charalampos Kostoulas",
+        "personas": [
+          "Charalampos Kostoulas",
+          "Gabriel Batistuta"
+        ],
+        "clubes": [
+          "Brighton",
+          "Arsenal",
+          "Manchester City",
+          "Manchester United",
+          "Inter de Milán",
+          "Olympiacos",
+          "River",
+          "Boca",
+          "Fiorentina",
+          "Roma"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Atenas"
+        ]
+      }
+    },
+    "b8b5b0e3a987bc809fe58f05": {
+      "at": 1798553029,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Van der Sar pasa Navidad en El Calafate",
+        "caption": "El arquero neerlandés Edwin van der Sar disfrutó de la Nochebuena en el Cerro Castillo con su familia. Llegó al país para la despedida de Carlos Tevez y decidió recorrer Mendoza y la Patagonia. Publicó fotos en sus redes sociales destacando la bienvenida cálida en Cerro Castillo y la experiencia en familia.",
+        "cover": "Navidad en El Calafate",
+        "visual_subject": "Edwin van der Sar",
+        "personas": [
+          "Edwin van der Sar",
+          "Carlos Tevez",
+          "Annemarie van der Sar",
+          "Joe van der Sar",
+          "Lynn van der Sar"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "El Calafate",
+          "Mendoza"
         ]
       }
     }
