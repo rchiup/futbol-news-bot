@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 44,
-      "success": 21,
+      "attempts": 46,
+      "success": 22,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -26,7 +26,8 @@
         4242,
         2797,
         4452,
-        4171
+        4171,
+        4048
       ],
       "quality": [
         100,
@@ -49,9 +50,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 23,
+      "rejections": 24,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -80,8 +82,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 22,
-      "success": 6,
+      "attempts": 25,
+      "success": 7,
       "failures": 3,
       "latencies_ms": [
         1655,
@@ -89,7 +91,8 @@
         1430,
         2149,
         1806,
-        1726
+        1726,
+        1995
       ],
       "quality": [
         70,
@@ -97,9 +100,10 @@
         100,
         100,
         100,
+        70,
         70
       ],
-      "rejections": 13,
+      "rejections": 15,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798553128
     },
@@ -134,9 +138,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "err",
         "ok",
         "rej",
@@ -173,7 +174,10 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -227,8 +231,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -265,6 +267,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -366,54 +370,6 @@
     }
   },
   "cache": {
-    "3c45f878b9cd985cb25771f2": {
-      "at": 1798305686,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mac Allister titular en Liverpool",
-        "caption": "Alexis Mac Allister es titular en Liverpool para enfrentar a Hull City. El equipo de Iraola busca sumar tres puntos en la Premier League.",
-        "cover": "Premier League",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "Iraola"
-        ],
-        "clubes": [
-          "Hull City",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9734ba2609bfe87ad40d36c4": {
-      "at": 1798306762,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alpine retiene a Franco Colapinto y elimina GP de Países Bajos",
-        "caption": "Franco Colapinto volverá a correr para Alpine en la temporada 2027. Los organizadores del calendario descartaron el Gran Premio de Países Bajos por falta de inversión privada, sustituyéndolo por Portugal y Turquía.",
-        "cover": "GP Países Bajos",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto"
-        ],
-        "clubes": [
-          "Alpine"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Bahréin",
-          "Portimão",
-          "Estambul"
-        ]
-      }
-    },
     "02cb13ef6a2f4a209defa309": {
       "at": 1798309294,
       "provider": "gemini",
@@ -5129,6 +5085,49 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "02604bf8fa9dc51305d02b13": {
+      "at": 1798555675,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Camilo Rey jugará en Chile",
+        "caption": "Camilo Rey, jugador de Boca, jugará en Chile en 2027. Desde 2025 alternó la titularidad y fue destacado por los referentes.",
+        "cover": "Chile 2027",
+        "visual_subject": "Camilo Rey",
+        "personas": [
+          "Camilo Rey"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Chile"
+        ]
+      }
+    },
+    "5ded2e9f85f58a738bc02366": {
+      "at": 1798555677,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Wesley Fofana se disculpa con la hinchada del Chelsea tras entrevista polémica",
+        "caption": "El defensa francés Wesley Fofana pidió perdón a la hinchada del Chelsea por sus comentarios en la entrevista con el youtuber Zach Nani. La charla, en la que bromeó sobre su fallido penal en la tanda contra Liverpool, provocó abucheos en la victoria 3-1 ante Coventry y la crítica del DT Xabi Alonso. Alonso aseguró que el tema quedó cerrado, pero los seguidores siguen cuestionando al jugador mientras el club lucha por estabilizar su temporada.",
+        "cover": "Fofana disculpa",
+        "visual_subject": "Wesley Fofana",
+        "personas": [
+          "Wesley Fofana",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
