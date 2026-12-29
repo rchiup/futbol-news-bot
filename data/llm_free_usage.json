@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
+      "attempts": 56,
       "success": 27,
       "failures": 0,
       "latencies_ms": [
@@ -63,12 +63,12 @@
         100,
         100
       ],
-      "rejections": 28,
+      "rejections": 29,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 16,
-      "success": 8,
+      "attempts": 17,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -78,7 +78,8 @@
         682,
         817,
         1165,
-        1115
+        1115,
+        1173
       ],
       "quality": [
         100,
@@ -88,15 +89,16 @@
         100,
         70,
         100,
+        100,
         100
       ],
       "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
+      "attempts": 43,
       "success": 16,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         1655,
         743,
@@ -135,12 +137,12 @@
       ],
       "rejections": 20,
       "last_error": "http_429",
-      "blocked_until_utc": 1798563166
+      "blocked_until_utc": 1798564033
     },
     "openrouter": {
-      "attempts": 29,
+      "attempts": 30,
       "success": 9,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         70375,
         49130,
@@ -165,17 +167,16 @@
       ],
       "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1798563210
+      "blocked_until_utc": 1798563918
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "ok",
         "rej",
@@ -211,15 +212,15 @@
         "ok",
         "err",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798564033
     },
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -257,6 +258,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -264,7 +266,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -303,7 +304,8 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -313,7 +315,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -348,11 +349,12 @@
         "rej",
         "rej",
         "rej",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798563210
+      "consecutive_errors": 3,
+      "open_until_utc": 1798563918
     },
     "nvidia": {
       "recent": [
@@ -404,28 +406,6 @@
     }
   },
   "cache": {
-    "6cfeca0abad284aa4bc1999d": {
-      "at": 1798329721,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arteta ve a Crystal Palace como muy peligroso",
-        "caption": "Mikel Arteta advierte que Crystal Palace es un rival muy peligroso para Arsenal. El DT demanda a sus jugadores que mantengan el ritmo en la búsqueda de su segundo título consecutivo en la Premier League.",
-        "cover": "Peligroso",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ba7d18aec999210e0d2b25fe": {
       "at": 1798329729,
       "provider": "cloudflare",
@@ -5117,6 +5097,31 @@
       "data": {
         "headline": "Manchester United baraja fichar a Kieran Trippier",
         "caption": "Manchester United podría fichar al defensa de Wolves, Kieran Trippier, en la ventana de enero si no le aparecen otras opciones. Trippier es un jugador experimentado que podría cubrir a Diogo Dalot en el lateral derecho. Tiene 36 años y juega en la Championship, pero su fichaje sería barato y de bajo riesgo para el equipo."
+      }
+    },
+    "da064af772084754cec68a44": {
+      "at": 1798563442,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Julián Álvarez vuelve a estar disponible para el Atlético de Madrid",
+        "caption": "Julián Álvarez se perfila como titular para enfrentar al Rayo Vallecano tras superar una lesión en el pie. El delantero argentino se perdió los últimos tres partidos del año pasado por esta dolencia.",
+        "cover": "Julián Álvarez",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez",
+          "Diego Simeone"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": [
+          "La Liga"
+        ],
+        "ciudad": [
+          "Madrid"
+        ]
       }
     }
   }
