@@ -2,8 +2,8 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
-      "success": 11,
+      "attempts": 25,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3870,
@@ -16,7 +16,8 @@
         3305,
         6218,
         5211,
-        1406
+        1406,
+        6878
       ],
       "quality": [
         100,
@@ -29,6 +30,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 13,
@@ -191,7 +193,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -230,6 +231,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -331,33 +333,6 @@
     }
   },
   "cache": {
-    "acb4ce7552add2340202d7e2": {
-      "at": 1798292620,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          70,
-          75,
-          30,
-          80,
-          70,
-          85,
-          20,
-          25
-        ],
-        "titular": [
-          65,
-          70,
-          30,
-          75,
-          65,
-          80,
-          20,
-          20
-        ]
-      }
-    },
     "98ca24e08e9403203622aa82": {
       "at": 1798293695,
       "provider": "cloudflare",
@@ -5150,6 +5125,26 @@
       "data": {
         "headline": "Konate se va de Liverpool",
         "caption": "Konate dice que su salida de Liverpool no es lo que los hinchas piensan. Busca ser el mejor defensor central del mundo en Real Madrid."
+      }
+    },
+    "b3d0e4d03d18c1ed48570856": {
+      "at": 1798543825,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cushing debe decidir el puesto de Russo",
+        "caption": "Alessia Russo ha jugado como delantero y como número 10 en el Arsenal. El técnico Nick Cushing debe decidir dónde aprovecha mejor sus habilidades. Russo ha sido utilizado en un rol de mediocampista ofensivo en lugar de ser el referente en el ataque.",
+        "cover": "Russo",
+        "visual_subject": "Alessia Russo",
+        "personas": [
+          "Alessia Russo",
+          "Nick Cushing"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
