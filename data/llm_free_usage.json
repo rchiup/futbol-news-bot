@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
+      "attempts": 34,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -41,7 +41,7 @@
         100,
         100
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "gemini": {
@@ -68,7 +68,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 1,
       "failures": 2,
       "latencies_ms": [
@@ -77,14 +77,14 @@
       "quality": [
         70
       ],
-      "rejections": 5,
-      "last_error": "http_429",
+      "rejections": 6,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798510733
     },
     "openrouter": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 7,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         70375,
         49130,
@@ -104,7 +104,8 @@
         100
       ],
       "rejections": 3,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "openrouter",
@@ -112,7 +113,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -150,7 +150,8 @@
         "rej",
         "rej",
         "err",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -204,7 +205,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -241,6 +241,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -250,7 +251,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "err",
         "rej",
@@ -288,9 +288,10 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
