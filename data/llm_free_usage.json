@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 63,
-      "success": 24,
-      "failures": 18,
+      "attempts": 65,
+      "success": 25,
+      "failures": 19,
       "latencies_ms": [
         1655,
         743,
@@ -129,7 +129,8 @@
         1896,
         1493,
         2208,
-        1522
+        1522,
+        2226
       ],
       "quality": [
         70,
@@ -155,11 +156,12 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 21,
       "last_error": "http_429",
-      "blocked_until_utc": 1798579598
+      "blocked_until_utc": 1798581166
     },
     "openrouter": {
       "attempts": 34,
@@ -196,8 +198,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -231,6 +231,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -238,7 +240,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798579598
+      "open_until_utc": 1798581166
     },
     "gemini": {
       "recent": [
@@ -428,32 +430,6 @@
     }
   },
   "cache": {
-    "5251d56c6c2db489f1a27a00": {
-      "at": 1798368679,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham listo para pagar 29 millones por Roberto Fernández",
-        "caption": "Tottenham está dispuesto a pagar la cláusula de rescisión en el contrato de Roberto Fernández con Espanyol. Fernández ha marcado 9 goles en La Liga esta temporada. El director deportivo de Espanyol, Monchi, insistió en que el club no quiere abrir negociaciones para vender a Fernández en el mercado de pases de enero.",
-        "cover": "29 millones",
-        "visual_subject": "Roberto Fernández",
-        "personas": [
-          "Roberto Fernández",
-          "Monchi",
-          "Richarlison"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Espanyol",
-          "Trabzonspor"
-        ],
-        "competicion": [
-          "La Liga",
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "873eadf0e450d43c0dc88be0": {
       "at": 1798370125,
       "provider": "cloudflare",
@@ -5149,6 +5125,30 @@
           "segunda división española"
         ],
         "ciudad": []
+      }
+    },
+    "33752b03d237a08a629143c4": {
+      "at": 1798579634,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y Nacional pactan Copa Río sin aval de Conmebol",
+        "caption": "Boca Juniors y Nacional de Montevideo acordaron una final de la Copa Río de la Plata, pero el torneo aún carece de reconocimiento oficial de la Conmebol. El acuerdo es verbal entre la AFA y la AUF, surgido en conversaciones iniciadas en 2025 bajo Ignacio Alonso, y falta la confirmación de si la competición será oficial. Si se confirma, Boca tendría la posibilidad de disputar hasta nueve competencias en 2027, lo que genera dudas sobre la sobrecarga de su calendario.",
+        "cover": "Copa Río",
+        "visual_subject": "",
+        "personas": [
+          "Ignacio Alonso"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Nacional"
+        ],
+        "competicion": [
+          "Copa Río de la Plata"
+        ],
+        "ciudad": [
+          "Montevideo"
+        ]
       }
     }
   }
