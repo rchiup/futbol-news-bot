@@ -60,6 +60,12 @@ class QualityTests(unittest.TestCase):
             item = {"id": str(n), "title": "Mauricio Pochettino habla"}
             self.assertEqual(bank.options(entry, item)[0]["commons_filename"], new["commons_filename"])
 
+    def test_stadium_only_for_a_club_in_the_headline(self):
+        stadium = dict(photo("Tottenham", "Tottenham Stadium"), entity_kind="club")
+        self.assertTrue(bank.club_photo_fits(stadium, {"headline": "Tottenham gana en casa"}))
+        self.assertFalse(bank.club_photo_fits(stadium, {"headline": "Perry Groves critica a Arsenal"}))
+        self.assertFalse(bank.club_photo_fits(dict(stadium, commons_filename="Dolphins v Jaguars Tottenham Stadium"), {"headline": "Tottenham gana"}))
+
     def test_clubs_are_not_people(self):
         row = {"id": "Q1", "label": "Central Córdoba", "description": "Argentine football club"}
         with patch.object(bank, "_get_json", return_value={"search": [row]}):
@@ -70,13 +76,19 @@ class QualityTests(unittest.TestCase):
 
 
 class DownloadTests(unittest.TestCase):
+    def test_prefers_a_standard_thumbnail_over_the_original(self):
+        base = "https://upload.wikimedia.org/wikipedia/commons/"
+        self.assertEqual(portraits.download_urls(base + "a/ab/X.jpg?utm=1", 2000)[:2], [base + "thumb/a/ab/X.jpg/1280px-X.jpg", base + "a/ab/X.jpg"])
+        self.assertEqual(portraits.download_urls(base + "thumb/a/ab/X.jpg/1920px-X.jpg", 4000)[1], base + "a/ab/X.jpg")
+        self.assertEqual(portraits.download_urls(base + "a/ab/X.jpg", 700)[0], base + "a/ab/X.jpg")
+
     def test_waits_after_429_then_serves_from_cache(self):
         data = io.BytesIO()
         Image.new("RGB", (800, 1000), "red").save(data, "JPEG")
         busy = Mock(status_code=429, headers={"Retry-After": "3"})
         good = Mock(status_code=200, headers={}, content=data.getvalue())
         session = Mock(get=Mock(side_effect=[busy, good]))
-        info = photo("X Y", "X.jpg")
+        info = photo("X Y", "X.jpg", width=800)
         with TemporaryDirectory() as root, patch.dict("os.environ", {"PHOTO_CACHE": root + "/cache"}), patch.object(portraits.time, "sleep") as sleep:
             portraits.download_portrait(info, Path(root) / "a.jpg", session)
             sleep.assert_called_once_with(3)

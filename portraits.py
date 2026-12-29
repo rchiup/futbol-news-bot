@@ -283,32 +283,19 @@ def download_portrait(info: dict, destination: Path, session=requests) -> Path:
     url = str(info.get("image_url", ""))
     if not url.startswith("https://upload.wikimedia.org/wikipedia/commons/"):
         raise ValueError("Untrusted Commons upload host")
-    parsed = urlsplit(url)
-    bits = parsed.path.removeprefix("/wikipedia/commons/").split("/")
-    thumb = ""
-    if len(bits) == 3 and bits[0] and bits[1] and bits[2]:
-        thumb = ("https://thumb.wikimedia.org/wikipedia/commons/thumb/"
-                 + "/".join(bits) + "/1920px-" + bits[2])
     cached = photo_cache_path(url)
     if cached and cached.exists():
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(cached, destination)
         return destination
-    response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
-    # GitHub runners share IPs, so Commons often answers 429. Wait as asked, then retry.
-    for _ in range(2):
-        if getattr(response, "status_code", 200) != 429:
+    response = None
+    for source_url in download_urls(url, int(info.get("width") or 0)):
+        response = _patient_get(session, source_url)
+        if getattr(response, "status_code", 200) not in (400, 404, 500, 502, 503, 504):
             break
-        asked = str(getattr(response, "headers", {}).get("Retry-After") or "")
-        wait = int(asked) if asked.isdigit() else 6
-        if wait > 25:
-            break
-        time.sleep(max(1, wait))
-        response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
-    if getattr(response, "status_code", 200) in (404, 502, 503, 504) and thumb:
-        response = session.get(thumb, headers={"User-Agent": USER_AGENT}, timeout=10)
     if getattr(response, "status_code", 200) in (401, 403, 429):
-        raise ValueError(f"Commons photo unavailable: HTTP {response.status_code}")
+        raise ValueError(f"Commons photo unavailable: HTTP {response.status_code}, retry after "
+                         + str(getattr(response, "headers", {}).get("Retry-After")))
     response.raise_for_status()
     if len(response.content) > MAX_DOWNLOAD_BYTES:
         raise ValueError("Portrait is too large")
@@ -323,6 +310,33 @@ def download_portrait(info: dict, destination: Path, session=requests) -> Path:
         cached.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(destination, cached)
     return destination
+
+
+def download_urls(url: str, width: int = 0) -> list[str]:
+    """Standard Commons thumbnail first: originals are heavier and throttled sooner."""
+    path = urlsplit(url).path.removeprefix("/wikipedia/commons/").removeprefix("thumb/").split("/")
+    if len(path) < 3 or not all(path[:3]):
+        return [url]
+    file = "/".join(path[:3])
+    original = "https://upload.wikimedia.org/wikipedia/commons/" + file
+    size = 1280 if not width or width > 1280 else 960 if width > 960 else 0
+    thumb = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{file}/{size}px-{path[2]}"
+    mirror = f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{file}/{size or 960}px-{path[2]}"
+    return ([thumb] if size else []) + [original, mirror]
+
+
+def _patient_get(session, url: str):
+    """GitHub runners share IPs, so Commons often answers 429. Wait as asked, then retry."""
+    for attempt in range(3):
+        response = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
+        if getattr(response, "status_code", 200) != 429:
+            break
+        asked = str(getattr(response, "headers", {}).get("Retry-After") or "")
+        wait = int(asked) if asked.isdigit() else 6
+        if wait > 25 or attempt == 2:
+            break
+        time.sleep(max(1, wait))
+    return response
 
 
 def photo_cache_path(url: str) -> Path | None:

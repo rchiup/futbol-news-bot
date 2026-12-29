@@ -31,7 +31,7 @@ from ai_art import generate_illustration, ai_image_provider_configured, resolve_
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
-from photo_bank import entities, choose_photo, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
+from photo_bank import entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
 import narrative
@@ -1032,7 +1032,7 @@ def missing_promised_media(item):
 
 def usable_photo(info, item):
     return (reusable_rights(info) and photo_safe(info, item)
-            and (info.get("entity_kind") == "club" or good_enough(info)))
+            and (club_photo_fits(info, item) if info.get("entity_kind") == "club" else good_enough(info)))
 
 
 def video_caption(row, caption, credits=False):
@@ -1133,7 +1133,7 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                                 item["portrait_info"] = photo
                                 break
                         except (requests.RequestException, KeyError, ValueError) as exc:
-                            print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__}")
+                            print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__} {str(exc)[:60]}")
                     if item.get("portrait_info"):
                         break
 

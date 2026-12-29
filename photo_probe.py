@@ -21,7 +21,27 @@ def describe(info):
     return {k: info.get(k) for k in ("subject", "commons_filename", "taken", "width", "height", "license", "entity_kind")}
 
 
+def check_sources():
+    """Which photo hosts answer this runner, and how."""
+    import requests
+    from portraits import USER_AGENT
+    base = "https://upload.wikimedia.org/wikipedia/commons/"
+    bank = photo_bank.load_bank()
+    big = next(p for p in bank.values() if (p.get("width") or 0) > 1500 and "/commons/" in p["image_url"] and "/thumb/" not in p["image_url"])
+    path = big["image_url"].split("?")[0].removeprefix(base)
+    urls = {"original": base + path, "thumb1280": f"{base}thumb/{path}/1280px-{path.split('/')[-1]}",
+            "thumb960": f"{base}thumb/{path}/960px-{path.split('/')[-1]}",
+            "openverse20": "https://api.openverse.org/v1/images/?q=arsenal+stadium&page_size=20",
+            "openverse30": "https://api.openverse.org/v1/images/?q=arsenal+stadium&page_size=30"}
+    for name, url in urls.items():
+        for _ in range(2):
+            r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=20)
+            print("SOURCE", name, r.status_code, "retry-after", r.headers.get("Retry-After"), len(r.content),
+                  r.text[:160].replace("\n", " ") if r.status_code >= 400 else "")
+
+
 def main():
+    check_sources()
     queue = json.loads(Path("data/queue.json").read_text(encoding="utf-8"))
     stories = [x for x in queue if x.get("instagram_media_id") and not x.get("match_result")]
     stories = sorted(stories, key=lambda x: x.get("posted_at") or "")[-STORIES:]

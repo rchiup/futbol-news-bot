@@ -189,8 +189,8 @@ def find_entity_photo(name, kind, session=requests, context=()):
     if kind=="person":
         try:
             candidates=commons_photos(name,qid,session)
-        except (requests.RequestException,ValueError):
-            pass
+        except (requests.RequestException,ValueError) as exc:
+            print(f"[PHOTO] Commons search unavailable: {type(exc).__name__} {str(exc)[:80]}")
     known={p["commons_filename"] for p in candidates}
     for filename in [f for f in dict.fromkeys(files) if f not in known][:4]:
         photo=_check_commons_file(name,image_qid,filename,session)
@@ -233,12 +233,20 @@ def remember(bank, info):
     return old != primary
 
 
+def club_photo_fits(photo, item):
+    """A stadium only illustrates news whose headline names that club, and only a finished football one."""
+    name = normalize(photo.get("commons_filename", ""))
+    if re.search(r"\b(?:construction|demolition|dolphins|jaguars|nfl|rugby|concert|cricket|boxing|baseball)\b", name):
+        return False
+    return not item.get("headline") or mentioned(photo.get("subject", ""), item["headline"])
+
+
 def options(info, item):
     if not isinstance(info, dict):
         return []
     valid = [{k:v for k,v in p.items() if k!="alternatives"}
              for p in (info, *info.get("alternatives", []))
-             if reusable_rights(p) and photo_safe(p, item) and (p.get("entity_kind") == "club" or good_enough(p))]
+             if reusable_rights(p) and photo_safe(p, item) and (club_photo_fits(p, item) if p.get("entity_kind") == "club" else good_enough(p))]
     if valid and valid[0].get("entity_kind") != "club":
         # Rotate only among the best ones: variety must not bring back a bad photo.
         best = max(map(quality, valid))
