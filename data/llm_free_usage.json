@@ -2,16 +2,18 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 4,
+      "attempts": 13,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3870,
         3575,
         4895,
-        3841
+        3841,
+        3970
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -174,7 +176,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -212,6 +213,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -313,28 +315,6 @@
     }
   },
   "cache": {
-    "bb6045e5ee955fd314f8be66": {
-      "at": 1798284826,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Aston Villa y Leeds empatan 2-2",
-        "caption": "Aston Villa y Leeds igualaron 2-2 en Villa Park. Ambos equipos llegaban con buena forma, Leeds con solo una derrota en siete partidos y Villa con seis encuentros sin perder.",
-        "cover": "2-2",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Aston Villa",
-          "Leeds United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Villa Park"
-        ]
-      }
-    },
     "d98d610759396f28537557e4": {
       "at": 1798285402,
       "provider": "cloudflare",
@@ -5131,6 +5111,35 @@
           "Arsenal"
         ],
         "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ed23f7f0d15997e38d804850": {
+      "at": 1798528039,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Mikel Arteta busca refuerzos en enero",
+        "caption": "Arsenal necesita un atacante izquierdo de elite después de no fichar a Morgan Rogers y Vinicius Jr en verano. El director deportivo Andrea Berta enfrenta un desafío para encontrar un jugador adecuado en un mercado con pocas opciones realistas. La edad promedio del plantel de Arsenal es la tercera más alta de la Premier League.",
+        "cover": "Refuerzos",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Andrea Berta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester City",
+          "Brighton",
+          "Everton",
+          "Bournemouth",
+          "Lille",
+          "Paris St-Germain"
+        ],
+        "competicion": [
+          "Premier League",
           "Champions League"
         ],
         "ciudad": []
