@@ -84,8 +84,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
-      "success": 10,
+      "attempts": 34,
+      "success": 12,
       "failures": 3,
       "latencies_ms": [
         1655,
@@ -97,7 +97,9 @@
         1995,
         569,
         1736,
-        1806
+        1806,
+        1701,
+        1359
       ],
       "quality": [
         70,
@@ -109,7 +111,9 @@
         70,
         100,
         100,
-        85
+        85,
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "content_rejected",
@@ -149,8 +153,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
-        "err",
         "ok",
         "ok",
         "ok",
@@ -186,6 +188,8 @@
         "rej",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -380,52 +384,6 @@
     }
   },
   "cache": {
-    "6f61424f57a956395b4731db": {
-      "at": 1798313604,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Carragher culpa a Jeremy Jacquet y denuncia regla absurda",
-        "caption": "Jamie Carragher criticó a Jeremy Jacquet por su error en el empate 1-1 de Liverpool contra Hull y tachó de absurda la norma que obliga a retirar al jugador lesionado durante un minuto. Según Carragher, la sanción a Joe Gomez por una entrada de Ilyas Ansah cambió la dinámica del partido, permitiendo a Hull empatar con un gol de John Egan tras la ventaja numérica.",
-        "cover": "Regla absurda",
-        "visual_subject": "Jamie Carragher",
-        "personas": [
-          "Jamie Carragher",
-          "Jeremy Jacquet",
-          "Joe Gomez",
-          "Ilyas Ansah",
-          "John Egan"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "4d450bc1d7a6b7ee05d6222b": {
-      "at": 1798315164,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mac Allister marca y la renovación de Liverpool sigue en el limbo",
-        "caption": "Mac Allister anotó para Liverpool en el empate 1-1 contra Hull City, pero la negociación de su contrato sigue sin avances. Según Perfil Deportes, la extensión del vínculo está en un punto muerto y su futuro en Anfield es incierto, a pesar de ser una pieza clave del plantel.",
-        "cover": "Renovación limbo",
-        "visual_subject": "Mac Allister",
-        "personas": [
-          "Mac Allister"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "983bde8b62e569caeb6f5ee2": {
       "at": 1798315167,
       "provider": "cloudflare",
@@ -5106,6 +5064,66 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "33675559318ddcce93656d54": {
+      "at": 1798559246,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal negocia a Kenan Yildiz y choca con PSG por €100 m",
+        "caption": "Arsenal abrió conversaciones con los padres de Kenan Yildiz, el delantero de Juventus, para un posible traspaso de €100 m. El club italiano habría quitado la cláusula ‘insolvente’ y ahora también recibe el interés del PSG, que podría lanzar una oferta similar. El director deportivo Andrea Berta debe decidir entre Yildiz y Antonio Nusa, su objetivo principal en la banda izquierda.",
+        "cover": "€100 m",
+        "visual_subject": "Kenan Yildiz",
+        "personas": [
+          "Kenan Yildiz",
+          "Andrea Berta",
+          "Luis Campos",
+          "Antonio Nusa"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Juventus",
+          "Paris Saint-Germain",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Ligue 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "f48d1335de24ae094434b77a": {
+      "at": 1798559247,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andoni Iraola teme que la enfermedad deje al Liverpool sin varios titulares",
+        "caption": "Andoni Iraola, director técnico del Liverpool, dijo que la enfermedad está dejando al plantel sin varios titulares de cara al duelo contra el Aston Villa. Barcola y Gakpo ya no podrán jugar, Wirtz solo entró en el minuto 71, Kerkez cumple suspensión y siguen como dudas serias Van Dijk y Gravenberch, lo que deja al conjunto con una plantilla muy limitada.",
+        "cover": "Enfermedad",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Bradley Barcola",
+          "Cody Gakpo",
+          "Florian Wirtz",
+          "Milos Kerkez",
+          "Ronald Araujo",
+          "Virgil van Dijk",
+          "Ryan Gravenberch"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Hull"
+        ]
       }
     }
   }
