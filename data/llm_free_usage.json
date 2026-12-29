@@ -2,7 +2,7 @@
   "date_utc": "2026-12-29",
   "providers": {
     "cloudflare": {
-      "attempts": 58,
+      "attempts": 59,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -65,12 +65,12 @@
         100,
         100
       ],
-      "rejections": 30,
+      "rejections": 31,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 18,
-      "success": 9,
+      "attempts": 19,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         921,
@@ -81,7 +81,8 @@
         817,
         1165,
         1115,
-        1173
+        1173,
+        2460
       ],
       "quality": [
         100,
@@ -90,6 +91,7 @@
         100,
         100,
         70,
+        100,
         100,
         100,
         100
@@ -176,7 +178,7 @@
       "blocked_until_utc": 1798566321
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -226,7 +228,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -265,14 +266,14 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -311,6 +312,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -412,26 +414,6 @@
     }
   },
   "cache": {
-    "5edb2ec9acb482bc2c1083e1": {
-      "at": 1798332112,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Correa, uno de los mejores refuerzos del 2026",
-        "caption": "Correa, Ascacíbar, Ronaldo Martínez y Caicedo destacan como las incorporaciones más destacadas del año según Perfil Deportes. Estos futbolistas dejaron su huella en sus nuevos equipos.",
-        "cover": "Mejores refuerzos",
-        "visual_subject": "Correa",
-        "personas": [
-          "Correa",
-          "Ascacíbar",
-          "Ronaldo Martínez",
-          "Caicedo"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "3b5f10a262c35c1156d24a00": {
       "at": 1798332441,
       "provider": "groq",
@@ -5124,6 +5106,33 @@
           "La Plata",
           "Rosario",
           "Río Cuarto"
+        ]
+      }
+    },
+    "cdbacbcea4bfbe5cdec1e7d5": {
+      "at": 1798565521,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Liverpool incorpora a Djylian N’Guessan tras su préstamo en Brest",
+        "caption": "Djylian N’Guessan se sumará al Liverpool el 1 de enero tras finalizar su cesión anticipada en el Brest. El delantero francés de 18 años, fichado por 4.3 millones de libras, integrará el plantel sub-21 y será alternativa para el primer equipo.",
+        "cover": "Djylian N’Guessan",
+        "visual_subject": "Djylian N’Guessan",
+        "personas": [
+          "Djylian N’Guessan",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Saint-Étienne",
+          "Brest"
+        ],
+        "competicion": [
+          "Premier League",
+          "Ligue 1"
+        ],
+        "ciudad": [
+          "Liverpool"
         ]
       }
     }
