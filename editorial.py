@@ -740,6 +740,9 @@ def ai_messages(item: dict) -> list[dict]:
         "En el caption contrasta las dos posturas documentadas o cierra con la consecuencia concreta que abre el debate. Prohibido insultar, burlarse de lesiones, muertes o tragedias, usar apodos discriminatorios, cantos racistas, xenófobos u homofóbicos, o atacar nacionalidades; en lesiones, muertes y tragedias, tono sobrio. Distingue opinión de hechos.\n"
         "PROTAGONISTA: nombra SIEMPRE con nombre y apellido a la persona o club central en titular y caption. Prohibido 'Ex Xeneize', 'un exjugador', 'el delantero' o 'el DT' sin su nombre. Si comparas cifras, que sean coherentes: nadie supera a otro con la misma cifra. "
         "Si la fuente da solo el cargo ('el entrenador del City', 'Liverpool boss'), NO completes el nombre de memoria: los técnicos cambian y tu memoria está vieja. En ese caso el protagonista es el club: 'Manchester City evalúa cambiar de arquero'.\n"
+        "QUIÉN ES: si la noticia trata de un jugador (fichaje, venta, lesión, renuncia) y el título lo esconde ('un finalista', 'un refuerzo', 'un jugador'), "
+        "busca su nombre en el resumen, el contexto o link_words, que son las palabras del enlace de la propia nota ('botafogo-gaston-benedetti-refuerzo' = Gastón Benedetti). "
+        "Ponlo en el titular y en la primera frase. Úsalo solo si está claro que es esa persona. Si el nombre no aparece en ninguno, devuelve headline y caption vacíos: nunca publiques el misterio.\n"
         "GLOSARIO (traducciones correctas): handball = mano (nunca 'manejó'); set pieces = pelota parada; clean sheet = valla invicta; equaliser = empate; stoppage time = descuento; own goal = gol en contra; goal stood = el gol valió (no fue anulado); ruled out o disallowed = anulado; top four = los cuatro primeros; the basics = lo básico; bury a chance = meterla; cause problems = complicar al rival; shoot-out = definición por penales; booking = amarilla; sent off = expulsado; sacked = despedido; manager o head coach = DT; goalkeeper = arquero; pitch = cancha; transfer window = mercado de pases; loan = préstamo; relegation = descenso; promoted = ascendido; Big Six = los seis grandes de la Premier; fixture = partido; squad = plantel; to bench = mandar al banco.\n"
         "IDIOMA: reformula en español idiomático, sin calcos del inglés ni posesivos con apóstrofe. Conserva nombres propios y siglas. "
         "Ejemplos buenos: 'Yamal será baja por molestias en el tobillo', 'Barcelona apelará la sanción de dos fechas a Fermín López'.\n"
@@ -760,6 +763,7 @@ def ai_messages(item: dict) -> list[dict]:
         # Trimmed for free-tier token-per-minute limits (Groq 429s); the full
         # context is still used by the deterministic fact checks.
         "article_context": str(item.get("article_context", ""))[:4500],
+        "link_words": named_people.link_words(item),
         "source": item.get("source", ""),
         "supporting_source": item.get("supporting_source"),
         "published_at_utc": item.get("published_at", ""),
@@ -866,7 +870,17 @@ def validate_llm_copy(result: dict, item: dict) -> dict:
     if lint:
         raise ValueError(lint)
     listed = result.get("personas")
-    if named_people.invented_person(headline, caption, source_text,
+    sourced_names = source_text + " " + named_people.link_words(item)
+    clubs = result.get("clubes")
+    # Some links glue the name together: juanramirez-boca-contrato.
+    glued = set(named_people.link_words(item).split())
+    sourced_names += " " + " ".join(name for name in named_people.full_names(headline + ". " + caption) if norm(name).replace(" ", "") in glued)
+    # Olé titles hide the player: whoever fills the gap must come from the text or its link, listed or not.
+    if named_people.hidden_protagonist({"headline": item.get("title"), "caption": ""}) and any(
+            norm(name).split()[-1] not in norm(sourced_names).split()
+            for name in named_people.full_names(headline + ". " + caption, clubs if isinstance(clubs, list) else [])):
+        raise ValueError("unsourced_person")
+    if named_people.invented_person(headline, caption, sourced_names,
                                     [*(listed if isinstance(listed, list) else []), result.get("visual_subject")]):
         raise ValueError("unsourced_person")
     if not 25 <= len(headline) <= 80 or not 60 <= len(caption) <= 650:

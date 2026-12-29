@@ -358,7 +358,9 @@ def generate(messages, session=requests, env=None, validator=None,
             # Give the next provider a specific repair task, never rejected copy.
             repair = {
                 "unsourced_year": "Elimina los años no documentados.",
-                "unsourced_person": "Nombraste a alguien que la fuente no nombra. Quita ese nombre y usa el club o el cargo tal como aparece.",
+                "unsourced_person": "Nombraste a alguien que la fuente no nombra. Quita ese nombre. Si es un DT, usa el club o el cargo; si es el jugador de la noticia, usa el que figure en la fuente o en link_words, y si no hay ninguno devuelve headline y caption vacíos.",
+                "hidden_protagonist": "No dices quién es. Pon nombre y apellido en el titular y en la primera frase, sacados del resumen, el contexto o link_words. Si no aparecen ahí, devuelve headline y caption vacíos.",
+                "sale_against_source": "La fuente dice que quieren que se quede. No digas que lo venden.",
                 "missing_named_subject": "Identifica en portada la jugada o costumbre por su nombre original.",
                 "unsourced_tournament": "Elimina torneos que la fuente no menciona.",
                 "missing_key_fact": "Pon la cifra y su unidad o la sanción exacta en la primera frase. Si no consta, descarta.",
