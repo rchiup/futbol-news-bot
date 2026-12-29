@@ -102,9 +102,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 72,
-      "success": 27,
-      "failures": 23,
+      "attempts": 74,
+      "success": 28,
+      "failures": 24,
       "latencies_ms": [
         1655,
         743,
@@ -132,7 +132,8 @@
         1522,
         2226,
         1504,
-        1903
+        1903,
+        1147
       ],
       "quality": [
         70,
@@ -161,11 +162,12 @@
         85,
         85,
         85,
+        100,
         100
       ],
       "rejections": 22,
       "last_error": "http_429",
-      "blocked_until_utc": 1798586534
+      "blocked_until_utc": 1798587638
     },
     "openrouter": {
       "attempts": 35,
@@ -203,8 +205,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "err",
@@ -241,10 +241,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798586534
+      "consecutive_errors": 1,
+      "open_until_utc": 1798587638
     },
     "gemini": {
       "recent": [
@@ -434,25 +436,6 @@
     }
   },
   "cache": {
-    "38fc72a7168096430f38c90b": {
-      "at": 1798371930,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pep analiza cambio de arquero en Manchester City",
-        "caption": "El entrenador del City reconoció que analizará darle descanso al arquero italiano después de otro error que terminó en gol. La transmisión enfocó al argentino en el banco y la posibilidad de un cambio empieza a tomar fuerza.",
-        "cover": "Cambio de arquero",
-        "visual_subject": "Pep",
-        "personas": [
-          "Pep"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "732cc60e829eb986de700f65": {
       "at": 1798372286,
       "provider": "cloudflare",
@@ -5152,6 +5135,26 @@
           "velez",
           "godoycruz",
           "river"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "c00df05b05b75c72217512a1": {
+      "at": 1798586578,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Matías Catalán deja Talleres y se suma a Colo Colo",
+        "caption": "Matías Catalán, defensa chileno‑argentino, firmó libre con Colo Colo tras cuatro años en Talleres. El jugador ya posó con la camiseta del Cacique para la próxima temporada.",
+        "cover": "Catalán a Colo",
+        "visual_subject": "Matías Catalán",
+        "personas": [
+          "Matías Catalán"
+        ],
+        "clubes": [
+          "Talleres",
+          "Colo Colo"
         ],
         "competicion": [],
         "ciudad": []
