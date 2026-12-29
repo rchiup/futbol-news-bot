@@ -2,6 +2,7 @@
 import copy
 from datetime import datetime, timedelta, timezone
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -22,7 +23,7 @@ def removals(session=requests):
     print(f"Removed posts still listed: {len(listed & threads_direct.KNOWN_REMOVED)} of {len(threads_direct.KNOWN_REMOVED)}")
 
 
-def samples(queue, now, wanted=3, tries=8):
+def samples(queue, now, wanted=3, tries=5):
     recent = [row for row in queue if (stamp := timestamp(row.get("published_at"))) and now - stamp < timedelta(hours=24)
               and row.get("caption")]
     # Attempts made here must not count against the real daily limit.
@@ -38,17 +39,20 @@ def samples(queue, now, wanted=3, tries=8):
 
     threads_direct.check_opinion = explained
     done = 0
+    deadline = time.monotonic() + 240
     try:
         for row in sorted(recent, key=lambda row: str(row.get("published_at")), reverse=True):
             row = copy.deepcopy(row)
             row.pop("threads_opinion_at", None)
-            if done >= wanted or tries <= 0:
+            if done >= wanted or tries <= 0 or time.monotonic() > deadline:
                 break
             if not threads_direct.eligible(row, history, now):
                 continue
             tries -= 1
             print("Story: " + str(row.get("headline")))
+            started = time.monotonic()
             text = threads_direct.opinion(row, history, now)
+            print(f"  {time.monotonic() - started:.0f} s")
             if text:
                 done += 1
                 print("  OPINION: " + text)
