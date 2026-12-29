@@ -75,6 +75,16 @@ class QualityTests(unittest.TestCase):
             self.assertEqual(bank.resolve("Mikel Arteta", "person", None), "Q2")
 
 
+class WaitTests(unittest.TestCase):
+    def test_story_waits_three_runs_only_when_throttled(self):
+        import editorial
+        item = {"id": "x", "photo_used": False, "visual_entities": {"personas": ["Lautaro Martínez"]}}
+        self.assertFalse(editorial.wait_for_photo(item, False))
+        self.assertEqual([editorial.wait_for_photo(item, True) for _ in range(4)], [True, True, True, False])
+        self.assertFalse(editorial.wait_for_photo({"id": "y", "photo_used": True, "visual_entities": {"personas": ["A B"]}}, True))
+        self.assertFalse(editorial.wait_for_photo({"id": "z", "visual_entities": {"personas": []}}, True))
+
+
 class DownloadTests(unittest.TestCase):
     def test_prefers_a_standard_thumbnail_over_the_original(self):
         base = "https://upload.wikimedia.org/wikipedia/commons/"

@@ -57,6 +57,8 @@ def _get_json(session, endpoint: str, params: dict) -> dict:
         if getattr(response, "status_code", 200) != 429 or attempt == 2 or not asked.isdigit() or int(asked) > 20:
             break
         time.sleep(max(1, int(asked)))
+    if getattr(response, "status_code", 200) == 429:
+        THROTTLED.append(endpoint)
     response.raise_for_status()
     return response.json()
 
@@ -64,6 +66,10 @@ def _get_json(session, endpoint: str, params: dict) -> dict:
 # "Argentine football club" also contains "football".
 NOT_A_PERSON = re.compile(r"\b(?:club|team|season|stadium|competition|tournament|league|rivalry|venue|match|"
                           r"equipo|estadio|torneo|temporada|disambiguation)\b(?! (?:player|manager|coach))")
+
+
+# Requests Wikimedia refused in this process. Another run gets another IP.
+THROTTLED: list[str] = []
 
 
 def photo_year(text: str) -> int | None:
@@ -341,6 +347,8 @@ def _patient_get(session, url: str):
         if wait > 25 or attempt == 2:
             break
         time.sleep(max(1, wait))
+    if getattr(response, "status_code", 200) == 429:
+        THROTTLED.append(url)
     return response
 
 

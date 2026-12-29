@@ -16,7 +16,7 @@ import photo_bank
 
 OUT = Path("data/photo_diagnostics.json")
 PREVIEWS = Path("output/photo-proof")
-STORIES = 60
+STORIES = 40
 BUDGET_SECONDS = 1080
 
 

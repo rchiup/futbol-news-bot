@@ -28,6 +28,7 @@ import copy_review
 import named_people
 import key_facts
 from ai_art import generate_illustration, ai_image_provider_configured, resolve_athlete
+import portraits
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
@@ -1035,6 +1036,17 @@ def usable_photo(info, item):
             and (club_photo_fits(info, item) if info.get("entity_kind") == "club" else good_enough(info)))
 
 
+def wait_for_photo(item, throttled, limit=3):
+    """Hold a story about a named person for a few runs when only the download failed."""
+    people = (item.get("visual_entities") or {}).get("personas") or item.get("portrait_info")
+    if (not throttled or item.get("photo_used") or item.get("match_result") or item.get("manual_requested")
+            or not people or item.get("photo_waits", 0) >= limit):
+        return False
+    item["photo_waits"] = item.get("photo_waits", 0) + 1
+    item.pop("photo_checked_at", None)
+    return True
+
+
 def video_caption(row, caption, credits=False):
     """Photo credits are printed on the picture. YouTube descriptions also keep the full links."""
     lines = []
@@ -1864,6 +1876,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     < reference - timedelta(minutes=20)
                 )
                 allow_network_photo = network_photo_lookups < 6 and photo_is_unchecked
+                throttled_before = len(portraits.THROTTLED)
                 path = make_card(
                     item, allow_ai=False, lookup=True,
                     network_lookup=allow_network_photo,
@@ -1874,6 +1887,9 @@ def run(reference: datetime | None = None, session=None) -> dict:
                     network_photo_lookups += 1
                 if item.get("ai_art_used"):
                     item["status"] = "needs_review"
+                    continue
+                if wait_for_photo(item, len(portraits.THROTTLED) > throttled_before):
+                    print(f"[PHOTO] Commons is throttling this run, next run retries: {item['id']}")
                     continue
                 item["visual_mode"] = "scorecard" if item.get("match_result") else ("licensed_photo" if item.get("photo_used") else "editorial_typography")
                 if not item.get("photo_used"):

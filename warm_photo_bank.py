@@ -128,7 +128,7 @@ def upgrade_old_entries(bank, limit=40, budget_seconds=300):
     pending = [k for k, v in bank.items() if k.startswith("person:") and v.get("search_version") != SEARCH_VERSION]
     # Whoever has the worst photo goes first.
     pending.sort(key=lambda k: good_enough(bank[k]))
-    better = 0
+    better = postponed = 0
     for key in pending[:limit]:
         if time.monotonic() >= deadline:
             break
@@ -140,6 +140,9 @@ def upgrade_old_entries(bank, limit=40, budget_seconds=300):
                 remember(bank, photo)
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             print("[BANK] Upgrade postponed:", key, type(exc).__name__)
+            postponed += 1
+            if postponed >= 4 and not better:
+                break
             time.sleep(5)
             continue
         bank[key]["search_version"] = SEARCH_VERSION
@@ -178,6 +181,9 @@ def fill_cache(bank, limit=80, budget_seconds=300):
         except (requests.RequestException, OSError, ValueError) as exc:
             failed += 1
             print("[CACHE]", photo.get("subject"), type(exc).__name__, str(exc)[:70])
+            if failed >= 4 and not done:
+                print("[CACHE] Commons is throttling this runner; the next run gets another IP")
+                break
         time.sleep(1.5)
     scratch.unlink(missing_ok=True)
     if done and os.getenv("GITHUB_OUTPUT"):
