@@ -84,8 +84,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 34,
-      "success": 12,
+      "attempts": 35,
+      "success": 13,
       "failures": 3,
       "latencies_ms": [
         1655,
@@ -99,7 +99,8 @@
         1736,
         1806,
         1701,
-        1359
+        1359,
+        895
       ],
       "quality": [
         70,
@@ -113,6 +114,7 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 19,
@@ -152,7 +154,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "ok",
@@ -188,6 +189,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -384,32 +386,6 @@
     }
   },
   "cache": {
-    "983bde8b62e569caeb6f5ee2": {
-      "at": 1798315167,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "John Egan empata para Hull",
-        "caption": "John Egan anotó el empate para Hull en un partido que Liverpool dominó pero no pudo ganar. El equipo de Sergej Jakirovic sigue sin perder en su estadio y Liverpool no gana en Hull desde 2009. La igualdad llegó después de que Alexis Mac Allister abriera el marcador para Liverpool.",
-        "cover": "1-1",
-        "visual_subject": "John Egan",
-        "personas": [
-          "John Egan",
-          "Alexis Mac Allister",
-          "Sergej Jakirovic"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Hull"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "2870212a6d017c85e804b7b8": {
       "at": 1798315929,
       "provider": "cloudflare",
@@ -5124,6 +5100,15 @@
         "ciudad": [
           "Hull"
         ]
+      }
+    },
+    "cde656ed0b9ecb041c2f5894": {
+      "at": 1798559522,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Miguel Merentiel rechazó una oferta de México",
+        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación."
       }
     }
   }
