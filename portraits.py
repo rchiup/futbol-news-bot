@@ -35,7 +35,7 @@ MAX_DOWNLOAD_BYTES = 8 * 1024 * 1024
 
 
 def normalize(value: str) -> str:
-    text = unicodedata.normalize("NFKD", value.casefold())
+    text = unicodedata.normalize("NFKD", value.casefold().replace("ı", "i").replace("ø", "o").replace("ł", "l").replace("đ", "d"))
     text = "".join(c for c in text if not unicodedata.combining(c))
     return " ".join(re.findall(r"[a-z0-9]+", text))
 
@@ -50,8 +50,13 @@ def name_in_story(name: str, title: str, summary: str) -> bool:
 
 
 def _get_json(session, endpoint: str, params: dict) -> dict:
-    response = session.get(endpoint, params={**params, "format": "json"},
-                           headers={"User-Agent": USER_AGENT}, timeout=13)
+    for attempt in range(3):
+        response = session.get(endpoint, params={**params, "format": "json"},
+                               headers={"User-Agent": USER_AGENT}, timeout=13)
+        asked = str((getattr(response, "headers", None) or {}).get("Retry-After") or "6")
+        if getattr(response, "status_code", 200) != 429 or attempt == 2 or not asked.isdigit() or int(asked) > 20:
+            break
+        time.sleep(max(1, int(asked)))
     response.raise_for_status()
     return response.json()
 

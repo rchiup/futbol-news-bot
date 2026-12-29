@@ -48,7 +48,7 @@ def contact_sheet(cards, columns=6):
     """Small overview, also printed to the log so it can be reviewed without the artifact."""
     if not cards:
         return
-    width, height = 270, 338
+    width, height = 324, 405
     sheet = Image.new("RGB", (columns * width, -(-len(cards) // columns) * height))
     for n, card in enumerate(sorted(cards)):
         with Image.open(card) as image:

@@ -21,7 +21,7 @@ MIN_USABLE = 520  # Pixels of height left after a 4:5 crop; below this the face 
 NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
     r"statue|bust|mural|graffiti|painting|drawing|cartoon|caricature|poster|wax|stamp|plaque|jersey|shirt|kit|"
-    r"boots|museum|trophy cabinet|uniforms?|locker)\b")
+    r"boots|museum|trophy cabinet|uniforms?|locker|potm|fifa ?\d\d|ea ?fc|card|el equipo|squad|lineup|once inicial)\b")
 CAPITAL = r"[A-ZÁÉÍÓÚÜÑÇÖØŠŽ][\w'’\-]+"
 FULL_NAME = re.compile(CAPITAL + r"(?: (?:de|del|da|di|van|von|der|den|la|el|al|dos|mac))?(?: " + CAPITAL + r"){1,2}")
 
@@ -105,7 +105,7 @@ def resolve(name, kind, session):
                 "manchester city": "Manchester City F.C.", "manchester united": "Manchester United F.C.",
                 "real madrid": "Real Madrid CF", "chelsea": "Chelsea F.C."}.get(normalize(name), name)
     found=_get_json(session,WIKIDATA_API,{"action":"wbsearchentities","search":name,"language":"en","type":"item","limit":7})
-    rows=[r for r in found.get("search",[]) if normalize(r.get("label",""))==normalize(name) and any(w in r.get("description","").lower() for w in (SPORT_WORDS if kind=="person" else ("football club","soccer club","football team","basketball team")))]
+    rows=[r for r in found.get("search",[]) if normalize(name) in (normalize(r.get("label","")), normalize((r.get("match") or {}).get("text","")) if len(name.split())>1 else "") and any(w in r.get("description","").lower() for w in (SPORT_WORDS if kind=="person" else ("football club","soccer club","football team","basketball team")))]
     if kind=="person":
         rows=[r for r in rows if not NOT_A_PERSON.search(r.get("description","").lower())]
     return rows[0]["id"] if len(rows)==1 and re.fullmatch(r"Q\d+",rows[0].get("id","")) else None
@@ -128,7 +128,7 @@ def quality(photo):
     filename = str(photo.get("commons_filename") or "")
     year = photo.get("taken") or photo_year(filename)
     age = datetime.now(timezone.utc).year - year if year else 5
-    points += 3 if age <= 1 else 2 if age <= 3 else 1 if age <= 6 else 0
+    points += 3 if age <= 1 else 2 if age <= 3 else 1 if age <= 6 else 0 if age <= 9 else -3  # Coaches in their playing days.
     if (photo.get("width") or 0) > 1.3 * (photo.get("height") or 1) and size is not None:
         points -= 1
     if re.search(r"\b(?:and|y|with|con|und|et)\b|&", filename, re.I):
@@ -238,7 +238,7 @@ def remember(bank, info):
 def club_photo_fits(photo, item):
     """A stadium only illustrates news whose headline names that club, and only a finished football one."""
     name = normalize(photo.get("commons_filename", ""))
-    if photo.get("photo_provider") == "Openverse":
+    if photo.get("photo_provider") == "Openverse" or "staticflickr" in str(photo.get("image_url")):
         return False  # Searched by name only: "River stadium" returned the Ohio River.
     if re.search(r"\b(?:construction|demolition|dolphins|jaguars|nfl|rugby|concert|cricket|boxing|baseball)\b", name):
         return False
@@ -293,7 +293,8 @@ def choose_photo(item, network=False, session=requests):
                         if remember(bank, photo):
                             save_bank(bank)
                         return next(iter(options(bank.get(kind+":"+normalize(name)), item)), choices[0])
-                except (requests.RequestException,ValueError,KeyError,TypeError):
+                except (requests.RequestException,ValueError,KeyError,TypeError) as exc:
+                    print(f"[PHOTO] Lookup failed for {name}: {type(exc).__name__} {str(exc)[:70]}")
                     continue
     return cached
 

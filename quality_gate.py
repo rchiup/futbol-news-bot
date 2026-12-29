@@ -8,7 +8,7 @@ DECISIVE = re.compile(r"\b(?:cay[oó]|cayeron|perdi[oó]|perdieron|derrot[oó]|d
 DRAW = re.compile(r"\b(?:empat[oó]|empataron|igual[oó]|igualaron|empate)\b",re.I)
 
 def norm(value):
-    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in unicodedata.normalize("NFKD", str(value).casefold()) if not unicodedata.combining(c))))
+    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in unicodedata.normalize("NFKD", str(value).casefold().replace("ı", "i").replace("ø", "o").replace("ł", "l").replace("đ", "d")) if not unicodedata.combining(c))))
 
 def scores(text):
     return [(int(a), int(b)) for a,b in SCORE.findall(text)]
