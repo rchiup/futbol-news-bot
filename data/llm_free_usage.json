@@ -78,19 +78,21 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 7,
-      "success": 2,
+      "attempts": 9,
+      "success": 3,
       "failures": 4,
       "latencies_ms": [
         1597,
-        1695
+        1695,
+        1750
       ],
       "quality": [
         100,
+        100,
         100
       ],
-      "rejections": 1,
-      "last_error": "http_429",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798595512
     }
   },
@@ -98,8 +100,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -137,10 +137,12 @@
         "err",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798595512
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -330,25 +332,6 @@
     }
   },
   "cache": {
-    "94730a8c6e02e56e0f8aee3e": {
-      "at": 1798401810,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca perdería a un jugador",
-        "caption": "Un equipo de México lo quiere. Quedó atrás en la consideración de Arruabarrena. El club buscaría recuperar la inversión millonaria.",
-        "cover": "Mercado de pases",
-        "visual_subject": "",
-        "personas": [
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "72dc64429b691b9e5ec69343": {
       "at": 1798403843,
       "provider": "cloudflare",
@@ -5017,6 +5000,27 @@
         ],
         "ciudad": [
           "Washington"
+        ]
+      }
+    },
+    "eaed89d9a0a1f07538c33b7c": {
+      "at": 1798595568,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mohammed Ben Sulayem propone límite salarial para pilotos de F1",
+        "caption": "Mohammed Ben Sulayem, presidente de la FIA, planteó limitar los salarios de los pilotos de Fórmula 1. Durante el World Sports Summit en Dubái advirtió que pronto volverá a ser odiado por la propuesta, que sugiere llamarla “asignación” para suavizar el concepto. Indicó que algunos contratos superan los 110 millones de dólares, aunque no nombró a los pilotos.",
+        "cover": "Límite salarial",
+        "visual_subject": "Mohammed Ben Sulayem",
+        "personas": [
+          "Mohammed Ben Sulayem"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Fórmula 1"
+        ],
+        "ciudad": [
+          "Dubái"
         ]
       }
     }
