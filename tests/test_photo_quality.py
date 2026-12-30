@@ -10,7 +10,7 @@ from quality_gate import photo_safe
 
 
 def photo(name, filename, **extra):
-    return {"subject": name, "entity_kind": "person", "license": "cc0", "width": 1200, "height": 1600,
+    return {"subject": name, "entity_kind": "person", "identity": "wikidata", "license": "cc0", "width": 1200, "height": 1600,
             "commons_filename": filename, "file_page": "https://commons.wikimedia.org/wiki/File:" + filename.replace(" ", "_"),
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/" + filename.replace(" ", "_"), **extra}
 
@@ -66,10 +66,30 @@ class QualityTests(unittest.TestCase):
         for filename in ("Matías Catalán (actor).jpg", "Tiger Woods 2026 mugshot 2.jpg", "Endrick Water Beach - geograph.org.uk - 8070323.jpg"):
             self.assertFalse(bank.good_enough(photo("X Y", filename)))
 
+    def test_only_the_persons_own_pages_confirm_who_it_is(self):
+        stranger = photo("Unai Emery", "Unai Emery Manager.jpg", taken=2023)
+        del stranger["identity"]
+        self.assertFalse(bank.good_enough(stranger))
+        real = dict(stranger, commons_filename="Unai Emery 2025.jpg")
+        links = {"entities": {"Q1": {"sitelinks": {"enwiki": {"title": "Unai Emery"}}}}}
+        usage = {"query": {"pages": {
+            "1": {"title": "File:Unai Emery Manager.jpg", "globalusage": [{"wiki": "en.wikipedia.org", "title": "Manager_(football)"}]},
+            "2": {"title": "File:Unai Emery 2025.jpg", "globalusage": [{"wiki": "en.wikipedia.org", "title": "Unai_Emery"}]}}}}
+        with patch.object(bank, "claims_for", return_value={}), patch.object(bank, "commons_photos", return_value=[stranger, real]), \
+             patch.object(bank, "_get_json", side_effect=[links, usage]):
+            found = bank.find_entity_photo("Unai Emery", "person", qid="Q1")
+        self.assertEqual((found["commons_filename"], found["identity"], found.get("alternatives")), ("Unai Emery 2025.jpg", "wikipedia", None))
+
+    def test_nobody_is_champion_for_being_favourite(self):
+        import graphics
+        self.assertNotEqual(graphics.kicker_for({"headline": "Unai Emery dice que Liverpool es favorito al título"}), "CAMPEÓN")
+        self.assertEqual(graphics.kicker_for({"headline": "Boca gana 3-0 y se corona campeón"}), "CAMPEÓN")
+
     def test_childhood_photo_is_not_used(self):
         claims = {"P569": [{"mainsnak": {"datavalue": {"value": {"time": "+2006-01-02T00:00:00Z"}}}}]}
         kid, adult = photo("C E", "C E 2017.jpg", taken=2017), photo("C E", "C E 2025.jpg", taken=2025)
-        with patch.object(bank, "claims_for", return_value=claims):
+        with patch.object(bank, "claims_for", return_value=claims), \
+                patch.object(bank, "used_in_biography", side_effect=lambda names, *_: set(names)):
             with patch.object(bank, "commons_photos", return_value=[kid]):
                 self.assertIsNone(bank.find_entity_photo("C E", "person", qid="Q1"))
             with patch.object(bank, "commons_photos", return_value=[kid, adult]):

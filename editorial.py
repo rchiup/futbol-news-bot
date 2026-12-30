@@ -1144,18 +1144,6 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                         item["portrait_info"] = wiki
                 except (requests.RequestException, KeyError, TypeError, ValueError):
                     pass
-            if not item.get("portrait_info"):
-                for name in names[:2]:
-                    # Flickr titles prove nothing about names we only inferred.
-                    if not name_in_story(name, title, summary):
-                        continue
-                    try:
-                        photo = find_openverse_photo(name, sport=sport)
-                        if usable_photo(photo, item):
-                            item["portrait_info"] = photo
-                            break
-                    except (requests.RequestException, KeyError, ValueError) as exc:
-                        print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__} {str(exc)[:60]}")
 
         bank = load_bank()
         first = item.get("portrait_info")

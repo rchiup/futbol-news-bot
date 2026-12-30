@@ -17,7 +17,10 @@ def mentioned(name, story):
     key = normalize(name)
     return bool(key and len(key) >= 4 and re.search(r"(?<!\w)" + re.escape(key) + r"(?!\w)", normalize(story)))
 
-SEARCH_VERSION = 5  # Bump to make the warm-up look again for better photos.
+SEARCH_VERSION = 6  # Bump to make the warm-up look again for better photos.
+IDENTITY_SOURCES = {"wikidata", "wikipedia"}
+TRUSTED_PROVIDERS = {"Curated Commons", "Wikidata roster", "Wikipedia es", "Wikipedia en"}
+WIKIPEDIAS = ("en", "es", "pt", "fr", "it", "de", "nl")
 MIN_USABLE = 520  # Pixels of height left after a 4:5 crop; below this the face is mush.
 NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
@@ -164,7 +167,45 @@ def is_this_athlete(page, name, category=""):
     return any(mentioned(category or name, c) for c in categories.split("|"))
 
 
+def identity_confirmed(photo):
+    """Somebody other than the uploader says who this is.
+
+    "Unai Emery Manager.jpg" was a stranger: titles, tags and categories are all
+    written by whoever uploads the file. The person's Wikidata entry and their own
+    Wikipedia article are watched by editors.
+    """
+    return photo.get("identity") in IDENTITY_SOURCES or photo.get("photo_provider") in TRUSTED_PROVIDERS
+
+
+def used_in_biography(filenames, qid, session=requests):
+    """Which of these files illustrate the Wikipedia article about this very person."""
+    if not filenames:
+        return set()
+    links = _get_json(session, WIKIDATA_API, {"action": "wbgetentities", "ids": qid, "props": "sitelinks"})
+    links = links.get("entities", {}).get(qid, {}).get("sitelinks", {})
+    own = {(lang + ".wikipedia.org", links[lang + "wiki"]["title"].replace(" ", "_")) for lang in WIKIPEDIAS if links.get(lang + "wiki")}
+    if not own:
+        return set()
+    used, names = set(), list(filenames)
+    for start in range(0, len(names), 20):
+        params = {"action": "query", "titles": "|".join("File:" + n for n in names[start:start + 20]), "prop": "globalusage",
+                  "gulimit": 500, "gunamespace": 0, "gusite": "|".join(lang + "wiki" for lang in WIKIPEDIAS)}
+        for _ in range(4):
+            data = _get_json(session, COMMONS_API, params)
+            for page in data.get("query", {}).get("pages", {}).values():
+                if any((u.get("wiki"), str(u.get("title", "")).replace(" ", "_")) in own for u in page.get("globalusage", [])):
+                    used.add(str(page.get("title", ""))[5:])
+            if not data.get("continue"):
+                break
+            params = {**params, **data["continue"]}
+    return used
+
+
 def good_enough(photo):
+    return identity_confirmed(photo) and presentable(photo)
+
+
+def presentable(photo):
     size = usable_height(photo)
     filename = str(photo.get("commons_filename") or "")
     if photo.get("unverified") or shows_someone_else(filename):
@@ -230,7 +271,7 @@ def commons_photos(name, qid, session=requests, category=""):
             if search.startswith("intitle") and not is_this_athlete(page, name, category):
                 continue
             photo = photo_from_page(name, qid, filename, page)
-            if photo and good_enough(photo):
+            if photo and presentable(photo):
                 photos[filename] = photo
     return list(photos.values())
 
@@ -266,9 +307,16 @@ def find_entity_photo(name, kind, session=requests, context=(), qid=None):
     known={p["commons_filename"] for p in candidates}
     for filename in [f for f in dict.fromkeys(files) if f not in known][:4]:
         photo=_check_commons_file(name,image_qid,filename,session)
-        if photo and (kind=="club" or good_enough(photo)):
+        if photo and (kind=="club" or presentable(photo)):
             candidates.append(photo)
     if kind=="person":
+        official={f.replace("_"," ") for f in values(claims,"P18") if isinstance(f,str)}
+        rest=[p["commons_filename"] for p in candidates if p["commons_filename"].replace("_"," ") not in official]
+        used=used_in_biography(rest,qid,session)
+        for p in candidates:
+            p["identity"]="wikidata" if p["commons_filename"] not in rest else "wikipedia" if p["commons_filename"] in used else ""
+        candidates=[p for p in candidates if p["identity"]]
+        print(f"[PHOTO] Identity confirmed: {name}, {len(candidates)}")
         born=[int(m[1]) for v in values(claims,"P569") if isinstance(v,dict) and (m:=re.match(r"\+(\d{4})",str(v.get("time",""))))]
         # Echeverri's only free photo showed him at eleven.
         candidates=[p for p in candidates if not (born and p.get("taken") and p["taken"] < min(born)+17)]
@@ -297,7 +345,7 @@ def remember(bank, info):
     if old.get("entity_qid") and info.get("entity_qid") and old["entity_qid"] != info["entity_qid"]:
         return False
     files = {}
-    for candidate in (old, *old.get("alternatives", []), info, *info.get("alternatives", [])):
+    for candidate in (info, *info.get("alternatives", []), old, *old.get("alternatives", [])):
         if candidate.get("image_url") and reusable_rights(candidate):
             files.setdefault(candidate.get("file_page") or candidate["image_url"],
                              {k:v for k,v in candidate.items() if k!="alternatives"}).setdefault("taken", candidate.get("taken"))
@@ -410,6 +458,6 @@ def wiki_portrait(name, session=requests):
                 continue
             photo = _check_commons_file(name,qid,filename,session,free_index=True)
             if photo:
-                photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikipedia "+lang)
+                photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikipedia "+lang,identity="wikipedia")
                 return photo
     return None

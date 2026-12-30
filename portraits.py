@@ -190,6 +190,7 @@ def find_portrait(subject: str, session=requests) -> dict | None:
         filename = statements[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
         photo = _check_commons_file(subject, qid, filename, session)
         if photo:
+            photo["identity"] = "wikidata"
             return photo
 
     # When Wikidata's profile photo has incompatible rights, search the Commons

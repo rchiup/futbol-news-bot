@@ -14,7 +14,7 @@ ROGERS = [team("chelsea", NOW), team("aston villa", "2024-02", "2026-08"), team(
 
 
 def photo(filename, **extra):
-    return {"subject": "Morgan Rogers", "entity_kind": "person", "license": "cc0", "width": 1200, "height": 1600,
+    return {"subject": "Morgan Rogers", "entity_kind": "person", "identity": "wikidata", "license": "cc0", "width": 1200, "height": 1600,
             "commons_filename": filename, "file_page": "https://commons.wikimedia.org/wiki/File:" + filename.replace(" ", "_"),
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/" + filename.replace(" ", "_"), "teams": ROGERS, **extra}
 

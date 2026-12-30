@@ -9,7 +9,7 @@ import portraits
 
 class PhotoExpansionTests(unittest.TestCase):
     def setUp(self):
-        self.photo = dict(subject="Lionel Messi", entity_kind="person", entity_qid="Q615",
+        self.photo = dict(subject="Lionel Messi", entity_kind="person", entity_qid="Q615", identity="wikidata",
                           file_page="https://commons.wikimedia.org/wiki/File:Messi.jpg",
                           image_url="https://upload.wikimedia.org/wikipedia/commons/a/aa/Messi.jpg",license="cc0")
         self.row = dict(title="Lionel Messi gana el partido",visual_subject="Lionel Messi",id="goal",
