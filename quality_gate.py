@@ -302,6 +302,12 @@ def certainty_error(item):
         return "unconfirmed_lineup_as_fact"
     if re.search(r"\b(?:last summer|last season|last year|el verano pasado|la temporada pasada|el ano pasado)\b",raw) and re.search(r"\b(?:ficha por|se va a|deja .{1,45} y se va|acaba de fichar)\b",headline) and not re.search(r"\b(?:pasad[oa]|recuerda|analiza|recordo|balance|tras su salida)\b",headline):
         return "historical_transfer_as_current"
+    # "Boca no aceptó venderlo" became "Merentiel rechazó una oferta".
+    refused=re.search(r"\b(\w+) (?:no acepto|rechazo|no quiso|descarto) (?:vender|venderlo|venderla|la oferta|una oferta)\b",source)
+    rejects=re.search(r"^(.*?)\b(?:rechaza|rechazo)\b(?: \w+){0,3} oferta\b",headline)
+    clubs={w for n in (item.get("visual_entities") or {}).get("clubes") or [] if isinstance(n,str) for w in norm(n).split()}
+    if refused and rejects and clubs and not (clubs|{refused[1]}) & set(rejects[1].split()):
+        return "wrong_decider"
     # Konate "se va de Liverpool" in December, when he left in June.
     if (re.search(r"\bleft (?:\w+ ){1,4}(?:to join|for) (?:\w+ ){1,4}(?:in the summer|in june|in july|in august)\b|\bsummer (?:\w+ )?(?:departure|exit)\b",raw)
             and re.search(r"\b(?:se va|se marcha|deja|abandona) (?:de |del |al |a )?\w+",headline)):
