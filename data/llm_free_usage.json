@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 87,
-      "success": 28,
-      "failures": 40,
+      "attempts": 89,
+      "success": 29,
+      "failures": 41,
       "latencies_ms": [
         1597,
         1695,
@@ -129,7 +129,8 @@
         1592,
         2044,
         1800,
-        1997
+        1997,
+        1625
       ],
       "quality": [
         100,
@@ -159,11 +160,12 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 19,
       "last_error": "http_429",
-      "blocked_until_utc": 1798660864
+      "blocked_until_utc": 1798662583
     },
     "openrouter": {
       "attempts": 40,
@@ -205,8 +207,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "err",
         "rej",
         "err",
@@ -241,10 +241,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798660864
+      "consecutive_errors": 1,
+      "open_until_utc": 1798662583
     },
     "gemini": {
       "recent": [
@@ -434,31 +436,6 @@
     }
   },
   "cache": {
-    "e809ab3efa021c243fc7b4ab": {
-      "at": 1798464293,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Beau Greaves hace historia al clasificar a octavos del Mundial",
-        "caption": "Beau Greaves se convirtió en la primera mujer en alcanzar los octavos de final del Campeonato Mundial de la PDC tras vencer 4-2 a Jack Drayton. La inglesa remontó un 1-2 en sets y enfrentará en la próxima instancia a Rob Cross.",
-        "cover": "Beau Greaves",
-        "visual_subject": "Beau Greaves",
-        "personas": [
-          "Beau Greaves",
-          "Jack Drayton",
-          "Rob Cross",
-          "Fallon Sherrock",
-          "James Wade",
-          "Gabriel Clemens",
-          "Luke Littler",
-          "Gary Anderson",
-          "Michael Smith"
-        ],
-        "clubes": [],
-        "competicion": "Campeonato Mundial de la PDC",
-        "ciudad": "Londres"
-      }
-    },
     "4a0fc4f67610704e2eb52f1f": {
       "at": 1798464294,
       "provider": "gemini",
@@ -4967,6 +4944,30 @@
           "Avellaneda",
           "Buenos Aires"
         ]
+      }
+    },
+    "0438cb6f0de840ad5ff3ebf3": {
+      "at": 1798660895,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andrea Berta presiona a Arsenal para fichar a Fabian Rieder por €30‑35 m",
+        "caption": "El director deportivo Andrea Berta presentó al capitán del Augsburg, Fabian Rieder, al comité del Arsenal y exigió cerrar el trato de inmediato por entre €30 y €35 millones, la mayor inversión del club. Augsburg se muestra reacio a vender al mediocampista de 24 años, aunque el precio superaría el récord anterior de €26 millones por Abdul Rahman Baba. El Gunners, con tres puntos de ventaja en la Premier, busca reforzar su mediocampo para evitar el peor ataque de la historia del club.",
+        "cover": "Rieder récord",
+        "visual_subject": "Fabian Rieder",
+        "personas": [
+          "Andrea Berta",
+          "Fabian Rieder"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Augsburg"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
+        ],
+        "ciudad": []
       }
     }
   }
