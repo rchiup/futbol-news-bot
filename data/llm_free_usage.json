@@ -44,8 +44,8 @@
       "blocked_until_utc": 1798591698
     },
     "gemini": {
-      "attempts": 17,
-      "success": 10,
+      "attempts": 18,
+      "success": 11,
       "failures": 1,
       "latencies_ms": [
         944,
@@ -57,7 +57,8 @@
         930,
         960,
         928,
-        698
+        698,
+        963
       ],
       "quality": [
         100,
@@ -69,7 +70,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 6,
       "last_error": "content_rejected",
@@ -90,7 +92,7 @@
       "blocked_until_utc": 1798592945
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -140,7 +142,6 @@
     },
     "gemini": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -179,7 +180,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -326,28 +328,6 @@
     }
   },
   "cache": {
-    "6bb43dac7b12525d674ae685": {
-      "at": 1798397854,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cristiano Ronaldo fuera de convocatoria",
-        "caption": "Cristiano Ronaldo no jugó en la derrota de Al Nassr por 2-1 ante Al Wasl en la Champions League de Asia. Según Olé Argentina, el luso quedó afuera de la convocatoria para ese partido.",
-        "cover": "",
-        "visual_subject": "Cristiano Ronaldo",
-        "personas": [
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [
-          "Al Nassr",
-          "Al Wasl"
-        ],
-        "competicion": [
-          "Champions League de Asia"
-        ],
-        "ciudad": []
-      }
-    },
     "9cb2fafa313d4a307f86e164": {
       "at": 1798400016,
       "provider": "gemini",
@@ -5017,6 +4997,25 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "eb65e4f0d81535659e7f2372": {
+      "at": 1798591609,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Buscan intensamente al arquero Diógenes Vinicius tras un choque de embarcaciones",
+        "caption": "El arquero de Santos, Diógenes Vinicius, se encuentra desaparecido tras un accidente náutico en Praia dos Ossos. El choque dejó tres víctimas fatales y el club ya emitió un comunicado oficial sobre la situación.",
+        "cover": "Buscan a Diógenes",
+        "visual_subject": "Diógenes Vinicius",
+        "personas": [
+          "Diógenes Vinicius"
+        ],
+        "clubes": [
+          "Santos"
+        ],
+        "competicion": null,
+        "ciudad": "Búzios"
       }
     }
   }
