@@ -44,7 +44,7 @@
       "blocked_until_utc": 1798590148
     },
     "gemini": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 10,
       "failures": 1,
       "latencies_ms": [
@@ -71,27 +71,29 @@
         100,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 1,
-      "success": 0,
+      "attempts": 3,
+      "success": 1,
       "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_429",
+      "latencies_ms": [
+        1597
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798590652
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -129,15 +131,16 @@
         "err",
         "rej",
         "err",
-        "err"
+        "err",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798590652
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "ok",
         "err",
@@ -175,7 +178,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -322,25 +326,6 @@
     }
   },
   "cache": {
-    "00e9c94817323953595a57c5": {
-      "at": 1798397240,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Chicos de River 2017 agradecen a la Virgen en Luján",
-        "caption": "Un grupo de la cantera River 2017 visitó la Basílica de Luján para agradecer a la Virgen los títulos obtenidos en 2026. La visita siguió a la reciente muestra de agradecimiento de miembros del cuerpo técnico de Ponzio, celebrando un año récord para el club.",
-        "cover": "Luján",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Luján"
-        ]
-      }
-    },
     "6bb43dac7b12525d674ae685": {
       "at": 1798397854,
       "provider": "cloudflare",
@@ -5011,6 +4996,27 @@
       "data": {
         "headline": "Matías Catalán deja Talleres y se suma a Colo Colo",
         "caption": "El defensor chileno-argentino Matías Catalán firmó libre con Colo Colo tras cuatro años en Talleres. El jugador ya posó con la camiseta del Cacique para la próxima temporada."
+      }
+    },
+    "ea4b8c0c0ae7ad19c4d47ca0": {
+      "at": 1798591334,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Phil Parkinson afirma que Wrexham trabaja en fichajes de enero",
+        "caption": "Phil Parkinson, DT de Wrexham, confirmó que el club está trabajando intensamente en el mercado de pases de enero. La dirección busca reforzar el plantel tras ver sus esperanzas de ascenso a la Premier League tambalearse.",
+        "cover": "Fichajes enero",
+        "visual_subject": "Phil Parkinson",
+        "personas": [
+          "Phil Parkinson"
+        ],
+        "clubes": [
+          "Wrexham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
