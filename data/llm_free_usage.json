@@ -2,9 +2,9 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 15,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         5528,
         8534,
@@ -41,10 +41,10 @@
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798590148
+      "blocked_until_utc": 1798591698
     },
     "gemini": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 10,
       "failures": 1,
       "latencies_ms": [
@@ -71,14 +71,14 @@
         100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 1,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         1597
       ],
@@ -86,15 +86,14 @@
         100
       ],
       "rejections": 1,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798590652
+      "last_error": "http_429",
+      "blocked_until_utc": 1798592945
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -133,14 +132,14 @@
         "err",
         "err",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798592945
     },
     "gemini": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "err",
@@ -179,6 +178,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -186,7 +186,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -225,10 +224,11 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798590148
+      "consecutive_errors": 2,
+      "open_until_utc": 1798591698
     },
     "openrouter": {
       "recent": [
