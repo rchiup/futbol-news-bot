@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 38,
-      "success": 15,
-      "failures": 13,
+      "attempts": 40,
+      "success": 16,
+      "failures": 14,
       "latencies_ms": [
         1597,
         1695,
@@ -96,7 +96,8 @@
         1514,
         1723,
         1023,
-        2203
+        2203,
+        2183
       ],
       "quality": [
         100,
@@ -113,16 +114,17 @@
         100,
         85,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798625551
+      "blocked_until_utc": 1798627188
     },
     "openrouter": {
-      "attempts": 32,
+      "attempts": 33,
       "success": 8,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         134180,
         388659,
@@ -144,7 +146,7 @@
         85
       ],
       "rejections": 18,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
@@ -152,8 +154,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "rej",
         "ok",
@@ -191,10 +191,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798625551
+      "consecutive_errors": 1,
+      "open_until_utc": 1798627188
     },
     "gemini": {
       "recent": [
@@ -297,7 +299,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "err",
         "ok",
@@ -329,9 +330,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -384,36 +386,6 @@
     }
   },
   "cache": {
-    "6ea9505bbb9a85a4830a599a": {
-      "at": 1798421677,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lanús venderá entradas a hinchas visitantes",
-        "caption": "Nicolás Russo anunció la medida para cubrir pérdidas. La veda se mantenía desde 2013.",
-        "cover": "Sin veda",
-        "visual_subject": "Nicolás Russo",
-        "personas": [
-          "Nicolás Russo",
-          "Javier Gerez"
-        ],
-        "clubes": [
-          "Lanús",
-          "Estudiantes",
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Torneo Apertura",
-          "Copa Libertadores",
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "La Plata",
-          "Buenos Aires"
-        ]
-      }
-    },
     "828172fc115a3fa1c4003c2c": {
       "at": 1798424966,
       "provider": "openrouter",
@@ -4980,6 +4952,27 @@
         ],
         "clubes": [],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "8159c66fa3501d9f75162661": {
+      "at": 1798625644,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Kathryn Nesbitt integra la primera tripulación femenina en la Copa del Mundo",
+        "caption": "Kathryn Nesbitt, árbitra estadounidense, formó parte de la primera tripulación totalmente femenina en dirigir partidos de la Copa del Mundo masculina. La combinación con Tori Penso y Brooke Mayo marcó un hito histórico en el fútbol internacional, rompiendo barreras de género. Nesbitt, que está embarazada, anunció que volverá a la línea cuando la maternidad le permita, aunque probablemente se perderá la próxima Copa del Mundo Femenina en Brasil.",
+        "cover": "Tripulación femenina",
+        "visual_subject": "Kathryn Nesbitt",
+        "personas": [
+          "Kathryn Nesbitt",
+          "Tori Penso",
+          "Brooke Mayo"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Copa del Mundo masculina"
+        ],
         "ciudad": []
       }
     }
