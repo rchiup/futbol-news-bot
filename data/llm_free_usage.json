@@ -44,8 +44,8 @@
       "blocked_until_utc": 1798590148
     },
     "gemini": {
-      "attempts": 14,
-      "success": 9,
+      "attempts": 15,
+      "success": 10,
       "failures": 1,
       "latencies_ms": [
         944,
@@ -56,9 +56,11 @@
         959,
         930,
         960,
-        928
+        928,
+        698
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -134,7 +136,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "err",
@@ -173,7 +174,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -320,31 +322,6 @@
     }
   },
   "cache": {
-    "bad5856dd2d0b528ed6cbfb9": {
-      "at": 1798396362,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Van der Sar se maravilla con la Patagonia",
-        "caption": "El exarquero de la selección de Países Bajos y Manchester United, Edwin van der Sar, recorrió la Patagonia argentina después de la despedida de Carlos Tevez. Van der Sar realizó excursiones de trekking y escalada en el Glaciar Perito Moreno y calificó a la Patagonia como \"una parte verdaderamente notable e impresionante de Argentina para explorar\". El exfutbolista compartió fotografías de su visita en sus redes sociales.",
-        "cover": "Patagonia",
-        "visual_subject": "Edwin van der Sar",
-        "personas": [
-          "Edwin van der Sar",
-          "Carlos Tevez"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "La Bombonera",
-          "El Calafate",
-          "Mendoza"
-        ]
-      }
-    },
     "00e9c94817323953595a57c5": {
       "at": 1798397240,
       "provider": "groq",
@@ -5025,6 +5002,15 @@
         ],
         "competicion": "Primeira Liga",
         "ciudad": "Lisboa"
+      }
+    },
+    "b18ad01d302187bec9f47f69": {
+      "at": 1798590356,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Matías Catalán deja Talleres y se suma a Colo Colo",
+        "caption": "El defensor chileno-argentino Matías Catalán firmó libre con Colo Colo tras cuatro años en Talleres. El jugador ya posó con la camiseta del Cacique para la próxima temporada."
       }
     }
   }
