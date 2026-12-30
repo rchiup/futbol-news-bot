@@ -91,6 +91,24 @@ def reaction_error(row, source, presented):
     return ""
 
 
+# "Bayern responde", "Paratici rompe el silencio": the reader comes for what they said or did.
+PROMISE = (r"\b(?:respond(?:e|en|io|ieron)|contest(?:a|an|o|aron)|reaccion(?:a|an|o|aron)|(?:rompe|rompen|rompio|rompieron) el silencio|"
+           r"se pronuncian?|se pronuncio|se refier(?:e|en) a|se refirio a|habl(?:a|o) (?:de|del|sobre)|"
+           r"(?:manda|mando|envia|envio|deja|dejo) (?:un |una |su )?(?:\w+ )?(?:mensaje|recado|dardo|indirecta)|aclar(?:a|o))\b(?!.{0,40} con (?:un |dos |tres )?(?:gol|goles|doblete|triplete|triunfo|victoria)\b)")
+_SAID = (r"(?:dij|dic|explic|afirm|asegur|sostuv|sostien|sosten|señal|senal|remarc|coment|respond|contest|aclar|admit|reconoc|confes|cont|revel|"
+         r"declar|manifest|consider|advirt|adviert|insist|destac|escrib|public|recalc|cree|opin|agreg|sum)\w*")
+STATEMENT = (rf"\b{_SAID}(?: [\w,]+){{0,4}} que(?: \w+){{3,}}|"
+             r"\b(?:pidio|pide|nego|niega|descarto|descarta|admitio|confirmo|confirma|propuso|reclamo|exigio|exige|cuestiono|cuestiona|"
+             r"critico|critica|rechazo|rechaza|agradecio|agradece|felicito|defendio|defiende|acuso|acusa|prometio|promete|desmintio|desmiente|"
+             r"publico|subio|compartio|posteo|escribio)(?: \w+){3,}|"
+             r'["“«][^"”»]{8,}["”»]')
+
+
+def unkept_promise(headline, caption):
+    """The cover announces an answer and the text never gives it."""
+    return bool(re.search(PROMISE, plain(headline)) and not re.search(STATEMENT, plain(caption)))
+
+
 def missing_source(row):
     kind, pattern = requirements(str(row.get("title") or ""))
     raw = plain(" ".join(str(row.get(k) or "") for k in ("title","description","article_context")))
@@ -144,6 +162,13 @@ def error(row, excerpt=None):
         if ("promedio historico" not in source or len(numbers) < 2
                 or not numbers <= {figure(n) for n in measures(source)}):
             return "missing_comparison"
+    if excerpt is None and unkept_promise(headline, caption):
+        return "missing_answer"
+    # An award that went to someone else is not an "exclusión".
+    if re.search(r"\bexclu(?:sion|id[oa]s?|ye|yen|yo|yeron)\b", plain(headline)) and not re.search(
+            r"\b(?:exclu\w*|left out|omit\w*|omission|dropped|axed|snub\w*|overlooked|not (?:included|selected|nominated)|"
+            r"fuera de|afuera de|marginad\w*|bajas?|no (?:fue |esta )?(?:convocad|citad|incluid|nominad)\w*|desafect\w*)\b", source):
+        return "unsupported_exclusion"
     if re.search(r"\b(?:que dijo|que respondio|las declaraciones de)\b", plain(title+" "+headline)):
         if not re.search(r'["“«]|\b(?:dijo que|explico que|afirmo que|aseguro que|sostuvo que|pidio|nego|descarto|admitio|confirmo|propuso|reclamo|exigio|anuncio|defendio|cuestiono|critico|rechazo)\b', presented):
             return "missing_statement"

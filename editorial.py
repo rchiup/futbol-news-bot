@@ -155,6 +155,10 @@ def clean_html(value: str) -> str:
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 
 
+# 1500 cut talkSPORT reports before the part the title announces.
+RSS_LIMIT = 3000
+
+
 def rss_detail(entry):
     """Some publishers put the full report in content:encoded."""
     summary = clean_html(entry.get("summary", ""))
@@ -162,8 +166,8 @@ def rss_detail(entry):
              if isinstance(c, dict) and isinstance(c.get("value"), str)]
     full = max(parts, key=len, default="")
     if len(full) <= len(summary):
-        return summary[:1500]
-    return (full if summary in full else summary + " " + full).strip()[:1500]
+        return summary[:RSS_LIMIT]
+    return (full if summary in full else summary + " " + full).strip()[:RSS_LIMIT]
 
 
 def normalize_title(value: str) -> str:
@@ -197,6 +201,9 @@ def category_for(title: str, sport: str = "FUTBOL") -> str:
     if sport in {"TENIS", "GOLF", "F1", "NBA"}:
         return sport
     low = title.lower()
+    # "Mbappé win awards" is not a match.
+    if re.search(r"\b(?:awards?|ballon d.or|bal[oó]n de oro|premios?|the best|gala)\b", low):
+        return "ACTUALIDAD"
     for category, words in CATEGORIES.items():
         if any(w in low for w in words):
             return category
@@ -739,6 +746,7 @@ def ai_messages(item: dict) -> list[dict]:
         "'Papelón de River: cayó 0-3 en el Monumental ante Tigre' y 'Riquelme apuntó contra el arbitraje tras la derrota de Boca' están BIEN. Son ejemplos de forma, no noticias. "
         "Nunca inventes enojo, silbidos, crisis, renuncias, reacciones de hinchas, consecuencias ni citas: si la fuente no lo dice, no existe. Si no hay conflicto real, titula con el dato más fuerte y concreto. "
         "En el caption contrasta las dos posturas documentadas o cierra con la consecuencia concreta que abre el debate. Prohibido insultar, burlarse de lesiones, muertes o tragedias, usar apodos discriminatorios, cantos racistas, xenófobos u homofóbicos, o atacar nacionalidades; en lesiones, muertes y tragedias, tono sobrio. Distingue opinión de hechos.\n"
+        "PROMESA: si el titular dice 'responde', 'habla de', 'rompe el silencio', 'aclara' o 'manda un mensaje', el texto cuenta QUÉ dijo, publicó o hizo. Si la fuente no lo trae, titula con otro hecho: 'Harry Kane se fue sin premios de los Globe Soccer'.\n"
         "PROTAGONISTA: nombra SIEMPRE con nombre y apellido a la persona o club central en titular y caption. Prohibido 'Ex Xeneize', 'un exjugador', 'el delantero' o 'el DT' sin su nombre. Si comparas cifras, que sean coherentes: nadie supera a otro con la misma cifra. "
         "Si la fuente da solo el cargo ('el entrenador del City', 'Liverpool boss'), NO completes el nombre de memoria: los técnicos cambian y tu memoria está vieja. En ese caso el protagonista es el club: 'Manchester City evalúa cambiar de arquero'.\n"
         "QUIÉN ES: si la noticia trata de un jugador (fichaje, venta, lesión, renuncia) y el título lo esconde ('un finalista', 'un refuerzo', 'un jugador'), "
@@ -892,8 +900,9 @@ def validate_llm_copy(result: dict, item: dict) -> dict:
         raise ValueError("Filler phrasing")
     if score_error({**item, "headline": headline, "caption": caption}) in {"draw_described_as_win_or_loss", "unequal_score_described_as_draw"}:
         raise ValueError("Contradictory match result")
-    if certainty_error({**item,"headline":headline,"caption":caption}):
-        raise ValueError("Headline overstates or misdates source facts")
+    doubt = certainty_error({**item, "headline": headline, "caption": caption, "visual_entities": entities(item, result)})
+    if doubt:
+        raise ValueError(doubt if doubt in {"wrong_decider", "sale_against_source"} else "Headline overstates or misdates source facts")
     checked = {**item, "headline": headline, "caption": caption, "visual_subject": result.get("visual_subject"),
                "visual_entities": entities(item, result)}
     issue = copy_error(checked)
