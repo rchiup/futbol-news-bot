@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 14,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         1597,
         1695,
@@ -115,11 +115,11 @@
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798622787
+      "blocked_until_utc": 1798623225
     },
     "openrouter": {
-      "attempts": 27,
-      "success": 7,
+      "attempts": 28,
+      "success": 8,
       "failures": 6,
       "latencies_ms": [
         134180,
@@ -128,7 +128,8 @@
         677358,
         444808,
         28020,
-        21011
+        21011,
+        53892
       ],
       "quality": [
         100,
@@ -137,18 +138,18 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -187,10 +188,11 @@
         "err",
         "rej",
         "ok",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798622787
+      "consecutive_errors": 2,
+      "open_until_utc": 1798623225
     },
     "gemini": {
       "recent": [
@@ -286,7 +288,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -325,9 +326,10 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -380,25 +382,6 @@
     }
   },
   "cache": {
-    "5ababa9f4faa0441889c5ca5": {
-      "at": 1798417351,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Almada iguala su marca europea con seis goles en River",
-        "caption": "Almada, campeón del mundo, anotó seis goles en sus primeros cuatro meses con River, cifra igual a la que marcó en un año y medio en Francia y España. Lo logró en 41 partidos menos, lo que subraya su explosiva adaptación al fútbol argentino.",
-        "cover": "Seis goles",
-        "visual_subject": "Almada",
-        "personas": [
-          "Almada"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "797a7e584073c8c324aebf74": {
       "at": 1798417353,
       "provider": "gemini",
@@ -4967,6 +4950,37 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "6cc7722804fb693c68849d8f": {
+      "at": 1798623039,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Liverpool mantiene a Rio Ngumoha, Bayern busca Rashford",
+        "caption": "El jugador Rio Ngumoha sigue en el equipo de Liverpool, aunque Bayern Munich lo desea. Según Florian Plettenberg, Bayern tiene una oferta formal que fue rechazada en verano. Hasta ahora no hay acuerdo verbal; si Rio firma un nuevo contrato, el trato con Liverpool cae. El entrenador Pochettino considera a Marcus Rashford como refuerzo inmediato si está en forma.",
+        "cover": "Rio Ngumoha",
+        "visual_subject": "Rio Ngumoha",
+        "personas": [
+          "Florian Plettenberg",
+          "Vincent Kompany",
+          "Andoni Iraola",
+          "Marcus Rashford",
+          "Joshua Zirkzee",
+          "Rio Ngumoha"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Bayern Munich",
+          "Manchester United",
+          "Sunderland"
+        ],
+        "competicion": "Premier League",
+        "ciudad": [
+          "Liverpool",
+          "Munich",
+          "Manchester"
+        ]
       }
     }
   }
