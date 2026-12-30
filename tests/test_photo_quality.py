@@ -76,8 +76,9 @@ class QualityTests(unittest.TestCase):
                 self.assertEqual(bank.find_entity_photo("C E", "person", qid="Q1")["taken"], 2025)
 
     def test_photo_in_another_clubs_shirt_goes_last(self):
-        chelsea = photo("Enzo Maresca", "Enzo maresca chelsea gent 2024.jpg", taken=2024)
-        plain = photo("Enzo Maresca", "Enzo Maresca 2024.jpg", taken=2024, width=700, height=900)
+        teams = [{"names": ["chelsea"], "role": "coach", "from": "2024-07", "to": "2026-01", "national": False}]
+        chelsea = photo("Enzo Maresca", "Enzo maresca chelsea gent 2024.jpg", taken=2024, teams=teams)
+        plain = photo("Enzo Maresca", "Enzo Maresca 2024.jpg", taken=2024, teams=teams, width=700, height=900)
         info = {**chelsea, "alternatives": [plain]}
         for n in range(6):
             item = {"id": str(n), "title": "Enzo Maresca duda de sumar refuerzos para el Manchester City"}

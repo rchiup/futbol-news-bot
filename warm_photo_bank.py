@@ -123,7 +123,7 @@ def warm_one_league(bank, deadline):
     CURSOR.parent.mkdir(parents=True,exist_ok=True)
     CURSOR.write_text(json.dumps(cursor,indent=2)+"\n")
 
-def upgrade_old_entries(bank, limit=40, budget_seconds=300):
+def upgrade_old_entries(bank, limit=80, budget_seconds=600):
     """People saved before the wider search keep one old photo: look again, a few per run."""
     deadline = time.monotonic() + budget_seconds
     pending = [k for k, v in bank.items() if k.startswith("person:") and v.get("search_version") != SEARCH_VERSION]
@@ -208,7 +208,7 @@ def main():
 
 
 def warm(bank):
-    warm_rosters(bank, budget_seconds=600)
+    warm_rosters(bank, budget_seconds=300)
     upgrade_old_entries(bank)
     queue=json.loads(Path("data/queue.json").read_text())
     from quality_gate import photo_safe

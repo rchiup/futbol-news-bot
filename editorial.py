@@ -32,7 +32,8 @@ import portraits
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
-from photo_bank import entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
+from shirts import suits
+from photo_bank import known_teams, entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
 import narrative
@@ -1042,7 +1043,8 @@ def missing_promised_media(item):
 
 def usable_photo(info, item):
     return (reusable_rights(info) and photo_safe(info, item)
-            and (club_photo_fits(info, item) if info.get("entity_kind") == "club" else good_enough(info)))
+            and (club_photo_fits(info, item) if info.get("entity_kind") == "club"
+                 else good_enough(info) and suits(info, item, known_teams(info)) is not None))
 
 
 def wait_for_photo(item, throttled, limit=3):

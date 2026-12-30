@@ -13,6 +13,7 @@ from PIL import Image
 
 import editorial
 import photo_bank
+from shirts import suits
 
 OUT = Path("data/photo_diagnostics.json")
 PREVIEWS = Path("output/photo-proof")
@@ -81,6 +82,7 @@ def main():
             row["after"] = describe(item.get("portrait_info")) if item.get("photo_used") else None
             if row["after"]:
                 with_photo.add(item["id"])
+            row["shirt"] = suits(item["portrait_info"], item, photo_bank.known_teams(item["portrait_info"])) if item.get("photo_used") else None
             row["quality"] = photo_bank.quality(item["portrait_info"]) if item.get("photo_used") else None
         except Exception as exc:
             row["error"] = f"{type(exc).__name__}: {str(exc)[:120]}"

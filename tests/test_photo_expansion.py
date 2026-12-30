@@ -23,7 +23,7 @@ class PhotoExpansionTests(unittest.TestCase):
         for i in range(7):
             bank.remember(b,dict(self.photo,file_page=self.photo["file_page"]+str(i),image_url=self.photo["image_url"]+str(i)))
         choices=list(bank.cached_options(self.row,b))
-        self.assertEqual(len(choices),4)
+        self.assertEqual(len(choices),6)
         self.assertEqual(choices,list(bank.cached_options(self.row,b)))
         self.assertEqual([],list(bank.cached_options(dict(self.row,title="Cristiano Ronaldo gana"),b)))
 
