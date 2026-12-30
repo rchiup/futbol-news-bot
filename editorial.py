@@ -1583,7 +1583,10 @@ def run(reference: datetime | None = None, session=None) -> dict:
         if video_enabled:
             from youtube_recovery import reconcile
             reconcile(queue, reference, approval_synced, lambda: save_queue(queue))
-        due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference, daily_cap=5) if p == "tiktok" else delivery_scheduler.due(queue,p,reference, int(os.getenv("YOUTUBE_GAP_MINUTES", "240")) if p == "youtube" else int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
+        import youtube_clock
+        shorts_clock = youtube_clock.clock(list(youtube_clock.observations(
+            learning.read(ROOT / "data/metrics.json", {}), reference).values()))
+        due_platforms=[p for p in delivery_scheduler.PLATFORMS if video_enabled and (delivery_scheduler.tiktok_due(queue, reference, daily_cap=5) if p == "tiktok" else youtube_clock.due(queue, reference, shorts_clock, int(os.getenv("YOUTUBE_GAP_MINUTES", "240"))) if p == "youtube" else delivery_scheduler.due(queue,p,reference, int(os.getenv("SHORT_GAP_MINUTES", "60")))) and ((p=="youtube" and direct_enabled and publish_cooldowns.available("youtube_direct")) or publish_cooldowns.available("zernio") or publish_cooldowns.available("buffer"))]
         direct_youtube_ready = direct_enabled and publish_cooldowns.available("youtube_direct")
         if not direct_youtube_ready and not publish_cooldowns.available("youtube_capacity", reference) and "youtube" in due_platforms:
             due_platforms.remove("youtube")
