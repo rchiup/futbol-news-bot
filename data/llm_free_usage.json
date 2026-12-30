@@ -2,9 +2,9 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 15,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         5528,
         8534,
@@ -41,7 +41,7 @@
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798592360
+      "blocked_until_utc": 1798594092
     },
     "gemini": {
       "attempts": 20,
@@ -78,27 +78,27 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 4,
-      "success": 1,
-      "failures": 2,
+      "attempts": 6,
+      "success": 2,
+      "failures": 3,
       "latencies_ms": [
-        1597
+        1597,
+        1695
       ],
       "quality": [
+        100,
         100
       ],
       "rejections": 1,
       "last_error": "http_429",
-      "blocked_until_utc": 1798592945
+      "blocked_until_utc": 1798593952
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "err",
-        "ok",
         "ok",
         "err",
         "rej",
@@ -134,11 +134,13 @@
         "err",
         "err",
         "rej",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798592945
+      "open_until_utc": 1798593952
     },
     "gemini": {
       "recent": [
@@ -188,7 +190,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -225,12 +226,13 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798592360
+      "consecutive_errors": 4,
+      "open_until_utc": 1798594092
     },
     "openrouter": {
       "recent": [
@@ -328,31 +330,6 @@
     }
   },
   "cache": {
-    "9cb2fafa313d4a307f86e164": {
-      "at": 1798400016,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Gabriel Heinze arenga a los jugadores del Arsenal en español",
-        "caption": "Gabriel Heinze motivó al plantel del Arsenal en su idioma natal antes del duelo frente al Crystal Palace por la Premier League. El argentino integra actualmente el cuerpo técnico encabezado por Mikel Arteta en el equipo londinense.",
-        "cover": "Heinze arenga Arsenal",
-        "visual_subject": "Gabriel Heinze",
-        "personas": [
-          "Gabriel Heinze",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "94730a8c6e02e56e0f8aee3e": {
       "at": 1798401810,
       "provider": "cloudflare",
@@ -5016,6 +4993,31 @@
         ],
         "competicion": null,
         "ciudad": "Búzios"
+      }
+    },
+    "3e4a97d0ef74943c11a12d53": {
+      "at": 1798593091,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Draymond Green abandona a Curry y se va a Wizards",
+        "caption": "Draymond Green anunció su traspaso a los Washington Wizards, dejando a Stephen Curry sin su compañero defensivo en Golden State Warriors. La salida del interior que marcaba la defensa del equipo rompe la última pieza del “big three” que había impulsado los cuatro títulos entre 2015 y 2022.",
+        "cover": "Abandona a Curry",
+        "visual_subject": "Draymond Green",
+        "personas": [
+          "Draymond Green",
+          "Stephen Curry"
+        ],
+        "clubes": [
+          "Golden State Warriors",
+          "Washington Wizards"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "Washington"
+        ]
       }
     }
   }
