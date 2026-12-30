@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 42,
-      "success": 16,
+      "attempts": 43,
+      "success": 17,
       "failures": 15,
       "latencies_ms": [
         1597,
@@ -97,7 +97,8 @@
         1723,
         1023,
         2203,
-        2183
+        2183,
+        772
       ],
       "quality": [
         100,
@@ -115,7 +116,8 @@
         85,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 11,
       "last_error": "http_429",
@@ -154,11 +156,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -197,10 +198,11 @@
         "ok",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798627803
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -390,23 +392,6 @@
     }
   },
   "cache": {
-    "a4aa2c2e694a16683e666fca": {
-      "at": 1798437299,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "giro": [
-          70,
-          60,
-          80,
-          80,
-          80,
-          70,
-          60,
-          70
-        ]
-      }
-    },
     "e40319b760295d10bf0aea69": {
       "at": 1798440486,
       "provider": "cloudflare",
@@ -4954,6 +4939,15 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c9c24c193b1c9d3562dd3afd": {
+      "at": 1798627817,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United permite salida de Amad Diallo y PSG se interesa",
+        "caption": "Manchester United permitirá que el extremo Amad Diallo salga en el mercado de enero y el PSG ha intensificado su interés. Según Transfer Talk, el club inglés no cerró una oferta, pero el parisino estaría negociando su fichaje."
       }
     }
   }
