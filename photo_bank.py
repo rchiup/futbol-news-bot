@@ -228,6 +228,8 @@ def quality(photo):
     points += 3 if age <= 1 else 2 if age <= 3 else 1 if age <= 6 else 0 if age <= 9 else -3  # Coaches in their playing days.
     if (photo.get("width") or 0) > 1.3 * (photo.get("height") or 1) and size is not None:
         points -= 1
+    if size is not None and (photo.get("height") or 0) > 2.2 * (photo.get("width") or 1):
+        points -= 2  # A full-body strip: the card would cut off the head.
     if re.search(r"\b(?:with|con)\b", filename, re.I):
         points -= 2
     return points

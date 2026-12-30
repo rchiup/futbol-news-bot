@@ -15,6 +15,12 @@ def photo(name, filename, **extra):
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/" + filename.replace(" ", "_"), **extra}
 
 
+class ShapeTests(unittest.TestCase):
+    def test_full_body_strip_loses_to_a_portrait(self):
+        strip = photo("Viktor Gyokeres", "a.jpg", taken=2025, width=658, height=2607)
+        self.assertLess(bank.quality(strip), bank.quality({**strip, "width": 1138, "height": 1818}))
+
+
 class HeadlinePeopleTests(unittest.TestCase):
     def test_full_name_in_headline_with_surname_in_source(self):
         item = {"title": "En qué anda Tagliafico mientras River negocia", "headline": "River busca a Nicolás Tagliafico"}

@@ -107,7 +107,7 @@ def worn(photo, teams):
 
 
 def suits(photo, item, teams=None):
-    """How well the shirt fits the story: 3 right one, 1 no known shirt, 0 last resort, -1 national side in club news.
+    """How well the shirt fits the story: 3 right one, 1 no known shirt, 0 last resort (national side in club news, a past club).
     None when it shows a club the story is not about."""
     if item.get("sport", "FUTBOL") != "FUTBOL" or photo.get("entity_kind") == "club":
         return 1
@@ -128,7 +128,7 @@ def suits(photo, item, teams=None):
     if item.get("category") == "SELECCIONES" or (_is_national(headline) and not in_story):
         return 3 if kind == "national" else 0 if shirt & current else None
     if kind == "national":
-        return -1
+        return 0
     if shirt & current and (transfer or shirt & in_story or not (in_story or mentioned)):
         return 3
     if shirt & in_story and not current & in_story:

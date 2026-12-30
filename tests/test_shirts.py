@@ -30,7 +30,7 @@ NATIONAL_NEWS = {"id": "1", "category": "SELECCIONES", "title": "Morgan Rogers, 
 class ShirtTests(unittest.TestCase):
     def test_club_news_wants_the_current_club(self):
         self.assertEqual(shirts.suits(CHELSEA, CLUB_NEWS), 3)
-        self.assertEqual(shirts.suits(ENGLAND, CLUB_NEWS), -1)
+        self.assertEqual(shirts.suits(ENGLAND, CLUB_NEWS), 0)
         self.assertIsNone(shirts.suits(VILLA, CLUB_NEWS))
 
     def test_national_news_wants_the_national_side(self):
