@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 59,
-      "success": 20,
-      "failures": 24,
+      "attempts": 61,
+      "success": 21,
+      "failures": 25,
       "latencies_ms": [
         1597,
         1695,
@@ -121,7 +121,8 @@
         772,
         1201,
         2083,
-        1993
+        1993,
+        1857
       ],
       "quality": [
         100,
@@ -143,11 +144,12 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 15,
       "last_error": "http_429",
-      "blocked_until_utc": 1798641824
+      "blocked_until_utc": 1798642219
     },
     "openrouter": {
       "attempts": 40,
@@ -182,12 +184,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -225,10 +225,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798641824
+      "consecutive_errors": 1,
+      "open_until_utc": 1798642219
     },
     "gemini": {
       "recent": [
@@ -418,27 +420,6 @@
     }
   },
   "cache": {
-    "ea0a2ee369cc839927f5c736": {
-      "at": 1798457768,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Paratici rompe el silencio y aclara futuro de Mastantuono",
-        "caption": "Fabio Paratici, director deportivo de la Fiorentina, rompió el silencio sobre el argentino Mastantuono. En medio de los rumores de una posible interrupción del préstamo al Real Madrid, el dirigente abordó la situación sin dar una decisión definitiva.",
-        "cover": "Silencio roto",
-        "visual_subject": "Fabio Paratici",
-        "personas": [
-          "Fabio Paratici",
-          "Mastantuono"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a79f680e0343b0980039baaf": {
       "at": 1798459430,
       "provider": "cloudflare",
@@ -4959,6 +4940,30 @@
         "competicion": [],
         "ciudad": [
           "Monterrey"
+        ]
+      }
+    },
+    "8370ba68a9f0a3b4bf268293": {
+      "at": 1798641847,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ricardo Parola advierte a River y exige sede cercana",
+        "caption": "Ricardo Parola, técnico de Sol de América, advirtió a River Plate antes del choque por los 32avos de la Copa Argentina y solicitó que el partido se juegue en una sede cercana. Parola destacó que su plantel cuenta con varios jugadores locales y que la proximidad del estadio sería clave para su rendimiento.",
+        "cover": "Advierte a River",
+        "visual_subject": "Ricardo Parola",
+        "personas": [
+          "Ricardo Parola"
+        ],
+        "clubes": [
+          "Sol de América",
+          "River Plate"
+        ],
+        "competicion": [
+          "Copa Argentina"
+        ],
+        "ciudad": [
+          "Formosa"
         ]
       }
     }
