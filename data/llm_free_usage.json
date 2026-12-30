@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 18,
-      "success": 6,
+      "attempts": 21,
+      "success": 9,
       "failures": 7,
       "latencies_ms": [
         1597,
@@ -87,7 +87,10 @@
         1750,
         902,
         937,
-        1740
+        1740,
+        1058,
+        1051,
+        1003
       ],
       "quality": [
         100,
@@ -95,7 +98,10 @@
         100,
         100,
         100,
-        100
+        100,
+        100,
+        70,
+        70
       ],
       "rejections": 5,
       "last_error": "content_rejected",
@@ -129,9 +135,6 @@
         "err",
         "ok",
         "err",
-        "err",
-        "ok",
-        "err",
         "ok",
         "err",
         "ok",
@@ -163,6 +166,9 @@
         "err",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -358,70 +364,6 @@
     }
   },
   "cache": {
-    "e6af9d3fdf7fb8049654331d": {
-      "at": 1798406770,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United gana a Nottingham Forest y sigue con miedo a descenso",
-        "caption": "Manchester United venció a Nottingham Forest con una victoria contundente. Sin embargo, según ESPN, el equipo sigue temiendo el descenso.",
-        "cover": "Gran victoria",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "489dcab943edfa034a5452e3": {
-      "at": 1798407319,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Joao Pedro hunde a Coventry con hat-trick y deja a Chelsea 3-1",
-        "caption": "Joao Pedro anotó tres goles y le dio la victoria a Chelsea ante Coventry (3-1). Con los tres puntos, Chelsea se acerca al grupo de los cuatro primeros de la Premier.",
-        "cover": "Hat-trick 3-1",
-        "visual_subject": "Joao Pedro",
-        "personas": [
-          "Joao Pedro"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Coventry"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Coventry"
-        ]
-      }
-    },
-    "53a57aac821463285d486350": {
-      "at": 1798407470,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Disasi empató para el Crystal Palace y Arsenal quedó a cuatro puntos",
-        "caption": "Disasi marcó de cabeza para el Crystal Palace y el Arsenal empató en Selhurst Park. Según BBC Sport, el empate dejó al Arsenal con una ventaja de cuatro puntos en la Premier League.",
-        "cover": "Cuatro puntos",
-        "visual_subject": "Disasi",
-        "personas": [
-          "Disasi"
-        ],
-        "clubes": [
-          "Crystal Palace",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "921d7fc0538ee01f81abddea": {
       "at": 1798408540,
       "provider": "gemini",
@@ -4973,6 +4915,69 @@
         "competicion": [],
         "ciudad": [
           "Pilar"
+        ]
+      }
+    },
+    "782dcef99c7a31ff499e61c7": {
+      "at": 1798610206,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rayan Cherki podría abandonar el Manchester City",
+        "caption": "Rayan Cherki está vinculado a una posible salida del Manchester City. Según Transfer Talk, el delantero francés evaluaría ofertas, aunque aún no se ha confirmado ningún acuerdo.",
+        "cover": "Cherki salida",
+        "visual_subject": "Rayan Cherki",
+        "personas": [
+          "Rayan Cherki"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4fa2e991da88138ae0718710": {
+      "at": 1798610210,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          80,
+          30,
+          75,
+          70,
+          85,
+          60,
+          55
+        ],
+        "titular": [
+          40,
+          55,
+          20,
+          65,
+          45,
+          80,
+          30,
+          40
+        ]
+      }
+    },
+    "a5d1ba73360f89fe045a60ab": {
+      "at": 1798610211,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "giro": [
+          70,
+          75,
+          30,
+          80,
+          78,
+          85,
+          40,
+          60
         ]
       }
     }
