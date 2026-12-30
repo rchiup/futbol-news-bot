@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 67,
-      "success": 22,
-      "failures": 28,
+      "attempts": 69,
+      "success": 23,
+      "failures": 29,
       "latencies_ms": [
         1597,
         1695,
@@ -123,7 +123,8 @@
         2083,
         1993,
         1857,
-        1491
+        1491,
+        1732
       ],
       "quality": [
         100,
@@ -147,11 +148,12 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 17,
       "last_error": "http_429",
-      "blocked_until_utc": 1798647453
+      "blocked_until_utc": 1798649308
     },
     "openrouter": {
       "attempts": 40,
@@ -192,8 +194,6 @@
       "recent": [
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "ok",
         "err",
@@ -227,12 +227,14 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798647453
+      "open_until_utc": 1798649308
     },
     "gemini": {
       "recent": [
@@ -422,37 +424,6 @@
     }
   },
   "cache": {
-    "2f75f5e002deec5ac3f0fd18": {
-      "at": 1798459776,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "McNulty evalúa a los equipos de Premier League",
-        "caption": "Phil McNulty, jefe de escritores de fútbol de BBC Sport, da su veredicto sobre cada equipo de la Premier League hasta el momento. Arsenal lidera la tabla, pero ha mostrado vulnerabilidad en la defensa. Mikel Arteta y Enzo Maresca de Manchester City luchan por el título.",
-        "cover": "Premier League",
-        "visual_subject": "Phil McNulty",
-        "personas": [
-          "Phil McNulty",
-          "Mikel Arteta",
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Manchester United",
-          "Brighton",
-          "Hull City",
-          "Aston Villa",
-          "Bournemouth",
-          "Tottenham Hotspur",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "43880e9c5a8c8518068df8cd": {
       "at": 1798460362,
       "provider": "gemini",
@@ -4966,6 +4937,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "8e5dd9443cb67464b13deafe": {
+      "at": 1798647560,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Franco Colapinto admite tensión con Pierre Gasly tras choque en Bakú",
+        "caption": "Franco Colapinto confirmó que el choque con su compañero Pierre Gasly en el Gran Premio de Bakú dejó fuera de pista al francés y generó críticas a Alpine. El argentino explicó que el incidente tensó su relación y que, pese al polémico momento, logró recuperarse con buenos resultados en Miami, Canadá y Madrid.",
+        "cover": "Choque Bakú",
+        "visual_subject": "Franco Colapinto",
+        "personas": [
+          "Franco Colapinto",
+          "Pierre Gasly",
+          "Flavio Briatore"
+        ],
+        "clubes": [
+          "Alpine"
+        ],
+        "competicion": "Fórmula 1",
+        "ciudad": [
+          "Bakú"
+        ]
       }
     }
   }
