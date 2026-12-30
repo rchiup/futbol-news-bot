@@ -208,8 +208,8 @@ def _cinematic_shade(canvas):
     mask = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
     overlay = ImageDraw.Draw(mask, "RGBA")
     for y in range(HEIGHT):
-        if y < 210:
-            opacity = int(135 * (1-y/210))
+        if y < 260:
+            opacity = int(185 * (1-y/260))
         elif y < 540:
             opacity = 0
         else:
