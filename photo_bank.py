@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 from datetime import datetime, timezone
 from quality_gate import photo_safe
-from portraits import normalize, photo_from_page, photo_year, NOT_A_PERSON, _get_json, _check_commons_file, WIKIDATA_API, COMMONS_API, reusable_rights
+from portraits import normalize, page_context, photo_from_page, photo_year, NOT_A_PERSON, _get_json, _check_commons_file, WIKIDATA_API, COMMONS_API, reusable_rights
 import requests
 
 BANK = Path(__file__).parent / "data/photo_bank.json"
@@ -16,12 +16,37 @@ def mentioned(name, story):
     key = normalize(name)
     return bool(key and len(key) >= 4 and re.search(r"(?<!\w)" + re.escape(key) + r"(?!\w)", normalize(story)))
 
-SEARCH_VERSION = 2  # Bump to make the warm-up look again for better photos.
+SEARCH_VERSION = 3  # Bump to make the warm-up look again for better photos.
 MIN_USABLE = 520  # Pixels of height left after a 4:5 crop; below this the face is mush.
 NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
     r"statue|bust|mural|graffiti|painting|drawing|cartoon|caricature|poster|wax|stamp|plaque|jersey|shirt|kit|"
     r"boots|museum|trophy cabinet|uniforms?|locker|potm|fifa ?\d\d|ea ?fc|card|el equipo|squad|lineup|once inicial)\b")
+NOT_THIS_PERSON = re.compile(
+    r"\b(?:actor|actriz|actress|singer|cantante|musician|politician|politico|writer|escritor|painter|priest|bishop|"
+    r"monsignore|monsenor|mugshot|sculptures?|statues?|murals?|graffiti|paintings?|geograph org uk|dpla|infobox)\b")
+SPORT_EVIDENCE = re.compile(
+    r"\b(?:foot ?ball\w*|futbol\w*|futebol\w*|soccer|fu(?:ss|b)?ball\w*|calci\w+|voetbal\w*|fifa|uefa|conmebol|afa|fc|cf|"
+    r"premier league|la liga|bundesliga|serie a|ligue 1|copa|world cup|goalkeepers?|midfielders?|defenders?|strikers?|"
+    r"basketball|baloncesto|nba|tennis|formula (?:1|one)|grand prix|golf\w*|cycl\w+)\b")
+# Published or stored before searches checked who is in the picture.
+WRONG_PERSON_FILES = {normalize(f) for f in (
+    "Matías Catalán (actor).jpg", "Alexis Sánchez Miño.jpg", "Monsignore Axel Werner.jpg",
+    "Castelldefels 23 24 jul. 2016 (Imatge © Carlos Bianchi) (28501104076).jpg", "Carlos Bianchi Lutti - El Gráfico 683.jpg",
+    "Claudio Echeverri in 2017 vs Juventus.png", "Ballochruin Road Bridge over Endrick Water - geograph.org.uk - 8070339.jpg",
+    "Endrick Water Beach - geograph.org.uk - 8070323.jpg", "Columnas de hierro del mercado Fermín López.jpg",
+    "Estructura metálica del mercado Fermín López, una de las primeras de su tipo en bolivia.jpg",
+    "Francisco varela-martinez montañes.JPG", "Busto Jorge Maldonado Renella.jpg",
+    "1872, Historia de los voluntarios cubanos, Julián Álvarez.jpg", "Estádio João Cardoso - CD Tondela .jpg",
+    "João Cardoso - o homem que cedeu os terrenos ao CD Tondela para construir o seu estádio.png",
+    "Rainha Amélia com seu filho, Luís Filipe.jpg", "Walter Samuel Bartussek.jpg", "Sérgio Moreira e Antônio William Saliba.jpg",
+    "Roman gonzalez.jpg", "Roman gonzalez 2.jpg", "Roman gonzalez beso.jpg", "João Brasio no Leilão do Neymar 2026 3.jpg",
+    "Mikhail Degtyarev Diego Maradona.jpg", "El Grande Maradona, Beograd, Dorćol, 2020.jpg", "Mbappe Messi Neymar (cropped).jpg",
+    "Thierry Henry’s iconic knee slide.jpg", "Marcus Rashford restored - geograph.org.uk - 7085452.jpg")}
+WRONG_PERSON_STARTS = tuple(normalize(f) for f in (
+    "San José con el Niño, de Francisco Varela", "Sacrificio de la hija de Jefté", "Girolamo Donnini Sacrificio",
+    "Retrato da Princesa Helena", "Catarina Portas e Luís Filipe", "(Iowa) Walter, Samuel W", "DAVIDSON, Walter Samuel",
+    "The Rebel Bear, Marcus Rashford", "Cavern Club stage"))
 TWO_PEOPLE = re.compile(r"\b(?:and|y|und|et)\b|&")
 CAPITAL = r"[A-ZÁÉÍÓÚÜÑÇÖØŠŽ][\w'’\-]+"
 FULL_NAME = re.compile(CAPITAL + r"(?: (?:de|del|da|di|van|von|der|den|la|el|al|dos|mac))?(?: " + CAPITAL + r"){1,2}")
@@ -119,9 +144,25 @@ def usable_height(photo):
     return min(1350, height, int(width / .8)) if width and height else None
 
 
+def shows_someone_else(filename):
+    name = normalize(filename)
+    return name in WRONG_PERSON_FILES or name.startswith(WRONG_PERSON_STARTS) or bool(NOT_THIS_PERSON.search(name))
+
+
+def is_this_athlete(page, name, category=""):
+    """A matching title is not an identity: an actor may share the player's full name."""
+    categories, description = page_context(page)
+    story = " ".join((normalize(page.get("title", "")), categories, description))
+    if NOT_THIS_PERSON.search(story) or not SPORT_EVIDENCE.search(story):
+        return False
+    return any(mentioned(category or name, c) for c in categories.split("|"))
+
+
 def good_enough(photo):
     size = usable_height(photo)
     filename = str(photo.get("commons_filename") or "")
+    if photo.get("unverified") or shows_someone_else(filename):
+        return False
     year = photo.get("taken") or photo_year(filename)
     if year and datetime.now(timezone.utc).year - year > 15:
         return False  # A coach shown as the player he was decades ago.
@@ -154,7 +195,7 @@ def visual_rank(photo, context=()):
     return (quality(photo) + match, usable_height(photo), min(width / height / .8, height / width * .8))
 
 
-def commons_photos(name, qid, session=requests):
+def commons_photos(name, qid, session=requests, category=""):
     """Newest Commons photos tagged with, or titled after, this exact person."""
     surname = normalize(name).split()[-1]
     photos = {}
@@ -168,6 +209,8 @@ def commons_photos(name, qid, session=requests):
             # Tagged photos may show several players, so the title must name this one.
             wanted = name if search.startswith("intitle") else surname
             if filename in photos or not mentioned(wanted, filename):
+                continue
+            if search.startswith("intitle") and not is_this_athlete(page, name, category):
                 continue
             photo = photo_from_page(name, qid, filename, page)
             if photo and good_enough(photo):
@@ -192,13 +235,14 @@ def find_entity_photo(name, kind, session=requests, context=(), qid=None):
     files=[v for v in values(claims,"P18") if isinstance(v,str)]
     if kind=="person":
         cats=[v for v in values(claims,"P373") if isinstance(v,str)]
+        category = cats[0] if cats else ""
         if cats:
             data=_get_json(session,COMMONS_API,{"action":"query","list":"categorymembers","cmtitle":"Category:"+cats[0],"cmtype":"file","cmlimit":12})
             files += [r["title"][5:] for r in data.get("query",{}).get("categorymembers",[]) if r.get("title","").startswith("File:") and mentioned(name,r["title"])]
     candidates=[]
     if kind=="person":
         try:
-            candidates=commons_photos(name,qid,session)
+            candidates=commons_photos(name,qid,session,category)
         except (requests.RequestException,ValueError) as exc:
             print(f"[PHOTO] Commons search unavailable: {type(exc).__name__} {str(exc)[:80]}")
         print(f"[PHOTO] Commons search: {name}, {len(candidates)} usable")
@@ -207,6 +251,10 @@ def find_entity_photo(name, kind, session=requests, context=(), qid=None):
         photo=_check_commons_file(name,image_qid,filename,session)
         if photo and (kind=="club" or good_enough(photo)):
             candidates.append(photo)
+    if kind=="person":
+        born=[int(m[1]) for v in values(claims,"P569") if isinstance(v,dict) and (m:=re.match(r"\+(\d{4})",str(v.get("time",""))))]
+        # Echeverri's only free photo showed him at eleven.
+        candidates=[p for p in candidates if not (born and p.get("taken") and p["taken"] < min(born)+17)]
     if not candidates:
         return None
     candidates.sort(key=lambda p:visual_rank(p, context), reverse=True)
