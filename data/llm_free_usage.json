@@ -2,41 +2,52 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 12,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         5528,
         8534,
-        6683
+        6683,
+        4533,
+        7328,
+        4093,
+        3884
       ],
       "quality": [
         100,
         100,
-        60
-      ],
-      "rejections": 2,
-      "last_error": "content_rejected"
-    },
-    "gemini": {
-      "attempts": 4,
-      "success": 3,
-      "failures": 0,
-      "latencies_ms": [
-        944,
-        984,
-        785
-      ],
-      "quality": [
+        60,
+        100,
         100,
         100,
         100
       ],
-      "rejections": 1,
+      "rejections": 5,
       "last_error": "content_rejected"
+    },
+    "gemini": {
+      "attempts": 7,
+      "success": 4,
+      "failures": 1,
+      "latencies_ms": [
+        944,
+        984,
+        785,
+        1007
+      ],
+      "quality": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "rejections": 2,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -86,9 +97,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -125,20 +133,16 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "err",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -171,7 +175,14 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -272,142 +283,6 @@
     }
   },
   "cache": {
-    "0eb3f9129fe647e8211f50c7": {
-      "at": 1798377794,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal muestra interés genuino en Andrey Fernandes",
-        "caption": "Arsenal muestra interés genuino en el delantero brasileño Andrey Fernandes, según reportes. El club inglés está en una especie de guerra con Atletico Madrid por el jugador de Vasco da Gama. Fernandes tiene un contrato hasta 2030 con una cláusula de rescisión de 60 millones de euros.",
-        "cover": "Interés en Fernandes",
-        "visual_subject": "Andrey Fernandes",
-        "personas": [
-          "Andrey Fernandes"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Vasco da Gama",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Rio de Janeiro"
-        ]
-      }
-    },
-    "73930966aacd89960f812c45": {
-      "at": 1798381753,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal busca ampliar su ventaja ante un Crystal Palace diezmado",
-        "caption": "Arsenal visita a Crystal Palace en Selhurst Park con el objetivo de recuperar seis puntos de ventaja en la cima de la Premier League. El equipo local llega con múltiples bajas, incluyendo a Jean-Philippe Mateta por una lesión en el isquiotibial y la duda de Jorgen Strand Larsen.",
-        "cover": "Arsenal busca ventaja",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Jean-Philippe Mateta",
-          "Jorgen Strand Larsen",
-          "Eddie Nketiah",
-          "Jaydee Canvot",
-          "Jefferson Lerma",
-          "Ben Chilwell",
-          "Tyrick Mitchell",
-          "Quinten Timber",
-          "Chadi Riad",
-          "Honest Ahanor",
-          "Ismaila Sarr",
-          "Walter Benitez",
-          "Cheick Doucoure",
-          "Bukayo Saka",
-          "Mikel Arteta",
-          "Ezri Konsa",
-          "William Saliba",
-          "Eberechi Eze",
-          "Christos Tzolis"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester United",
-          "Manchester City",
-          "Sunderland",
-          "Bayern Munich"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
-    "2b28a809cf23c41307a7b525": {
-      "at": 1798382006,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Liga Profesional fija el inicio del Torneo Apertura 2027",
-        "caption": "La pelota empezará a rodar el fin de semana del 24 de enero. El Torneo Apertura será el primero en ponerse en marcha, con un nuevo formato y dos equipos nuevos: Godoy Cruz y Deportivo Madryn. La Copa Argentina podría programar un partido para días previos y ser la primera competencia de la temporada.",
-        "cover": "24 de enero",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Godoy Cruz",
-          "Deportivo Madryn",
-          "Aldosivi",
-          "Estudiantes de Río Cuarto"
-        ],
-        "competicion": [
-          "Torneo Apertura",
-          "Copa Argentina"
-        ],
-        "ciudad": []
-      }
-    },
-    "9016a69e12b33c3434927ce4": {
-      "at": 1798382982,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Kimi Antonelli se corona campeón mundial más joven de F1",
-        "caption": "Kimi Antonelli, de 20 años, ganó el título mundial de Fórmula 1 en 2026, convirtiéndose en el campeón más joven de la historia. Superó en más de tres años el récord de Sebastian Vettel, que tenía 23 cuando se alzó con la corona en 2010. Sin embargo, según otra estadística de precocidad, no es el piloto más precoz, informó Motorsport F1.",
-        "cover": "Más joven",
-        "visual_subject": "Kimi Antonelli",
-        "personas": [
-          "Kimi Antonelli"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
-    "9598a52a4fad65f9cf0a0448": {
-      "at": 1798383089,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          70,
-          65,
-          30,
-          80,
-          75,
-          85,
-          20,
-          40
-        ],
-        "titular": [
-          55,
-          50,
-          30,
-          70,
-          60,
-          80,
-          20,
-          35
-        ]
-      }
-    },
     "764d465966c6bea31bd7daf1": {
       "at": 1798383557,
       "provider": "groq",
@@ -4999,6 +4874,139 @@
         "ciudad": [
           "Dubai"
         ]
+      }
+    },
+    "562b845465a43507a8e0f810": {
+      "at": 1798589519,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rulli salva al City en empate 0-0",
+        "caption": "Rulli respondió con atajadas determinantes en su debut en la Premier League. El arquero argentino sostuvo el empate para el equipo de Enzo Maresca ante Everton.",
+        "cover": "0-0",
+        "visual_subject": "Rulli",
+        "personas": [
+          "Rulli",
+          "Gianluigi Donnarumma",
+          "Enzo Maresca"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "d188c60168b07937123b79cb": {
+      "at": 1798589527,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gerónimo Rulli brilla en su debut en la Premier League",
+        "caption": "Gerónimo Rulli hizo su debut en la Premier League con Manchester City y mantuvo el arco en cero en el empate ante Everton. El argentino realizó dos grandes atajadas y demostró su valía después de que Enzo Maresca cuestionara los errores de Gianluigi Donnarumma. Rulli jugó después de que Donnarumma fuera relegado al banco de suplentes.",
+        "cover": "Debut en Premier",
+        "visual_subject": "Gerónimo Rulli",
+        "personas": [
+          "Gerónimo Rulli",
+          "Enzo Maresca",
+          "Gianluigi Donnarumma"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton",
+          "Inter"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "c1c7d1625d99fb613a8328ba": {
+      "at": 1798589531,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Premier League se disputa el miércoles",
+        "caption": "Newcastle recibe a Nottingham Forest, mientras que Manchester United enfrenta a Sunderland y Arsenal visita a Fulham. La actividad deportiva también incluye a Chelsea, Liverpool y Aston Villa en acción.",
+        "cover": "Premier League",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Newcastle",
+          "Nottingham Forest",
+          "Manchester United",
+          "Sunderland",
+          "Fulham",
+          "Arsenal",
+          "Chelsea",
+          "Liverpool",
+          "Aston Villa",
+          "Crystal Palace",
+          "Bournemouth",
+          "Coventry",
+          "Brentford",
+          "Ipswich"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "2bc49d229653e25523102f8f": {
+      "at": 1798589536,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Golden State Warriors suma a Anthony Davis",
+        "caption": "Anthony Davis se une a Stephen Curry en Golden State Warriors. El pivote promedia 24,2 puntos y 11,3 rebotes esta temporada. A cambio, los Washington Wizards reciben a Draymond Green, Kristaps Porzingis, Moses Moody y una selección de primera ronda del Draft 2032.",
+        "cover": "Anthony Davis",
+        "visual_subject": "Anthony Davis",
+        "personas": [
+          "Anthony Davis",
+          "Stephen Curry",
+          "Draymond Green",
+          "Kristaps Porzingis",
+          "Moses Moody"
+        ],
+        "clubes": [
+          "Golden State Warriors",
+          "Washington Wizards",
+          "Los Ángeles Lakers"
+        ],
+        "competicion": [
+          "NBA"
+        ],
+        "ciudad": [
+          "San Francisco"
+        ]
+      }
+    },
+    "1f76f7676a044d3ec280bea4": {
+      "at": 1798589540,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Enzo Maresca respalda a Gerónimo Rulli tras su debut en City",
+        "caption": "Gerónimo Rulli mantuvo la valla invicta en el empate 0-0 del Manchester City frente al Everton. El entrenador Enzo Maresca destacó el rendimiento del arquero argentino y confirmó que el plantel confía en sus condiciones bajo los tres palos.",
+        "cover": "Rulli valla invicta",
+        "visual_subject": "Gerónimo Rulli",
+        "personas": [
+          "Enzo Maresca",
+          "Gerónimo Rulli"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }

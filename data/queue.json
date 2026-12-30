@@ -187478,7 +187478,7 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-29T12:27:30.701051+00:00",
-    "status": "awaiting_ai",
+    "status": "expired",
     "editor_audience_score": 0
   },
   {
@@ -187765,7 +187765,7 @@
     "sport": "FUTBOL",
     "score": 20,
     "queued_at": "2026-12-29T13:47:56.904168+00:00",
-    "status": "awaiting_ai",
+    "status": "needs_review",
     "article_checked_at": "2026-12-29T13:50:28.841757+00:00",
     "original_publication": "2026-12-29T13:39:05Z",
     "article_context": "Brighton will look to continue their winning run when they travel to the Tottenham Hotspur Stadium and go head-to-head with former manager Roberto De Zerbi.\nThe Seagulls come into this game after an impressive 4-0 victory away at Fulham, and currently sit third in the Premier League table.\nTottenham won 1-0 at home to Bournemouth in their Boxing Day game but remain eight places and 10 points behind their opponents.\nTottenham vs Brighton kicks off at 7.30pm GMT on Tuesday, December 29 at the Tottenham Hotspur Stadium.\nThe game will be shown live in the UK via Sky Sports Main Event, with coverage starting from 7pm.\nTalkSPORT will provide full match commentary.\nJames Maddison netted the winning goal against Bournemouth, but Tottenham have been carefully managing his minutes in order to prevent a recurrence of his previous injury issues.\nThe midfielder may have to settle for a place on the bench, with Lucas Bergvall potentially playing as the No.10 behind Dominic Solanke.\nOmar Marmoush was dropped for the game against the Cherries, but De Zerbi has since confirmed that the Egypt international will be back in the matchday squad.\nMykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.\nWilson Odobert and Xavi Simons both sustained anterior cruciate ligament injuries last season and are yet to return to team training.\nHaving both received four yellow cards this season, Mateus Fernandes and Micky van de Ven are one booking away from a one-match ban.\nLewis Dunk is set to miss a ninth consecutive match as he continues to recover from the hip flexor injury sustained in training at the end of November.\nLuka Vuskovic left Tottenham for Brighton in the summer transfer window and will partner fellow centre-back Pascal Struijk.\nKaoru Mitoma has stepped up his recovery from a hamstring injury by returning to first-team training, but is not yet ready to return to competitive action.\nStefanos Tzimas has been playing with the Under-21s to build his fitness following a year on the sidelines, and he is expected to be available for the first team next month.",
@@ -187777,7 +187777,8 @@
         "Roberto De Zerbi"
       ],
       "clubes": [
-        "Brighton"
+        "Brighton",
+        "Tottenham Hotspur"
       ],
       "competicion": [
         "Premier League"
@@ -187788,7 +187789,7 @@
     "llm_model": "openai/gpt-oss-120b",
     "headline": "Roberto De Zerbi podría perder contra su ex‑equipo en el Tottenham",
     "caption": "Football365 pronostica que Roberto De Zerbi, entrenador del Brighton, perderá al enfrentarse a su ex‑equipo, el Tottenham. El duelo se jugará el 29 de diciembre en el Tottenham Hotspur Stadium, donde los londinenses buscan seguir su racha tras vencer 4‑0 al Fulham.",
-    "ai_generated_at": "2026-12-29T13:47:56.904168+00:00",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
     "editor_audience_score": 0,
     "editor_ready_at": "2026-12-29T13:47:56.904168+00:00",
     "editorial_rechecked": true
@@ -189682,7 +189683,8 @@
     "original_publication": "2026-12-29T18:02:28.000Z",
     "article_context": "The relentless battle for Premier League places continues, with leaders Middlesbrough hosting mid-table Bolton. The three teams directly below them – Wolves, West Brom and Stoke – all face stragglers in Watford (A), Preston (H) and Bristol City (A) respectively.\nTwo teams in the playoff hunt meet at St Mary’s with Southampton welcoming West Ham , while Birmingham and Swansea can cement top-six positions at home to Cardiff and QPR respectively. And could Burnley finally get a home league win? The Clarets welcome relegation rivals Lincoln City to Turf Moor.",
     "context_mode": "article",
-    "editor_audience_score": 20
+    "editor_audience_score": 20,
+    "draft_retry_at": "2026-12-30T00:40:36.866368+00:00"
   },
   {
     "id": "b22720038a296ee2dcb7",
@@ -190068,10 +190070,11 @@
     "sport": "FUTBOL",
     "score": 26,
     "queued_at": "2026-12-29T20:12:08.312947+00:00",
-    "status": "awaiting_ai",
+    "status": "needs_review",
     "editor_audience_score": 20,
     "article_checked_at": "2026-12-29T20:32:25.258346+00:00",
-    "context_mode": "rss_only"
+    "context_mode": "rss_only",
+    "review_reason": "llm_copy_failed_validation"
   },
   {
     "id": "0057174ef2e1c51f969f",
@@ -190368,8 +190371,36 @@
     "sport": "NBA",
     "score": 26,
     "queued_at": "2026-12-29T21:13:31.253283+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 45
+    "status": "draft",
+    "editor_audience_score": 45,
+    "article_checked_at": "2026-12-30T00:12:11.808811+00:00",
+    "context_mode": "rss_only",
+    "visual_subject": "Anthony Davis",
+    "cover_text": "Anthony Davis",
+    "visual_entities": {
+      "personas": [
+        "Anthony Davis",
+        "Stephen Curry",
+        "Draymond Green",
+        "Kristaps Porzingis",
+        "Moses Moody"
+      ],
+      "clubes": [
+        "Golden State Warriors",
+        "Washington Wizards",
+        "Los Ángeles Lakers"
+      ],
+      "competicion": [],
+      "ciudad": [
+        "San Francisco"
+      ]
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Golden State Warriors suma a Anthony Davis",
+    "caption": "Anthony Davis se une a Stephen Curry en Golden State Warriors. El pivote promedia 24,2 puntos y 11,3 rebotes esta temporada. A cambio, los Washington Wizards reciben a Draymond Green, Kristaps Porzingis, Moses Moody y una selección de primera ronda del Draft 2032.",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
+    "editor_ready_at": "2026-12-30T00:10:36.866368+00:00"
   },
   {
     "id": "fcc65089cd4a2892a734",
@@ -190476,8 +190507,36 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-29T21:51:39.196397+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 50
+    "status": "draft",
+    "editor_audience_score": 85,
+    "article_checked_at": "2026-12-30T00:12:07.354886+00:00",
+    "context_mode": "rss_only",
+    "visual_subject": "",
+    "cover_text": "Premier League",
+    "visual_entities": {
+      "personas": [],
+      "clubes": [
+        "Newcastle",
+        "Nottingham Forest",
+        "Manchester United",
+        "Sunderland",
+        "Fulham",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool",
+        "Brentford"
+      ],
+      "competicion": [
+        "Premier League"
+      ],
+      "ciudad": []
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "La Premier League se disputa el miércoles",
+    "caption": "Newcastle recibe a Nottingham Forest, mientras que Manchester United enfrenta a Sunderland y Arsenal visita a Fulham. La actividad deportiva también incluye a Chelsea, Liverpool y Aston Villa en acción.",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
+    "editor_ready_at": "2026-12-30T00:10:36.866368+00:00"
   },
   {
     "id": "9bacc65eaa4d47298616",
@@ -190828,8 +190887,32 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-29T22:56:20.470793+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 25
+    "status": "draft",
+    "editor_audience_score": 25,
+    "article_checked_at": "2026-12-30T00:11:54.586740+00:00",
+    "context_mode": "rss_only",
+    "visual_subject": "",
+    "cover_text": "",
+    "visual_entities": {
+      "personas": [
+        "Rulli",
+        "Gianluigi Donnarumma",
+        "Enzo Maresca"
+      ],
+      "clubes": [
+        "Everton"
+      ],
+      "competicion": [
+        "Premier League"
+      ],
+      "ciudad": []
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Rulli salva al City en empate 0-0",
+    "caption": "Rulli respondió con atajadas determinantes en su debut en la Premier League. El arquero argentino sostuvo el empate para el equipo de Enzo Maresca ante Everton.",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
+    "editor_ready_at": "2026-12-30T00:10:36.866368+00:00"
   },
   {
     "id": "4124e95b6ee4a4d3b0da",
@@ -190891,8 +190974,37 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-29T23:12:01.087993+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 50
+    "status": "draft",
+    "editor_audience_score": 50,
+    "article_checked_at": "2026-12-30T00:11:59.279201+00:00",
+    "context_mode": "rss_only",
+    "visual_subject": "Gerónimo Rulli",
+    "cover_text": "Debut en Premier",
+    "visual_entities": {
+      "personas": [
+        "Gerónimo Rulli",
+        "Enzo Maresca",
+        "Gianluigi Donnarumma"
+      ],
+      "clubes": [
+        "Manchester City",
+        "Everton",
+        "Inter",
+        "Liverpool"
+      ],
+      "competicion": [
+        "Premier League"
+      ],
+      "ciudad": [
+        "Liverpool"
+      ]
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Gerónimo Rulli brilla en su debut en la Premier League",
+    "caption": "Gerónimo Rulli hizo su debut en la Premier League con Manchester City y mantuvo el arco en cero en el empate ante Everton. El argentino realizó dos grandes atajadas y demostró su valía después de que Enzo Maresca cuestionara los errores de Gianluigi Donnarumma. Rulli jugó después de que Donnarumma fuera relegado al banco de suplentes.",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
+    "editor_ready_at": "2026-12-30T00:10:36.866368+00:00"
   },
   {
     "id": "b3e901ea619654679f5b",
@@ -191007,8 +191119,31 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-29T23:53:58.486395+00:00",
-    "status": "awaiting_ai",
-    "editor_audience_score": 25
+    "status": "draft",
+    "editor_audience_score": 25,
+    "article_checked_at": "2026-12-30T00:12:16.262151+00:00",
+    "context_mode": "rss_only",
+    "visual_subject": "",
+    "cover_text": "Rulli valla invicta",
+    "visual_entities": {
+      "personas": [],
+      "clubes": [
+        "Manchester City",
+        "Everton"
+      ],
+      "competicion": [
+        "Premier League"
+      ],
+      "ciudad": [
+        "Manchester"
+      ]
+    },
+    "llm_provider": "gemini",
+    "llm_model": "gemini-3.1-flash-lite",
+    "headline": "Enzo Maresca respalda a Gerónimo Rulli tras su debut en City",
+    "caption": "Gerónimo Rulli mantuvo la valla invicta en el empate 0-0 del Manchester City frente al Everton. El entrenador Enzo Maresca destacó el rendimiento del arquero argentino y confirmó que el plantel confía en sus condiciones bajo los tres palos.",
+    "ai_generated_at": "2026-12-30T00:10:36.866368+00:00",
+    "editor_ready_at": "2026-12-30T00:10:36.866368+00:00"
   },
   {
     "id": "98a7f0ce30fa9affe430",
