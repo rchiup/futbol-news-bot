@@ -78,15 +78,17 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 15,
-      "success": 3,
+      "attempts": 16,
+      "success": 4,
       "failures": 7,
       "latencies_ms": [
         1597,
         1695,
-        1750
+        1750,
+        902
       ],
       "quality": [
+        100,
         100,
         100,
         100
@@ -116,11 +118,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -159,10 +160,11 @@
         "err",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798599286
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -352,25 +354,6 @@
     }
   },
   "cache": {
-    "4a063fb906387d1285903387": {
-      "at": 1798406652,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ismael Saibari recibe mensajes de odio",
-        "caption": "Ismael Saibari, delantero de Bayern Munich, recibió mensajes de odio después de no cantar un villancico navideño. El club bávaro había difundido un saludo navideño en el que participó todo el plantel, pero Saibari, musulmán, no se unió al canto. La respuesta del club y del jugador aún no se conoce.",
-        "cover": "Mensajes de odio",
-        "visual_subject": "Ismael Saibari",
-        "personas": [
-          "Ismael Saibari"
-        ],
-        "clubes": [
-          "Bayern Munich"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "47e2cf9b900d0b0ec1d7745e": {
       "at": 1798406766,
       "provider": "groq",
@@ -5009,6 +4992,15 @@
         "ciudad": [
           "Búzios"
         ]
+      }
+    },
+    "a2f2be65779481bcec3027cd": {
+      "at": 1798604281,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Phil Parkinson afirma que Wrexham trabaja en fichajes de enero",
+        "caption": "Phil Parkinson, DT de Wrexham, confirmó que el club está trabajando intensamente en la ventana de enero. La dirección busca reforzar el plantel tras ver sus esperanzas de ascenso a la Premier League tambalearse."
       }
     }
   }
