@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 65,
-      "success": 21,
-      "failures": 27,
+      "attempts": 67,
+      "success": 22,
+      "failures": 28,
       "latencies_ms": [
         1597,
         1695,
@@ -122,7 +122,8 @@
         1201,
         2083,
         1993,
-        1857
+        1857,
+        1491
       ],
       "quality": [
         100,
@@ -145,11 +146,12 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 17,
       "last_error": "http_429",
-      "blocked_until_utc": 1798645748
+      "blocked_until_utc": 1798647453
     },
     "openrouter": {
       "attempts": 40,
@@ -188,8 +190,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -227,10 +227,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798645748
+      "consecutive_errors": 1,
+      "open_until_utc": 1798647453
     },
     "gemini": {
       "recent": [
@@ -420,31 +422,6 @@
     }
   },
   "cache": {
-    "a79f680e0343b0980039baaf": {
-      "at": 1798459430,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham acelera por Samu Omorodion",
-        "caption": "Tottenham Hotspur planea acelerar su movimiento por el delantero de Porto Samu Omorodion, quien ha surgido como su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de liberación de 100 millones de euros. A pesar de esto, Tottenham sigue comprometido con la posibilidad de un trato.",
-        "cover": "Samu Omorodion",
-        "visual_subject": "Samu Omorodion",
-        "personas": [
-          "Samu Omorodion",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham Hotspur",
-          "Porto"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "2f75f5e002deec5ac3f0fd18": {
       "at": 1798459776,
       "provider": "cloudflare",
@@ -4965,6 +4942,30 @@
         "ciudad": [
           "Formosa"
         ]
+      }
+    },
+    "c0b2c80b2ddcca8a2ed78249": {
+      "at": 1798645776,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Morgan Rogers filtra alineación del Chelsea y Agbonlahor pide prohibir FPL",
+        "caption": "Morgan Rogers reveló la alineación del Chelsea en su cuenta de Fantasy Premier League antes del partido contra Coventry. El exdelantero Gabby Agbonlahor, citado por talkSPORT, pidió que todos los clubes prohibieran las cuentas de FPL para evitar nuevas filtraciones. Chelsea ya había solicitado a jugadores y cuerpo técnico cerrar sus cuentas tras el incidente.",
+        "cover": "Filtra alineación",
+        "visual_subject": "Morgan Rogers",
+        "personas": [
+          "Morgan Rogers",
+          "Gabby Agbonlahor"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Arsenal",
+          "Coventry City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
