@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 3,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1597,
         1695,
@@ -92,18 +92,20 @@
         100
       ],
       "rejections": 3,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798595512
+      "last_error": "http_429",
+      "blocked_until_utc": 1798597577
     },
     "openrouter": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 3,
+      "success": 2,
       "failures": 1,
       "latencies_ms": [
-        134180
+        134180,
+        388659
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 0,
       "last_error": "invalid_output",
@@ -117,7 +119,6 @@
         "err",
         "err",
         "err",
-        "err",
         "ok",
         "ok",
         "err",
@@ -153,10 +154,11 @@
         "err",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798597577
     },
     "gemini": {
       "recent": [
@@ -252,7 +254,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "ok",
@@ -291,9 +292,10 @@
         "err",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -346,36 +348,6 @@
     }
   },
   "cache": {
-    "45e4f584c788c57ee77a852c": {
-      "at": 1798404110,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alonso obliga a Fofana a disculparse tras abucheos de la hinchada",
-        "caption": "Wesley Fofana recibió la orden de Xabi Alonso de disculparse tras ser abucheado por la hinchada del Chelsea. El defensa, que volvió a jugar tras un mes y participó en la victoria 3-1 ante Coventry, había sido vilipendiado por los fans tras su falta de penal en la derrota por penales contra Liverpool y una entrevista polémica con el youtuber Zack Nani.",
-        "cover": "Abucheos",
-        "visual_subject": "Wesley Fofana",
-        "personas": [
-          "Wesley Fofana",
-          "Xabi Alonso",
-          "Zack Nani"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Coventry City",
-          "Nottingham Forest",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League",
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Coventry",
-          "Nottingham"
-        ]
-      }
-    },
     "0ebb76377fdb70999f9f9b84": {
       "at": 1798405310,
       "provider": "cloudflare",
@@ -5032,6 +5004,15 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f5cfcb7f7eb95aad7229a90c": {
+      "at": 1798597805,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Bayern Munich responde a la exclusión de Harry Kane",
+        "caption": "Harry Kane, reciente ganador del Ballon d'Or, no recibió ningún premio en los Globe Soccer Awards, donde Kylian Mbappe y Lamine Yamal se llevaron los trofeos. Mbappe fue coronado como el Mejor Jugador del año calendario 2026 y también ganó el premio al Mejor Delantero de 2026. La votación se hizo con la combinación de los votos del Globe Soccer Jury y millones de hinchas de fútbol de todo el mundo."
       }
     }
   }
