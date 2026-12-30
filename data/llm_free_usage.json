@@ -78,16 +78,18 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 16,
-      "success": 4,
+      "attempts": 17,
+      "success": 5,
       "failures": 7,
       "latencies_ms": [
         1597,
         1695,
         1750,
-        902
+        902,
+        937
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -122,7 +124,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -161,6 +162,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -354,29 +356,6 @@
     }
   },
   "cache": {
-    "47e2cf9b900d0b0ec1d7745e": {
-      "at": 1798406766,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Kai Havertz anula gol con polémica VAR y Arsenal pierde punto",
-        "caption": "Kai Havertz marcó el 71' con un gol polémico que el VAR no revisó y el Arsenal se quedó con un punto ante Crystal Palace. El empate 1-1, con el cabezazo de Axel Disasi al 80', redujo la ventaja del líder a cuatro puntos. Los palmeirenses alegan injusticia y la polémica alimenta la discusión sobre el uso del VAR en la Premier League.",
-        "cover": "Polémica VAR",
-        "visual_subject": "Kai Havertz",
-        "personas": [
-          "Kai Havertz",
-          "Axel Disasi"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ea7766fee8ebc6ed062c0529": {
       "at": 1798406769,
       "provider": "groq",
@@ -5001,6 +4980,15 @@
       "data": {
         "headline": "Phil Parkinson afirma que Wrexham trabaja en fichajes de enero",
         "caption": "Phil Parkinson, DT de Wrexham, confirmó que el club está trabajando intensamente en la ventana de enero. La dirección busca reforzar el plantel tras ver sus esperanzas de ascenso a la Premier League tambalearse."
+      }
+    },
+    "4167bf098feac558b184dec4": {
+      "at": 1798605519,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate estudia el semestre de los 14 borrados",
+        "caption": "River Plate apartó a 14 jugadores en el mercado invernal; seis meses después, algunos son campeones, otros apenas minutos y uno vuelve ahora."
       }
     }
   }
