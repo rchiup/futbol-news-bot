@@ -130,83 +130,77 @@ def _photo_background(path: Path):
 
 
 _SEGMENT_SESSION = None
-
-def _bright(colour):
-    """Club colour light enough to glow behind a person on a dark card."""
-    lift = max(0.0, (150 - max(colour)) / 255)
-    return tuple(min(255, int(c + (255 - c) * lift)) for c in colour)
+PHOTO_HEIGHT = 960  # What stays visible above and behind the headline.
 
 
-def _stage(accent):
-    """Club-coloured backdrop: a black one swallowed hair, suits and dark shirts."""
-    strong = _bright(accent)
-    column = Image.new("RGB", (1, HEIGHT))
-    for y in range(HEIGHT):
-        mix = max(0.0, 1 - y / 1050) * .62 + .10
-        column.putpixel((0, y), tuple(int(b + (a - b) * mix) for a, b in zip(strong, BASE)))
-    canvas = column.resize((WIDTH, HEIGHT)).convert("RGBA")
-    rays = Image.new("RGBA", canvas.size)
-    layer = ImageDraw.Draw(rays)
-    for x in range(-300, WIDTH, 270):
-        layer.polygon([(x, HEIGHT), (x + 110, HEIGHT), (x + 610, 0), (x + 500, 0)], fill=(255, 255, 255, 13))
-    return Image.alpha_composite(canvas, rays)
-
-
-def _lift_shadows(cut):
-    """Brighten underexposed people with one gamma. Colours and features stay as shot."""
-    mask = cut.getchannel("A").point(lambda v: 255 if v > 110 else 0)
-    mean = ImageStat.Stat(cut.convert("L"), mask).mean[0]
-    if mean >= 105:
-        return cut
-    gamma = max(.62, math.log(110 / 255) / math.log(max(mean, 20) / 255))
-    table = [round(255 * (v / 255) ** gamma) for v in range(256)]
-    return cut.point(table * 3 + list(range(256)))
-
-
-def _frame_person(cut):
-    """Head and torso fill the space above the headline, whatever the original framing."""
-    if cut.height > 1.35 * cut.width:
-        cut = cut.crop((0, 0, cut.width, int(1.35 * cut.width)))
-        cut = cut.crop(cut.getchannel("A").point(lambda v: 255 if v > 110 else 0).getbbox())
-    scale = min(2.2, 1000 / cut.height, 1180 / cut.width)
-    cut = cut.resize((max(1, int(cut.width * scale)), max(1, int(cut.height * scale))), Image.Resampling.LANCZOS)
-    if cut.width > WIDTH:
-        left = (cut.width - WIDTH) // 2
-        cut = cut.crop((left, 0, left + WIDTH, cut.height))
-    return cut
-
-
-def _cutout_background(path, accent):
-    """Local CPU background removal. Safe fallback on bad masks or missing model."""
+def _find_subject(image):
+    """Box of the main person, only to frame the photo. The picture itself is never cut out."""
     global _SEGMENT_SESSION
     if os.getenv("ENABLE_REMBG", "false").lower() != "true":
         return None
     try:
         from rembg import new_session, remove
+        from scipy import ndimage
+        import numpy
         if _SEGMENT_SESSION is None:
             _SEGMENT_SESSION = new_session("u2netp", providers=["CPUExecutionProvider"])
-        with Image.open(path) as src:
-            image = ImageOps.exif_transpose(src).convert("RGB")
-            image.thumbnail((1200, 1200))
-            cut = remove(image, session=_SEGMENT_SESSION).convert("RGBA")
-        alpha = cut.getchannel("A")
-        bounds = alpha.point(lambda v: 255 if v > 110 else 0).getbbox()
-        if not bounds:
+        small = image.copy()
+        small.thumbnail((800, 800))
+        mask = numpy.asarray(remove(small, session=_SEGMENT_SESSION, only_mask=True)) > 110
+        labels, count = ndimage.label(mask)
+        if not count:
             return None
-        coverage = sum(alpha.histogram()[110:]) / (cut.width * cut.height)
-        if not 0.12 <= coverage <= 0.88:
+        sizes = ndimage.sum(mask, labels, range(1, count + 1))
+        main = int(sizes.argmax())
+        if sizes[main] < .04 * mask.size:
             return None
-        cut = _frame_person(_lift_shadows(cut.crop(bounds)))
-        canvas = _stage(accent)
-        x, y = (WIDTH - cut.width) // 2, max(120, 1120 - cut.height)
-        glow = Image.new("RGBA", canvas.size)
-        glow.paste((*_bright(accent), 150), (x, y), cut.getchannel("A"))
-        canvas.alpha_composite(glow.resize((WIDTH // 4, HEIGHT // 4)).filter(ImageFilter.GaussianBlur(9)).resize(canvas.size))
-        canvas.paste(cut, (x, y), cut)
-        return canvas
+        rows, columns = ndimage.find_objects(labels)[main]
+        ratio = image.width / small.width
+        # The head says where to look: arms and flags pull the box sideways.
+        head = labels[rows.start:rows.start + max(1, (rows.stop - rows.start) // 4)] == main + 1
+        centre = float(numpy.nonzero(head)[1].mean())
+        return tuple(int(v * ratio) for v in (columns.start, rows.start, columns.stop, rows.stop, centre))
     except Exception as exc:
-        print(f"[DESIGN] Cutout fallback: {type(exc).__name__}")
+        print(f"[DESIGN] Subject framing unavailable: {type(exc).__name__}")
         return None
+
+
+def _lift_shadows(image, box):
+    """Brighten an underexposed person with one gamma for the whole photo."""
+    mean = ImageStat.Stat(image.crop(box[:4]).convert("L")).mean[0]
+    if mean >= 85:
+        return image
+    gamma = max(.7, math.log(95 / 255) / math.log(max(mean, 20) / 255))
+    return image.point([round(255 * (v / 255) ** gamma) for v in range(256)] * 3)
+
+
+def _full_photo(path):
+    """The whole photo, as wide as the card, fading into the dark headline area."""
+    with Image.open(path) as src:
+        photo = ImageOps.exif_transpose(src).convert("RGB")
+    if min(photo.size) < 400:
+        raise ValueError("Photography has insufficient resolution")
+    subject = _find_subject(photo)
+    if subject:
+        photo = _lift_shadows(photo, subject)
+    # Landscape photos lose some of their sides; upright ones keep their full width.
+    scale = max(WIDTH / photo.width, PHOTO_HEIGHT / photo.height)
+    photo = photo.resize((max(WIDTH, round(photo.width * scale)), max(PHOTO_HEIGHT, round(photo.height * scale))),
+                         Image.Resampling.LANCZOS)
+    centre = subject[4] * scale if subject else photo.width / 2
+    left = round(min(max(0, centre - WIDTH / 2), photo.width - WIDTH))
+    head = subject[1] * scale if subject else .08 * photo.height
+    # Keep the face between the logo and the headline.
+    top = round(min(max(0, head - 170), max(0, photo.height - PHOTO_HEIGHT))) if head > 300 or photo.height > HEIGHT else 0
+    photo = photo.crop((left, top, left + WIDTH, min(photo.height, top + HEIGHT)))
+    canvas = Image.new("RGBA", (WIDTH, HEIGHT), (*BASE, 255))
+    fade = Image.new("L", photo.size, 255)
+    if photo.height < HEIGHT:
+        edge = ImageDraw.Draw(fade)
+        for y in range(photo.height - 260, photo.height):
+            edge.line((0, y, WIDTH, y), fill=int(255 * (photo.height - y) / 260))
+    canvas.paste(photo, (0, 0), fade)
+    return canvas
 
 
 def _cinematic_shade(canvas):
@@ -531,7 +525,7 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
 
     canvas = None
     if portrait_path and not ai_art and (item.get("portrait_info") or {}).get("entity_kind") != "club":
-        canvas = _cutout_background(Path(portrait_path), accent)
+        canvas = _full_photo(Path(portrait_path))
     if canvas is None:
         canvas = _photo_background(Path(portrait_path)) if portrait_path else _original_background(accent)
         if portrait_path and (item.get("portrait_info") or {}).get("entity_kind") == "club":

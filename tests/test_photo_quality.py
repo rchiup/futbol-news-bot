@@ -75,6 +75,14 @@ class QualityTests(unittest.TestCase):
             with patch.object(bank, "commons_photos", return_value=[kid, adult]):
                 self.assertEqual(bank.find_entity_photo("C E", "person", qid="Q1")["taken"], 2025)
 
+    def test_photo_in_another_clubs_shirt_goes_last(self):
+        chelsea = photo("Enzo Maresca", "Enzo maresca chelsea gent 2024.jpg", taken=2024)
+        plain = photo("Enzo Maresca", "Enzo Maresca 2024.jpg", taken=2024, width=700, height=900)
+        info = {**chelsea, "alternatives": [plain]}
+        for n in range(6):
+            item = {"id": str(n), "title": "Enzo Maresca duda de sumar refuerzos para el Manchester City"}
+            self.assertEqual(bank.options(info, item)[0]["commons_filename"], "Enzo Maresca 2024.jpg")
+
     def test_club_as_visual_subject_is_not_a_person(self):
         item = {"title": "Manchester City juega ante Everton", "visual_subject": "Manchester City"}
         self.assertEqual(bank.entities(item)["personas"], [])
@@ -139,6 +147,35 @@ class DownloadTests(unittest.TestCase):
             self.assertEqual(session.get.call_count, 2)
             self.assertTrue((Path(root) / "b.jpg").exists())
 
+
+
+class FullPhotoTests(unittest.TestCase):
+    def render(self, size, subject=None):
+        import graphics
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "p.png"
+            Image.new("RGB", size, (200, 40, 40)).save(path)
+            with patch.object(graphics, "_find_subject", return_value=subject):
+                return graphics._full_photo(path)
+
+    def test_photo_reaches_both_edges_and_fades_under_the_headline(self):
+        for size in ((1920, 1280), (1200, 1600), (900, 900), (600, 1500)):
+            card = self.render(size)
+            self.assertEqual(card.size, (1080, 1350))
+            for x in (0, 540, 1079):
+                self.assertEqual(card.getpixel((x, 400))[:3], (200, 40, 40))
+        self.assertNotEqual(self.render((1920, 1280)).getpixel((540, 1300))[:3], (200, 40, 40))
+
+    def test_person_at_one_side_stays_in_the_picture(self):
+        import graphics
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "p.png"
+            image = Image.new("RGB", (2000, 1000), (90, 90, 90))
+            image.paste((0, 250, 0), (1750, 200, 1900, 900))
+            image.save(path)
+            with patch.object(graphics, "_find_subject", return_value=(1750, 200, 1900, 900, 1825.0)):
+                card = graphics._full_photo(path).convert("RGB")
+        self.assertTrue(any(card.getpixel((x, 400))[1] > 200 for x in range(0, 1080, 10)))
 
 if __name__ == "__main__":
     unittest.main()

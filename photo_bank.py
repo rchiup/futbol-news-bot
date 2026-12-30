@@ -16,7 +16,7 @@ def mentioned(name, story):
     key = normalize(name)
     return bool(key and len(key) >= 4 and re.search(r"(?<!\w)" + re.escape(key) + r"(?!\w)", normalize(story)))
 
-SEARCH_VERSION = 3  # Bump to make the warm-up look again for better photos.
+SEARCH_VERSION = 4  # Bump to make the warm-up look again for better photos.
 MIN_USABLE = 520  # Pixels of height left after a 4:5 crop; below this the face is mush.
 NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
@@ -186,6 +186,17 @@ def quality(photo):
     return points
 
 
+def clubs_named(text):
+    return [c for c in CLUBS if mentioned(c, text)]
+
+
+def fit_for_story(photo, item):
+    """Quality, minus the wrong shirt: Maresca in a Chelsea jacket illustrated City news."""
+    worn = set(photo.get("clubs") or []) | set(clubs_named(str(photo.get("commons_filename") or "")))
+    story = clubs_named(" ".join(str(item.get(k) or "") for k in ("title", "description", "headline")))
+    return quality(photo) - (3 if worn and story and not worn.intersection(story) else 0)
+
+
 def visual_rank(photo, context=()):
     width, height = photo.get("width") or 0, photo.get("height") or 0
     if not width or not height:
@@ -214,6 +225,7 @@ def commons_photos(name, qid, session=requests, category=""):
                 continue
             photo = photo_from_page(name, qid, filename, page)
             if photo and good_enough(photo):
+                photo["clubs"] = clubs_named(" ".join((filename, *page_context(page))))
                 photos[filename] = photo
     return list(photos.values())
 
@@ -310,9 +322,10 @@ def options(info, item):
              if reusable_rights(p) and photo_safe(p, item) and (club_photo_fits(p, item) if p.get("entity_kind") == "club" else good_enough(p))]
     if valid and valid[0].get("entity_kind") != "club":
         # Rotate only among the best ones: variety must not bring back a bad photo.
-        best = max(map(quality, valid))
-        valid = sorted(valid, key=quality, reverse=True)
-        top = [p for p in valid if quality(p) >= best - 1]
+        fit = lambda p: fit_for_story(p, item)
+        best = max(map(fit, valid))
+        valid = sorted(valid, key=fit, reverse=True)
+        top = [p for p in valid if fit(p) >= best - 1]
         i = int(hashlib.sha256(str(item.get("id") or "").encode()).hexdigest()[:8], 16) % len(top) if item.get("id") else 0
         return top[i:] + top[:i] + valid[len(top):]
     if item.get("id") and len(valid)>1:
