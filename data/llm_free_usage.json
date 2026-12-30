@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 22,
-      "success": 9,
+      "attempts": 24,
+      "success": 10,
       "failures": 7,
       "latencies_ms": [
         1597,
@@ -90,7 +90,8 @@
         1740,
         1058,
         1051,
-        1003
+        1003,
+        748
       ],
       "quality": [
         100,
@@ -101,26 +102,29 @@
         100,
         100,
         70,
-        70
+        70,
+        100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798599286
     },
     "openrouter": {
-      "attempts": 13,
-      "success": 4,
+      "attempts": 14,
+      "success": 5,
       "failures": 4,
       "latencies_ms": [
         134180,
         388659,
         19373,
-        677358
+        677358,
+        444808
       ],
       "quality": [
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 5,
@@ -128,7 +132,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -140,8 +144,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -170,6 +172,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -270,7 +274,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "err",
         "rej",
@@ -309,7 +312,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -364,50 +368,6 @@
     }
   },
   "cache": {
-    "921d7fc0538ee01f81abddea": {
-      "at": 1798408540,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Thomas Frank acusa mano en el gol de Arsenal ante Crystal Palace",
-        "caption": "El DT Thomas Frank calificó como clara la mano previa al tanto de Arsenal en el empate 1-1. El entrenador destacó la reacción de su plantel para rescatar un punto en Selhurst Park tras la polémica decisión arbitral.",
-        "cover": "Mano en gol",
-        "visual_subject": "Thomas Frank",
-        "personas": [
-          "Thomas Frank"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "a71f608f2e73201f9c352810": {
-      "at": 1798408645,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca reconoce a Álvaro Montero tras tres títulos en 25 días",
-        "caption": "Álvaro Montero, arquero colombiano, recibió el reconocimiento de Boca por ser pieza clave en los tres títulos conseguidos en 25 días. El técnico Vasco Arruabarrena destacó su actuación como determinante para la conquista de los trofeos. El reconocimiento llega tras una temporada que consolidó a Montero como una de las grandes figuras del plantel.",
-        "cover": "Reconocimiento",
-        "visual_subject": "Álvaro Montero",
-        "personas": [
-          "Álvaro Montero",
-          "Vasco Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "12f3124500ae12dc02cea171": {
       "at": 1798412385,
       "provider": "cloudflare",
@@ -4979,6 +4939,24 @@
           40,
           60
         ]
+      }
+    },
+    "4f943037d1beccd981ee17e2": {
+      "at": 1798615102,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Estudiantes busca depurar su plantel tras la final de la Libertadores",
+        "caption": "Alexander Medina analiza prescindir de cinco futbolistas para rearmar el equipo de Estudiantes. Entre los nombres que podrían salir aparecen Gastón Benedetti, Santiago Arzamendia y Matías Mansilla."
+      }
+    },
+    "6b764004990b1d0b721ced2e": {
+      "at": 1798615549,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Mauro Ferraras lidera fiesta de River, Rafa Di Zeo homenajeado en Boca",
+        "caption": "Los Borrachos del Tablón de River reunieron a 600 barras en Pilar bajo el liderazgo de Mauro Ferraras, exhibiendo banderas rivales, muestras de unidad y un famoso cantante de cumbia. En la celebración de Boca, la barra La Doce rindió tributo a Rafa Di Zeo, su jefe histórico, y prometió seguir impulsando la séptima Libertadores."
       }
     }
   }
