@@ -96,18 +96,20 @@
       "blocked_until_utc": 1798599286
     },
     "openrouter": {
-      "attempts": 9,
-      "success": 3,
+      "attempts": 10,
+      "success": 4,
       "failures": 4,
       "latencies_ms": [
         134180,
         388659,
-        19373
+        19373,
+        677358
       ],
       "quality": [
         100,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "content_rejected",
@@ -257,7 +259,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -295,9 +296,10 @@
         "ok",
         "rej",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -350,44 +352,6 @@
     }
   },
   "cache": {
-    "8dafc498977f39186ceffb34": {
-      "at": 1798406604,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Havertz anota con ayuda del VAR",
-        "caption": "Kai Havertz anotó para Arsenal con una jugada revisada por el VAR. El equipo no logró vencer a Crystal Palace pese a la ayuda. Havertz falló en varias ocasiones más, lo que genera dudas sobre su papel como delantero.",
-        "cover": "VAR",
-        "visual_subject": "Kai Havertz",
-        "personas": [
-          "Kai Havertz",
-          "Viktor Gyokeres",
-          "Martin Odegaard",
-          "Mikel Arteta",
-          "Axel Disasi",
-          "Daichi Kamada",
-          "Max Dowman",
-          "Dean Henderson"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester City",
-          "Manchester United",
-          "Nottingham Forest",
-          "Bournemouth",
-          "Fulham",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "4a063fb906387d1285903387": {
       "at": 1798406652,
       "provider": "cloudflare",
@@ -5021,6 +4985,29 @@
         ],
         "ciudad": [
           "Lisboa"
+        ]
+      }
+    },
+    "b6ff77530b3d2356b3ba20f4": {
+      "at": 1798599737,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Neymar envía 'Aparecé hermano' por la desaparición del arquero de Santos",
+        "caption": "Neymar, crack del Peixe, envió un mensaje a través de las redes por la desaparición del arquero Diógenes. El mensaje fue 'Aparecé hermano', y continúa la búsqueda de Diógenes, quien estuvo en un accidente náutico en Búzios, según Olé Argentina.",
+        "cover": "Aparecé hermano",
+        "visual_subject": "Neymar",
+        "personas": [
+          "Neymar",
+          "Diógenes"
+        ],
+        "clubes": [
+          "Santos",
+          "Peixe"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Búzios"
         ]
       }
     }
