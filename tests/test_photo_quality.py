@@ -50,6 +50,31 @@ class QualityTests(unittest.TestCase):
         self.assertFalse(bank.good_enough(photo("Yankuba Minteh", "Carlos Baleba and Yankuba Minteh 24012026 (1).jpg")))
         self.assertFalse(bank.good_enough(photo("Gustavo Costas", "Gustavo costas capitan.jpg", taken=1986)))
 
+    def page(self, title, categories, description=""):
+        return {"title": "File:" + title, "imageinfo": [{"extmetadata": {
+            "Categories": {"value": categories}, "ImageDescription": {"value": description}}}]}
+
+    def test_namesakes_are_not_the_athlete(self):
+        name = "Matías Catalán"
+        self.assertFalse(bank.is_this_athlete(self.page("Matías Catalán (actor).jpg", "Matías Catalán|Actors", "football film"), name))
+        self.assertFalse(bank.is_this_athlete(self.page("Matías Catalán.jpg", "Matías Catalán", "Chilean man"), name))
+        self.assertTrue(bank.is_this_athlete(self.page("Matías Catalán.jpg", "Matías Catalán|Talleres footballers"), name))
+        # Another player whose longer name contains this one.
+        self.assertFalse(bank.is_this_athlete(self.page("Alexis Sánchez Miño.jpg", "Juan Sánchez Miño|Footballers"), "Alexis Sánchez"))
+
+    def test_known_wrong_photos_stay_out(self):
+        for filename in ("Matías Catalán (actor).jpg", "Tiger Woods 2026 mugshot 2.jpg", "Endrick Water Beach - geograph.org.uk - 8070323.jpg"):
+            self.assertFalse(bank.good_enough(photo("X Y", filename)))
+
+    def test_childhood_photo_is_not_used(self):
+        claims = {"P569": [{"mainsnak": {"datavalue": {"value": {"time": "+2006-01-02T00:00:00Z"}}}}]}
+        kid, adult = photo("C E", "C E 2017.jpg", taken=2017), photo("C E", "C E 2025.jpg", taken=2025)
+        with patch.object(bank, "claims_for", return_value=claims):
+            with patch.object(bank, "commons_photos", return_value=[kid]):
+                self.assertIsNone(bank.find_entity_photo("C E", "person", qid="Q1"))
+            with patch.object(bank, "commons_photos", return_value=[kid, adult]):
+                self.assertEqual(bank.find_entity_photo("C E", "person", qid="Q1")["taken"], 2025)
+
     def test_club_as_visual_subject_is_not_a_person(self):
         item = {"title": "Manchester City juega ante Everton", "visual_subject": "Manchester City"}
         self.assertEqual(bank.entities(item)["personas"], [])

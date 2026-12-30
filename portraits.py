@@ -155,6 +155,13 @@ def photo_from_page(subject: str, qid: str, filename: str, page: dict, *, free_i
     return None
 
 
+def page_context(page: dict) -> tuple[str, str]:
+    """What Commons says a file shows: its categories, and its description."""
+    meta = ((page.get("imageinfo") or [{}])[0]).get("extmetadata", {})
+    text = lambda key: normalize(unescape(re.sub(r"<[^>]+>", " ", str(meta.get(key, {}).get("value", "")))))
+    return "|".join(normalize(c) for c in str(meta.get("Categories", {}).get("value", "")).split("|")), text("ImageDescription")
+
+
 def find_portrait(subject: str, session=requests) -> dict | None:
     """Find a verified football-person portrait, with wider Commons photo coverage."""
     search = _get_json(session, WIKIDATA_API, {

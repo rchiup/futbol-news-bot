@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import requests
+from portraits import THROTTLED
 from photo_bank import entities, load_bank, save_bank, find_entity_photo, remember, wiki_portrait, SEARCH_VERSION, good_enough
 from openverse_photos import find_openverse_photo
 from portraits import normalize, _check_commons_file, download_portrait, USER_AGENT
@@ -137,7 +138,12 @@ def upgrade_old_entries(bank, limit=40, budget_seconds=300):
             photo = find_entity_photo(bank[key].get("subject", ""), "person",
                                       qid=bank[key].get("entity_qid") or bank[key].get("wikidata_id"))
             if photo:
+                # Start over: the older files were matched by title alone.
+                bank.pop(key)
                 remember(bank, photo)
+            elif not THROTTLED:
+                bank[key]["unverified"] = True
+                bank[key].pop("alternatives", None)
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             print("[BANK] Upgrade postponed:", key, type(exc).__name__)
             postponed += 1
