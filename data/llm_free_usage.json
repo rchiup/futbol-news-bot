@@ -2,9 +2,9 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
+      "attempts": 36,
       "success": 15,
-      "failures": 7,
+      "failures": 8,
       "latencies_ms": [
         5528,
         8534,
@@ -40,8 +40,8 @@
         100
       ],
       "rejections": 13,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798608957
+      "last_error": "http_429",
+      "blocked_until_utc": 1798634977
     },
     "gemini": {
       "attempts": 20,
@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 13,
-      "failures": 8,
+      "failures": 9,
       "latencies_ms": [
         1597,
         1695,
@@ -113,36 +113,37 @@
       ],
       "rejections": 9,
       "last_error": "http_429",
-      "blocked_until_utc": 1798618639
+      "blocked_until_utc": 1798620736
     },
     "openrouter": {
-      "attempts": 15,
-      "success": 5,
+      "attempts": 17,
+      "success": 6,
       "failures": 4,
       "latencies_ms": [
         134180,
         388659,
         19373,
         677358,
-        444808
+        444808,
+        28020
       ],
       "quality": [
         100,
         85,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "rej",
         "err",
@@ -181,10 +182,11 @@
         "ok",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798620736
     },
     "gemini": {
       "recent": [
@@ -234,7 +236,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -273,15 +274,14 @@
         "err",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 7,
-      "open_until_utc": 1798608957
+      "consecutive_errors": 8,
+      "open_until_utc": 1798634977
     },
     "openrouter": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "err",
         "err",
@@ -317,6 +317,8 @@
         "ok",
         "rej",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok",
         "rej"
@@ -374,34 +376,6 @@
     }
   },
   "cache": {
-    "79e35493b16d645edb9c3c26": {
-      "at": 1798415079,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal sufre papelón defensivo: nueve partidos sin valla invicta",
-        "caption": "Arsenal acumuló nueve partidos consecutivos sin valla invicta, lo que alimenta la esperanza de sus rivales. El plantel ha pasado de encajar 0,65 goles por partido a 1,67 en esa racha, y Arteta admitió que la falta de detalle defensivo debe corregirse urgentemente.",
-        "cover": "Sin valla invicta",
-        "visual_subject": "",
-        "personas": [
-          "Mikel Arteta",
-          "David Raya",
-          "Roy Keane",
-          "William Saliba",
-          "Ezri Konsa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester City",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "1814210d12f342f540ad5239": {
       "at": 1798417027,
       "provider": "groq",
@@ -4983,6 +4957,25 @@
           "Premier League",
           "Europa Conference League"
         ],
+        "ciudad": []
+      }
+    },
+    "f08bd647d0334baa9a06c673": {
+      "at": 1798619617,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Debate sobre fichaje mediocampista de Chelsea tras salida de Enzo Fernández",
+        "caption": "Después de que Enzo Fernández salió en verano, el Chelsea necesita un mediocampista. El mercado de pases en enero presenta varias opciones, pero nadie está claro. Esta decisión afectará la formación del equipo y las jugadas en la cancha.",
+        "cover": "Chelsea",
+        "visual_subject": "Enzo Fernández",
+        "personas": [
+          "Enzo Fernández"
+        ],
+        "clubes": [
+          "Chelsea"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
