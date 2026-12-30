@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 50,
-      "success": 19,
-      "failures": 19,
+      "attempts": 52,
+      "success": 20,
+      "failures": 20,
       "latencies_ms": [
         1597,
         1695,
@@ -100,7 +100,8 @@
         2183,
         772,
         1201,
-        2083
+        2083,
+        1993
       ],
       "quality": [
         100,
@@ -121,11 +122,12 @@
         70,
         100,
         100,
+        100,
         100
       ],
       "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1798632997
+      "blocked_until_utc": 1798634851
     },
     "openrouter": {
       "attempts": 40,
@@ -165,8 +167,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
-        "err",
         "rej",
         "rej",
         "ok",
@@ -201,12 +201,14 @@
         "rej",
         "err",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798632997
+      "open_until_utc": 1798634851
     },
     "gemini": {
       "recent": [
@@ -396,34 +398,6 @@
     }
   },
   "cache": {
-    "ee9e5ec100a2ba5c9c431f86": {
-      "at": 1798444772,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alexander Isak no convence en Liverpool",
-        "caption": "Alexander Isak, el delantero sueco, no ha logrado recuperar su nivel en Liverpool después de una lesión y un cambio de rol en el equipo. Ha marcado solo siete goles, tres de ellos contra equipos en los puestos 19 y 20 de la liga. Su nuevo rol en el equipo, donde se despliega hacia atrás para recibir el balón, no le permite aprovechar al máximo sus habilidades. El entrenador Iraola debe encontrar la forma de sacar lo mejor de él.",
-        "cover": "Isak no convence",
-        "visual_subject": "Alexander Isak",
-        "personas": [
-          "Alexander Isak",
-          "Iraola",
-          "Jurgen Klopp",
-          "Arne Slot",
-          "Eddie Howe",
-          "Florian Wirtz",
-          "Thierry Henry"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Newcastle United",
-          "Nottingham Forest",
-          "Man Utd"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "f50ed43c26f25491178fcd3f": {
       "at": 1798445716,
       "provider": "cloudflare",
@@ -4931,6 +4905,29 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "8656f3255bb1ef14d3a60da8": {
+      "at": 1798633059,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca y Nacional aguardan confirmación de la Supercopa Rioplatense 2027",
+        "caption": "Boca y Nacional podrían disputar la Supercopa Rioplatense en 2027, un clásico que vuelve tras 80 años. El torneo, que enfrentaría a los campeones de la Copa Argentina y la Copa AUF Uruguay, aún espera la ratificación oficial de la AFA y la AUF. Si se concreta, los partidos se jugarían ida en el Estadio Centenario y vuelta en el Diego Maradona de La Plata.",
+        "cover": "Supercopa 2027",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Nacional"
+        ],
+        "competicion": [
+          "Supercopa Rioplatense"
+        ],
+        "ciudad": [
+          "Montevideo",
+          "La Plata"
+        ]
       }
     }
   }
