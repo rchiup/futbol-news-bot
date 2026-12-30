@@ -292,7 +292,11 @@ if __name__ == "__main__":
     result["stories"] = stories(queue)
     external = learning.read(ROOT / "data/social_samples.json", {})
     learning.label_external(queue, external)
-    result["weekly"] = learning.weekly(data, datetime.now(timezone.utc), external)
+    import youtube_clock
+    result["youtube_clock"] = youtube_clock.clock(list(
+        youtube_clock.observations(data, datetime.now(timezone.utc)).values()))
+    result["weekly"] = learning.weekly(data, datetime.now(timezone.utc), external,
+                                       learning.read(youtube_clock.HISTORY, {}))
     from platform_strategy import search_plan
     result["sem"] = search_plan(queue, result["weekly"])
     save(data)

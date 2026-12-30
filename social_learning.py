@@ -158,7 +158,7 @@ def compare(a, b):
     return 0
 
 
-def weekly(data, now, external):
+def weekly(data, now, external, history=None):
     local = data.get("observations", {})
     data["observations"] = {k:r for k,r in local.items() if valid(r, now)}
     rows = list(data["observations"].values())
@@ -170,6 +170,9 @@ def weekly(data, now, external):
     model = {"week": week(now)}
     for platform in ("instagram", "youtube", "tiktok", "facebook", "threads", "twitter"):
         pool = [r for r in rows if r["platform"] == platform]
+        if platform == "youtube":
+            import youtube_clock
+            pool = youtube_clock.adjusted(list(youtube_clock.observations(data, now, history or {}).values()))
         weights, groups = {}, {}
         for key in TOPICS:
             groups[key] = summarize([r for r in pool if r["topic"] == key])

@@ -298,3 +298,7 @@ python editorial.py
 ~~~
 
 Files are saved to data/queue.json and output/previews/*.jpg.
+
+## Hora de subida en YouTube
+
+`youtube_clock.py` estima las vistas típicas por bloque de 2 horas (hora de Chile) con lecturas de 48 a 72 horas de los últimos 35 días. Si la hora predice bien los videos más nuevos, sube cada 150 minutos en los bloques fuertes y deja como máximo un video al día de prueba en los débiles, sin pasar de 6 al día. Si deja de predecir, vuelve solo al ritmo fijo de 4 horas. Los temas se comparan descontando la hora. `data/youtube_history.json` guarda las lecturas de diciembre anteriores al registro automático. El estado aparece en `youtube_clock` dentro de `data/growth_report.json`.
