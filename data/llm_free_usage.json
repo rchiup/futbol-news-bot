@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 69,
-      "success": 23,
-      "failures": 29,
+      "attempts": 71,
+      "success": 24,
+      "failures": 30,
       "latencies_ms": [
         1597,
         1695,
@@ -124,7 +124,8 @@
         1993,
         1857,
         1491,
-        1732
+        1732,
+        1510
       ],
       "quality": [
         100,
@@ -149,11 +150,12 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 17,
       "last_error": "http_429",
-      "blocked_until_utc": 1798649308
+      "blocked_until_utc": 1798650974
     },
     "openrouter": {
       "attempts": 40,
@@ -192,8 +194,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "rej",
         "ok",
         "err",
@@ -227,6 +227,8 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -234,7 +236,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798649308
+      "open_until_utc": 1798650974
     },
     "gemini": {
       "recent": [
@@ -424,40 +426,6 @@
     }
   },
   "cache": {
-    "43880e9c5a8c8518068df8cd": {
-      "at": 1798460362,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Bayern Munich busca el préstamo de Marcus Rashford para reforzar su ataque",
-        "caption": "El club alemán explora la incorporación de Marcus Rashford ante las lesiones de Harry Kane e Ismael Saibari. Según talkSPORT, el delantero de Manchester United es visto como una opción versátil para cubrir tanto la banda como el centro del ataque. El jugador viene de anotar en la victoria por 2-0 frente a Nottingham Forest, cortando una larga racha sin goles.",
-        "cover": "Rashford a Bayern",
-        "visual_subject": "Marcus Rashford",
-        "personas": [
-          "Marcus Rashford",
-          "Harry Kane",
-          "Vincent Kompany",
-          "Ismael Saibari",
-          "Andy Brassell"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Manchester United",
-          "Nottingham Forest",
-          "Barcelona",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": [
-          "Munich",
-          "Manchester",
-          "Nottingham"
-        ]
-      }
-    },
     "5226a4a71b62e14822c3c0e6": {
       "at": 1798460881,
       "provider": "cloudflare",
@@ -4959,6 +4927,27 @@
         "competicion": "Fórmula 1",
         "ciudad": [
           "Bakú"
+        ]
+      }
+    },
+    "7050bb7138cbcea99576636a": {
+      "at": 1798649391,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Dramane Diarra llega al Tripero como nuevo delantero",
+        "caption": "Dramane Diarra, delantero nacido en Mali, se incorpora al plantel de Gimnasia y Esgrima La Plata. El atacante provenía del fútbol paraguayo y la negociación avanza en el mercado de pases, según informó Olé.",
+        "cover": "Dramane Diarra",
+        "visual_subject": "Dramane Diarra",
+        "personas": [
+          "Dramane Diarra"
+        ],
+        "clubes": [
+          "Gimnasia y Esgrima La Plata"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "La Plata"
         ]
       }
     }
