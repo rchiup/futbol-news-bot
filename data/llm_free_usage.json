@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 79,
-      "success": 26,
-      "failures": 35,
+      "attempts": 81,
+      "success": 27,
+      "failures": 36,
       "latencies_ms": [
         1597,
         1695,
@@ -127,7 +127,8 @@
         1732,
         1510,
         1592,
-        2044
+        2044,
+        1800
       ],
       "quality": [
         100,
@@ -155,11 +156,12 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 18,
       "last_error": "http_429",
-      "blocked_until_utc": 1798656086
+      "blocked_until_utc": 1798656956
     },
     "openrouter": {
       "attempts": 40,
@@ -199,8 +201,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "ok",
         "ok",
         "rej",
@@ -235,12 +235,14 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798656086
+      "open_until_utc": 1798656956
     },
     "gemini": {
       "recent": [
@@ -430,26 +432,6 @@
     }
   },
   "cache": {
-    "6aab4f7de6b5ac45d7b2f8b2": {
-      "at": 1798462407,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River lidera en penales a favor",
-        "caption": "River recibió 129 penales a favor en la Liga Profesional, según Olé. Boca no recibió rojas en todo el año. El VAR cambió 211 fallos desde la cabina de Ezeiza.",
-        "cover": "Penales a favor",
-        "visual_subject": "River",
-        "personas": [],
-        "clubes": [
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Liga Profesional"
-        ],
-        "ciudad": []
-      }
-    },
     "e7f6b3d6b85f71318a85e5c2": {
       "at": 1798463069,
       "provider": "gemini",
@@ -4952,6 +4934,34 @@
           "Recopa Sudamericana"
         ],
         "ciudad": []
+      }
+    },
+    "baa7cfecd0675a15ccea3fd0": {
+      "at": 1798656187,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fernando Cavenaghi renunció a la presidencia y dirección deportiva de Racing",
+        "caption": "Fernando Cavenaghi dejó la presidencia y la dirección deportiva de Racing de Montevideo por motivos personales. Al mismo tiempo, el exdelantero anunció la compra de cinco hectáreas en Solanas, Maldonado, para un futuro estadio, y recordó que el Bayern Múnich y Los Angeles FC adquirieron el 85 % de la SAD en 2023.",
+        "cover": "Renuncia Cavenaghi",
+        "visual_subject": "Fernando Cavenaghi",
+        "personas": [
+          "Fernando Cavenaghi"
+        ],
+        "clubes": [
+          "Racing de Montevideo",
+          "Bayern Múnich",
+          "Los Angeles FC"
+        ],
+        "competicion": [
+          "Primera",
+          "Copa Sudamericana",
+          "Torneo Apertura"
+        ],
+        "ciudad": [
+          "Montevideo",
+          "Maldonado"
+        ]
       }
     }
   }
