@@ -109,6 +109,47 @@ def unkept_promise(headline, caption):
     return bool(re.search(PROMISE, plain(headline)) and not re.search(STATEMENT, plain(caption)))
 
 
+# Years of the football World Cups. Any other one (clubs, under-20, volleyball, basketball) has to be
+# written with that same year in the source.
+WORLD_CUPS = {1930, 1934, 1938, *range(1950, 2100, 4)}
+WOMEN_CUPS = set(range(1991, 2100, 4))
+_CUP = r"\b(?:mundial|copa del mundo|world cup)(?: (?:femenin[oa]|masculin[oa]|juvenil|sub ?-?\d\d|(?:de |del |de la |de los )(?!(?:19|20)\d\d)\w+)){0,2}"
+
+
+def invented_world_cup(copy, source):
+    """"Messi predijo su Mundial 2011": 2011 was the interview."""
+    copy, source = plain(copy), plain(source)
+    written = {int(y) for pair in re.findall(_CUP + r",? (?:de |del |in )?((?:19|20)\d\d)\b|\b((?:19|20)\d\d) (?:[\w'’.-]+ ){0,3}?(?:world cup|mundial)\b", source)
+               for y in pair if y}
+    cited = {int(y) for y in re.findall(_CUP + r" (?:de |del )?((?:19|20)\d\d)\b", copy)}
+    known = {int(y) for y in re.findall(r"\b(?:19|20)\d\d\b", source)}
+    women = re.search(r"\b(?:femenin\w*|women\w*|uswnt|lionesses|jugadoras|futbolista argentina|nwsl)\b", copy + " " + source)
+    return any(y not in written and not (y in WORLD_CUPS and y in known) and not (women and y in WOMEN_CUPS) for y in cited)
+
+
+_NAME = r"[A-ZÁÉÍÓÚÑ][\w'’-]{2,}"
+_PARENT = re.compile(rf"\b(?:hij[oa]s?|hijastr[oa]s?) (?:de |del )(?:(?!del? )[a-záéíóúñ]+ ){{0,4}}({_NAME}(?: {_NAME}){{0,2}})"
+                     rf"|\b(?:son|daughter|child) of ({_NAME}(?: {_NAME}){{0,2}})|({_NAME}(?: {_NAME}){{0,2}})['’]s (?:\w+ )?(?:son|daughter)\b")
+
+
+def _parents(text, full=False):
+    """With full, only name and surname count: "son of Celtic's shareholder" names nobody."""
+    return {w for groups in _PARENT.findall(text) for name in groups if len(name.split()) > full
+            for w in plain(name).split() if len(w) > 2}
+
+
+def wrong_parent(headline, caption, source):
+    """Only judged when the source names the father or mother in so many words."""
+    real = _parents(source, full=True)
+    if not real:
+        return False
+    if any(not _parents(m.group()) & real for text in (headline, caption) for m in _PARENT.finditer(text)):
+        return True
+    # "mientras su hijo escapaba" makes the child belong to whoever the headline names.
+    loose = re.search(r"\b(?:su|el|la|sus|los|las) hij[oa]s?\b(?! (?:de|del)\b)", plain(headline))
+    return bool(loose and not real & set(re.findall(r"\w+", plain(headline))))
+
+
 def missing_source(row):
     kind, pattern = requirements(str(row.get("title") or ""))
     raw = plain(" ".join(str(row.get(k) or "") for k in ("title","description","article_context")))
@@ -162,6 +203,10 @@ def error(row, excerpt=None):
         if ("promedio historico" not in source or len(numbers) < 2
                 or not numbers <= {figure(n) for n in measures(source)}):
             return "missing_comparison"
+    if excerpt is None and invented_world_cup(headline + ". " + caption, " ".join((title, description, context))):
+        return "invented_world_cup"
+    if excerpt is None and wrong_parent(headline, caption, " ".join((title, description, context))):
+        return "wrong_parent"
     if excerpt is None and unkept_promise(headline, caption):
         return "missing_answer"
     # An award that went to someone else is not an "exclusión".
