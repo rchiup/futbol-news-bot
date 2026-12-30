@@ -116,8 +116,8 @@
       "blocked_until_utc": 1798620736
     },
     "openrouter": {
-      "attempts": 18,
-      "success": 6,
+      "attempts": 19,
+      "success": 7,
       "failures": 4,
       "latencies_ms": [
         134180,
@@ -125,12 +125,14 @@
         19373,
         677358,
         444808,
-        28020
+        28020,
+        21011
       ],
       "quality": [
         100,
         85,
         85,
+        100,
         100,
         100,
         100
@@ -283,7 +285,6 @@
     "openrouter": {
       "recent": [
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -321,7 +322,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -376,26 +378,6 @@
     }
   },
   "cache": {
-    "1814210d12f342f540ad5239": {
-      "at": 1798417027,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Palmeiras cierra refuerzo millonario para la Recopa",
-        "caption": "Palmeiras confirmó la llegada de un refuerzo millonario de cara a la Recopa. El fichaje, sin revelar nombre, llega mientras Abel Ferreira prepara al plantel para los partidos finales del 18 y 25 de febrero.",
-        "cover": "Refuerzo millonario",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Boca"
-        ],
-        "competicion": [
-          "Recopa"
-        ],
-        "ciudad": []
-      }
-    },
     "a0b6edd27aa1884f6cbf2bfb": {
       "at": 1798417187,
       "provider": "openrouter",
@@ -4977,6 +4959,15 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "0fc01cd9ef2ad9273c6388f8": {
+      "at": 1798620421,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Rayan Cherki podría salir del Manchester City",
+        "caption": "Rayan Cherki está vinculado a una posible salida del Manchester City. Según Transfer Talk, el delantero francés está evaluando ofertas, aunque todavía no se ha confirmado ningún acuerdo."
       }
     }
   }
