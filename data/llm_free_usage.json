@@ -98,11 +98,10 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 100,
-      "success": 30,
-      "failures": 47,
+      "attempts": 102,
+      "success": 31,
+      "failures": 48,
       "latencies_ms": [
-        1597,
         1695,
         1750,
         902,
@@ -131,7 +130,8 @@
         1800,
         1997,
         1625,
-        1569
+        1569,
+        880
       ],
       "quality": [
         100,
@@ -140,7 +140,6 @@
         100,
         100,
         100,
-        100,
         70,
         70,
         100,
@@ -163,11 +162,12 @@
         85,
         100,
         85,
+        100,
         100
       ],
       "rejections": 23,
       "last_error": "http_429",
-      "blocked_until_utc": 1798670795
+      "blocked_until_utc": 1798672450
     },
     "openrouter": {
       "attempts": 40,
@@ -209,8 +209,6 @@
         "err",
         "rej",
         "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "ok",
@@ -245,10 +243,12 @@
         "err",
         "ok",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798670795
+      "open_until_utc": 1798672450
     },
     "gemini": {
       "recent": [
@@ -438,43 +438,6 @@
     }
   },
   "cache": {
-    "26903545608a89bfa78b4235": {
-      "at": 1798464522,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Alejandro Balde prefiere a Liverpool por sobre Manchester United en enero",
-        "caption": "Alejandro Balde considera más atractiva la propuesta de Liverpool ante su falta de minutos en Barcelona bajo la conducción de Hansi Flick. El lateral español condicionó su continuidad en el club catalán a un aumento real en su participación en el primer equipo.",
-        "cover": "Balde prefiere Liverpool",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Hansi Flick",
-          "Deco",
-          "Xavi Espart",
-          "Joao Cancelo",
-          "Gerard Martin",
-          "Kostas Tsimikas",
-          "Bruno Fernandes"
-        ],
-        "clubes": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester United",
-          "Newcastle",
-          "Brighton"
-        ],
-        "competicion": [
-          "LaLiga",
-          "Premier League"
-        ],
-        "ciudad": [
-          "Barcelona",
-          "Liverpool",
-          "Manchester"
-        ]
-      }
-    },
     "496410fea0128623e327ed70": {
       "at": 1798464712,
       "provider": "gemini",
@@ -4967,6 +4930,25 @@
           "La Plata",
           "Avellaneda"
         ]
+      }
+    },
+    "733a5b5c8a1bd3534005ee85": {
+      "at": 1798670848,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julián Álvarez vuelve al once titular del Atlético de Madrid",
+        "caption": "Julián Álvarez vuelve al once titular del Atlético de Madrid tras recuperarse de una lesión. El delantero se perdió los últimos tres partidos del Atleti por un golpe y ahora está disponible para el próximo compromiso.",
+        "cover": "Titular",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
