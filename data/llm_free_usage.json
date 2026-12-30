@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 74,
-      "success": 24,
-      "failures": 32,
+      "attempts": 76,
+      "success": 25,
+      "failures": 33,
       "latencies_ms": [
         1597,
         1695,
@@ -125,7 +125,8 @@
         1857,
         1491,
         1732,
-        1510
+        1510,
+        1592
       ],
       "quality": [
         100,
@@ -151,11 +152,12 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 18,
       "last_error": "http_429",
-      "blocked_until_utc": 1798653125
+      "blocked_until_utc": 1798653963
     },
     "openrouter": {
       "attempts": 40,
@@ -195,8 +197,6 @@
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -233,10 +233,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798653125
+      "consecutive_errors": 1,
+      "open_until_utc": 1798653963
     },
     "gemini": {
       "recent": [
@@ -426,26 +428,6 @@
     }
   },
   "cache": {
-    "5226a4a71b62e14822c3c0e6": {
-      "at": 1798460881,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Palmeiras enfrenta 11 partidos en un mes y medio",
-        "caption": "El Verdao disputará 11 compromisos oficiales en apenas mes y medio, lo que puede generar un fuerte desgaste antes de enfrentar a Boca por la Recopa Sudamericana, según Olé Argentina. Este calendario apretado puede afectar su rendimiento en la serie contra el Xeneize.",
-        "cover": "11 partidos",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Palmeiras",
-          "Boca"
-        ],
-        "competicion": [
-          "Recopa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "8690182a7c8731794d95f499": {
       "at": 1798461098,
       "provider": "groq",
@@ -4949,6 +4931,28 @@
         "ciudad": [
           "La Plata"
         ]
+      }
+    },
+    "e47f688704ee9df786ea3532": {
+      "at": 1798653219,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Independiente del Valle nombra a Diego Martínez como DT",
+        "caption": "Diego Martínez llega a Independiente del Valle para asumir el cargo de DT, reemplazando a Joaquín Papa, quien se fue a Flamengo tras ganar el triplete. El nuevo técnico viajará a Ecuador el 3 de enero para iniciar la pretemporada del plantel.",
+        "cover": "Nuevo DT",
+        "visual_subject": "Diego Martínez",
+        "personas": [
+          "Diego Martínez",
+          "Joaquín Papa"
+        ],
+        "clubes": [
+          "Independiente del Valle",
+          "Huracán",
+          "Flamengo"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
