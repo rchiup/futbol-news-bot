@@ -2,9 +2,9 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 15,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         5528,
         8534,
@@ -41,7 +41,7 @@
       ],
       "rejections": 10,
       "last_error": "http_429",
-      "blocked_until_utc": 1798596032
+      "blocked_until_utc": 1798600973
     },
     "gemini": {
       "attempts": 20,
@@ -78,7 +78,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 3,
       "failures": 4,
       "latencies_ms": [
@@ -91,16 +91,29 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798595512
+    },
+    "openrouter": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 1,
+      "latencies_ms": [
+        134180
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 0,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "err",
         "err",
@@ -139,6 +152,7 @@
         "err",
         "err",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -192,7 +206,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -227,19 +240,18 @@
         "rej",
         "rej",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798596032
+      "consecutive_errors": 6,
+      "open_until_utc": 1798600973
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -277,10 +289,12 @@
         "err",
         "err",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798596687
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -332,30 +346,6 @@
     }
   },
   "cache": {
-    "72dc64429b691b9e5ec69343": {
-      "at": 1798403843,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca Juniors cede a préstamo a Renzo Giampaoli y Joaquín Ruiz",
-        "caption": "Renzo Giampaoli y Joaquín Ruiz continuarán sus carreras en Platense y Godoy Cruz respectivamente. La decisión responde al pedido del entrenador Rodolfo Arruabarrena de reducir el plantel. Giampaoli disputó 54 partidos en Gimnasia y Esgrima La Plata, mientras que Ruiz apenas jugó tres partidos oficiales en Boca Juniors.",
-        "cover": "Préstamo",
-        "visual_subject": "Renzo Giampaoli",
-        "personas": [
-          "Renzo Giampaoli",
-          "Joaquín Ruiz",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Platense",
-          "Godoy Cruz",
-          "Gimnasia y Esgrima La Plata"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "45e4f584c788c57ee77a852c": {
       "at": 1798404110,
       "provider": "groq",
@@ -5022,6 +5012,26 @@
         "ciudad": [
           "Dubái"
         ]
+      }
+    },
+    "d3f9db4d1cffaf3eab6904c2": {
+      "at": 1798597062,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River Plate estudia el semestre de los 14 borrados",
+        "caption": [
+          "River Plate apartó a 14 jugadores en el mercado invernal",
+          "Seis meses después, algunos son campeones, otros apenas minutos y uno retorna ahora"
+        ],
+        "cover": "14 borrados",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
