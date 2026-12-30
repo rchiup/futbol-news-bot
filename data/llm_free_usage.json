@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 43,
-      "success": 17,
+      "attempts": 44,
+      "success": 18,
       "failures": 15,
       "latencies_ms": [
         1597,
@@ -98,7 +98,8 @@
         1023,
         2203,
         2183,
-        772
+        772,
+        1201
       ],
       "quality": [
         100,
@@ -117,6 +118,7 @@
         100,
         100,
         70,
+        100,
         100
       ],
       "rejections": 11,
@@ -160,7 +162,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -199,6 +200,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -392,30 +394,6 @@
     }
   },
   "cache": {
-    "e40319b760295d10bf0aea69": {
-      "at": 1798440486,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Demichelis analiza la derrota de Argentina ante España",
-        "caption": "Martín Demichelis destacó la actuación de España en el Mundial y habló del desgaste emocional de Argentina después de vencer a Inglaterra. Demichelis subrayó la importancia de la victoria de la Furia Roja. El entrenador del RB Leipzig habló en una rueda de prensa en Alemania.",
-        "cover": "Derrota de Argentina",
-        "visual_subject": "Martín Demichelis",
-        "personas": [
-          "Martín Demichelis"
-        ],
-        "clubes": [
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Mundial",
-          "Copa Alemana"
-        ],
-        "ciudad": [
-          "Alemania"
-        ]
-      }
-    },
     "f95b92a288975d52232a1687": {
       "at": 1798443954,
       "provider": "cloudflare",
@@ -4948,6 +4926,15 @@
       "data": {
         "headline": "Manchester United permite salida de Amad Diallo y PSG se interesa",
         "caption": "Manchester United permitirá que el extremo Amad Diallo salga en el mercado de enero y el PSG ha intensificado su interés. Según Transfer Talk, el club inglés no cerró una oferta, pero el parisino estaría negociando su fichaje."
+      }
+    },
+    "f3d91d405eb166e2fb701308": {
+      "at": 1798627979,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Messi predijo su Mundial 2011 mientras escapaba el hijo",
+        "caption": "En 2011, Lionel Messi declaró que “algo me dice que lo voy a conseguir” antes de que Argentina ganara el Mundial. La entrevista se volvió viral al mostrarse a Agustín, hijo de la periodista Verónica Brunati, escapando del cochecito en plena entrevista detrás del astro."
       }
     }
   }
