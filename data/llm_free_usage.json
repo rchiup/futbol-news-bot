@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 84,
-      "success": 27,
-      "failures": 38,
+      "attempts": 86,
+      "success": 28,
+      "failures": 39,
       "latencies_ms": [
         1597,
         1695,
@@ -128,7 +128,8 @@
         1510,
         1592,
         2044,
-        1800
+        1800,
+        1997
       ],
       "quality": [
         100,
@@ -157,11 +158,12 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 19,
       "last_error": "http_429",
-      "blocked_until_utc": 1798659384
+      "blocked_until_utc": 1798660573
     },
     "openrouter": {
       "attempts": 40,
@@ -200,8 +202,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "err",
         "ok",
@@ -210,12 +210,6 @@
         "err",
         "err",
         "rej",
-        "err",
-        "rej",
-        "err",
-        "rej",
-        "err",
-        "ok",
         "err",
         "rej",
         "err",
@@ -223,6 +217,12 @@
         "err",
         "ok",
         "err",
+        "rej",
+        "err",
+        "rej",
+        "err",
+        "ok",
+        "err",
         "ok",
         "err",
         "ok",
@@ -239,10 +239,12 @@
         "err",
         "rej",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798659384
+      "consecutive_errors": 1,
+      "open_until_utc": 1798660573
     },
     "gemini": {
       "recent": [
@@ -432,30 +434,6 @@
     }
   },
   "cache": {
-    "e7f6b3d6b85f71318a85e5c2": {
-      "at": 1798463069,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Thierry Henry sigue siendo la cara del Arsenal sobre Mikel Arteta",
-        "caption": "Thierry Henry mantiene su estatus como el referente histórico del Arsenal en la Premier League. El plantel actual de Mikel Arteta no logra desplazar la imagen del francés en la lucha por el título.",
-        "cover": "Thierry Henry",
-        "visual_subject": "Thierry Henry",
-        "personas": [
-          "Thierry Henry",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "e809ab3efa021c243fc7b4ab": {
       "at": 1798464293,
       "provider": "gemini",
@@ -4961,6 +4939,33 @@
         "ciudad": [
           "Montevideo",
           "Maldonado"
+        ]
+      }
+    },
+    "978432af310a945fa0be824f": {
+      "at": 1798659462,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Marchesín revierte con Estudiantes y ficha por Independiente",
+        "caption": "El arquero de 38 años, Agustín Marchesín, revocó el acuerdo verbal con Estudiantes y firmó con Independiente. Tras la salida de Boca, el Rojo le ofreció un contrato de un año con opción a renovar, mientras Estudiantes deberá buscar sustituto al retiro de Muslera.",
+        "cover": "Marchesín a Independiente",
+        "visual_subject": "Agustín Marchesín",
+        "personas": [
+          "Agustín Marchesín",
+          "Luciano Nakis",
+          "Damián Albil"
+        ],
+        "clubes": [
+          "Estudiantes de La Plata",
+          "Independiente",
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "La Plata",
+          "Avellaneda",
+          "Buenos Aires"
         ]
       }
     }
