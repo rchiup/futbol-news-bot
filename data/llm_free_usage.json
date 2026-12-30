@@ -2,8 +2,8 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 13,
+      "attempts": 25,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         5528,
@@ -18,7 +18,9 @@
         6504,
         4568,
         7731,
-        2709
+        2709,
+        10515,
+        2875
       ],
       "quality": [
         100,
@@ -33,14 +35,16 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 7,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "gemini": {
-      "attempts": 9,
-      "success": 6,
+      "attempts": 12,
+      "success": 8,
       "failures": 1,
       "latencies_ms": [
         944,
@@ -48,7 +52,9 @@
         785,
         1007,
         1169,
-        959
+        959,
+        930,
+        960
       ],
       "quality": [
         100,
@@ -56,10 +62,12 @@
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 2,
-      "last_error": "timeout",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "groq": {
@@ -123,9 +131,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -162,6 +167,9 @@
         "err",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -170,11 +178,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "ok",
@@ -208,6 +211,11 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -309,109 +317,6 @@
     }
   },
   "cache": {
-    "cad97bfc281b8422c34f93a4": {
-      "at": 1798389261,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Joao Pedro regresa al Chelsea, anota tres y se lesiona",
-        "caption": "Joao Pedro regreso al Chelsea tras meses fuera y anotó tres goles contra Coventry. Sin embargo, salió lesionado poco después del tercer gol, según el reporte del partido.",
-        "cover": "Joao Pedro lesión",
-        "visual_subject": "Joao Pedro",
-        "personas": [
-          "Joao Pedro",
-          "Cole Palmer",
-          "Maxence Lacroix",
-          "Emiliano Martinez"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Coventry City"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Coventry"
-      }
-    },
-    "1f7652ccfd50a489730755e4": {
-      "at": 1798393645,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Lautaro Martínez, el mejor pago del calcio",
-        "caption": "Lautaro Martínez cobra 9 millones de euros por año en Inter. Nicolás Paz, una debilidad de Real Madrid, puede regresar al club por 80 millones de euros en 2027.",
-        "cover": "9 millones",
-        "visual_subject": "Lautaro Martínez",
-        "personas": [
-          "Lautaro Martínez",
-          "Nicolás Paz",
-          "Lionel Scaloni",
-          "Lionel Messi",
-          "Césc Fábregas",
-          "Raúl González",
-          "Florentino Pérez"
-        ],
-        "clubes": [
-          "Inter",
-          "Real Madrid",
-          "Racing",
-          "Como",
-          "Lazio",
-          "Sassuolo"
-        ],
-        "competicion": [
-          "Serie A"
-        ],
-        "ciudad": [
-          "Milán"
-        ]
-      }
-    },
-    "3c992ecb8c0fe543f1fdea31": {
-      "at": 1798393647,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arquero de Al Nassr falla en Champions League de Asia",
-        "caption": "El arquero de Al Nassr cometió un error grave en el partido ante Al Wasl. El partido era por la tercera fecha de la competencia continental. Olé Argentina informa sobre el blooper.",
-        "cover": "Blooper",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Al Nassr",
-          "Al Wasl"
-        ],
-        "competicion": [
-          "Champions League de Asia"
-        ],
-        "ciudad": []
-      }
-    },
-    "8431117058968ae4d6db081d": {
-      "at": 1798394126,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Montoya señala subestimación de Leclerc a Hamilton, desata bronca en Ferrari",
-        "caption": "Juan Pablo Montoya afirmó que Charles Leclerc se subestimó a Lewis Hamilton, lo que tensionó la convivencia en la Scuderia. El ex piloto colombiano dijo que la presión del británico eclipsó a Leclerc y perjudicó el funcionamiento colectivo durante la temporada pasada. Sus declaraciones llegan cuando Ferrari busca reemplazar a Fred Vasseur y se rumorea la posible llegada de Christian Horner.",
-        "cover": "Bronca Ferrari",
-        "visual_subject": "Juan Pablo Montoya",
-        "personas": [
-          "Juan Pablo Montoya",
-          "Charles Leclerc",
-          "Lewis Hamilton",
-          "Fred Vasseur",
-          "Christian Horner"
-        ],
-        "clubes": [
-          "Ferrari",
-          "Mercedes"
-        ],
-        "competicion": [
-          "Formula 1"
-        ],
-        "ciudad": []
-      }
-    },
     "02665a6d47e7c14806a2c865": {
       "at": 1798395371,
       "provider": "gemini",
@@ -5031,6 +4936,93 @@
         "competicion": [],
         "ciudad": [
           "San Pablo"
+        ]
+      }
+    },
+    "9c9f880b164b8d035e39a449": {
+      "at": 1798589882,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rulli salva a Manchester City",
+        "caption": "El arquero debutante Rulli hizo una sensacional atajada para mantener el marcador 0-0 contra Everton. Los locales dominan el partido y han tenido varias oportunidades de gol, incluyendo un disparo de Dewsbury-Hall que pegó en el travesaño. Manchester City apenas ha creado ocasiones, con solo 0.08 xG y sin disparos a puerta.",
+        "cover": "0-0",
+        "visual_subject": "Rulli",
+        "personas": [
+          "Rulli",
+          "Tarkowski",
+          "Alcaraz",
+          "Donnarumma",
+          "George",
+          "Dewsbury-Hall"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Everton"
+        ],
+        "competicion": "Premier League",
+        "ciudad": ""
+      }
+    },
+    "8753629496fdcf67bd03d68c": {
+      "at": 1798589887,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Max Verstappen se compara con Tadej Pogacar por su gestión energética",
+        "caption": "Max Verstappen bromeó sobre su dominio en la gestión de energía bajo el nuevo reglamento de la Fórmula 1. El neerlandés comparó su estilo de manejo con el del ciclista esloveno tras destacar en las últimas carreras de la temporada.",
+        "cover": "Verstappen y Pogacar",
+        "visual_subject": "Max Verstappen",
+        "personas": [
+          "Max Verstappen",
+          "Tadej Pogacar",
+          "Pierre Gasly"
+        ],
+        "clubes": [],
+        "competicion": "Fórmula 1",
+        "ciudad": "Las Vegas"
+      }
+    },
+    "b29b46ca0afff143478667ec": {
+      "at": 1798589899,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Un muerto y partido suspendido tras tiroteo en el fútbol somalí",
+        "caption": "El encuentro entre Deg Karaan y Deg Daru-salaam por el torneo de Benadir terminó en tragedia tras una invasión de cancha y disparos. Como consecuencia del caos, uno de los clubes involucrados fue expulsado de la competencia por un año.",
+        "cover": "Tiroteo en Somalia",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Deg Karaan",
+          "Deg Daru-salaam"
+        ],
+        "competicion": "Benadir District Tournament",
+        "ciudad": "Somalia"
+      }
+    },
+    "8af08c068de6192531aecb18": {
+      "at": 1798589901,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Michelle Cooper ficha por Seattle",
+        "caption": "Michelle Cooper se une a Seattle Reign por 1.6 millones de dólares, la transferencia más grande dentro de la NWSL. La jugadora estadounidense llega desde Kansas City Current.",
+        "cover": "1.6 millones",
+        "visual_subject": "Michelle Cooper",
+        "personas": [
+          "Michelle Cooper"
+        ],
+        "clubes": [
+          "Seattle Reign",
+          "Kansas City Current"
+        ],
+        "competicion": [
+          "NWSL"
+        ],
+        "ciudad": [
+          "Seattle",
+          "Kansas City"
         ]
       }
     }
