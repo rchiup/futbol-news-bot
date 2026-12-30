@@ -118,7 +118,7 @@
       "blocked_until_utc": 1798622787
     },
     "openrouter": {
-      "attempts": 22,
+      "attempts": 24,
       "success": 7,
       "failures": 6,
       "latencies_ms": [
@@ -139,8 +139,8 @@
         100,
         100
       ],
-      "rejections": 9,
-      "last_error": "invalid_output",
+      "rejections": 11,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -286,8 +286,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "err",
         "ok",
         "err",
         "rej",
@@ -325,7 +323,9 @@
         "ok",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 0
