@@ -78,9 +78,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 12,
+      "attempts": 13,
       "success": 3,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         1597,
         1695,
@@ -93,22 +93,24 @@
       ],
       "rejections": 3,
       "last_error": "http_429",
-      "blocked_until_utc": 1798598782
+      "blocked_until_utc": 1798599286
     },
     "openrouter": {
-      "attempts": 5,
-      "success": 2,
-      "failures": 3,
+      "attempts": 9,
+      "success": 3,
+      "failures": 4,
       "latencies_ms": [
         134180,
-        388659
+        388659,
+        19373
       ],
       "quality": [
         100,
+        85,
         85
       ],
-      "rejections": 0,
-      "last_error": "invalid_output",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     }
   },
@@ -117,7 +119,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
         "ok",
         "ok",
         "err",
@@ -154,11 +155,12 @@
         "ok",
         "rej",
         "rej",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798598782
+      "consecutive_errors": 3,
+      "open_until_utc": 1798599286
     },
     "gemini": {
       "recent": [
@@ -256,10 +258,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -293,9 +291,13 @@
         "err",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok",
+        "rej",
+        "err",
+        "rej"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -348,34 +350,6 @@
     }
   },
   "cache": {
-    "0ebb76377fdb70999f9f9b84": {
-      "at": 1798405310,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool prepara oferta por Alejandro Balde",
-        "caption": "Alejandro Balde es el objetivo principal de Liverpool para el lateral izquierdo. El club utiliza la misma estructura que con Ronald Araujo. Barça prefiere vender, pero pide condiciones para hacer la opción de compra obligatoria. Balde ha jugado solo cuatro veces en LaLiga esta temporada y ha recibido más minutos recientemente, lo que ha hecho que se sienta más cómodo en el equipo.",
-        "cover": "Oferta por Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Ronald Araujo",
-          "Juan Jesus",
-          "Hansi Flick",
-          "Joan Laporta"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Barcelona",
-          "Manchester United"
-        ],
-        "competicion": [
-          "LaLiga",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "8dafc498977f39186ceffb34": {
       "at": 1798406604,
       "provider": "cloudflare",
@@ -5013,6 +4987,41 @@
       "data": {
         "headline": "Bayern Munich responde a la exclusión de Harry Kane",
         "caption": "Harry Kane, reciente ganador del Ballon d'Or, no recibió ningún premio en los Globe Soccer Awards, donde Kylian Mbappe y Lamine Yamal se llevaron los trofeos. Mbappe fue coronado como el Mejor Jugador del año calendario 2026 y también ganó el premio al Mejor Delantero de 2026. La votación se hizo con la combinación de los votos del Globe Soccer Jury y millones de hinchas de fútbol de todo el mundo."
+      }
+    },
+    "429d4502a73aa48bcacbf147": {
+      "at": 1798598826,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Prestianni brilla en el clásico y su pase vale 60 millones",
+        "caption": "Gianluca Prestianni fue la figura del clásico ante Sporting Lisboa con un gol y una asistencia en el 3-1 de Benfica. El ex Vélez suma 16 goles y 9 asistencias en 28 partidos esta temporada y su pase está valuado en 60 millones de euros. El PSG de Luis Enrique lo tiene en carpeta para cubrir las bajas de Désiré Doué y Khvicha Kvaratskhelia, según informó Clarín Deportes.",
+        "cover": "Figura en clásico",
+        "visual_subject": "Gianluca Prestianni",
+        "personas": [
+          "Gianluca Prestianni",
+          "Rodrigo Zalazar",
+          "Vangelis Pavlidis",
+          "Claudio Echeverri",
+          "Dodi Lukébakio",
+          "Lionel Scaloni",
+          "Vinicius Jr.",
+          "Luis Enrique",
+          "Désiré Doué",
+          "Khvicha Kvaratskhelia"
+        ],
+        "clubes": [
+          "Benfica",
+          "Sporting Lisboa",
+          "Vélez Sarsfield",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Liga Portugal"
+        ],
+        "ciudad": [
+          "Lisboa"
+        ]
       }
     }
   }
