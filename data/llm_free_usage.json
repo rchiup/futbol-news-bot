@@ -2,8 +2,8 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 57,
-      "success": 24,
+      "attempts": 58,
+      "success": 25,
       "failures": 8,
       "latencies_ms": [
         5528,
@@ -29,7 +29,8 @@
         3530,
         6184,
         2878,
-        5342
+        5342,
+        4550
       ],
       "quality": [
         100,
@@ -55,7 +56,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 25,
       "last_error": "content_rejected",
@@ -279,7 +281,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -315,7 +316,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -416,30 +418,6 @@
     }
   },
   "cache": {
-    "a9ee5bb1b24f918b5c224773": {
-      "at": 1798456780,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Emery afirma que Garnacho quiere irse; Chelsea lo margina",
-        "caption": "El DT Unai Emery aseguró que está claro que Alejandro Garnacho quiere irse del Aston Villa. El club inglés rehúsa activar la cláusula de compra obligatoria de 425 millones de libras, y el Chelsea, dueño del pase, tampoco lo incluye en sus planes, según informó Clarín Deportes.",
-        "cover": "Cláusula 425 mln",
-        "visual_subject": "Alejandro Garnacho",
-        "personas": [
-          "Alejandro Garnacho",
-          "Unai Emery",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "ea0a2ee369cc839927f5c736": {
       "at": 1798457768,
       "provider": "groq",
@@ -4960,6 +4938,28 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "a2e57b98457093f9e62da976": {
+      "at": 1798637149,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Julián Quiñones despide a su esposa en Monterrey",
+        "caption": "El goleador de la selección de México, Julián Quiñones, despidió a su esposa Ana Gabriela en Monterrey después de que ella murió inesperadamente. La modelo e influencer sufrió una descompensación y falleció en un centro de salud local. Quiñones estuvo acompañado por sus seres queridos durante los servicios funerarios y la misa religiosa. La pareja había celebrado la Navidad en familia apenas unos días antes de que se conociera la noticia de su muerte.",
+        "cover": "Fallecimiento de Ana Gabriela",
+        "visual_subject": "Julián Quiñones",
+        "personas": [
+          "Julián Quiñones",
+          "Ana Gabriela"
+        ],
+        "clubes": [
+          "Al Qadisiya"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Monterrey"
+        ]
       }
     }
   }
