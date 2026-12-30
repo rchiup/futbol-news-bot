@@ -2,8 +2,8 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 55,
-      "success": 23,
+      "attempts": 57,
+      "success": 24,
       "failures": 8,
       "latencies_ms": [
         5528,
@@ -28,7 +28,8 @@
         3895,
         3530,
         6184,
-        2878
+        2878,
+        5342
       ],
       "quality": [
         100,
@@ -53,9 +54,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798634977
     },
@@ -278,8 +280,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -313,6 +313,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -414,35 +416,6 @@
     }
   },
   "cache": {
-    "8f9f169ed36eeeef1a25ba06": {
-      "at": 1798456685,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool puede fichar a Yankuba Minteh",
-        "caption": "Liverpool tendría una nueva chance de fichar al extremo de Brighton Yankuba Minteh en enero. Minteh es un objetivo a largo plazo de Liverpool, y los Reds lo buscaron en el mercado de verano. Brighton podría estar abierto a venderlo si tienen un mes para reemplazarlo.",
-        "cover": "Yankuba Minteh",
-        "visual_subject": "Yankuba Minteh",
-        "personas": [
-          "Yankuba Minteh",
-          "Mohamed Salah",
-          "Andoni Iraola",
-          "Federico Chiesa",
-          "Ismaila Sarr"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Brighton",
-          "Crystal Palace",
-          "Manchester City",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a9ee5bb1b24f918b5c224773": {
       "at": 1798456780,
       "provider": "groq",
@@ -4961,6 +4934,30 @@
         ],
         "competicion": [
           "La Liga"
+        ],
+        "ciudad": []
+      }
+    },
+    "cef78e743fe9319b5c96a7fb": {
+      "at": 1798637024,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Chris Sutton duda de Liverpool y Alexander Isak",
+        "caption": "Chris Sutton no está convencido por Liverpool ni por Alexander Isak, quien no ha marcado en los últimos siete partidos de la Premier League. Sutton predice una victoria 3-1 para Aston Villa. El técnico de Liverpool, Andoni Iraola, analiza las oportunidades perdidas por su equipo y busca mejorar su eficacia ofensiva.",
+        "cover": "Duda de Liverpool",
+        "visual_subject": "Chris Sutton",
+        "personas": [
+          "Chris Sutton",
+          "Alexander Isak",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
