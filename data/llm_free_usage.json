@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 26,
-      "success": 10,
+      "attempts": 27,
+      "success": 11,
       "failures": 7,
       "latencies_ms": [
         1597,
@@ -91,7 +91,8 @@
         1058,
         1051,
         1003,
-        748
+        748,
+        1749
       ],
       "quality": [
         100,
@@ -103,7 +104,8 @@
         100,
         70,
         70,
-        100
+        100,
+        85
       ],
       "rejections": 9,
       "last_error": "content_rejected",
@@ -132,11 +134,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -175,7 +176,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -368,30 +370,6 @@
     }
   },
   "cache": {
-    "12f3124500ae12dc02cea171": {
-      "at": 1798412385,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Incidentes en la final de la Copa de Turquía",
-        "caption": "Hinchas de Galatasaray y Fenerbahçe lanzaron bengalas encendidas a la cancha, lo que provocó daños en el parquet y obligó a desalojar el estadio. El partido se detuvo con 1 minuto y 42 segundos por jugarse del tercer cuarto, mientras Galatasaray Çağdaş Faktoring ganaba 42 a 35 frente a Fenerbahçe Tarfin. Los árbitros ordenaron un cuarto anuncio por megafonía ante los disturbios y las consignas hostiles provenientes de las tribunas.",
-        "cover": "Incendio en la cancha",
-        "visual_subject": "",
-        "personas": [
-          "Aziz Yıldırım"
-        ],
-        "clubes": [
-          "Galatasaray",
-          "Fenerbahçe"
-        ],
-        "competicion": [
-          "Copa de Turquía de básquet femenino"
-        ],
-        "ciudad": [
-          "Çayırova"
-        ]
-      }
-    },
     "e337b64447b9b5d1dcd0a832": {
       "at": 1798412617,
       "provider": "groq",
@@ -4957,6 +4935,35 @@
       "data": {
         "headline": "Mauro Ferraras lidera fiesta de River, Rafa Di Zeo homenajeado en Boca",
         "caption": "Los Borrachos del Tablón de River reunieron a 600 barras en Pilar bajo el liderazgo de Mauro Ferraras, exhibiendo banderas rivales, muestras de unidad y un famoso cantante de cumbia. En la celebración de Boca, la barra La Doce rindió tributo a Rafa Di Zeo, su jefe histórico, y prometió seguir impulsando la séptima Libertadores."
+      }
+    },
+    "ba123f600cfbfffb2b7562ee": {
+      "at": 1798616964,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Xavier Mbuyamba debuta en Champions League con LASK a los 24",
+        "caption": "Xavier Mbuyamba, el defensa comparado con Van Dijk, debutó en la Champions League con LASK a los 24 años. Tras pasar por Barcelona y Chelsea, donde sufrió lesiones y la salida de Lampard, el centroback recuperó su carrera en Austria y ahora vive su sueño europeo. El jugador dijo que el himno de la Champions lo emociona y que aún quiere seguir subiendo de nivel.",
+        "cover": "Debut Champions",
+        "visual_subject": "Xavier Mbuyamba",
+        "personas": [
+          "Xavier Mbuyamba"
+        ],
+        "clubes": [
+          "LASK",
+          "Barcelona",
+          "Chelsea",
+          "Volendam",
+          "MVV Maastricht"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": [
+          "Maastricht",
+          "Barcelona",
+          "London"
+        ]
       }
     }
   }
