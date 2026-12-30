@@ -42,6 +42,7 @@ import football_features
 import tennis_scorecards
 import reels
 import format_mix
+import interest
 import social_learning as learning
 import obs
 import platform_strategy
@@ -287,6 +288,8 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
     priority = audience_priority(item)
     if editor_approval.approved(item, platforms) or item.get("manual_requested"):
         return True
+    if interest.error(item):
+        return False
     if len(platforms) == 1:
         return audience_focus(item) >= 60 and story_weight(item) >= 0
     # Broader discovery for the editor board only.
