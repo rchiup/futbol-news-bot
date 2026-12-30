@@ -18,7 +18,7 @@ class PhotoBankTests(unittest.TestCase):
 
     def test_unverified_cache_does_not_block_valid_next_candidate(self):
         invalid = {"image_url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg"}
-        valid = {**invalid, "subject": "Arsenal", "license": "cc0", "file_page": "https://commons.wikimedia.org/wiki/File:Example.jpg"}
+        valid = {**invalid, "subject": "Arsenal", "identity": "wikidata", "license": "cc0", "file_page": "https://commons.wikimedia.org/wiki/File:Example.jpg"}
         with patch("photo_bank.load_bank", return_value={"club:liverpool": invalid, "club:arsenal": valid}):
             self.assertEqual(photo_bank.choose_photo({"title": "Liverpool gana a Arsenal"}), valid)
 

@@ -258,7 +258,7 @@ KICKERS = (
     (r"\b(?:apunt[oó] contra|apunta contra|cuestion\w*|critic\w*|pol[eé]mic\w*|denunci\w*|reclam\w*)\b", "POLÉMICA"),
     (r"\b(?:var|penal\w*|[aá]rbitr\w*|arbitraje|expuls\w*|roja)\b", "POLÉMICA ARBITRAL"),
     (r"\b(?:elimin\w*|queda fuera|descend\w*|descenso)\b", "GOLPE DURO"),
-    (r"\b(?:campe[oó]n|se coron\w*|t[ií]tulo)\b", "CAMPEÓN"),
+    (r"\b(?:se coron(?:a|ó|aron|an)|sal(?:e|ió|ieron) campe[oó]n(?:es)?|(?:gan|conquist)(?:a|ó|an|aron) (?:el|su|la) \w+ ?(?:t[ií]tulo|copa))\b", "CAMPEÓN"),
     (r"\b(?:r[eé]cord|hist[oó]ric\w*|racha)\b", "HISTÓRICO"),
     (r"\b(?:[uú]ltima hora|breaking)\b", "ÚLTIMO MOMENTO"),
 )
@@ -434,11 +434,10 @@ def _footer(draw, item, accent, y=1262):
 
 def _photo_credit(draw, text, x, y, width):
     """One quiet line. Shrinks before it ever drops the author or the licence."""
-    size = 18
-    while size > 12 and draw.textlength(text, font=font(size)) > width:
+    size = 15
+    while size > 12 and draw.textlength(text, font=font(size, bold=False)) > width:
         size -= 1
-    draw.text((x, y), text, font=font(size), anchor="lm", fill=(255, 255, 255, 150),
-              stroke_width=1, stroke_fill=(2, 6, 11, 140))
+    draw.text((x, y), text, font=font(size, bold=False), anchor="lm", fill=(116, 124, 136, 255))
 
 
 def _watermark(canvas, word, accent):
@@ -560,7 +559,7 @@ def render_card(item: dict, brand="CHAO FELICEVICH", destination: Path | None = 
         from portraits import photo_credit_on_image
         credit = photo_credit_on_image(item.get("portrait_info"))
         if credit:
-            _photo_credit(draw, credit, 64, 1276, 700)
+            _photo_credit(draw, credit, 64, 1326, 950)
     # AI-origin disclosure is handled in the caption, not burned into the image.
     canvas.convert("RGB").save(output, "JPEG", quality=91, optimize=True)
     return output

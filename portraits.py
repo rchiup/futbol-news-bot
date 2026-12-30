@@ -149,6 +149,8 @@ def photo_from_page(subject: str, qid: str, filename: str, page: dict, *, free_i
             "photographer": artist if credited or indexed else "",
             "credit_required": credited or indexed, "share_alike": share_alike,
             "width": int(record.get("width", 0)), "height": int(record.get("height", 0)),
+            "taken_on": "-".join(dated.groups()) if (dated := re.search(r"\b((?:19|20)\d{2})-(0[1-9]|1[0-2])\b", str(meta.get("DateTimeOriginal", {}).get("value", "")))) else "",
+            "scene": " ".join(page_context(page)).replace("|", " ")[:500],
             "taken": photo_year(str(meta.get("DateTimeOriginal", {}).get("value", "")) or filename),
             "file_page": "https://commons.wikimedia.org/wiki/File:" + quote(filename.replace(" ", "_")),
         }
@@ -188,6 +190,7 @@ def find_portrait(subject: str, session=requests) -> dict | None:
         filename = statements[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
         photo = _check_commons_file(subject, qid, filename, session)
         if photo:
+            photo["identity"] = "wikidata"
             return photo
 
     # When Wikidata's profile photo has incompatible rights, search the Commons

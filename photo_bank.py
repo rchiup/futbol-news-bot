@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 from datetime import datetime, timezone
 from quality_gate import photo_safe
+from shirts import suits, worn, teams_from_claims
 from portraits import normalize, page_context, photo_from_page, photo_year, NOT_A_PERSON, _get_json, _check_commons_file, WIKIDATA_API, COMMONS_API, reusable_rights
 import requests
 
@@ -16,7 +17,10 @@ def mentioned(name, story):
     key = normalize(name)
     return bool(key and len(key) >= 4 and re.search(r"(?<!\w)" + re.escape(key) + r"(?!\w)", normalize(story)))
 
-SEARCH_VERSION = 4  # Bump to make the warm-up look again for better photos.
+SEARCH_VERSION = 6  # Bump to make the warm-up look again for better photos.
+IDENTITY_SOURCES = {"wikidata", "wikipedia"}
+TRUSTED_PROVIDERS = {"Curated Commons", "Wikidata roster", "Wikipedia es", "Wikipedia en"}
+WIKIPEDIAS = ("en", "es", "pt", "fr", "it", "de", "nl")
 MIN_USABLE = 520  # Pixels of height left after a 4:5 crop; below this the face is mush.
 NOT_A_PORTRAIT = re.compile(
     r"\b(?:goals? by|by location|map|chart|graph|diagram|statistics|logo|crest|badge|signature|autograph|"
@@ -114,6 +118,11 @@ def load_bank():
     except (OSError,ValueError):
         return {}
 
+def known_teams(photo):
+    """Teams of the person shown, also for photos that came from another source."""
+    return photo.get("teams") or (load_bank().get("person:" + normalize(photo.get("subject") or "")) or {}).get("teams") or []
+
+
 def save_bank(bank):
     BANK.parent.mkdir(parents=True,exist_ok=True)
     tmp=BANK.with_suffix(".tmp")
@@ -158,7 +167,45 @@ def is_this_athlete(page, name, category=""):
     return any(mentioned(category or name, c) for c in categories.split("|"))
 
 
+def identity_confirmed(photo):
+    """Somebody other than the uploader says who this is.
+
+    "Unai Emery Manager.jpg" was a stranger: titles, tags and categories are all
+    written by whoever uploads the file. The person's Wikidata entry and their own
+    Wikipedia article are watched by editors.
+    """
+    return photo.get("identity") in IDENTITY_SOURCES or photo.get("photo_provider") in TRUSTED_PROVIDERS
+
+
+def used_in_biography(filenames, qid, session=requests):
+    """Which of these files illustrate the Wikipedia article about this very person."""
+    if not filenames:
+        return set()
+    links = _get_json(session, WIKIDATA_API, {"action": "wbgetentities", "ids": qid, "props": "sitelinks"})
+    links = links.get("entities", {}).get(qid, {}).get("sitelinks", {})
+    own = {(lang + ".wikipedia.org", links[lang + "wiki"]["title"].replace(" ", "_")) for lang in WIKIPEDIAS if links.get(lang + "wiki")}
+    if not own:
+        return set()
+    used, names = set(), list(filenames)
+    for start in range(0, len(names), 20):
+        params = {"action": "query", "titles": "|".join("File:" + n for n in names[start:start + 20]), "prop": "globalusage",
+                  "gulimit": 500, "gunamespace": 0, "gusite": "|".join(lang + "wiki" for lang in WIKIPEDIAS)}
+        for _ in range(4):
+            data = _get_json(session, COMMONS_API, params)
+            for page in data.get("query", {}).get("pages", {}).values():
+                if any((u.get("wiki"), str(u.get("title", "")).replace(" ", "_")) in own for u in page.get("globalusage", [])):
+                    used.add(str(page.get("title", ""))[5:])
+            if not data.get("continue"):
+                break
+            params = {**params, **data["continue"]}
+    return used
+
+
 def good_enough(photo):
+    return identity_confirmed(photo) and presentable(photo)
+
+
+def presentable(photo):
     size = usable_height(photo)
     filename = str(photo.get("commons_filename") or "")
     if photo.get("unverified") or shows_someone_else(filename):
@@ -181,20 +228,22 @@ def quality(photo):
     points += 3 if age <= 1 else 2 if age <= 3 else 1 if age <= 6 else 0 if age <= 9 else -3  # Coaches in their playing days.
     if (photo.get("width") or 0) > 1.3 * (photo.get("height") or 1) and size is not None:
         points -= 1
+    if size is not None and (photo.get("height") or 0) > 2.2 * (photo.get("width") or 1):
+        points -= 2  # A full-body strip: the card would cut off the head.
     if re.search(r"\b(?:with|con)\b", filename, re.I):
         points -= 2
     return points
 
 
-def clubs_named(text):
-    return [c for c in CLUBS if mentioned(c, text)]
-
-
-def fit_for_story(photo, item):
-    """Quality, minus the wrong shirt: Maresca in a Chelsea jacket illustrated City news."""
-    worn = set(photo.get("clubs") or []) | set(clubs_named(str(photo.get("commons_filename") or "")))
-    story = clubs_named(" ".join(str(item.get(k) or "") for k in ("title", "description", "headline")))
-    return quality(photo) - (3 if worn and story and not worn.intersection(story) else 0)
+def varied(photos, keep=6):
+    """The best photo in each shirt first, so club and national news both find theirs."""
+    seen, first, rest = set(), [], []
+    for photo in photos:
+        kind, teams, _ = worn(photo, photo.get("teams") or [])
+        shirt = (kind, *sorted(t["names"][0] for t in teams))
+        (rest if shirt in seen else first).append(photo)
+        seen.add(shirt)
+    return (first + rest)[:keep]
 
 
 def visual_rank(photo, context=()):
@@ -224,8 +273,7 @@ def commons_photos(name, qid, session=requests, category=""):
             if search.startswith("intitle") and not is_this_athlete(page, name, category):
                 continue
             photo = photo_from_page(name, qid, filename, page)
-            if photo and good_enough(photo):
-                photo["clubs"] = clubs_named(" ".join((filename, *page_context(page))))
+            if photo and presentable(photo):
                 photos[filename] = photo
     return list(photos.values())
 
@@ -261,25 +309,37 @@ def find_entity_photo(name, kind, session=requests, context=(), qid=None):
     known={p["commons_filename"] for p in candidates}
     for filename in [f for f in dict.fromkeys(files) if f not in known][:4]:
         photo=_check_commons_file(name,image_qid,filename,session)
-        if photo and (kind=="club" or good_enough(photo)):
+        if photo and (kind=="club" or presentable(photo)):
             candidates.append(photo)
     if kind=="person":
+        official={f.replace("_"," ") for f in values(claims,"P18") if isinstance(f,str)}
+        rest=[p["commons_filename"] for p in candidates if p["commons_filename"].replace("_"," ") not in official]
+        used=used_in_biography(rest,qid,session)
+        for p in candidates:
+            p["identity"]="wikidata" if p["commons_filename"] not in rest else "wikipedia" if p["commons_filename"] in used else ""
+        candidates=[p for p in candidates if p["identity"]]
+        print(f"[PHOTO] Identity confirmed: {name}, {len(candidates)}")
         born=[int(m[1]) for v in values(claims,"P569") if isinstance(v,dict) and (m:=re.match(r"\+(\d{4})",str(v.get("time",""))))]
         # Echeverri's only free photo showed him at eleven.
         candidates=[p for p in candidates if not (born and p.get("taken") and p["taken"] < min(born)+17)]
+        teams=teams_from_claims(claims,session) if candidates else []
+        for candidate in candidates:
+            candidate["teams"]=teams
     if not candidates:
         return None
     candidates.sort(key=lambda p:visual_rank(p, context), reverse=True)
     for candidate in candidates:
         candidate.update(entity_kind=kind,entity_qid=qid,photo_provider="Wikidata photo bank")
+    if kind=="person":
+        candidates=varied(candidates)
     photo=candidates[0]
     if len(candidates)>1:
-        photo["alternatives"] = candidates[1:4]
+        photo["alternatives"] = candidates[1:6]
     photo.update(search_version=SEARCH_VERSION,entity_kind=kind,entity_qid=qid,photo_provider="Wikidata photo bank",verified_at=datetime.now(timezone.utc).isoformat())
     return photo
 
 def remember(bank, info):
-    """Keep up to four different files per identity, preserving the flat primary record."""
+    """Keep up to six different files per identity, preserving the flat primary record."""
     if not reusable_rights(info) or not info.get("subject") or not info.get("image_url"):
         return False
     key = (info.get("entity_kind") or "person") + ":" + normalize(info["subject"])
@@ -287,15 +347,20 @@ def remember(bank, info):
     if old.get("entity_qid") and info.get("entity_qid") and old["entity_qid"] != info["entity_qid"]:
         return False
     files = {}
-    for candidate in (old, *old.get("alternatives", []), info, *info.get("alternatives", [])):
+    for candidate in (info, *info.get("alternatives", []), old, *old.get("alternatives", [])):
         if candidate.get("image_url") and reusable_rights(candidate):
             files.setdefault(candidate.get("file_page") or candidate["image_url"],
                              {k:v for k,v in candidate.items() if k!="alternatives"}).setdefault("taken", candidate.get("taken"))
+    teams = info.get("teams") or old.get("teams")
+    if teams:
+        for file in files.values():
+            file["teams"] = teams
     version = max(old.get("search_version") or 0, info.get("search_version") or 0)
     ranked = [{k: v for k, v in f.items() if k != "search_version"} for f in files.values()]
     if key.startswith("person:"):
         ranked.sort(key=lambda p: (good_enough(p), quality(p)), reverse=True)
-    primary, *others = ranked[:4]
+        ranked = varied(ranked)
+    primary, *others = ranked[:6]
     if version:
         primary["search_version"] = version
     if others:
@@ -319,13 +384,14 @@ def options(info, item):
         return []
     valid = [{k:v for k,v in p.items() if k!="alternatives"}
              for p in (info, *info.get("alternatives", []))
-             if reusable_rights(p) and photo_safe(p, item) and (club_photo_fits(p, item) if p.get("entity_kind") == "club" else good_enough(p))]
+             if reusable_rights(p) and photo_safe(p, item) and (club_photo_fits(p, item) if p.get("entity_kind") == "club" else good_enough(p) and suits(p, item) is not None)]
     if valid and valid[0].get("entity_kind") != "club":
         # Rotate only among the best ones: variety must not bring back a bad photo.
-        fit = lambda p: fit_for_story(p, item)
-        best = max(map(fit, valid))
+        # The right shirt comes first; quality only decides among equals.
+        fit = lambda p: (suits(p, item), quality(p))
+        shirt, best = max(map(fit, valid))
         valid = sorted(valid, key=fit, reverse=True)
-        top = [p for p in valid if fit(p) >= best - 1]
+        top = [p for p in valid if fit(p)[0] == shirt and quality(p) >= best - 1]
         i = int(hashlib.sha256(str(item.get("id") or "").encode()).hexdigest()[:8], 16) % len(top) if item.get("id") else 0
         return top[i:] + top[:i] + valid[len(top):]
     if item.get("id") and len(valid)>1:
@@ -359,9 +425,10 @@ def choose_photo(item, network=False, session=requests):
                     photo=find_entity_photo(name,kind,session,groups["clubes"] + groups["competicion"],
                                             qid=(saved.get("entity_qid") or saved.get("wikidata_id")) if kind=="person" else None)
                     choices = options(photo, item)
+                    # Kept even when the shirt is wrong for this story: it says which teams they played for.
+                    if photo and photo_safe(photo, item) and remember(bank, photo):
+                        save_bank(bank)
                     if choices:
-                        if remember(bank, photo):
-                            save_bank(bank)
                         return next(iter(options(bank.get(kind+":"+normalize(name)), item)), choices[0])
                 except (requests.RequestException,ValueError,KeyError,TypeError) as exc:
                     print(f"[PHOTO] Lookup failed for {name}: {type(exc).__name__} {str(exc)[:70]}")
@@ -393,6 +460,6 @@ def wiki_portrait(name, session=requests):
                 continue
             photo = _check_commons_file(name,qid,filename,session,free_index=True)
             if photo:
-                photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikipedia "+lang)
+                photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikipedia "+lang,identity="wikipedia")
                 return photo
     return None

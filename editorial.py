@@ -32,7 +32,8 @@ import portraits
 from portraits import (name_in_story, find_portrait, download_portrait,
                        photo_attribution, reusable_rights)
 from openverse_photos import find_openverse_photo, download_openverse_photo
-from photo_bank import entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
+from shirts import suits
+from photo_bank import known_teams, entities, choose_photo, club_photo_fits, good_enough, cached_options, load_bank, save_bank, remember, wiki_portrait
 from curated_portraits import pick_curated
 import free_llm
 import narrative
@@ -1045,7 +1046,8 @@ def missing_promised_media(item):
 
 def usable_photo(info, item):
     return (reusable_rights(info) and photo_safe(info, item)
-            and (club_photo_fits(info, item) if info.get("entity_kind") == "club" else good_enough(info)))
+            and (club_photo_fits(info, item) if info.get("entity_kind") == "club"
+                 else good_enough(info) and suits(info, item, known_teams(info)) is not None))
 
 
 def wait_for_photo(item, throttled, limit=3):
@@ -1145,18 +1147,6 @@ def make_card(item: dict, allow_ai: bool = False, lookup: bool = False,
                         item["portrait_info"] = wiki
                 except (requests.RequestException, KeyError, TypeError, ValueError):
                     pass
-            if not item.get("portrait_info"):
-                for name in names[:2]:
-                    # Flickr titles prove nothing about names we only inferred.
-                    if not name_in_story(name, title, summary):
-                        continue
-                    try:
-                        photo = find_openverse_photo(name, sport=sport)
-                        if usable_photo(photo, item):
-                            item["portrait_info"] = photo
-                            break
-                    except (requests.RequestException, KeyError, ValueError) as exc:
-                        print(f"[PHOTO] Openverse lookup unavailable: {type(exc).__name__} {str(exc)[:60]}")
 
         bank = load_bank()
         first = item.get("portrait_info")

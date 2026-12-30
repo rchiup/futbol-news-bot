@@ -9,7 +9,7 @@ import portraits
 
 class PhotoExpansionTests(unittest.TestCase):
     def setUp(self):
-        self.photo = dict(subject="Lionel Messi", entity_kind="person", entity_qid="Q615",
+        self.photo = dict(subject="Lionel Messi", entity_kind="person", entity_qid="Q615", identity="wikidata",
                           file_page="https://commons.wikimedia.org/wiki/File:Messi.jpg",
                           image_url="https://upload.wikimedia.org/wikipedia/commons/a/aa/Messi.jpg",license="cc0")
         self.row = dict(title="Lionel Messi gana el partido",visual_subject="Lionel Messi",id="goal",
@@ -23,7 +23,7 @@ class PhotoExpansionTests(unittest.TestCase):
         for i in range(7):
             bank.remember(b,dict(self.photo,file_page=self.photo["file_page"]+str(i),image_url=self.photo["image_url"]+str(i)))
         choices=list(bank.cached_options(self.row,b))
-        self.assertEqual(len(choices),4)
+        self.assertEqual(len(choices),6)
         self.assertEqual(choices,list(bank.cached_options(self.row,b)))
         self.assertEqual([],list(bank.cached_options(dict(self.row,title="Cristiano Ronaldo gana"),b)))
 

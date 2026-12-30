@@ -7,7 +7,6 @@ from urllib.parse import unquote, urlsplit
 import requests
 from portraits import THROTTLED
 from photo_bank import entities, load_bank, save_bank, find_entity_photo, remember, wiki_portrait, SEARCH_VERSION, good_enough
-from openverse_photos import find_openverse_photo
 from portraits import normalize, _check_commons_file, download_portrait, USER_AGENT
 
 # League IDs resolved by exact labels through Wikidata, not guessed identifiers.
@@ -104,7 +103,7 @@ def warm_one_league(bank, deadline):
             try:
                 photo=_check_commons_file(name,qid,filename)
                 if photo:
-                    photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikidata roster")
+                    photo.update(entity_kind="person",entity_qid=qid,photo_provider="Wikidata roster",identity="wikidata")
                     if not remember(bank,photo):
                         continue
                     added+=1
@@ -123,7 +122,7 @@ def warm_one_league(bank, deadline):
     CURSOR.parent.mkdir(parents=True,exist_ok=True)
     CURSOR.write_text(json.dumps(cursor,indent=2)+"\n")
 
-def upgrade_old_entries(bank, limit=40, budget_seconds=300):
+def upgrade_old_entries(bank, limit=80, budget_seconds=600):
     """People saved before the wider search keep one old photo: look again, a few per run."""
     deadline = time.monotonic() + budget_seconds
     pending = [k for k, v in bank.items() if k.startswith("person:") and v.get("search_version") != SEARCH_VERSION]
@@ -208,7 +207,7 @@ def main():
 
 
 def warm(bank):
-    warm_rosters(bank, budget_seconds=600)
+    warm_rosters(bank, budget_seconds=300)
     upgrade_old_entries(bank)
     queue=json.loads(Path("data/queue.json").read_text())
     from quality_gate import photo_safe
@@ -238,7 +237,6 @@ def warm(bank):
                 lookups = [lambda: find_entity_photo(name,kind)]
                 if kind == "person":
                     lookups.append(lambda: wiki_portrait(name))
-                    lookups.append(lambda: find_openverse_photo(name,kind=kind))
                 for lookup in lookups:
                     try:
                         photo=lookup()
