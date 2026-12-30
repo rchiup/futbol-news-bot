@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 29,
-      "success": 12,
+      "attempts": 30,
+      "success": 13,
       "failures": 8,
       "latencies_ms": [
         1597,
@@ -93,7 +93,8 @@
         1003,
         748,
         1749,
-        1514
+        1514,
+        1723
       ],
       "quality": [
         100,
@@ -107,7 +108,8 @@
         70,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 9,
       "last_error": "http_429",
@@ -140,7 +142,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -179,10 +180,11 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798618639
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -372,24 +374,6 @@
     }
   },
   "cache": {
-    "1e73b8673bc0bfea2a74edda": {
-      "at": 1798413852,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Bombonera y el Monumental reciben reconocimientos mundiales",
-        "caption": "La Bombonera fue incluida entre los 11 estadios más icónicos del planeta según OneFootball, mientras que el Monumental lideró la tabla global de convocatoria por cuarto año consecutivo según Transfermarkt. La Bombonera encabezó la lista de OneFootball y compartió la presencia sudamericana con el Maracaná de Río de Janeiro. El Monumental volvió a ser reconocido como el escenario con mayor promedio de asistencia del mundo.",
-        "cover": "Reconocimientos mundiales",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "79e35493b16d645edb9c3c26": {
       "at": 1798415079,
       "provider": "groq",
@@ -4964,6 +4948,40 @@
         "competicion": [
           "Premier League",
           "Ligue 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "be888a7de4c6fba48c10d161": {
+      "at": 1798619332,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Michael Carrick supera a Pep Guardiola en top‑10 de entrenadores 2026",
+        "caption": "Football365 ubicó a Michael Carrick por encima de Pep Guardiola en su ranking de los diez mejores entrenadores de la Premier League 2026. El exmediocampista, que dirigió a United de forma interina y acumuló más puntos que el inglés, superó al técnico del City pese a la polémica por supuestas irregularidades. Mikel Arteta, campeón con Arsenal, quedó solo en la segunda posición, lo que alimenta el debate sobre la valoración de los logros.",
+        "cover": "Carrick supera",
+        "visual_subject": "Michael Carrick",
+        "personas": [
+          "Michael Carrick",
+          "Pep Guardiola",
+          "Mikel Arteta",
+          "Oliver Glasner",
+          "Andoni Iraola",
+          "Regis Le Bris",
+          "Sergej Jakirovic"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Manchester City",
+          "Arsenal",
+          "Crystal Palace",
+          "Bournemouth",
+          "Sunderland",
+          "Hull City"
+        ],
+        "competicion": [
+          "Premier League",
+          "Europa Conference League"
         ],
         "ciudad": []
       }
