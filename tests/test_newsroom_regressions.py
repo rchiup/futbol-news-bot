@@ -85,8 +85,8 @@ class NewsroomRegressionTests(unittest.TestCase):
         self.assertEqual(cards[0]["editor_decisions"]["tiktok"]["action"], "reject")
         self.assertNotIn("private", json.dumps(cards))
 
-    def test_significant_second_tier_sport_is_eligible(self):
-        self.assertTrue(editorial.audience_allowed({"title": "Final de rugby: el club anuncia su plantel", "score": 30}))
+    def test_other_sports_are_not_eligible(self):
+        self.assertFalse(editorial.audience_allowed({"title": "Final de rugby: el club anuncia su plantel", "score": 30}))
         self.assertFalse(editorial.audience_allowed({"title": "El club presenta su camiseta", "score": 30}))
 
     def test_video_cache_tracks_copy(self):
