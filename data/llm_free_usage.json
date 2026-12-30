@@ -2,8 +2,8 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 36,
-      "success": 15,
+      "attempts": 44,
+      "success": 21,
       "failures": 8,
       "latencies_ms": [
         5528,
@@ -20,7 +20,13 @@
         7731,
         2709,
         10515,
-        2875
+        2875,
+        4530,
+        6236,
+        5179,
+        4368,
+        3895,
+        3530
       ],
       "quality": [
         100,
@@ -37,10 +43,16 @@
         100,
         100,
         100,
+        100,
+        100,
+        85,
+        85,
+        100,
+        100,
         100
       ],
-      "rejections": 13,
-      "last_error": "http_429",
+      "rejections": 15,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798634977
     },
     "gemini": {
@@ -162,7 +174,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -261,14 +273,6 @@
         "ok",
         "rej",
         "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -297,10 +301,18 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798634977
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
@@ -398,163 +410,6 @@
     }
   },
   "cache": {
-    "f50ed43c26f25491178fcd3f": {
-      "at": 1798445716,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool ficharía a Alejandro Balde",
-        "caption": "Alejandro Balde dejaría el FC Barcelona en enero. Liverpool y Manchester United lo querían, pero el jugador habría acordado un préstamo con opción a compra con los Reds. Falta definir con el Barcelona, que prefiere vender.",
-        "cover": "Alejandro Balde",
-        "visual_subject": "Alejandro Balde",
-        "personas": [
-          "Alejandro Balde",
-          "Andoni Iraola",
-          "Lamine Camara",
-          "Juan Jesus",
-          "Don Hutchinson",
-          "Rio Ngumoha"
-        ],
-        "clubes": [
-          "Liverpool",
-          "FC Barcelona",
-          "Manchester United",
-          "AS Monaco",
-          "Bayern Munich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "42ed6d8baa523359acf114db": {
-      "at": 1798447302,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hinchas del Manchester United protestan",
-        "caption": "Los hinchas del Manchester United coparon las tribunas con carteles verdes y dorados para exigir un cambio en la conducción del club. La protesta también apunta contra el proyecto de construir un nuevo estadio y reclama que se escuche a los simpatizantes.",
-        "cover": "Protesta",
-        "visual_subject": "Manchester United",
-        "personas": [],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "e3fa2bdd47759e7cbb09f48e": {
-      "at": 1798448683,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal defiende mal su corona",
-        "caption": "Arsenal está haciendo un pobre trabajo defendiendo su título de la Premier League. Podrían ser alcanzados por City, Brighton o Villa. Si no obtienen 9 puntos de los próximos 9 partidos, podrían tener un enero difícil.",
-        "cover": "Título en juego",
-        "visual_subject": "Arsenal",
-        "personas": [
-          "Thomas Frank",
-          "Jamie Carragher",
-          "Alexander Isak",
-          "Gigi Donnarumma"
-        ],
-        "clubes": [
-          "Arsenal",
-          "City",
-          "Brighton",
-          "Villa",
-          "Liverpool",
-          "Man United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "f7475eb7c0bd294d1f0c8fad": {
-      "at": 1798451012,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal busca a Roberto Fernandez",
-        "caption": "Roberto Fernandez, delantero de Espanyol, es objetivo de Arsenal para enero. El jugador tiene una cláusula de rescisión de 29 millones de libras y también ha sido vinculado con Manchester United y Tottenham. Según fuentes, Fernandez está interesado en unirse a los Gunners y trabajar con Mikel Arteta. Sin embargo, el periodista Fabrizio Romano afirma que no hay conversaciones concretas entre Arsenal y el jugador por ahora.",
-        "cover": "Roberto Fernandez",
-        "visual_subject": "Roberto Fernandez",
-        "personas": [
-          "Roberto Fernandez",
-          "Mikel Arteta",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Espanyol",
-          "Tottenham Hotspur",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League",
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
-    "73251ded8c3602379591790d": {
-      "at": 1798453541,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          70,
-          75,
-          30,
-          70,
-          65,
-          60,
-          70,
-          50
-        ],
-        "debate": [
-          75,
-          78,
-          30,
-          65,
-          68,
-          60,
-          85,
-          45
-        ],
-        "titular": [
-          40,
-          50,
-          20,
-          55,
-          45,
-          50,
-          30,
-          30
-        ]
-      }
-    },
-    "3b4784cfc6d464d84cad82fd": {
-      "at": 1798453543,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          65,
-          30,
-          70,
-          75,
-          40,
-          20,
-          35
-        ]
-      }
-    },
     "6063219cb5525ca26de584c8": {
       "at": 1798454962,
       "provider": "cloudflare",
@@ -4928,6 +4783,166 @@
           "Montevideo",
           "La Plata"
         ]
+      }
+    },
+    "116434b48a792a2fbed065e3": {
+      "at": 1798635061,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Forever Young se despide con derrota en Tokio",
+        "caption": "Forever Young, el caballo japonés que ganó la Breeders’ Cup Classic, terminó cuarto en su última carrera en el Tokyo Daishoten. A pesar de la derrota, recibió una ovación del público. Su jinete, Ryusei Sakai, dijo: 'Estoy orgulloso de él'. Forever Young se retirará a la reproducción en 2027.",
+        "cover": "Derrota en Tokio",
+        "visual_subject": "Forever Young",
+        "personas": [
+          "Forever Young",
+          "Ryusei Sakai",
+          "Susumu Fujita",
+          "Yoshito Yahagi"
+        ],
+        "clubes": [],
+        "competicion": [
+          "Breeders’ Cup Classic",
+          "Tokyo Daishoten"
+        ],
+        "ciudad": [
+          "Tokio"
+        ]
+      }
+    },
+    "007c76fa7d2b5b5a901327ad": {
+      "at": 1798635068,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ruben Amorim no duró una semana en Manchester United",
+        "caption": "Ruben Amorim fue despedido de Manchester United apenas cuatro días después de que se publicaran predicciones que decían que duraría todo el año. La prensa inglesa se burla de sus propias predicciones para 2026, que incluían la salida de Mo Salah de Liverpool, la reincorporación de Frank Lampard a Chelsea y la victoria de Arsenal en la Premier League y la Champions League.",
+        "cover": "Despido",
+        "visual_subject": "Ruben Amorim",
+        "personas": [
+          "Ruben Amorim",
+          "Jason Wilcox",
+          "Pep Guardiola"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Arsenal",
+          "Liverpool",
+          "Chelsea",
+          "Leeds"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "852691106f32bbd309ed81f3": {
+      "at": 1798635073,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal ofrece 20 millones por Breno Sales",
+        "caption": "Arsenal ha recibido una respuesta inmediata después de presentar una oferta de 20 millones de euros, incluyendo bonos, por el defensor brasileño Breno Sales, considerado el próximo Gabriel Magalhaes. El club Vasco da Gama había rechazado ofertas anteriores de 10 y 15 millones de euros. Sin embargo, ahora han decidido no dejar que Sales se vaya, ya que buscan darle minutos en el primer equipo para mejorar su desarrollo.",
+        "cover": "20 millones",
+        "visual_subject": "Breno Sales",
+        "personas": [
+          "Breno Sales",
+          "Gabriel Magalhaes",
+          "Mikel Arteta",
+          "Fabrizio Romano",
+          "Fabio Azevedo"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Vasco da Gama",
+          "Paris St-Germain",
+          "Granada",
+          "Leicester",
+          "Manchester United",
+          "Aston Villa",
+          "Tottenham"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "80c5412828fcab47b692b904": {
+      "at": 1798635077,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man Utd pide 50 millones por Amad Diallo",
+        "caption": "Man Utd ha fijado el precio de Amad Diallo en 50 millones de libras para su posible traspaso en enero. El delantero ha sido relacionado con Arsenal y otros clubes. El jugador ha disputado siete partidos como titular en la Premier League esta temporada y ha contribuido con dos asistencias en la Champions League.",
+        "cover": "50 millones",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Amad Diallo",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Man Utd",
+          "Arsenal",
+          "Paris Saint-Germain",
+          "AC Milan",
+          "Atletico Madrid",
+          "Sunderland",
+          "Rangers",
+          "Atalanta"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League",
+          "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "3c0bc3b9742c25f29a291a74": {
+      "at": 1798635081,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Unai Emery dice que Liverpool es favorito al título",
+        "caption": "Unai Emery, DT de Aston Villa, considera que Liverpool es un favorito para ganar el título de la Premier League. A pesar de que los Reds no son consistentes, Emery los ve como candidatos para el trofeo. Aston Villa y Liverpool se enfrentarán el miércoles en Villa Park, con los Villans invictos en 13 partidos en la liga.",
+        "cover": "Favorito al título",
+        "visual_subject": "Unai Emery",
+        "personas": [
+          "Unai Emery"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "4bb79ba60d4dacb97e737101": {
+      "at": 1798635099,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Cooper Flagg anota triple doble con 39 puntos",
+        "caption": "Cooper Flagg lesionó su brazo derecho, pero lo usó para realizar un triple doble de 39 puntos en la victoria de los Mavericks. El entrenador de los Heat, Erik Spoelstra, elogió a Flagg después del partido.",
+        "cover": "39 puntos",
+        "visual_subject": "Cooper Flagg",
+        "personas": [
+          "Cooper Flagg",
+          "Erik Spoelstra"
+        ],
+        "clubes": [
+          "Mavericks",
+          "Heat"
+        ],
+        "competicion": "NBA",
+        "ciudad": ""
       }
     }
   }
