@@ -437,7 +437,7 @@ def _photo_credit(draw, text, x, y, width):
     size = 15
     while size > 12 and draw.textlength(text, font=font(size, bold=False)) > width:
         size -= 1
-    draw.text((x, y), text, font=font(size, bold=False), anchor="lm", fill=(255, 255, 255, 115))
+    draw.text((x, y), text, font=font(size, bold=False), anchor="lm", fill=(116, 124, 136, 255))
 
 
 def _watermark(canvas, word, accent):
