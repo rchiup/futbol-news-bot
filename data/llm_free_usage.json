@@ -78,17 +78,19 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 17,
-      "success": 5,
+      "attempts": 18,
+      "success": 6,
       "failures": 7,
       "latencies_ms": [
         1597,
         1695,
         1750,
         902,
-        937
+        937,
+        1740
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -124,7 +126,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -162,6 +163,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -356,46 +358,6 @@
     }
   },
   "cache": {
-    "ea7766fee8ebc6ed062c0529": {
-      "at": 1798406769,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal y Arteta sufren papelón al empatar 1-1 con Palace",
-        "caption": "Mikel Arteta vio cómo su Arsenal dejó escapar la valla invicta al empatar 1-1 con Crystal Palace en Selhurst Park. Axel Disasi anotó de cabeza el gol de la visita tras el tanto de Kai Havertz, manteniendo a los Gunners a solo cuatro puntos del líder Manchester City. El empate también salvó a Palace de la última posición, quedando segundo de abajo por diferencia de goles.",
-        "cover": "Papelón 1-1",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Kai Havertz",
-          "Axel Disasi",
-          "Dean Henderson",
-          "Max Dowman",
-          "Riccardo Calafiori",
-          "William Saliba",
-          "Mikel Merino",
-          "Thomas Frank",
-          "Eddie Nketiah",
-          "Tyrick Mitchell",
-          "Jaydee Canvot",
-          "Anan Khalaili",
-          "Yéremy Pino",
-          "Ben White",
-          "Christos Tzolis",
-          "Daichi Kamada",
-          "Darío Osorio",
-          "Eberechi Eze"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester City",
-          "Chelsea"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "London"
-      }
-    },
     "e6af9d3fdf7fb8049654331d": {
       "at": 1798406770,
       "provider": "groq",
@@ -4989,6 +4951,29 @@
       "data": {
         "headline": "River Plate estudia el semestre de los 14 borrados",
         "caption": "River Plate apartó a 14 jugadores en el mercado invernal; seis meses después, algunos son campeones, otros apenas minutos y uno vuelve ahora."
+      }
+    },
+    "e925ba206191b971cc581156": {
+      "at": 1798609688,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mauro Ferraras lidera fiesta River, Rafa Di Zeo homenajeado en Boca",
+        "caption": "Los Borrachos del Tablón de River reunieron a 600 hinchas en Pilar bajo el liderazgo de Mauro Ferraras, exhibiendo banderas rivales y cantos de cumbia. En la celebración de Boca, la barra La Doce rindió tributo a su histórico jefe Rafa Di Zeo y prometió seguir impulsando la séptima Libertadores.",
+        "cover": "Fiesta River",
+        "visual_subject": "Mauro Ferraras",
+        "personas": [
+          "Mauro Ferraras",
+          "Rafa Di Zeo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Pilar"
+        ]
       }
     }
   }
