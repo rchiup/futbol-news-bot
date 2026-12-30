@@ -78,8 +78,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 32,
-      "success": 13,
+      "attempts": 33,
+      "success": 14,
       "failures": 9,
       "latencies_ms": [
         1597,
@@ -94,7 +94,8 @@
         748,
         1749,
         1514,
-        1723
+        1723,
+        1023
       ],
       "quality": [
         100,
@@ -109,7 +110,8 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 10,
       "last_error": "content_rejected",
@@ -142,11 +144,10 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "err",
         "ok",
@@ -185,10 +186,11 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798620736
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -378,29 +380,6 @@
     }
   },
   "cache": {
-    "a0b6edd27aa1884f6cbf2bfb": {
-      "at": 1798417187,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Franco Mastantuono tiene conflicto con Paolo Vanoli y podría cambiar de club",
-        "caption": "Franco Mastantuono choca con Paolo Vanoli en Fiorentina y Real Madrid observa, según Sky Sport. El préstamo en Fiorentina buscaba continuidad tras su falta de minutos en Valdebebas, pero Vanoli le exige más trabajo defensivo y sin pelota. Mastantuono busca protagonismo y Vanoli prioriza el compromiso colectivo; ninguna de las partes consigue lo que busca y el argentino podría cambiar de club.",
-        "cover": "Choca con Vanoli",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Franco Mastantuono",
-          "Paolo Vanoli"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Florencia"
-        ]
-      }
-    },
     "5ababa9f4faa0441889c5ca5": {
       "at": 1798417351,
       "provider": "groq",
@@ -4968,6 +4947,26 @@
       "data": {
         "headline": "Rayan Cherki podría salir del Manchester City",
         "caption": "Rayan Cherki está vinculado a una posible salida del Manchester City. Según Transfer Talk, el delantero francés está evaluando ofertas, aunque todavía no se ha confirmado ningún acuerdo."
+      }
+    },
+    "e5631ceb1c89d4256487ed10": {
+      "at": 1798621331,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United permite salida de Amad Diallo y PSG se interesa",
+        "caption": "Manchester United permitirá que el extremo Amad Diallo salga en el mercado de enero y el PSG ha intensificado su interés. Según Transfer Talk, el club inglés no cerró una oferta, pero el parisino estaría negociando su fichaje.",
+        "cover": "Salida PSG",
+        "visual_subject": "Amad Diallo",
+        "personas": [
+          "Amad Diallo"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
