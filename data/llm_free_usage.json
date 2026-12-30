@@ -98,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 97,
-      "success": 29,
-      "failures": 46,
+      "attempts": 100,
+      "success": 30,
+      "failures": 47,
       "latencies_ms": [
         1597,
         1695,
@@ -130,7 +130,8 @@
         2044,
         1800,
         1997,
-        1625
+        1625,
+        1569
       ],
       "quality": [
         100,
@@ -161,11 +162,12 @@
         100,
         85,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "http_429",
-      "blocked_until_utc": 1798670333
+      "blocked_until_utc": 1798670795
     },
     "openrouter": {
       "attempts": 40,
@@ -204,9 +206,6 @@
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
         "err",
         "rej",
         "err",
@@ -242,11 +241,14 @@
         "err",
         "rej",
         "err",
+        "rej",
+        "err",
+        "ok",
         "rej",
         "err"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798670333
+      "consecutive_errors": 1,
+      "open_until_utc": 1798670795
     },
     "gemini": {
       "recent": [
@@ -436,40 +438,6 @@
     }
   },
   "cache": {
-    "4a0fc4f67610704e2eb52f1f": {
-      "at": 1798464294,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "David Raya admite que Arsenal sufre para sostener el nivel actual",
-        "caption": "El arquero David Raya se mostró furioso tras el empate 1-1 ante Crystal Palace, el quinto en siete partidos. Arsenal acumula siete encuentros consecutivos sin valla invicta en la Premier League, complicando su ventaja en la cima.",
-        "cover": "Arsenal empata",
-        "visual_subject": "David Raya",
-        "personas": [
-          "David Raya",
-          "Kai Havertz",
-          "Dean Henderson",
-          "Noni Madueke",
-          "Jaydee Canvot",
-          "Axel Disasi",
-          "Daichi Kamada"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Manchester City",
-          "Manchester United",
-          "Fulham",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "26903545608a89bfa78b4235": {
       "at": 1798464522,
       "provider": "gemini",
@@ -4968,6 +4936,37 @@
           "Bundesliga"
         ],
         "ciudad": []
+      }
+    },
+    "945bcd2fca599a5a1ce46f93": {
+      "at": 1798670674,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Marchesín abandona Estudiantes y se va a Independiente",
+        "caption": "El arquero Agustín Marchesín, de 38 años, rompió el preacuerdo con Estudiantes de La Plata y firmó un vínculo de un año con Independiente. El Rojo le garantizó mayor participación en 2027, mientras que en Estudiantes el joven Fabricio Iacovich tendría el arco tras la salida de Muslera.",
+        "cover": "Se va a Independiente",
+        "visual_subject": "Agustín Marchesín",
+        "personas": [
+          "Agustín Marchesín",
+          "Agustín Alayes",
+          "Rodolfo Arruabarrena",
+          "Gustavo Álvarez",
+          "Fabricio Iacovich"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Estudiantes de La Plata",
+          "Independiente",
+          "Lanús",
+          "Gremio"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buenos Aires",
+          "La Plata",
+          "Avellaneda"
+        ]
       }
     }
   }
