@@ -2,9 +2,9 @@
   "date_utc": "2026-12-30",
   "providers": {
     "cloudflare": {
-      "attempts": 25,
+      "attempts": 26,
       "success": 15,
-      "failures": 0,
+      "failures": 1,
       "latencies_ms": [
         5528,
         8534,
@@ -40,11 +40,12 @@
         100
       ],
       "rejections": 10,
-      "last_error": "content_rejected"
+      "last_error": "http_429",
+      "blocked_until_utc": 1798590148
     },
     "gemini": {
-      "attempts": 12,
-      "success": 8,
+      "attempts": 14,
+      "success": 9,
       "failures": 1,
       "latencies_ms": [
         944,
@@ -54,7 +55,8 @@
         1169,
         959,
         930,
-        960
+        960,
+        928
       ],
       "quality": [
         100,
@@ -64,9 +66,10 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
@@ -81,7 +84,7 @@
       "blocked_until_utc": 1798590652
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -133,8 +136,6 @@
       "recent": [
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -170,7 +171,9 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -178,7 +181,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -216,10 +218,11 @@
         "rej",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798590148
     },
     "openrouter": {
       "recent": [
@@ -317,36 +320,6 @@
     }
   },
   "cache": {
-    "02665a6d47e7c14806a2c865": {
-      "at": 1798395371,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Endrick alimenta rumores de salida del Real Madrid tras posteo en Instagram",
-        "caption": "Endrick publicó una foto junto a su esposa con corazones negros y rojos, colores que los hinchas vincularon con un posible traspaso al AC Milan. El delantero del Real Madrid es seguido de cerca por el Arsenal, pero la especulación sobre su futuro crece ante la falta de minutos en el plantel merengue.",
-        "cover": "Endrick al Milan",
-        "visual_subject": "Endrick",
-        "personas": [
-          "Endrick",
-          "Gabriely Miranda"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "AC Milan"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A",
-          "La Liga"
-        ],
-        "ciudad": [
-          "Madrid",
-          "Londres",
-          "Milán"
-        ]
-      }
-    },
     "bad5856dd2d0b528ed6cbfb9": {
       "at": 1798396362,
       "provider": "cloudflare",
@@ -5024,6 +4997,34 @@
           "Seattle",
           "Kansas City"
         ]
+      }
+    },
+    "9b53a816ad7d22a6341c404e": {
+      "at": 1798590029,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Claudio Echeverri y Gianluca Prestianni lideran la remontada del Benfica",
+        "caption": "Claudio Echeverri asistió a Vangelis Pavlidis y luego habilitó a Gianluca Prestianni para dar vuelta el clásico ante Sporting Lisboa. El triunfo por 3-1 en el Estadio Da Luz permite al Benfica acercarse al Porto en la pelea por el liderazgo de la liga portuguesa.",
+        "cover": "Remontada argentina",
+        "visual_subject": "Claudio Echeverri",
+        "personas": [
+          "Claudio Echeverri",
+          "Gianluca Prestianni",
+          "Rodrigo Zalazar",
+          "Luis Suárez",
+          "Vangelis Pavlidis",
+          "Kaique"
+        ],
+        "clubes": [
+          "Benfica",
+          "Sporting Lisboa",
+          "Vélez Sarsfield",
+          "River",
+          "Porto"
+        ],
+        "competicion": "Primeira Liga",
+        "ciudad": "Lisboa"
       }
     }
   }
