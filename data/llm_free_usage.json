@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 34,
+      "success": 35,
       "failures": 0,
       "latencies_ms": [
-        4977,
         4417,
         3858,
         3786,
@@ -123,7 +122,8 @@
         4752,
         7648,
         5368,
-        12642
+        12642,
+        3707
       ],
       "quality": [
         100,
@@ -132,7 +132,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -144,6 +143,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 12
+      "checks": 13
     },
     "groq": {
       "attempts": 94,
@@ -234,7 +234,7 @@
       "blocked_until_utc": 1798756772
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -330,7 +330,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -364,6 +363,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -470,15 +470,6 @@
     }
   },
   "cache": {
-    "d4e50a9d4e93d4854612c2e0": {
-      "at": 1798563228,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United baraja fichar a Kieran Trippier",
-        "caption": "Manchester United podría fichar al defensa de Wolves, Kieran Trippier, en la ventana de enero si no le aparecen otras opciones. Trippier es un jugador experimentado que podría cubrir a Diogo Dalot en el lateral derecho. Tiene 36 años y juega en la Championship, pero su fichaje sería barato y de bajo riesgo para el equipo."
-      }
-    },
     "da064af772084754cec68a44": {
       "at": 1798563442,
       "provider": "gemini",
@@ -5139,6 +5130,37 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "4ffafc0fde49b2b10b7910bb": {
+      "at": 1798754317,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "River Plate hizo una oferta por Álvaro Montoro",
+            "cita": "River Plate comenzó negociaciones formales para llevarse al atacante",
+            "estado": "ok"
+          },
+          {
+            "dice": "La oferta es de 10 millones de dólares",
+            "cita": "presentó una propuesta de 10 millones de dólares",
+            "estado": "ok"
+          },
+          {
+            "dice": "Botafogo discrepan sobre la oferta",
+            "cita": "el club carioca anunció que la transferencia se había cerrado en 9 millones de dólares brutos",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "El desacuerdo surge mientras Botafogo busca recuperar la inversión",
+            "cita": "el Fogao descendió a la Segunda División",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST cambia el sentido de la noticia, sugiriendo que hay un desacuerdo actual entre River Plate y Botafogo sobre la oferta, cuando en realidad la noticia informa sobre la oferta de River Plate y la situación de Botafogo después de descender a la segunda división."
       }
     }
   }
