@@ -158,9 +158,9 @@
       "checks": 6
     },
     "groq": {
-      "attempts": 63,
-      "success": 27,
-      "failures": 22,
+      "attempts": 65,
+      "success": 28,
+      "failures": 23,
       "latencies_ms": [
         1165,
         2093,
@@ -188,7 +188,8 @@
         1598,
         1630,
         1471,
-        1586
+        1586,
+        1293
       ],
       "quality": [
         85,
@@ -217,19 +218,18 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 14,
       "last_error": "http_429",
-      "blocked_until_utc": 1798734734
+      "blocked_until_utc": 1798735532
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -267,10 +267,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798734734
+      "consecutive_errors": 1,
+      "open_until_utc": 1798735532
     },
     "gemini": {
       "recent": [
@@ -460,27 +462,6 @@
     }
   },
   "cache": {
-    "02604bf8fa9dc51305d02b13": {
-      "at": 1798555675,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Camilo Rey jugará en Chile",
-        "caption": "Camilo Rey, jugador de Boca, jugará en Chile en 2027. Desde 2025 alternó la titularidad y fue destacado por los referentes.",
-        "cover": "Chile 2027",
-        "visual_subject": "Camilo Rey",
-        "personas": [
-          "Camilo Rey"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Chile"
-        ]
-      }
-    },
     "5ded2e9f85f58a738bc02366": {
       "at": 1798555677,
       "provider": "groq",
@@ -5082,6 +5063,29 @@
           "Juventus"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ed01d5af8676361425a7f2b6": {
+      "at": 1798734758,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Claudio Spinelli, argentino que enfrentó a Boca, es cedido a Mirassol",
+        "caption": "Claudio Spinelli, ex‑Vasco da Gama, fue cedido a préstamo a Mirassol para 2027. El delantero argentino, que jugó contra Boca en la semifinal de la Sudamericana, seguirá en el Brasileirão.",
+        "cover": "Spinelli a Mirassol",
+        "visual_subject": "Claudio Spinelli",
+        "personas": [
+          "Claudio Spinelli"
+        ],
+        "clubes": [
+          "Vasco da Gama",
+          "Mirassol"
+        ],
+        "competicion": [
+          "Brasileirão",
+          "Copa Sudamericana"
+        ],
         "ciudad": []
       }
     }
