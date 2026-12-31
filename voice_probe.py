@@ -52,12 +52,12 @@ for name, fn, *args in jobs:
         fn(name, *args)
     except Exception as exc:
         print("FAIL", name, type(exc).__name__, str(exc)[:400].replace(KEY, "***"))
+for mp3 in sorted(OUT.glob("*.mp3")):
+    data = base64.b64encode(mp3.read_bytes()).decode()
+    for i in range(0, len(data), 4000):
+        print("AUDIO", mp3.stem, data[i:i + 4000])
 from faster_whisper import WhisperModel
 model = WhisperModel("small", compute_type="int8")
 for mp3 in sorted(OUT.glob("*.mp3")):
     segs, info = model.transcribe(str(mp3), language="es")
     print("HEARD", mp3.stem, round(info.duration, 1), " ".join(s.text for s in segs))
-for mp3 in sorted(OUT.glob("*.mp3")):
-    data = base64.b64encode(mp3.read_bytes()).decode()
-    for i in range(0, len(data), 4000):
-        print("AUDIO", mp3.stem, data[i:i + 4000])
