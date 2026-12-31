@@ -162,11 +162,10 @@
       "checks": 15
     },
     "groq": {
-      "attempts": 98,
-      "success": 41,
-      "failures": 41,
+      "attempts": 100,
+      "success": 42,
+      "failures": 42,
       "latencies_ms": [
-        2037,
         1256,
         1486,
         1429,
@@ -195,10 +194,10 @@
         1746,
         1496,
         1654,
-        1284
+        1284,
+        1400
       ],
       "quality": [
-        100,
         85,
         100,
         100,
@@ -223,6 +222,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -231,16 +231,14 @@
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798759605
+      "blocked_until_utc": 1798761552
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -269,6 +267,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -280,7 +280,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798759605
+      "open_until_utc": 1798761552
     },
     "gemini": {
       "recent": [
@@ -470,33 +470,6 @@
     }
   },
   "cache": {
-    "cdbacbcea4bfbe5cdec1e7d5": {
-      "at": 1798565521,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Liverpool incorpora a Djylian N’Guessan tras su préstamo en Brest",
-        "caption": "Djylian N’Guessan se sumará al Liverpool el 1 de enero tras finalizar su cesión anticipada en el Brest. El delantero francés de 18 años, fichado por 4.3 millones de libras, integrará el plantel sub-21 y será alternativa para el primer equipo.",
-        "cover": "Djylian N’Guessan",
-        "visual_subject": "Djylian N’Guessan",
-        "personas": [
-          "Djylian N’Guessan",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Saint-Étienne",
-          "Brest"
-        ],
-        "competicion": [
-          "Premier League",
-          "Ligue 1"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "4d9e306e964ba4d59fbd7489": {
       "at": 1798565654,
       "provider": "gemini",
@@ -5177,6 +5150,33 @@
           }
         ],
         "problema": "El POST agrega información sobre el término de la temporada y la falta de un nuevo destino, que no se encuentra en la FUENTE."
+      }
+    },
+    "08c70b772386162c2d3fc7df": {
+      "at": 1798759682,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid firma a JJ Gabriel, Man United pierde defensa",
+        "caption": "JJ Gabriel firmó con el Real Madrid y deja el Manchester United tras el anuncio de Fabrizio Romano de que el traspaso está \"signed and sealed\". El club inglés había intentado retener al juvenil, pero sus demandas de minutos y la presión de varios gigantes europeos obligaron a la venta, que según ESPN incluye una \"significant fee\" y cláusula de venta futura.",
+        "cover": "Firma Gabriel",
+        "visual_subject": "JJ Gabriel",
+        "personas": [
+          "JJ Gabriel",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League",
+          "La Liga"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Madrid"
+        ]
       }
     }
   }
