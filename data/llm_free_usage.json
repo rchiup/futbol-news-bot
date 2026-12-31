@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 23,
-      "success": 8,
+      "attempts": 24,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -95,9 +95,11 @@
         4977,
         4417,
         3858,
-        3786
+        3786,
+        3946
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -147,7 +149,7 @@
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -243,7 +245,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -282,7 +283,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -383,29 +385,6 @@
     }
   },
   "cache": {
-    "db9b8d51877b296b76e700ef": {
-      "at": 1798503353,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Santos no se desarma: Gabigol extiende su préstamo por un año",
-        "caption": "Gabigol extiende su préstamo en Santos por un año más, según Olé Argentina. El delantero, amigo y cuñado de Neymar, está a préstamo desde Cruzeiro y el anuncio será oficial en las próximas horas. Santos busca competir en la Libertadores sin desarmar su plantel.",
-        "cover": "Gabigol un año",
-        "visual_subject": "Gabigol",
-        "personas": [
-          "Gabigol",
-          "Neymar"
-        ],
-        "clubes": [
-          "Santos",
-          "Cruzeiro"
-        ],
-        "competicion": [
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
     "717bcf0618a9d7eed5c8172c": {
       "at": 1798505240,
       "provider": "openrouter",
@@ -4996,6 +4975,32 @@
         "ciudad": [
           "Nueva York"
         ]
+      }
+    },
+    "217f7e9b7f2d15764071bff1": {
+      "at": 1798707096,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Isak no convence a los hinchas de Liverpool",
+        "caption": "Alexander Isak anotó 7 goles esta temporada, lo que se considera promedio considerando el dinero invertido en él. Un hincha sugiere que debería ser reemplazado por Chiesa y Koumas. Szoboszlai también es cuestionado por hacer que el equipo sea más vulnerable cuando juega.",
+        "cover": "Isak",
+        "visual_subject": "Alexander Isak",
+        "personas": [
+          "Alexander Isak",
+          "Koumas",
+          "Chiesa",
+          "Szoboszlai"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa",
+          "Man City"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
