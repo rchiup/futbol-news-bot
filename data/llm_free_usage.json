@@ -121,8 +121,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 35,
-      "success": 15,
+      "attempts": 36,
+      "success": 16,
       "failures": 8,
       "latencies_ms": [
         1165,
@@ -139,7 +139,8 @@
         2037,
         1256,
         1486,
-        1429
+        1429,
+        1131
       ],
       "quality": [
         85,
@@ -156,6 +157,7 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "rejections": 12,
@@ -163,11 +165,10 @@
       "blocked_until_utc": 1798713009
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -206,10 +207,11 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798713009
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -399,32 +401,6 @@
     }
   },
   "cache": {
-    "e7eaca89940dfa872ebef67f": {
-      "at": 1798510655,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Hernán Walter Etman renuncia en San Lorenzo",
-        "caption": "Hernán Walter Etman, vocal 2° de la comisión directiva, presentó su renuncia debido a diferencias con el presidente Marcelo Culotta. Esta salida se suma a las renuncias previas de Guillermo Franco y Martín Saric. San Lorenzo necesita vender a Alexis Cuello y Nicolás Tripichio para pagar deudas y levantar las inhibiciones de la FIFA.",
-        "cover": "Crisis en San Lorenzo",
-        "visual_subject": "Hernán Walter Etman",
-        "personas": [
-          "Hernán Walter Etman",
-          "Marcelo Culotta",
-          "Guillermo Franco",
-          "Martín Saric",
-          "Alexis Cuello",
-          "Nicolás Tripichio"
-        ],
-        "clubes": [
-          "San Lorenzo",
-          "Racing",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "781601f234bec0dc7c92d2b3": {
       "at": 1798512959,
       "provider": "openrouter",
@@ -4987,6 +4963,15 @@
         "ciudad": [
           "Londres"
         ]
+      }
+    },
+    "1a5ba2a81014e5853ad5b68f": {
+      "at": 1798713197,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andy Gray exige a Andoni Iraola que mantenga a Alexander Isak",
+        "caption": "Andy Gray le pidió a Andoni Iraola que siga alineando a Alexander Isak tras ocho partidos sin gol en la Premier. El delantero sueco no marcó en la victoria 5-2 de Liverpool ante Aston Villa, sumando la peor sequía de su carrera en Inglaterra. Gray sostuvo que basta con un gol para que vuelva a rendir y que el técnico debe confiar en él."
       }
     }
   }
