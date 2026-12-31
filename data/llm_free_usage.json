@@ -162,11 +162,10 @@
       "checks": 11
     },
     "groq": {
-      "attempts": 87,
-      "success": 36,
-      "failures": 35,
+      "attempts": 89,
+      "success": 37,
+      "failures": 36,
       "latencies_ms": [
-        1229,
         944,
         1767,
         1019,
@@ -195,11 +194,11 @@
         1720,
         937,
         1399,
-        1322
+        1322,
+        1733
       ],
       "quality": [
         100,
-        100,
         85,
         70,
         70,
@@ -227,19 +226,18 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798750549
+      "blocked_until_utc": 1798752056
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -277,10 +275,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798750549
+      "consecutive_errors": 1,
+      "open_until_utc": 1798752056
     },
     "gemini": {
       "recent": [
@@ -470,31 +470,6 @@
     }
   },
   "cache": {
-    "7e3ed5b85efa19dc40fc651b": {
-      "at": 1798562046,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Stephen Warnock sugiere a Liverpool fichar a Jules Ahoka",
-        "caption": "El exjugador del Liverpool, Stephen Warnock, recomendó al equipo fichar al mediocampista de Sunderland, Jules Ahoka, como alternativa a Lamine Camara. Warnock destacó el potencial de Ahoka, quien tiene 19 o 20 años y es un atleta de 6'2 o 6'3 que puede cubrir todo el campo y ganar duelos. Warnock cree que Ahoka es un jugador de alto nivel que podría ser una excelente adición al equipo de Liverpool.",
-        "cover": "Jules Ahoka",
-        "visual_subject": "Jules Ahoka",
-        "personas": [
-          "Stephen Warnock",
-          "Jules Ahoka",
-          "Lamine Camara"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Sunderland",
-          "AS Monaco"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "c816399bc63d3243028785d7": {
       "at": 1798562631,
       "provider": "gemini",
@@ -5143,6 +5118,34 @@
           }
         ],
         "problema": "El POST agrega que Ángel Romero no reveló el destino de su carrera, lo que no se menciona en la FUENTE."
+      }
+    },
+    "dff9821a4732bfe390cae24d": {
+      "at": 1798750622,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River Plate y Botafogo discrepan sobre oferta de $10 M por Montoro",
+        "caption": "River Plate presentó una propuesta de 10 millones de dólares por el atacante Álvaro Montoro. Sin embargo, el club brasileño comunicó que la transferencia se cerró en 9 millones, con el 90 % de los derechos por 6,5 M netos. El desacuerdo surge mientras Botafogo, descendido a la segunda división, busca recuperar la inversión.",
+        "cover": "Oferta $10 M",
+        "visual_subject": "Álvaro Montoro",
+        "personas": [
+          "Álvaro Montoro",
+          "Nelson Pugliese",
+          "Stefano Di Carlo"
+        ],
+        "clubes": [
+          "River Plate",
+          "Botafogo"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Buenos Aires",
+          "Rio de Janeiro"
+        ]
       }
     }
   }
