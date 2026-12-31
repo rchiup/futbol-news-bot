@@ -90,7 +90,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 28,
       "failures": 0,
       "latencies_ms": [
@@ -153,16 +153,15 @@
         70,
         70
       ],
-      "rejections": 27,
+      "rejections": 28,
       "last_error": "content_rejected",
       "checks": 6
     },
     "groq": {
-      "attempts": 78,
-      "success": 32,
-      "failures": 30,
+      "attempts": 80,
+      "success": 33,
+      "failures": 31,
       "latencies_ms": [
-        1153,
         619,
         949,
         1005,
@@ -191,12 +190,12 @@
         1962,
         1552,
         1252,
-        1751
+        1751,
+        1720
       ],
       "quality": [
         100,
         100,
-        100,
         70,
         100,
         100,
@@ -222,20 +221,19 @@
         100,
         85,
         85,
+        100,
         100,
         100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798744293
+      "blocked_until_utc": 1798746090
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -269,6 +267,8 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -276,7 +276,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798744293
+      "open_until_utc": 1798746090
     },
     "gemini": {
       "recent": [
@@ -330,7 +330,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -364,6 +363,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -466,25 +466,6 @@
     }
   },
   "cache": {
-    "5692fdc744e5a1049f76a629": {
-      "at": 1798558946,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Soler, la promesa argentina, debutará como titular en la Premier League",
-        "caption": "Soler, la promesa argentina de la Scaloneta, será titular en su primer partido de la Premier League. El entrenador elogió su intensidad en los entrenamientos y su personalidad dentro del grupo, asegurando que está listo para el desafío.",
-        "cover": "Soler titular",
-        "visual_subject": "Soler",
-        "personas": [
-          "Soler"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "5945937d438885497be8cb8e": {
       "at": 1798559046,
       "provider": "groq",
@@ -5111,6 +5092,29 @@
           "Racing"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "1b038bc9c713dd2350440a6a": {
+      "at": 1798744399,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River 2027 tendrá dos finales contra Boca y vuelve a la Libertadores",
+        "caption": "River Plate enfrentará dos finales contra Boca Juniors en 2027, según el nuevo fixture. El Millonario de Leo Ponzio también volverá a la Copa Libertadores tras ausentarse en 2026 y disputará la Liga Profesional en la misma temporada.",
+        "cover": "Dos finales",
+        "visual_subject": "",
+        "personas": [
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River Plate",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Copa Libertadores"
+        ],
         "ciudad": []
       }
     }
