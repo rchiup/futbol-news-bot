@@ -109,16 +109,18 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 11,
-      "success": 3,
+      "attempts": 12,
+      "success": 4,
       "failures": 5,
       "latencies_ms": [
         1165,
         2093,
-        1153
+        1153,
+        619
       ],
       "quality": [
         85,
+        100,
         100,
         100
       ],
@@ -131,7 +133,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -170,6 +171,7 @@
         "err",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -363,26 +365,6 @@
     }
   },
   "cache": {
-    "8416a848a023d485ab34c8f4": {
-      "at": 1798496553,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Janson dijo que su paso por Boca no fue el mejor",
-        "caption": "Janson, con un préstamo en Gimnasia, dijo que su paso por Boca no fue el mejor, según Olé Argentina. Janson volvió a tener protagonismo al pasar a Gimnasia, según Olé Argentina. Las críticas lo siguen y al terminar su actual préstamo le espera un futuro, según Olé Argentina.",
-        "cover": "paso por Boca",
-        "visual_subject": "Janson",
-        "personas": [
-          "Janson"
-        ],
-        "clubes": [
-          "Boca",
-          "Gimnasia"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "3357c3f5c13da95b6e684dc2": {
       "at": 1798497851,
       "provider": "groq",
@@ -4976,6 +4958,15 @@
       "data": {
         "headline": "Rashford lidera la victoria del Manchester United",
         "caption": "Marcus Rashford anotó en menos de dos minutos y dio una asistencia a Bruno Fernandes en el minuto 67. El equipo de Mauricio Pochettino se alejó cuatro puntos de la zona de descenso y subió al puesto 15 de la tabla. La victoria fue la segunda consecutiva para el Manchester United, que hace una semana estaba en el último lugar."
+      }
+    },
+    "4f6440f787ee79b18363ffec": {
+      "at": 1798687215,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal vence al Fulham y se aleja a seis puntos del City",
+        "caption": "El equipo de Mikel Arteta ganó 2-1 con un golazo de contra iniciado por su arquero. Con este resultado, Arsenal estiró su ventaja en la cima de la Premier League frente al Manchester City."
       }
     }
   }
