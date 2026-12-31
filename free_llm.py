@@ -17,6 +17,7 @@ KEYS = {"groq": "GROQ_API_KEY", "gemini": "GEMINI_API_KEY",
         "cloudflare": "CF_API_TOKEN", "nvidia": "NVIDIA_API_KEY", "zai": "ZAI_API_KEY"}
 CAPS = {"groq": 1000, "gemini": 20, "cerebras": 35, "openrouter": 40, "cloudflare": 20, "nvidia": 40, "zai": 40}
 # Kept apart for fact_check.py. Cloudflare gives 10,000 free neurons a day: about 45 short checks and 20 long drafts.
+# Checks nobody needed go back to the writers as the day passes, see daily_cap().
 CHECK_CAPS = {"cloudflare": 45}
 MODELS = {"groq": "openai/gpt-oss-120b",
           "gemini": "gemini-3.1-flash-lite",
@@ -156,6 +157,19 @@ def is_dead(stats, name):
     return len(tail) >= DEAD_AFTER and "ok" not in tail and tail.count("err") >= DEAD_AFTER - 2
 
 
+def daily_cap(name, stats, env, now=None):
+    """Drafts a provider may write today. The part kept for checks shrinks with the hours left in the UTC day."""
+    now = time.time() if now is None else now
+    cap = CAPS[name]
+    if name in CHECK_CAPS:
+        checks = stats.get("providers", {}).get(name, {}).get("checks", 0)
+        cap += max(0, int(CHECK_CAPS[name] * (now % 86400) / 86400) - checks)
+    try:
+        return min(cap, max(0, int(env.get(name.upper() + "_DAILY_CAP", cap))))
+    except ValueError:
+        return cap
+
+
 def ranked(options, stats, now=None):
     """Healthy providers first (by availability), dead ones last, open breakers out."""
     now = time.time() if now is None else now
@@ -167,7 +181,7 @@ def ranked(options, stats, now=None):
     # daily quotas from being drained during the first hours of the day.
     def priority(n):
         used = stats.get("providers", {}).get(n, {}).get("attempts", 0)
-        cap = max(1, CAPS[n])
+        cap = max(1, daily_cap(n, stats, {}, now))
         remaining = max(0, cap - used) / cap
         # Small pools stay available as fallback even when ahead of daily pace.
         ahead = cap <= 60 and used > 1 + cap * ((now % 86400) / 86400)
@@ -280,12 +294,11 @@ def one(name, messages, session=requests, env=None, validator=None,
         name, {"attempts": 0, "success": 0, "failures": 0,
                "latencies_ms": [], "quality": []})
     values.setdefault("rejections", 0)
-    try:
-        cap = min(CAPS[name], max(0, int(env.get(name.upper() + "_DAILY_CAP", CAPS[name]))))
-    except ValueError:
-        cap = CAPS[name]
+    cap = daily_cap(name, stats, env)
     counter = "checks" if check and name in CHECK_CAPS else "attempts"
-    if values.get(counter, 0) >= (CHECK_CAPS[name] if counter == "checks" else cap):
+    if counter == "checks":  # Both kinds share one real quota.
+        cap = min(CHECK_CAPS[name], CAPS[name] + CHECK_CAPS[name] - values.get("attempts", 0))
+    if values.get(counter, 0) >= cap:
         raise ValueError("Local free-tier daily limit")
     if max(values.get("blocked_until_utc", 0), _health(stats, name)["open_until_utc"]) > time.time():
         raise ValueError("Provider temporarily unavailable; respecting retry cooldown")
@@ -345,10 +358,7 @@ def generate(messages, session=requests, env=None, validator=None,
     rejections = 0
     settings = os.environ if env is None else env
     for name in ranked(options, stats):
-        try:
-            cap = min(CAPS[name], max(0, int(settings.get(name.upper() + "_DAILY_CAP", CAPS[name]))))
-        except ValueError:
-            cap = CAPS[name]
+        cap = daily_cap(name, stats, settings)
         if stats.get("providers", {}).get(name, {}).get("attempts", 0) >= cap:
             errors.append(name + ":daily_cap")
             continue
