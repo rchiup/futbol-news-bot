@@ -25,6 +25,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -394,7 +395,14 @@ def _edge(text, destination):
             stream = edge_tts.Communicate(text, speaker, **settings)
         await stream.save(str(mp3), str(destination.with_suffix(".jsonl")))
         return mp3
-    mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
+    for attempt in range(3):
+        try:
+            mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
+            break
+        except Exception:  # noqa: BLE001 - the service sometimes drops a connection
+            if attempt == 2:
+                raise  # The offline voices take over.
+            time.sleep(2)
     command(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(destination)])
 
 

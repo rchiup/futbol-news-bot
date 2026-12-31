@@ -1,4 +1,9 @@
+import sys
+import tempfile
+import types
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 import platform_strategy
 import reels
@@ -30,6 +35,22 @@ class ResultVoiceTests(unittest.TestCase):
         goals = " Goles: Raphinha 1', Raphinha 5', João Cancelo 45'+2'."
         spoken = " ".join(reels.narration(final("Barcelona", 3, 0, "Real Sociedad", goals)))
         self.assertIn("Goles: Raphinha al 1 y al 5; João Cancelo en el descuento.", spoken)
+
+    def test_a_dropped_connection_keeps_the_same_voice(self):
+        speakers = []
+
+        class Communicate:
+            def __init__(self, text, speaker, **_):
+                speakers.append(speaker)
+
+            async def save(self, audio, metadata):
+                if len(speakers) < 3:
+                    raise ConnectionError
+
+        with (tempfile.TemporaryDirectory() as root, patch.object(reels, "command"), patch.object(reels.time, "sleep"),
+              patch.dict(sys.modules, {"edge_tts": types.SimpleNamespace(Communicate=Communicate)})):
+            reels._edge("Hola", Path(root) / "voz.wav")
+        self.assertEqual(["en-US-AndrewMultilingualNeural"] * 3, speakers)
 
 
 if __name__ == "__main__":
