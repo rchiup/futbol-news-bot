@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 33,
-      "success": 13,
+      "attempts": 34,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -100,7 +100,8 @@
         3505,
         2552,
         6582,
-        3670
+        3670,
+        4695
       ],
       "quality": [
         100,
@@ -115,15 +116,16 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 20,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 38,
+      "attempts": 39,
       "success": 16,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         1165,
         2093,
@@ -161,15 +163,14 @@
         100
       ],
       "rejections": 13,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798713936
+      "last_error": "http_429",
+      "blocked_until_utc": 1798716567
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "err",
@@ -208,10 +209,11 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798713936
+      "consecutive_errors": 2,
+      "open_until_utc": 1798716567
     },
     "gemini": {
       "recent": [
@@ -262,7 +264,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -300,7 +301,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -401,15 +403,6 @@
     }
   },
   "cache": {
-    "781601f234bec0dc7c92d2b3": {
-      "at": 1798512959,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River busca a Nicolás Tagliafico para sumarlo como refuerzo en 2027",
-        "caption": "Nicolás Tagliafico analiza ofertas de Núñez, Avellaneda y Europa a seis meses de quedar libre en Lyon. El defensor campeón del mundo evalúa esas ofertas para definir su futuro club."
-      }
-    },
     "f65050f23abc071ab2f2a797": {
       "at": 1798514567,
       "provider": "groq",
@@ -4972,6 +4965,30 @@
       "data": {
         "headline": "Andy Gray exige a Andoni Iraola que mantenga a Alexander Isak",
         "caption": "Andy Gray le pidió a Andoni Iraola que siga alineando a Alexander Isak tras ocho partidos sin gol en la Premier. El delantero sueco no marcó en la victoria 5-2 de Liverpool ante Aston Villa, sumando la peor sequía de su carrera en Inglaterra. Gray sostuvo que basta con un gol para que vuelva a rendir y que el técnico debe confiar en él."
+      }
+    },
+    "829f8ba7fbf72abdca83b25c": {
+      "at": 1798715170,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arsenal y Chelsea pujan por Alex Scott",
+        "caption": "Arsenal se suma a la disputa por el mediocampista de Bournemouth Alex Scott, valorado en £100m. El equipo de los Gunners emerge como rival serio de Chelsea por el internacional inglés. La situación de Alex Scott se desarrolla mientras Myles Lewis-Skelly enfrenta incertidumbre en su futuro en Arsenal.",
+        "cover": "£100m",
+        "visual_subject": "Alex Scott",
+        "personas": [
+          "Alex Scott",
+          "Myles Lewis-Skelly",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Chelsea",
+          "Bournemouth",
+          "Manchester United"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
