@@ -84,7 +84,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 17,
+      "attempts": 18,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -105,12 +105,12 @@
         100,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 19,
-      "success": 10,
+      "attempts": 21,
+      "success": 11,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -122,7 +122,8 @@
         1229,
         944,
         1767,
-        1019
+        1019,
+        1286
       ],
       "quality": [
         85,
@@ -134,9 +135,10 @@
         100,
         100,
         85,
+        70,
         70
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
@@ -145,8 +147,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -184,6 +184,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -240,7 +242,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -271,6 +272,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -377,29 +379,6 @@
     }
   },
   "cache": {
-    "52231672db8b91ef38ac3d65": {
-      "at": 1798502567,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Gustavo Costas descarta a Agustín Almendra en Cerro Porteño",
-        "caption": "Agustín Almendra quedó fuera de los planes de Gustavo Costas en Cerro Porteño tras no lograr continuidad. El mediocampista, que venía de ganar la Copa Sudamericana, ya había perdido terreno con el mismo entrenador durante su paso por Racing.",
-        "cover": "Almendra descartado",
-        "visual_subject": "Agustín Almendra",
-        "personas": [
-          "Agustín Almendra",
-          "Gustavo Costas"
-        ],
-        "clubes": [
-          "Racing",
-          "Cerro Porteño"
-        ],
-        "competicion": [
-          "Copa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "10ad513b04c5ab3289a1b3a7": {
       "at": 1798502573,
       "provider": "gemini",
@@ -4996,6 +4975,33 @@
           70,
           25,
           35
+        ]
+      }
+    },
+    "b0e57deb3f5d145a74e30dd7": {
+      "at": 1798698295,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          65,
+          30,
+          80,
+          75,
+          70,
+          40,
+          50
+        ],
+        "titular": [
+          75,
+          70,
+          30,
+          75,
+          65,
+          70,
+          40,
+          55
         ]
       }
     }
