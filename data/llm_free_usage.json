@@ -162,11 +162,10 @@
       "checks": 10
     },
     "groq": {
-      "attempts": 84,
-      "success": 35,
-      "failures": 33,
+      "attempts": 86,
+      "success": 36,
+      "failures": 34,
       "latencies_ms": [
-        1005,
         1229,
         944,
         1767,
@@ -195,10 +194,10 @@
         1751,
         1720,
         937,
-        1399
+        1399,
+        1322
       ],
       "quality": [
-        70,
         100,
         100,
         85,
@@ -227,20 +226,19 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798748396
+      "blocked_until_utc": 1798750252
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "err",
-        "ok",
         "ok",
         "err",
         "err",
@@ -267,6 +265,8 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -280,7 +280,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798748396
+      "open_until_utc": 1798750252
     },
     "gemini": {
       "recent": [
@@ -470,25 +470,6 @@
     }
   },
   "cache": {
-    "53e879b565976f23d70bab0a": {
-      "at": 1798560677,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Bruno Senna asegura que una mujer puede ser campeona de F1",
-        "caption": "El expiloto Bruno Senna declaró que no existe razón para que una mujer no pueda coronarse campeona del mundo de Fórmula 1. El comentario surge tras la ausencia de pilotos femeninas en la parrilla desde Lella Lombardi en 1976 y la reciente participación de Susie Wolff en la F1 Academy. Su postura reaviva el debate sobre la inclusión de mujeres en la máxima categoría del automovilismo.",
-        "cover": "Mujer campeón",
-        "visual_subject": "Bruno Senna",
-        "personas": [
-          "Bruno Senna"
-        ],
-        "clubes": [],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
     "68ed045f32617a15f4ecadfd": {
       "at": 1798561515,
       "provider": "openrouter",
@@ -5135,6 +5116,28 @@
           }
         ],
         "problema": "El POST agrega que el regreso a la Copa es a la Copa Libertadores, cuando la FUENTE solo menciona 'la vuelta a la Copa' sin especificar"
+      }
+    },
+    "d6cf91d677cab9a5bc122504": {
+      "at": 1798748504,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Kishi Núñez abandona Boca y ficha por futsal de Barracas Central",
+        "caption": "Kishi Núñez, de 20 años, anunció su salida de Boca Juniors y su incorporación al plantel de futsal femenino de Barracas Central para la temporada 2027. La exdelantera, con tres títulos de Primera División y experiencia en la selección argentina, decidió cambiar de disciplina tras una pausa personal. El club difundió su presentación en redes, resaltando su trayectoria y deseándole éxitos en la nueva etapa.",
+        "cover": "Futsal",
+        "visual_subject": "Kishi Núñez",
+        "personas": [
+          "Kishi Núñez"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Barracas Central"
+        ],
+        "competicion": [
+          "futsal femenino"
+        ],
+        "ciudad": []
       }
     }
   }
