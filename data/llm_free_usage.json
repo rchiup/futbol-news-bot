@@ -162,11 +162,10 @@
       "checks": 14
     },
     "groq": {
-      "attempts": 94,
-      "success": 39,
-      "failures": 39,
+      "attempts": 96,
+      "success": 40,
+      "failures": 40,
       "latencies_ms": [
-        1019,
         1286,
         2037,
         1256,
@@ -195,11 +194,11 @@
         1322,
         1733,
         1746,
-        1496
+        1496,
+        1654
       ],
       "quality": [
         70,
-        70,
         100,
         85,
         100,
@@ -225,16 +224,17 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798756772
+      "blocked_until_utc": 1798757711
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -243,8 +243,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -273,6 +271,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -280,7 +280,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798756772
+      "open_until_utc": 1798757711
     },
     "gemini": {
       "recent": [
@@ -470,30 +470,6 @@
     }
   },
   "cache": {
-    "4af83c7f67c2358ff3d88f79": {
-      "at": 1798564000,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Boca decide retener a Matías Satas",
-        "caption": "Matías Satas permanecerá con el plantel profesional de Boca Juniors a pesar de tener ofertas para irse a préstamo. El defensor central de 18 años jugó apenas 90 minutos en Primera y es considerado una pieza de recambio para el cuerpo técnico liderado por Rodolfo Arruabarrena.",
-        "cover": "Se queda",
-        "visual_subject": "Matías Satas",
-        "personas": [
-          "Matías Satas",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Torneo Clausura"
-        ],
-        "ciudad": [
-          "Buenos Aires"
-        ]
-      }
-    },
     "e7e8d8f98195497413bad58b": {
       "at": 1798564904,
       "provider": "groq",
@@ -5167,6 +5143,31 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "ea5638952f2433fc6b1cfcb9": {
+      "at": 1798756782,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid evalúa volver a Franco Mastantuono por lesión de Endrick",
+        "caption": "Franco Mastantuono podría regresar al Real Madrid procedente de la Fiorentina tras la baja de tres a cinco meses de Endrick. Según informó el especialista en mercado de pases Nicolò Schira en X, el club merengue estudia la opción mientras el agente del mediocampista ya recibió ofertas de cuatro equipos para una cesión de seis meses.",
+        "cover": "Mastantuono vuelve",
+        "visual_subject": "Franco Mastantuono",
+        "personas": [
+          "Franco Mastantuono",
+          "Nicolò Schira",
+          "Endrick",
+          "José Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Fiorentina"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Madrid"
+        ]
       }
     }
   }
