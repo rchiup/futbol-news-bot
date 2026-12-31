@@ -766,7 +766,7 @@ def ai_messages(item: dict) -> list[dict]:
         "ÚLTIMO PASO: relee tu titular y reescríbelo si falla en algo. "
         "1) ¿Dice quién hizo qué, con un verbo de acción y el detalle que enciende la discusión (la plata, los minutos sin jugar, la frase, el error)? "
         "2) ¿Un hincha lo diría tal cual? 'Bajo presión de', 'recibe respuesta a su oferta', 'aprovecha', 'reaviva' y 'genera debate' suenan a traducción. "
-        "3) ¿Es exactamente lo que dice la fuente? Si el gol valió, no digas que lo anularon. Lo que cuenta un periodista lo dice el periodista, no el club."
+        "3) ¿Es exactamente lo que dice la fuente? Si el gol valió, no digas que lo anularon. El penal, la tarjeta y el gol anulado los decide el árbitro, no el jugador: 'Maguire no debió cobrar penal' está MAL; 'El penal a Maguire estuvo mal cobrado' está BIEN. Lo que cuenta un periodista lo dice el periodista, no el club."
     )
     instructions += learning.brief(item)
     user_data = {
