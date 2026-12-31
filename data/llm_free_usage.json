@@ -162,11 +162,10 @@
       "checks": 12
     },
     "groq": {
-      "attempts": 90,
-      "success": 37,
-      "failures": 37,
+      "attempts": 92,
+      "success": 38,
+      "failures": 38,
       "latencies_ms": [
-        944,
         1767,
         1019,
         1286,
@@ -195,10 +194,10 @@
         937,
         1399,
         1322,
-        1733
+        1733,
+        1746
       ],
       "quality": [
-        100,
         85,
         70,
         70,
@@ -227,21 +226,20 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798752627
+      "blocked_until_utc": 1798754174
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -277,10 +275,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798752627
+      "consecutive_errors": 1,
+      "open_until_utc": 1798754174
     },
     "gemini": {
       "recent": [
@@ -470,27 +470,6 @@
     }
   },
   "cache": {
-    "9acdcd94864766ddbaa7f03a": {
-      "at": 1798562747,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Wesley Fofana pide disculpas a hinchas de Chelsea",
-        "caption": "Wesley Fofana se disculpó con los hinchas de Chelsea después de una entrevista no autorizada en la que pareció burlarse de la eliminación del club en la Carabao Cup. Fofana enfrentó una reacción enojada por sus comentarios.",
-        "cover": "Disculpas",
-        "visual_subject": "Wesley Fofana",
-        "personas": [
-          "Wesley Fofana"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "b5fd00a1a9be6d54248d1886": {
       "at": 1798562975,
       "provider": "cloudflare",
@@ -5156,6 +5135,29 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "51ba5223fd3faa648cbeafe9": {
+      "at": 1798752710,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alexis Sánchez termina MLS sin goles y busca volver a Chile",
+        "caption": "Alexis Sánchez cerró su etapa en la MLS sin anotar en los cuatro meses que jugó para CF Montréal, club al que llegó en agosto. Ahora está negociando con un equipo de su país para volver a Chile.",
+        "cover": "Sin goles",
+        "visual_subject": "Alexis Sánchez",
+        "personas": [
+          "Alexis Sánchez"
+        ],
+        "clubes": [
+          "CF Montréal"
+        ],
+        "competicion": [
+          "MLS"
+        ],
+        "ciudad": [
+          "Montréal"
+        ]
       }
     }
   }
