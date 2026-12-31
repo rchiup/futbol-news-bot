@@ -123,8 +123,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 39,
-      "success": 16,
+      "attempts": 40,
+      "success": 17,
       "failures": 10,
       "latencies_ms": [
         1165,
@@ -142,7 +142,8 @@
         1256,
         1486,
         1429,
-        1131
+        1131,
+        1559
       ],
       "quality": [
         85,
@@ -160,6 +161,7 @@
         85,
         100,
         100,
+        100,
         100
       ],
       "rejections": 13,
@@ -167,11 +169,10 @@
       "blocked_until_utc": 1798716567
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -210,10 +211,11 @@
         "ok",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798716567
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -403,30 +405,6 @@
     }
   },
   "cache": {
-    "f65050f23abc071ab2f2a797": {
-      "at": 1798514567,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alex Arce (Independiente Rivadavia) lidera con 20 goles, lejos del techo mundial",
-        "caption": "Alex Arce anotó 20 tantos con Independiente Rivadavia y se quedó con la tabla de goleadores del fútbol argentino 2026. En el plano internacional el top ten necesitó 40 o más goles, con Harry Kane liderando con 56. La diferencia evidencia la escasez de redes en las canchas locales. Además, Arce fue el máximo anotador de la Copa Libertadores con 9 goles en 7 partidos, pese a la eliminación de la Lepra en octavos.",
-        "cover": "20 goles",
-        "visual_subject": "Alex Arce",
-        "personas": [
-          "Alex Arce"
-        ],
-        "clubes": [
-          "Independiente Rivadavia"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Primera Nacional"
-        ],
-        "ciudad": [
-          "Mendoza"
-        ]
-      }
-    },
     "468a3f49f0038c73ece971ae": {
       "at": 1798524697,
       "provider": "cloudflare",
@@ -4988,6 +4966,26 @@
           "Manchester United"
         ],
         "competicion": [],
+        "ciudad": []
+      }
+    },
+    "57824090ceb1232a463f4642": {
+      "at": 1798716590,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal se corona campeón de la Premier 2026 por tercer año consecutivo",
+        "caption": "Arsenal ganó la Premier League 2026, sumando su tercer título consecutivo. Manchester United fue uno de los cinco equipos que más mejoró en la temporada, según Football365.",
+        "cover": "Arsenal campeón",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
         "ciudad": []
       }
     }
