@@ -1013,29 +1013,29 @@ def draft_with_ai(item: dict, session=None) -> tuple[str, str] | None:
     return values["headline"], values["caption"]
 
 
-def rewrite_rejected(item: dict, detail: str, session=None) -> bool:
-    """Write a story again after the fact check found a false claim. The caller checks the new text."""
+def rewrite_rejected(item: dict, detail: str, session=None) -> bool | None:
+    """Write a story again after the fact check found a false claim. The caller checks the new text. None: nobody could write it."""
     messages = ai_messages(item)
     messages[0]["content"] += (
         "\nCORRECCIÓN: una versión anterior de esta noticia fue rechazada por decir algo que la fuente no dice: "
         + json.dumps(detail, ensure_ascii=False) + ". Escríbela de nuevo sin ese error. Antes de afirmar algo, comprueba en la fuente "
         "quién lo hizo y si es un hecho, una propuesta o una opinión. Mejor un texto corto y exacto que uno largo.")
     try:
-        output = free_llm.generate(messages, session=session or requests,
+        output = free_llm.generate(messages, session=fact_check.ShortRequest(session or requests),
                                    validator=lambda raw: validate_llm_copy(raw, item),
                                    usage_path=QUEUE.parent / "llm_free_usage.json")
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
         print(f"[FACTS] Rewrite failed item={item.get('id')}: {str(exc)[:120]}")
-        return False
+        return False if isinstance(exc, (free_llm.ContentRejected, free_llm.PartialRejection)) else None
     if output is None:
-        return False
+        return None
     values, provider = output
     item.update(headline=values["headline"], caption=clean_public_caption(values["caption"]),
                 visual_subject=values["visual_subject"], cover_text=values.get("cover_text", ""),
                 visual_entities=values.get("visual_entities", entities(item)),
                 llm_provider=provider, llm_model=free_llm.MODELS[provider])
     item.pop("copy_review", None)
-    return not copy_review.run(item, session or requests)
+    return not copy_review.run(item, fact_check.ShortRequest(session or requests))
 
 
 def font(size: int, bold: bool = True):
@@ -1691,7 +1691,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 and same_story(candidate, other, reference) for other in reversed(queue))]
             if not destinations:
                 continue
-            held = copy_review.run(candidate, session or requests)
+            held = copy_review.run(candidate, fact_check.ShortRequest(session or requests))
             save_queue(queue)
             if held:
                 print("[COPY] Held: " + candidate["id"] + " " + held)
@@ -1894,7 +1894,7 @@ def run(reference: datetime | None = None, session=None) -> dict:
             if not date or not 0 <= (reference - date).total_seconds() <= MAX_POST_AGE_HOURS * 3600:
                 item["status"] = "expired"
                 continue
-            held = copy_review.run(item, session or requests)
+            held = copy_review.run(item, fact_check.ShortRequest(session or requests))
             save_queue(queue)
             if held:
                 item["quality_hold"], item["status"] = held, "needs_review"

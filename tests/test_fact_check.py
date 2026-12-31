@@ -3,6 +3,8 @@ import unittest
 from datetime import datetime, timezone
 from unittest.mock import patch
 
+import requests
+
 import fact_check
 import free_llm
 
@@ -44,7 +46,7 @@ class FactCheckTests(unittest.TestCase):
                 patch.object(free_llm, "ranked", side_effect=lambda options, stats: options), patch.object(free_llm, "one", side_effect=one):
             return fact_check.run(row, NOW, rewrite), asked
 
-    def test_backed_story_goes_out_and_is_checked_once_by_another_model(self):
+    def test_backed_story_goes_out_and_is_checked_once(self):
         row = story()
         self.assertEqual(self.check(row, [GOOD]), ("", ["cloudflare"]))
         self.assertEqual(self.check(row, []), ("", []))
@@ -96,6 +98,33 @@ class FactCheckTests(unittest.TestCase):
         self.assertIn("rechazó", row["fact_rewrite"]["before"]["headline"])
         row = story()
         self.assertEqual(self.check(row, [BAD, BAD], rewrite)[0], "changed_fact")
+
+    def test_no_writer_available_keeps_the_story_waiting(self):
+        row = story()
+        self.assertEqual(self.check(row, [BAD], lambda *a: None)[0], "fact_check_pending")
+        self.assertNotIn("fact_rewrite", row)
+        self.assertEqual(self.check(row, [], lambda *a: self.fail("asked too soon")), ("fact_check_pending", []))
+        row.pop("fact_check_retry_at")
+        self.assertEqual(self.check(row, [GOOD], lambda item, why: item.update(headline="Boca no vendió a Merentiel") or True)[0], "")
+
+    def test_reserved_model_goes_first_and_a_model_does_not_judge_itself_otherwise(self):
+        self.assertEqual(self.check(story(llm_provider="cloudflare"), [GOOD])[1], ["cloudflare"])
+        self.assertEqual(self.check(story(), [GOOD], names=("groq", "gemini"))[1], ["gemini"])
+
+    def test_a_connection_that_never_ends_is_cut(self):
+        class Slow:
+            closed = False
+
+            def iter_content(self, size):
+                while True:
+                    yield b" "
+
+            def close(self):
+                self.closed = True
+        slow = Slow()
+        with self.assertRaises(requests.Timeout):
+            fact_check.ShortRequest(type("S", (), {"post": lambda *a, **k: slow})(), seconds=.05).post("u")
+        self.assertTrue(slow.closed)
 
     def test_text_already_out_is_not_rewritten(self):
         self.assertEqual(self.check(story(status="published"), [BAD], lambda *a: self.fail("rewritten"))[0], "changed_fact")

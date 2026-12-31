@@ -113,19 +113,29 @@ def messages(item):
 
 
 class ShortRequest:
-    """Same request with a shorter wait: this runs in the middle of publishing."""
-    def __init__(self, session):
-        self.session = session
+    """Same request with a wait that really ends: OpenRouter can keep a connection open for minutes sending blanks,
+    and a read timeout never fires while something arrives. This runs in the middle of publishing."""
+    def __init__(self, session, seconds=30):
+        self.session, self.seconds = session, seconds
 
     def post(self, *args, **kwargs):
-        return self.session.post(*args, **{**kwargs, "timeout": (5, 25)})
+        limit = time.monotonic() + self.seconds
+        response = self.session.post(*args, **{**kwargs, "timeout": (5, self.seconds), "stream": True})
+        body = bytearray()
+        for chunk in response.iter_content(4096):
+            body.extend(chunk)
+            if time.monotonic() > limit:
+                response.close()
+                raise requests.Timeout("Answer took too long")
+        response._content, response._content_consumed = bytes(body), True
+        return response
 
 
 def ask(item, session=requests, usage_path=None):
-    """Prefer a model other than the writer, with its own daily quota. None when nobody could answer."""
+    """First the model with its own daily quota, then any other than the writer. None when nobody could answer."""
     path = usage_path or free_llm.USAGE
     names = [n for n in free_llm.ranked(free_llm.providers(), free_llm.state(path)) if n not in WEAK]
-    names.sort(key=lambda n: (n == item.get("llm_provider"), n not in free_llm.CHECK_CAPS))
+    names.sort(key=lambda n: (n not in free_llm.CHECK_CAPS, n == item.get("llm_provider")))
     for name in names[:3]:
         try:
             result = free_llm.one(name, messages(item), session=ShortRequest(session), usage_path=path, check=True,
@@ -152,26 +162,33 @@ def run(item, reference, rewrite=None, session=requests):
 
     "fact_check_pending" means nobody has checked it yet: try again later.
     rewrite(item, detail) may fix a rejected text once; the new text is checked again.
+    It answers True, False, or None when no model could write.
     """
     global _calls, _seconds
     if os.getenv("ENABLE_FACT_CHECK", "true").lower() != "true" or exempt(item):
         return ""
     if symbolic(item):
         return "not_current_news"
+    def waiting():
+        return (_calls >= MAX_PER_RUN or _seconds >= MAX_SECONDS or not free_llm.providers()
+                or item.get("fact_check_retry_at", "") > reference.isoformat())
+
+    def later():
+        item["fact_check_retry_at"] = (reference + timedelta(minutes=RETRY_MINUTES)).isoformat()
+        return "fact_check_pending"
+
     for _ in range(2):
         done = item.get("fact_check")
         if not isinstance(done, dict) or done.get("text") != signature(item):
-            retry = item.get("fact_check_retry_at", "")
-            if _calls >= MAX_PER_RUN or _seconds >= MAX_SECONDS or not free_llm.providers() or retry > reference.isoformat():
+            if waiting():
                 return "fact_check_pending"
             _calls += 1
             started = time.monotonic()
             result = ask(item, session)
             _seconds += time.monotonic() - started
             if result is None:
-                item["fact_check_retry_at"] = (reference + timedelta(minutes=RETRY_MINUTES)).isoformat()
                 print("[FACTS] " + str(item.get("id")) + " unavailable")
-                return "fact_check_pending"
+                return later()
             item.pop("fact_check_retry_at", None)
             done = item["fact_check"] = {**result, "text": signature(item)}
             print(f"[FACTS] {item.get('id')} {done['reason'] or 'ok'} {done['by']}: {done['detail']}")
@@ -179,8 +196,15 @@ def run(item, reference, rewrite=None, session=requests):
         if (not done["reason"] or done["reason"] == "not_current_news" or item.get("fact_rewrite") or rewrite is None
                 or item.get("status") != "draft"):
             return done["reason"]
+        if waiting():
+            return "fact_check_pending"
         before = {"headline": item["headline"], "caption": item["caption"]}
+        started = time.monotonic()
+        written = rewrite(item, done["detail"])
+        _seconds += time.monotonic() - started
+        if written is None:
+            return later()  # No writer available: the story keeps its one rewrite.
         item["fact_rewrite"] = {"before": before, "why": done["detail"]}
-        if not rewrite(item, done["detail"]):
+        if not written:
             return done["reason"]
     return item["fact_check"]["reason"]
