@@ -4,6 +4,17 @@ from pathlib import Path
 import numpy as np
 import reels
 from faster_whisper import WhisperModel
+import asyncio, edge_tts, time
+print("VER", edge_tts.__file__)
+for v in ("en-US-AndrewMultilingualNeural", "en-US-BrianMultilingualNeural", "es-MX-JorgeNeural"):
+    for b in ("WordBoundary", "SentenceBoundary"):
+        for t in range(3):
+            try:
+                asyncio.run(edge_tts.Communicate("Liverpool goleó 5 a 2 a Aston Villa.", v, boundary=b, rate="+15%").save("/tmp/a.mp3", "/tmp/a.jsonl"))
+                print("HEARD ok", v, b, len(open("/tmp/a.jsonl").readlines()))
+            except Exception as e:
+                print("HEARD fail", v, b, type(e).__name__, e)
+            time.sleep(1)
 model = WhisperModel("small", compute_type="int8")
 q = json.load(open("data/queue.json"))
 rows = [r for r in q if r.get("fixture_final")][-3:] + [r for r in q if r.get("reel_video_url") and not r.get("fixture_final")][-4:]
