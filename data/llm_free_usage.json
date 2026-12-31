@@ -84,7 +84,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 14,
+      "attempts": 15,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -105,11 +105,11 @@
         100,
         100
       ],
-      "rejections": 7,
+      "rejections": 8,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 2,
       "failures": 5,
       "latencies_ms": [
@@ -120,8 +120,8 @@
         85,
         100
       ],
-      "rejections": 1,
-      "last_error": "http_429",
+      "rejections": 2,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
   },
@@ -129,7 +129,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -168,7 +167,8 @@
         "err",
         "err",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 4,
       "open_until_utc": 1798683611
@@ -221,7 +221,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "ok",
@@ -258,6 +257,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
