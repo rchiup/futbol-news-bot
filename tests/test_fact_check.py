@@ -72,13 +72,34 @@ class FactCheckTests(unittest.TestCase):
         import tempfile
         from pathlib import Path
         with tempfile.TemporaryDirectory() as folder, patch.object(free_llm, "providers", return_value=["cloudflare"]), \
-                patch.object(free_llm, "ask_one", return_value=GOOD):
+                patch.object(free_llm, "ask_one", return_value=GOOD), patch.object(free_llm.time, "time", return_value=86400 * 20000):
             usage = Path(folder) / "usage.json"
             for _ in range(free_llm.CAPS["cloudflare"]):
                 free_llm.one("cloudflare", [], env={}, usage_path=usage)
             with self.assertRaises(ValueError):
                 free_llm.one("cloudflare", [], env={}, usage_path=usage)
             self.assertEqual(free_llm.one("cloudflare", [], env={}, usage_path=usage, check=True), GOOD)
+
+    def test_unused_checks_go_to_the_writer_but_both_fit_in_the_real_quota(self):
+        import tempfile
+        from pathlib import Path
+        def used(attempts, checks):
+            return {"providers": {"cloudflare": {"attempts": attempts, "checks": checks}}}
+        day = 86400 * 20000
+        self.assertEqual(free_llm.daily_cap("cloudflare", used(0, 0), {}, day), 20)
+        self.assertEqual(free_llm.daily_cap("cloudflare", used(41, 0), {}, day + 57600), 50)
+        self.assertEqual(free_llm.daily_cap("cloudflare", used(20, 40), {}, day + 57600), 20)
+        self.assertEqual(free_llm.daily_cap("cloudflare", used(0, 0), {"CLOUDFLARE_DAILY_CAP": "5"}, day + 57600), 5)
+        self.assertEqual(free_llm.daily_cap("gemini", {}, {}, day + 57600), 20)
+        with tempfile.TemporaryDirectory() as folder, patch.object(free_llm, "providers", return_value=["cloudflare"]), \
+                patch.object(free_llm, "ask_one", return_value=GOOD), patch.object(free_llm.time, "time", return_value=day + 57600):
+            usage = Path(folder) / "usage.json"
+            for _ in range(50):
+                free_llm.one("cloudflare", [], env={}, usage_path=usage)
+            for _ in range(15):
+                free_llm.one("cloudflare", [], env={}, usage_path=usage, check=True)
+            with self.assertRaises(ValueError):
+                free_llm.one("cloudflare", [], env={}, usage_path=usage, check=True)
 
     def test_no_model_means_no_post_and_a_pause_before_asking_again(self):
         row = story()
