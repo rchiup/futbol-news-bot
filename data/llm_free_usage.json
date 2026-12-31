@@ -91,7 +91,7 @@
     },
     "cloudflare": {
       "attempts": 47,
-      "success": 24,
+      "success": 25,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -117,7 +117,8 @@
         5938,
         3639,
         5101,
-        4165
+        4165,
+        9411
       ],
       "quality": [
         100,
@@ -143,11 +144,12 @@
         100,
         85,
         70,
+        70,
         70
       ],
       "rejections": 25,
       "last_error": "content_rejected",
-      "checks": 2
+      "checks": 3
     },
     "groq": {
       "attempts": 57,
@@ -212,7 +214,7 @@
       "blocked_until_utc": 1798730949
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -308,7 +310,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -340,6 +341,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -448,27 +450,6 @@
     }
   },
   "cache": {
-    "cc87d6656b82820e6be8a6c6": {
-      "at": 1798552971,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Miguel Merentiel rechazó oferta de México",
-        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación.",
-        "cover": "México",
-        "visual_subject": "Miguel Merentiel",
-        "personas": [
-          "Miguel Merentiel"
-        ],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "México"
-        ]
-      }
-    },
     "a6ae3eb974c28e2fc64b8748": {
       "at": 1798553012,
       "provider": "cloudflare",
@@ -5031,6 +5012,37 @@
           "Búzios",
           "São Paulo"
         ]
+      }
+    },
+    "4787727be709f24fd34eeff5": {
+      "at": 1798730541,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Thibaut Courtois se lesionó el tobillo",
+            "cita": "Thibaut Courtois injured his ankle",
+            "estado": "ok"
+          },
+          {
+            "dice": "Courtois sufrió la lesión durante un entrenamiento",
+            "cita": "injured his ankle in training",
+            "estado": "ok"
+          },
+          {
+            "dice": "Está fuera al menos tres semanas",
+            "cita": "will miss at least three weeks",
+            "estado": "ok"
+          },
+          {
+            "dice": "La lesión ocurrió el jueves",
+            "cita": "injured his ankle in training on Thursday",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
