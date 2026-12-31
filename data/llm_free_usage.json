@@ -32,8 +32,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 33,
-      "success": 20,
+      "attempts": 34,
+      "success": 21,
       "failures": 4,
       "latencies_ms": [
         55868,
@@ -55,7 +55,8 @@
         46719,
         165088,
         15062,
-        36453
+        36453,
+        153903
       ],
       "quality": [
         100,
@@ -77,6 +78,7 @@
         100,
         100,
         70,
+        100,
         100
       ],
       "rejections": 9,
@@ -84,7 +86,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 35,
+      "attempts": 36,
       "success": 14,
       "failures": 0,
       "latencies_ms": [
@@ -119,13 +121,13 @@
         100,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 41,
+      "attempts": 42,
       "success": 18,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         1165,
         2093,
@@ -168,14 +170,13 @@
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798716567
+      "blocked_until_utc": 1798718281
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -214,10 +215,11 @@
         "rej",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798718281
     },
     "gemini": {
       "recent": [
@@ -267,7 +269,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "err",
@@ -306,6 +307,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -313,7 +315,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "rej",
@@ -352,9 +353,10 @@
         "ok",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -407,35 +409,6 @@
     }
   },
   "cache": {
-    "ed23f7f0d15997e38d804850": {
-      "at": 1798528039,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mikel Arteta busca refuerzos en enero",
-        "caption": "Arsenal necesita un atacante izquierdo de elite después de no fichar a Morgan Rogers y Vinicius Jr en verano. El director deportivo Andrea Berta enfrenta un desafío para encontrar un jugador adecuado en un mercado con pocas opciones realistas. La edad promedio del plantel de Arsenal es la tercera más alta de la Premier League.",
-        "cover": "Refuerzos",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Andrea Berta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester City",
-          "Brighton",
-          "Everton",
-          "Bournemouth",
-          "Lille",
-          "Paris St-Germain"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "b932c1f02446029f666ef68f": {
       "at": 1798530944,
       "provider": "cloudflare",
@@ -4978,6 +4951,35 @@
       "data": {
         "headline": "Boca arrasó en la votación de Olé y River apenas asomó",
         "caption": "Boca se llevó la mayoría de los premios en la encuesta de Olé, mientras River solo logró una presencia mínima. Más de 50 personas votaron los mejores momentos del 2026 y la redacción destacó a Boca en varias categorías, entre ellas el gol del año, mientras River quedó relegado a una sola mención."
+      }
+    },
+    "f2e81149b03de90c58e9c391": {
+      "at": 1798717590,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal busca a Fabian Rieder, Augsburg exige €30-35m",
+        "caption": [
+          "Fabian Rieder, objetivo de Arsenal; su club Augsburg exige €30-35m",
+          "Sería récord para Augsburg, superando los €26m por Baba Rahman al Chelsea",
+          "Arsenal prioriza ataque aunque no hay negociaciones entre clubes"
+        ],
+        "cover": "€30-35m",
+        "visual_subject": "Fabian Rieder",
+        "personas": [
+          "Fabian Rieder",
+          "Andrea Berta",
+          "Augsburg",
+          "Arsenal"
+        ],
+        "clubes": [
+          "Augsburg",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
