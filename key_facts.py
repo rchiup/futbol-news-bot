@@ -8,6 +8,11 @@ def plain(text):
                    if not unicodedata.combining(c))
 
 
+def _bare(text):
+    """Without accents, but with the capitals that mark a name."""
+    return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+
+
 NUM = r"(?<!\w)(?:\d{1,3}(?:[., ]\d{3})+|\d+)(?:[.,]\d+)?(?!\w)"
 COUNT = NUM + r"(?:\s+mil)?"
 FANS = r"(?:hinchas?|fanaticos?|espectadores?|personas?|visitantes?|simpatizantes?|turistas?|aficionados?|asistentes?|fans?|supporters?)"
@@ -150,6 +155,48 @@ def wrong_parent(headline, caption, source):
     return bool(loose and not real & set(re.findall(r"\w+", plain(headline))))
 
 
+# "Maguire no debió cobrar penal": players win or concede penalties and see cards. Only referees,
+# VAR and the bodies that run the game give them.
+_RULING = (r"(?:(?:no )?(?:debio|debe|pudo|quiso|tuvo que) )?(?:cobr(?:a|o|ar)|pit(?:a|o|ar)|sancion(?:a|o|ar)|anul(?:a|o|ar)|expuls(?:a|o|ar)|amonest(?:a|o|ar))\b")
+_CALL = (r"(?:cobr|pit|sancion)\w+ (?:un |el |ese |aquel |mal (?:un |el )?)?(?:penal(?:ti|ty)?|offside|tiro libre)\b|"
+         r"anul\w+ (?:un |el |ese |su )?(?:gol|penal(?:ti|ty)?)\b|(?:expuls|amonest)\w+ a\b")
+_AUTHORITY = (r"\b(?:arbitr\w*|juez\w*|jueces|linea|var|avar|fifa|uefa|conmebol|afa|fa|sfa|anfp|pro ref|pgmol|liga|premier|laliga|federacion|"
+              r"tribunal|comite|panel|tas|cas|comision|reglas?|reglamento|offside)\b")
+_REF_WORD = r"(?:[Rr]eferees?|[Áá]rbitr[oa]s?|[Aa]rbitro|[Jj]uez(?: de línea)?|VAR|[Oo]fficials?|[Uu]mpire|[Ll]inesman)"
+
+
+def _referees(source):
+    """Words of every name the source presents as a referee: "referee Jarred Gillett", "Paul Howard, the VAR"."""
+    person = rf"{_NAME}(?: {_NAME}){{0,2}}"
+    found = re.findall(rf"\b{_REF_WORD}(?:,| [a-záéíóúñ]+){{0,2}} ({person})|({person}),? (?:the |el |la |fue el |was the )?(?:\w+ )?{_REF_WORD}\b", source)
+    # "Gonzalo Pereira había sancionado una infracción": the verb tells who he is.
+    found += re.findall(rf"({person}) (?:había |ha |had )?(?:sancion(?:ó|ado)|cobr(?:ó|ado)|pit(?:ó|ado)|expuls(?:ó|ado)|amonest(?:ó|ado)|pointed to the|showed) ()", source)
+    return {w for pair in found for name in pair for w in re.findall(r"\w{3,}", plain(name))}
+
+
+def wrong_ruling(headline, caption, source):
+    """A penalty, a card or a disallowed goal credited to a player or a club instead of the referee."""
+    referees = _referees(source)
+    red_card = re.search(r"\b(?:red cards?|sent off|sending off|sees? red|saw red|dismiss\w*|(?:second )?yellow|roja|amarilla|expuls\w*)\b", plain(source))
+    lines = [(headline, r".{0,60}?")] + [(line, r"(?: \w+){0,3}? ") for line in re.split(r"(?<=[.!?])\s+", caption)]
+    for line, gap in lines:
+        # The name opens the sentence and is the one doing it.
+        match = re.match(rf"({_NAME}(?: {_NAME}){{0,2}}){gap}(?<!\w)(?={_RULING})", _bare(line))
+        if not match:
+            continue
+        subject, before = plain(match[1]), plain(match[0])
+        call = re.match(rf"(?:(?:no )?(?:debio|debe|pudo|quiso|tuvo que) )?(?:{_CALL})", plain(line)[len(before):])
+        if not call or re.search(_AUTHORITY, plain(line)) or set(re.findall(r"\w+", subject)) & referees:
+            continue
+        if call[0].startswith(("expuls", "amonest")) and not red_card:
+            continue  # A club may throw out a member or a fan.
+        # "Arteta pide anular el gol", "a Maguire le cobró": somebody else rules.
+        if re.search(r"\b(?:pid\w+|exig\w+|reclam\w+|critic\w+|cuestion\w+|quier\w+|denunci\w+|defiend\w+|que|por|le|les|se|al?) (?:\w+ ){0,2}$", before):
+            continue
+        return True
+    return False
+
+
 def missing_source(row):
     kind, pattern = requirements(str(row.get("title") or ""))
     raw = plain(" ".join(str(row.get(k) or "") for k in ("title","description","article_context")))
@@ -207,6 +254,8 @@ def error(row, excerpt=None):
         return "invented_world_cup"
     if excerpt is None and wrong_parent(headline, caption, " ".join((title, description, context))):
         return "wrong_parent"
+    if excerpt is None and wrong_ruling(headline, caption, " ".join((title, description, context))):
+        return "wrong_ruling"
     if excerpt is None and unkept_promise(headline, caption):
         return "missing_answer"
     # An award that went to someone else is not an "exclusión".
