@@ -52,8 +52,17 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Record redacted Instagram insights API capabilities"
             for attempt in 1 2 3 4; do
-              git pull --rebase origin "main" &&
-              git push && break
+              # The engine commits health_v2.json every few minutes. It is a regenerated
+              # report, so keep this run's copy; "--theirs" is our commit during a rebase.
+              git pull --rebase origin "main" || {
+                if [ "$(git diff --name-only --diff-filter=U)" = "data/health_v2.json" ]; then
+                  git checkout --theirs data/health_v2.json && git add data/health_v2.json &&
+                  GIT_EDITOR=true git rebase --continue
+                else
+                  git rebase --abort
+                  false
+                fi
+              } && git push && break
               if [ "$attempt" -eq 4 ]; then
                 exit 1
               fi

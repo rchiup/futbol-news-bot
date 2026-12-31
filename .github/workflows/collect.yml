@@ -55,10 +55,21 @@ jobs:
         with:
           path: ~/.cache/chao-kokoro
           key: kokoro-v1.0-int8
+      - name: Identify the runner image
+        id: runner
+        run: echo "image=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
+      - name: Cache FFmpeg packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/chao-ffmpeg
+          key: ffmpeg-debs-v1-${{ steps.runner.outputs.image }}
+      - name: Install FFmpeg (cached packages, bounded download)
+        continue-on-error: true
+        run: bash scripts/install_ffmpeg.sh
       - name: Install free local Reel rendering tools
         continue-on-error: true
+        timeout-minutes: 5
         run: |
-          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
           pip install 'piper-tts>=1.3,<2' 'edge-tts>=7.2,<8' 'kokoro-onnx>=0.4,<1' 'soundfile>=0.12,<1'
           mkdir -p ~/.cache/chao-kokoro
           for file in kokoro-v1.0.int8.onnx voices-v1.0.bin; do

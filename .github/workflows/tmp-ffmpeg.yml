@@ -1,0 +1,37 @@
+name: Temp ffmpeg check
+jobs:
+  cold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+    - uses: actions/checkout@v4
+    - id: runner
+      run: echo "image=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
+    - uses: actions/cache@v4
+      with:
+        path: ~/.cache/chao-ffmpeg
+        key: ffmpeg-debs-v1-${{ steps.runner.outputs.image }}
+    - run: time bash scripts/install_ffmpeg.sh
+    - run: ls -la ~/.cache/chao-ffmpeg | tail -3; ffmpeg -version | head -1; ffmpeg
+        -v error -f lavfi -i testsrc=d=1 -f lavfi -i sine=d=1 -c:v libx264 -c:a aac
+        /tmp/a.mp4 && ffprobe -v error -show_entries format=duration /tmp/a.mp4
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+    - uses: actions/checkout@v4
+    - id: runner
+      run: echo "image=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
+    - uses: actions/cache@v4
+      with:
+        path: ~/.cache/chao-ffmpeg
+        key: ffmpeg-debs-v1-${{ steps.runner.outputs.image }}
+    - run: time bash scripts/install_ffmpeg.sh
+    - run: ls -la ~/.cache/chao-ffmpeg | tail -3; ffmpeg -version | head -1; ffmpeg
+        -v error -f lavfi -i testsrc=d=1 -f lavfi -i sine=d=1 -c:v libx264 -c:a aac
+        /tmp/a.mp4 && ffprobe -v error -show_entries format=duration /tmp/a.mp4
+    needs: cold
+'on':
+  push:
+    branches:
+    - claude/project-thread-snrei7
