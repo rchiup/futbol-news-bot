@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 30,
-      "success": 12,
+      "attempts": 31,
+      "success": 13,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -99,7 +99,8 @@
         3946,
         3505,
         2552,
-        6582
+        6582,
+        3670
       ],
       "quality": [
         100,
@@ -113,15 +114,16 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 33,
-      "success": 14,
-      "failures": 7,
+      "attempts": 35,
+      "success": 15,
+      "failures": 8,
       "latencies_ms": [
         1165,
         2093,
@@ -136,7 +138,8 @@
         1286,
         2037,
         1256,
-        1486
+        1486,
+        1429
       ],
       "quality": [
         85,
@@ -152,11 +155,12 @@
         70,
         100,
         85,
+        100,
         100
       ],
       "rejections": 12,
       "last_error": "http_429",
-      "blocked_until_utc": 1798711380
+      "blocked_until_utc": 1798713009
     }
   },
   "last_success": "cloudflare",
@@ -166,8 +170,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -202,10 +204,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798711380
+      "consecutive_errors": 1,
+      "open_until_utc": 1798713009
     },
     "gemini": {
       "recent": [
@@ -256,7 +260,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -294,7 +297,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -395,62 +399,6 @@
     }
   },
   "cache": {
-    "df2f6bc72346729c350ff724": {
-      "at": 1798509810,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Boca ofreció cuatro millones por Tiago Palacios y Estudiantes pide cinco",
-        "caption": "Tiago Palacios se estanca en Boca y Estudiantes pide cinco millones. El Xeneize ofreció cuatro millones brutos por el pase y no acepta incluir a Milton Giménez. Agustín Alayes, mánager de Estudiantes, dijo que el tema está muy frío aunque no descartó reflotarlo.",
-        "cover": "Palacios se estanca",
-        "visual_subject": "Tiago Palacios",
-        "personas": [
-          "Tiago Palacios",
-          "Agustín Alayes",
-          "Francisco Álvarez",
-          "Lucas Blondel",
-          "Mateo del Blanco",
-          "Milton Giménez"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Estudiantes de La Plata",
-          "Argentinos Juniors",
-          "Lanús",
-          "Independiente",
-          "Panathinaikos"
-        ],
-        "competicion": [
-          "Copa Libertadores 2027"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
-    "a43d6afc8264199bddb3d764": {
-      "at": 1798509816,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Promesas del Paris Saint-Germain se burlan de juveniles del Barcelona",
-        "caption": "Los chicos del Paris Saint-Germain eliminaron al Barcelona por 2-1 en LaLiga FC Futures y desataron la bronca por sus gestos antideportivos al final. El árbitro tuvo que intervenir en la cancha tras el pitazo que selló la clasificación francesa a semifinales.",
-        "cover": "Burlas en cancha",
-        "visual_subject": "",
-        "personas": [
-          "Bagayoko",
-          "Destiny Kosiso",
-          "Lenny Ainon"
-        ],
-        "clubes": [
-          "Paris Saint-Germain",
-          "Barcelona",
-          "Real Betis"
-        ],
-        "competicion": "LaLiga FC Futures",
-        "ciudad": "Gran Canaria"
-      }
-    },
     "e7eaca89940dfa872ebef67f": {
       "at": 1798510655,
       "provider": "cloudflare",
@@ -4994,6 +4942,51 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "2749509c5092f79e5884c9ba": {
+      "at": 1798712373,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca arrasó la votación de Olé y River apenas asomó",
+        "caption": "Boca se llevó la mayoría de los premios en la encuesta de Olé, mientras River solo logró una presencia mínima. Más de 50 personas votaron los mejores momentos del 2026 y la redacción destacó a Boca en varias categorías, entre ellas el gol del año, mientras River quedó relegado a una sola mención.",
+        "cover": "Boca arrasó",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "803a9f7bc5f014c8c2ec9832": {
+      "at": 1798712377,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Maguire no debió cobrar penal en Arsenal",
+        "caption": "El panel de la Premier League consideró incorrecta la decisión del árbitro Jarred Gillett. Maguire cayó al suelo tras un contacto con Gabriel y el referee pitó penal, que luego convirtió Bruno Fernandes. El técnico de Arsenal, Mikel Arteta, había cuestionado la decisión después del partido.",
+        "cover": "Penal incorrecto",
+        "visual_subject": "Harry Maguire",
+        "personas": [
+          "Harry Maguire",
+          "Jarred Gillett",
+          "Bruno Fernandes",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
