@@ -52,7 +52,17 @@ def video_script(item):
     fs=facts(item)
     if item.get("fixture_final") and item.get("match_result"):
         # Keep the data credit in the description, outside the voice track.
-        return " ".join(x for x in fs if x != "Datos: ESPN.")
+        spoken = []
+        for x in fs:
+            if x.startswith("Final de partido en "):
+                continue
+            if x == headline(item) + ".":
+                x = result_sentence(item)
+            elif x.startswith("Goles: "):
+                x = goals_sentence(x)
+            if x != "Datos: ESPN.":
+                spoken.append(x)
+        return " ".join(spoken)
     if not fs:
         return h
     first=fs[0]
@@ -241,6 +251,39 @@ def hot_hook(item):
     return debate_question(item)
 
 
+LEAGUE_SPOKEN = {"Premier League": "la Premier League", "La Liga": "La Liga", "Serie A": "la Serie A",
+                 "Ligue 1": "la Ligue 1", "Brasileirão": "el Brasileirão"}
+
+
+def result_sentence(item):
+    """Say who won. "Aston Villa 2 a 5 Liverpool" read aloud sounds like a Villa win."""
+    a, b = item["match_result"]
+    league = clean(item.get("competition_label"))
+    league = LEAGUE_SPOKEN.get(league) or (f"la {league}" if league else "")
+    where = f" en {league}" if league else ""
+    if a["score"] == b["score"]:
+        joint = "e" if re.match(r"h?i(?![aeou])", norm(b["name"])) else "y"
+        return f"{a['name']} {joint} {b['name']} empataron {a['score']}-{b['score']}{where}."
+    winner, loser = (a, b) if a["score"] > b["score"] else (b, a)
+    verb = "goleó" if winner["score"] - loser["score"] >= 3 else "le ganó"
+    return f"{winner['name']} {verb} {winner['score']}-{loser['score']} a {loser['name']}{where}."
+
+
+def goals_sentence(text):
+    """"Raphinha 1', Raphinha 5'" becomes "Goles: Raphinha al 1 y al 5."."""
+    scorers = {}
+    for goal in text.removeprefix("Goles: ").rstrip(".").split(", "):
+        match = re.fullmatch(r"(.+?) (\d+)'(?:\+(\d+)'?)?", goal)
+        if not match:
+            return text
+        name, minute, extra = match.groups()
+        scorers.setdefault(name, []).append("en el descuento" if extra else f"al {minute}")
+    lines = []
+    for name, times in scorers.items():
+        lines.append(name + " " + (", ".join(times[:-1]) + " y " if times[1:] else "") + times[-1])
+    return "Goles: " + "; ".join(lines) + "."
+
+
 def tiktok_script(item):
     """Use complete sentences. Keep qualifications, avoid cut-off quotes."""
     hook = hot_hook(item)
@@ -249,7 +292,7 @@ def tiktok_script(item):
     if not hook and SENSITIVE.search(headline(item)+" "+clean(item.get("caption"))):
         return ""
     if item.get("fixture_final"):
-        fact = headline(item) + ". Resultado final en " + clean(item.get("competition_label")) + "."
+        fact = result_sentence(item)
         if "Se definió por penales" in clean(item.get("caption")):
             fact += " Se definió por penales."
     else:

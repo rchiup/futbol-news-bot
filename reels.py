@@ -10,7 +10,7 @@
 - Everything sits inside the safe zone shared by Reels, TikTok and Shorts
   (top 220 px, bottom 420 px, right 150 px are covered by platform UI).
 - The source outlet name is never printed on the video (public-facing rule).
-- TTS chain is free/local-first: Edge neural (es-MX) -> Kokoro (offline,
+- TTS chain is free/local-first: Edge neural (multilingual) -> Kokoro (offline,
   es-419 phonemes) -> Piper (offline). Order via REEL_TTS_ORDER.
 - FFmpeg only; Remotion/Motion Canvas would add Node + headless Chrome to
   every run for effects FFmpeg already covers at this cadence.
@@ -25,6 +25,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -385,15 +386,23 @@ def _edge(text, destination):
 
     async def run():
         mp3 = destination.with_suffix(".mp3")
-        settings = dict(rate=os.getenv("REEL_VOICE_RATE", "+27%"))
-        speaker = os.getenv("REEL_VOICE", "es-MX-JorgeNeural")
+        settings = dict(rate=os.getenv("REEL_VOICE_RATE", "+15%"))
+        # Multilingual: says "Aston Villa" and "Premier League" clearly inside Spanish text.
+        speaker = os.getenv("REEL_VOICE", "en-US-AndrewMultilingualNeural")
         try:
             stream = edge_tts.Communicate(text, speaker, boundary="WordBoundary", **settings)
         except TypeError:  # Earlier edge-tts releases defaulted to word timing.
             stream = edge_tts.Communicate(text, speaker, **settings)
         await stream.save(str(mp3), str(destination.with_suffix(".jsonl")))
         return mp3
-    mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
+    for attempt in range(3):
+        try:
+            mp3 = asyncio.run(asyncio.wait_for(run(), timeout=45))
+            break
+        except Exception:  # noqa: BLE001 - the service sometimes drops a connection
+            if attempt == 2:
+                raise  # The offline voices take over.
+            time.sleep(2)
     command(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(destination)])
 
 
