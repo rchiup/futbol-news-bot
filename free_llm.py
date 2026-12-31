@@ -15,7 +15,9 @@ USAGE = ROOT / "data" / "llm_free_usage.json"
 KEYS = {"groq": "GROQ_API_KEY", "gemini": "GEMINI_API_KEY",
         "cerebras": "CEREBRAS_API_KEY", "openrouter": "OPENROUTER_API_KEY",
         "cloudflare": "CF_API_TOKEN", "nvidia": "NVIDIA_API_KEY", "zai": "ZAI_API_KEY"}
-CAPS = {"groq": 1000, "gemini": 20, "cerebras": 35, "openrouter": 40, "cloudflare": 60, "nvidia": 40, "zai": 40}
+CAPS = {"groq": 1000, "gemini": 20, "cerebras": 35, "openrouter": 40, "cloudflare": 20, "nvidia": 40, "zai": 40}
+# Kept apart for fact_check.py. Cloudflare gives 10,000 free neurons a day: about 45 short checks and 20 long drafts.
+CHECK_CAPS = {"cloudflare": 45}
 MODELS = {"groq": "openai/gpt-oss-120b",
           "gemini": "gemini-3.1-flash-lite",
           "cerebras": "gpt-oss-120b", "openrouter": "openrouter/free",
@@ -268,7 +270,7 @@ def ask_one(name, messages, session=requests, env=None):
 
 
 def one(name, messages, session=requests, env=None, validator=None,
-        usage_path=None):
+        usage_path=None, check=False):
     env = os.environ if env is None else env
     if name not in providers(env):
         raise ValueError("Free-tier provider is not configured")
@@ -282,11 +284,12 @@ def one(name, messages, session=requests, env=None, validator=None,
         cap = min(CAPS[name], max(0, int(env.get(name.upper() + "_DAILY_CAP", CAPS[name]))))
     except ValueError:
         cap = CAPS[name]
-    if values["attempts"] >= cap:
+    counter = "checks" if check and name in CHECK_CAPS else "attempts"
+    if values.get(counter, 0) >= (CHECK_CAPS[name] if counter == "checks" else cap):
         raise ValueError("Local free-tier daily limit")
     if max(values.get("blocked_until_utc", 0), _health(stats, name)["open_until_utc"]) > time.time():
         raise ValueError("Provider temporarily unavailable; respecting retry cooldown")
-    values["attempts"] += 1
+    values[counter] = values.get(counter, 0) + 1
     save(stats, path)  # Failed requests also consume a provider quota.
     start = time.monotonic()
     try:
