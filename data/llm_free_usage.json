@@ -162,11 +162,10 @@
       "checks": 8
     },
     "groq": {
-      "attempts": 82,
-      "success": 34,
-      "failures": 32,
+      "attempts": 84,
+      "success": 35,
+      "failures": 33,
       "latencies_ms": [
-        949,
         1005,
         1229,
         944,
@@ -195,10 +194,10 @@
         1252,
         1751,
         1720,
-        937
+        937,
+        1399
       ],
       "quality": [
-        100,
         70,
         100,
         100,
@@ -224,6 +223,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100,
@@ -231,18 +231,16 @@
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798746797
+      "blocked_until_utc": 1798748396
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "err",
         "ok",
-        "err",
-        "ok",
         "ok",
         "err",
         "err",
@@ -269,6 +267,8 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -280,7 +280,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798746797
+      "open_until_utc": 1798748396
     },
     "gemini": {
       "recent": [
@@ -470,15 +470,6 @@
     }
   },
   "cache": {
-    "cde656ed0b9ecb041c2f5894": {
-      "at": 1798559522,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Miguel Merentiel rechazó una oferta de México",
-        "caption": "El delantero de Boca recibió una oferta para jugar en México, aunque no llegó a ser considerada. Los tiempos y la voluntad de cada parte para el futuro. Boca no aceptó venderlo y todavía no negocia su renovación."
-      }
-    },
     "c5746526b85e88548f1b8ef6": {
       "at": 1798559954,
       "provider": "groq",
@@ -5111,6 +5102,25 @@
           }
         ],
         "problema": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP"
+      }
+    },
+    "ca5b67490d65d2ba3c29b81f": {
+      "at": 1798746823,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ángel Romero se despide de Boca y agradece a la hinchada",
+        "caption": "Ángel Romero anunció su salida de Boca Juniors tras finalizar su contrato y dedicó un emotivo mensaje a la hinchada. El delantero indicó que continuará su carrera en otro club, aunque no reveló el destino.",
+        "cover": "Despedida",
+        "visual_subject": "Ángel Romero",
+        "personas": [
+          "Ángel Romero"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
