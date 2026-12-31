@@ -150,9 +150,9 @@
       "checks": 2
     },
     "groq": {
-      "attempts": 55,
-      "success": 24,
-      "failures": 18,
+      "attempts": 57,
+      "success": 25,
+      "failures": 19,
       "latencies_ms": [
         1165,
         2093,
@@ -177,7 +177,8 @@
         1272,
         661,
         1750,
-        1598
+        1598,
+        1630
       ],
       "quality": [
         85,
@@ -203,20 +204,19 @@
         85,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798729133
+      "blocked_until_utc": 1798730949
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -253,10 +253,12 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798729133
+      "consecutive_errors": 1,
+      "open_until_utc": 1798730949
     },
     "gemini": {
       "recent": [
@@ -446,30 +448,6 @@
     }
   },
   "cache": {
-    "2c677959a2f276ccf96a9062": {
-      "at": 1798552830,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Roberto De Zerbi podría perder contra su ex‑equipo en el Tottenham",
-        "caption": "Football365 pronostica que Roberto De Zerbi, entrenador del Brighton, perderá al enfrentarse a su ex‑equipo, el Tottenham. El duelo se jugará el 29 de diciembre en el Tottenham Hotspur Stadium, donde los londinenses buscan seguir su racha tras vencer 4‑0 al Fulham.",
-        "cover": "De Zerbi pierde",
-        "visual_subject": "Roberto De Zerbi",
-        "personas": [
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Brighton",
-          "Tottenham Hotspur"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "cc87d6656b82820e6be8a6c6": {
       "at": 1798552971,
       "provider": "cloudflare",
@@ -5030,6 +5008,29 @@
           }
         ],
         "problema": "El POST cambia quién es la figura lesionada, ya que la FUENTE no menciona explícitamente a Courtois como la figura lesionada en el titular."
+      }
+    },
+    "9a41c72541ca2aea3b607fe6": {
+      "at": 1798729186,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Santos mantendrá contrato de Diógenes Vinicius hasta diciembre de 2028",
+        "caption": "Santos confirmó que respetará el contrato de Diógenes Vinicius da Silva hasta diciembre de 2028 para que su esposa, Maria Clara Coutinho, siga recibiendo el salario. La medida se tomó tras el accidente náutico en Búzios que dejó fallecidos al arquero, su hijo de 11 meses y su madre, y busca aliviar el sufrimiento de la familia.",
+        "cover": "Contrato 2028",
+        "visual_subject": "Diógenes Vinicius da Silva",
+        "personas": [
+          "Diógenes Vinicius da Silva",
+          "Maria Clara Coutinho"
+        ],
+        "clubes": [
+          "Santos Futebol Clube"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Búzios",
+          "São Paulo"
+        ]
       }
     }
   }
