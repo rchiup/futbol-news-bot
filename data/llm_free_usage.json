@@ -158,9 +158,9 @@
       "checks": 6
     },
     "groq": {
-      "attempts": 59,
-      "success": 26,
-      "failures": 20,
+      "attempts": 61,
+      "success": 27,
+      "failures": 21,
       "latencies_ms": [
         1165,
         2093,
@@ -187,7 +187,8 @@
         1750,
         1598,
         1630,
-        1471
+        1471,
+        1586
       ],
       "quality": [
         85,
@@ -215,20 +216,19 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798732886
+      "blocked_until_utc": 1798734441
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -261,6 +261,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -268,7 +270,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798732886
+      "open_until_utc": 1798734441
     },
     "gemini": {
       "recent": [
@@ -458,30 +460,6 @@
     }
   },
   "cache": {
-    "f7d9d4e3dcbfa54ad70a57e9": {
-      "at": 1798555582,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Wesley Fofana se disculpa ante la hinchada del Chelsea por entrevista polémica",
-        "caption": "Wesley Fofana pidió perdón a los hinchas del Chelsea tras la bronca generada por su entrevista con un youtuber francés. El defensa de 25 años había minimizado el penalti que falló en la derrota por penales contra Liverpool en la Carabao Cup, lo que provocó abucheos y cánticos de ‘no te queremos’ cuando salió en el minuto 75 contra el Coventry. El DT Xabi Alonso le pidió que asuma su error y la disculpa fue difundida en redes.",
-        "cover": "Disculpa Fofana",
-        "visual_subject": "Wesley Fofana",
-        "personas": [
-          "Wesley Fofana",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [
-          "Carabao Cup"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "02604bf8fa9dc51305d02b13": {
       "at": 1798555675,
       "provider": "cloudflare",
@@ -5079,6 +5057,32 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "466fc856139ace3cedcd98e9": {
+      "at": 1798732944,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Al‑Hilal ofrece 300 M€ a Simeone, amenaza su continuidad",
+        "caption": "Al‑Hilal de Arabia Saudita habría propuesto a Diego Simeone un contrato de 300 millones de euros por cuatro temporadas. La oferta, que aún no es formal, reaviva el debate sobre la continuidad del Cholo, cuyo contrato con Atlético llega a 2027 y su salario actual ronda los 26 millones. El club rojiblanco, bajo la dirección de Enrique Cerezo, evaluará la propuesta entre febrero y marzo, mientras el técnico italiano Simone Inzaghi también está en la mira del club saudí.",
+        "cover": "300 M€",
+        "visual_subject": "Diego Simeone",
+        "personas": [
+          "Diego Simeone",
+          "Enrique Cerezo",
+          "Simone Inzaghi",
+          "Matías Prats"
+        ],
+        "clubes": [
+          "Al‑Hilal",
+          "Atlético de Madrid",
+          "Inter",
+          "Napoli",
+          "Juventus"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
