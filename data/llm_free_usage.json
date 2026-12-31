@@ -109,20 +109,24 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 12,
-      "success": 4,
+      "attempts": 14,
+      "success": 6,
       "failures": 5,
       "latencies_ms": [
         1165,
         2093,
         1153,
-        619
+        619,
+        949,
+        1005
       ],
       "quality": [
         85,
         100,
         100,
-        100
+        100,
+        100,
+        70
       ],
       "rejections": 3,
       "last_error": "content_rejected",
@@ -134,8 +138,6 @@
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -171,6 +173,8 @@
         "err",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -365,36 +369,6 @@
     }
   },
   "cache": {
-    "3357c3f5c13da95b6e684dc2": {
-      "at": 1798497851,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "El Al Ahly supera a River y Boca",
-        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Lo eligieron los hinchas de todo el mundo, imponiéndose ante 15 equipos más. La noticia la dio Olé Argentina."
-      }
-    },
-    "b6efbbd5df9dcfca38ac7d3d": {
-      "at": 1798499022,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Jannik Sinner se retira del Australian Open 2027 por lesión",
-        "caption": "El italiano Jannik Sinner, número 2 del ranking ATP, anunció su baja del Australian Open 2027 por lesión. Su ausencia deja el cuadro abierto y complica la defensa del título para los favoritos, mientras 10 argentinos competirán en el cuadro masculino.",
-        "cover": "Sinner baja",
-        "visual_subject": "Jannik Sinner",
-        "personas": [
-          "Jannik Sinner"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Australian Open 2027"
-        ],
-        "ciudad": [
-          "Melbourne"
-        ]
-      }
-    },
     "8de80f8c633e4c6e08a3c0bc": {
       "at": 1798500244,
       "provider": "cloudflare",
@@ -4967,6 +4941,42 @@
       "data": {
         "headline": "Arsenal vence al Fulham y se aleja a seis puntos del City",
         "caption": "El equipo de Mikel Arteta ganó 2-1 con un golazo de contra iniciado por su arquero. Con este resultado, Arsenal estiró su ventaja en la cima de la Premier League frente al Manchester City."
+      }
+    },
+    "2fb59e19944d7a3a4c6dd017": {
+      "at": 1798688828,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River busca refuerzo ofensivo para 2027",
+        "caption": "Leonardo Ponzio y la dirigencia del Millonario buscan reforzar el plantel de cara a 2027. Días después de haber conseguido dos títulos en una semana, River se pone las pilas en el mercado de pases para reforzar el ataque."
+      }
+    },
+    "93bd343d694402c575074c14": {
+      "at": 1798688829,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          40,
+          30,
+          10,
+          60,
+          45,
+          50,
+          10,
+          20
+        ],
+        "titular": [
+          35,
+          25,
+          5,
+          50,
+          35,
+          45,
+          5,
+          15
+        ]
       }
     }
   }
