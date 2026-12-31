@@ -63,6 +63,7 @@ YouTube Studio, 27/11 al 24/12: 72% deslizó sin mirar, 1,6% de clic en miniatur
 - Si ninguna IA responde, la noticia espera (`fact_check_pending`) y vence a las 12 horas. Nunca sale sin verificar.
 - Lo que el dueño escribe o aprueba y los marcadores no pasan por aquí.
 - Cloudflare tiene 45 consultas diarias reservadas para verificar (`CHECK_CAPS`) y 20 para redactar. Las que no se usan pasan a redacción a medida que avanza el día UTC; entre ambas nunca superan 65.
+- Las noticias que el bot puede publicar solo se redactan primero. Las que solo sirven para el panel (`board_only` en `editorial.py`) se redactan a razón de una por hora, para que alcance la cuota gratuita.
 - Para apagarlo: `ENABLE_FACT_CHECK: 'false'` en `collect.yml`.
 
 ## Calidad editorial (25/11/2026)

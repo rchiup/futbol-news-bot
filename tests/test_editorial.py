@@ -1,3 +1,4 @@
+import json
 import os
 import tempfile
 import unittest
@@ -97,6 +98,41 @@ class EditorialTests(unittest.TestCase):
                 editorial.run(self.reference, FakeSession(rss_fixture(self.reference)))
                 self.assertEqual(len(editorial.load_queue()), 1)
 
+
+    def test_stories_that_can_go_out_are_written_first_and_the_rest_one_an_hour(self):
+        def row(name, title, score=40):
+            return {"id": name, "title": title, "description": "Una nota de prueba con bastante detalle para poder escribirla. " * 3,
+                    "source_url": "https://example.org/" + name, "source": "Prueba", "status": "awaiting_ai", "score": score, "sport": "FUTBOL",
+                    "category": "ACTUALIDAD", "published_at": (self.reference - timedelta(hours=1)).isoformat()}
+        good = row("good", "Boca Juniors rechaza la oferta de Flamengo por Merentiel")
+        board = [row("board1", "Arsenal prepara su agenda de enero en Londres"), row("board2", "Liverpool presenta su nuevo estadio de entrenamiento")]
+        self.assertFalse(editorial.board_only(good))
+        self.assertTrue(all(editorial.board_only(b) for b in board))
+        written = []
+        def draft(item, session=None):
+            written.append(item["id"])
+            if self.quota:
+                raise editorial.free_llm.ContentRejected("x")
+            raise ValueError("Free LLMs unavailable: groq:daily_cap")
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "queue.json"
+            q.write_text(json.dumps(board + [good]), encoding="utf-8")
+            with patch.object(editorial, "QUEUE", q), patch.object(editorial, "PREVIEWS", Path(tmp) / "previews"), \
+                 patch.object(editorial, "fetch_candidates", return_value=[]), patch.object(editorial, "draft_with_ai", side_effect=draft), \
+                 patch.object(editorial, "audience_allowed", side_effect=lambda i, p=editorial.editor_approval.PLATFORMS: len(p) > 1 or i["id"] == "good"), \
+                 patch.object(editorial.free_llm, "providers", return_value=["groq"]), \
+                 patch.dict(os.environ, {"ENABLE_PUBLISH": "", "AUTO_APPROVE": ""}):
+                self.quota = False
+                editorial.run(self.reference, FakeSession(b""))
+                self.assertEqual(written, ["good"])
+                self.quota = True
+                written.clear()
+                editorial.run(self.reference, FakeSession(b""))
+                self.assertEqual(written, ["good", "board1"])
+                editorial.run(self.reference + timedelta(minutes=30), FakeSession(b""))
+                self.assertEqual(sum(w != "good" for w in written), 1)
+                editorial.run(self.reference + timedelta(minutes=61), FakeSession(b""))
+                self.assertEqual(sum(w != "good" for w in written), 2)
 
     def test_no_relevant_photo_publishes_original_editorial_card_when_allowed(self):
         """With REQUIRE_PHOTO off, the typographic cover can still publish."""

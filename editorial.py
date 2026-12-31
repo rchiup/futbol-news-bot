@@ -298,6 +298,11 @@ def audience_allowed(item, platforms=editor_approval.PLATFORMS):
             or (priority >= 20 and item.get("score", 0) >= MIN_PUBLISH_SCORE and sports_topic(item)))
 
 
+def board_only(item):
+    """Good for the owner's board, but the bot will not publish it by itself."""
+    return not (item.get("match_result") or audience_allowed(item, ("instagram",)) and sufficient_delivery_score(item, ("instagram",)))
+
+
 def story_weight(item):
     text = norm(str(item.get("headline") or item.get("title") or ""))
     if re.search(r"\b(?:donde ver|a que hora|minuto a minuto|en vivo|horarios|watch live)\b", text):
@@ -1504,7 +1509,11 @@ def run(reference: datetime | None = None, session=None) -> dict:
     ai_unavailable = False
     eligible_count = partial_rejections = 0
     draft_deadline = time.monotonic() + 150
-    for item in sorted(queue, key=lambda row: audience_order(row, reference), reverse=True):
+    # The free models run out before the afternoon. Stories that can go out are written first, the rest one an hour.
+    board_turn = not any((at := parse_iso(row.get("board_draft_at", ""))) and timedelta(0) <= reference - at < timedelta(hours=1) for row in queue)
+    def draft_order(row):
+        return (row.get("status") == "awaiting_ai" and not board_only(row), audience_order(row, reference))
+    for item in sorted(queue, key=draft_order, reverse=True):
         if generated >= budget:
             break
         published = parse_iso(item.get("published_at", ""))
@@ -1528,8 +1537,14 @@ def run(reference: datetime | None = None, session=None) -> dict:
             continue
         if time.monotonic() >= draft_deadline:
             break
+        for_board = board_only(item)
+        if for_board and not board_turn:
+            continue
         if not ai_unavailable and free_llm.providers() and ai_attempts < DRAFTS_PER_RUN:
             ai_attempts += 1
+            if for_board:
+                item["board_draft_at"] = iso(reference)
+                board_turn = False
             try:
                 result = draft_with_ai(item, session=session)
             except free_llm.PartialRejection as exc:
@@ -1552,6 +1567,8 @@ def run(reference: datetime | None = None, session=None) -> dict:
                 obs.event("generate", "error", story_id=item["id"], error_code=str(exc)[:120], next_action="retry_next_run")
                 # Every provider is cooling down or failing: stop this run
                 # instead of hammering free quotas (circuit breakers persist).
+                if "Free LLMs unavailable" in str(exc):
+                    item.pop("board_draft_at", None)  # Nobody wrote it, so the turn is not spent.
                 if "Free LLMs unavailable" in str(exc) or ai_attempts >= 3:
                     ai_unavailable = True
         if old_original(item) or item.get("status") == "needs_review":
