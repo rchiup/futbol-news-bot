@@ -56,8 +56,9 @@ for mp3 in sorted(OUT.glob("*.mp3")):
     data = base64.b64encode(mp3.read_bytes()).decode()
     for i in range(0, len(data), 4000):
         print("AUDIO", mp3.stem, data[i:i + 4000])
+import numpy as np
 from faster_whisper import WhisperModel
 model = WhisperModel("small", compute_type="int8")
 for mp3 in sorted(OUT.glob("*.mp3")):
-    segs, info = model.transcribe(str(mp3), language="es")
+    segs, info = model.transcribe(np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(mp3),"-ar","16000","-ac","1","-f","f32le","-"],capture_output=True).stdout, np.float32), language="es", word_timestamps=True)
     print("HEARD", mp3.stem, round(info.duration, 1), " ".join(s.text for s in segs))
