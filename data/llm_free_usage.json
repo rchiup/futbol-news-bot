@@ -158,9 +158,9 @@
       "checks": 6
     },
     "groq": {
-      "attempts": 67,
-      "success": 29,
-      "failures": 24,
+      "attempts": 69,
+      "success": 30,
+      "failures": 25,
       "latencies_ms": [
         1165,
         2093,
@@ -190,7 +190,8 @@
         1471,
         1586,
         1293,
-        1962
+        1962,
+        1552
       ],
       "quality": [
         85,
@@ -221,11 +222,12 @@
         100,
         85,
         100,
+        85,
         85
       ],
       "rejections": 14,
       "last_error": "http_429",
-      "blocked_until_utc": 1798737326
+      "blocked_until_utc": 1798738823
     }
   },
   "last_success": "groq",
@@ -233,8 +235,6 @@
     "groq": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "err",
         "rej",
         "err",
@@ -267,6 +267,8 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -274,7 +276,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798737326
+      "open_until_utc": 1798738823
     },
     "gemini": {
       "recent": [
@@ -464,15 +466,6 @@
     }
   },
   "cache": {
-    "64fd94b5d7fe1b31357240af": {
-      "at": 1798555814,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Juan Cruz Meza visita iglesia en Corrientes",
-        "caption": "Juan Cruz Meza, jugador de River, recorrió varios kilómetros para visitar una iglesia en Corrientes. El talento del plantel de Leo Ponzio cerró un año repleto de expectativa. Meza expresó: \"Vine a pedir...\"."
-      }
-    },
     "a5ec95ae8cc04d3a92654bcf": {
       "at": 1798557900,
       "provider": "openrouter",
@@ -5091,6 +5084,31 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "601b333d1788f4803bdfc7b7": {
+      "at": 1798737334,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Gimnasia ficha a Diamane Diarra, primer africano en su historia",
+        "caption": "Gimnasia de La Plata anunció la llegada del delantero maliense Diamane Diarra, el primer africano en vestir la camiseta del Lobo. El acuerdo incluye un contrato de un año y medio y la compra del 50 % de su pase por el club, mientras la otra mitad queda en manos del jugador y su representante. Diarra, que brilló en la Copa Paraguay con un golazo, llega tras una temporada de 29 partidos, 9 goles y 4 asistencias en Independiente de Campo Grande.",
+        "cover": "Primer africano",
+        "visual_subject": "Diamane Diarra",
+        "personas": [
+          "Diamane Diarra",
+          "Ariel Pereyra"
+        ],
+        "clubes": [
+          "Gimnasia de La Plata",
+          "Independiente de Campo Grande"
+        ],
+        "competicion": [
+          "Liga Profesional"
+        ],
+        "ciudad": [
+          "La Plata"
+        ]
       }
     }
   }
