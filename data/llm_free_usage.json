@@ -84,7 +84,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 16,
+      "attempts": 17,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -105,12 +105,12 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 14,
-      "success": 6,
+      "attempts": 17,
+      "success": 8,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -118,7 +118,9 @@
         1153,
         619,
         949,
-        1005
+        1005,
+        1229,
+        944
       ],
       "quality": [
         85,
@@ -126,9 +128,11 @@
         100,
         100,
         100,
-        70
+        70,
+        100,
+        100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
@@ -138,9 +142,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -176,7 +177,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -233,7 +237,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -264,6 +267,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej",
@@ -369,55 +373,6 @@
     }
   },
   "cache": {
-    "8de80f8c633e4c6e08a3c0bc": {
-      "at": 1798500244,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Bombonera es uno de los estadios más icónicos",
-        "caption": "La Bombonera fue incluida por OneFootball entre los 11 estadios más icónicos del mundo. Es el único representante argentino de la lista, que incluye estadios como el Giuseppe Meazza y el Camp Nou. La elección se basa en la historia, tradición y ambiente de cada estadio.",
-        "cover": "La Bombonera",
-        "visual_subject": "La Bombonera",
-        "personas": [
-          "Carlos Tevez",
-          "Edwin Van der Sar",
-          "Patrice Evra",
-          "Gianluigi Buffon"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Inter",
-          "Milan",
-          "Manchester United",
-          "Barcelona",
-          "Flamengo",
-          "Fluminense"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "88d0bbde03e50b80a95a0c8b": {
-      "at": 1798500245,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ian Wright arremete contra los delanteros del Arsenal y exige fichaje",
-        "caption": "Ian Wright, exdelantero del Arsenal, denunció que la línea ofensiva del equipo ha sumado solo 15 goles y cinco asistencias en la campaña. Exigió que el club busque un delantero de referencia en el mercado de enero para cambiar la mentalidad y evitar que la delantera sea la peor de los campeones de este siglo.",
-        "cover": "Ian Wright fichaje",
-        "visual_subject": "Ian Wright",
-        "personas": [
-          "Ian Wright"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "147f7d83bd19bc0c2f315022": {
       "at": 1798500251,
       "provider": "groq",
@@ -4977,6 +4932,24 @@
           5,
           15
         ]
+      }
+    },
+    "97241bce6fdd68b268fb2ab1": {
+      "at": 1798693219,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal deja a Álvaro Arbeloa borde del despido tras 2-1 a Fulham",
+        "caption": "Álvaro Arbeloa, entrenador del Fulham, está al borde del despido tras la derrota por 2-1 ante Arsenal. Los Gunners dieron vuelta el marcador con goles de Piero Hincapié y Christos Tzolis antes del medio tiempo."
+      }
+    },
+    "c801b30f5f7830b48afef0da": {
+      "at": 1798693221,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool vence al Villa 5-2 gracias al gol de Chiesa",
+        "caption": "Federico Chiesa marcó el gol decisivo que convirtió a Liverpool en ganador 5-2 en el Villa. El técnico Andoni Iraola elogió el gol, y el equipo venía perdiendo 2-0."
       }
     }
   }
