@@ -158,9 +158,9 @@
       "checks": 6
     },
     "groq": {
-      "attempts": 65,
-      "success": 28,
-      "failures": 23,
+      "attempts": 67,
+      "success": 29,
+      "failures": 24,
       "latencies_ms": [
         1165,
         2093,
@@ -189,7 +189,8 @@
         1630,
         1471,
         1586,
-        1293
+        1293,
+        1962
       ],
       "quality": [
         85,
@@ -219,11 +220,12 @@
         100,
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 14,
       "last_error": "http_429",
-      "blocked_until_utc": 1798735532
+      "blocked_until_utc": 1798737326
     }
   },
   "last_success": "groq",
@@ -233,8 +235,6 @@
         "ok",
         "rej",
         "ok",
-        "rej",
-        "ok",
         "err",
         "rej",
         "err",
@@ -267,12 +267,14 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798735532
+      "open_until_utc": 1798737326
     },
     "gemini": {
       "recent": [
@@ -462,28 +464,6 @@
     }
   },
   "cache": {
-    "5ded2e9f85f58a738bc02366": {
-      "at": 1798555677,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Wesley Fofana se disculpa con la hinchada del Chelsea tras entrevista polémica",
-        "caption": "El defensa francés Wesley Fofana pidió perdón a la hinchada del Chelsea por sus comentarios en la entrevista con el youtuber Zach Nani. La charla, en la que bromeó sobre su fallido penal en la tanda contra Liverpool, provocó abucheos en la victoria 3-1 ante Coventry y la crítica del DT Xabi Alonso. Alonso aseguró que el tema quedó cerrado, pero los seguidores siguen cuestionando al jugador mientras el club lucha por estabilizar su temporada.",
-        "cover": "Fofana disculpa",
-        "visual_subject": "Wesley Fofana",
-        "personas": [
-          "Wesley Fofana",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "64fd94b5d7fe1b31357240af": {
       "at": 1798555814,
       "provider": "groq",
@@ -5086,6 +5066,30 @@
           "Brasileirão",
           "Copa Sudamericana"
         ],
+        "ciudad": []
+      }
+    },
+    "9aa3794927291cb5ecd07ab5": {
+      "at": 1798735589,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Mauro Icardi cruza a Hernán Castillo y descarta volver a Argentina",
+        "caption": "Mauro Icardi cruzó al periodista Hernán Castillo en X y negó haber recibido ofertas de River o Independiente. El delantero también dejó claro que no jugará en Argentina ni en el Gaziantep FK, pese a que el presidente del club turco le pidió una estatua. Icardi recordó sus casi 300 goles y aseguró que su inactividad es una decisión personal, no falta de propuestas. Además advirtió que tomará acciones legales contra los medios que, según él, difunden información falsa.",
+        "cover": "Cruza a Castillo",
+        "visual_subject": "Mauro Icardi",
+        "personas": [
+          "Mauro Icardi",
+          "Hernán Castillo",
+          "Letterio Pino"
+        ],
+        "clubes": [
+          "River Plate",
+          "Club Atlético Independiente",
+          "Gaziantep FK",
+          "Galatasaray"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
