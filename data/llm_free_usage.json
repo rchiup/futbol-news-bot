@@ -109,8 +109,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 17,
-      "success": 8,
+      "attempts": 18,
+      "success": 9,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -120,7 +120,8 @@
         949,
         1005,
         1229,
-        944
+        944,
+        1767
       ],
       "quality": [
         85,
@@ -130,7 +131,8 @@
         100,
         70,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "content_rejected",
@@ -141,7 +143,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -180,7 +181,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -373,15 +375,6 @@
     }
   },
   "cache": {
-    "147f7d83bd19bc0c2f315022": {
-      "at": 1798500251,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rodolfo Arruabarrena apunta a un lateral que competirá con Lautaro Blanco",
-        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca."
-      }
-    },
     "59e502a0865230b5e26b1480": {
       "at": 1798500256,
       "provider": "groq",
@@ -4950,6 +4943,40 @@
       "data": {
         "headline": "Liverpool vence al Villa 5-2 gracias al gol de Chiesa",
         "caption": "Federico Chiesa marcó el gol decisivo que convirtió a Liverpool en ganador 5-2 en el Villa. El técnico Andoni Iraola elogió el gol, y el equipo venía perdiendo 2-0."
+      }
+    },
+    "6f52b98e6837f534543f59dd": {
+      "at": 1798694549,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Insua anuncia venta de Tripichio y apunta a cinco refuerzos",
+        "caption": "Insua confirmó que San Lorenzo venderá a Nicolás Tripichio mientras busca reforzar cinco puestos clave. El club afronta gastos de mil millones de pesos mensuales y necesita cerrar al menos tres transferencias, entre ellas la de Alexis Cuello con Racing. Las prioridades del técnico son arquero, defensa central, volante interno, mediocampista central y delantero, según su planificación de pretemporada. La dirigencia espera ingresos que le permitan levantar las inhibiciones y registrar a los nuevos fichajes.",
+        "cover": "Venta y refuerzos",
+        "visual_subject": "Insua",
+        "personas": [
+          "Ruben Darío Insua",
+          "Nicolás Tripichio",
+          "Alexis Cuello",
+          "Nazareno Colombo",
+          "Facundo Tagliamonte",
+          "Agustín Ladstatter"
+        ],
+        "clubes": [
+          "San Lorenzo",
+          "Racing",
+          "Independiente",
+          "Belgrano de Córdoba",
+          "Emelec",
+          "Cerro Porteño",
+          "Albion"
+        ],
+        "competicion": [
+          "Serie Río de la Plata"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
