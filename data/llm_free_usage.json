@@ -1,208 +1,36 @@
 {
-  "date_utc": "2026-12-30",
+  "date_utc": "2026-12-31",
   "providers": {
-    "cloudflare": {
-      "attempts": 60,
-      "success": 25,
-      "failures": 10,
-      "latencies_ms": [
-        5528,
-        8534,
-        6683,
-        4533,
-        7328,
-        4093,
-        3884,
-        3485,
-        4083,
-        6504,
-        4568,
-        7731,
-        2709,
-        10515,
-        2875,
-        4530,
-        6236,
-        5179,
-        4368,
-        3895,
-        3530,
-        6184,
-        2878,
-        5342,
-        4550
-      ],
-      "quality": [
-        100,
-        100,
-        60,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85
-      ],
-      "rejections": 25,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798638559
-    },
     "gemini": {
-      "attempts": 20,
-      "success": 11,
-      "failures": 1,
+      "attempts": 2,
+      "success": 2,
+      "failures": 0,
       "latencies_ms": [
-        944,
-        984,
-        785,
-        1007,
-        1169,
-        959,
-        930,
-        960,
-        928,
-        698,
-        963
+        893,
+        969
       ],
       "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85
-      ],
-      "rejections": 8,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "groq": {
-      "attempts": 106,
-      "success": 32,
-      "failures": 50,
-      "latencies_ms": [
-        1750,
-        902,
-        937,
-        1740,
-        1058,
-        1051,
-        1003,
-        748,
-        1749,
-        1514,
-        1723,
-        1023,
-        2203,
-        2183,
-        772,
-        1201,
-        2083,
-        1993,
-        1857,
-        1491,
-        1732,
-        1510,
-        1592,
-        2044,
-        1800,
-        1997,
-        1625,
-        1569,
-        880,
-        1606
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        70,
-        70,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        70,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85
-      ],
-      "rejections": 24,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798675557
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 10,
-      "failures": 8,
-      "latencies_ms": [
-        134180,
-        388659,
-        19373,
-        677358,
-        444808,
-        28020,
-        21011,
-        53892,
-        5453,
-        175337
-      ],
-      "quality": [
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        85,
         100,
         100
       ],
-      "rejections": 22,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "rejections": 0
+    },
+    "openrouter": {
+      "attempts": 2,
+      "success": 2,
+      "failures": 0,
+      "latencies_ms": [
+        55868,
+        340422
+      ],
+      "quality": [
+        100,
+        100
+      ],
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -254,8 +82,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -291,7 +117,9 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -346,8 +174,6 @@
       "recent": [
         "ok",
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "rej",
@@ -383,7 +209,9 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -438,98 +266,6 @@
     }
   },
   "cache": {
-    "2236a8acfd0fa24c4128c66f": {
-      "at": 1798466009,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Paratici condiciona la continuidad de Mastantuono",
-        "caption": "Fabio Paratici, director deportivo de la Fiorentina, confirmó que el club abrió conversaciones con el Real Madrid por el futuro de Franco Mastantuono. El directivo aseguró que la entidad italiana considera importante al mediocampista, pero remarcó que el compromiso con el equipo será determinante. “Para nosotros es un jugador importante, pero él también tiene que estar contento de quedarse, creer en el proyecto y estar convencido de lo que hay que hacer por el bien del equipo”, expresó Paratici.",
-        "cover": "Mastantuono",
-        "visual_subject": "Franco Mastantuono",
-        "personas": [
-          "Fabio Paratici",
-          "Franco Mastantuono"
-        ],
-        "clubes": [
-          "Fiorentina",
-          "Real Madrid",
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "beab1e57a33d497bd0a0f98a": {
-      "at": 1798467321,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Perry Groves critica a Arsenal",
-        "caption": "Perry Groves dice que Arsenal necesita más 'swagger' en su ataque. El ex futbolista destacó la falta de brillo en el ataque del equipo después del empate 1-1 con Crystal Palace. Arsenal tiene cuatro puntos de ventaja en la tabla de la Premier League.",
-        "cover": "1-1",
-        "visual_subject": "Perry Groves",
-        "personas": [
-          "Perry Groves",
-          "Mikel Arteta",
-          "Kai Havertz",
-          "Axel Disasi"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "6b251a45fb59f71f5f3d8d91": {
-      "at": 1798467561,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Colo Barco asegura que volverá a Boca desde Chelsea",
-        "caption": "Colo Barco, lateral izquierdo de Chelsea, declaró que su objetivo es regresar a Boca Juniors. El jugador, que se instaló en Londres junto al arquero Dibu Martínez, habló del regreso al Xeneize mientras espera a su segundo hijo.",
-        "cover": "Volverá a Boca",
-        "visual_subject": "Colo Barco",
-        "personas": [
-          "Colo Barco",
-          "Dibu Martínez"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
-    "c1eba5e99c864fe2eab18d76": {
-      "at": 1798467940,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tottenham insistirá con ofertas por Cody Gakpo",
-        "caption": "Tottenham planea hacer una nueva oferta por el delantero de Liverpool Cody Gakpo en el mercado de invierno. Si no se logra un acuerdo, el club volverá a intentarlo en el verano. Gakpo había acordado términos personales con Tottenham el verano pasado, pero el traspaso fue frustrado por Manchester City. Liverpool solo venderá si encuentra un reemplazo adecuado.",
-        "cover": "Gakpo",
-        "visual_subject": "Cody Gakpo",
-        "personas": [
-          "Cody Gakpo",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Liverpool",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "e866ae3fa1a62e5fb5e7e151": {
       "at": 1798469727,
       "provider": "groq",
@@ -4951,6 +4687,90 @@
         ],
         "ciudad": [
           "Elche"
+        ]
+      }
+    },
+    "ce803fdf3cceb73091bc8e3c": {
+      "at": 1798675310,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mauricio Pochettino exige refuerzos para Manchester United en enero",
+        "caption": "Mauricio Pochettino aseguró que el plantel de Manchester United necesita incorporaciones pese a cerrar el año con dos victorias consecutivas. El DT advirtió que el equipo todavía requiere caras nuevas en el mercado de pases para consolidar su levantada.",
+        "cover": "Pochettino exige refuerzos",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
+      }
+    },
+    "d31c8460f85ca7d694b72da6": {
+      "at": 1798675311,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River busca a Mateo Retegui pero su salida es muy complicada",
+        "caption": "Mateo Retegui tiene intenciones de volver al fútbol argentino para estar cerca de su familia. Pese al deseo del delantero, en River ven la operación como una traba millonaria difícil de resolver en el mercado de pases.",
+        "cover": "Retegui a River",
+        "visual_subject": "Mateo Retegui",
+        "personas": [
+          "Mateo Retegui"
+        ],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "639b4a3e31d538d0eb49108c": {
+      "at": 1798675367,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Marcos Llorente dice que Julián Álvarez es 10 como persona y compañero",
+        "caption": "Marcos Llorente, volante del Atlético, habló sobre el culebrón que rodea a Julián Álvarez y aseguró que el delantero es un 10 como persona y compañero. El argentino volverá al once del Atlético en el partido contra Rayo Vallecano, según el DT.",
+        "cover": "10 como persona",
+        "visual_subject": "Marcos Llorente",
+        "personas": [
+          "Marcos Llorente",
+          "Julián Álvarez"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": "Partido",
+        "ciudad": "Madrid"
+      }
+    },
+    "9601d5933e0fdae3c415efb2": {
+      "at": 1798675708,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Al Hilal ofertaría 100 M por Simeone que termina contrato con Atlético",
+        "caption": "Simeone, DT que termina contrato con Atlético tras 15 años. Al Hilal ofertaría 100 M por su cláusula, según La Repubblica",
+        "cover": "",
+        "visual_subject": "Simeone",
+        "personas": [
+          "Simeone",
+          "Inzaghi"
+        ],
+        "clubes": [
+          "Al Hilal",
+          "Atlético de Madrid"
+        ],
+        "competicion": [
+          "Liga Profesional Saudí"
+        ],
+        "ciudad": [
+          "Riad"
         ]
       }
     }
