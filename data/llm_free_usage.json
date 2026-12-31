@@ -32,9 +32,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 37,
-      "success": 22,
-      "failures": 4,
+      "attempts": 39,
+      "success": 23,
+      "failures": 5,
       "latencies_ms": [
         55868,
         340422,
@@ -57,7 +57,8 @@
         15062,
         36453,
         153903,
-        180497
+        180497,
+        423229
       ],
       "quality": [
         100,
@@ -81,10 +82,11 @@
         70,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 11,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "cloudflare": {
@@ -131,9 +133,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 47,
-      "success": 21,
-      "failures": 13,
+      "attempts": 50,
+      "success": 22,
+      "failures": 15,
       "latencies_ms": [
         1165,
         2093,
@@ -155,7 +157,8 @@
         723,
         910,
         1973,
-        1272
+        1272,
+        661
       ],
       "quality": [
         85,
@@ -178,20 +181,18 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798720714
+      "blocked_until_utc": 1798725294
     }
   },
-  "last_success": "groq",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -228,10 +229,13 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "ok",
+        "err",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 2,
+      "open_until_utc": 1798725294
     },
     "gemini": {
       "recent": [
@@ -329,8 +333,6 @@
       "recent": [
         "rej",
         "ok",
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -366,9 +368,11 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -421,52 +425,6 @@
     }
   },
   "cache": {
-    "acf1892e306994522b0cb512": {
-      "at": 1798541806,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal se interesa por Johan Manzambi",
-        "caption": "Arsenal hizo contacto para una posible transferencia en enero del mediocampista ofensivo de Aston Villa Johan Manzambi. El jugador de 21 años ha anotado tres goles y dado ocho asistencias en 14 partidos de la Premier League esta temporada. Además de Arsenal, Bayern Munich, Barcelona, Paris Saint-Germain, Liverpool y Real Madrid también están monitoreando su progreso.",
-        "cover": "Johan Manzambi",
-        "visual_subject": "Johan Manzambi",
-        "personas": [
-          "Johan Manzambi",
-          "Morgan Rogers",
-          "Julian Alvarez",
-          "Vinicius Junior",
-          "Bruno Guimaraes",
-          "Martin Zubimendi",
-          "Mikel Arteta",
-          "Ross Barkley"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Aston Villa",
-          "Chelsea",
-          "Atletico Madrid",
-          "Real Madrid",
-          "Bayern Munich",
-          "Barcelona",
-          "Paris Saint-Germain",
-          "Liverpool",
-          "Newcastle United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "5178408d384ad75b28b09320": {
-      "at": 1798543065,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Konate se va de Liverpool",
-        "caption": "Konate dice que su salida de Liverpool no es lo que los hinchas piensan. Busca ser el mejor defensor central del mundo en Real Madrid."
-      }
-    },
     "b3d0e4d03d18c1ed48570856": {
       "at": 1798543825,
       "provider": "cloudflare",
@@ -4962,6 +4920,51 @@
         "ciudad": [
           "Madrid"
         ]
+      }
+    },
+    "b81d6e3692c00f7a0d6d1cae": {
+      "at": 1798723783,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United le dieron un penal incorrecto en Arsenal",
+        "caption": "El panel de la Premier League consideró que la caída de Harry Maguire fue exagerada. El penal no debería haber sido sancionado, según el fallo unánime del Key Match Incidents Panel."
+      }
+    },
+    "44e297846bbfcd14d7dd486e": {
+      "at": 1798724206,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Manchester United le dieron un penal incorrecto en Arsenal",
+            "cita": "United wrongly given penalty at Arsenal",
+            "estado": "ok"
+          },
+          {
+            "dice": "El panel de la Premier League consideró",
+            "cita": "",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "que la caída de Harry Maguire fue exagerada",
+            "cita": "United wrongly given penalty at Arsenal after 'exaggerated fall,'",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "El penal no debería haber sido sancionado",
+            "cita": "Manchester United should not have been awarded a penalty",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "el fallo unánime del Key Match Incidents Panel",
+            "cita": "the Premier League Key Match Incidents (KMI) Panel has unanimously ruled",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST dice que el panel de la Premier League consideró la caída de Harry Maguire exagerada, pero la fuente dice que el panel es el Key Match Incidents Panel y no menciona a Harry Maguire."
       }
     }
   }

@@ -200147,7 +200147,7 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-31T12:27:56.066755+00:00",
-    "status": "draft",
+    "status": "needs_review",
     "article_checked_at": "2026-12-31T12:28:14.001074+00:00",
     "original_publication": "2026-12-31T11:12:41Z",
     "article_context": "",
@@ -200167,11 +200167,31 @@
     },
     "llm_provider": "cloudflare",
     "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "headline": "Manchester United le dieron penal incorrecto en Arsenal",
+    "headline": "Manchester United le dieron un penal incorrecto en Arsenal",
     "caption": "El panel de la Premier League consideró que la caída de Harry Maguire fue exagerada. El penal no debería haber sido sancionado, según el fallo unánime del Key Match Incidents Panel.",
     "ai_generated_at": "2026-12-31T12:27:56.066755+00:00",
     "editor_audience_score": 25,
-    "editor_ready_at": "2026-12-31T12:27:56.066755+00:00"
+    "editor_ready_at": "2026-12-31T12:27:56.066755+00:00",
+    "copy_before_review": {
+      "headline": "Manchester United le dieron penal incorrecto en Arsenal",
+      "caption": "El panel de la Premier League consideró que la caída de Harry Maguire fue exagerada. El penal no debería haber sido sancionado, según el fallo unánime del Key Match Incidents Panel."
+    },
+    "copy_review": "fixed:groq",
+    "fact_check": {
+      "reason": "changed_fact",
+      "detail": "El POST dice que el panel de la Premier League consideró la caída de Harry Maguire exagerada, pero la fuente dice que el panel es el Key Match Incidents Panel y no menciona a Harry Maguire.",
+      "by": "openrouter",
+      "text": "4dabb85078746b6c"
+    },
+    "fact_rewrite": {
+      "before": {
+        "headline": "Manchester United le dieron un penal incorrecto en Arsenal",
+        "caption": "El panel de la Premier League consideró que la caída de Harry Maguire fue exagerada. El penal no debería haber sido sancionado, según el fallo unánime del Key Match Incidents Panel."
+      },
+      "why": "El POST dice que el panel de la Premier League consideró la caída de Harry Maguire exagerada, pero la fuente dice que el panel es el Key Match Incidents Panel y no menciona a Harry Maguire."
+    },
+    "quality_hold": "changed_fact",
+    "editorial_rechecked": true
   },
   {
     "id": "b811f3bd9b6b74bed978",
