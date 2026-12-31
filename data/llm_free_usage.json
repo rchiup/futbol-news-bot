@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 20,
-      "success": 7,
+      "attempts": 21,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -94,9 +94,11 @@
         5232,
         4977,
         4417,
-        3858
+        3858,
+        3786
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -143,7 +145,7 @@
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -239,7 +241,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -278,7 +279,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -379,33 +381,6 @@
     }
   },
   "cache": {
-    "10ad513b04c5ab3289a1b3a7": {
-      "at": 1798502573,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "dato": [
-          65,
-          70,
-          60,
-          85,
-          75,
-          90,
-          50,
-          60
-        ],
-        "titular": [
-          85,
-          80,
-          75,
-          90,
-          85,
-          95,
-          65,
-          75
-        ]
-      }
-    },
     "a477c0efdc41cd004f365e54": {
       "at": 1798503304,
       "provider": "openrouter",
@@ -5003,6 +4978,29 @@
           40,
           55
         ]
+      }
+    },
+    "f3737dfff63c8d3461e210cb": {
+      "at": 1798704080,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Arteta decide sobre la venta de Lewis-Skelly",
+        "caption": "Mikel Arteta ha decidido si permitirá que Myles Lewis-Skelly deje el Emirates Stadium en enero. Lewis-Skelly ha sido vinculado con un traslado al Manchester United. Arteta jugó down la posibilidad de que Lewis-Skelly pueda dejar el Arsenal en enero.",
+        "cover": "Lewis-Skelly",
+        "visual_subject": "Myles Lewis-Skelly",
+        "personas": [
+          "Mikel Arteta",
+          "Myles Lewis-Skelly"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
