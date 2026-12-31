@@ -32,9 +32,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 20,
-      "success": 14,
-      "failures": 0,
+      "attempts": 25,
+      "success": 18,
+      "failures": 1,
       "latencies_ms": [
         55868,
         340422,
@@ -49,7 +49,11 @@
         13154,
         12112,
         122267,
-        40533
+        40533,
+        9739,
+        35299,
+        46719,
+        165088
       ],
       "quality": [
         100,
@@ -63,24 +67,31 @@
         100,
         70,
         70,
+        100,
+        100,
+        100,
+        100,
         100,
         100,
         100
       ],
       "rejections": 6,
-      "last_error": "content_rejected"
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 7,
-      "success": 4,
+      "attempts": 8,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         3127,
         2848,
         3771,
-        5232
+        5232,
+        4977
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -206,7 +217,6 @@
         "err",
         "err",
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -241,7 +251,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -249,11 +260,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "err",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -287,7 +293,12 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "err",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -342,83 +353,6 @@
     }
   },
   "cache": {
-    "428c1e6e01a23a984d25ca6b": {
-      "at": 1798493825,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Manchester City visita a Everton buscando descontar puntos al Arsenal",
-        "caption": "Manchester City visita a Everton buscando ganar y descontar puntos al Arsenal, con Enzo Fernández liderando el plantel. Se esperan las probables formaciones de ambos equipos, con posibles cambios en la defensa de City y la portería de Everton.",
-        "cover": "Probables formaciones",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton",
-          "Arsenal"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
-    "7c15fb6206351a491c42a3f7": {
-      "at": 1798493873,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mourinho decide vender a Vinicius al Arsenal",
-        "caption": "Jose Mourinho decidió vender a Vinicius Junior al Arsenal, aunque el club quiere que quede para la segunda mitad de la temporada. Arsenal también mira a Kenan Yildiz, pero la Juventus pide £100 millones por su traspaso."
-      }
-    },
-    "536054069b0857f68dddb59d": {
-      "at": 1798493889,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arsenal descarta vender a Myles Lewis-Skelly en el mercado invernal",
-        "caption": "Fabrizio Romano confirmó que el club no planea vender al mediocampista pese a quedar fuera de las últimas convocatorias de Mikel Arteta. El entrenador justificó la ausencia del jugador por una decisión técnica ante la limitación de cupos en el plantel."
-      }
-    },
-    "fe410823749b78d5eee604b0": {
-      "at": 1798493899,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Tottenham acelera por Samu Omorodion para enero",
-        "caption": "Tottenham Hotspur planea acelerar la operación para fichar al delantero de Porto Samu Omorodion, que se convirtió en su objetivo principal. Omorodion tiene ocho goles en 15 partidos esta temporada y su contrato incluye una cláusula de rescisión de 100 millones de euros. A pesar de esto, Tottenham sigue firme en la idea de explorar la posibilidad de un fichaje."
-      }
-    },
-    "28afb773fe49c98ff662dba1": {
-      "at": 1798494300,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Pochettino sigue con Shaw y Dorgu fuera de posición",
-        "caption": "Mauricio Pochettino ha sido aconsejado para seguir jugando a Luke Shaw y Dorgu fuera de su posición habitual en los próximos partidos. Shaw jugó de central y Dorgu de lateral izquierdo en la victoria 2-0 contra Nottingham Forest. El exjugador del Arsenal, Martin Keown, considera que esta alineación es clave para que el Manchester United se aleje de la zona de descenso.",
-        "cover": "2-0",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino",
-          "Luke Shaw",
-          "Dorgu",
-          "Martin Keown"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Nottingham Forest",
-          "Sunderland",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "d5e3c786d9e49ce7b995a012": {
       "at": 1798494895,
       "provider": "openrouter",
@@ -4857,6 +4791,147 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "7363c8fb8c4be34f0d5567c6": {
+      "at": 1798680008,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal estiró la ventaja a seis con ayuda de un saque de Raya",
+        "caption": "Arsenal venció 2-1 a Fulham en Craven Cottage y amplió a seis puntos su ventaja en la cima de la Premier League. El arquero David Raya colaboró en el primer tanto con un saque largo que descolocó a la defensa, según el relato del partido.",
+        "cover": "2-1 y seis arriba",
+        "visual_subject": "David Raya",
+        "personas": [
+          "David Raya"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "77b82c81f215aea6bc243cc6": {
+      "at": 1798680043,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Federico Chiesa brilló en el comeback de Liverpool contra Aston Villa",
+        "caption": "Federico Chiesa aprovechó su oportunidad y lideró el notable revés del Liverpool en Villa. El delantero, poco utilizado en el plantel, demostró que el equipo lo necesitaba.",
+        "cover": "Chiesa comeback",
+        "visual_subject": "Federico Chiesa",
+        "personas": [
+          "Federico Chiesa"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "46caf20ed9966f1c953e98bf": {
+      "at": 1798680097,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Iraola ve renacer a Liverpool con victoria 5-2",
+        "caption": "Tyrone Mings fue expulsado y Liverpool remontó de 2-0 contra Aston Villa. El técnico Andoni Iraola destacó la importancia de la victoria y Trey Nyoni habló sobre la necesidad de mantener la calma para lograr el comeback. Liverpool ahora es cuarto en la Premier League.",
+        "cover": "5-2",
+        "visual_subject": "Andoni Iraola",
+        "personas": [
+          "Andoni Iraola",
+          "Tyrone Mings",
+          "Trey Nyoni",
+          "Alexis Mac Allister",
+          "Jamie Carragher",
+          "Jurgen Klopp",
+          "Federico Chiesa",
+          "Lewis Koumas",
+          "Florian Wirtz"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa",
+          "Arsenal",
+          "Coventry City",
+          "Sunderland",
+          "Crystal Palace",
+          "Manchester City",
+          "Manchester United",
+          "Chelsea",
+          "Norwich",
+          "Hull"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Aston",
+          "Norwich",
+          "Manchester"
+        ]
+      }
+    },
+    "930a7513bf356c4e58c84e27": {
+      "at": 1798680144,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Football365 consideró que Xabi Alonso arriesgó de más con Joao Pedro",
+        "caption": "Joao Pedro entró con Chelsea 3-0 arriba y se retiró rengueando tras una dura entrada. Football365 consideró que Xabi Alonso lo mandó a la cancha en un contexto innecesario, después de que el brasileño volviera de una lesión en el muslo y sintiera algo en la rodilla.",
+        "cover": "Joao Pedro rengueando",
+        "visual_subject": "Joao Pedro",
+        "personas": [
+          "Joao Pedro",
+          "Xabi Alonso",
+          "Estevao",
+          "Chizaram Ezenwata",
+          "Reggie Watson",
+          "Morgan Rogers",
+          "Moises Caicedo",
+          "Cole Palmer",
+          "Jordan Henderson",
+          "Valentin Barco"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Ipswich",
+          "Coventry"
+        ],
+        "competicion": "Premier League",
+        "ciudad": ""
+      }
+    },
+    "d2604bd08975bd9bfae7189f": {
+      "at": 1798680309,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal deja a Arbeloa al borde del despido por 2-1 a Fulham",
+        "caption": "Alvaro Arbeloa, entrenador del Fulham, está al borde del despido tras la derrota 2-1 ante Arsenal. Arsenal dio vuelta el marcador con goles de Piero Hincapie y Christos Tzolis antes del medio tiempo.",
+        "cover": "2-1 Fulham",
+        "visual_subject": "Alvaro Arbeloa",
+        "personas": [
+          "Alvaro Arbeloa",
+          "Piero Hincapie",
+          "Christos Tzolis",
+          "Calvin Bassey"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "London"
       }
     }
   }
