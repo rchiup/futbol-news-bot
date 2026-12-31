@@ -2,50 +2,66 @@
   "date_utc": "2026-12-31",
   "providers": {
     "gemini": {
-      "attempts": 6,
-      "success": 3,
-      "failures": 0,
+      "attempts": 12,
+      "success": 7,
+      "failures": 1,
       "latencies_ms": [
         893,
         969,
-        1006
+        1006,
+        944,
+        800,
+        921,
+        1121
       ],
       "quality": [
         100,
         100,
+        100,
+        100,
+        100,
+        100,
         100
       ],
-      "rejections": 3,
-      "last_error": "content_rejected"
+      "rejections": 4,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 5,
-      "success": 5,
+      "attempts": 7,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         55868,
         340422,
         72842,
         25879,
-        723652
+        723652,
+        69862
       ],
       "quality": [
         100,
         100,
         85,
         85,
+        100,
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 2,
-      "success": 1,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        3127
+        3127,
+        2848,
+        3771
       ],
       "quality": [
+        100,
+        100,
         100
       ],
       "rejections": 1,
@@ -66,7 +82,7 @@
       "blocked_until_utc": 1798677607
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -117,12 +133,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -155,15 +165,19 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "err",
         "err",
@@ -201,15 +215,15 @@
         "err",
         "err",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "rej",
         "err",
         "rej",
         "ok",
@@ -247,7 +261,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -302,170 +318,6 @@
     }
   },
   "cache": {
-    "d1ce444a95d5493eb5a0f2e4": {
-      "at": 1798476849,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Tres argentinos nominados a Globe Soccer Awards",
-        "caption": "La gala se lleva a cabo desde Dubái. Mirá los ganadores de la Liga de España 2025/26.",
-        "cover": "Globe Soccer",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Liga de España",
-          "Globe Soccer Awards"
-        ],
-        "ciudad": [
-          "Dubái"
-        ]
-      }
-    },
-    "e4ed1240d73c989ceeaef9f4": {
-      "at": 1798478984,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Yoshan Valois jugó torneo barrial en Colombia",
-        "caption": "Yoshan Valois, delantero de Lanús, disputó la Copa Videojuegos 2026 en Cértegui, Colombia, y se coronó campeón con su equipo La Timba. El jugador de 22 años, por cuyo pase Lanús pagó 1.300.000 dólares, estuvo cerca de lesionarse en el torneo. El club evalúa los pasos a seguir después de que el episodio saliera a la luz.",
-        "cover": "Torneo barrial",
-        "visual_subject": "Yoshan Valois",
-        "personas": [
-          "Yoshan Valois"
-        ],
-        "clubes": [
-          "Lanús"
-        ],
-        "competicion": [
-          "Copa Videojuegos 2026"
-        ],
-        "ciudad": [
-          "Cértegui",
-          "Istmina"
-        ]
-      }
-    },
-    "b4849adc288c095fb6bb256d": {
-      "at": 1798479235,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Mourinho decide no vender a Vinicius",
-        "caption": "Jose Mourinho decidió mantener a Vinicius Junior en el Real Madrid para la segunda mitad de la temporada. Arsenal también considera a Kenan Yildiz como opción, pero Juventus pide £100m por su transferencia.",
-        "cover": "No venta",
-        "visual_subject": "Jose Mourinho",
-        "personas": [
-          "Jose Mourinho",
-          "Vinicius Junior",
-          "Kenan Yildiz"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Arsenal",
-          "Juventus"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "31f66e57c567bdec64ded26f": {
-      "at": 1798480731,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          60,
-          55,
-          20,
-          80,
-          70,
-          90,
-          10,
-          30
-        ],
-        "titular": [
-          65,
-          60,
-          20,
-          78,
-          68,
-          88,
-          10,
-          35
-        ]
-      }
-    },
-    "72a413257eb257ce44a6e231": {
-      "at": 1798481105,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Inglaterra prohíbe publicidad de casas de apuestas en Premier League",
-        "caption": "El Gobierno británico prohibió acuerdos con operadores sin licencia desde agosto de 2027. Esta medida amplía las restricciones de auspicio de juego online que ya regulan entre los clubes de la Premier League. Se implementa a partir de agosto de 2027 y afecta a marcas de apuestas. Detalles del Perfil Deportes.",
-        "cover": "Prohíbe apuestas",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "32846a029eec77be8daf41f4": {
-      "at": 1798481575,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Ian Wright acusa a Max Dowman de no hacer los básicos",
-        "caption": "Ian Wright acusó a Max Dowman de no hacer los básicos en el 1-1 del Arsenal. Ian Wright dijo en Sky Sports que Havertz y los otros delanteros deberían burlear oportunidades simples, y que Eze y Madueke no llegaron a causar problemas al entrar.",
-        "cover": "Max Dowman",
-        "visual_subject": "Ian Wright",
-        "personas": [
-          "Ian Wright",
-          "Max Dowman",
-          "Kai Havertz",
-          "Eberechi Eze",
-          "Noni Madueke",
-          "Martin Odegaard",
-          "Dean Henderson"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "c4eb35e00b6d77805c018800": {
-      "at": 1798481681,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Central Córdoba incorpora a Ramiro Carrera, campeón de la Sudamericana",
-        "caption": "Ramiro Carrera firmó con Central Córdoba hasta diciembre de 2028. El mediocampista ofensivo, campeón de la Sudamericana, se suma al plantel que Juan Manuel Azcónzábal está armando para pelear por la permanencia en Primera.",
-        "cover": "Ramiro Carrera",
-        "visual_subject": "Ramiro Carrera",
-        "personas": [
-          "Ramiro Carrera",
-          "Juan Manuel Azcónzábal"
-        ],
-        "clubes": [
-          "Central Córdoba"
-        ],
-        "competicion": [
-          "Primera"
-        ],
-        "ciudad": []
-      }
-    },
     "5591eca7d9e61053dec04bf7": {
       "at": 1798481957,
       "provider": "openrouter",
@@ -4823,6 +4675,163 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "2baa369935e6be282861140b": {
+      "at": 1798676852,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Carlos Matheu quiere ser campeón con Banfield",
+        "caption": "Carlos Matheu, flamante DT de Banfield, dirigió su primera práctica y habló con la prensa. El ex entrenador de la Reserva de Independiente busca hacer historia en su primera experiencia al mando de un equipo de Primera.",
+        "cover": "Banfield",
+        "visual_subject": "Carlos Matheu",
+        "personas": [
+          "Carlos Matheu"
+        ],
+        "clubes": [
+          "Banfield",
+          "Independiente"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "4481854746b62c4243483aff": {
+      "at": 1798676853,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Ezequiel González deja Boca Juniors y ficha por el Burgos español",
+        "caption": "Ezequiel González continuará su carrera en el fútbol europeo tras quedar sin lugar en el plantel de Boca Juniors. El juvenil fue fichado por el Burgos y cedido inmediatamente al Recreativo de Huelva para sumar minutos.",
+        "cover": "Ezequiel González",
+        "visual_subject": "Ezequiel González",
+        "personas": [
+          "Ezequiel González"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "Burgos",
+          "Recreativo de Huelva"
+        ],
+        "competicion": "Fútbol europeo",
+        "ciudad": "Buenos Aires"
+      }
+    },
+    "022a6efc437f40008651b0de": {
+      "at": 1798676854,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arsenal vence al Fulham y se escapa a seis puntos del City",
+        "caption": "El equipo de Mikel Arteta ganó 2-1 con un golazo de contra iniciado por su arquero. Con este resultado, Arsenal estiró su ventaja en la cima de la Premier League frente al Manchester City.",
+        "cover": "Arsenal líder",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham",
+          "Manchester City"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "a637864eac1b27088904b69a": {
+      "at": 1798676925,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Liverpool vencen a Aston Villa 5-2 con Alisson e Nyoni",
+        "caption": "Alisson y Nyoni impulsaron al Liverpool para remontar dos goles y ganar 5-2 en Villa Park. Los pundits Joe Hart y Stephen Warnock señalan la mentalidad de 'nunca rendirse' de Alisson y la capacidad de 'aprender en el trabajo' de Nyoni.",
+        "cover": "victoria",
+        "visual_subject": "Alisson Nyoni",
+        "personas": [
+          "Alisson",
+          "Nyoni",
+          "Joe Hart",
+          "Stephen Warnock"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": "Premier League",
+        "ciudad": []
+      }
+    },
+    "9dbdbf542ed2f29717e85344": {
+      "at": 1798676926,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Stephen Warnock destaca la versatilidad táctica del Arsenal esta temporada",
+        "caption": "El analista Stephen Warnock explica en Match of the Day cómo el Arsenal logra adaptarse para ganar partidos complicados. Un ejemplo claro fue el triunfo por 2-1 ante Fulham en Craven Cottage, donde el equipo mostró distintas facetas para sumar de a tres.",
+        "cover": "Versatilidad del Arsenal",
+        "visual_subject": "Stephen Warnock",
+        "personas": [
+          "Stephen Warnock"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "5abda947f43d3c28e645377d": {
+      "at": 1798676927,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "David Raya inicia el contraataque que le da el triunfo al Arsenal",
+        "caption": "David Raya asistió con un saque de mano rápido para que Tzolis defina el golazo del Arsenal ante Fulham. Esta jugada permitió revertir un partido complicado en Londres y sumar tres puntos clave.",
+        "cover": "David Raya",
+        "visual_subject": "David Raya",
+        "personas": [
+          "David Raya",
+          "Tzolis",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "d92c947e64a07da67c9ca50a": {
+      "at": 1798677748,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Szoboszlai puede marcar en empate entre Aston Villa y Liverpool",
+        "caption": "Aston Villa busca su cuarto triunfo consecutivo, mientras que Liverpool intenta mejorar su irregularidad. El partido se juega el 30 de diciembre en Villa Park. Szoboszlai es una opción para marcar en un posible empate.",
+        "cover": "Empate",
+        "visual_subject": "Dominik Szoboszlai",
+        "personas": [
+          "Unai Emery",
+          "Dominik Szoboszlai",
+          "Virgil van Dijk"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Birmingham"
+        ]
       }
     }
   }
