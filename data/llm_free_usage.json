@@ -111,8 +111,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 25,
-      "success": 11,
+      "attempts": 26,
+      "success": 12,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -125,7 +125,8 @@
         944,
         1767,
         1019,
-        1286
+        1286,
+        2037
       ],
       "quality": [
         85,
@@ -138,18 +139,18 @@
         100,
         85,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 9,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -188,7 +189,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -381,37 +383,6 @@
     }
   },
   "cache": {
-    "a477c0efdc41cd004f365e54": {
-      "at": 1798503304,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Gastón Benedetti se va a préstamo a Botafogo por 150 mil euros",
-        "caption": "Gastón Benedetti deja Estudiantes y se va a préstamo a Botafogo por un año, con un cargo de 150 mil euros y una opción de compra del 70% de su ficha. Era titular con Alexander Medina en Estudiantes, aunque el DT también ubicó a Tomás Palacios en ese rol sobre el final del año. Botafogo, bajo la multipropiedad de John Textor, descendió a la Serie B de Brasil tras pelear la permanencia, dos años después de ser campeón del Brasileirao y la Copa Libertadores. La operación fue informada por la agencia NA y será la primera experiencia internacional del jugador de 25 años.",
-        "cover": "Préstamo a Botafogo",
-        "visual_subject": "Gastón Benedetti",
-        "personas": [
-          "Gastón Benedetti",
-          "Alexander Medina",
-          "Tomás Palacios",
-          "John Textor",
-          "Thiago Almada"
-        ],
-        "clubes": [
-          "Estudiantes de La Plata",
-          "Botafogo"
-        ],
-        "competicion": [
-          "Serie B",
-          "Brasileirao",
-          "Copa Libertadores",
-          "Sudamericana"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "db9b8d51877b296b76e700ef": {
       "at": 1798503353,
       "provider": "openrouter",
@@ -5001,6 +4972,30 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "226a3569c588909ba789b955": {
+      "at": 1798704919,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Infantino villano por oficina en Trump Tower y venta de Copa",
+        "caption": "Gianni Infantino abrió una oficina de la FIFA en Trump Tower y permitió que el presidente Donald Trump entregara el trofeo de la Copa Mundial de Clubes. Según Football365, la medida fue vista como un intento de politicizar la entidad y de vender la competición a inversores privados, generando críticas por corrupción.",
+        "cover": "Infantino villano",
+        "visual_subject": "Gianni Infantino",
+        "personas": [
+          "Gianni Infantino",
+          "Donald Trump"
+        ],
+        "clubes": [
+          "Manchester City"
+        ],
+        "competicion": [
+          "Copa Mundial de Clubes"
+        ],
+        "ciudad": [
+          "Nueva York"
+        ]
       }
     }
   }
