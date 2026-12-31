@@ -2,9 +2,9 @@
   "date_utc": "2026-12-31",
   "providers": {
     "gemini": {
-      "attempts": 15,
-      "success": 8,
-      "failures": 2,
+      "attempts": 18,
+      "success": 9,
+      "failures": 4,
       "latencies_ms": [
         893,
         969,
@@ -13,9 +13,11 @@
         800,
         921,
         1121,
-        989
+        989,
+        1598
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -26,11 +28,11 @@
         100
       ],
       "rejections": 5,
-      "last_error": "content_rejected",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 9,
+      "attempts": 11,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -51,24 +53,26 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 6,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         3127,
         2848,
-        3771
+        3771,
+        5232
       ],
       "quality": [
         100,
         100,
+        100,
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -88,7 +92,7 @@
       "blocked_until_utc": 1798679599
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -140,9 +144,6 @@
       "recent": [
         "ok",
         "ok",
-        "rej",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -177,15 +178,16 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "err",
         "err",
@@ -223,6 +225,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -230,8 +234,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -269,6 +271,8 @@
         "ok",
         "rej",
         "ok",
+        "rej",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -324,53 +328,6 @@
     }
   },
   "cache": {
-    "ee15d2b7a1d5cd87cbebb855": {
-      "at": 1798485841,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Agustín Alayes descarta Boca y apunta a Vasco para Tiago Palacios",
-        "caption": "Agustín Alayes aseguró que Boca no está interesado en Tiago Palacios y que el volante podría sumarse al Vasco. El exjugador de Estudiantes habló a una semana de la primera charla oficial entre los clubes, indicando que la negociación con el Vasco avanza mientras Boca sigue sin presentar una oferta.",
-        "cover": "Boca fuera",
-        "visual_subject": "Agustín Alayes",
-        "personas": [
-          "Agustín Alayes",
-          "Tiago Palacios"
-        ],
-        "clubes": [
-          "Estudiantes",
-          "Vasco",
-          "Boca"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "eaf344e52f6b70a359ff6c0e": {
-      "at": 1798488827,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Liverpool y Chelsea quieren a Carreras",
-        "caption": "Liverpool, Chelsea y Roma están interesados en el lateral izquierdo del Real Madrid, Alvaro Carreras. El jugador de 23 años es objetivo de varios clubes para el mercado de pases. AC Milan y Atletico Madrid también siguen al extremo derecho de Manchester United, Amad Diallo.",
-        "cover": "Carreras",
-        "visual_subject": "Alvaro Carreras",
-        "personas": [
-          "Alvaro Carreras",
-          "Amad Diallo"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Chelsea",
-          "Real Madrid",
-          "Manchester United",
-          "AC Milan",
-          "Atletico Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "27ba33b06cbca5ab02472683": {
       "at": 1798489188,
       "provider": "cloudflare",
@@ -4850,6 +4807,65 @@
           "Buzios",
           "Cabo Frío"
         ]
+      }
+    },
+    "12e531c0c6881f8055a2d1d7": {
+      "at": 1798678281,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Enzo Maresca margina a Phil Foden y crecen los rumores de salida",
+        "caption": "Phil Foden suma apenas cinco titularidades en la Premier League y fue suplente sin minutos ante Everton. El periodista Alex Crook sugirió que el Bayern Munich de Vincent Kompany podría ser un destino posible ante su falta de rodaje. Por su parte, el comentarista Sam Matterface descartó una salida al considerar que el jugador es un símbolo del club.",
+        "cover": "Foden suplente",
+        "visual_subject": "Phil Foden",
+        "personas": [
+          "Phil Foden",
+          "Enzo Maresca",
+          "Vincent Kompany",
+          "Harry Kane",
+          "Alex Crook",
+          "Sam Matterface",
+          "Rayan Cherki",
+          "Enzo Fernandez",
+          "Thomas Tuchel"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Bayern Munich",
+          "Everton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "Liverpool",
+          "Munich"
+        ]
+      }
+    },
+    "f2d7938c0fcd326ec9f1590e": {
+      "at": 1798678950,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United recibe a Sunderland",
+        "caption": "Manchester United enfrenta a Sunderland en Old Trafford, mientras Arsenal visita a Fulham y Liverpool viaja a Aston Villa en el último día de la Premier League en 2026. La jornada promete ser emocionante con varios partidos importantes.",
+        "cover": "Última jornada",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Sunderland",
+          "Arsenal",
+          "Fulham",
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
