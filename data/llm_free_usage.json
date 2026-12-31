@@ -32,7 +32,7 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 34,
+      "attempts": 35,
       "success": 21,
       "failures": 4,
       "latencies_ms": [
@@ -81,12 +81,12 @@
         100,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 37,
+      "attempts": 38,
       "success": 15,
       "failures": 0,
       "latencies_ms": [
@@ -123,13 +123,13 @@
         100,
         100
       ],
-      "rejections": 22,
+      "rejections": 23,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 43,
+      "attempts": 44,
       "success": 19,
-      "failures": 11,
+      "failures": 12,
       "latencies_ms": [
         1165,
         2093,
@@ -174,7 +174,7 @@
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798718281
+      "blocked_until_utc": 1798719423
     }
   },
   "last_success": "groq",
@@ -183,7 +183,6 @@
       "recent": [
         "err",
         "err",
-        "err",
         "rej",
         "err",
         "rej",
@@ -220,10 +219,11 @@
         "ok",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798719423
     },
     "gemini": {
       "recent": [
@@ -273,7 +273,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -312,14 +311,14 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -358,7 +357,8 @@
         "err",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
