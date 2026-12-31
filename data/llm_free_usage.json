@@ -91,7 +91,7 @@
     },
     "cloudflare": {
       "attempts": 47,
-      "success": 23,
+      "success": 24,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -116,7 +116,8 @@
         4604,
         5938,
         3639,
-        5101
+        5101,
+        4165
       ],
       "quality": [
         100,
@@ -141,11 +142,12 @@
         100,
         100,
         85,
+        70,
         70
       ],
       "rejections": 25,
       "last_error": "content_rejected",
-      "checks": 1
+      "checks": 2
     },
     "groq": {
       "attempts": 55,
@@ -208,7 +210,7 @@
       "blocked_until_utc": 1798729133
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -304,7 +306,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -337,6 +338,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -444,28 +446,6 @@
     }
   },
   "cache": {
-    "390f2eba2c682f86fbba169c": {
-      "at": 1798552102,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Juan Cruz Meza visita iglesia en Corrientes",
-        "caption": "Juan Cruz Meza, jugador de River, recorrió varios kilómetros para visitar una iglesia en Corrientes. El talento del plantel de Leo Ponzio cerró un año repleto de expectativa. Meza expresó: \"Vine a pedir...\".",
-        "cover": "Visita a iglesia",
-        "visual_subject": "Juan Cruz Meza",
-        "personas": [
-          "Juan Cruz Meza",
-          "Leo Ponzio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Corrientes"
-        ]
-      }
-    },
     "2c677959a2f276ccf96a9062": {
       "at": 1798552830,
       "provider": "groq",
@@ -5014,6 +4994,42 @@
           "Manchester",
           "París"
         ]
+      }
+    },
+    "d35ac473f8eea060eee0205a": {
+      "at": 1798728412,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid lesionó a Courtois en práctica abierta al público",
+            "cita": "una de sus figuras terminó lesionada",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "El arquero Thibaut Courtois abandonó la última práctica del año del Real Madrid por una lesión en el tobillo derecho",
+            "cita": "lesión en el tobillo derecho",
+            "estado": "ok"
+          },
+          {
+            "dice": "El entrenamiento se realizó con público presente, una medida inédita del club bajo Mourinho",
+            "cita": "abrió la práctica al público",
+            "estado": "ok"
+          },
+          {
+            "dice": "su ausencia genera dudas sobre su disponibilidad para los próximos compromisos",
+            "cita": "",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "Rodrygo se acerca a volver a las canchas, según informó el club",
+            "cita": "La contracara fue Rodrygo, cada vez más cerca de volver a las canchas",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST cambia quién es la figura lesionada, ya que la FUENTE no menciona explícitamente a Courtois como la figura lesionada en el titular."
       }
     }
   }
