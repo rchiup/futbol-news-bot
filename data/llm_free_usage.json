@@ -32,8 +32,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 17,
-      "success": 12,
+      "attempts": 20,
+      "success": 14,
       "failures": 0,
       "latencies_ms": [
         55868,
@@ -47,7 +47,9 @@
         65849,
         55793,
         13154,
-        12112
+        12112,
+        122267,
+        40533
       ],
       "quality": [
         100,
@@ -61,13 +63,15 @@
         100,
         70,
         70,
+        100,
+        100,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "cloudflare": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 4,
       "failures": 0,
       "latencies_ms": [
@@ -82,13 +86,13 @@
         100,
         100
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
+      "attempts": 6,
       "success": 2,
-      "failures": 2,
+      "failures": 4,
       "latencies_ms": [
         1165,
         2093
@@ -99,7 +103,7 @@
       ],
       "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1798679599
+      "blocked_until_utc": 1798681015
     }
   },
   "last_success": "openrouter",
@@ -107,8 +111,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "err",
         "ok",
         "err",
@@ -145,10 +147,12 @@
         "ok",
         "err",
         "ok",
+        "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798679599
+      "consecutive_errors": 3,
+      "open_until_utc": 1798681015
     },
     "gemini": {
       "recent": [
@@ -203,7 +207,6 @@
         "err",
         "err",
         "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -237,7 +240,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -245,9 +249,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "ok",
-        "err",
-        "rej",
         "err",
         "rej",
         "rej",
@@ -283,7 +284,10 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -338,68 +342,6 @@
     }
   },
   "cache": {
-    "d19369ddbfbc84d183e194ee": {
-      "at": 1798491290,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca Juniors avanza en fichaje de Mateo Del Blanco",
-        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que los clubes están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027.",
-        "cover": "Del Blanco",
-        "visual_subject": "Mateo Del Blanco",
-        "personas": [
-          "Mateo Del Blanco",
-          "Rodolfo Arruabarrena",
-          "Juan Román Riquelme",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Racing de Estrasburgo",
-          "Unión de Santa Fe"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "ce7debef73662f1ba56be927": {
-      "at": 1798493734,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Ignacio Ovando supera a Valentin Zabransky y roza 200 millones",
-        "caption": "El estudio del CIES ubicó a 14 futbolistas argentinos entre los mejores Sub 20 sin jugar en ligas europeas, con Ignacio Ovando liderando con 857 puntos y una posible transferencia de 186 a 226 millones de euros. Ovando, marcador central de Rosario Central, supera a Valentin Zabransky en 66 puntos y podría convertirse en la venta más cara del club rosarino.",
-        "cover": "200 millones",
-        "visual_subject": "Ignacio Ovando",
-        "personas": [
-          "Ignacio Ovando",
-          "Valentin Zabransky",
-          "Tomás Aranda",
-          "Leonel Flores",
-          "Tobías Andrada",
-          "Álvaro Montoro",
-          "Giovanni Cantizano",
-          "Giovanni Baroni",
-          "Valentín Dávila"
-        ],
-        "clubes": [
-          "Boca",
-          "River",
-          "Rosario Central",
-          "Racing",
-          "Independiente",
-          "Botafogo",
-          "Talleres",
-          "Salzburgo"
-        ],
-        "competicion": "Sub 20",
-        "ciudad": [
-          "Rosario"
-        ]
-      }
-    },
     "428c1e6e01a23a984d25ca6b": {
       "at": 1798493825,
       "provider": "openrouter",
@@ -4867,6 +4809,54 @@
       "data": {
         "headline": "Mauricio Pochettino exige refuerzos para Manchester United en enero",
         "caption": "Mauricio Pochettino aseguró que el plantel de Manchester United necesita incorporaciones pese a cerrar el año con dos victorias consecutivas. El DT advirtió que el equipo todavía requiere caras nuevas en el mercado de pases para consolidar su levantada."
+      }
+    },
+    "633fd5aeacd96f2d4b2f5cb4": {
+      "at": 1798679807,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Liverpool vence a Villa 5-2 gracias a gol de Chiesa",
+        "caption": "Federico Chiesa marcó el gol decisivo que convierte a Liverpool en ganadores 5-2 en Villa. El técnico Andoni Iraola elogió el gol de Chiesa, mientras que el equipo venía perdiendo 2-0 en Villa.",
+        "cover": "5-2",
+        "visual_subject": "Federico Chiesa",
+        "personas": [
+          "Federico Chiesa",
+          "Andoni Iraola",
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": "Premier League",
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "e41e33ed1d2bd7d1341acd43": {
+      "at": 1798679848,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Liverpool remontó 0-2 y goleó 5-2 a Villa tras expulsión de Mings",
+        "caption": "Liverpool remontó un 0-2 y goleó 5-2 al Aston Villa en Villa Park tras la expulsión de Tyrone Mings antes del entretiempo. La victoria mete a los Reds nuevamente en zona de Champions League según BBC Sport.",
+        "cover": "5-2",
+        "visual_subject": "Tyrone Mings",
+        "personas": [
+          "Andoni Iraola",
+          "Tyrone Mings"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
