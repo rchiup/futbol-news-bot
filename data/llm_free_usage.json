@@ -91,7 +91,7 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 29,
+      "success": 30,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -122,7 +122,8 @@
         4760,
         2588,
         4707,
-        4668
+        4668,
+        3331
       ],
       "quality": [
         100,
@@ -153,11 +154,12 @@
         70,
         70,
         70,
+        70,
         70
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 7
+      "checks": 8
     },
     "groq": {
       "attempts": 82,
@@ -232,7 +234,7 @@
       "blocked_until_utc": 1798746797
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -330,7 +332,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -367,6 +368,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -468,37 +470,6 @@
     }
   },
   "cache": {
-    "f48d1335de24ae094434b77a": {
-      "at": 1798559247,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Andoni Iraola teme que la enfermedad deje al Liverpool sin varios titulares",
-        "caption": "Andoni Iraola, director técnico del Liverpool, dijo que la enfermedad está dejando al plantel sin varios titulares de cara al duelo contra el Aston Villa. Barcola y Gakpo ya no podrán jugar, Wirtz solo entró en el minuto 71, Kerkez cumple suspensión y siguen como dudas serias Van Dijk y Gravenberch, lo que deja al conjunto con una plantilla muy limitada.",
-        "cover": "Enfermedad",
-        "visual_subject": "Andoni Iraola",
-        "personas": [
-          "Andoni Iraola",
-          "Bradley Barcola",
-          "Cody Gakpo",
-          "Florian Wirtz",
-          "Milos Kerkez",
-          "Ronald Araujo",
-          "Virgil van Dijk",
-          "Ryan Gravenberch"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Hull"
-        ]
-      }
-    },
     "cde656ed0b9ecb041c2f5894": {
       "at": 1798559522,
       "provider": "groq",
@@ -5109,6 +5080,37 @@
       "data": {
         "headline": "Fausto Vera deja River porque no usó la opción de compra",
         "caption": "Fausto Vera anunció su regreso a Atlético Mineiro tras su salida de River. El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión. En su post de despedida agradeció al club gigante y a la hinchada."
+      }
+    },
+    "03315019052180fb7eab0a50": {
+      "at": 1798746387,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Fausto Vera deja River porque no usó la opción de compra",
+            "cita": "vuelve al Mineiro porque el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fausto Vera anunció su regreso a Atlético Mineiro tras su salida de River",
+            "cita": "vuelve al Mineiro",
+            "estado": "ok"
+          },
+          {
+            "dice": "El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión",
+            "cita": "el CARP no hizo uso de la opción de compra",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "En su post de despedida agradeció al club gigante y a la hinchada",
+            "cita": "Gracias a este club gigante",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP"
       }
     }
   }
