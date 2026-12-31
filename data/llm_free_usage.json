@@ -127,8 +127,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 44,
-      "success": 19,
+      "attempts": 45,
+      "success": 20,
       "failures": 12,
       "latencies_ms": [
         1165,
@@ -149,7 +149,8 @@
         1131,
         1559,
         723,
-        910
+        910,
+        1973
       ],
       "quality": [
         85,
@@ -170,6 +171,7 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 13,
@@ -182,7 +184,6 @@
     "groq": {
       "recent": [
         "err",
-        "err",
         "rej",
         "err",
         "rej",
@@ -220,10 +221,11 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798719423
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -413,29 +415,6 @@
     }
   },
   "cache": {
-    "0840949184de8eea4a96616e": {
-      "at": 1798533732,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Thomas Frank supera a Arsenal",
-        "caption": "Crystal Palace, dirigido por Thomas Frank, frustró a Arsenal con una táctica sólida. Palace se dispuso en un 5-3-2 y utilizó su mediocampista para marcar el pase interior, mientras que su defensa y mediocampo se unían para presionar a Arsenal cuando intentaba ir por la banda. Arsenal no pudo crear suficientes oportunidades claras de gol y se vio limitado por la disciplina táctica de Palace.",
-        "cover": "Táctica de Palace",
-        "visual_subject": "Thomas Frank",
-        "personas": [
-          "Thomas Frank",
-          "Pep Guardiola",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Crystal Palace",
-          "Arsenal",
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "c16ca2ffa2db59f7f4f6583e": {
       "at": 1798539407,
       "provider": "cloudflare",
@@ -4982,6 +4961,32 @@
       "data": {
         "headline": "Maguire no debió cobrar penal en Arsenal",
         "caption": "El panel de la Premier League consideró incorrecta la decisión del árbitro Jarred Gillett. Maguire cayó al suelo tras un contacto con Gabriel y el árbitro pitó penal, que luego convirtió Bruno Fernandes. El técnico de Arsenal, Mikel Arteta, había cuestionado la decisión después del partido."
+      }
+    },
+    "2b808c7e522fe8491bfa5abf": {
+      "at": 1798719607,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal se perfila como serio contendiente por Alex Scott, £100 m",
+        "caption": "El Arsenal está a la caza del mediocampista de Bournemouth, Alex Scott, cuyo traspaso rondaría los £100 m. Según el periodista Ben Jacobs, el club londinense compite con Chelsea, mientras Bournemouth quiere retenerlo hasta final de temporada salvo que se cumpla la cifra.",
+        "cover": "£100 m",
+        "visual_subject": "Alex Scott",
+        "personas": [
+          "Alex Scott",
+          "Mikel Arteta",
+          "Ben Jacobs"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Bournemouth",
+          "Chelsea",
+          "Liverpool"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
