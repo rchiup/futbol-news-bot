@@ -24,29 +24,25 @@ def edge(name, voice, rate):
 
 
 def gemini(name, voice, model):
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    r = requests.post("https://generativelanguage.googleapis.com/v1beta/interactions",
                       headers={"x-goog-api-key": KEY}, timeout=90, json={
-        "contents": [{"parts": [{"text": STYLE + "\n\nLee exactamente este texto:\n" + TEXT}]}],
-        "generationConfig": {"responseModalities": ["AUDIO"],
-                             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+        "model": model,
+        "input": [{"type": "user_input", "content": [{"type": "text", "text": TEXT,
+                   "annotations": [{"type": "speech_metadata", "style": STYLE}]}]}],
+        "response_format": {"type": "audio"},
+        "generation_config": {"speech_config": [{"voice": voice}]}})
     if not r.ok:
-        raise RuntimeError(f"{r.status_code} {r.text[:300]}")
-    part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
-    data, raw = base64.b64decode(part["data"]), OUT / f"{name}.raw"
-    print("MIME", name, part["mimeType"])
-    if data[:4] == b"RIFF":
-        raw.write_bytes(data)
-    else:
-        with wave.open(str(raw), "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(data)
+        raise RuntimeError(f"{r.status_code} {r.text[:600]}")
+    blocks = [c for s in r.json()["steps"] for c in s.get("content", []) if c.get("type") == "audio"]
+    data, raw = base64.b64decode(blocks[-1]["data"]), OUT / f"{name}.raw"
+    print("MIME", name, data[:4], {k: v for k, v in blocks[-1].items() if k != "data"})
+    raw.write_bytes(data)
     finish(name, raw)
 
 
-jobs = [("actual", edge, "es-MX-JorgeNeural", "+27%"), ("chile", edge, "es-CL-LorenzoNeural", "+12%"),
-        ("argentina", edge, "es-AR-TomasNeural", "+12%"), ("andrew", edge, "en-US-AndrewMultilingualNeural", "+10%"),
-        ("brian", edge, "en-US-BrianMultilingualNeural", "+10%"),
-        ("gemini-puck", gemini, "Puck", "gemini-3.8-flash-tts"), ("gemini-charon", gemini, "Charon", "gemini-3.8-flash-tts"),
-        ("gemini-lite", gemini, "Puck", "gemini-3.8-flash-lite-tts"), ("gemini-31", gemini, "Puck", "gemini-3.1-flash-tts-preview")]
+jobs = [("g-puck", gemini, "Puck", "gemini-3.8-flash-tts"), ("g-charon", gemini, "Charon", "gemini-3.8-flash-tts"),
+        ("g-lite", gemini, "Puck", "gemini-3.8-flash-lite-tts"),
+        ("andrew", edge, "en-US-AndrewMultilingualNeural", "+18%")]
 for name, fn, *args in jobs:
     try:
         fn(name, *args)
