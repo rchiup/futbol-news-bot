@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 25,
-      "success": 9,
+      "attempts": 26,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -96,9 +96,11 @@
         4417,
         3858,
         3786,
-        3946
+        3946,
+        3505
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -113,7 +115,7 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 28,
+      "attempts": 29,
       "success": 13,
       "failures": 5,
       "latencies_ms": [
@@ -146,16 +148,15 @@
         100,
         85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -194,7 +195,8 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -248,7 +250,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -286,7 +287,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -387,26 +389,6 @@
     }
   },
   "cache": {
-    "358024bec91c5325b568e9a6": {
-      "at": 1798505355,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Quimsa le ganó a Olímpico",
-        "caption": "Quimsa derrotó a Olímpico por 72-67 en el Estadio Vicente Rosales. La Fusión se quedó con el clásico santiagueño de básquet.",
-        "cover": "72-67",
-        "visual_subject": "Quimsa",
-        "personas": [],
-        "clubes": [
-          "Quimsa",
-          "Olímpico"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": []
-      }
-    },
     "13e0702b512a3e945a180583": {
       "at": 1798508111,
       "provider": "gemini",
@@ -4994,6 +4976,24 @@
         "ciudad": [
           "Liverpool"
         ]
+      }
+    },
+    "fc497792d48424c0190ff7d2": {
+      "at": 1798708607,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Nación Deportes anuncia programación del Mundial 2026",
+        "caption": "La Nación Deportes informa que el jueves 31 de diciembre se transmitirán partidos del Mundial 2026, incluyendo Francia vs. Paraguay y Argentina vs. Inglaterra. TyC Sports y ESPN ofrecerán especiales y repeticiones de la Copa Libertadores 2026.",
+        "cover": "Mundial 2026",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Mundial 2026",
+          "Copa Libertadores 2026"
+        ],
+        "ciudad": []
       }
     }
   }
