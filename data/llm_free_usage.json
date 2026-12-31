@@ -86,8 +86,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 36,
-      "success": 14,
+      "attempts": 37,
+      "success": 15,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -103,7 +103,8 @@
         2552,
         6582,
         3670,
-        4695
+        4695,
+        2696
       ],
       "quality": [
         100,
@@ -118,6 +119,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -173,7 +175,7 @@
       "blocked_until_utc": 1798718281
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -269,7 +271,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "err",
@@ -308,7 +309,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -409,28 +411,6 @@
     }
   },
   "cache": {
-    "b932c1f02446029f666ef68f": {
-      "at": 1798530944,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Red Bull renueva a figuras clave",
-        "caption": "Red Bull ha renovado a otras dos figuras clave tras los anuncios de Max Verstappen y Laurent Mekies. Verstappen anunció su renovación hasta 2030, mientras que Mekies firmó hasta 2031.",
-        "cover": "Renovaciones",
-        "visual_subject": "",
-        "personas": [
-          "Max Verstappen",
-          "Laurent Mekies"
-        ],
-        "clubes": [
-          "Red Bull"
-        ],
-        "competicion": [
-          "F1"
-        ],
-        "ciudad": []
-      }
-    },
     "6fa430360473a6d0d4d6470b": {
       "at": 1798533305,
       "provider": "gemini",
@@ -4979,6 +4959,26 @@
         "competicion": [
           "Premier League"
         ],
+        "ciudad": []
+      }
+    },
+    "279b4785a8f87b0f5afc02f6": {
+      "at": 1798717706,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gabriel Mercado desmiente su llegada a Deportivo Madryn",
+        "caption": "Gabriel Mercado, campeón de Libertadores con River, reaccionó a una publicación que lo vinculaba con el club de Chubut. Su futuro en Brasil es una incógnita.",
+        "cover": "Desmintió llegada",
+        "visual_subject": "Gabriel Mercado",
+        "personas": [
+          "Gabriel Mercado"
+        ],
+        "clubes": [
+          "River",
+          "Deportivo Madryn"
+        ],
+        "competicion": [],
         "ciudad": []
       }
     }
