@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 33,
+      "success": 34,
       "failures": 0,
       "latencies_ms": [
-        5232,
         4977,
         4417,
         3858,
@@ -123,7 +122,8 @@
         3331,
         4752,
         7648,
-        5368
+        5368,
+        12642
       ],
       "quality": [
         100,
@@ -133,7 +133,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -145,6 +144,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 11
+      "checks": 12
     },
     "groq": {
       "attempts": 90,
@@ -234,7 +234,7 @@
       "blocked_until_utc": 1798752627
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -331,7 +331,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -365,6 +364,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -470,32 +470,6 @@
     }
   },
   "cache": {
-    "c816399bc63d3243028785d7": {
-      "at": 1798562631,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Aldershot Town despide a Tyrese Dyce tras su segunda expulsión reciente",
-        "caption": "El club de la National League rescindió el contrato de Tyrese Dyce menos de 24 horas después de su roja ante Worthing. El defensor acumuló dos expulsiones y siete amarillas en 17 partidos de liga esta temporada. El DT Scott Davies también puso en lista de transferibles a otro jugador del plantel tras la derrota por 3-1.",
-        "cover": "Despido de Dyce",
-        "visual_subject": "Tyrese Dyce",
-        "personas": [
-          "Tyrese Dyce",
-          "Scott Davies"
-        ],
-        "clubes": [
-          "Aldershot Town",
-          "Worthing",
-          "Slough Town"
-        ],
-        "competicion": [
-          "National League"
-        ],
-        "ciudad": [
-          "Aldershot"
-        ]
-      }
-    },
     "9acdcd94864766ddbaa7f03a": {
       "at": 1798562747,
       "provider": "cloudflare",
@@ -5146,6 +5120,42 @@
           "Buenos Aires",
           "Rio de Janeiro"
         ]
+      }
+    },
+    "003ca571e5a879ae2dffd3dd": {
+      "at": 1798752244,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Kishi Núñez abandona Boca y ficha por futsal de Barracas Central",
+            "cita": "Kishi Núñez se suma a nuestro plantel de futsal femenino de cara a la temporada 2027",
+            "estado": "ok"
+          },
+          {
+            "dice": "Kishi Núñez anunció su salida de Boca Juniors",
+            "cita": "Hoy me despido del club que me abrió las puertas hace 4 años",
+            "estado": "ok"
+          },
+          {
+            "dice": "Kishi Núñez se incorpora al plantel de futsal femenino de Barracas Central para la temporada 2027",
+            "cita": "Kishi Núñez se suma a nuestro plantel de futsal femenino de cara a la temporada 2027",
+            "estado": "ok"
+          },
+          {
+            "dice": "Kishi Núñez decidió cambiar de disciplina tras una pausa personal",
+            "cita": "La salida de Boca y la incorporación a Barracas Central marcan el cambio de disciplina que eligió la atacante para continuar vinculada al deporte",
+            "estado": "ok"
+          },
+          {
+            "dice": "El club difundió su presentación en redes, resaltando su trayectoria y deseándole éxitos en la nueva etapa",
+            "cita": "¡Bienvenida, Kishi! Kishi Núñez se suma a nuestro plantel de futsal femenino de cara a la temporada 2027. ¡Te deseamos el mayor de los éxitos en esta nueva etapa defendiendo nuestros colores!",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
