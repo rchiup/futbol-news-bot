@@ -123,8 +123,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 40,
-      "success": 17,
+      "attempts": 41,
+      "success": 18,
       "failures": 10,
       "latencies_ms": [
         1165,
@@ -143,7 +143,8 @@
         1486,
         1429,
         1131,
-        1559
+        1559,
+        723
       ],
       "quality": [
         85,
@@ -162,6 +163,7 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 13,
@@ -173,7 +175,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -212,6 +213,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -405,26 +407,6 @@
     }
   },
   "cache": {
-    "468a3f49f0038c73ece971ae": {
-      "at": 1798524697,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Dortmund supera a Arsenal en dinero de Champions",
-        "caption": "Dortmund superó a Arsenal en la tabla de premios de la Champions League. Algunos equipos ya han ganado más de £50m en la temporada 2026/27. El sistema de distribución de premios de la UEFA asigna £2.1bn a los clubes de la Champions League y Super Cup.",
-        "cover": "£50m",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Dortmund",
-          "Arsenal"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "ed23f7f0d15997e38d804850": {
       "at": 1798528039,
       "provider": "cloudflare",
@@ -4987,6 +4969,15 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "fd3bd20d578da48efbdee411": {
+      "at": 1798716824,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca arrasó en la votación de Olé y River apenas asomó",
+        "caption": "Boca se llevó la mayoría de los premios en la encuesta de Olé, mientras River solo logró una presencia mínima. Más de 50 personas votaron los mejores momentos del 2026 y la redacción destacó a Boca en varias categorías, entre ellas el gol del año, mientras River quedó relegado a una sola mención."
       }
     }
   }
