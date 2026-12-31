@@ -54,6 +54,17 @@ YouTube Studio, 27/11 al 24/12: 72% deslizó sin mirar, 1,6% de clic en miniatur
 - Si el Worker no responde, el bot sigue funcionando y una pausa ya guardada se mantiene.
 - Los textos editados pasan por los mismos controles de calidad que los automáticos.
 
+## Verificación contra la fuente (31/12/2026)
+
+`fact_check.py` es el último control antes de publicar en cualquier red, después de `copy_review.py`. Otra IA separa el titular y el texto en afirmaciones y copia las palabras de la fuente que prueban cada una; el código comprueba que esa cita exista.
+
+- Una afirmación sin respaldo o cambiada: la noticia se reescribe una vez y se vuelve a verificar. Si falla de nuevo, no sale (`quality_hold`).
+- Repasos del año, tablas del año calendario, rankings y hechos viejos no salen como noticia.
+- Si ninguna IA responde, la noticia espera (`fact_check_pending`) y vence a las 12 horas. Nunca sale sin verificar.
+- Lo que el dueño escribe o aprueba y los marcadores no pasan por aquí.
+- Cloudflare tiene 45 consultas diarias reservadas para verificar (`CHECK_CAPS`) y 20 para redactar.
+- Para apagarlo: `ENABLE_FACT_CHECK: 'false'` en `collect.yml`.
+
 ## Calidad editorial (25/11/2026)
 
 - **Menos y mejor:** tope de 30 posts en 24 h (`MAX_POSTS_PER_DAY`), máximo 3 por medio cada 6 h y puntaje mínimo 24 (`MIN_PUBLISH_SCORE`) para que solo pasen noticias frescas de equipos/figuras relevantes.
