@@ -162,11 +162,10 @@
       "checks": 12
     },
     "groq": {
-      "attempts": 92,
-      "success": 38,
-      "failures": 38,
+      "attempts": 94,
+      "success": 39,
+      "failures": 39,
       "latencies_ms": [
-        1767,
         1019,
         1286,
         2037,
@@ -195,10 +194,10 @@
         1399,
         1322,
         1733,
-        1746
+        1746,
+        1496
       ],
       "quality": [
-        85,
         70,
         70,
         100,
@@ -226,20 +225,19 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798754174
+      "blocked_until_utc": 1798756772
     }
   },
   "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -275,12 +273,14 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798754174
+      "open_until_utc": 1798756772
     },
     "gemini": {
       "recent": [
@@ -470,44 +470,6 @@
     }
   },
   "cache": {
-    "b5fd00a1a9be6d54248d1886": {
-      "at": 1798562975,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Independiente negocia por Borré y Marchesín",
-        "caption": "Independiente busca contratar al delantero Rafael Santos Borré de River Plate y al arquero Agustín Marchesín, que queda libre de Boca Juniors. Marchesín se recupera de una lesión en la rodilla y busca nuevos horizontes después de ocho meses de inactividad. Estudiantes de La Plata también está interesado en el arquero de 38 años.",
-        "cover": "Borré y Marchesín",
-        "visual_subject": "Rafael Santos Borré",
-        "personas": [
-          "Rafael Santos Borré",
-          "Agustín Marchesín",
-          "Gustavo Álvarez",
-          "Álvaro Montero",
-          "Fernando Muslera"
-        ],
-        "clubes": [
-          "Independiente",
-          "River Plate",
-          "Boca Juniors",
-          "Estudiantes de La Plata",
-          "Palmeiras",
-          "América de México",
-          "Porto",
-          "Celta de Vigo",
-          "Santos Laguna",
-          "Gremio",
-          "Lanús"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "Avellaneda",
-          "Montevideo"
-        ]
-      }
-    },
     "d4e50a9d4e93d4854612c2e0": {
       "at": 1798563228,
       "provider": "groq",
@@ -5158,6 +5120,25 @@
         "ciudad": [
           "Montréal"
         ]
+      }
+    },
+    "3d7a3ce2434bae70e881939a": {
+      "at": 1798754187,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Marchesín se despide de Boca tras no renovar",
+        "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que había declarado su hinchada al club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que se haya concretado un nuevo destino.",
+        "cover": "Despedida",
+        "visual_subject": "Agustín Marchesín",
+        "personas": [
+          "Agustín Marchesín"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
