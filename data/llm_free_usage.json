@@ -127,8 +127,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 42,
-      "success": 18,
+      "attempts": 43,
+      "success": 19,
       "failures": 11,
       "latencies_ms": [
         1165,
@@ -148,7 +148,8 @@
         1429,
         1131,
         1559,
-        723
+        723,
+        910
       ],
       "quality": [
         85,
@@ -168,6 +169,7 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "rejections": 13,
@@ -175,11 +177,10 @@
       "blocked_until_utc": 1798718281
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
@@ -218,10 +219,11 @@
         "err",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798718281
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -411,15 +413,6 @@
     }
   },
   "cache": {
-    "6fa430360473a6d0d4d6470b": {
-      "at": 1798533305,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Mikel Arteta busca refuerzos para el Arsenal en enero",
-        "caption": "El Arsenal necesita un atacante izquierdo de jerarquía tras no concretar los fichajes de Morgan Rogers y Vinicius Jr. El director deportivo Andrea Berta tiene un desafío difícil por la falta de opciones en el mercado. Además, el plantel es el tercero más veterano de la Premier League."
-      }
-    },
     "0840949184de8eea4a96616e": {
       "at": 1798533732,
       "provider": "cloudflare",
@@ -4980,6 +4973,15 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "699f66215b3fe609579fb1f4": {
+      "at": 1798718637,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Maguire no debió cobrar penal en Arsenal",
+        "caption": "El panel de la Premier League consideró incorrecta la decisión del árbitro Jarred Gillett. Maguire cayó al suelo tras un contacto con Gabriel y el árbitro pitó penal, que luego convirtió Bruno Fernandes. El técnico de Arsenal, Mikel Arteta, había cuestionado la decisión después del partido."
       }
     }
   }
