@@ -32,7 +32,7 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 31,
+      "attempts": 32,
       "success": 20,
       "failures": 4,
       "latencies_ms": [
@@ -79,13 +79,13 @@
         70,
         100
       ],
-      "rejections": 7,
-      "last_error": "invalid_output",
+      "rejections": 8,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 28,
-      "success": 11,
+      "attempts": 30,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -98,7 +98,8 @@
         3786,
         3946,
         3505,
-        2552
+        2552,
+        6582
       ],
       "quality": [
         100,
@@ -111,15 +112,16 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 32,
+      "attempts": 33,
       "success": 14,
-      "failures": 6,
+      "failures": 7,
       "latencies_ms": [
         1165,
         2093,
@@ -153,15 +155,14 @@
         100
       ],
       "rejections": 12,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798710430
+      "last_error": "http_429",
+      "blocked_until_utc": 1798711380
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "err",
@@ -200,10 +201,11 @@
         "rej",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798710430
+      "consecutive_errors": 2,
+      "open_until_utc": 1798711380
     },
     "gemini": {
       "recent": [
@@ -255,8 +257,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -291,6 +291,8 @@
         "ok",
         "rej",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -299,7 +301,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "err",
         "err",
         "ok",
@@ -338,7 +339,8 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -393,39 +395,6 @@
     }
   },
   "cache": {
-    "fd8f536d430e23241a5669d5": {
-      "at": 1798508467,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester City juega ante Everton",
-        "caption": "El Manchester City se enfrenta a Everton en la Premier League este martes. El partido se transmitirá por ESPN a las 17 horas.",
-        "cover": "Everton - Manchester City",
-        "visual_subject": "Manchester City",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Everton",
-          "Tottenham",
-          "Brighton",
-          "Wrexham",
-          "Blackburn Rovers",
-          "Southampton",
-          "West Ham",
-          "Benfica",
-          "Sporting de Lisboa",
-          "San Martín de Corrientes",
-          "Regatas de Corrientes"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship",
-          "Liga Nacional",
-          "Liga de Portugal"
-        ],
-        "ciudad": []
-      }
-    },
     "df2f6bc72346729c350ff724": {
       "at": 1798509810,
       "provider": "openrouter",
@@ -4992,6 +4961,34 @@
         ],
         "clubes": [
           "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "ed25c6ae3126b2e66f5dba79": {
+      "at": 1798710885,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ex CEO sugiere que Man Utd venda a Rashford por 35 millones",
+        "caption": "El ex CEO del Everton, Keith Wyness, cree que el Manchester United debería vender a Marcus Rashford por entre 35 y 40 millones de libras en enero, a pesar de su buena forma reciente. El entrenador de Man Utd, Mauricio Pochettino, ha expresado su deseo de mantener a Rashford en el equipo. Wyness argumenta que, considerando la edad y los problemas disciplinarios de Rashford, sería una buena decisión venderlo y reinvertir el dinero en un nuevo jugador.",
+        "cover": "35 millones",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Mauricio Pochettino",
+          "Keith Wyness"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Aston Villa",
+          "Barcelona",
+          "Bayern Munich",
+          "Paris Saint-Germain",
+          "Everton"
         ],
         "competicion": [
           "Premier League"
