@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 30,
+      "success": 31,
       "failures": 0,
       "latencies_ms": [
-        3127,
         2848,
         3771,
         5232,
@@ -123,7 +122,8 @@
         2588,
         4707,
         4668,
-        3331
+        3331,
+        4752
       ],
       "quality": [
         100,
@@ -136,7 +136,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -148,6 +147,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 8
+      "checks": 9
     },
     "groq": {
       "attempts": 84,
@@ -234,7 +234,7 @@
       "blocked_until_utc": 1798748396
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -331,7 +331,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -368,6 +367,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -470,29 +470,6 @@
     }
   },
   "cache": {
-    "c5746526b85e88548f1b8ef6": {
-      "at": 1798559954,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lautaro Martínez compara su gol a Inglaterra con el de Diego en 86",
-        "caption": "Lautaro Martínez, delantero del Inter, afirmó que su cabezazo contra Inglaterra quedará como el gol de Diego en el 86. El tanto selló la clasificación de Argentina a la final del Mundial y generó elogios y críticas por la comparación con la hazaña del '86.",
-        "cover": "Gol histórico",
-        "visual_subject": "Lautaro Martínez",
-        "personas": [
-          "Lautaro Martínez"
-        ],
-        "clubes": [
-          "Inter",
-          "Argentina"
-        ],
-        "competicion": [
-          "Mundial",
-          "Serie A"
-        ],
-        "ciudad": []
-      }
-    },
     "224b8bfbab6ace4ded24769f": {
       "at": 1798560561,
       "provider": "cloudflare",
@@ -5121,6 +5098,37 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "2ee5ef55163dec757c4d1b7e": {
+      "at": 1798747246,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Enzo Díaz se incorpora a Racing tras charla con Barros Schelotto",
+            "cita": "Enzo Díaz, refuerzo de Racing",
+            "estado": "ok"
+          },
+          {
+            "dice": "Enzo Díaz firmó con Racing",
+            "cita": "nuevo jugador de la Academia",
+            "estado": "ok"
+          },
+          {
+            "dice": "Le gustó lo que le planteó el técnico Guillermo Barros Schelotto",
+            "cita": "me gustó lo que me planteó",
+            "estado": "ok"
+          },
+          {
+            "dice": "El técnico lo convenció con su proyecto y la idea de ser titular en la banda",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega que el técnico lo convenció con su proyecto y la idea de ser titular en la banda, lo que no se menciona en la FUENTE"
       }
     }
   }
