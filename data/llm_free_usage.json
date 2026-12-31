@@ -91,7 +91,7 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 28,
+      "success": 29,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -121,7 +121,8 @@
         9411,
         4760,
         2588,
-        4707
+        4707,
+        4668
       ],
       "quality": [
         100,
@@ -151,11 +152,12 @@
         70,
         70,
         70,
+        70,
         70
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 6
+      "checks": 7
     },
     "groq": {
       "attempts": 80,
@@ -230,7 +232,7 @@
       "blocked_until_utc": 1798746090
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -329,7 +331,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -365,7 +366,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -466,26 +468,6 @@
     }
   },
   "cache": {
-    "5945937d438885497be8cb8e": {
-      "at": 1798559046,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Julián Álvarez vuelve al once titular del Atlético ante Rayo Vallecano",
-        "caption": "Julián Álvarez, delantero argentino del Atlético, está listo para iniciar el primer partido de 2027 contra el Rayo Vallecano. El jugador se perdió los últimos tres compromisos de 2026 por una lesión en el pie y ahora vuelve al once inicial, según Olé Argentina. Su regreso refuerza la delantera del conjunto de Simeone, que busca mejorar su rendimiento tras la racha sin victorias.",
-        "cover": "Álvarez vuelve",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Rayo Vallecano"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "33675559318ddcce93656d54": {
       "at": 1798559246,
       "provider": "groq",
@@ -5116,6 +5098,37 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "afc473f066b81e7bedac95f2": {
+      "at": 1798745664,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Fausto Vera deja River porque el club no usó opción de compra",
+            "cita": "vuelve al Mineiro porque el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fausto Vera anunció su regreso a Atlético Mineiro tras la salida de River",
+            "cita": "vuelve al Mineiro",
+            "estado": "ok"
+          },
+          {
+            "dice": "El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión",
+            "cita": "el CARP no hizo uso de la opción de compra",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "En su post de despedida agradeció al club gigante y a la hinchada",
+            "cita": "Gracias a este club gigante",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP"
       }
     }
   }
