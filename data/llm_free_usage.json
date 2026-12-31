@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 36,
+      "success": 37,
       "failures": 0,
       "latencies_ms": [
-        3858,
         3786,
         3946,
         3505,
@@ -123,14 +122,14 @@
         5368,
         12642,
         3707,
-        3159
+        3159,
+        3759
       ],
       "quality": [
         100,
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -142,6 +141,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,14 +159,13 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 14
+      "checks": 15
     },
     "groq": {
-      "attempts": 96,
-      "success": 40,
-      "failures": 40,
+      "attempts": 98,
+      "success": 41,
+      "failures": 41,
       "latencies_ms": [
-        1286,
         2037,
         1256,
         1486,
@@ -195,10 +194,10 @@
         1733,
         1746,
         1496,
-        1654
+        1654,
+        1284
       ],
       "quality": [
-        70,
         100,
         85,
         100,
@@ -224,6 +223,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100,
@@ -231,18 +231,16 @@
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798757711
+      "blocked_until_utc": 1798759605
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "ok",
@@ -271,6 +269,8 @@
         "err",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err",
@@ -280,7 +280,7 @@
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798757711
+      "open_until_utc": 1798759605
     },
     "gemini": {
       "recent": [
@@ -330,7 +330,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -362,6 +361,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -470,48 +470,6 @@
     }
   },
   "cache": {
-    "e7e8d8f98195497413bad58b": {
-      "at": 1798564904,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal podría cancelar el traspaso de Antonio Nusa",
-        "caption": "Antonio Nusa es el objetivo principal de Arsenal para el mercado de enero, pero el club podría anular el traspaso por la competencia del Paris Saint‑Germain y el precio de 83,5 millones de libras que le pone el RB Leipzig. Aunque ya tienen un acuerdo personal con el jugador, Arsenal cree que el mercado de verano será más fácil de manejar y que cuenta con jugadores para cubrir el ala izquierda. El especialista en fichajes Fabrizio Romano asegura que Arsenal seguirá intentando fichar a Nusa en enero o en verano."
-      }
-    },
-    "d0bb1381c965bfd5ea03ace0": {
-      "at": 1798565360,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y Rosario Central rechazan jugar la Recopa de Campeones",
-        "caption": "Boca Juniors y Rosario Central dijeron no a la Recopa de Campeones en plena pretemporada. El triangular, que incluía a Estudiantes de La Plata, quedó sin definirse porque los dos clubes no aceptaron jugar en plena pretemporada.",
-        "cover": "Rechazo Recopa",
-        "visual_subject": "",
-        "personas": [
-          "Rodolfo Arruabarrena",
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Rosario Central",
-          "Estudiantes de La Plata",
-          "River Plate",
-          "Atenas de Río Cuarto"
-        ],
-        "competicion": [
-          "Recopa de Campeones",
-          "Copa Argentina",
-          "Torneo Apertura 2027"
-        ],
-        "ciudad": [
-          "Ezeiza",
-          "La Plata",
-          "Rosario",
-          "Río Cuarto"
-        ]
-      }
-    },
     "cdbacbcea4bfbe5cdec1e7d5": {
       "at": 1798565521,
       "provider": "gemini",
@@ -5168,6 +5126,57 @@
         "ciudad": [
           "Madrid"
         ]
+      }
+    },
+    "124fe2b7e843f93bd9935d64": {
+      "at": 1798757781,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jugadores de River publican saludos de fin de año",
+        "caption": "Varios integrantes del plantel campeón del Clausura y del Trofeo de Campeones compartieron mensajes de buenos deseos en sus redes. Los saludos, publicados en Instagram y Twitter, resaltaron la ilusión por el próximo torneo y agradecieron a la hinchada.",
+        "cover": "Saludos River",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River Plate"
+        ],
+        "competicion": [
+          "Clausura",
+          "Trofeo de Campeones"
+        ],
+        "ciudad": []
+      }
+    },
+    "700b2ee7e6cc791e9c83ae8c": {
+      "at": 1798757788,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Agustín Marchesín se despide de Boca tras no renovar",
+            "cita": "Otro adiós: Marchesin se despidió de Boca",
+            "estado": "ok"
+          },
+          {
+            "dice": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato",
+            "cita": "se decidiera no renovarle el contrato",
+            "estado": "ok"
+          },
+          {
+            "dice": "El jugador, que había declarado su hinchada al club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera",
+            "cita": "se despidió de Boca con un emotivo posteo",
+            "estado": "ok"
+          },
+          {
+            "dice": "La salida se produce al término de la temporada, sin que se haya concretado un nuevo destino",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega información sobre el término de la temporada y la falta de un nuevo destino, que no se encuentra en la FUENTE."
       }
     }
   }
