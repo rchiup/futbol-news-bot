@@ -36,9 +36,9 @@ _calls = 0
 _seconds = 0.0
 
 PROMPT = (
-    "Eres verificador de datos de un medio de fútbol. Recibes la FUENTE (titular original, resumen y artículo) y un POST en español. "
+    "Eres verificador de datos de un medio de fútbol. Recibes la FUENTE (titular original, resumen, artículo y palabras del enlace) y un POST en español. "
     "Tu trabajo es encontrar lo que el POST afirma y la FUENTE no. Desconfía: el POST lo escribió una IA que suele dar vuelta los hechos. "
-    "Usa solo la FUENTE, nunca tu memoria. Responde SOLO JSON.\n"
+    "Usa solo la FUENTE, nunca tu memoria. Un nombre que aparece en las palabras del enlace sí está en la FUENTE: suele ser el protagonista que el titular esconde. Responde SOLO JSON.\n"
     "1) \"tipo\": qué es la FUENTE. \"noticia\" si cuenta un hecho, una declaración, un rumor o un análisis de estos días. "
     "\"balance\" si es un repaso del año, un ranking, una tabla simbólica (por ejemplo la del año calendario), premios de la redacción o un repaso de predicciones. "
     "\"viejo\" si el hecho principal del POST pasó hace meses o años.\n"
@@ -106,7 +106,7 @@ def symbolic(item):
 
 
 def messages(item):
-    payload = {"FUENTE": source_text(item)[:SOURCE_CHARS], "medio": item.get("source", ""),
+    payload = {"FUENTE": source_text(item)[:SOURCE_CHARS] + "\nPalabras del enlace: " + named_people.link_words(item), "medio": item.get("source", ""),
                "publicada": str(item.get("published_at") or "")[:10],
                "POST": {"titular": item["headline"], "texto": item["caption"]}}
     return [{"role": "system", "content": PROMPT}, {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]
@@ -147,7 +147,8 @@ def ask(item, session=requests, usage_path=None):
 
 
 def signature(item):
-    return hashlib.sha256(f"{item.get('headline')}|{item.get('caption')}".encode()).hexdigest()[:16]
+    """Changes with the text or with the instructions, so a fixed prompt looks again at what it held."""
+    return hashlib.sha256(f"{PROMPT}|{item.get('headline')}|{item.get('caption')}".encode()).hexdigest()[:16]
 
 
 def exempt(item):

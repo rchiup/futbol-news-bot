@@ -101,6 +101,10 @@ class FactCheckTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 free_llm.one("cloudflare", [], env={}, usage_path=usage, check=True)
 
+    def test_the_checker_sees_the_name_that_only_the_link_gives(self):
+        row = story(source_url="https://www.ole.com.ar/real-madrid-lesion-figura-thibaut-courtois_0_HxbEx6lorR.html")
+        self.assertIn("thibaut courtois", fact_check.messages(row)[1]["content"].lower())
+
     def test_no_model_means_no_post_and_a_pause_before_asking_again(self):
         row = story()
         self.assertEqual(self.check(row, [ValueError("x"), ValueError("x")])[0], "fact_check_pending")
