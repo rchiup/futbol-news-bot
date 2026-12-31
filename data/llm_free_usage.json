@@ -32,8 +32,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 36,
-      "success": 21,
+      "attempts": 37,
+      "success": 22,
       "failures": 4,
       "latencies_ms": [
         55868,
@@ -56,7 +56,8 @@
         165088,
         15062,
         36453,
-        153903
+        153903,
+        180497
       ],
       "quality": [
         100,
@@ -79,6 +80,7 @@
         100,
         70,
         100,
+        100,
         100
       ],
       "rejections": 11,
@@ -86,7 +88,7 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 40,
+      "attempts": 41,
       "success": 16,
       "failures": 0,
       "latencies_ms": [
@@ -125,7 +127,7 @@
         100,
         100
       ],
-      "rejections": 24,
+      "rejections": 25,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -181,7 +183,7 @@
       "blocked_until_utc": 1798720714
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -277,7 +279,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -316,7 +317,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -324,7 +326,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -362,7 +363,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -417,33 +419,6 @@
     }
   },
   "cache": {
-    "09d65580be45c9987c259ff4": {
-      "at": 1798539973,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "dato": [
-          45,
-          50,
-          40,
-          60,
-          55,
-          30,
-          40,
-          35
-        ],
-        "titular": [
-          75,
-          70,
-          65,
-          75,
-          70,
-          40,
-          50,
-          60
-        ]
-      }
-    },
     "c41b492593579fa1a5b4bbae": {
       "at": 1798541563,
       "provider": "cloudflare",
@@ -4981,6 +4956,15 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "8d47414fee29feb8179a2389": {
+      "at": 1798720635,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Arsenal se corona campeón de la Premier 2026 por tercer año consecutivo",
+        "caption": "Arsenal ganó la Premier League en 2026, sumando su tercer título consecutivo. Manchester United fue uno de los cinco equipos que más mejoraron en la temporada, según Football365."
       }
     }
   }
