@@ -109,8 +109,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 18,
-      "success": 9,
+      "attempts": 19,
+      "success": 10,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -121,7 +121,8 @@
         1005,
         1229,
         944,
-        1767
+        1767,
+        1019
       ],
       "quality": [
         85,
@@ -132,7 +133,8 @@
         70,
         100,
         100,
-        85
+        85,
+        70
       ],
       "rejections": 4,
       "last_error": "content_rejected",
@@ -143,7 +145,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -182,6 +183,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -375,15 +377,6 @@
     }
   },
   "cache": {
-    "59e502a0865230b5e26b1480": {
-      "at": 1798500256,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
-        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto."
-      }
-    },
     "52231672db8b91ef38ac3d65": {
       "at": 1798502567,
       "provider": "gemini",
@@ -4976,6 +4969,33 @@
         ],
         "ciudad": [
           "Buenos Aires"
+        ]
+      }
+    },
+    "817d0122895d72c7567c390d": {
+      "at": 1798696627,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          45,
+          55,
+          20,
+          80,
+          70,
+          75,
+          30,
+          40
+        ],
+        "titular": [
+          40,
+          50,
+          15,
+          75,
+          60,
+          70,
+          25,
+          35
         ]
       }
     }
