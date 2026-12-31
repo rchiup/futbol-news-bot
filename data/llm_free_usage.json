@@ -109,15 +109,17 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 10,
-      "success": 2,
+      "attempts": 11,
+      "success": 3,
       "failures": 5,
       "latencies_ms": [
         1165,
-        2093
+        2093,
+        1153
       ],
       "quality": [
         85,
+        100,
         100
       ],
       "rejections": 3,
@@ -125,11 +127,10 @@
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -168,10 +169,11 @@
         "rej",
         "err",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798683611
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -361,29 +363,6 @@
     }
   },
   "cache": {
-    "806bae5344a6aa371f7a5f56": {
-      "at": 1798496138,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Novak Djokovic vence a Alexander Zverev 6-3 y 6-4",
-        "caption": "Novak Djokovic venció a Alexander Zverev 6-3 y 6-4. Accede a la final del Six Kings Slam, donde enfrentará a Lorenzo Musetti por 6 millones de dólares y una raqueta dorada.",
-        "cover": "6-3 y 6-4",
-        "visual_subject": "Novak Djokovic",
-        "personas": [
-          "Novak Djokovic",
-          "Alexander Zverev",
-          "Lorenzo Musetti"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Six Kings Slam"
-        ],
-        "ciudad": [
-          "Riad"
-        ]
-      }
-    },
     "8416a848a023d485ab34c8f4": {
       "at": 1798496553,
       "provider": "openrouter",
@@ -4988,6 +4967,15 @@
           "League One"
         ],
         "ciudad": "Bristol"
+      }
+    },
+    "a5e46197960ccef36cf4d75e": {
+      "at": 1798687018,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Rashford lidera la victoria del Manchester United",
+        "caption": "Marcus Rashford anotó en menos de dos minutos y dio una asistencia a Bruno Fernandes en el minuto 67. El equipo de Mauricio Pochettino se alejó cuatro puntos de la zona de descenso y subió al puesto 15 de la tabla. La victoria fue la segunda consecutiva para el Manchester United, que hace una semana estaba en el último lugar."
       }
     }
   }
