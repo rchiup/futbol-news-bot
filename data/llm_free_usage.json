@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 31,
+      "success": 32,
       "failures": 0,
       "latencies_ms": [
-        2848,
         3771,
         5232,
         4977,
@@ -123,7 +122,8 @@
         4707,
         4668,
         3331,
-        4752
+        4752,
+        7648
       ],
       "quality": [
         100,
@@ -135,7 +135,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -147,6 +146,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 9
+      "checks": 10
     },
     "groq": {
       "attempts": 84,
@@ -330,7 +330,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -367,6 +366,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -470,31 +470,6 @@
     }
   },
   "cache": {
-    "224b8bfbab6ace4ded24769f": {
-      "at": 1798560561,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal podría cancelar el traspaso de Antonio Nusa",
-        "caption": "Antonio Nusa es el objetivo principal de Arsenal para el mercado de enero, pero el club podría cancelar el traspaso debido a la competencia de Paris Saint-Germain y el valor de 83,5 millones de libras que le da RB Leipzig. A pesar de tener un acuerdo personal con el jugador, Arsenal considera que el mercado de verano será más fácil de operar y que tiene jugadores para solucionar sus problemas en el ala izquierda. El experto en transferencias Fabrizio Romano cree que Arsenal seguirá intentando fichar a Nusa en enero o en el verano.",
-        "cover": "Traspaso en duda",
-        "visual_subject": "Antonio Nusa",
-        "personas": [
-          "Antonio Nusa",
-          "Fabrizio Romano"
-        ],
-        "clubes": [
-          "Arsenal",
-          "RB Leipzig",
-          "Paris Saint-Germain",
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "53e879b565976f23d70bab0a": {
       "at": 1798560677,
       "provider": "groq",
@@ -5129,6 +5104,37 @@
           }
         ],
         "problema": "El POST agrega que el técnico lo convenció con su proyecto y la idea de ser titular en la banda, lo que no se menciona en la FUENTE"
+      }
+    },
+    "f793d0143f377e761469e060": {
+      "at": 1798748001,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "River 2027 tendrá dos finales contra Boca",
+            "cita": "dos finales con Boca",
+            "estado": "ok"
+          },
+          {
+            "dice": "River vuelve a la Libertadores",
+            "cita": "el regreso a la Libertadores",
+            "estado": "ok"
+          },
+          {
+            "dice": "River disputará la Liga Profesional en la misma temporada",
+            "cita": "el calendario en la Liga Profesional",
+            "estado": "ok"
+          },
+          {
+            "dice": "El Millonario de Leo Ponzio también volverá a la Copa Libertadores tras ausentarse en 2026",
+            "cita": "el regreso a la Libertadores, con la vuelta a la Copa tras su ausencia en 2026",
+            "estado": "cambiada"
+          }
+        ],
+        "problema": "El POST agrega que el regreso a la Copa es a la Copa Libertadores, cuando la FUENTE solo menciona 'la vuelta a la Copa' sin especificar"
       }
     }
   }
