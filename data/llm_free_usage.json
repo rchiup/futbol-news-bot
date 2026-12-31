@@ -115,8 +115,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 29,
-      "success": 13,
+      "attempts": 30,
+      "success": 14,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -131,7 +131,8 @@
         1019,
         1286,
         2037,
-        1256
+        1256,
+        1486
       ],
       "quality": [
         85,
@@ -146,18 +147,18 @@
         70,
         70,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "ok",
         "rej",
@@ -196,7 +197,8 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -389,30 +391,6 @@
     }
   },
   "cache": {
-    "13e0702b512a3e945a180583": {
-      "at": 1798508111,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River busca a Nicolas Tagliafico para sumarlo como refuerzo en 2027",
-        "caption": "Nicolas Tagliafico analiza ofertas de River, Independiente y clubes europeos mientras transita sus últimos seis meses de contrato en Lyon. El defensor campeón del mundo quedará libre a mitad de año y definirá su futuro club tras finalizar su vínculo en Francia.",
-        "cover": "Nicolas Tagliafico",
-        "visual_subject": "Nicolas Tagliafico",
-        "personas": [
-          "Nicolas Tagliafico"
-        ],
-        "clubes": [
-          "River Plate",
-          "Olympique de Lyon",
-          "Independiente"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires",
-          "Lyon"
-        ]
-      }
-    },
     "2ffa01cdcf93fff1f049d550": {
       "at": 1798508156,
       "provider": "openrouter",
@@ -4992,6 +4970,30 @@
         "competicion": [
           "Mundial 2026",
           "Copa Libertadores 2026"
+        ],
+        "ciudad": []
+      }
+    },
+    "3deb9a432f3256cc2d2651fd": {
+      "at": 1798709094,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Andy Gray exige a Andoni Iraola que mantenga a Alexander Isak",
+        "caption": "Andy Gray le pidió a Andoni Iraola que siga alineando a Alexander Isak tras ocho partidos sin gol en la Premier. El delantero sueco no marcó en la victoria 5-2 de Liverpool ante Aston Villa, sumando la peor sequía de su carrera en Inglaterra. Gray sostuvo que basta un gol para que vuelva a rendir y que el técnico debe confiar en él.",
+        "cover": "No lo saque",
+        "visual_subject": "Andy Gray",
+        "personas": [
+          "Andy Gray",
+          "Andoni Iraola",
+          "Alexander Isak"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
         ],
         "ciudad": []
       }
