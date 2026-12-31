@@ -90,8 +90,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 46,
-      "success": 21,
+      "attempts": 47,
+      "success": 23,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -114,7 +114,9 @@
         3112,
         2901,
         4604,
-        5938
+        5938,
+        3639,
+        5101
       ],
       "quality": [
         100,
@@ -137,10 +139,13 @@
         100,
         100,
         100,
-        100
+        100,
+        85,
+        70
       ],
       "rejections": 25,
-      "last_error": "content_rejected"
+      "last_error": "content_rejected",
+      "checks": 1
     },
     "groq": {
       "attempts": 52,
@@ -297,8 +302,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -332,6 +335,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -437,63 +442,6 @@
     }
   },
   "cache": {
-    "798661ed78d53c3ad7c3dbd4": {
-      "at": 1798550268,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal busca a Amad Diallo",
-        "caption": "Arsenal se interesó en el extremo de Manchester United Amad Diallo para el mercado de pases de enero. Según reportes, el Arsenal busca un delantero y Diallo es una opción posible. Paris Saint-Germain, AC Milan y Atletico Madrid también han hecho contactos para fichar a Diallo.",
-        "cover": "Diallo",
-        "visual_subject": "Amad Diallo",
-        "personas": [
-          "Amad Diallo",
-          "Mikel Arteta",
-          "Morgan Rogers",
-          "Julian Alvarez",
-          "Vinicius Junior",
-          "Sacha Tavolieri",
-          "Luis Enrique",
-          "Luis Campos",
-          "Fabrizio Romano",
-          "Ruben Amorim"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Manchester United",
-          "Paris Saint-Germain",
-          "AC Milan",
-          "Atletico Madrid",
-          "Brighton",
-          "Aston Villa",
-          "Chelsea",
-          "Crystal Palace",
-          "Juventus",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "9e159ae0060ebee4c83ed746": {
-      "at": 1798550269,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca aguarda por refuerzos y define salidas del plantel para 2027",
-        "caption": "El plantel de Boca finaliza sus vacaciones mientras la dirigencia trabaja en el mercado de pases. El club busca cerrar incorporaciones y concretar la salida de jugadores que no serán tenidos en cuenta.",
-        "cover": "Boca 2027",
-        "visual_subject": "Boca Juniors",
-        "personas": [],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Buenos Aires"
-      }
-    },
     "94c9384a17b5e84689c2985a": {
       "at": 1798550531,
       "provider": "groq",
@@ -4991,6 +4939,62 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "c90169d8f4de61d8793b507d": {
+      "at": 1798727058,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Trump impone arancel a Chile",
+        "caption": "El presidente de Estados Unidos, Donald Trump, impuso un arancel del 15% a las importaciones de cobre refinado, lo que golpea directamente a Chile como principal productor mundial del metal rojo. La medida ha sido analizada con inquietud por representantes del oficialismo y la oposición, quienes consideran que se trata de una sanción al país por no apoyar el ataque de Estados Unidos a Cuba.",
+        "cover": "Arancel del 15%",
+        "visual_subject": "Donald Trump",
+        "personas": [
+          "Donald Trump",
+          "Paulina Vodanovic",
+          "María José Hoffmann",
+          "Andrés Ergas"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "fce10644b171b619ae515161": {
+      "at": 1798727067,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid lesionó a Courtois en práctica abierta al público",
+            "cita": "",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "El arquero Thibaut Courtois abandonó la última práctica del año del Real Madrid por una lesión en el tobillo derecho",
+            "cita": "",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "El entrenamiento se realizó con público presente",
+            "cita": "Insólito: Real Madrid abrió la práctica al público",
+            "estado": "ok"
+          },
+          {
+            "dice": "Una de las figuras del equipo se lesionó en el tobillo derecho",
+            "cita": "una de sus figuras terminó lesionada por una lesión en el tobillo derecho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Rodrygo se acerca a volver a las canchas",
+            "cita": "Rodrygo, cada vez más cerca de volver a las canchas",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST afirma que la figura lesionada es Thibaut Courtois, pero la FUENTE no menciona el nombre del jugador lesionado."
       }
     }
   }
