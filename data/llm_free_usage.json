@@ -2,32 +2,68 @@
   "date_utc": "2026-12-31",
   "providers": {
     "gemini": {
-      "attempts": 2,
-      "success": 2,
+      "attempts": 6,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         893,
-        969
+        969,
+        1006
       ],
       "quality": [
         100,
+        100,
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 5,
+      "success": 5,
+      "failures": 0,
+      "latencies_ms": [
+        55868,
+        340422,
+        72842,
+        25879,
+        723652
+      ],
+      "quality": [
+        100,
+        100,
+        85,
+        85,
         100
       ],
       "rejections": 0
     },
-    "openrouter": {
+    "cloudflare": {
       "attempts": 2,
-      "success": 2,
+      "success": 1,
       "failures": 0,
       "latencies_ms": [
-        55868,
-        340422
+        3127
       ],
       "quality": [
-        100,
         100
       ],
-      "rejections": 0
+      "rejections": 1,
+      "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 1,
+      "latencies_ms": [
+        1165
+      ],
+      "quality": [
+        85
+      ],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798677607
     }
   },
   "last_success": "openrouter",
@@ -37,8 +73,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -73,10 +107,12 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798675557
+      "consecutive_errors": 1,
+      "open_until_utc": 1798677607
     },
     "gemini": {
       "recent": [
@@ -84,10 +120,6 @@
         "ok",
         "rej",
         "rej",
-        "ok",
-        "ok",
-        "rej",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -119,15 +151,17 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -165,17 +199,16 @@
         "rej",
         "ok",
         "err",
-        "err"
+        "err",
+        "ok",
+        "rej"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798638559
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
         "ok",
-        "err",
-        "err",
-        "ok",
         "rej",
         "err",
         "rej",
@@ -210,6 +243,9 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -266,149 +302,6 @@
     }
   },
   "cache": {
-    "e866ae3fa1a62e5fb5e7e151": {
-      "at": 1798469727,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Aranda y Flores encabezan ranking mundial de sus puestos",
-        "caption": "Aranda y Flores, los jóvenes de Boca Juniors, encabezan el ranking mundial de sus puestos según el último informe. Debutaron en Primera en 2026, fueron convocados a la Selección Argentina y cerraron el año con tres títulos, lo que respalda su posición de número uno.",
-        "cover": "Ranking mundial",
-        "visual_subject": "Aranda",
-        "personas": [
-          "Aranda",
-          "Flores"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Primera División"
-        ],
-        "ciudad": []
-      }
-    },
-    "7b81be3500735d7b5f58f122": {
-      "at": 1798469848,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          60,
-          55,
-          10,
-          70,
-          65,
-          80,
-          5,
-          30
-        ],
-        "titular": [
-          65,
-          60,
-          10,
-          75,
-          70,
-          80,
-          5,
-          35
-        ]
-      }
-    },
-    "28e2378b070ba239b1388117": {
-      "at": 1798471570,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chacho Coudet pide intensidad en Elche",
-        "caption": "Eduardo Chacho Coudet dirigió su primer entrenamiento en Elche, pidió mayor intensidad a los jugadores. Elche está 19° en la liga española, en zona de descenso. Debutará oficialmente el domingo ante Málaga.",
-        "cover": "Elche",
-        "visual_subject": "Eduardo Chacho Coudet",
-        "personas": [
-          "Eduardo Chacho Coudet",
-          "Facundo Buonanotte",
-          "Federico Redondo",
-          "Kevin Lomónaco",
-          "Matías Dituro",
-          "Ezequiel Ponce",
-          "Abiel Osorio",
-          "Marcelo Gallardo"
-        ],
-        "clubes": [
-          "Elche",
-          "River",
-          "Celta",
-          "Alavés",
-          "Málaga"
-        ],
-        "competicion": [
-          "liga española"
-        ],
-        "ciudad": [
-          "Alicante"
-        ]
-      }
-    },
-    "a9a16bc6c52ab51230f67b37": {
-      "at": 1798471704,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Barros Schelotto dirige su primera práctica en Racing y aguarda refuerzo",
-        "caption": "Guillermo Barros Schelotto dirigió su primera práctica con el plantel de Racing este lunes, según informó Olé Argentina. El club tiene prevista la revisión médica del nuevo fichaje para este martes, que sería su primer refuerzo bajo su mando.",
-        "cover": "Primera práctica",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "649c9da613711cb7ba284238": {
-      "at": 1798473917,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Alonso le pide a Fofana que se disculpe",
-        "caption": "Wesley Fofana fue abucheado por los hinchas de Chelsea después de ingresar en el partido contra Coventry. Xabi Alonso cree que Fofana debe aceptar su responsabilidad y disculparse por sus errores. Sin embargo, un minuto después de ingresar, Fofana cometió otro error que permitió el gol de Ephron Mason-Clark. La solución para Alonso es que Fofana se disculpe, pero para los hinchas, la solución es más simple: no jugarlo.",
-        "cover": "Abucheado",
-        "visual_subject": "Wesley Fofana",
-        "personas": [
-          "Wesley Fofana",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Coventry"
-        ],
-        "competicion": null,
-        "ciudad": null
-      }
-    },
-    "dd04f35f7b82ee97aa847c77": {
-      "at": 1798474068,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Desmienten rumores sobre el supuesto traspaso de Vinícius Júnior a Barcelona",
-        "caption": "La prensa catalana instaló la versión de que Vinícius Júnior habría sido ofrecido al Barcelona, pero la información carece de sustento real. El extremo brasileño mantiene contrato vigente con Real Madrid y no existen negociaciones formales entre los clubes rivales.",
-        "cover": "Desmienten rumores",
-        "visual_subject": "Vinícius Júnior",
-        "personas": [
-          "Vinícius Júnior"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Barcelona"
-        ],
-        "competicion": "La Liga",
-        "ciudad": "Madrid"
-      }
-    },
     "d1ce444a95d5493eb5a0f2e4": {
       "at": 1798476849,
       "provider": "cloudflare",
@@ -4772,6 +4665,164 @@
         "ciudad": [
           "Riad"
         ]
+      }
+    },
+    "f8c0ad3f0727c38205c4e764": {
+      "at": 1798675857,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "River busca refuerzo para 2027",
+        "caption": "Leonardo Ponzio y la dirigencia del Millonario buscan reforzar el plantel de cara a 2027. Días después de conseguir dos títulos en una semana, River se enfoca en el mercado de pases para reforzar su ataque.",
+        "cover": "Mercado de pases",
+        "visual_subject": "Leonardo Ponzio",
+        "personas": [
+          "Leonardo Ponzio"
+        ],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "fc80508607c15f75ae99b2fd": {
+      "at": 1798675863,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Nico Paz rechaza al Real Madrid y deja a Mourinho en shock",
+        "caption": "Nico Paz llamó por Zoom a José Mourinho y le dijo que prefería quedarse en el Como como titular. El mediocampista argumentó que en el plantel madridista hay demasiada competencia y que quiere jugar 38 partidos, ser el número 10 y liderar al Como en la Champions League, según relató Fabrizio Romano. Mourinho quedó desconcertado por la decisión del joven argentino.",
+        "cover": "Rechazo al Madrid",
+        "visual_subject": "Nico Paz",
+        "personas": [
+          "Nico Paz",
+          "José Mourinho"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Como"
+        ],
+        "competicion": [
+          "Champions League"
+        ],
+        "ciudad": []
+      }
+    },
+    "466f421e6d47e2dc78760a74": {
+      "at": 1798675937,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Mateo del Blanco jugó 6 partidos en Francia y Boca lo quiere",
+        "caption": "Mateo del Blanco disputó apenas 6 partidos en Francia y Boca lo quiere como refuerzo para el lateral izquierdo. Rodolfo Arruabarrena y Juan Román Riquelme coincidieron en su nombre a mediados de diciembre, aunque Marcelo Gallardo ya lo había buscado para River y Lionel Scaloni lo tuvo en el radar de la selección. El club francés está dispuesto a negociar una cesión con opción de compra, pero Corinthians también lo pretende por sus inicios en Santa Fe. Boca busca poner fin a 19 años sin la Copa Libertadores y necesita variantes detrás de Lautaro Blanco.",
+        "cover": "Boca lo quiere",
+        "visual_subject": "Mateo del Blanco",
+        "personas": [
+          "Mateo del Blanco",
+          "Rodolfo Arruabarrena",
+          "Juan Román Riquelme",
+          "Marcelo Gallardo",
+          "Lionel Scaloni",
+          "Lautaro Blanco",
+          "Malcom Braida",
+          "Valentín Barco",
+          "Kevin Zenón"
+        ],
+        "clubes": [
+          "Boca",
+          "Unión",
+          "Corinthians",
+          "River",
+          "Chelsea",
+          "Racing de Estrasburgo",
+          "Nacional de Montevideo",
+          "Palmeiras"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Copa Argentina",
+          "Supercopa Argentina",
+          "Supercopa Internacional",
+          "Recopa de Campeones",
+          "Recopa Sudamericana",
+          "Copa Río de la Plata"
+        ],
+        "ciudad": []
+      }
+    },
+    "18171a0ee9714dfd2a2708ac": {
+      "at": 1798675965,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River negocia el préstamo de Retegui, surgido en Boca, por un año",
+        "caption": "River Plate negocia un préstamo por un año con opción de compra por Mateo Retegui, delantero del Al-Qadsiah surgido en las inferiores de Boca Juniors. El jugador de 27 años dio el sí para regresar a Argentina por motivos familiares —su padre, el Chapa Carlos Retegui, padece cáncer— y prefiere hacerlo en el Millonario. La operación la confirmaron los periodistas Germán García Grova, Hernán Castillo y César Luis Merlo, y consiste en una cesión por doce meses con cláusula de compra, aunque el club saudí pagó 62 millones de euros en julio de 2025 y tiene contrato hasta 2028. Retegui llega con 9 goles y 2 asistencias en 13 partidos de la Liga Saudí 2026-27, lo que lo posiciona como uno de los centrodelanteros más efectivos del momento.",
+        "cover": "Préstamo por Retegui",
+        "visual_subject": "Mateo Retegui",
+        "personas": [
+          "Mateo Retegui",
+          "Germán García Grova",
+          "Hernán Castillo",
+          "César Luis Merlo",
+          "Carlos Retegui"
+        ],
+        "clubes": [
+          "River Plate",
+          "Al-Qadsiah",
+          "Boca Juniors",
+          "Tigre"
+        ],
+        "competicion": [
+          "Liga Profesional Saudí",
+          "Mercado de pases"
+        ],
+        "ciudad": [
+          "San Fernando",
+          "Núñez",
+          "Arabia Saudita"
+        ]
+      }
+    },
+    "6b636c194e66a0e2f78fec4d": {
+      "at": 1798675966,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Ezequiel Gonzalez fue presentado por dos clubes españoles al mismo tiempo",
+        "caption": "Ezequiel Gonzalez firmó con el Burgos CF tras quedar libre de Boca, pero también apareció en la presentación del Atlético Onubense. El jugador se sumará a la cuarta categoría en 2027 tras su paso por el ascenso.",
+        "cover": "Ezequiel Gonzalez",
+        "visual_subject": "Ezequiel Gonzalez",
+        "personas": [
+          "Ezequiel Gonzalez"
+        ],
+        "clubes": [
+          "Boca",
+          "Burgos CF",
+          "Atlético Onubense"
+        ],
+        "competicion": "Segunda División",
+        "ciudad": "España"
+      }
+    },
+    "f78e4ce423ab128a6ba55f31": {
+      "at": 1798676690,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Guillermo Barros Schelotto, Racing o La Academia, tomó las riendas",
+        "caption": "Guillermo Barros Schelotto tuvo su primer día como entrenador, según el titular que lo vincula a Racing. El resumen indica que el CT del Mellizo ya tomó las riendas del plantel profesional de La Academia, no de Racing.",
+        "cover": "La Academia",
+        "visual_subject": "Guillermo Barros Schelotto",
+        "personas": [
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing",
+          "La Academia"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
