@@ -2,9 +2,9 @@
   "date_utc": "2026-12-31",
   "providers": {
     "gemini": {
-      "attempts": 12,
-      "success": 7,
-      "failures": 1,
+      "attempts": 15,
+      "success": 8,
+      "failures": 2,
       "latencies_ms": [
         893,
         969,
@@ -12,7 +12,8 @@
         944,
         800,
         921,
-        1121
+        1121,
+        989
       ],
       "quality": [
         100,
@@ -21,15 +22,16 @@
         100,
         100,
         100,
+        100,
         100
       ],
-      "rejections": 4,
-      "last_error": "invalid_output",
+      "rejections": 5,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 7,
-      "success": 6,
+      "attempts": 9,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         55868,
@@ -37,7 +39,8 @@
         72842,
         25879,
         723652,
-        69862
+        69862,
+        70117
       ],
       "quality": [
         100,
@@ -45,9 +48,10 @@
         85,
         85,
         100,
+        100,
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "cloudflare": {
@@ -68,27 +72,27 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 2,
-      "success": 1,
-      "failures": 1,
+      "attempts": 4,
+      "success": 2,
+      "failures": 2,
       "latencies_ms": [
-        1165
+        1165,
+        2093
       ],
       "quality": [
-        85
+        85,
+        100
       ],
       "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1798677607
+      "blocked_until_utc": 1798679599
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -123,18 +127,17 @@
         "ok",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798677607
+      "open_until_utc": 1798679599
     },
     "gemini": {
       "recent": [
-        "ok",
-        "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -171,7 +174,10 @@
         "rej",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -224,8 +230,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -262,6 +266,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej"
       ],
@@ -318,92 +324,6 @@
     }
   },
   "cache": {
-    "5591eca7d9e61053dec04bf7": {
-      "at": 1798481957,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Nicolás Russo apunta contra la Ciudad y pide visitantes en 2027",
-        "caption": "Nicolás Russo, presidente de Lanús, quiere recibir a las hinchadas rivales en La Fortaleza durante 2027 porque el club pierde 65 millones de pesos más 15 millones de concentración cada vez que juega de local sin visitantes. Nicolás Russo apuntó contra los organismos de seguridad de la Ciudad de Buenos Aires y pidió que la AFA obligue a los clubes porteños a mudar sus localías si no hay reciprocidad. Claudio Tapia dijo que retomará las conversaciones con las autoridades porteñas, mientras Lanús cerró noviembre con un superávit superior a 4.037 millones de pesos.",
-        "cover": "Visitantes en 2027",
-        "visual_subject": "Nicolás Russo",
-        "personas": [
-          "Nicolás Russo",
-          "Claudio Tapia",
-          "Cristian Malaspina",
-          "Alberto Lecchi"
-        ],
-        "clubes": [
-          "Lanús",
-          "Banfield",
-          "Talleres",
-          "River",
-          "Boca",
-          "Racing",
-          "Rosario Central",
-          "Argentinos Juniors",
-          "Colegiales",
-          "Almagro",
-          "Temperley",
-          "Nueva Chicago",
-          "Estudiantes",
-          "San Lorenzo",
-          "Huracán"
-        ],
-        "competicion": [
-          "fútbol argentino"
-        ],
-        "ciudad": [
-          "Ciudad de Buenos Aires",
-          "Córdoba"
-        ]
-      }
-    },
-    "6d3b3a4e1a2d71cec497543e": {
-      "at": 1798483534,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Botafogo incorpora a exfinalista de Libertadores de Estudiantes",
-        "caption": "Botafogo cerró la incorporación de un exfinalista de la Libertadores que jugó en Estudiantes. El refuerzo busca ayudar al Fogão a volver a la Serie A tras el descenso.",
-        "cover": "Exfinalista",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Botafogo",
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Serie B",
-          "Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "80a46362d545575f4c761223": {
-      "at": 1798483637,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lanús evalúa futuro de Yoshan Valois tras riesgo en torneo barrial",
-        "caption": "Yoshan Valois, delantero de Lanús, disputó la Copa Videojuegos 2026 en Colombia y estuvo a punto de lesionarse al jugar la final con \"La Timba\". El club, que invirtió 1.300.000 dólares en su pase, ahora analiza los pasos a seguir tras su campeonato y el peligro de haber jugado en una cancha de dimensiones reglamentarias fuera de la pretemporada.",
-        "cover": "Riesgo en Colombia",
-        "visual_subject": "Yoshan Valois",
-        "personas": [
-          "Yoshan Valois"
-        ],
-        "clubes": [
-          "Lanús",
-          "La Timba"
-        ],
-        "competicion": [
-          "Copa Videojuegos 2026"
-        ],
-        "ciudad": [
-          "Cértegui"
-        ]
-      }
-    },
     "ee15d2b7a1d5cd87cbebb855": {
       "at": 1798485841,
       "provider": "groq",
@@ -4831,6 +4751,104 @@
         ],
         "ciudad": [
           "Birmingham"
+        ]
+      }
+    },
+    "7e48fece1187dc5f0fb1df3e": {
+      "at": 1798677918,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Moisés Caicedo duplica y deja a Ipswich sin salida",
+        "caption": "Moisés Caicedo anotó dos goles y Chelsea se impuso 4-0 a Ipswich. El equipo visitante sigue sin entrenador definitivo y el caretaker Sone Aluko afronta la derrota bajo la presión de una vacante que arrastra al club a la zona de descenso.",
+        "cover": "Caicedo doble",
+        "visual_subject": "Moisés Caicedo",
+        "personas": [
+          "Moisés Caicedo",
+          "Sone Aluko",
+          "Xabi Alonso"
+        ],
+        "clubes": [
+          "Chelsea",
+          "Ipswich Town"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Ipswich"
+        ]
+      }
+    },
+    "17c4ad3cb9ed4d28cd00a687": {
+      "at": 1798677919,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mikel Arteta define si convoca a Myles Lewis-Skelly ante Fulham",
+        "caption": "El entrenador de Arsenal aclaró que la ausencia del volante en los últimos partidos fue una decisión táctica y no por una lesión. El equipo busca sumar de a tres en Craven Cottage para mantenerse en la cima de la Premier League.",
+        "cover": "Mikel Arteta",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta",
+          "Myles Lewis-Skelly",
+          "Bukayo Saka",
+          "Kepa Arrizabalaga",
+          "Noni Madueke",
+          "Max Dowman",
+          "Jurrien Timber",
+          "Ezri Konsa",
+          "Piero Hincapie",
+          "Eberechi Eze",
+          "Viktor Gyokeres",
+          "Shea Charles",
+          "Antonee Robinson",
+          "Harrison Reed",
+          "Timothy Castagne",
+          "Oscar Bobb",
+          "Joshua King",
+          "Ryan Sessegnon",
+          "Benjamin Lecomte"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham",
+          "Crystal Palace",
+          "Manchester City",
+          "Everton",
+          "Brighton",
+          "Manchester United",
+          "Bayern Munich"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Londres"
+      }
+    },
+    "ece98852c4b67f10e8cf268d": {
+      "at": 1798677992,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "María Clara Coutinho contradice al comandante por el chaleco salvavidas",
+        "caption": "María Clara Coutinho, esposa del arquero de Santos, dijo que había un solo chaleco salvavidas. La versión contrasta con la del comandante Bruno Arruda, quien afirmó que la embarcación cumplía la normativa y tenía los chalecos correspondientes. Coutinho apuntó contra el conductor Elialdo Paes da Silva, detenido y acusado de homicidio intencional.",
+        "cover": "Un solo chaleco",
+        "visual_subject": "María Clara Coutinho",
+        "personas": [
+          "María Clara Coutinho",
+          "Diógenes Vinícius",
+          "Miguel",
+          "Vilma María da Silva",
+          "Katia Regina Nunes Pereira",
+          "Bruno Arruda",
+          "Elialdo Paes da Silva"
+        ],
+        "clubes": [
+          "Santos"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Buzios",
+          "Cabo Frío"
         ]
       }
     }
