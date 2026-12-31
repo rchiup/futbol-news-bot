@@ -84,8 +84,8 @@
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 26,
-      "success": 10,
+      "attempts": 27,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -97,9 +97,11 @@
         3858,
         3786,
         3946,
-        3505
+        3505,
+        2552
       ],
       "quality": [
+        100,
         100,
         100,
         100,
@@ -115,9 +117,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 30,
+      "attempts": 31,
       "success": 14,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         1165,
         2093,
@@ -151,15 +153,14 @@
         100
       ],
       "rejections": 11,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798683611
+      "last_error": "http_429",
+      "blocked_until_utc": 1798710430
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "rej",
         "err",
@@ -198,10 +199,11 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798710430
     },
     "gemini": {
       "recent": [
@@ -251,7 +253,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -290,6 +291,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -391,28 +393,6 @@
     }
   },
   "cache": {
-    "2ffa01cdcf93fff1f049d550": {
-      "at": 1798508156,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Gastón Benedetti abandona Estudiantes y pasa Botafogo",
-        "caption": "Gastón Benedetti, lateral izquierdo del Estudiantes de La Plata, se traslada al Botafogo. Según La Nación Deportes, el préstamo dura un año con cargo de 150000 euros y opción de compra del 70% de la ficha. A los 25 años, Benedetti tendrá su primera experiencia en el fútbol internacional, reforzando a un club brasileño. Botafogo, que descendió a la Serie B, pierde su categoría esta temporada.",
-        "cover": "Benedetti Botafogo",
-        "visual_subject": "Gastón Benedetti",
-        "personas": [
-          "Gastón Benedetti",
-          "Estudiantes de La Plata",
-          "Botafogo"
-        ],
-        "clubes": [
-          "Estudiantes de La Plata",
-          "Botafogo"
-        ],
-        "competicion": "Serie B",
-        "ciudad": "La Plata"
-      }
-    },
     "fd8f536d430e23241a5669d5": {
       "at": 1798508467,
       "provider": "cloudflare",
@@ -4991,6 +4971,27 @@
         "clubes": [
           "Liverpool",
           "Aston Villa"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "bfae4db19014b95db6e5be8c": {
+      "at": 1798709397,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Man United sigue a Tomori",
+        "caption": "El Manchester United está interesado en el fichaje de Tomori. El mercado de pases de enero está abierto y los clubes de la Premier League pueden hacer movimientos para reforzar sus plantes.",
+        "cover": "Mercado de pases",
+        "visual_subject": "Tomori",
+        "personas": [
+          "Tomori"
+        ],
+        "clubes": [
+          "Manchester United"
         ],
         "competicion": [
           "Premier League"
