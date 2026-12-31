@@ -91,7 +91,7 @@
     },
     "cloudflare": {
       "attempts": 47,
-      "success": 25,
+      "success": 27,
       "failures": 0,
       "latencies_ms": [
         3127,
@@ -118,7 +118,9 @@
         3639,
         5101,
         4165,
-        9411
+        9411,
+        4760,
+        2588
       ],
       "quality": [
         100,
@@ -145,11 +147,13 @@
         85,
         70,
         70,
+        70,
+        70,
         70
       ],
       "rejections": 25,
       "last_error": "content_rejected",
-      "checks": 3
+      "checks": 5
     },
     "groq": {
       "attempts": 57,
@@ -310,8 +314,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -341,6 +343,8 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -450,65 +454,6 @@
     }
   },
   "cache": {
-    "a6ae3eb974c28e2fc64b8748": {
-      "at": 1798553012,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Charalampos Kostoulas, el griego que brilla en la Premier",
-        "caption": "Charalampos Kostoulas, de 19 años, es una de las figuras de Brighton y suma 5 tantos en la Premier League. Lo llaman 'Babistuta' por su potencia y olfato goleador, aunque admira a otro delantero argentino. Tiene un valor de 70 millones de euros y es buscado por grandes de Europa.",
-        "cover": "Babistuta",
-        "visual_subject": "Charalampos Kostoulas",
-        "personas": [
-          "Charalampos Kostoulas",
-          "Gabriel Batistuta"
-        ],
-        "clubes": [
-          "Brighton",
-          "Arsenal",
-          "Manchester City",
-          "Manchester United",
-          "Inter de Milán",
-          "Olympiacos",
-          "River",
-          "Boca",
-          "Fiorentina",
-          "Roma"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Atenas"
-        ]
-      }
-    },
-    "b8b5b0e3a987bc809fe58f05": {
-      "at": 1798553029,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Van der Sar pasa Navidad en El Calafate",
-        "caption": "El arquero neerlandés Edwin van der Sar disfrutó de la Nochebuena en el Cerro Castillo con su familia. Llegó al país para la despedida de Carlos Tevez y decidió recorrer Mendoza y la Patagonia. Publicó fotos en sus redes sociales destacando la bienvenida cálida en Cerro Castillo y la experiencia en familia.",
-        "cover": "Navidad en El Calafate",
-        "visual_subject": "Edwin van der Sar",
-        "personas": [
-          "Edwin van der Sar",
-          "Carlos Tevez",
-          "Annemarie van der Sar",
-          "Joe van der Sar",
-          "Lynn van der Sar"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "El Calafate",
-          "Mendoza"
-        ]
-      }
-    },
     "2b7a89f5019fdd92cde1ed18": {
       "at": 1798553313,
       "provider": "groq",
@@ -5039,6 +4984,73 @@
           {
             "dice": "La lesión ocurrió el jueves",
             "cita": "injured his ankle in training on Thursday",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "595b239a0d74cd62c6dcb803": {
+      "at": 1798730842,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "balance",
+        "afirmaciones": [
+          {
+            "dice": "Boca arrasó en la votación de Olé",
+            "cita": "Boca arrasó en la votación de la redacción",
+            "estado": "ok"
+          },
+          {
+            "dice": "River apenas asomó",
+            "cita": "asomó River",
+            "estado": "ok"
+          },
+          {
+            "dice": "Más de 50 personas votaron los mejores momentos del 2026",
+            "cita": "Más de 50 personas votaron lo más destacado en distintas categorías de este 2026",
+            "estado": "ok"
+          },
+          {
+            "dice": "La redacción destacó a Boca en varias categorías, entre ellas el gol del año",
+            "cita": "el gol del año",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "River quedó relegado a una sola mención",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST afirma que River solo logró una presencia mínima y quedó relegado a una sola mención, lo que no se encuentra en la FUENTE."
+      }
+    },
+    "e38c66066182c1b78c93ed9f": {
+      "at": 1798730847,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Andy Gray exige a Andoni Iraola que mantenga a Alexander Isak",
+            "cita": "Andy Gray believes Iraola should continue to play Isak",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alexander Isak lleva ocho partidos sin gol en la Premier",
+            "cita": "eighth successive Premier League appearance in which Isak had failed to score",
+            "estado": "ok"
+          },
+          {
+            "dice": "Andy Gray sostuvo que basta con un gol para que Isak vuelva a rendir",
+            "cita": "It's only going to take one goal for him to switch again",
+            "estado": "ok"
+          },
+          {
+            "dice": "El técnico debe confiar en Isak",
+            "cita": "I think the coach has to back him",
             "estado": "ok"
           }
         ],
