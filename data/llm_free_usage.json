@@ -133,9 +133,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 50,
-      "success": 22,
-      "failures": 15,
+      "attempts": 52,
+      "success": 23,
+      "failures": 16,
       "latencies_ms": [
         1165,
         2093,
@@ -158,7 +158,8 @@
         910,
         1973,
         1272,
-        661
+        661,
+        1750
       ],
       "quality": [
         85,
@@ -182,14 +183,15 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798725294
+      "blocked_until_utc": 1798727184
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
@@ -197,8 +199,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -232,10 +232,12 @@
         "ok",
         "ok",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798725294
+      "consecutive_errors": 1,
+      "open_until_utc": 1798727184
     },
     "gemini": {
       "recent": [
@@ -425,26 +427,6 @@
     }
   },
   "cache": {
-    "b3d0e4d03d18c1ed48570856": {
-      "at": 1798543825,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cushing debe decidir el puesto de Russo",
-        "caption": "Alessia Russo ha jugado como delantero y como número 10 en el Arsenal. El técnico Nick Cushing debe decidir dónde aprovecha mejor sus habilidades. Russo ha sido utilizado en un rol de mediocampista ofensivo en lugar de ser el referente en el ataque.",
-        "cover": "Russo",
-        "visual_subject": "Alessia Russo",
-        "personas": [
-          "Alessia Russo",
-          "Nick Cushing"
-        ],
-        "clubes": [
-          "Arsenal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "df960bf2622341cf222a2d5a": {
       "at": 1798545217,
       "provider": "cloudflare",
@@ -4965,6 +4947,26 @@
           }
         ],
         "problema": "El POST dice que el panel de la Premier League consideró la caída de Harry Maguire exagerada, pero la fuente dice que el panel es el Key Match Incidents Panel y no menciona a Harry Maguire."
+      }
+    },
+    "18bb3255853b33638cca4dc8": {
+      "at": 1798725331,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca impone embargo a Talleres y complica su mercado de pases",
+        "caption": "El club de la Boca impuso un embargo a Talleres, reactivando la medida tras la suspensión provisional. El bloqueo limita la capacidad del plantel cordobés para negociar fichajes en la próxima feria judicial. Según Olé Argentina, la medida vuelve a estar en vigor mientras se discuten sus alcances en el mercado de pases.",
+        "cover": "Embargo Boca",
+        "visual_subject": "Boca",
+        "personas": [],
+        "clubes": [
+          "Boca",
+          "Talleres"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Córdoba"
+        ]
       }
     }
   }
