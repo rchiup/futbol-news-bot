@@ -32,8 +32,8 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 29,
-      "success": 19,
+      "attempts": 30,
+      "success": 20,
       "failures": 3,
       "latencies_ms": [
         55868,
@@ -54,7 +54,8 @@
         35299,
         46719,
         165088,
-        15062
+        15062,
+        36453
       ],
       "quality": [
         100,
@@ -75,14 +76,15 @@
         100,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 7,
       "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 13,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -103,13 +105,13 @@
         100,
         100
       ],
-      "rejections": 4,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
+      "attempts": 8,
       "success": 2,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1165,
         2093
@@ -118,17 +120,15 @@
         85,
         100
       ],
-      "rejections": 0,
+      "rejections": 1,
       "last_error": "http_429",
-      "blocked_until_utc": 1798681015
+      "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -166,10 +166,12 @@
         "ok",
         "err",
         "err",
+        "err",
+        "rej",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798681015
+      "consecutive_errors": 4,
+      "open_until_utc": 1798683611
     },
     "gemini": {
       "recent": [
@@ -219,8 +221,6 @@
     },
     "cloudflare": {
       "recent": [
-        "err",
-        "rej",
         "rej",
         "rej",
         "err",
@@ -258,7 +258,9 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -267,7 +269,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "err",
         "err",
         "ok",
@@ -304,9 +305,10 @@
         "err",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -359,26 +361,6 @@
     }
   },
   "cache": {
-    "0b26c9138a70b4b5dfbcbddd": {
-      "at": 1798495793,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Marcos Llorente defiende a Julián Álvarez",
-        "caption": "Marcos Llorente calificó a Julián Álvarez como un compañero maravilloso. El mediocampista destacó la calidad humana del delantero argentino y su disponibilidad en el vestuario. Llorente también se refirió a los errores que pudo haber cometido Álvarez en lo deportivo, pero sentenció que las cosas ya están hechas.",
-        "cover": "Defensa de Llorente",
-        "visual_subject": "Marcos Llorente",
-        "personas": [
-          "Marcos Llorente",
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Atlético de Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "806bae5344a6aa371f7a5f56": {
       "at": 1798496138,
       "provider": "openrouter",
@@ -4974,6 +4956,38 @@
         ],
         "competicion": "Premier League",
         "ciudad": ""
+      }
+    },
+    "4f192a5d5547a07e0df542f7": {
+      "at": 1798681734,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Aaron Ramsey agarra Bristol City, 23º y con 11 partidos sin ganar",
+        "caption": "Aaron Ramsey es el nuevo DT de Bristol City, 23º de la Championship. Firmó por tres años y medio y llega de Oxford United. El equipo lleva 11 partidos sin ganar y viene de caer 3-0 ante Stoke. Debutará el viernes en casa ante West Ham.",
+        "cover": "11 sin ganar",
+        "visual_subject": "Aaron Ramsey",
+        "personas": [
+          "Aaron Ramsey",
+          "Michael Skubala",
+          "Charlie Boss",
+          "Chris Gunter",
+          "Will Hutton",
+          "Michael Appleton"
+        ],
+        "clubes": [
+          "Bristol City",
+          "Oxford United",
+          "West Ham",
+          "Stoke",
+          "Arsenal",
+          "Cardiff"
+        ],
+        "competicion": [
+          "Championship",
+          "League One"
+        ],
+        "ciudad": "Bristol"
       }
     }
   }
