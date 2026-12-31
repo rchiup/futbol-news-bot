@@ -160,11 +160,10 @@
       "checks": 7
     },
     "groq": {
-      "attempts": 80,
-      "success": 33,
+      "attempts": 81,
+      "success": 34,
       "failures": 31,
       "latencies_ms": [
-        619,
         949,
         1005,
         1229,
@@ -193,11 +192,11 @@
         1552,
         1252,
         1751,
-        1720
+        1720,
+        937
       ],
       "quality": [
         100,
-        100,
         70,
         100,
         100,
@@ -223,6 +222,7 @@
         100,
         85,
         85,
+        100,
         100,
         100,
         100
@@ -232,11 +232,10 @@
       "blocked_until_utc": 1798746090
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -275,10 +274,11 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798746090
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -468,35 +468,6 @@
     }
   },
   "cache": {
-    "33675559318ddcce93656d54": {
-      "at": 1798559246,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Arsenal negocia a Kenan Yildiz y choca con PSG por €100 m",
-        "caption": "Arsenal abrió conversaciones con los padres de Kenan Yildiz, el delantero de Juventus, para un posible traspaso de €100 m. El club italiano habría quitado la cláusula ‘insolvente’ y ahora también recibe el interés del PSG, que podría lanzar una oferta similar. El director deportivo Andrea Berta debe decidir entre Yildiz y Antonio Nusa, su objetivo principal en la banda izquierda.",
-        "cover": "€100 m",
-        "visual_subject": "Kenan Yildiz",
-        "personas": [
-          "Kenan Yildiz",
-          "Andrea Berta",
-          "Luis Campos",
-          "Antonio Nusa"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Juventus",
-          "Paris Saint-Germain",
-          "RB Leipzig"
-        ],
-        "competicion": [
-          "Premier League",
-          "Serie A",
-          "Ligue 1"
-        ],
-        "ciudad": []
-      }
-    },
     "f48d1335de24ae094434b77a": {
       "at": 1798559247,
       "provider": "groq",
@@ -5129,6 +5100,15 @@
           }
         ],
         "problema": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP"
+      }
+    },
+    "082dca8ff5e99d3b6f0e0a0c": {
+      "at": 1798746092,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fausto Vera deja River porque no usó la opción de compra",
+        "caption": "Fausto Vera anunció su regreso a Atlético Mineiro tras su salida de River. El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión. En su post de despedida agradeció al club gigante y a la hinchada."
       }
     }
   }
