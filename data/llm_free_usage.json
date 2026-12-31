@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 35,
+      "success": 36,
       "failures": 0,
       "latencies_ms": [
-        4417,
         3858,
         3786,
         3946,
@@ -123,7 +122,8 @@
         7648,
         5368,
         12642,
-        3707
+        3707,
+        3159
       ],
       "quality": [
         100,
@@ -131,7 +131,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -143,6 +142,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 13
+      "checks": 14
     },
     "groq": {
       "attempts": 94,
@@ -330,7 +330,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -363,6 +362,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -470,31 +470,6 @@
     }
   },
   "cache": {
-    "da064af772084754cec68a44": {
-      "at": 1798563442,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Julián Álvarez vuelve a estar disponible para el Atlético de Madrid",
-        "caption": "Julián Álvarez se perfila como titular para enfrentar al Rayo Vallecano tras superar una lesión en el pie. El delantero argentino se perdió los últimos tres partidos del año pasado por esta dolencia.",
-        "cover": "Julián Álvarez",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez",
-          "Diego Simeone"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Rayo Vallecano"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": [
-          "Madrid"
-        ]
-      }
-    },
     "4af83c7f67c2358ff3d88f79": {
       "at": 1798564000,
       "provider": "cloudflare",
@@ -5161,6 +5136,37 @@
           }
         ],
         "problema": "El POST cambia el sentido de la noticia, sugiriendo que hay un desacuerdo actual entre River Plate y Botafogo sobre la oferta, cuando en realidad la noticia informa sobre la oferta de River Plate y la situación de Botafogo después de descender a la segunda división."
+      }
+    },
+    "684526d4f7aa8131bedcc6b8": {
+      "at": 1798756334,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Alexis Sánchez termina MLS sin goles y busca volver a Chile",
+            "cita": "Alexis Sánchez deja la MLS sin goles",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alexis Sánchez cerró su etapa en la MLS sin anotar en los cuatro meses que jugó para CF Montréal",
+            "cita": "deja la MLS sin goles después de cuatro meses",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alexis Sánchez llegó a CF Montréal en agosto",
+            "cita": "club al que llegó en agosto",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alexis Sánchez está negociando con un equipo de su país para volver a Chile",
+            "cita": "está negociando con un equipo de su país",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
