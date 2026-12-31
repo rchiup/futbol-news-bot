@@ -2,9 +2,9 @@
   "date_utc": "2026-12-31",
   "providers": {
     "gemini": {
-      "attempts": 18,
+      "attempts": 20,
       "success": 9,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         893,
         969,
@@ -27,13 +27,13 @@
         100,
         100
       ],
-      "rejections": 5,
-      "last_error": "invalid_output",
+      "rejections": 6,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 11,
-      "success": 7,
+      "attempts": 17,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         55868,
@@ -42,7 +42,12 @@
         25879,
         723652,
         69862,
-        70117
+        70117,
+        124180,
+        65849,
+        55793,
+        13154,
+        12112
       ],
       "quality": [
         100,
@@ -51,9 +56,14 @@
         85,
         100,
         100,
+        100,
+        100,
+        100,
+        70,
+        70,
         100
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "cloudflare": {
@@ -92,7 +102,7 @@
       "blocked_until_utc": 1798679599
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -145,8 +155,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "err",
@@ -181,9 +189,11 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "err",
+        "rej"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "cloudflare": {
@@ -235,12 +245,6 @@
     "openrouter": {
       "recent": [
         "rej",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
         "ok",
         "err",
         "rej",
@@ -273,7 +277,13 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -328,122 +338,6 @@
     }
   },
   "cache": {
-    "27ba33b06cbca5ab02472683": {
-      "at": 1798489188,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Quimsa derrota a Olímpico 72-67",
-        "caption": "Quimsa le ganó a Olímpico en el Estadio Vicente Rosales. La Fusión se impuso por 72-67.",
-        "cover": "72-67",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Quimsa",
-          "Olímpico"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": []
-      }
-    },
-    "7cc1bdad17444376e73f7782": {
-      "at": 1798491011,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Al Ahly supera a River y Boca",
-        "caption": "El Al Ahly fue elegido como el Club Histórico de los Aficionados en los Globe Soccer Awards, superando a River y Boca. Fue elegido por los hinchas de todo el mundo, imponiéndose ante 17 equipos. La noticia fue informada por Olé Argentina.",
-        "cover": "Al Ahly",
-        "visual_subject": "Al Ahly",
-        "personas": [],
-        "clubes": [
-          "Al Ahly",
-          "River",
-          "Boca"
-        ],
-        "competicion": [
-          "Globe Soccer Awards"
-        ],
-        "ciudad": []
-      }
-    },
-    "c15dcff55c54a3710a18bba4": {
-      "at": 1798491015,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rodolfo Arruabarrena apunta a un lateral que rivalizará con Lautaro Blanco",
-        "caption": "Rodolfo Arruabarrena tiene en la mira a un lateral izquierdo de 23 años que milita en Racing de Estrasburgo. El jugador prioriza volver a la Argentina y vestir la camiseta xeneiza, lo que generaría una competencia directa con Lautaro Blanco en la banda de Boca.",
-        "cover": "Lateral",
-        "visual_subject": "Rodolfo Arruabarrena",
-        "personas": [
-          "Rodolfo Arruabarrena",
-          "Lautaro Blanco"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Racing de Estrasburgo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "b593ed2e3aaf198d47eb7154": {
-      "at": 1798491016,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Pierre Gasly expone fallas técnicas que frenaron a Alpine en 2026",
-        "caption": "Pierre Gasly reveló que los problemas en el turbocompresor del A526 afectaron el rendimiento de Alpine en los relanzamientos. El equipo terminó sexto en el campeonato, quedando a 27 puntos de Racing Bulls tras una temporada irregular para el compañero de Franco Colapinto.",
-        "cover": "Fallas en Alpine",
-        "visual_subject": "Pierre Gasly",
-        "personas": [
-          "Pierre Gasly",
-          "Franco Colapinto"
-        ],
-        "clubes": [
-          "Alpine",
-          "Racing Bulls",
-          "Red Bull"
-        ],
-        "competicion": "Fórmula 1",
-        "ciudad": "Enstone"
-      }
-    },
-    "ce9aab567a3bb8182342e13f": {
-      "at": 1798491170,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Sergio Rochet se une al Inter Miami",
-        "caption": "Sergio Rochet, arquero uruguayo que estuvo cerca de jugar en River y Boca, se incorporará al Inter Miami de Lionel Messi. El guardameta de 33 años llegará como agente libre y firmará por 18 meses. Rochet jugó dos Mundiales y dejará Internacional de Porto Alegre.",
-        "cover": "Inter Miami",
-        "visual_subject": "Sergio Rochet",
-        "personas": [
-          "Sergio Rochet",
-          "Lionel Messi",
-          "Luis Suárez",
-          "Fernando Muslera",
-          "Marcelo Bielsa"
-        ],
-        "clubes": [
-          "Inter Miami",
-          "River Plate",
-          "Boca Juniors",
-          "Internacional de Porto Alegre"
-        ],
-        "competicion": [
-          "MLS",
-          "Mundial"
-        ],
-        "ciudad": [
-          "Miami",
-          "Porto Alegre"
-        ]
-      }
-    },
     "d19369ddbfbc84d183e194ee": {
       "at": 1798491290,
       "provider": "groq",
@@ -4866,6 +4760,113 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "ef3249cba86143e9fe339da4": {
+      "at": 1798679241,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "talkSPORT BET ofrece 9/1 por Arsenal y £40 en apuestas gratis",
+        "caption": "talkSPORT BET ofrece 9/1 por el triunfo de Arsenal ante Fulham y £40 en apuestas gratis. Arsenal, campeón defensor, busca abrir seis puntos de ventaja sobre un Fulham en zona de descenso en la última fecha de la Premier League.",
+        "cover": "9/1 por Arsenal",
+        "visual_subject": "",
+        "personas": [
+          "Kai Havertz",
+          "Antonee Robinson"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Fulham",
+          "Manchester United",
+          "Sunderland",
+          "Newcastle",
+          "Nottingham Forest",
+          "Crystal Palace",
+          "Bournemouth",
+          "Coventry",
+          "Brentford",
+          "Aston Villa",
+          "Liverpool",
+          "Ipswich",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "8dab6b8f24619c2763d11819": {
+      "at": 1798679342,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "River busca a Mateo Retegui pero su salida es muy complicada",
+        "caption": "Mateo Retegui tiene intenciones de volver al fútbol argentino para estar cerca de su familia. Pese al deseo del delantero, en River ven la operación como una traba millonaria difícil de resolver en el mercado de pases."
+      }
+    },
+    "b5549cdac702582f93096771": {
+      "at": 1798679398,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "dato": [
+          65,
+          70,
+          55,
+          90,
+          70,
+          85,
+          60,
+          65
+        ],
+        "debate": [
+          80,
+          80,
+          65,
+          85,
+          80,
+          85,
+          80,
+          75
+        ],
+        "titular": [
+          85,
+          60,
+          50,
+          95,
+          80,
+          90,
+          40,
+          55
+        ]
+      }
+    },
+    "d308605ac084935a84ffafd6": {
+      "at": 1798679411,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "giro": [
+          58,
+          62,
+          85,
+          85,
+          70,
+          88,
+          78,
+          78
+        ]
+      }
+    },
+    "95c62e3b4f79c59c94a01837": {
+      "at": 1798679457,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Mauricio Pochettino exige refuerzos para Manchester United en enero",
+        "caption": "Mauricio Pochettino aseguró que el plantel de Manchester United necesita incorporaciones pese a cerrar el año con dos victorias consecutivas. El DT advirtió que el equipo todavía requiere caras nuevas en el mercado de pases para consolidar su levantada."
       }
     }
   }
