@@ -158,11 +158,10 @@
       "checks": 6
     },
     "groq": {
-      "attempts": 76,
-      "success": 31,
-      "failures": 29,
+      "attempts": 78,
+      "success": 32,
+      "failures": 30,
       "latencies_ms": [
-        2093,
         1153,
         619,
         949,
@@ -191,13 +190,13 @@
         1293,
         1962,
         1552,
-        1252
+        1252,
+        1751
       ],
       "quality": [
         100,
         100,
         100,
-        100,
         70,
         100,
         100,
@@ -223,11 +222,12 @@
         100,
         85,
         85,
+        100,
         100
       ],
       "rejections": 16,
       "last_error": "http_429",
-      "blocked_until_utc": 1798743517
+      "blocked_until_utc": 1798744293
     }
   },
   "last_success": "groq",
@@ -235,8 +235,6 @@
     "groq": {
       "recent": [
         "err",
-        "rej",
-        "err",
         "ok",
         "ok",
         "err",
@@ -271,12 +269,14 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798743517
+      "open_until_utc": 1798744293
     },
     "gemini": {
       "recent": [
@@ -466,34 +466,6 @@
     }
   },
   "cache": {
-    "65dee4dee2558f2953c03792": {
-      "at": 1798558739,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Manchester United considera fichar a Kieran Trippier",
-        "caption": "Manchester United podría fichar al defensor de Wolves Kieran Trippier en el mercado de pases de enero si no encuentra otras opciones. Trippier es un jugador experimentado que podría cubrir la posición de Diogo Dalot en el lateral derecho. Aunque tiene 36 años y juega en la Championship, su ficha sería barata y de bajo riesgo para el equipo.",
-        "cover": "Fichaje de Trippier",
-        "visual_subject": "Kieran Trippier",
-        "personas": [
-          "Kieran Trippier",
-          "Mauricio Pochettino",
-          "Diogo Dalot"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Wolves",
-          "Tottenham Hotspur",
-          "Newcastle United",
-          "Atletico Madrid"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship"
-        ],
-        "ciudad": []
-      }
-    },
     "5692fdc744e5a1049f76a629": {
       "at": 1798558946,
       "provider": "groq",
@@ -5117,6 +5089,26 @@
         "clubes": [
           "River Plate",
           "Atlético Mineiro"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "b38d4a865a5c79794036f41c": {
+      "at": 1798743584,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Díaz se incorpora a Racing tras charla con Barros Schelotto",
+        "caption": "Enzo Díaz, lateral izquierdo ex San Pablo, firmó con Racing y dijo que le gustó lo que le planteó el técnico Guillermo Barros Schelotto. El nuevo DT de la Academia lo convenció con su proyecto y la idea de ser titular en la banda.",
+        "cover": "Enzo Díaz",
+        "visual_subject": "Enzo Díaz",
+        "personas": [
+          "Enzo Díaz",
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing"
         ],
         "competicion": [],
         "ciudad": []
