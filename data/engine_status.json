@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-31T01:19:24.707346+00:00",
+  "checked_at_utc": "2026-12-31T01:27:25.691751+00:00",
   "local_hour": 22,
-  "community_replies": "no_match",
+  "community_replies": "waiting",
   "statuses": {
     "published": 1166,
-    "draft": 506,
-    "awaiting_ai": 58,
-    "needs_review": 938,
+    "draft": 509,
+    "awaiting_ai": 51,
+    "needs_review": 939,
     "publish_error": 39,
     "duplicate": 246
   },
-  "draft_candidates_scanned": 6,
-  "draft_attempts": 5,
+  "draft_candidates_scanned": 5,
+  "draft_attempts": 4,
   "single_rejections": 0,
   "llm_unavailable": false,
-  "fresh_candidates": 360,
+  "fresh_candidates": 398,
   "queued_new": 0,
-  "ai_generated": 5,
+  "ai_generated": 3,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 0,
@@ -38,7 +38,7 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-12-31",
-    "last_success": "openrouter",
+    "last_success": "cloudflare",
     "providers": {
       "gemini": {
         "attempts": 20,
@@ -53,26 +53,26 @@
         "demoted": false
       },
       "openrouter": {
-        "attempts": 25,
-        "success": 18,
-        "failures": 1,
-        "avg_latency_ms": 113854,
-        "avg_readability": 95.0,
-        "rejections": 6,
+        "attempts": 29,
+        "success": 19,
+        "failures": 3,
+        "avg_latency_ms": 108655,
+        "avg_readability": 93.7,
+        "rejections": 7,
         "last_error": "invalid_output",
-        "recent_availability": 0.85,
+        "recent_availability": 0.79,
         "circuit_open": false,
         "demoted": false
       },
       "cloudflare": {
-        "attempts": 8,
-        "success": 5,
+        "attempts": 11,
+        "success": 7,
         "failures": 0,
-        "avg_latency_ms": 3991,
+        "avg_latency_ms": 4033,
         "avg_readability": 100.0,
-        "rejections": 3,
+        "rejections": 4,
         "last_error": "content_rejected",
-        "recent_availability": 0.67,
+        "recent_availability": 0.78,
         "circuit_open": false,
         "demoted": false
       },
@@ -85,7 +85,7 @@
         "rejections": 0,
         "last_error": "http_429",
         "recent_availability": 0.31,
-        "circuit_open": true,
+        "circuit_open": false,
         "demoted": false
       },
       "nvidia": {

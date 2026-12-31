@@ -32,9 +32,9 @@
       "blocked_until_utc": 0
     },
     "openrouter": {
-      "attempts": 25,
-      "success": 18,
-      "failures": 1,
+      "attempts": 29,
+      "success": 19,
+      "failures": 3,
       "latencies_ms": [
         55868,
         340422,
@@ -53,7 +53,8 @@
         9739,
         35299,
         46719,
-        165088
+        165088,
+        15062
       ],
       "quality": [
         100,
@@ -73,31 +74,36 @@
         100,
         100,
         100,
-        100
+        100,
+        70
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "invalid_output",
       "blocked_until_utc": 0
     },
     "cloudflare": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 11,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         3127,
         2848,
         3771,
         5232,
-        4977
+        4977,
+        4417,
+        3858
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -117,7 +123,7 @@
       "blocked_until_utc": 1798681015
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -214,9 +220,6 @@
     "cloudflare": {
       "recent": [
         "err",
-        "err",
-        "err",
-        "err",
         "rej",
         "rej",
         "rej",
@@ -250,6 +253,9 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "rej",
+        "ok",
         "ok",
         "rej",
         "ok"
@@ -261,10 +267,6 @@
       "recent": [
         "rej",
         "rej",
-        "ok",
-        "rej",
-        "rej",
-        "rej",
         "rej",
         "err",
         "err",
@@ -298,9 +300,13 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "err",
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -353,61 +359,6 @@
     }
   },
   "cache": {
-    "d5e3c786d9e49ce7b995a012": {
-      "at": 1798494895,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Djokovic eliminó a Zverev para ir por el millonario premio",
-        "caption": "Djokovic derrotó a Zverev para ir por el millonario premio en Arabia Saudita. El número 27 del mundo venció a Carlitos en el otro lado de la llave.",
-        "cover": "Djokovic derrotó",
-        "visual_subject": "Djokovic",
-        "personas": [
-          "Djokovic",
-          "Zverev",
-          "Musetti",
-          "Alcaraz",
-          "Carlitos",
-          "Nole"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Six Kings Slam"
-        ],
-        "ciudad": []
-      }
-    },
-    "b2281b5f347f2a09f7622fd2": {
-      "at": 1798495039,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Candela Francisco fue 15ª con 7,5 puntos en el Mundial de rápidas",
-        "caption": "Candela Francisco, ajedrecista argentina, finalizó 15ª con 7,5 puntos tras 11 rondas en el Mundial de rápidas de Estambul. Mejoró ampliamente su actuación de 2025 y este martes arranca en el Mundial de Blitz.",
-        "cover": "7,5 puntos",
-        "visual_subject": "Candela Francisco",
-        "personas": [
-          "Candela Francisco"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Mundial de rápidas de Estambul",
-          "Mundial de Blitz"
-        ],
-        "ciudad": [
-          "Estambul"
-        ]
-      }
-    },
-    "43599c2ded542c4d7e36cc02": {
-      "at": 1798495140,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Boca Juniors avanza en el fichaje de Mateo Del Blanco",
-        "caption": "Boca Juniors avanzó en las negociaciones para incorporar al lateral izquierdo Mateo Del Blanco. El periodista Fabrizio Romano confirmó que las conversaciones están en marcha y que el regreso del defensor al fútbol argentino está cada vez más cerca, dentro del plan de Arruabarrena y Riquelme para reforzar la defensa de cara a la Copa Libertadores 2027."
-      }
-    },
     "0b26c9138a70b4b5dfbcbddd": {
       "at": 1798495793,
       "provider": "cloudflare",
@@ -4932,6 +4883,97 @@
         ],
         "competicion": "Premier League",
         "ciudad": "London"
+      }
+    },
+    "cc9b138e2e26453ebf75191c": {
+      "at": 1798680530,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Liverpool finaliza traspaso de Djylian N'Guessan",
+        "caption": "Djylian N'Guessan, delantero de 18 años, llegará a Liverpool el 5 de enero. El equipo cortará su préstamo en Brest para que se una al plantel y pueda desarrollarse en Merseyside. N'Guessan había sido cedido a préstamo por £4m en enero pasado.",
+        "cover": "Djylian N'Guessan",
+        "visual_subject": "Djylian N'Guessan",
+        "personas": [
+          "Djylian N'Guessan",
+          "Alexander Isak",
+          "Hugo Ekitike",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Brest",
+          "Saint-Étienne",
+          "Newcastle"
+        ],
+        "competicion": [
+          "Ligue 1",
+          "Premier League",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Merseyside"
+        ]
+      }
+    },
+    "596dadc22e1aefdb33878341": {
+      "at": 1798680595,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Real Madrid rechaza vender a Rudiger al United: charlas sorpresivas sin éxito",
+        "caption": "Real Madrid rechazó vender a Antonio Rudiger a Manchester United tras charlas sorpresivas, según Fabrizio Romano. El United buscaba un central con rodaje en la Premier y preguntó por el ex Chelsea, pero el club blanco no tiene intención de dejarlo salir, igual que con Éder Militao. Romano agregó que Mourinho lo considera fundamental dentro y fuera de la cancha.",
+        "cover": "Real Madrid rechaza",
+        "visual_subject": "Antonio Rudiger",
+        "personas": [
+          "Fabrizio Romano",
+          "Antonio Rudiger",
+          "Mauricio Pochettino",
+          "Éder Militao",
+          "Mourinho",
+          "Nico Schlotterbeck",
+          "Fikayo Tomori",
+          "Calvin Bassey",
+          "Joachim Andersen",
+          "Nathan Collins",
+          "Jarrad Branthwaite"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Manchester United",
+          "Chelsea",
+          "Fulham",
+          "Brentford",
+          "Everton",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "19ae617f153da848750e7e96": {
+      "at": 1798681199,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Rashford lidera victoria de Manchester United",
+        "caption": "Marcus Rashford anotó en menos de dos minutos y dio una asistencia a Bruno Fernandes en el minuto 67. El equipo de Mauricio Pochettino se alejó cuatro puntos de la zona de descenso y subió al 15º lugar en la tabla. La victoria fue la segunda consecutiva para Manchester United, que había estado en el último lugar de la tabla solo una semana atrás.",
+        "cover": "2-0",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Bruno Fernandes",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Sunderland"
+        ],
+        "competicion": "Premier League",
+        "ciudad": ""
       }
     }
   }
