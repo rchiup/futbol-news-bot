@@ -148,9 +148,9 @@
       "checks": 1
     },
     "groq": {
-      "attempts": 52,
-      "success": 23,
-      "failures": 16,
+      "attempts": 54,
+      "success": 24,
+      "failures": 17,
       "latencies_ms": [
         1165,
         2093,
@@ -174,7 +174,8 @@
         1973,
         1272,
         661,
-        1750
+        1750,
+        1598
       ],
       "quality": [
         85,
@@ -199,21 +200,20 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 13,
       "last_error": "http_429",
-      "blocked_until_utc": 1798727184
+      "blocked_until_utc": 1798727674
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -247,12 +247,14 @@
         "ok",
         "ok",
         "err",
+        "err",
+        "ok",
         "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798727184
+      "open_until_utc": 1798727674
     },
     "gemini": {
       "recent": [
@@ -442,15 +444,6 @@
     }
   },
   "cache": {
-    "94c9384a17b5e84689c2985a": {
-      "at": 1798550531,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG elimina a Barcelona en LaLiga FC Futures",
-        "caption": "El equipo parisino se impuso 2-1 en cuartos de final, pero el triunfo quedó opacado por burlas y gestos posteriores contra los del Culé. Los del PSG acusaron provocaciones durante el partido."
-      }
-    },
     "390f2eba2c682f86fbba169c": {
       "at": 1798552102,
       "provider": "cloudflare",
@@ -4995,6 +4988,32 @@
           }
         ],
         "problema": "El POST afirma que la figura lesionada es Thibaut Courtois, pero la FUENTE no menciona el nombre del jugador lesionado."
+      }
+    },
+    "1018fe3a4edc72edf864dca1": {
+      "at": 1798727271,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Manchester United acelera la carrera por Mohamed Sylla frente a PSG",
+        "caption": "Manchester United intensificó sus gestiones para fichar al defensa central de 17 años del Paris FC, Mohamed Sylla, mientras el PSG también muestra interés, según informes. El joven, titular de la selección sub‑17 de Francia y destacado por su velocidad y buen pase, es visto como una pieza clave para la renovación defensiva del club inglés en el próximo mercado de pases.",
+        "cover": "Sylla",
+        "visual_subject": "Mohamed Sylla",
+        "personas": [
+          "Mohamed Sylla"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Paris FC",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Manchester",
+          "París"
+        ]
       }
     }
   }

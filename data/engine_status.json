@@ -1,11 +1,11 @@
 {
-  "checked_at_utc": "2026-12-31T14:26:00.034127+00:00",
+  "checked_at_utc": "2026-12-31T14:27:37.094470+00:00",
   "local_hour": 11,
   "community_replies": "waiting",
   "statuses": {
     "published": 1174,
-    "draft": 514,
-    "awaiting_ai": 31,
+    "draft": 515,
+    "awaiting_ai": 30,
     "needs_review": 948,
     "publish_error": 39,
     "duplicate": 252
@@ -13,10 +13,10 @@
   "draft_candidates_scanned": 1,
   "draft_attempts": 1,
   "single_rejections": 0,
-  "llm_unavailable": true,
+  "llm_unavailable": false,
   "fresh_candidates": 304,
-  "queued_new": 1,
-  "ai_generated": 0,
+  "queued_new": 0,
+  "ai_generated": 1,
   "preview_images": 5,
   "published": 0,
   "duplicates_suppressed": 0,
@@ -38,7 +38,7 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2026-12-31",
-    "last_success": "cloudflare",
+    "last_success": "groq",
     "providers": {
       "gemini": {
         "attempts": 20,
@@ -77,15 +77,15 @@
         "demoted": false
       },
       "groq": {
-        "attempts": 52,
-        "success": 23,
-        "failures": 16,
-        "avg_latency_ms": 1279,
-        "avg_readability": 93.5,
+        "attempts": 54,
+        "success": 24,
+        "failures": 17,
+        "avg_latency_ms": 1292,
+        "avg_readability": 93.1,
         "rejections": 13,
         "last_error": "http_429",
-        "recent_availability": 0.62,
-        "circuit_open": false,
+        "recent_availability": 0.59,
+        "circuit_open": true,
         "demoted": false
       },
       "nvidia": {
