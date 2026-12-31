@@ -113,8 +113,8 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 27,
-      "success": 12,
+      "attempts": 28,
+      "success": 13,
       "failures": 5,
       "latencies_ms": [
         1165,
@@ -128,7 +128,8 @@
         1767,
         1019,
         1286,
-        2037
+        2037,
+        1256
       ],
       "quality": [
         85,
@@ -142,18 +143,18 @@
         85,
         70,
         70,
-        100
+        100,
+        85
       ],
       "rejections": 10,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798683611
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "err",
         "rej",
         "err",
@@ -192,7 +193,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -385,40 +387,6 @@
     }
   },
   "cache": {
-    "717bcf0618a9d7eed5c8172c": {
-      "at": 1798505240,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Manchester City no juega en el Championship ni en el basquet",
-        "caption": "Manchester City juega Everton en la Premier League a las 17:00. La agenda del martes muestra Wrexham vs. Blackburn Rovers en el Championship y San Martín de Corrientes vs. Regatas de Corrientes en el basquet.",
-        "cover": "Manchester City",
-        "visual_subject": "Manchester City",
-        "personas": [],
-        "clubes": [
-          "Manchester City",
-          "Tottenham",
-          "Brighton",
-          "Everton",
-          "Wrexham",
-          "Blackburn Rovers",
-          "Southampton",
-          "West Ham",
-          "Benfica",
-          "Sporting de Lisboa",
-          "San Martín de Corrientes",
-          "Regatas de Corrientes"
-        ],
-        "competicion": [
-          "Premier League",
-          "Championship",
-          "Liga de Portugal",
-          "Mundial 2026",
-          "Liga Nacional de basquet"
-        ],
-        "ciudad": []
-      }
-    },
     "358024bec91c5325b568e9a6": {
       "at": 1798505355,
       "provider": "cloudflare",
@@ -5001,6 +4969,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "4ebe0823cfa686c277b7c4b3": {
+      "at": 1798708343,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Federico Chiesa elige a la Roma pese a elogios de Iraola",
+        "caption": "Según informa el Corriere Dello Sport, Chiesa ha señalado a la Roma como su destino preferido para el mercado de enero. El italiano recibió el reconocimiento de Andoni Iraola tras anotar en la victoria 5-2 de Liverpool sobre Aston Villa, donde sólo sumó 31 minutos en tres pases. El posible traspaso dependerá de que Liverpool cubra su salario de 6 millones de euros al año.",
+        "cover": "Roma",
+        "visual_subject": "Federico Chiesa",
+        "personas": [
+          "Federico Chiesa",
+          "Andoni Iraola"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Roma"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool"
+        ]
       }
     }
   }
