@@ -91,10 +91,9 @@
     },
     "cloudflare": {
       "attempts": 50,
-      "success": 32,
+      "success": 33,
       "failures": 0,
       "latencies_ms": [
-        3771,
         5232,
         4977,
         4417,
@@ -123,7 +122,8 @@
         4668,
         3331,
         4752,
-        7648
+        7648,
+        5368
       ],
       "quality": [
         100,
@@ -134,7 +134,6 @@
         100,
         100,
         100,
-        100,
         85,
         100,
         100,
@@ -146,6 +145,7 @@
         100,
         100,
         85,
+        70,
         70,
         70,
         70,
@@ -159,7 +159,7 @@
       ],
       "rejections": 28,
       "last_error": "content_rejected",
-      "checks": 10
+      "checks": 11
     },
     "groq": {
       "attempts": 87,
@@ -234,7 +234,7 @@
       "blocked_until_utc": 1798750549
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -330,7 +330,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -366,6 +365,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -470,37 +470,6 @@
     }
   },
   "cache": {
-    "68ed045f32617a15f4ecadfd": {
-      "at": 1798561515,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Arteta dice que Arsenal debe usar a Max Dowman, de 16 años",
-        "caption": "Max Dowman, de 16 años, es el jugador más joven en iniciar un partido de Premier League y Arteta dice que Arsenal debe usarlo. El entrenador lo defendió aunque el equipo ganó solo dos de sus últimos nueve partidos y Bukayo Saka está lesionado. Dowman suma 11 apariciones en la temporada y cumple 17 años. Arteta afirmó que tiene un talento especial y que el equipo lo necesita.",
-        "cover": "Max Dowman, 16 años",
-        "visual_subject": "Max Dowman",
-        "personas": [
-          "Mikel Arteta",
-          "Max Dowman",
-          "Bukayo Saka",
-          "Noni Madueke"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Crystal Palace",
-          "Fulham",
-          "Ipswich",
-          "Fleetwood",
-          "Manchester City",
-          "Brighton"
-        ],
-        "competicion": [
-          "Premier League",
-          "EFL Cup"
-        ],
-        "ciudad": []
-      }
-    },
     "7e3ed5b85efa19dc40fc651b": {
       "at": 1798562046,
       "provider": "cloudflare",
@@ -5138,6 +5107,42 @@
           "futsal femenino"
         ],
         "ciudad": []
+      }
+    },
+    "c314f69455eab795fb56041f": {
+      "at": 1798750479,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Ángel Romero se despide de Boca",
+            "cita": "El jugador que se despidió de Boca",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ángel Romero agradece a la hinchada",
+            "cita": "agradeciendo por el sueño cumplido",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ángel Romero anunció su salida de Boca Juniors tras finalizar su contrato",
+            "cita": "se terminó su contrato y seguirá su carrera lejos del club",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ángel Romero continuará su carrera en otro club",
+            "cita": "seguirá su carrera lejos del club",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ángel Romero no reveló el destino de su carrera",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega que Ángel Romero no reveló el destino de su carrera, lo que no se menciona en la FUENTE."
       }
     }
   }
