@@ -124,11 +124,10 @@
       "blocked_until_utc": 1798826865
     },
     "groq": {
-      "attempts": 53,
-      "success": 30,
+      "attempts": 54,
+      "success": 31,
       "failures": 7,
       "latencies_ms": [
-        1152,
         616,
         1221,
         1066,
@@ -157,13 +156,13 @@
         621,
         1840,
         827,
-        557
+        557,
+        1533
       ],
       "quality": [
         100,
         100,
         100,
-        100,
         70,
         70,
         100,
@@ -188,6 +187,7 @@
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -216,11 +216,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
         "ok",
         "err",
         "ok",
@@ -258,6 +257,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -454,47 +454,6 @@
     }
   },
   "cache": {
-    "bdee83877be88f67b48b5b2a": {
-      "at": 1798635625,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bruno Fernandes puede empatar un récord en la Premier League",
-        "caption": "Bruno Fernandes recibió su cuarta amarilla en la victoria sobre Nottingham Forest y una nueva tarjeta amarilla lo dejaría suspendido un partido. Manchester United enfrenta a Sunderland en Old Trafford el 30 de diciembre. Fernandes busca igualar un récord de la Premier League.",
-        "cover": "Premier League",
-        "visual_subject": "Bruno Fernandes",
-        "personas": [
-          "Bruno Fernandes",
-          "Lisandro Martinez",
-          "Matthijs de Ligt",
-          "Patrick Dorgu",
-          "Mason Mount",
-          "Matheus Cunha",
-          "Joshua Zirkzee",
-          "Leny Yoro",
-          "Carlos Baleba",
-          "Benjamin Sesko",
-          "Manuel Ugarte",
-          "Nilson Angulo",
-          "Wilson Isidor",
-          "Dan Ballard",
-          "Enzo Le Fee",
-          "Chris Rigg"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Sunderland",
-          "Nottingham Forest",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
     "8af35f7f255e05a1de7aefc4": {
       "at": 1798636755,
       "provider": "cloudflare",
@@ -5217,6 +5176,28 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "ebba376892ad314dbf0fbc02": {
+      "at": 1798825298,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arthur Sales (Mamelodi Sundowns) fallece tras grave traumatismo",
+        "caption": "Arthur Sales, delantero de 24 años del Mamelodi Sundowns, falleció tras sufrir un fuerte traumatismo de cráneo. El jugador estaba internado desde el 19 de diciembre, días después de disputar la final intercontinental contra el PSG.",
+        "cover": "Fallece Sales",
+        "visual_subject": "Arthur Sales",
+        "personas": [
+          "Arthur Sales"
+        ],
+        "clubes": [
+          "Mamelodi Sundowns",
+          "PSG"
+        ],
+        "competicion": [
+          "Intercontinental"
+        ],
+        "ciudad": []
       }
     }
   }
