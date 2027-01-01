@@ -88,8 +88,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 17,
-      "success": 11,
+      "attempts": 18,
+      "success": 12,
       "failures": 4,
       "latencies_ms": [
         1152,
@@ -102,7 +102,8 @@
         735,
         1353,
         615,
-        1319
+        1319,
+        2381
       ],
       "quality": [
         100,
@@ -114,6 +115,7 @@
         100,
         100,
         70,
+        100,
         100,
         100
       ],
@@ -146,7 +148,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -185,6 +186,7 @@
         "rej",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -380,27 +382,6 @@
     }
   },
   "cache": {
-    "ea4b8c0c0ae7ad19c4d47ca0": {
-      "at": 1798591334,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Phil Parkinson afirma que Wrexham trabaja en fichajes de enero",
-        "caption": "Phil Parkinson, DT de Wrexham, confirmó que el club está trabajando intensamente en el mercado de pases de enero. La dirección busca reforzar el plantel tras ver sus esperanzas de ascenso a la Premier League tambalearse.",
-        "cover": "Fichajes enero",
-        "visual_subject": "Phil Parkinson",
-        "personas": [
-          "Phil Parkinson"
-        ],
-        "clubes": [
-          "Wrexham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "eb65e4f0d81535659e7f2372": {
       "at": 1798591609,
       "provider": "gemini",
@@ -4998,6 +4979,35 @@
           "Recopa Sudamericana"
         ],
         "ciudad": []
+      }
+    },
+    "8214b21001d7e7af4d0f49a0": {
+      "at": 1798779229,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lionel Messi celebra su último Mundial y despide la Albiceleste",
+        "caption": "Lionel Messi levantó la Copa del Mundo 2026 en el MetLife Stadium, despidiéndose a los 39 años. El astro dedicó sus tres goles del debut contra Argelia a su padre y emocionó a hinchas de México, Bangladesh y Estados Unidos que viajaron para verlo. Tras la victoria, la afición argentina lo ovacionó mientras la selección de España celebraba su propio título.",
+        "cover": "Último Mundial",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi",
+          "Lionel Scaloni",
+          "Rodri"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Argentina"
+        ],
+        "competicion": [
+          "Mundial 2026"
+        ],
+        "ciudad": [
+          "Nueva Jersey",
+          "Kansas City",
+          "Dallas",
+          "Chicago"
+        ]
       }
     }
   }
