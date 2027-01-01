@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 30,
-      "success": 26,
+      "attempts": 31,
+      "success": 27,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -31,7 +31,8 @@
         2359,
         5495,
         4042,
-        3086
+        3086,
+        4306
       ],
       "quality": [
         100,
@@ -59,7 +60,8 @@
         70,
         70,
         70,
-        100
+        100,
+        85
       ],
       "rejections": 15,
       "last_error": "content_rejected",
@@ -96,9 +98,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 22,
+      "attempts": 23,
       "success": 6,
-      "failures": 12,
+      "failures": 13,
       "latencies_ms": [
         21765,
         21723,
@@ -117,10 +119,10 @@
       ],
       "rejections": 4,
       "last_error": "http_429",
-      "blocked_until_utc": 1798822284
+      "blocked_until_utc": 1798826865
     },
     "groq": {
-      "attempts": 49,
+      "attempts": 50,
       "success": 28,
       "failures": 6,
       "latencies_ms": [
@@ -183,8 +185,8 @@
         100,
         85
       ],
-      "rejections": 15,
-      "last_error": "http_429",
+      "rejections": 16,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798822831
     },
     "nvidia": {
@@ -214,7 +216,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -251,7 +252,8 @@
         "rej",
         "rej",
         "rej",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 1798822831
@@ -304,7 +306,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -343,14 +344,14 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "err",
@@ -385,14 +386,15 @@
         "err",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798822284
+      "consecutive_errors": 6,
+      "open_until_utc": 1798826865
     },
     "nvidia": {
       "recent": [
@@ -446,39 +448,6 @@
     }
   },
   "cache": {
-    "852691106f32bbd309ed81f3": {
-      "at": 1798635073,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Arsenal ofrece 20 millones por Breno Sales",
-        "caption": "Arsenal ha recibido una respuesta inmediata después de presentar una oferta de 20 millones de euros, incluyendo bonos, por el defensor brasileño Breno Sales, considerado el próximo Gabriel Magalhaes. El club Vasco da Gama había rechazado ofertas anteriores de 10 y 15 millones de euros. Sin embargo, ahora han decidido no dejar que Sales se vaya, ya que buscan darle minutos en el primer equipo para mejorar su desarrollo.",
-        "cover": "20 millones",
-        "visual_subject": "Breno Sales",
-        "personas": [
-          "Breno Sales",
-          "Gabriel Magalhaes",
-          "Mikel Arteta",
-          "Fabrizio Romano",
-          "Fabio Azevedo"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Vasco da Gama",
-          "Paris St-Germain",
-          "Granada",
-          "Leicester",
-          "Manchester United",
-          "Aston Villa",
-          "Tottenham"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "80c5412828fcab47b692b904": {
       "at": 1798635077,
       "provider": "cloudflare",
@@ -5225,6 +5194,29 @@
         "clubes": [],
         "competicion": [
           "Copa Libertadores"
+        ],
+        "ciudad": []
+      }
+    },
+    "6ac8d7615ddd21133b414d3c": {
+      "at": 1798823030,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Harry Kane podría regresar antes de lo esperado",
+        "caption": "Harry Kane sufrió una lesión en el tobillo en noviembre y se pensaba que estaría fuera por varios meses. Sin embargo, según Uli Hoeness, miembro de la junta supervisora de Bayern Munich, Kane podría regresar antes de lo esperado. Hoeness destacó que Kane es un ejemplo de profesionalismo y que ha pagado con creces el récord de transferencia de 100 millones de libras. Bayern Munich se encuentra en cuarto lugar en la Bundesliga y está considerando refuerzos ofensivos para reemplazar a Kane durante su ausencia.",
+        "cover": "Regreso anticipado",
+        "visual_subject": "Harry Kane",
+        "personas": [
+          "Harry Kane",
+          "Uli Hoeness"
+        ],
+        "clubes": [
+          "Bayern Munich",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [
+          "Bundesliga"
         ],
         "ciudad": []
       }
