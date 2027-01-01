@@ -3,7 +3,7 @@
   "providers": {
     "cloudflare": {
       "attempts": 33,
-      "success": 27,
+      "success": 28,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -32,7 +32,8 @@
         5495,
         4042,
         3086,
-        4306
+        4306,
+        2844
       ],
       "quality": [
         100,
@@ -61,11 +62,12 @@
         70,
         70,
         100,
-        85
+        85,
+        70
       ],
       "rejections": 17,
       "last_error": "content_rejected",
-      "checks": 17,
+      "checks": 18,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -122,8 +124,8 @@
       "blocked_until_utc": 1798826865
     },
     "groq": {
-      "attempts": 52,
-      "success": 29,
+      "attempts": 53,
+      "success": 30,
       "failures": 7,
       "latencies_ms": [
         1152,
@@ -154,7 +156,8 @@
         1459,
         621,
         1840,
-        827
+        827,
+        557
       ],
       "quality": [
         100,
@@ -185,6 +188,7 @@
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 16,
@@ -212,12 +216,11 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "err",
         "ok",
@@ -255,6 +258,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -309,7 +313,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "err",
         "err",
@@ -347,7 +350,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -450,49 +454,6 @@
     }
   },
   "cache": {
-    "3c0bc3b9742c25f29a291a74": {
-      "at": 1798635081,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Unai Emery dice que Liverpool es favorito al título",
-        "caption": "Unai Emery, DT de Aston Villa, considera que Liverpool es un favorito para ganar el título de la Premier League. A pesar de que los Reds no son consistentes, Emery los ve como candidatos para el trofeo. Aston Villa y Liverpool se enfrentarán el miércoles en Villa Park, con los Villans invictos en 13 partidos en la liga.",
-        "cover": "Favorito al título",
-        "visual_subject": "Unai Emery",
-        "personas": [
-          "Unai Emery"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "4bb79ba60d4dacb97e737101": {
-      "at": 1798635099,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Cooper Flagg anota triple doble con 39 puntos",
-        "caption": "Cooper Flagg lesionó su brazo derecho, pero lo usó para realizar un triple doble de 39 puntos en la victoria de los Mavericks. El entrenador de los Heat, Erik Spoelstra, elogió a Flagg después del partido.",
-        "cover": "39 puntos",
-        "visual_subject": "Cooper Flagg",
-        "personas": [
-          "Cooper Flagg",
-          "Erik Spoelstra"
-        ],
-        "clubes": [
-          "Mavericks",
-          "Heat"
-        ],
-        "competicion": "NBA",
-        "ciudad": ""
-      }
-    },
     "bdee83877be88f67b48b5b2a": {
       "at": 1798635625,
       "provider": "cloudflare",
@@ -5211,6 +5172,51 @@
         "ciudad": [
           "Rosario"
         ]
+      }
+    },
+    "316356afe203446654d78a4d": {
+      "at": 1798824370,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Conmebol define sorteo de Copa Libertadores 2027",
+        "caption": "La Conmebol definió el calendario de la Copa Libertadores 2027 con 47 equipos confirmados y siete argentinos en carrera. El sorteo y los bombos ya están definidos, con algunos cambios clave en el reglamento para la nueva edición."
+      }
+    },
+    "e36341e76a55e25ada908ee8": {
+      "at": 1798824373,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "La Conmebol define el sorteo de la Copa Libertadores 2027",
+            "cita": "Conmebol definió el calendario del certamen",
+            "estado": "ok"
+          },
+          {
+            "dice": "Hay 47 equipos confirmados",
+            "cita": "47 equipos confirmados",
+            "estado": "ok"
+          },
+          {
+            "dice": "Hay siete argentinos en carrera",
+            "cita": "siete argentinos en carrera",
+            "estado": "ok"
+          },
+          {
+            "dice": "El sorteo y los bombos ya están definidos",
+            "cita": "el sorteo, los bombos",
+            "estado": "ok"
+          },
+          {
+            "dice": "Hay algunos cambios clave en el reglamento para la nueva edición",
+            "cita": "algunos cambios clave en el reglamento para la nueva edición",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
