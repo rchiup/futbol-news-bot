@@ -116,8 +116,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 39,
-      "success": 24,
+      "attempts": 40,
+      "success": 25,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -143,7 +143,8 @@
         2058,
         1733,
         1852,
-        1616
+        1616,
+        1879
       ],
       "quality": [
         100,
@@ -169,7 +170,8 @@
         85,
         85,
         85,
-        85
+        85,
+        100
       ],
       "rejections": 10,
       "last_error": "content_rejected",
@@ -196,11 +198,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "ok",
         "err",
@@ -239,7 +240,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -434,15 +436,6 @@
     }
   },
   "cache": {
-    "c9c24c193b1c9d3562dd3afd": {
-      "at": 1798627817,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United permite salida de Amad Diallo y PSG se interesa",
-        "caption": "Manchester United permitirá que el extremo Amad Diallo salga en el mercado de enero y el PSG ha intensificado su interés. Según Transfer Talk, el club inglés no cerró una oferta, pero el parisino estaría negociando su fichaje."
-      }
-    },
     "f3d91d405eb166e2fb701308": {
       "at": 1798627979,
       "provider": "groq",
@@ -5192,6 +5185,31 @@
           }
         ],
         "problema": "El POST afirma que Fernando Zampedri supera a Messi, cuando en realidad quedó a un gol de él en el ranking mundial de goleadores"
+      }
+    },
+    "e440e26f120a64e46a6546fb": {
+      "at": 1798812940,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sebastián Villa, bancado por Riquelme, se vuelve pieza clave del Boca",
+        "caption": "Sebastián Villa, el colombiano del Boca, fue bancado por Juan Román Riquelme al inicio del año. A pesar de las críticas, el delantero protagonizó un año increíble, convirtiéndose en figura del tricampeonato y la carta fuerte para la Libertadores.",
+        "cover": "Banca Villa",
+        "visual_subject": "Sebastián Villa",
+        "personas": [
+          "Sebastián Villa",
+          "Juan Román Riquelme"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Copa Libertadores"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
       }
     }
   }
