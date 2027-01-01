@@ -2,11 +2,10 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 35,
-      "success": 29,
+      "attempts": 36,
+      "success": 31,
       "failures": 6,
       "latencies_ms": [
-        21827,
         2963,
         5514,
         3847,
@@ -34,10 +33,11 @@
         3086,
         4306,
         2844,
-        4366
+        4366,
+        3769,
+        3737
       ],
       "quality": [
-        100,
         100,
         70,
         70,
@@ -65,11 +65,13 @@
         100,
         85,
         70,
+        70,
+        70,
         70
       ],
-      "rejections": 19,
+      "rejections": 20,
       "last_error": "content_rejected",
-      "checks": 19,
+      "checks": 21,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -126,13 +128,10 @@
       "blocked_until_utc": 1798835384
     },
     "groq": {
-      "attempts": 58,
-      "success": 33,
+      "attempts": 61,
+      "success": 36,
       "failures": 7,
       "latencies_ms": [
-        1066,
-        887,
-        1062,
         730,
         735,
         1353,
@@ -159,13 +158,13 @@
         557,
         1533,
         1655,
-        952
+        952,
+        779,
+        1248,
+        1011
       ],
       "quality": [
         100,
-        70,
-        70,
-        100,
         100,
         70,
         100,
@@ -191,7 +190,10 @@
         100,
         100,
         100,
-        70
+        70,
+        100,
+        100,
+        100
       ],
       "rejections": 18,
       "last_error": "content_rejected",
@@ -218,13 +220,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "ok",
-        "rej",
         "ok",
         "err",
         "ok",
@@ -260,6 +259,9 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -315,9 +317,6 @@
     "cloudflare": {
       "recent": [
         "err",
-        "err",
-        "err",
-        "err",
         "rej",
         "ok",
         "ok",
@@ -352,6 +351,9 @@
         "rej",
         "ok",
         "rej",
+        "ok",
+        "rej",
+        "ok",
         "ok",
         "rej"
       ],
@@ -456,120 +458,6 @@
     }
   },
   "cache": {
-    "8370ba68a9f0a3b4bf268293": {
-      "at": 1798641847,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Ricardo Parola advierte a River y exige sede cercana",
-        "caption": "Ricardo Parola, técnico de Sol de América, advirtió a River Plate antes del choque por los 32avos de la Copa Argentina y solicitó que el partido se juegue en una sede cercana. Parola destacó que su plantel cuenta con varios jugadores locales y que la proximidad del estadio sería clave para su rendimiento.",
-        "cover": "Advierte a River",
-        "visual_subject": "Ricardo Parola",
-        "personas": [
-          "Ricardo Parola"
-        ],
-        "clubes": [
-          "Sol de América",
-          "River Plate"
-        ],
-        "competicion": [
-          "Copa Argentina"
-        ],
-        "ciudad": [
-          "Formosa"
-        ]
-      }
-    },
-    "c0b2c80b2ddcca8a2ed78249": {
-      "at": 1798645776,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Morgan Rogers filtra alineación del Chelsea y Agbonlahor pide prohibir FPL",
-        "caption": "Morgan Rogers reveló la alineación del Chelsea en su cuenta de Fantasy Premier League antes del partido contra Coventry. El exdelantero Gabby Agbonlahor, citado por talkSPORT, pidió que todos los clubes prohibieran las cuentas de FPL para evitar nuevas filtraciones. Chelsea ya había solicitado a jugadores y cuerpo técnico cerrar sus cuentas tras el incidente.",
-        "cover": "Filtra alineación",
-        "visual_subject": "Morgan Rogers",
-        "personas": [
-          "Morgan Rogers",
-          "Gabby Agbonlahor"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Arsenal",
-          "Coventry City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "8e5dd9443cb67464b13deafe": {
-      "at": 1798647560,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Franco Colapinto admite tensión con Pierre Gasly tras choque en Bakú",
-        "caption": "Franco Colapinto confirmó que el choque con su compañero Pierre Gasly en el Gran Premio de Bakú dejó fuera de pista al francés y generó críticas a Alpine. El argentino explicó que el incidente tensó su relación y que, pese al polémico momento, logró recuperarse con buenos resultados en Miami, Canadá y Madrid.",
-        "cover": "Choque Bakú",
-        "visual_subject": "Franco Colapinto",
-        "personas": [
-          "Franco Colapinto",
-          "Pierre Gasly",
-          "Flavio Briatore"
-        ],
-        "clubes": [
-          "Alpine"
-        ],
-        "competicion": "Fórmula 1",
-        "ciudad": [
-          "Bakú"
-        ]
-      }
-    },
-    "7050bb7138cbcea99576636a": {
-      "at": 1798649391,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Dramane Diarra llega al Tripero como nuevo delantero",
-        "caption": "Dramane Diarra, delantero nacido en Mali, se incorpora al plantel de Gimnasia y Esgrima La Plata. El atacante provenía del fútbol paraguayo y la negociación avanza en el mercado de pases, según informó Olé.",
-        "cover": "Dramane Diarra",
-        "visual_subject": "Dramane Diarra",
-        "personas": [
-          "Dramane Diarra"
-        ],
-        "clubes": [
-          "Gimnasia y Esgrima La Plata"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
-    "e47f688704ee9df786ea3532": {
-      "at": 1798653219,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Independiente del Valle nombra a Diego Martínez como DT",
-        "caption": "Diego Martínez llega a Independiente del Valle para asumir el cargo de DT, reemplazando a Joaquín Papa, quien se fue a Flamengo tras ganar el triplete. El nuevo técnico viajará a Ecuador el 3 de enero para iniciar la pretemporada del plantel.",
-        "cover": "Nuevo DT",
-        "visual_subject": "Diego Martínez",
-        "personas": [
-          "Diego Martínez",
-          "Joaquín Papa"
-        ],
-        "clubes": [
-          "Independiente del Valle",
-          "Huracán",
-          "Flamengo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "1487e6904c65af297b01a4eb": {
       "at": 1798654323,
       "provider": "groq",
@@ -5226,6 +5114,117 @@
           15,
           35
         ]
+      }
+    },
+    "3a589b7491b9003a7bb4f259": {
+      "at": 1798833353,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cristiano Ronaldo no anota y Al‑Nassr pierde el clásico",
+        "caption": "Cristiano Ronaldo fue el jugador más peligroso de Al‑Nassr, pero no logró convertir en el clásico. Al‑Hilal se impuso gracias a la actuación de Bono, iniciando 2027 con una derrota para los saudíes."
+      }
+    },
+    "4d48089877e504cdb349ca36": {
+      "at": 1798833357,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Cristiano Ronaldo no anotó y Al-Nassr perdió el clásico",
+            "cita": "Cristiano Ronaldo empezó el año con el pie izquierdo: Al-Nassr perdió el clásico",
+            "estado": "ok"
+          },
+          {
+            "dice": "Cristiano Ronaldo fue el jugador más peligroso de Al-Nassr",
+            "cita": "El luso fue el más peligroso en ataque para su equipo",
+            "estado": "ok"
+          },
+          {
+            "dice": "No logró convertir en el clásico",
+            "cita": "no pudo convertir",
+            "estado": "ok"
+          },
+          {
+            "dice": "Al-Hilal se impuso gracias a la actuación de Bono",
+            "cita": "Bono fue figura en el vencedor",
+            "estado": "ok"
+          },
+          {
+            "dice": "Iniciando 2027 con una derrota para los saudíes",
+            "cita": "arrancó el 2027 con una caída",
+            "estado": "cambiada"
+          }
+        ],
+        "problema": "El POST cambia 'los saudíes' por 'Al-Nassr', lo que puede ser considerado un error de precisión."
+      }
+    },
+    "345f3fc4b9f648eaaf7297b4": {
+      "at": 1798833358,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cristiano Ronaldo no logra anotar y Al‑Nassr pierde el clásico",
+        "caption": "Cristiano Ronaldo fue el jugador más peligroso de Al‑Nassr, pero no marcó en el clásico contra Al‑Hilal. El equipo saudí cayó derrotado, mientras Bono brilló para el vencedor.",
+        "cover": "Ronaldo no anota",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo",
+          "Bono"
+        ],
+        "clubes": [
+          "Al-Nassr",
+          "Al-Hilal"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a945505cbffd247a3429277e": {
+      "at": 1798833359,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cristiano Ronaldo no logró anotar y Al‑Nassr perdió el clásico",
+        "caption": "Cristiano Ronaldo fue el jugador más peligroso de Al‑Nassr, pero no marcó en el clásico contra Al‑Hilal. El equipo saudí cayó, mientras Bono fue la figura del equipo ganador."
+      }
+    },
+    "9b639b6f4746e172dea432f0": {
+      "at": 1798833363,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Cristiano Ronaldo no logró anotar y Al-Nassr perdió el clásico",
+            "cita": "Cristiano Ronaldo empezó el año con el pie izquierdo: Al-Nassr perdió el clásico ante Al-Hilal",
+            "estado": "ok"
+          },
+          {
+            "dice": "Cristiano Ronaldo fue el jugador más peligroso de Al-Nassr",
+            "cita": "El luso fue el más peligroso en ataque para su equipo",
+            "estado": "ok"
+          },
+          {
+            "dice": "No marcó en el clásico contra Al-Hilal",
+            "cita": "no pudo convertir",
+            "estado": "ok"
+          },
+          {
+            "dice": "El equipo saudí cayó",
+            "cita": "Al-Nassr perdió el clásico ante Al-Hilal",
+            "estado": "ok"
+          },
+          {
+            "dice": "Bono fue la figura del equipo ganador",
+            "cita": "Bono fue figura en el vencedor",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
