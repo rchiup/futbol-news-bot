@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
-      "success": 12,
+      "attempts": 16,
+      "success": 13,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -17,7 +17,8 @@
         3522,
         2514,
         2793,
-        1633
+        1633,
+        2966
       ],
       "quality": [
         100,
@@ -31,6 +32,7 @@
         70,
         100,
         70,
+        100,
         100
       ],
       "rejections": 6,
@@ -39,7 +41,7 @@
       "blocked_until_utc": 1798771419
     },
     "gemini": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 9,
       "failures": 0,
       "latencies_ms": [
@@ -64,11 +66,11 @@
         70,
         100
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 3,
       "failures": 5,
       "latencies_ms": [
@@ -81,8 +83,8 @@
         100,
         85
       ],
-      "rejections": 3,
-      "last_error": "timeout",
+      "rejections": 4,
+      "last_error": "content_rejected",
       "blocked_until_utc": 0
     },
     "groq": {
@@ -116,6 +118,26 @@
       "rejections": 2,
       "last_error": "http_429",
       "blocked_until_utc": 1798773839
+    },
+    "nvidia": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_410",
+      "blocked_until_utc": 1798795299
+    },
+    "zai": {
+      "attempts": 1,
+      "success": 0,
+      "failures": 1,
+      "latencies_ms": [],
+      "quality": [],
+      "rejections": 0,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798774180
     }
   },
   "last_success": "cloudflare",
@@ -168,7 +190,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -207,7 +228,8 @@
         "ok",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -217,7 +239,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -252,6 +273,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -260,7 +282,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -299,7 +320,8 @@
         "rej",
         "rej",
         "err",
-        "err"
+        "err",
+        "rej"
       ],
       "consecutive_errors": 2,
       "open_until_utc": 0
@@ -323,10 +345,11 @@
         "err",
         "err",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 18,
-      "open_until_utc": 1798446571
+      "consecutive_errors": 19,
+      "open_until_utc": 1798795299
     },
     "zai": {
       "recent": [
@@ -347,41 +370,14 @@
         "rej",
         "ok",
         "err",
+        "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798774180
     }
   },
   "cache": {
-    "9b53a816ad7d22a6341c404e": {
-      "at": 1798590029,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Claudio Echeverri y Gianluca Prestianni lideran la remontada del Benfica",
-        "caption": "Claudio Echeverri asistió a Vangelis Pavlidis y luego habilitó a Gianluca Prestianni para dar vuelta el clásico ante Sporting Lisboa. El triunfo por 3-1 en el Estadio Da Luz permite al Benfica acercarse al Porto en la pelea por el liderazgo de la liga portuguesa.",
-        "cover": "Remontada argentina",
-        "visual_subject": "Claudio Echeverri",
-        "personas": [
-          "Claudio Echeverri",
-          "Gianluca Prestianni",
-          "Rodrigo Zalazar",
-          "Luis Suárez",
-          "Vangelis Pavlidis",
-          "Kaique"
-        ],
-        "clubes": [
-          "Benfica",
-          "Sporting Lisboa",
-          "Vélez Sarsfield",
-          "River",
-          "Porto"
-        ],
-        "competicion": "Primeira Liga",
-        "ciudad": "Lisboa"
-      }
-    },
     "b18ad01d302187bec9f47f69": {
       "at": 1798590356,
       "provider": "gemini",
@@ -4963,6 +4959,30 @@
       "data": {
         "headline": "Enzo Díaz se suma a Racing",
         "caption": "Enzo Díaz, nuevo jugador de Racing, contó que habló con el técnico Guillermo Barros Schelotto y le gustó lo que le planteó. El lateral izquierdo llega a la Academia después de su paso por San Pablo."
+      }
+    },
+    "6bce4bf57154c99eb06944e7": {
+      "at": 1798773699,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "La Nación Deportes anuncia programación del viernes",
+        "caption": "El viernes se podrán ver partidos de la Premier League, NBA y Championship en televisión y streaming. La programación incluye a Leeds United vs. Everton y San Antonio Spurs vs. Washington Wizards.",
+        "cover": "Partidos en vivo",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Leeds United",
+          "Everton",
+          "San Antonio Spurs",
+          "Washington Wizards"
+        ],
+        "competicion": [
+          "Premier League",
+          "NBA",
+          "Championship"
+        ],
+        "ciudad": []
       }
     }
   }

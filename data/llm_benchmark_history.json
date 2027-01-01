@@ -2978,5 +2978,145 @@
         }
       }
     }
+  },
+  {
+    "checked_at_utc": "2027-01-01T03:21:16.097345+00:00",
+    "method": "same dated RSS title and summary",
+    "readability_is_not_fact_checking": true,
+    "configured_free_providers": [
+      "groq",
+      "gemini",
+      "openrouter",
+      "cloudflare",
+      "nvidia",
+      "zai"
+    ],
+    "results": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cerebras",
+        "model": "gpt-oss-120b",
+        "status": "not_configured"
+      },
+      {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "status": "failed",
+        "reason": "invalid_output"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "status": "ok",
+        "latency_ms": 2985,
+        "headline": "La Nación Deportes anuncia programación del viernes",
+        "caption": "El viernes se podrán ver partidos de la Premier League, NBA y Championship en televisión y streaming. La programación incluye a Leeds United vs. Everton y San Antonio Spurs vs. Washington Wizards.",
+        "readability_score": 100
+      },
+      {
+        "provider": "nvidia",
+        "model": "meta/llama-3.1-8b-instruct",
+        "status": "failed",
+        "reason": "http_410"
+      },
+      {
+        "provider": "zai",
+        "model": "glm-4.5-flash",
+        "status": "failed",
+        "reason": "http_429"
+      }
+    ],
+    "source_title": "Agenda de TV del viernes: Premier League, NBA y liga Championship en el comienzo de 2027",
+    "sport": "NBA",
+    "status": "complete",
+    "usage_summary": {
+      "date_utc": "2027-01-01",
+      "last_success": "cloudflare",
+      "providers": {
+        "cloudflare": {
+          "attempts": 16,
+          "success": 13,
+          "failures": 6,
+          "avg_latency_ms": 6184,
+          "avg_readability": 86.2,
+          "rejections": 6,
+          "last_error": "content_rejected",
+          "recent_availability": 0.79,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "gemini": {
+          "attempts": 20,
+          "success": 9,
+          "failures": 0,
+          "avg_latency_ms": 829,
+          "avg_readability": 83.3,
+          "rejections": 11,
+          "last_error": "content_rejected",
+          "recent_availability": 0.76,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "openrouter": {
+          "attempts": 12,
+          "success": 3,
+          "failures": 5,
+          "avg_latency_ms": 260395,
+          "avg_readability": 95.0,
+          "rejections": 4,
+          "last_error": "content_rejected",
+          "recent_availability": 0.63,
+          "circuit_open": false,
+          "demoted": false
+        },
+        "groq": {
+          "attempts": 16,
+          "success": 10,
+          "failures": 4,
+          "avg_latency_ms": 944,
+          "avg_readability": 91.0,
+          "rejections": 2,
+          "last_error": "http_429",
+          "recent_availability": 0.55,
+          "circuit_open": true,
+          "demoted": false
+        },
+        "nvidia": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_410",
+          "recent_availability": 0.05,
+          "circuit_open": true,
+          "demoted": true
+        },
+        "zai": {
+          "attempts": 1,
+          "success": 0,
+          "failures": 1,
+          "avg_latency_ms": null,
+          "avg_readability": null,
+          "rejections": 0,
+          "last_error": "http_429",
+          "recent_availability": 0.28,
+          "circuit_open": true,
+          "demoted": false
+        }
+      }
+    }
   }
 ]
