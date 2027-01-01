@@ -203801,7 +203801,10 @@
     "facebook_format": "photo",
     "direct_facebook_status": "published",
     "direct_facebook_id": "232722234875_1915827303880356",
-    "direct_facebook_url": "https://www.facebook.com/232722234875/posts/1915827303880356"
+    "direct_facebook_url": "https://www.facebook.com/232722234875/posts/1915827303880356",
+    "twitter_attempt_at": "2027-01-01T10:41:23.658288+00:00",
+    "buffer_twitter_status": "check_required",
+    "buffer_twitter_error": "HTTPError"
   },
   {
     "id": "fe3e3d0c4053634603a0",
@@ -203870,7 +203873,7 @@
     "sport": "FUTBOL",
     "score": 34,
     "queued_at": "2027-01-01T09:29:34.525979+00:00",
-    "status": "draft",
+    "status": "needs_review",
     "article_checked_at": "2027-01-01T09:29:46.529656+00:00",
     "original_publication": "2027-01-01T09:00:00Z",
     "article_context": "",
@@ -203882,21 +203885,41 @@
         "Vangelis Pavlidis"
       ],
       "clubes": [
-        "Benfica",
         "Barcelona",
         "Manchester United",
-        "Tottenham Hotspur"
+        "Tottenham Hotspur",
+        "Benfica"
       ],
       "competicion": [],
       "ciudad": []
     },
-    "llm_provider": "openrouter",
-    "llm_model": "openrouter/free",
-    "headline": "Benfica blinda a Pavlidis ante el acecho de Barcelona, United y Tottenham",
-    "caption": "Según ESPN, Barcelona, Manchester United y Tottenham monitorean al delantero de Benfica Vangelis Pavlidis. El club portugués, por ahora, no tiene intención de venderlo.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Pavlidis es monitoreado por Barcelona, Manchester United y Tottenham",
+    "caption": "Vangelis Pavlidis, delantero del Benfica, es monitoreado por Barcelona, Manchester United y Tottenham Hotspur, según ESPN. Los tres clubes están interesados en su fichaje.",
     "ai_generated_at": "2027-01-01T09:29:34.525979+00:00",
     "editor_audience_score": 45,
-    "editor_ready_at": "2027-01-01T09:29:34.525979+00:00"
+    "editor_ready_at": "2027-01-01T09:29:34.525979+00:00",
+    "copy_before_review": {
+      "headline": "Pavlidis es seguido por Barcelona y Manchester United",
+      "caption": "Vangelis Pavlidis, delantero de Benfica, es monitoreado por Barcelona, Manchester United y Tottenham Hotspur, según ESPN. Los tres clubes están interesados en su fichaje."
+    },
+    "fact_check": {
+      "reason": "unsupported_claim",
+      "detail": "El POST agrega que los clubes están interesados en el fichaje de Pavlidis, lo que no se menciona en la FUENTE",
+      "by": "cloudflare",
+      "text": "edd5c1a01ed19250"
+    },
+    "copy_review": "fixed:openrouter",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Benfica blinda a Pavlidis ante acecho de Barcelona, Man United y Tottenham",
+        "caption": "Según ESPN, Barcelona, Manchester United y Tottenham monitorean al delantero de Benfica Vangelis Pavlidis. El club portugués, por ahora, no tiene intención de venderlo."
+      },
+      "why": "El POST agrega que Benfica no tiene intención de vender a Pavlidis, lo que no se menciona en la FUENTE"
+    },
+    "quality_hold": "unsupported_claim",
+    "editorial_rechecked": true
   },
   {
     "id": "167c3ee5da9da40a42d1",

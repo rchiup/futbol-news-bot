@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 20,
-      "success": 20,
+      "attempts": 21,
+      "success": 23,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -25,7 +25,10 @@
         5530,
         4278,
         4457,
-        4549
+        4549,
+        5777,
+        3322,
+        2359
       ],
       "quality": [
         100,
@@ -47,11 +50,14 @@
         70,
         100,
         70,
+        70,
+        70,
+        100,
         70
       ],
       "rejections": 7,
       "last_error": "content_rejected",
-      "checks": 13,
+      "checks": 15,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -84,28 +90,30 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 14,
-      "success": 4,
-      "failures": 6,
+      "attempts": 16,
+      "success": 5,
+      "failures": 7,
       "latencies_ms": [
         21765,
         21723,
         737697,
-        21993
+        21993,
+        19695
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 4,
       "last_error": "timeout",
-      "blocked_until_utc": 1798794974
+      "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 30,
-      "success": 19,
+      "attempts": 33,
+      "success": 20,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -126,7 +134,8 @@
         1996,
         1345,
         1504,
-        1033
+        1033,
+        776
       ],
       "quality": [
         100,
@@ -147,9 +156,10 @@
         85,
         100,
         85,
+        100,
         100
       ],
-      "rejections": 6,
+      "rejections": 8,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -178,9 +188,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "err",
-        "ok",
         "err",
         "ok",
         "err",
@@ -217,7 +224,10 @@
         "rej",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -274,9 +284,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -308,6 +315,9 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok"
       ],
@@ -319,8 +329,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -354,6 +362,8 @@
         "err",
         "err",
         "rej",
+        "err",
+        "ok",
         "err",
         "ok"
       ],
@@ -412,121 +422,6 @@
     }
   },
   "cache": {
-    "ba123f600cfbfffb2b7562ee": {
-      "at": 1798616964,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Xavier Mbuyamba debuta en Champions League con LASK a los 24",
-        "caption": "Xavier Mbuyamba, el defensa comparado con Van Dijk, debutó en la Champions League con LASK a los 24 años. Tras pasar por Barcelona y Chelsea, donde sufrió lesiones y la salida de Lampard, el centroback recuperó su carrera en Austria y ahora vive su sueño europeo. El jugador dijo que el himno de la Champions lo emociona y que aún quiere seguir subiendo de nivel.",
-        "cover": "Debut Champions",
-        "visual_subject": "Xavier Mbuyamba",
-        "personas": [
-          "Xavier Mbuyamba"
-        ],
-        "clubes": [
-          "LASK",
-          "Barcelona",
-          "Chelsea",
-          "Volendam",
-          "MVV Maastricht"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": [
-          "Maastricht",
-          "Barcelona",
-          "London"
-        ]
-      }
-    },
-    "013afc0b1d5d54ed64e47a51": {
-      "at": 1798617712,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "PSG ofrece contrato y deja en el aire fichaje de David Boly",
-        "caption": "David Boly recibió una oferta de renovación de PSG que complica el intento del Arsenal de incorporarlo. El club parisino, según informes, quiere retener al joven de 17 años, quien solo ha disputado dos partidos con el primer equipo. Arsenal había puesto el objetivo de rejuvenecer su plantel y buscaba al defensa para el mercado de enero.",
-        "cover": "Oferta PSG",
-        "visual_subject": "David Boly",
-        "personas": [
-          "David Boly",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Premier League",
-          "Ligue 1"
-        ],
-        "ciudad": []
-      }
-    },
-    "be888a7de4c6fba48c10d161": {
-      "at": 1798619332,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Michael Carrick supera a Pep Guardiola en top‑10 de entrenadores 2026",
-        "caption": "Football365 ubicó a Michael Carrick por encima de Pep Guardiola en su ranking de los diez mejores entrenadores de la Premier League 2026. El exmediocampista, que dirigió a United de forma interina y acumuló más puntos que el inglés, superó al técnico del City pese a la polémica por supuestas irregularidades. Mikel Arteta, campeón con Arsenal, quedó solo en la segunda posición, lo que alimenta el debate sobre la valoración de los logros.",
-        "cover": "Carrick supera",
-        "visual_subject": "Michael Carrick",
-        "personas": [
-          "Michael Carrick",
-          "Pep Guardiola",
-          "Mikel Arteta",
-          "Oliver Glasner",
-          "Andoni Iraola",
-          "Regis Le Bris",
-          "Sergej Jakirovic"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Manchester City",
-          "Arsenal",
-          "Crystal Palace",
-          "Bournemouth",
-          "Sunderland",
-          "Hull City"
-        ],
-        "competicion": [
-          "Premier League",
-          "Europa Conference League"
-        ],
-        "ciudad": []
-      }
-    },
-    "f08bd647d0334baa9a06c673": {
-      "at": 1798619617,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Debate sobre fichaje mediocampista de Chelsea tras salida de Enzo Fernández",
-        "caption": "Después de que Enzo Fernández salió en verano, el Chelsea necesita un mediocampista. El mercado de pases en enero presenta varias opciones, pero nadie está claro. Esta decisión afectará la formación del equipo y las jugadas en la cancha.",
-        "cover": "Chelsea",
-        "visual_subject": "Enzo Fernández",
-        "personas": [
-          "Enzo Fernández"
-        ],
-        "clubes": [
-          "Chelsea"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "0fc01cd9ef2ad9273c6388f8": {
-      "at": 1798620421,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Rayan Cherki podría salir del Manchester City",
-        "caption": "Rayan Cherki está vinculado a una posible salida del Manchester City. Según Transfer Talk, el delantero francés está evaluando ofertas, aunque todavía no se ha confirmado ningún acuerdo."
-      }
-    },
     "e5631ceb1c89d4256487ed10": {
       "at": 1798621331,
       "provider": "groq",
@@ -5149,6 +5044,88 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "e9c360c6a9df1023e3f3af6c": {
+      "at": 1798800100,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Benfica blinda a Pavlidis ante acecho de Barcelona, Man United y Tottenham",
+        "caption": "Según ESPN, Barcelona, Manchester United y Tottenham monitorean al delantero de Benfica Vangelis Pavlidis. El club portugués, por ahora, no tiene intención de venderlo."
+      }
+    },
+    "9ab8b42479c7da9edf4995c7": {
+      "at": 1798800106,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Barcelona, Manchester United y Tottenham monitorean a Vangelis Pavlidis",
+            "cita": "Barcelona, Manchester United and Tottenham Hotspur",
+            "estado": "ok"
+          },
+          {
+            "dice": "Benfica no tiene intención de vender a Pavlidis",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega que Benfica no tiene intención de vender a Pavlidis, lo que no se menciona en la FUENTE"
+      }
+    },
+    "875421ca2056d1e38a322f79": {
+      "at": 1798800141,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Pavlidis es seguido por Barcelona y Manchester United",
+        "caption": "Vangelis Pavlidis, delantero de Benfica, es monitoreado por Barcelona, Manchester United y Tottenham Hotspur, según ESPN. Los tres clubes están interesados en su fichaje.",
+        "cover": "Pavlidis",
+        "visual_subject": "Vangelis Pavlidis",
+        "personas": [
+          "Vangelis Pavlidis"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Manchester United",
+          "Tottenham Hotspur",
+          "Benfica"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "a4275d4751433d87c47b7493": {
+      "at": 1798800162,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Pavlidis es monitoreado por Barcelona, Manchester United y Tottenham",
+        "caption": "Vangelis Pavlidis, delantero del Benfica, es monitoreado por Barcelona, Manchester United y Tottenham Hotspur, según ESPN. Los tres clubes están interesados en su fichaje."
+      }
+    },
+    "33de096b3f090160fffa22b8": {
+      "at": 1798800164,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Pavlidis es monitoreado por Barcelona, Manchester United y Tottenham",
+            "cita": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur",
+            "estado": "ok"
+          },
+          {
+            "dice": "Los tres clubes están interesados en su fichaje",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega que los clubes están interesados en el fichaje de Pavlidis, lo que no se menciona en la FUENTE"
       }
     }
   }
