@@ -88,8 +88,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 16,
-      "success": 10,
+      "attempts": 17,
+      "success": 11,
       "failures": 4,
       "latencies_ms": [
         1152,
@@ -101,7 +101,8 @@
         730,
         735,
         1353,
-        615
+        615,
+        1319
       ],
       "quality": [
         100,
@@ -113,6 +114,7 @@
         100,
         100,
         70,
+        100,
         100
       ],
       "rejections": 2,
@@ -140,11 +142,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -183,10 +184,11 @@
         "rej",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798773839
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -378,15 +380,6 @@
     }
   },
   "cache": {
-    "b18ad01d302187bec9f47f69": {
-      "at": 1798590356,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Matías Catalán deja Talleres y se suma a Colo Colo",
-        "caption": "El defensor chileno-argentino Matías Catalán firmó libre con Colo Colo tras cuatro años en Talleres. El jugador ya posó con la camiseta del Cacique para la próxima temporada."
-      }
-    },
     "ea4b8c0c0ae7ad19c4d47ca0": {
       "at": 1798591334,
       "provider": "groq",
@@ -4981,6 +4974,28 @@
           "Premier League",
           "NBA",
           "Championship"
+        ],
+        "ciudad": []
+      }
+    },
+    "22a39063066c765b1c15594f": {
+      "at": 1798776389,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Boca Juniors conoce fixture 2027 con playoffs y superclásicos",
+        "caption": "Boca Juniors ya tiene definido su calendario para 2027, con Apertura y Clausura sin zonas y playoffs a partir de la fecha 15. El club también sabe cuándo jugará los superclásicos contra River Plate en la Copa Argentina y la Recopa Sudamericana.",
+        "cover": "Fixture 2027",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Boca Juniors",
+          "River Plate"
+        ],
+        "competicion": [
+          "Liga Profesional",
+          "Copa Argentina",
+          "Recopa Sudamericana"
         ],
         "ciudad": []
       }
