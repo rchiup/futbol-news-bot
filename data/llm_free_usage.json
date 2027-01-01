@@ -2,9 +2,9 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 8,
-      "failures": 0,
+      "failures": 2,
       "latencies_ms": [
         21827,
         2963,
@@ -26,54 +26,63 @@
         70
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
-      "checks": 4
+      "last_error": "http_429",
+      "checks": 5,
+      "blocked_until_utc": 1798762740
     },
     "gemini": {
-      "attempts": 4,
-      "success": 1,
+      "attempts": 8,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        748
+        748,
+        1038,
+        838
       ],
       "quality": [
-        100
+        100,
+        70,
+        70
       ],
-      "rejections": 3,
+      "rejections": 5,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 4,
-      "success": 1,
-      "failures": 2,
-      "latencies_ms": [
-        21765
-      ],
-      "quality": [
-        100
-      ],
-      "rejections": 1,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
-    },
-    "groq": {
-      "attempts": 3,
+      "attempts": 6,
       "success": 2,
-      "failures": 1,
+      "failures": 3,
       "latencies_ms": [
-        1152,
-        616
+        21765,
+        21723
       ],
       "quality": [
         100,
         100
       ],
+      "rejections": 1,
+      "last_error": "invalid_output",
+      "blocked_until_utc": 0
+    },
+    "groq": {
+      "attempts": 5,
+      "success": 3,
+      "failures": 2,
+      "latencies_ms": [
+        1152,
+        616,
+        1221
+      ],
+      "quality": [
+        100,
+        100,
+        100
+      ],
       "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1798762177
+      "blocked_until_utc": 1798762810
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -81,8 +90,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -115,18 +122,16 @@
         "ok",
         "err",
         "ok",
+        "ok",
+        "err",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798762177
+      "open_until_utc": 1798762810
     },
     "gemini": {
       "recent": [
-        "rej",
-        "err",
-        "ok",
-        "ok",
         "ok",
         "ok",
         "rej",
@@ -162,15 +167,17 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -208,15 +215,15 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "err",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 2,
+      "open_until_utc": 1798762740
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -254,9 +261,11 @@
         "rej",
         "err",
         "ok",
-        "err"
+        "err",
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -309,101 +318,6 @@
     }
   },
   "cache": {
-    "cfa1a6561a1dddcc999254a9": {
-      "at": 1798589248,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ander Herrera elogia a Mateo Del Blanco como refuerzo de Boca",
-        "caption": "Ander Herrera respaldó la posible llegada de Mateo Del Blanco a Boca para 2027. El lateral izquierdo del Racing de Estrasburgo es uno de los pedidos de Rodolfo Arruabarrena para el plantel xeneize.",
-        "cover": "Ander Herrera",
-        "visual_subject": "Ander Herrera",
-        "personas": [
-          "Ander Herrera",
-          "Mateo Del Blanco",
-          "Rodolfo Arruabarrena"
-        ],
-        "clubes": [
-          "Boca",
-          "Racing de Estrasburgo"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "9f77c549f2454a149542b66e": {
-      "at": 1798589248,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Boca y River preparan el plantel para la Libertadores 2027",
-        "caption": "Boca y River cierran el año con el foco puesto en la próxima edición de la Copa Libertadores. Ambos clubes buscan refuerzos para encarar el torneo continental tras un balance de temporada con similitudes.",
-        "cover": "Libertadores 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "River"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": []
-      }
-    },
-    "b3990d4ebfc6cae8befbae4e": {
-      "at": 1798589255,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Stefano Di Carlo evalúa su gestión en River",
-        "caption": "El presidente de River Plate, Stefano Di Carlo, compartió un balance de su primer año de gestión. Destacó la reestructuración del plantel profesional y la ampliación del estadio Monumental. En el mercado de pases, se concretaron 26 operaciones, con 17 salidas y nueve incorporaciones.",
-        "cover": "Balance 2026",
-        "visual_subject": "Stefano Di Carlo",
-        "personas": [
-          "Stefano Di Carlo",
-          "Pablo Longoria"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [
-          "Torneo Clausura",
-          "Trofeo de Campeones",
-          "Copa Libertadores 2027"
-        ],
-        "ciudad": [
-          "Núñez"
-        ]
-      }
-    },
-    "76d2c4cb16f28292336956fb": {
-      "at": 1798589264,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rulli evita derrota del Manchester City",
-        "caption": "Gerónimo Rulli reemplazó a Donnarumma y realizó tres atajadas espectaculares para mantener el 0-0 contra Everton. Una doble tapada en el rectángulo menor y un despeje en el suelo fueron clave para evitar la derrota. Su actuación fue destacada por el entrenador de Everton, David Moyes, y por Donnarumma, quien lo felicitó desde el banco de suplentes.",
-        "cover": "0-0",
-        "visual_subject": "Gerónimo Rulli",
-        "personas": [
-          "Gerónimo Rulli",
-          "Gianluigi Donnarumma",
-          "Enzo Fernández",
-          "Tyrique George",
-          "Carlos Alcaraz",
-          "David Moyes"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "b9decb8b66b7ff36ccb96148": {
       "at": 1798589271,
       "provider": "cloudflare",
@@ -4999,6 +4913,91 @@
           {
             "dice": "El CARP no ejerció la opción de compra",
             "cita": "el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "87028e18a4a2aae361004689": {
+      "at": 1798762501,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Agustín Marchesín se despide de Boca tras no renovar",
+            "cita": "Marchesin se despidió de Boca con un emotivo posteo",
+            "estado": "ok"
+          },
+          {
+            "dice": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato.",
+            "cita": "El arquero se va del club del que se declaró hincha luego de que se decidiera no renovarle el contrato.",
+            "estado": "ok"
+          },
+          {
+            "dice": "El jugador, que se había declarado hincha del club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera.",
+            "cita": "Marchesin se despidió de Boca con un emotivo posteo",
+            "estado": "ok"
+          },
+          {
+            "dice": "La salida se produce al término de la temporada, sin que tenga ya un nuevo destino.",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El post afirma que el jugador no tiene un nuevo destino, dato que no figura en la fuente."
+      }
+    },
+    "2ee481d4ebb26b6e49b8193b": {
+      "at": 1798762502,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Marchesín abandona Boca tras no renovar contrato",
+        "caption": "El arquero Agustín Marchesín anunció que deja Boca Juniors tras la decisión de no renovarle el contrato. El portero, que se había declarado hincha del club, cerró su paso irregular y dejó abierto su futuro en grande, según informó Olé Argentina.",
+        "cover": "Marchesín se va",
+        "visual_subject": "Agustín Marchesín",
+        "personas": [
+          "Agustín Marchesín"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "548543a3e047b973b4c2dfc0": {
+      "at": 1798762524,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Agustín Marchesín se va de Boca porque no le renovaron el contrato",
+        "caption": "El arquero Agustín Marchesín anunció que se va de Boca Juniors tras la decisión de no renovarle el contrato. El arquero, que se había declarado hincha del club, cerró su paso irregular y dejó abierto su futuro en grande, según informó Olé Argentina."
+      }
+    },
+    "bec4d251fbb0631354994488": {
+      "at": 1798762525,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Agustín Marchesín se va de Boca porque no le renovaron el contrato",
+            "cita": "Marchesin se despidió de Boca con un emotivo posteo. El arquero se va del club del que se declaró hincha luego de que se decidiera no renovarle el contrato",
+            "estado": "ok"
+          },
+          {
+            "dice": "El arquero Agustín Marchesín anunció que se va de Boca Juniors tras la decisión de no renovarle el contrato.",
+            "cita": "Marchesin se despidió de Boca con un emotivo posteo. El arquero se va del club del que se declaró hincha luego de que se decidiera no renovarle el contrato",
+            "estado": "ok"
+          },
+          {
+            "dice": "El arquero, que se había declarado hincha del club, cerró su paso irregular y dejó abierto su futuro en grande, según informó Olé Argentina.",
+            "cita": "El arquero se va del club del que se declaró hincha luego de que se decidiera no renovarle el contrato. Su paso irregular y su futuro en grande.",
             "estado": "ok"
           }
         ],

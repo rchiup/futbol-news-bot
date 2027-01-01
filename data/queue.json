@@ -201865,13 +201865,14 @@
     "sport": "FUTBOL",
     "score": 20,
     "queued_at": "2026-12-31T18:21:21.643372+00:00",
-    "status": "needs_review",
+    "status": "awaiting_ai",
     "article_checked_at": "2026-12-31T18:21:45.665315+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 0,
     "draft_retry_at": "2026-12-31T19:11:49.873889+00:00",
     "board_draft_at": "2027-01-01T00:00:47.093581+00:00",
-    "review_reason": "llm_copy_failed_validation"
+    "review_reason": "llm_copy_failed_validation",
+    "editorial_rechecked": true
   },
   {
     "id": "4ca381a6d0004ed7d13b",
@@ -201981,7 +201982,7 @@
     "status": "draft",
     "article_checked_at": "2026-12-31T18:53:06.939736+00:00",
     "context_mode": "rss_only",
-    "editor_audience_score": 25,
+    "editor_audience_score": 0,
     "visual_subject": "Enzo Díaz",
     "cover_text": "Racing",
     "visual_entities": {
@@ -202389,7 +202390,8 @@
     "ig_duration": 8.03,
     "ig_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798761963/football-news-bot/reels/3147b71a96d44be2f7f5-84790cb0e6e0.mp4",
     "posted_at": "2027-01-01T00:00:47.093581+00:00",
-    "instagram_media_id": "18113841335339051"
+    "instagram_media_id": "18113841335339051",
+    "comments_checked_at": "2027-01-01T00:08:40.261844+00:00"
   },
   {
     "id": "80bc846fc741ca41d2bf",
@@ -202491,11 +202493,13 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-31T21:29:29.841442+00:00",
-    "status": "needs_review",
+    "status": "awaiting_ai",
     "editor_audience_score": 25,
     "article_checked_at": "2026-12-31T23:28:02.953546+00:00",
     "context_mode": "rss_only",
-    "review_reason": "llm_copy_failed_validation"
+    "review_reason": "llm_copy_failed_validation",
+    "editorial_rechecked": true,
+    "draft_retry_at": "2027-01-01T00:38:40.261844+00:00"
   },
   {
     "id": "30049b845d64e85c6c74",
@@ -202529,7 +202533,9 @@
     "visual_subject": "",
     "cover_text": "",
     "visual_entities": {
-      "personas": [],
+      "personas": [
+        "Agustín Marchesín"
+      ],
       "clubes": [
         "Boca"
       ],
@@ -202538,22 +202544,31 @@
     },
     "llm_provider": "groq",
     "llm_model": "openai/gpt-oss-120b",
-    "headline": "Agustín Marchesín se despide de Boca tras no renovar",
-    "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que se había declarado hincha del club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que tenga ya un nuevo destino.",
+    "headline": "Agustín Marchesín se va de Boca porque no le renovaron el contrato",
+    "caption": "El arquero Agustín Marchesín anunció que se va de Boca Juniors tras la decisión de no renovarle el contrato. El arquero, que se había declarado hincha del club, cerró su paso irregular y dejó abierto su futuro en grande, según informó Olé Argentina.",
     "ai_generated_at": "2026-12-31T21:55:57.068845+00:00",
     "editor_ready_at": "2026-12-31T21:55:57.068845+00:00",
     "fact_check": {
-      "reason": "unsupported_claim",
-      "detail": "El POST agrega información sobre el término de la temporada y la falta de un nuevo destino, que no se encuentra en la FUENTE.",
-      "by": "cloudflare",
-      "text": "65506fd75905db23"
+      "reason": "",
+      "detail": "",
+      "by": "gemini",
+      "text": "26eee093e08601b5"
     },
-    "fact_check_retry_at": "2027-01-01T00:02:56.537625+00:00",
     "copy_before_review": {
-      "headline": "Agustín Marchesín se despide de Boca tras no renovar",
-      "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que había declarado su hinchada al club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que se haya concretado un nuevo destino."
+      "headline": "Agustín Marchesín abandona Boca tras no renovar contrato",
+      "caption": "El arquero Agustín Marchesín anunció que deja Boca Juniors tras la decisión de no renovarle el contrato. El arquero, que se había declarado hincha del club, cerró su paso irregular y dejó abierto su futuro en grande, según informó Olé Argentina."
     },
-    "copy_review": "fixed:groq"
+    "copy_review": "fixed:openrouter",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Agustín Marchesín se despide de Boca tras no renovar",
+        "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que se había declarado hincha del club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que tenga ya un nuevo destino."
+      },
+      "why": "El post afirma que el jugador no tiene un nuevo destino, dato que no figura en la fuente."
+    },
+    "twitter_attempt_at": "2027-01-01T00:08:40.261844+00:00",
+    "buffer_twitter_status": "check_required",
+    "buffer_twitter_error": "HTTPError"
   },
   {
     "id": "bb6b391d4abba982ac30",
