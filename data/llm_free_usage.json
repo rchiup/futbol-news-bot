@@ -128,11 +128,10 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 77,
-      "success": 38,
-      "failures": 15,
+      "attempts": 79,
+      "success": 39,
+      "failures": 16,
       "latencies_ms": [
-        1353,
         615,
         1319,
         2381,
@@ -161,10 +160,10 @@
         1248,
         1011,
         1390,
-        1661
+        1661,
+        1004
       ],
       "quality": [
-        70,
         100,
         100,
         100,
@@ -192,12 +191,13 @@
         100,
         100,
         100,
+        85,
         85,
         85
       ],
       "rejections": 24,
       "last_error": "http_429",
-      "blocked_until_utc": 1798847770
+      "blocked_until_utc": 1798848537
     },
     "nvidia": {
       "attempts": 1,
@@ -220,12 +220,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -263,10 +261,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798847770
+      "consecutive_errors": 1,
+      "open_until_utc": 1798848537
     },
     "gemini": {
       "recent": [
@@ -458,25 +458,6 @@
     }
   },
   "cache": {
-    "ce803fdf3cceb73091bc8e3c": {
-      "at": 1798675310,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Mauricio Pochettino exige refuerzos para Manchester United en enero",
-        "caption": "Mauricio Pochettino aseguró que el plantel de Manchester United necesita incorporaciones pese a cerrar el año con dos victorias consecutivas. El DT advirtió que el equipo todavía requiere caras nuevas en el mercado de pases para consolidar su levantada.",
-        "cover": "Pochettino exige refuerzos",
-        "visual_subject": "Mauricio Pochettino",
-        "personas": [
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
     "d31c8460f85ca7d694b72da6": {
       "at": 1798675311,
       "provider": "gemini",
@@ -5265,6 +5246,15 @@
           }
         ],
         "problema": "El POST dice que Garnacho no ha jugado en la Premier League desde el 31 de octubre, pero la FUENTE dice que su última aparición en la Premier League fue el 31 de octubre, lo que no necesariamente significa que no haya jugado desde entonces."
+      }
+    },
+    "96a9e13116aadeac30e113af": {
+      "at": 1798847822,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
+        "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en el Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. TalkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida."
       }
     }
   }
