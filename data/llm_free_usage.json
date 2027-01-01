@@ -2,7 +2,7 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 26,
+      "attempts": 27,
       "success": 25,
       "failures": 6,
       "latencies_ms": [
@@ -59,7 +59,7 @@
         70,
         70
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "checks": 17,
       "blocked_until_utc": 1798771419
@@ -94,9 +94,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 21,
+      "attempts": 22,
       "success": 6,
-      "failures": 11,
+      "failures": 12,
       "latencies_ms": [
         21765,
         21723,
@@ -115,10 +115,10 @@
       ],
       "rejections": 4,
       "last_error": "http_429",
-      "blocked_until_utc": 1798820254
+      "blocked_until_utc": 1798822284
     },
     "groq": {
-      "attempts": 45,
+      "attempts": 46,
       "success": 28,
       "failures": 5,
       "latencies_ms": [
@@ -181,7 +181,7 @@
         100,
         85
       ],
-      "rejections": 12,
+      "rejections": 13,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -211,7 +211,6 @@
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -249,6 +248,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -302,7 +302,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -339,6 +338,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej",
         "rej"
@@ -348,7 +348,6 @@
     },
     "openrouter": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -384,13 +383,14 @@
         "err",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 4,
-      "open_until_utc": 1798820254
+      "consecutive_errors": 5,
+      "open_until_utc": 1798822284
     },
     "nvidia": {
       "recent": [
