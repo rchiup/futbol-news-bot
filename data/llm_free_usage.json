@@ -98,8 +98,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 24,
-      "success": 15,
+      "attempts": 25,
+      "success": 16,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -116,7 +116,8 @@
         2381,
         1363,
         809,
-        1938
+        1938,
+        1996
       ],
       "quality": [
         100,
@@ -133,7 +134,8 @@
         100,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 4,
       "last_error": "http_429",
@@ -164,7 +166,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -203,6 +204,7 @@
         "rej",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -398,15 +400,6 @@
     }
   },
   "cache": {
-    "4167bf098feac558b184dec4": {
-      "at": 1798605519,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "River Plate estudia el semestre de los 14 borrados",
-        "caption": "River Plate apartó a 14 jugadores en el mercado invernal; seis meses después, algunos son campeones, otros apenas minutos y uno vuelve ahora."
-      }
-    },
     "e925ba206191b971cc581156": {
       "at": 1798609688,
       "provider": "groq",
@@ -5054,6 +5047,34 @@
         ],
         "ciudad": [
           "Londres"
+        ]
+      }
+    },
+    "133330fe662ae73c6a7ed5f0": {
+      "at": 1798790970,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Liverpool descarta vender a Jeremie Frimpong pese al interés del Dortmund",
+        "caption": "Liverpool ha decidido que Jeremie Frimpong no se moverá en el mercado de enero pese al interés del Borussia Dortmund. El periodista Ben Jacobs, citado por Football365, aseguró que el club no tiene planes de vender y que el jugador tampoco quiere irse. Frimpong, quien apenas ha sumado cinco partidos como titular en Premier y dos en Champions, llegó al Anfield por £29,5 millones en 2025 y tiene contrato hasta 2030.",
+        "cover": "Frimpong se queda",
+        "visual_subject": "Jeremie Frimpong",
+        "personas": [
+          "Jeremie Frimpong",
+          "Andoni Iraola",
+          "Ben Jacobs"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Borussia Dortmund"
+        ],
+        "competicion": [
+          "Premier League",
+          "UEFA Champions League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "Dortmund"
         ]
       }
     }
