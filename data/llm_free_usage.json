@@ -2,7 +2,7 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 38,
+      "attempts": 39,
       "success": 32,
       "failures": 6,
       "latencies_ms": [
@@ -69,7 +69,7 @@
         70,
         100
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "content_rejected",
       "checks": 21,
       "blocked_until_utc": 1798771419
@@ -128,9 +128,9 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 66,
+      "attempts": 67,
       "success": 37,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         735,
         1353,
@@ -197,7 +197,7 @@
       ],
       "rejections": 20,
       "last_error": "http_429",
-      "blocked_until_utc": 1798838278
+      "blocked_until_utc": 1798839858
     },
     "nvidia": {
       "attempts": 1,
@@ -225,7 +225,6 @@
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -263,10 +262,11 @@
         "err",
         "rej",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798839858
     },
     "gemini": {
       "recent": [
@@ -317,7 +317,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -355,7 +354,8 @@
         "ok",
         "rej",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
