@@ -3,10 +3,9 @@
   "providers": {
     "cloudflare": {
       "attempts": 41,
-      "success": 35,
+      "success": 36,
       "failures": 6,
       "latencies_ms": [
-        3721,
         19326,
         2607,
         3522,
@@ -35,10 +34,10 @@
         10112,
         2306,
         6328,
-        4696
+        4696,
+        10459
       ],
       "quality": [
-        70,
         100,
         70,
         70,
@@ -67,11 +66,12 @@
         100,
         70,
         70,
-        85
+        85,
+        70
       ],
       "rejections": 23,
       "last_error": "content_rejected",
-      "checks": 23,
+      "checks": 24,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -321,7 +321,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -355,7 +354,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -458,32 +458,6 @@
     }
   },
   "cache": {
-    "a09f83822dfe6cd4dd374b1b": {
-      "at": 1798672691,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Eduardo Coudet confunde Alavés con Elche y genera polémica",
-        "caption": "Eduardo Coudet, nuevo entrenador de Elche, dijo que los hinchas de Alavés se sentirían identificados con su equipo, confundiendo su último club español con el actual. La confusión surgió en su presentación, mientras el club busca evitar el descenso con un contrato firmado hasta 2028. El Chacho, que ya salvó a Alavés de la caída, asume el reto de revertir la situación del penúltimo de la Liga.",
-        "cover": "Alavés",
-        "visual_subject": "Eduardo Coudet",
-        "personas": [
-          "Eduardo Coudet",
-          "Joaquín Buitrago",
-          "Christian Bragarnik"
-        ],
-        "clubes": [
-          "Elche",
-          "Alavés"
-        ],
-        "competicion": [
-          "Liga"
-        ],
-        "ciudad": [
-          "Elche"
-        ]
-      }
-    },
     "ce803fdf3cceb73091bc8e3c": {
       "at": 1798675310,
       "provider": "gemini",
@@ -5240,6 +5214,57 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "f99b06889b5269b59a99fbd4": {
+      "at": 1798847431,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Alejandro Garnacho quiere dejar Villa",
+            "cita": "Garnacho’s nightmare spell at Villa has left him seeking a January exit",
+            "estado": "ok"
+          },
+          {
+            "dice": "Roma lo apunta",
+            "cita": "Roma are in talks to sign Alejandro Garnacho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alejandro Garnacho busca salir del préstamo en Aston Villa tras una temporada sin minutos",
+            "cita": "Garnacho’s move to Aston Villa has quickly turned into a nightmare",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "la confirmación de Unai Emery de que quiere irse",
+            "cita": "Emery recently confirming the loanee wants to leave already",
+            "estado": "ok"
+          },
+          {
+            "dice": "TalkSPORT informó que Roma está negociando su fichaje",
+            "cita": "Roma are in talks to sign Alejandro Garnacho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club",
+            "cita": "talkSPORT understands Chelsea will only allow Garnacho’s Villa loan to be terminated if a deal is in place for him to join another club",
+            "estado": "ok"
+          },
+          {
+            "dice": "El argentino no ha jugado en la Premier League desde el 31 de octubre",
+            "cita": "His last Premier League appearance for the club was on October 31",
+            "estado": "ok"
+          },
+          {
+            "dice": "quedó como suplente en la Champions contra Barcelona el 3 de noviembre",
+            "cita": "The Argentine has not been in a Villa squad since he was left as an unused substitute in the Champions League against Barcelona on November 3",
+            "estado": "cambiada"
+          }
+        ],
+        "problema": "El POST dice que Garnacho no ha jugado en la Premier League desde el 31 de octubre, pero la FUENTE dice que su última aparición en la Premier League fue el 31 de octubre, lo que no necesariamente significa que no haya jugado desde entonces."
       }
     }
   }
