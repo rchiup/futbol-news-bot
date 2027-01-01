@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 21,
-      "success": 23,
+      "attempts": 23,
+      "success": 24,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -28,7 +28,8 @@
         4549,
         5777,
         3322,
-        2359
+        2359,
+        5495
       ],
       "quality": [
         100,
@@ -53,11 +54,12 @@
         70,
         70,
         100,
+        70,
         70
       ],
-      "rejections": 7,
+      "rejections": 9,
       "last_error": "content_rejected",
-      "checks": 15,
+      "checks": 16,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -90,9 +92,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 17,
+      "attempts": 19,
       "success": 6,
-      "failures": 7,
+      "failures": 9,
       "latencies_ms": [
         21765,
         21723,
@@ -114,7 +116,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 37,
+      "attempts": 39,
       "success": 24,
       "failures": 5,
       "latencies_ms": [
@@ -169,7 +171,7 @@
         85,
         85
       ],
-      "rejections": 8,
+      "rejections": 10,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -194,14 +196,12 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "err",
         "ok",
-        "err",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -237,7 +237,9 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -291,9 +293,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -329,15 +328,16 @@
         "ok",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -375,9 +375,11 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "err",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -432,32 +434,6 @@
     }
   },
   "cache": {
-    "359e3eefa83d8991590d5769": {
-      "at": 1798627585,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Ollie Watkins quiere quedarse en Al-Hilal pero Manchester United lo busca",
-        "caption": "Ollie Watkins dijo en un video que quiere quedarse en Al-Hilal. Manchester United lo mencionó nuevamente en una reunión interna y lo valora como delantero ideal, pero el fichaje está complicado. Al-Hilal no lo quiere vender, Watkins cobra un salario elevado y, para Romano, la situación está quieta por ahora.",
-        "cover": "",
-        "visual_subject": "Ollie Watkins",
-        "personas": [
-          "Ollie Watkins",
-          "Fabrizio Romano",
-          "Mauricio Pochettino"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Al-Hilal",
-          "Aston Villa",
-          "Nottingham Forest"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "c9c24c193b1c9d3562dd3afd": {
       "at": 1798627817,
       "provider": "groq",
@@ -5175,6 +5151,47 @@
           "London",
           "Mónaco"
         ]
+      }
+    },
+    "880f07e6a8d40bf2e84fe487": {
+      "at": 1798810474,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Fernando Zampedri entra entre los diez mejores goleadores",
+            "cita": "se metió entre los diez máximos goleadores del mundo en 2026",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fernando Zampedri supera a Messi",
+            "cita": "",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "Fernando Zampedri anotó 40 goles en 48 partidos en 2026",
+            "cita": "convirtió 40 tantos en 48 partidos con la camiseta de Universidad Católica",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fernando Zampedri quedó noveno en el ranking mundial de goleadores",
+            "cita": "ocupa el noveno puesto",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fernando Zampedri superó en promedio a Lionel Messi",
+            "cita": "su promedio de gol por partido (0,83) es ligeramente superior al del rosarino (0,82)",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fernando Zampedri se convirtió en el máximo artillero del fútbol chileno por séptima temporada consecutiva",
+            "cita": "convirtió 30 goles en 28 partidos, una cifra que le permitió consagrarse como máximo artillero del certamen por séptima vez consecutiva",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST afirma que Fernando Zampedri supera a Messi, cuando en realidad quedó a un gol de él en el ranking mundial de goleadores"
       }
     }
   }

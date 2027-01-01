@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2027-01-01T13:31:42.953985+00:00",
+  "checked_at_utc": "2027-01-01T13:33:39.006466+00:00",
   "local_hour": 10,
-  "community_replies": "waiting",
+  "community_replies": "no_match",
   "statuses": {
     "published": 1187,
-    "draft": 524,
+    "draft": 523,
     "awaiting_ai": 25,
-    "needs_review": 956,
+    "needs_review": 957,
     "publish_error": 39,
     "duplicate": 253
   },
@@ -38,17 +38,17 @@
   ],
   "free_llm_metrics": {
     "date_utc": "2027-01-01",
-    "last_success": "groq",
+    "last_success": "cloudflare",
     "providers": {
       "cloudflare": {
-        "attempts": 21,
-        "success": 23,
+        "attempts": 23,
+        "success": 24,
         "failures": 6,
-        "avg_latency_ms": 5700,
-        "avg_readability": 84.3,
-        "rejections": 7,
+        "avg_latency_ms": 5691,
+        "avg_readability": 83.8,
+        "rejections": 9,
         "last_error": "content_rejected",
-        "recent_availability": 0.8,
+        "recent_availability": 0.79,
         "circuit_open": false,
         "demoted": false
       },
@@ -65,26 +65,26 @@
         "demoted": false
       },
       "openrouter": {
-        "attempts": 17,
+        "attempts": 19,
         "success": 6,
-        "failures": 7,
+        "failures": 9,
         "avg_latency_ms": 139039,
         "avg_readability": 92.5,
         "rejections": 4,
         "last_error": "timeout",
-        "recent_availability": 0.58,
+        "recent_availability": 0.52,
         "circuit_open": false,
         "demoted": false
       },
       "groq": {
-        "attempts": 37,
+        "attempts": 39,
         "success": 24,
         "failures": 5,
         "avg_latency_ms": 1298,
         "avg_readability": 92.5,
-        "rejections": 8,
+        "rejections": 10,
         "last_error": "content_rejected",
-        "recent_availability": 0.76,
+        "recent_availability": 0.78,
         "circuit_open": false,
         "demoted": false
       },
