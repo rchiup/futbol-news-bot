@@ -4,7 +4,7 @@
     "cloudflare": {
       "attempts": 11,
       "success": 8,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         21827,
         2963,
@@ -27,12 +27,12 @@
       ],
       "rejections": 4,
       "last_error": "http_429",
-      "checks": 6,
-      "blocked_until_utc": 1798767262
+      "checks": 7,
+      "blocked_until_utc": 1798771419
     },
     "gemini": {
-      "attempts": 16,
-      "success": 7,
+      "attempts": 17,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         748,
@@ -41,7 +41,8 @@
         1037,
         910,
         564,
-        995
+        995,
+        740
       ],
       "quality": [
         100,
@@ -50,6 +51,7 @@
         70,
         100,
         100,
+        70,
         70
       ],
       "rejections": 9,
@@ -74,8 +76,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 9,
-      "success": 6,
+      "attempts": 11,
+      "success": 8,
       "failures": 3,
       "latencies_ms": [
         1152,
@@ -83,7 +85,9 @@
         1221,
         1066,
         887,
-        1062
+        1062,
+        730,
+        735
       ],
       "quality": [
         100,
@@ -91,19 +95,19 @@
         100,
         100,
         70,
-        70
+        70,
+        100,
+        100
       ],
       "rejections": 0,
       "last_error": "http_429",
       "blocked_until_utc": 1798765771
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "err",
         "err",
         "rej",
         "err",
@@ -141,6 +145,8 @@
         "ok",
         "ok",
         "err",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -148,7 +154,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -184,6 +189,7 @@
         "rej",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -204,7 +210,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -229,14 +234,15 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 5,
-      "open_until_utc": 1798767262
+      "consecutive_errors": 6,
+      "open_until_utc": 1798771419
     },
     "openrouter": {
       "recent": [
@@ -334,82 +340,6 @@
     }
   },
   "cache": {
-    "0f896d75d3302143cdfc9581": {
-      "at": 1798589715,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Enzo Maresca duda de sumar refuerzos para el Manchester City",
-        "caption": "Enzo Maresca admitió que el Manchester City podría afrontar el resto de la temporada sin nuevas incorporaciones en el mercado de enero. El DT deberá potenciar el plantel actual para sostener la pelea por el título ante la incertidumbre sobre posibles fichajes.",
-        "cover": "Sin refuerzos",
-        "visual_subject": "Enzo Maresca",
-        "personas": [
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester"
-        ]
-      }
-    },
-    "51f4562999e337f407ce5229": {
-      "at": 1798589720,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Max Verstappen elegido mejor piloto por sexto año",
-        "caption": "Max Verstappen superó a Andrea Kimi Antonelli en la votación de los jefes de equipos. El neerlandés ganó cinco de los últimos ocho grandes premios y se consolidó como el mejor de la grilla por sexto año consecutivo.",
-        "cover": "6 años",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Andrea Kimi Antonelli"
-        ],
-        "clubes": [
-          "Red Bull Racing",
-          "Mercedes",
-          "Racing Bulls",
-          "Aston Martin",
-          "Ferrari",
-          "Alpine"
-        ],
-        "competicion": "F1",
-        "ciudad": ""
-      }
-    },
-    "20be1c9b96e88f9a8503451d": {
-      "at": 1798589726,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Verstappen descarta las 500 Millas",
-        "caption": "Max Verstappen no participará en las 500 Millas de Indianápolis, pero correrá en las 24 Horas de Daytona con Mercedes en la categoría GTD Pro, donde compartirá pista con Nicolás Varrone, que irá con Chevrolet. Verstappen se prepara para esta carrera después de descartar la otra.",
-        "cover": "Daytona",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Nicolás Varrone"
-        ],
-        "clubes": [
-          "Red Bull Racing",
-          "Mercedes",
-          "Chevrolet"
-        ],
-        "competicion": [
-          "500 Millas de Indianápolis",
-          "24 Horas de Daytona"
-        ],
-        "ciudad": [
-          "Indianápolis",
-          "Daytona"
-        ]
-      }
-    },
     "e1d14c40e8921117b6283afa": {
       "at": 1798589731,
       "provider": "cloudflare",
@@ -5009,6 +4939,50 @@
           25,
           60
         ]
+      }
+    },
+    "87b8d4e755568557533d8360": {
+      "at": 1798767577,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River afrontará un 2027 cargado con dos superclásicos y la Libertadores",
+        "caption": "El equipo de Leo Ponzio regresa a la Copa Libertadores tras ausentarse en 2026. El calendario incluye la disputa de dos finales frente a Boca y la triple competencia oficial."
+      }
+    },
+    "668d14bfd009f22267adf2b7": {
+      "at": 1798767579,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Real Madrid evalúa volver a Franco Mastantuono por lesión de Endrick",
+        "caption": "Franco Mastantuono podría regresar al Real Madrid procedente de la Fiorentina tras la baja de tres a cinco meses de Endrick. Según informó el especialista en mercado de pases Nicolò Schira en X, el club merengue estudia la opción, mientras el agente del mediocampista ya recibió ofertas de cuatro equipos para una cesión de seis meses."
+      }
+    },
+    "9acbaadf727328570fdd91e3": {
+      "at": 1798767580,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid evalúa volver a Franco Mastantuono por lesión de Endrick",
+            "cita": "el club merengue analiza la posibilidad de retener al mediocampista argentino",
+            "estado": "ok"
+          },
+          {
+            "dice": "Franco Mastantuono podría regresar al Real Madrid procedente de la Fiorentina tras la baja de tres a cinco meses de Endrick.",
+            "cita": "Franco Mastantuono podría regresar al Real Madrid procedente de la Fiorentina y ahora podría quedarse en Madrid tras la lesión de Endrick.",
+            "estado": "ok"
+          },
+          {
+            "dice": "Según informó el especialista en mercado de pases Nicolò Schira en X, el club merengue estudia la opción, mientras el agente del mediocampista ya recibió ofertas de cuatro equipos para una cesión de seis meses.",
+            "cita": "el agente de Mastantuono ya ha recibido ofertas de 4 clubes para una cesión de seis meses",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
