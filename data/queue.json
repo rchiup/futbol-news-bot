@@ -201131,10 +201131,43 @@
     "sport": "FUTBOL",
     "score": 34,
     "queued_at": "2026-12-31T15:26:49.463031+00:00",
-    "status": "awaiting_ai",
+    "status": "draft",
     "editor_audience_score": 25,
     "article_checked_at": "2026-12-31T15:29:17.382009+00:00",
-    "context_mode": "rss_only"
+    "context_mode": "rss_only",
+    "visual_subject": "Alvaro Arbeloa",
+    "cover_text": "Sigue Arbeloa",
+    "visual_entities": {
+      "personas": [
+        "Alvaro Arbeloa",
+        "Calvin Bassey",
+        "Piero Hincapie",
+        "Christos Tzolis",
+        "Shahid Khan",
+        "Sergej Jakirovic",
+        "Eddie Howe",
+        "Vitor Pereira"
+      ],
+      "clubes": [
+        "Fulham",
+        "Arsenal",
+        "Nottingham Forest",
+        "Brighton",
+        "Hull",
+        "Newcastle",
+        "Real Madrid"
+      ],
+      "competicion": [
+        "Premier League"
+      ],
+      "ciudad": []
+    },
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Alvaro Arbeloa sigue como DT de Fulham",
+    "caption": "A pesar de la derrota 2-1 ante Arsenal, Arbeloa se mantiene en el cargo. Fulham está en zona de descenso con 4 victorias en 21 partidos. TalkSPORT informa que Arbeloa dirigirá al equipo contra Nottingham Forest el fin de semana.",
+    "ai_generated_at": "2027-01-01T00:00:47.093581+00:00",
+    "editor_ready_at": "2027-01-01T00:00:47.093581+00:00"
   },
   {
     "id": "23eb991cc2ab150fbf08",
@@ -201832,11 +201865,13 @@
     "sport": "FUTBOL",
     "score": 20,
     "queued_at": "2026-12-31T18:21:21.643372+00:00",
-    "status": "awaiting_ai",
+    "status": "needs_review",
     "article_checked_at": "2026-12-31T18:21:45.665315+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 0,
-    "draft_retry_at": "2026-12-31T19:11:49.873889+00:00"
+    "draft_retry_at": "2026-12-31T19:11:49.873889+00:00",
+    "board_draft_at": "2027-01-01T00:00:47.093581+00:00",
+    "review_reason": "llm_copy_failed_validation"
   },
   {
     "id": "4ca381a6d0004ed7d13b",
@@ -201860,29 +201895,35 @@
         "Fausto Vera"
       ],
       "clubes": [
-        "River"
+        "River",
+        "Mineiro"
       ],
       "competicion": [],
       "ciudad": []
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "Fausto Vera deja River porque no usó la opción de compra",
-    "caption": "Fausto Vera anunció su regreso a Atlético Mineiro tras su salida de River. El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión. En su post de despedida agradeció al club gigante y a la hinchada.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Fausto Vera se despide de River",
+    "caption": "Fausto Vera dejó un mensaje para los hinchas de River en su último día de vínculo con el club. El volante central vuelve al Mineiro porque el CARP no ejerció la opción de compra.",
     "ai_generated_at": "2026-12-31T18:33:31.173590+00:00",
     "editor_ready_at": "2026-12-31T18:33:31.173590+00:00",
     "fact_check": {
-      "reason": "changed_fact",
-      "detail": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP",
+      "reason": "",
+      "detail": "",
       "by": "cloudflare",
-      "text": "96f9a6a9f95a3575"
+      "text": "fa06463212b96e8d"
     },
     "copy_before_review": {
       "headline": "Fausto Vera deja River porque el club no usó opción de compra",
       "caption": "Fausto Vera anunció su regreso a Atlético Mineiro tras la salida de River. El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión. En su post de despedida agradeció al club gigante y a la hinchada."
     },
-    "copy_review": "fixed:groq",
-    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00"
+    "fact_rewrite": {
+      "before": {
+        "headline": "Fausto Vera deja River porque no usó la opción de compra",
+        "caption": "Fausto Vera anunció su regreso a Atlético Mineiro tras su salida de River. El volante central señaló que River no ejerció la cláusula de compra incluida en su cesión. En su post de despedida agradeció al club gigante y a la hinchada."
+      },
+      "why": "El POST cambia quién no ejerció la opción de compra, diciendo que fue River cuando en realidad fue el CARP"
+    }
   },
   {
     "id": "31d4d24b8376a39b2b90",
@@ -201942,31 +201983,39 @@
     "context_mode": "rss_only",
     "editor_audience_score": 25,
     "visual_subject": "Enzo Díaz",
-    "cover_text": "Enzo Díaz",
+    "cover_text": "Racing",
     "visual_entities": {
       "personas": [
         "Enzo Díaz",
+        "Barros Schelotto",
         "Guillermo Barros Schelotto"
       ],
       "clubes": [
-        "Racing"
+        "Racing",
+        "San Pablo"
       ],
       "competicion": [],
       "ciudad": []
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "Enzo Díaz se incorpora a Racing tras charla con Barros Schelotto",
-    "caption": "Enzo Díaz, lateral izquierdo ex San Pablo, firmó con Racing y dijo que le gustó lo que le planteó el técnico Guillermo Barros Schelotto. El nuevo DT de la Academia lo convenció con su proyecto y la idea de ser titular en la banda.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Enzo Díaz se suma a Racing",
+    "caption": "Enzo Díaz, nuevo jugador de Racing, contó que habló con el técnico Guillermo Barros Schelotto y le gustó lo que le planteó. El lateral izquierdo llega a la Academia después de su paso por San Pablo.",
     "ai_generated_at": "2026-12-31T18:59:22.647699+00:00",
     "editor_ready_at": "2026-12-31T18:59:22.647699+00:00",
     "fact_check": {
-      "reason": "unsupported_claim",
-      "detail": "El POST agrega que el técnico lo convenció con su proyecto y la idea de ser titular en la banda, lo que no se menciona en la FUENTE",
+      "reason": "",
+      "detail": "",
       "by": "cloudflare",
-      "text": "e9336057318f6eda"
+      "text": "54020f9c36facb8e"
     },
-    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00"
+    "fact_rewrite": {
+      "before": {
+        "headline": "Enzo Díaz se incorpora a Racing tras charla con Barros Schelotto",
+        "caption": "Enzo Díaz, lateral izquierdo ex San Pablo, firmó con Racing y dijo que le gustó lo que le planteó el técnico Guillermo Barros Schelotto. El nuevo DT de la Academia lo convenció con su proyecto y la idea de ser titular en la banda."
+      },
+      "why": "El POST agrega que el técnico lo convenció con su proyecto y la idea de ser titular en la banda, lo que no se menciona en la FUENTE"
+    }
   },
   {
     "id": "9b854ca898c8f023cc55",
@@ -201983,34 +202032,40 @@
     "article_checked_at": "2026-12-31T19:06:40.287977+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 50,
-    "visual_subject": "",
-    "cover_text": "",
+    "visual_subject": "Leo Ponzio",
+    "cover_text": "River 2027",
     "visual_entities": {
       "personas": [
         "Leo Ponzio"
       ],
       "clubes": [
-        "Boca",
-        "River"
+        "River",
+        "Boca"
       ],
       "competicion": [
         "Liga Profesional"
       ],
       "ciudad": []
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "River 2027 tendrá dos finales contra Boca y vuelve a la Libertadores",
-    "caption": "River Plate enfrentará dos finales contra Boca Juniors en 2027, según el nuevo fixture. El Millonario de Leo Ponzio también volverá a la Copa Libertadores tras ausentarse en 2026 y disputará la Liga Profesional en la misma temporada.",
+    "llm_provider": "gemini",
+    "llm_model": "gemini-3.1-flash-lite",
+    "headline": "River afrontará un 2027 cargado con dos superclásicos y la Libertadores",
+    "caption": "El equipo de Leo Ponzio regresa a la Copa Libertadores tras ausentarse en 2026. El calendario incluye la disputa de dos finales frente a Boca y la triple competencia oficial.",
     "ai_generated_at": "2026-12-31T19:12:47.351528+00:00",
     "editor_ready_at": "2026-12-31T19:12:47.351528+00:00",
     "fact_check": {
-      "reason": "changed_fact",
-      "detail": "El POST agrega que el regreso a la Copa es a la Copa Libertadores, cuando la FUENTE solo menciona 'la vuelta a la Copa' sin especificar",
+      "reason": "",
+      "detail": "",
       "by": "cloudflare",
-      "text": "e9ead7c7d6348327"
+      "text": "73a82d63c645d8f9"
     },
-    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00"
+    "fact_rewrite": {
+      "before": {
+        "headline": "River 2027 tendrá dos finales contra Boca y vuelve a la Libertadores",
+        "caption": "River Plate enfrentará dos finales contra Boca Juniors en 2027, según el nuevo fixture. El Millonario de Leo Ponzio también volverá a la Copa Libertadores tras ausentarse en 2026 y disputará la Liga Profesional en la misma temporada."
+      },
+      "why": "El POST agrega que el regreso a la Copa es a la Copa Libertadores, cuando la FUENTE solo menciona 'la vuelta a la Copa' sin especificar"
+    }
   },
   {
     "id": "42648106561111146897",
@@ -202235,7 +202290,7 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-31T19:45:44.550859+00:00",
-    "status": "draft",
+    "status": "published",
     "article_checked_at": "2026-12-31T19:46:18.914470+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 80,
@@ -202249,19 +202304,92 @@
       "competicion": [],
       "ciudad": []
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "Ángel Romero se despide de Boca y agradece a la hinchada",
-    "caption": "Ángel Romero anunció su salida de Boca Juniors tras finalizar su contrato y dedicó un emotivo mensaje a la hinchada. El delantero indicó que continuará su carrera en otro club, aunque no reveló el destino.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Ángel Romero se despidió de Boca agradeciendo el sueño cumplido",
+    "caption": "Ángel Romero agradeció a Boca por el sueño cumplido, su mensaje revelador y la dedicatoria a los hinchas. Su contrato terminó y seguirá su carrera lejos del club.",
     "ai_generated_at": "2026-12-31T19:53:10.937400+00:00",
     "editor_ready_at": "2026-12-31T19:53:10.937400+00:00",
     "fact_check": {
-      "reason": "unsupported_claim",
-      "detail": "El POST agrega que Ángel Romero no reveló el destino de su carrera, lo que no se menciona en la FUENTE.",
+      "reason": "",
+      "detail": "",
       "by": "cloudflare",
-      "text": "5c2e195bfab787ee"
+      "text": "0a9a0dd82766f9a6"
     },
-    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00"
+    "copy_before_review": {
+      "headline": "Ángel Romero se despidió de Boca",
+      "caption": "Ángel Romero agradeció a Boca por el sueño cumplido. Su contrato terminó y seguirá su carrera lejos del club."
+    },
+    "copy_review": "fixed:openrouter",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Ángel Romero se despide de Boca y agradece a la hinchada",
+        "caption": "Ángel Romero anunció su salida de Boca Juniors tras finalizar su contrato y dedicó un emotivo mensaje a la hinchada. El delantero indicó que continuará su carrera en otro club, aunque no reveló el destino."
+      },
+      "why": "El POST agrega que Ángel Romero no reveló el destino de su carrera, lo que no se menciona en la FUENTE."
+    },
+    "direct_facebook_page_id": "232722234875",
+    "facebook_attempt_at": "2027-01-01T00:00:47.093581+00:00",
+    "facebook_format": "photo",
+    "direct_facebook_status": "published",
+    "direct_facebook_id": "232722234875_1915264900603263",
+    "direct_facebook_url": "https://www.facebook.com/232722234875/posts/1915264900603263",
+    "photo_checked_at": "2027-01-01T00:05:30.773769+00:00",
+    "ai_art_used": false,
+    "photo_used": false,
+    "portrait_used": false,
+    "reference_photo_used": false,
+    "visual_mode": "editorial_typography",
+    "promotion": {
+      "hashtags": [
+        "BocaJuniors",
+        "Futbol"
+      ],
+      "mentions": []
+    },
+    "format_reason": "below_target_0.46",
+    "video_style": "instagram",
+    "ig_audio": "music",
+    "ig_voice_percent": 50,
+    "script_version": "retention-1",
+    "reel_quality": {
+      "version": 7,
+      "duration": 8.03,
+      "mean_db": -16.8,
+      "peak_db": -3.8,
+      "longest_pause_s": 0.0,
+      "in_target_12_25s": false,
+      "platforms": {
+        "instagram": true,
+        "tiktok": true,
+        "youtube_shorts": true
+      },
+      "tts_engine": "edge",
+      "caption_timing": "words",
+      "continuous_voice": false,
+      "audio_mode": "music",
+      "cover": "Boca",
+      "scenes": 6,
+      "caption_bounds_s": [
+        0,
+        1.41,
+        2.67,
+        4.47,
+        5.52,
+        7.37,
+        8.05
+      ],
+      "background_count": 1,
+      "extra_credits": []
+    },
+    "publish_format": "reel",
+    "format_attempt_at": "2027-01-01T00:00:47.093581+00:00",
+    "video_signature": "84790cb0e6e05810eccbf8a369e952be79bf7310628967978b82e9a7c31b5f7f",
+    "reel_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798761963/football-news-bot/reels/3147b71a96d44be2f7f5-84790cb0e6e0.mp4",
+    "ig_duration": 8.03,
+    "ig_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798761963/football-news-bot/reels/3147b71a96d44be2f7f5-84790cb0e6e0.mp4",
+    "posted_at": "2027-01-01T00:00:47.093581+00:00",
+    "instagram_media_id": "18113841335339051"
   },
   {
     "id": "80bc846fc741ca41d2bf",
@@ -202288,7 +202416,7 @@
     "sport": "FUTBOL",
     "score": 34,
     "queued_at": "2026-12-31T20:07:56.932459+00:00",
-    "status": "draft",
+    "status": "needs_review",
     "editor_audience_score": 25,
     "article_checked_at": "2026-12-31T20:21:44.928753+00:00",
     "context_mode": "rss_only",
@@ -202327,7 +202455,16 @@
       "by": "cloudflare",
       "text": "c8234591ac63cb32"
     },
-    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00"
+    "fact_check_retry_at": "2027-01-01T00:00:38.581923+00:00",
+    "fact_rewrite": {
+      "before": {
+        "headline": "River Plate y Botafogo discrepan sobre oferta de $10 M por Montoro",
+        "caption": "River Plate presentó una propuesta de 10 millones de dólares por el atacante Álvaro Montoro. Sin embargo, el club brasileño comunicó que la transferencia se cerró en 9 millones, con el 90 % de los derechos por 6,5 M netos. El desacuerdo surge mientras Botafogo, descendido a la segunda división, busca recuperar la inversión."
+      },
+      "why": "El POST cambia el sentido de la noticia, sugiriendo que hay un desacuerdo actual entre River Plate y Botafogo sobre la oferta, cuando en realidad la noticia informa sobre la oferta de River Plate y la"
+    },
+    "quality_hold": "changed_fact",
+    "editorial_rechecked": true
   },
   {
     "id": "40832a915c84b1b8ac63",
@@ -202354,10 +202491,11 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2026-12-31T21:29:29.841442+00:00",
-    "status": "awaiting_ai",
+    "status": "needs_review",
     "editor_audience_score": 25,
     "article_checked_at": "2026-12-31T23:28:02.953546+00:00",
-    "context_mode": "rss_only"
+    "context_mode": "rss_only",
+    "review_reason": "llm_copy_failed_validation"
   },
   {
     "id": "30049b845d64e85c6c74",
@@ -202401,7 +202539,7 @@
     "llm_provider": "groq",
     "llm_model": "openai/gpt-oss-120b",
     "headline": "Agustín Marchesín se despide de Boca tras no renovar",
-    "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que había declarado su hinchada al club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que se haya concretado un nuevo destino.",
+    "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que se había declarado hincha del club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que tenga ya un nuevo destino.",
     "ai_generated_at": "2026-12-31T21:55:57.068845+00:00",
     "editor_ready_at": "2026-12-31T21:55:57.068845+00:00",
     "fact_check": {
@@ -202410,7 +202548,12 @@
       "by": "cloudflare",
       "text": "65506fd75905db23"
     },
-    "fact_check_retry_at": "2027-01-01T00:02:56.537625+00:00"
+    "fact_check_retry_at": "2027-01-01T00:02:56.537625+00:00",
+    "copy_before_review": {
+      "headline": "Agustín Marchesín se despide de Boca tras no renovar",
+      "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que había declarado su hinchada al club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que se haya concretado un nuevo destino."
+    },
+    "copy_review": "fixed:groq"
   },
   {
     "id": "bb6b391d4abba982ac30",

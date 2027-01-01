@@ -1,246 +1,82 @@
 {
-  "date_utc": "2026-12-31",
+  "date_utc": "2027-01-01",
   "providers": {
-    "gemini": {
-      "attempts": 20,
-      "success": 9,
-      "failures": 5,
-      "latencies_ms": [
-        893,
-        969,
-        1006,
-        944,
-        800,
-        921,
-        1121,
-        989,
-        1598
-      ],
-      "quality": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "rejections": 6,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
-    "openrouter": {
-      "attempts": 40,
-      "success": 23,
-      "failures": 5,
-      "latencies_ms": [
-        55868,
-        340422,
-        72842,
-        25879,
-        723652,
-        69862,
-        70117,
-        124180,
-        65849,
-        55793,
-        13154,
-        12112,
-        122267,
-        40533,
-        9739,
-        35299,
-        46719,
-        165088,
-        15062,
-        36453,
-        153903,
-        180497,
-        423229
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        70,
-        70,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        70,
-        100,
-        100,
-        100,
-        70
-      ],
-      "rejections": 12,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
-    },
     "cloudflare": {
-      "attempts": 50,
-      "success": 37,
+      "attempts": 8,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
-        3786,
-        3946,
-        3505,
-        2552,
-        6582,
-        3670,
-        4695,
-        2696,
-        2832,
-        7622,
-        3112,
-        2901,
-        4604,
-        5938,
-        3639,
-        5101,
-        4165,
-        9411,
-        4760,
-        2588,
-        4707,
-        4668,
-        3331,
-        4752,
-        7648,
-        5368,
-        12642,
-        3707,
-        3159,
-        3759
+        21827,
+        2963,
+        5514,
+        3847,
+        7155,
+        3721,
+        19326,
+        2607
       ],
       "quality": [
         100,
         100,
+        70,
+        70,
         100,
+        70,
         100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
-        70,
         70
       ],
-      "rejections": 28,
+      "rejections": 4,
       "last_error": "content_rejected",
-      "checks": 15
+      "checks": 4
     },
-    "groq": {
-      "attempts": 100,
-      "success": 42,
-      "failures": 42,
+    "gemini": {
+      "attempts": 4,
+      "success": 1,
+      "failures": 0,
       "latencies_ms": [
-        1256,
-        1486,
-        1429,
-        1131,
-        1559,
-        723,
-        910,
-        1973,
-        1272,
-        661,
-        1750,
-        1598,
-        1630,
-        1471,
-        1586,
-        1293,
-        1962,
-        1552,
-        1252,
-        1751,
-        1720,
-        937,
-        1399,
-        1322,
-        1733,
-        1746,
-        1496,
-        1654,
-        1284,
-        1400
+        748
       ],
       "quality": [
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        100,
-        85,
-        100,
-        85,
-        85,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
+        100
+      ],
+      "rejections": 3,
+      "last_error": "content_rejected"
+    },
+    "openrouter": {
+      "attempts": 4,
+      "success": 1,
+      "failures": 2,
+      "latencies_ms": [
+        21765
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
+    },
+    "groq": {
+      "attempts": 3,
+      "success": 2,
+      "failures": 1,
+      "latencies_ms": [
+        1152,
+        616
+      ],
+      "quality": [
         100,
         100
       ],
-      "rejections": 16,
+      "rejections": 0,
       "last_error": "http_429",
-      "blocked_until_utc": 1798761552
+      "blocked_until_utc": 1798762177
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "rej",
-        "err",
         "ok",
         "err",
         "ok",
@@ -276,18 +112,17 @@
         "err",
         "ok",
         "err",
+        "ok",
+        "err",
+        "ok",
         "ok",
         "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798761552
+      "open_until_utc": 1798762177
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "err",
         "ok",
@@ -323,25 +158,17 @@
         "ok",
         "err",
         "err",
+        "rej",
+        "rej",
+        "rej",
+        "ok",
         "rej"
       ],
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
-        "rej",
-        "rej",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -366,6 +193,18 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
+        "ok",
+        "rej",
         "ok",
         "ok",
         "ok",
@@ -378,10 +217,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -415,7 +250,11 @@
         "ok",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "rej",
+        "err",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
       "open_until_utc": 0
@@ -470,285 +309,6 @@
     }
   },
   "cache": {
-    "4d9e306e964ba4d59fbd7489": {
-      "at": 1798565654,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Alexis Mac Allister compara a Liverpool con Boca y elige a River",
-        "caption": "El volante argentino trazó un paralelismo entre su club actual y el Xeneize por la pasión de sus hinchas. Además, señaló que el Manchester United sería el equipo inglés que más se asemeja a River.",
-        "cover": "Mac Allister",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Boca Juniors",
-          "River Plate",
-          "Manchester United"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool",
-          "Buenos Aires"
-        ]
-      }
-    },
-    "047806bf7b5fe4b44b4dc1a4": {
-      "at": 1798571624,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Diego Martínez se incorpora a Independiente del Valle para 2027",
-        "caption": "Diego Martínez, ex DT de Huracán, posó con la camiseta de Independiente del Valle. El club ecuatoriano lo presentó de cara a la temporada 2027, reforzando su plantel técnico.",
-        "cover": "Nuevo DT",
-        "visual_subject": "Diego Martínez",
-        "personas": [
-          "Diego Martínez"
-        ],
-        "clubes": [
-          "Huracán",
-          "Independiente del Valle"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "d6c0c78009e6db1e87a800c5": {
-      "at": 1798571626,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Max Verstappen critica nuevo reglamento y se compara con Tadej Pogacar",
-        "caption": "Max Verstappen dijo que el nuevo reglamento de Fórmula 1 le parece injusto y comparó su forma de trabajar con la del ciclista Tadej Pogacar. El piloto holandés expresó su postura en una entrevista publicada por Olé Argentina, generando debate entre la comunidad de la máxima categoría.",
-        "cover": "Reglamento",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Tadej Pogacar"
-        ],
-        "clubes": [
-          "Red Bull Racing"
-        ],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": []
-      }
-    },
-    "5790994804e78e1ad56a03b0": {
-      "at": 1798573240,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y AFA pactan Copa de Campeones Argentina-Uruguay 2027",
-        "caption": "Boca confirmó que la AFA y la AUF acordaron crear una Copa de Campeones entre los campeones de Argentina y Uruguay, con su debut en 2027. El torneo oficial buscará revivir las históricas finales rioplatenses y reunirá a los dos equipos campeones de cada país. Según Perfil Deportes, la competición será organizada por ambas federaciones y se jugará en formato de ida y vuelta.",
-        "cover": "Copa 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca"
-        ],
-        "competicion": [
-          "Copa de Campeones Argentina-Uruguay"
-        ],
-        "ciudad": []
-      }
-    },
-    "088f02435a0459f754fd18da": {
-      "at": 1798574667,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Alexis Mac Allister compara pasión de Liverpool y Boca",
-        "caption": "Alexis Mac Allister dijo que los hinchas de Liverpool y Boca comparten un enorme sentido de pertenencia. En la entrevista, el mediocampista también analizó el Mundial, el recambio generacional y la alegría de haber jugado junto a su hermano Kevin, según Perfil Deportes.",
-        "cover": "Pasión Liverpool",
-        "visual_subject": "Alexis Mac Allister",
-        "personas": [
-          "Alexis Mac Allister",
-          "Kevin Mac Allister"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Mundial"
-        ],
-        "ciudad": []
-      }
-    },
-    "7d5bf27602a84dcf71f8bcf8": {
-      "at": 1798576345,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca, Ferro y Racing de Chivilcoy vencen en la Liga Nacional",
-        "caption": "Boca, Ferro y Racing de Chivilcoy ganaron sus encuentros en la jornada del lunes. Los triunfos se registraron en la élite del básquet argentino.",
-        "cover": "Triunfos",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Ferro",
-          "Racing de Chivilcoy"
-        ],
-        "competicion": [
-          "Liga Nacional"
-        ],
-        "ciudad": []
-      }
-    },
-    "b6c8f52f5ca12b4ef04e9819": {
-      "at": 1798578075,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Lionel Messi llama a Martín Pino para ficharlo por CD Eldense",
-        "caption": "Lionel Messi llamó personalmente a Martín Pino, goleador del Ascenso, para incorporarlo al CD Eldense. El entrenador de Godoy Cruz, Pablo De Muner, confirmó la intervención del astro y describió la negociación apresurada con papeles aún pendientes. Messi es propietario del club español desde octubre, lo que le permite influir en fichajes de la segunda división.",
-        "cover": "Messi llama",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi",
-          "Martín Pino",
-          "Pablo De Muner"
-        ],
-        "clubes": [
-          "CD Eldense",
-          "Godoy Cruz"
-        ],
-        "competicion": [
-          "segunda división española"
-        ],
-        "ciudad": []
-      }
-    },
-    "33752b03d237a08a629143c4": {
-      "at": 1798579634,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y Nacional pactan Copa Río sin aval de Conmebol",
-        "caption": "Boca Juniors y Nacional de Montevideo acordaron una final de la Copa Río de la Plata, pero el torneo aún carece de reconocimiento oficial de la Conmebol. El acuerdo es verbal entre la AFA y la AUF, surgido en conversaciones iniciadas en 2025 bajo Ignacio Alonso, y falta la confirmación de si la competición será oficial. Si se confirma, Boca tendría la posibilidad de disputar hasta nueve competencias en 2027, lo que genera dudas sobre la sobrecarga de su calendario.",
-        "cover": "Copa Río",
-        "visual_subject": "",
-        "personas": [
-          "Ignacio Alonso"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Nacional"
-        ],
-        "competicion": [
-          "Copa Río de la Plata"
-        ],
-        "ciudad": [
-          "Montevideo"
-        ]
-      }
-    },
-    "4287d79da68b984a102cb979": {
-      "at": 1798581326,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Al Hilal lanza oferta de 300 M€ a Simeone del Atlético",
-        "caption": "Diego Simeone, técnico del Atlético de Madrid, recibió una supuesta oferta del Al Hilal de Arabia Saudí de 300 millones de euros en cuatro años. Según Infobae, la propuesta incluiría 50 millones netos por temporada más 100 millones para cubrir la cláusula de rescisión, aunque el club saudí aún no ha presentado una oferta oficial. De concretarse, lo convertiría en el entrenador mejor pagado de la historia del fútbol.",
-        "cover": "300 M€",
-        "visual_subject": "Diego Simeone",
-        "personas": [
-          "Diego Simeone"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Al Hilal"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "0b07966f76dde219bc605a21": {
-      "at": 1798582984,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Diez promesas argentinas abandonan el fútbol local en 2026",
-        "caption": "Diez jóvenes talentos que se consolidaban en Argentina dejaron el país durante 2026. Olé enumera a jugadores como ezequielzeballos, joaquinfreitas y mateodelblanco, que se fueron tras brillar en sus clubes. La salida de estas promesas alimenta el debate sobre la fuga de talento del fútbol argentino.",
-        "cover": "Promesas perdidas",
-        "visual_subject": "",
-        "personas": [
-          "dylanaquino",
-          "alanlescano",
-          "ezequielzeballos",
-          "mikelamondarain",
-          "joaquinfreitas",
-          "mahercarrizo",
-          "mateodelblanco",
-          "santinoandino"
-        ],
-        "clubes": [
-          "lanus",
-          "boca",
-          "argentinosjuniors",
-          "estudiantes",
-          "union",
-          "velez",
-          "godoycruz",
-          "river"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "c00df05b05b75c72217512a1": {
-      "at": 1798586578,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Matías Catalán deja Talleres y se suma a Colo Colo",
-        "caption": "Matías Catalán, defensa chileno‑argentino, firmó libre con Colo Colo tras cuatro años en Talleres. El jugador ya posó con la camiseta del Cacique para la próxima temporada.",
-        "cover": "Catalán a Colo",
-        "visual_subject": "Matías Catalán",
-        "personas": [
-          "Matías Catalán"
-        ],
-        "clubes": [
-          "Talleres",
-          "Colo Colo"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "71660bbff341e2125b5442ca": {
-      "at": 1798589242,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Estudiantes busca depurar su plantel tras la final de la Libertadores",
-        "caption": "Alexander Medina analiza prescindir de cinco futbolistas para rearmar el equipo de Estudiantes. Entre los nombres que podrían salir aparecen Gastón Benedetti, Santiago Arzamendia y Matías Mansilla.",
-        "cover": "Estudiantes",
-        "visual_subject": "Alexander Medina",
-        "personas": [
-          "Alexander Medina",
-          "Gastón Benedetti",
-          "Santiago Arzamendia",
-          "Matías Mansilla"
-        ],
-        "clubes": [
-          "Estudiantes"
-        ],
-        "competicion": [
-          "Copa Libertadores"
-        ],
-        "ciudad": [
-          "La Plata"
-        ]
-      }
-    },
     "cfa1a6561a1dddcc999254a9": {
       "at": 1798589248,
       "provider": "gemini",
@@ -5177,6 +4737,272 @@
           "Manchester",
           "Madrid"
         ]
+      }
+    },
+    "fe4186dde50c39f19052415e": {
+      "at": 1798761695,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alvaro Arbeloa sigue como DT de Fulham",
+        "caption": "A pesar de la derrota 2-1 ante Arsenal, Arbeloa se mantiene en el cargo. Fulham está en zona de descenso con 4 victorias en 21 partidos. talkSPORT informa que Arbeloa dirigirá al equipo contra Nottingham Forest el fin de semana.",
+        "cover": "Sigue Arbeloa",
+        "visual_subject": "Alvaro Arbeloa",
+        "personas": [
+          "Alvaro Arbeloa",
+          "Calvin Bassey",
+          "Piero Hincapie",
+          "Christos Tzolis",
+          "Shahid Khan",
+          "Sergej Jakirovic",
+          "Eddie Howe",
+          "Vitor Pereira",
+          "Jose Mourinho"
+        ],
+        "clubes": [
+          "Fulham",
+          "Arsenal",
+          "Nottingham Forest",
+          "Brighton",
+          "Hull",
+          "Newcastle",
+          "Real Madrid"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
+      }
+    },
+    "c0f77ae624d009c85e7d7a99": {
+      "at": 1798761804,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Agustín Marchesín se despide de Boca tras no renovar",
+        "caption": "El arquero Agustín Marchesín anunció su salida de Boca tras la decisión del club de no renovarle el contrato. El jugador, que se había declarado hincha del club, publicó un emotivo mensaje en redes agradeciendo a la Bombonera. La salida se produce al término de la temporada, sin que tenga ya un nuevo destino."
+      }
+    },
+    "6484baa6006e6021da0d33bd": {
+      "at": 1798761805,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ángel Romero se despide de Boca y agradece a la hinchada",
+        "caption": "Ángel Romero anunció su salida de Boca Juniors tras finalizar su contrato y dedicó un emotivo mensaje a la hinchada. El delantero indicó que continuará su carrera en otro club, aunque no reveló el destino."
+      }
+    },
+    "1b92fdf08f81bcf803e6866f": {
+      "at": 1798761809,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Ángel Romero se despidió de Boca",
+        "caption": "Ángel Romero agradeció a Boca por el sueño cumplido. Su contrato terminó y seguirá su carrera lejos del club.",
+        "cover": "Se va Romero",
+        "visual_subject": "Ángel Romero",
+        "personas": [
+          "Ángel Romero"
+        ],
+        "clubes": [
+          "Boca"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "2f259059c8226c23ce20f72a": {
+      "at": 1798761831,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Ángel Romero se despidió de Boca agradeciendo el sueño cumplido",
+        "caption": "Ángel Romero agradeció a Boca por el sueño cumplido, su mensaje revelador y la dedicatoria a los hinchas. Su contrato terminó y seguirá su carrera lejos del club."
+      }
+    },
+    "a519f813cda88ffedf87ff1b": {
+      "at": 1798761837,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Ángel Romero se despidió de Boca agradeciendo el sueño cumplido",
+            "cita": "El jugador que se despidió de Boca agradeciendo por el sueño cumplido",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ángel Romero agradeció a Boca por el sueño cumplido",
+            "cita": "El jugador que se despidió de Boca agradeciendo por el sueño cumplido",
+            "estado": "ok"
+          },
+          {
+            "dice": "Su mensaje revelador y la dedicatoria a los hinchas",
+            "cita": "Su mensaje revelador y la dedicatoria a los hinchas",
+            "estado": "ok"
+          },
+          {
+            "dice": "Su contrato terminó y seguirá su carrera lejos del club",
+            "cita": "Con el final del año, se terminó su contrato y seguirá su carrera lejos del club",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "95213cd60cfcb7926b1a6e12": {
+      "at": 1798761878,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "River afrontará un 2027 cargado con dos superclásicos y la Libertadores",
+        "caption": "El equipo de Leo Ponzio regresa a la Copa Libertadores tras ausentarse en 2026. El calendario incluye la disputa de dos finales frente a Boca y la triple competencia oficial.",
+        "cover": "River 2027",
+        "visual_subject": "Leo Ponzio",
+        "personas": [
+          "Leo Ponzio"
+        ],
+        "clubes": [
+          "River",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Libertadores",
+          "Liga Profesional"
+        ],
+        "ciudad": []
+      }
+    },
+    "dbbf879d6a075c56fe20a351": {
+      "at": 1798761882,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "River afrontará un 2027 cargado con dos superclásicos y la Libertadores",
+            "cita": "dos finales con Boca, el regreso a la Libertadores",
+            "estado": "ok"
+          },
+          {
+            "dice": "El equipo de Leo Ponzio regresa a la Copa Libertadores tras ausentarse en 2026",
+            "cita": "el regreso a la Libertadores, el calendario en la Liga Profesional y más",
+            "estado": "ok"
+          },
+          {
+            "dice": "El calendario incluye la disputa de dos finales frente a Boca y la triple competencia oficial",
+            "cita": "dos finales con Boca, el regreso a la Libertadores, el calendario en la Liga Profesional y más",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "96bde772e8818302329937fa": {
+      "at": 1798761899,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Díaz se suma a Racing",
+        "caption": "Enzo Díaz, nuevo jugador de Racing, contó que habló con el técnico Guillermo Barros Schelotto y le gustó lo que le planteó. El lateral izquierdo llega a la Academia después de su paso por San Pablo.",
+        "cover": "Racing",
+        "visual_subject": "Enzo Díaz",
+        "personas": [
+          "Enzo Díaz",
+          "Guillermo Barros Schelotto"
+        ],
+        "clubes": [
+          "Racing",
+          "San Pablo"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "d1ededd6748a1695dbd01fe2": {
+      "at": 1798761902,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Enzo Díaz se suma a Racing",
+            "cita": "Enzo Díaz, refuerzo de Racing",
+            "estado": "ok"
+          },
+          {
+            "dice": "Enzo Díaz habló con el técnico Guillermo Barros Schelotto",
+            "cita": "Hablé con el técnico",
+            "estado": "ok"
+          },
+          {
+            "dice": "Le gustó lo que le planteó Guillermo Barros Schelotto",
+            "cita": "me gustó lo que me planteó",
+            "estado": "ok"
+          },
+          {
+            "dice": "Enzo Díaz llega a la Academia después de su paso por San Pablo",
+            "cita": "ex San Pablo, nuevo jugador de la Academia",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "fe2a27edd8e03b6448839e41": {
+      "at": 1798761923,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Fausto Vera se despide de River",
+        "caption": "Fausto Vera dejó un mensaje para los hinchas de River en su último día de vínculo con el club. El volante central vuelve al Mineiro porque el CARP no ejerció la opción de compra.",
+        "cover": "Se va Fausto Vera",
+        "visual_subject": "Fausto Vera",
+        "personas": [
+          "Fausto Vera"
+        ],
+        "clubes": [
+          "River",
+          "Mineiro"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "ed72c752c5cde7ac45d98d14": {
+      "at": 1798761925,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Fausto Vera se despide de River",
+            "cita": "El posteo de despedida de Fausto Vera de River",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fausto Vera dejó un mensaje para los hinchas de River",
+            "cita": "deja un mensaje para los hinchas de la Banda",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fausto Vera vuelve al Mineiro",
+            "cita": "vuelve al Mineiro",
+            "estado": "ok"
+          },
+          {
+            "dice": "El CARP no ejerció la opción de compra",
+            "cita": "el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
