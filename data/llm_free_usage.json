@@ -4,7 +4,7 @@
     "cloudflare": {
       "attempts": 10,
       "success": 8,
-      "failures": 3,
+      "failures": 4,
       "latencies_ms": [
         21827,
         2963,
@@ -27,8 +27,8 @@
       ],
       "rejections": 4,
       "last_error": "http_429",
-      "checks": 5,
-      "blocked_until_utc": 1798763248
+      "checks": 6,
+      "blocked_until_utc": 1798764590
     },
     "gemini": {
       "attempts": 9,
@@ -66,32 +66,34 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 5,
-      "success": 3,
+      "attempts": 7,
+      "success": 5,
       "failures": 2,
       "latencies_ms": [
         1152,
         616,
-        1221
+        1221,
+        1066,
+        887
       ],
       "quality": [
         100,
         100,
-        100
+        100,
+        100,
+        70
       ],
       "rejections": 0,
       "last_error": "http_429",
       "blocked_until_utc": 1798762810
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "err",
-        "ok",
-        "err",
         "rej",
         "err",
         "err",
@@ -127,10 +129,12 @@
         "ok",
         "err",
         "ok",
-        "err"
+        "err",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798762810
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -180,7 +184,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -217,12 +220,13 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798763248
+      "consecutive_errors": 4,
+      "open_until_utc": 1798764590
     },
     "openrouter": {
       "recent": [
@@ -320,57 +324,6 @@
     }
   },
   "cache": {
-    "562b845465a43507a8e0f810": {
-      "at": 1798589519,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rulli salva al City en empate 0-0",
-        "caption": "Rulli respondió con atajadas determinantes en su debut en la Premier League. El arquero argentino sostuvo el empate para el equipo de Enzo Maresca ante Everton.",
-        "cover": "0-0",
-        "visual_subject": "Rulli",
-        "personas": [
-          "Rulli",
-          "Gianluigi Donnarumma",
-          "Enzo Maresca"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "d188c60168b07937123b79cb": {
-      "at": 1798589527,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Gerónimo Rulli brilla en su debut en la Premier League",
-        "caption": "Gerónimo Rulli hizo su debut en la Premier League con Manchester City y mantuvo el arco en cero en el empate ante Everton. El argentino realizó dos grandes atajadas y demostró su valía después de que Enzo Maresca cuestionara los errores de Gianluigi Donnarumma. Rulli jugó después de que Donnarumma fuera relegado al banco de suplentes.",
-        "cover": "Debut en Premier",
-        "visual_subject": "Gerónimo Rulli",
-        "personas": [
-          "Gerónimo Rulli",
-          "Enzo Maresca",
-          "Gianluigi Donnarumma"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton",
-          "Inter"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Liverpool"
-        ]
-      }
-    },
     "c1c7d1625d99fb613a8328ba": {
       "at": 1798589531,
       "provider": "cloudflare",
@@ -5003,6 +4956,41 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "e76013f88e284103a816d42d": {
+      "at": 1798763629,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fausto Vera, volante central, se despide de River",
+        "caption": "Fausto Vera dejó un mensaje para los hinchas de River en su último día de vínculo con el club. El volante central vuelve al Mineiro porque el CARP no ejerció la opción de compra."
+      }
+    },
+    "b17c0c4cb6ceb718e555f938": {
+      "at": 1798763631,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Fausto Vera, volante central, se despide de River",
+            "cita": "El posteo de despedida de Fausto Vera de River: \"Gracias a este club gigante\"",
+            "estado": "ok"
+          },
+          {
+            "dice": "Fausto Vera dejó un mensaje para los hinchas de River en su último día de vínculo con el club",
+            "cita": "El volante central dejó un mensaje para los hinchas de la Banda en el último día de su vínculo con el club",
+            "estado": "ok"
+          },
+          {
+            "dice": "El volante central vuelve al Mineiro porque el CARP no ejerció la opción de compra",
+            "cita": "vuelve al Mineiro porque el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
