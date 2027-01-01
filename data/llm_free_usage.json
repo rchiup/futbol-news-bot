@@ -2,7 +2,7 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 24,
+      "attempts": 25,
       "success": 25,
       "failures": 6,
       "latencies_ms": [
@@ -59,7 +59,7 @@
         70,
         70
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "checks": 17,
       "blocked_until_utc": 1798771419
@@ -94,9 +94,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 20,
+      "attempts": 21,
       "success": 6,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         21765,
         21723,
@@ -115,11 +115,11 @@
       ],
       "rejections": 4,
       "last_error": "http_429",
-      "blocked_until_utc": 1798817147
+      "blocked_until_utc": 1798820254
     },
     "groq": {
-      "attempts": 42,
-      "success": 27,
+      "attempts": 44,
+      "success": 28,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -148,7 +148,8 @@
         1616,
         1879,
         1459,
-        621
+        621,
+        1840
       ],
       "quality": [
         100,
@@ -177,9 +178,10 @@
         85,
         100,
         100,
-        100
+        100,
+        85
       ],
-      "rejections": 10,
+      "rejections": 11,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -204,14 +206,12 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "err",
         "ok",
-        "err",
-        "ok",
         "ok",
         "err",
         "ok",
@@ -247,6 +247,8 @@
         "rej",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -301,7 +303,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -339,6 +340,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -347,7 +349,6 @@
     "openrouter": {
       "recent": [
         "ok",
-        "ok",
         "err",
         "ok",
         "ok",
@@ -383,12 +384,13 @@
         "err",
         "ok",
         "ok",
+        "err",
         "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798817147
+      "consecutive_errors": 4,
+      "open_until_utc": 1798820254
     },
     "nvidia": {
       "recent": [
@@ -442,31 +444,6 @@
     }
   },
   "cache": {
-    "116434b48a792a2fbed065e3": {
-      "at": 1798635061,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Forever Young se despide con derrota en Tokio",
-        "caption": "Forever Young, el caballo japonés que ganó la Breeders’ Cup Classic, terminó cuarto en su última carrera en el Tokyo Daishoten. A pesar de la derrota, recibió una ovación del público. Su jinete, Ryusei Sakai, dijo: 'Estoy orgulloso de él'. Forever Young se retirará a la reproducción en 2027.",
-        "cover": "Derrota en Tokio",
-        "visual_subject": "Forever Young",
-        "personas": [
-          "Forever Young",
-          "Ryusei Sakai",
-          "Susumu Fujita",
-          "Yoshito Yahagi"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Breeders’ Cup Classic",
-          "Tokyo Daishoten"
-        ],
-        "ciudad": [
-          "Tokio"
-        ]
-      }
-    },
     "007c76fa7d2b5b5a901327ad": {
       "at": 1798635068,
       "provider": "cloudflare",
@@ -5233,6 +5210,32 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "15e5eaebefbbdd8b8fa605c6": {
+      "at": 1798819307,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Enzo Maresca no descarta titularizar a Gerónimo Rulli ante Tottenham",
+        "caption": "Enzo Maresca dijo que podría mantener a Gerónimo Rulli como arquero titular del Manchester City frente al Tottenham. La medida llega tras la mala racha de Gianluigi Donnarumma, que acumuló seis errores que terminaron en goles y fue sustituido tras su debut contra el Everton. Rulli, de 34 años, ya brilló con una doble atajada y la primera valla invicta del City en seis partidos contra el Everton, lo que le valió el voto del técnico.",
+        "cover": "Rulli titular",
+        "visual_subject": "Gerónimo Rulli",
+        "personas": [
+          "Enzo Maresca",
+          "Gerónimo Rulli",
+          "Gianluigi Donnarumma",
+          "Jacob Murphy",
+          "Charly Alcaraz"
+        ],
+        "clubes": [
+          "Manchester City",
+          "Tottenham Hotspur",
+          "Everton",
+          "Newcastle United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
