@@ -114,8 +114,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 33,
-      "success": 20,
+      "attempts": 34,
+      "success": 21,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -137,7 +137,8 @@
         1345,
         1504,
         1033,
-        776
+        776,
+        2058
       ],
       "quality": [
         100,
@@ -159,7 +160,8 @@
         100,
         85,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 8,
       "last_error": "content_rejected",
@@ -186,11 +188,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "openrouter",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "ok",
@@ -229,7 +230,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -424,37 +426,6 @@
     }
   },
   "cache": {
-    "6cc7722804fb693c68849d8f": {
-      "at": 1798623039,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Liverpool mantiene a Rio Ngumoha, Bayern busca Rashford",
-        "caption": "El jugador Rio Ngumoha sigue en el equipo de Liverpool, aunque Bayern Munich lo desea. Según Florian Plettenberg, Bayern tiene una oferta formal que fue rechazada en verano. Hasta ahora no hay acuerdo verbal; si Rio firma un nuevo contrato, el trato con Liverpool cae. El entrenador Pochettino considera a Marcus Rashford como refuerzo inmediato si está en forma.",
-        "cover": "Rio Ngumoha",
-        "visual_subject": "Rio Ngumoha",
-        "personas": [
-          "Florian Plettenberg",
-          "Vincent Kompany",
-          "Andoni Iraola",
-          "Marcus Rashford",
-          "Joshua Zirkzee",
-          "Rio Ngumoha"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Bayern Munich",
-          "Manchester United",
-          "Sunderland"
-        ],
-        "competicion": "Premier League",
-        "ciudad": [
-          "Liverpool",
-          "Munich",
-          "Manchester"
-        ]
-      }
-    },
     "0ed041b9d0815ce0bba07b9c": {
       "at": 1798624262,
       "provider": "groq",
@@ -5135,6 +5106,33 @@
           90,
           60
         ]
+      }
+    },
+    "2d41aecf3c52f5255088e225": {
+      "at": 1798802004,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal avanza en fichar a Kenan Yildiz pese a 100 M de Juventus",
+        "caption": "Arsenal ha anunciado un avance significativo para cerrar la compra del internacional turco Kenan Yildiz, de 21 años, que quiere jugar en la Premier League. Juventus exige 100 millones de euros y se muestra reacia a cederlo antes de terminar la temporada, mientras el PSG también mantiene conversaciones, lo que convierte la operación en una disputa de alto nivel.",
+        "cover": "Progreso Arsenal",
+        "visual_subject": "Kenan Yildiz",
+        "personas": [
+          "Kenan Yildiz",
+          "Damiano Er Faina",
+          "Luis Enrique"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Juventus",
+          "Paris Saint-Germain"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Ligue 1"
+        ],
+        "ciudad": []
       }
     }
   }
