@@ -3,10 +3,9 @@
   "providers": {
     "cloudflare": {
       "attempts": 39,
-      "success": 33,
+      "success": 34,
       "failures": 6,
       "latencies_ms": [
-        3847,
         7155,
         3721,
         19326,
@@ -35,10 +34,10 @@
         3769,
         3737,
         10112,
-        2306
+        2306,
+        6328
       ],
       "quality": [
-        70,
         100,
         70,
         100,
@@ -67,11 +66,12 @@
         70,
         70,
         100,
+        70,
         70
       ],
       "rejections": 22,
       "last_error": "content_rejected",
-      "checks": 22,
+      "checks": 23,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -128,9 +128,9 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 69,
+      "attempts": 71,
       "success": 37,
-      "failures": 11,
+      "failures": 12,
       "latencies_ms": [
         735,
         1353,
@@ -195,9 +195,9 @@
         100,
         85
       ],
-      "rejections": 21,
+      "rejections": 22,
       "last_error": "http_429",
-      "blocked_until_utc": 1798840434
+      "blocked_until_utc": 1798843714
     },
     "nvidia": {
       "attempts": 1,
@@ -224,8 +224,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -261,12 +259,14 @@
         "rej",
         "err",
         "ok",
+        "err",
+        "rej",
         "err",
         "rej",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798840434
+      "consecutive_errors": 3,
+      "open_until_utc": 1798843714
     },
     "gemini": {
       "recent": [
@@ -316,7 +316,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -355,6 +354,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -458,30 +458,6 @@
     }
   },
   "cache": {
-    "0438cb6f0de840ad5ff3ebf3": {
-      "at": 1798660895,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Andrea Berta presiona a Arsenal para fichar a Fabian Rieder por €30‑35 m",
-        "caption": "El director deportivo Andrea Berta presentó al capitán del Augsburg, Fabian Rieder, al comité del Arsenal y exigió cerrar el trato de inmediato por entre €30 y €35 millones, la mayor inversión del club. Augsburg se muestra reacio a vender al mediocampista de 24 años, aunque el precio superaría el récord anterior de €26 millones por Abdul Rahman Baba. El Gunners, con tres puntos de ventaja en la Premier, busca reforzar su mediocampo para evitar el peor ataque de la historia del club.",
-        "cover": "Rieder récord",
-        "visual_subject": "Fabian Rieder",
-        "personas": [
-          "Andrea Berta",
-          "Fabian Rieder"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Augsburg"
-        ],
-        "competicion": [
-          "Premier League",
-          "Bundesliga"
-        ],
-        "ciudad": []
-      }
-    },
     "945bcd2fca599a5a1ce46f93": {
       "at": 1798670674,
       "provider": "groq",
@@ -5221,6 +5197,42 @@
           {
             "dice": "Aun si llega a todas las finales, jugaría casi lo mismo que en 2026 sin llegar a ninguna",
             "cita": "Aun si llega a todas las finales, jugaría casi lo mismo que en 2026 sin llegar a ninguna",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "e58137520df58b2cee8057d7": {
+      "at": 1798842016,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Ramón \"Chango\" Peña murió a los 77 años",
+            "cita": "Murió a los 77 años Ramón “Chango” Peña",
+            "estado": "ok"
+          },
+          {
+            "dice": "Falleció en Clorinda, Formosa",
+            "cita": "murió este 31 de diciembre en Clorinda, Formosa",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ganó el Nacional y la Copa Argentina 1969 y el Nacional 1970 con Boca",
+            "cita": "integró los planteles que ganaron el Torneo Nacional y la Copa Argentina de 1969 , además del campeonato Nacional de 1970",
+            "estado": "ok"
+          },
+          {
+            "dice": "Jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos",
+            "cita": "También jugó en San Lorenzo, Estudiantes de La Plata y el fútbol francés... pasó por Estudiantes de La Plata y continuó su carrera en Europa con el Stade de Reims de Francia y Olympiacos de Grecia... En 1980 se incorporó a San Lorenzo y después actuó en The Strongest de Bolivia, Alfonso Ugarte de Perú y San José",
+            "estado": "ok"
+          },
+          {
+            "dice": "Trabajó con fútbol infantil en los 90",
+            "cita": "Durante la década del 90 regresó a Clorinda, donde siguió ligado al fútbol infantil",
             "estado": "ok"
           }
         ],
