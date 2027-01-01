@@ -98,8 +98,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 23,
-      "success": 14,
+      "attempts": 24,
+      "success": 15,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -115,7 +115,8 @@
         1319,
         2381,
         1363,
-        809
+        809,
+        1938
       ],
       "quality": [
         100,
@@ -127,6 +128,7 @@
         100,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -158,11 +160,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "ok",
         "err",
         "err",
@@ -201,10 +202,11 @@
         "ok",
         "rej",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798783864
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -396,15 +398,6 @@
     }
   },
   "cache": {
-    "a2f2be65779481bcec3027cd": {
-      "at": 1798604281,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Phil Parkinson afirma que Wrexham trabaja en fichajes de enero",
-        "caption": "Phil Parkinson, DT de Wrexham, confirmó que el club está trabajando intensamente en la ventana de enero. La dirección busca reforzar el plantel tras ver sus esperanzas de ascenso a la Premier League tambalearse."
-      }
-    },
     "4167bf098feac558b184dec4": {
       "at": 1798605519,
       "provider": "groq",
@@ -5039,6 +5032,29 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "caf8dbedfa35f6b4dfa73b98": {
+      "at": 1798787366,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Arsenal y Arteta bajo la lupa por ocho partidos sin valla invicta",
+        "caption": "El DT Mikel Arteta llega al duelo contra Ipswich con la defensa del Arsenal sin lograr una valla invicta en ocho partidos consecutivos. Los hinchas exigen que descanse a Gabriel Magalhães, mientras Arteta se muestra reacio a cambiar la alineación defensiva.",
+        "cover": "8 partidos",
+        "visual_subject": "Mikel Arteta",
+        "personas": [
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Londres"
+        ]
       }
     }
   }
