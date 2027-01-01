@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 13,
+      "attempts": 17,
+      "success": 14,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -18,7 +18,8 @@
         2514,
         2793,
         1633,
-        2966
+        2966,
+        3524
       ],
       "quality": [
         100,
@@ -32,6 +33,7 @@
         70,
         100,
         70,
+        100,
         100,
         100
       ],
@@ -88,7 +90,7 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 18,
+      "attempts": 19,
       "success": 12,
       "failures": 4,
       "latencies_ms": [
@@ -119,8 +121,8 @@
         100,
         100
       ],
-      "rejections": 2,
-      "last_error": "http_429",
+      "rejections": 3,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798773839
     },
     "nvidia": {
@@ -144,11 +146,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -187,7 +188,8 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -242,7 +244,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -277,6 +278,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -382,25 +384,6 @@
     }
   },
   "cache": {
-    "eb65e4f0d81535659e7f2372": {
-      "at": 1798591609,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Buscan intensamente al arquero Diógenes Vinicius tras un choque de embarcaciones",
-        "caption": "El arquero de Santos, Diógenes Vinicius, se encuentra desaparecido tras un accidente náutico en Praia dos Ossos. El choque dejó tres víctimas fatales y el club ya emitió un comunicado oficial sobre la situación.",
-        "cover": "Buscan a Diógenes",
-        "visual_subject": "Diógenes Vinicius",
-        "personas": [
-          "Diógenes Vinicius"
-        ],
-        "clubes": [
-          "Santos"
-        ],
-        "competicion": null,
-        "ciudad": "Búzios"
-      }
-    },
     "3e4a97d0ef74943c11a12d53": {
       "at": 1798593091,
       "provider": "groq",
@@ -5008,6 +4991,30 @@
           "Dallas",
           "Chicago"
         ]
+      }
+    },
+    "27e43aa96859a45add48075a": {
+      "at": 1798780052,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Barracas negocia con Boca por Valentino Simoni",
+        "caption": "Barracas Central busca quedarse con Valentino Simoni, Julián Ceballos y Norberto Briasco, que pertenecen a Boca. El Guapo piensa en la temporada que viene y la Copa Sudamericana.",
+        "cover": "Tres jugadores",
+        "visual_subject": "Valentino Simoni",
+        "personas": [
+          "Valentino Simoni",
+          "Julián Ceballos",
+          "Norberto Briasco"
+        ],
+        "clubes": [
+          "Barracas Central",
+          "Boca"
+        ],
+        "competicion": [
+          "Copa Sudamericana"
+        ],
+        "ciudad": []
       }
     }
   }
