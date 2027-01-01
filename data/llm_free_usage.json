@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 23,
-      "success": 24,
+      "attempts": 24,
+      "success": 25,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -29,7 +29,8 @@
         5777,
         3322,
         2359,
-        5495
+        5495,
+        4042
       ],
       "quality": [
         100,
@@ -55,11 +56,12 @@
         70,
         100,
         70,
+        70,
         70
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected",
-      "checks": 16,
+      "checks": 17,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -92,9 +94,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 19,
+      "attempts": 20,
       "success": 6,
-      "failures": 9,
+      "failures": 10,
       "latencies_ms": [
         21765,
         21723,
@@ -112,12 +114,12 @@
         70
       ],
       "rejections": 4,
-      "last_error": "timeout",
-      "blocked_until_utc": 0
+      "last_error": "http_429",
+      "blocked_until_utc": 1798817147
     },
     "groq": {
-      "attempts": 40,
-      "success": 25,
+      "attempts": 42,
+      "success": 27,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -144,7 +146,9 @@
         1733,
         1852,
         1616,
-        1879
+        1879,
+        1459,
+        621
       ],
       "quality": [
         100,
@@ -171,6 +175,8 @@
         85,
         85,
         85,
+        100,
+        100,
         100
       ],
       "rejections": 10,
@@ -198,12 +204,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "err",
         "ok",
         "err",
@@ -241,6 +245,8 @@
         "ok",
         "rej",
         "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -295,8 +301,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "rej",
-        "ok",
         "ok",
         "rej",
         "ok",
@@ -330,6 +334,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok",
         "rej",
         "ok",
@@ -340,7 +346,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -378,11 +383,12 @@
         "err",
         "ok",
         "ok",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798817147
     },
     "nvidia": {
       "recent": [
@@ -436,58 +442,6 @@
     }
   },
   "cache": {
-    "f3d91d405eb166e2fb701308": {
-      "at": 1798627979,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Messi predijo su Mundial 2011 mientras escapaba el hijo",
-        "caption": "En 2011, Lionel Messi declaró que “algo me dice que lo voy a conseguir” antes de que Argentina ganara el Mundial. La entrevista se volvió viral al mostrarse a Agustín, hijo de la periodista Verónica Brunati, escapando del cochecito en plena entrevista detrás del astro."
-      }
-    },
-    "fa883603a561eff66d9e0705": {
-      "at": 1798631657,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Tigres ofrece ocho millones a Merentiel y complica a Boca",
-        "caption": "Miguel Merentiel recibió una oferta de ocho millones de dólares de Tigres, según informó Perfil Deportes. El monto supera con mucho lo que Boca Juniors puede igualar, lo que complica la renovación del delantero con la Xeneiza. Tras un \"no\" a la primera propuesta, la renovación se pospone mientras Tigres presiona con la mejora salarial.",
-        "cover": "Ocho millones",
-        "visual_subject": "Miguel Merentiel",
-        "personas": [
-          "Miguel Merentiel"
-        ],
-        "clubes": [
-          "Tigres",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "8656f3255bb1ef14d3a60da8": {
-      "at": 1798633059,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Boca y Nacional aguardan confirmación de la Supercopa Rioplatense 2027",
-        "caption": "Boca y Nacional podrían disputar la Supercopa Rioplatense en 2027, un clásico que vuelve tras 80 años. El torneo, que enfrentaría a los campeones de la Copa Argentina y la Copa AUF Uruguay, aún espera la ratificación oficial de la AFA y la AUF. Si se concreta, los partidos se jugarían ida en el Estadio Centenario y vuelta en el Diego Maradona de La Plata.",
-        "cover": "Supercopa 2027",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Boca",
-          "Nacional"
-        ],
-        "competicion": [
-          "Supercopa Rioplatense"
-        ],
-        "ciudad": [
-          "Montevideo",
-          "La Plata"
-        ]
-      }
-    },
     "116434b48a792a2fbed065e3": {
       "at": 1798635061,
       "provider": "cloudflare",
@@ -5210,6 +5164,75 @@
         "ciudad": [
           "Buenos Aires"
         ]
+      }
+    },
+    "dce628a7cd43a9f9a93611ac": {
+      "at": 1798816657,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "River agota entradas para el duelo contra Inter Miami y Messi",
+        "caption": "River Plate vendió todas las localidades para el partido contra Inter Miami con Lionel Messi. El encuentro será el martes 19 de enero en el Monumental y la venta total refleja la enorme expectativa.",
+        "cover": "Entradas agotadas",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi"
+        ],
+        "clubes": [
+          "River Plate",
+          "Inter Miami"
+        ],
+        "competicion": [
+          "Amistoso"
+        ],
+        "ciudad": [
+          "Buenos Aires"
+        ]
+      }
+    },
+    "02f17368d03ee9707d31dc28": {
+      "at": 1798816662,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Sebastián Villa, bancado por Riquelme, se vuelve pieza clave del Boca",
+        "caption": "Sebastián Villa, el colombiano del Boca, fue bancado por Juan Román Riquelme al inicio del año. A pesar de las críticas, el delantero protagonizó un año increíble, convirtiéndose en figura del tricampeonato y la carta fuerte para la Libertadores."
+      }
+    },
+    "a232c407d8b764c873c15f34": {
+      "at": 1798816666,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Sebastián Villa se vuelve pieza clave del Boca",
+            "cita": "la gran figura del Boca tricampeón y la carta fuerte para ganar la Libertadores",
+            "estado": "ok"
+          },
+          {
+            "dice": "Sebastián Villa fue bancado por Riquelme",
+            "cita": "la banca de Riquelme",
+            "estado": "ok"
+          },
+          {
+            "dice": "A pesar de las críticas, Sebastián Villa protagonizó un año increíble",
+            "cita": "los juicios, las críticas",
+            "estado": "ok"
+          },
+          {
+            "dice": "Sebastián Villa se convirtió en figura del tricampeonato",
+            "cita": "la gran figura del Boca tricampeón",
+            "estado": "ok"
+          },
+          {
+            "dice": "Sebastián Villa es la carta fuerte para la Libertadores",
+            "cita": "la carta fuerte para ganar la Libertadores",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
