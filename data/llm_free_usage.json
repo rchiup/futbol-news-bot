@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 12,
-      "success": 8,
+      "attempts": 15,
+      "success": 12,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -13,7 +13,11 @@
         7155,
         3721,
         19326,
-        2607
+        2607,
+        3522,
+        2514,
+        2793,
+        1633
       ],
       "quality": [
         100,
@@ -23,16 +27,20 @@
         100,
         70,
         100,
-        70
+        70,
+        70,
+        100,
+        70,
+        100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
-      "checks": 7,
+      "checks": 9,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
-      "attempts": 18,
-      "success": 8,
+      "attempts": 19,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         748,
@@ -42,7 +50,8 @@
         910,
         564,
         995,
-        740
+        740,
+        592
       ],
       "quality": [
         100,
@@ -52,7 +61,8 @@
         100,
         100,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 10,
       "last_error": "content_rejected"
@@ -76,9 +86,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 14,
-      "success": 9,
-      "failures": 3,
+      "attempts": 16,
+      "success": 10,
+      "failures": 4,
       "latencies_ms": [
         1152,
         616,
@@ -88,7 +98,8 @@
         1062,
         730,
         735,
-        1353
+        1353,
+        615
       ],
       "quality": [
         100,
@@ -99,14 +110,15 @@
         70,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798765771
+      "last_error": "http_429",
+      "blocked_until_utc": 1798773839
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -120,8 +132,6 @@
         "err",
         "ok",
         "err",
-        "ok",
-        "err",
         "err",
         "ok",
         "err",
@@ -149,15 +159,16 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798773839
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -195,7 +206,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -206,11 +218,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -241,10 +248,15 @@
         "err",
         "err",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "ok",
+        "rej",
+        "ok",
+        "ok"
       ],
-      "consecutive_errors": 6,
-      "open_until_utc": 1798771419
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
@@ -342,135 +354,6 @@
     }
   },
   "cache": {
-    "0b200e232cdf24a99bbd32e1": {
-      "at": 1798589739,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Andri Gudjohnsen anota y Blackburn vence 1-0 a Wrexham",
-        "caption": "Andri Gudjohnsen marcó su 12do gol en la liga y Blackburn derrotó 1-0 a Wrexham, equipo que se quedó con 10 jugadores después de la expulsión de Nathan Broadhead. La victoria pone fin a una racha de cinco partidos sin ganar para Blackburn y detiene la carrera de Wrexham hacia los playoffs.",
-        "cover": "1-0",
-        "visual_subject": "Andri Gudjohnsen",
-        "personas": [
-          "Andri Gudjohnsen",
-          "Nathan Broadhead",
-          "Yuri Ribeiro"
-        ],
-        "clubes": [
-          "Wrexham",
-          "Blackburn"
-        ],
-        "competicion": "Championship",
-        "ciudad": "Gales del Norte"
-      }
-    },
-    "4bb09fd8cbe2bef152132721": {
-      "at": 1798589742,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Neymar es padre por quinta vez",
-        "caption": "Neymar y Bruna Biancardi le dieron la bienvenida a su tercera hija, Mariah, en San Pablo. La pareja ya tiene a Mavie y Mel, mientras que el futbolista es padre de otros dos niños.",
-        "cover": "Mariah",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar",
-          "Bruna Biancardi"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": [
-          "San Pablo"
-        ]
-      }
-    },
-    "9c9f880b164b8d035e39a449": {
-      "at": 1798589882,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Rulli salva a Manchester City",
-        "caption": "El arquero debutante Rulli hizo una sensacional atajada para mantener el marcador 0-0 contra Everton. Los locales dominan el partido y han tenido varias oportunidades de gol, incluyendo un disparo de Dewsbury-Hall que pegó en el travesaño. Manchester City apenas ha creado ocasiones, con solo 0.08 xG y sin disparos a puerta.",
-        "cover": "0-0",
-        "visual_subject": "Rulli",
-        "personas": [
-          "Rulli",
-          "Tarkowski",
-          "Alcaraz",
-          "Donnarumma",
-          "George",
-          "Dewsbury-Hall"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton"
-        ],
-        "competicion": "Premier League",
-        "ciudad": ""
-      }
-    },
-    "8753629496fdcf67bd03d68c": {
-      "at": 1798589887,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Max Verstappen se compara con Tadej Pogacar por su gestión energética",
-        "caption": "Max Verstappen bromeó sobre su dominio en la gestión de energía bajo el nuevo reglamento de la Fórmula 1. El neerlandés comparó su estilo de manejo con el del ciclista esloveno tras destacar en las últimas carreras de la temporada.",
-        "cover": "Verstappen y Pogacar",
-        "visual_subject": "Max Verstappen",
-        "personas": [
-          "Max Verstappen",
-          "Tadej Pogacar",
-          "Pierre Gasly"
-        ],
-        "clubes": [],
-        "competicion": "Fórmula 1",
-        "ciudad": "Las Vegas"
-      }
-    },
-    "b29b46ca0afff143478667ec": {
-      "at": 1798589899,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Un muerto y partido suspendido tras tiroteo en el fútbol somalí",
-        "caption": "El encuentro entre Deg Karaan y Deg Daru-salaam por el torneo de Benadir terminó en tragedia tras una invasión de cancha y disparos. Como consecuencia del caos, uno de los clubes involucrados fue expulsado de la competencia por un año.",
-        "cover": "Tiroteo en Somalia",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Deg Karaan",
-          "Deg Daru-salaam"
-        ],
-        "competicion": "Benadir District Tournament",
-        "ciudad": "Somalia"
-      }
-    },
-    "8af08c068de6192531aecb18": {
-      "at": 1798589901,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Michelle Cooper ficha por Seattle",
-        "caption": "Michelle Cooper se une a Seattle Reign por 1.6 millones de dólares, la transferencia más grande dentro de la NWSL. La jugadora estadounidense llega desde Kansas City Current.",
-        "cover": "1.6 millones",
-        "visual_subject": "Michelle Cooper",
-        "personas": [
-          "Michelle Cooper"
-        ],
-        "clubes": [
-          "Seattle Reign",
-          "Kansas City Current"
-        ],
-        "competicion": [
-          "NWSL"
-        ],
-        "ciudad": [
-          "Seattle",
-          "Kansas City"
-        ]
-      }
-    },
     "9b53a816ad7d22a6341c404e": {
       "at": 1798590029,
       "provider": "gemini",
@@ -4984,6 +4867,102 @@
           10,
           70
         ]
+      }
+    },
+    "d24787683910cb78f20c8e9b": {
+      "at": 1798773000,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Jugadores de River publican saludos de fin de año",
+        "caption": "Varios integrantes del plantel campeón del Clausura y del Trofeo de Campeones compartieron mensajes de buenos deseos en sus redes. Los saludos, publicados en Instagram y Twitter, resaltaron la ilusión por el próximo torneo y agradecieron a la hinchada."
+      }
+    },
+    "6dd22f88f7aeb200f05980d4": {
+      "at": 1798773003,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Jugadores de River publican saludos de fin de año",
+            "cita": "Los saludos de los jugadores de River para despedir el 2026",
+            "estado": "ok"
+          },
+          {
+            "dice": "Varios integrantes del plantel campeón del Clausura y del Trofeo de Campeones compartieron mensajes de buenos deseos en sus redes",
+            "cita": "Algunos integrantes del plantel campeón del Clausura y del Trofeo de Campeones realizaron posteos dedicados al fin de año",
+            "estado": "ok"
+          },
+          {
+            "dice": "Los saludos, publicados en Instagram y Twitter, resaltaron la ilusión por el próximo torneo y agradecieron a la hinchada",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST agrega detalles sobre las redes sociales y el contenido de los saludos que no están en la FUENTE"
+      }
+    },
+    "6b57933bc8e1b3ca8801cba9": {
+      "at": 1798773006,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Jugadores de River despiden el 2026",
+        "caption": "Algunos integrantes del plantel campeón del Clausura y del Trofeo de Campeones realizaron posteos dedicados al fin de año. Según Olé Argentina, los jugadores expresaron sus saludos para despedir el año.",
+        "cover": "Despedida 2026",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "River"
+        ],
+        "competicion": [],
+        "ciudad": []
+      }
+    },
+    "724db0d54e471d69f0fea8f2": {
+      "at": 1798773008,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Los jugadores de River despiden el 2026",
+        "caption": "Algunos integrantes del plantel campeón del Clausura y del Trofeo de Campeones hicieron posteos para despedir el año. Según Olé Argentina, los jugadores compartieron sus saludos por el fin de año."
+      }
+    },
+    "a9014f727654ced3df2d7ba6": {
+      "at": 1798773010,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Los jugadores de River despiden el 2026",
+            "cita": "Los saludos de los jugadores de River para despedir el 2026",
+            "estado": "ok"
+          },
+          {
+            "dice": "Algunos integrantes del plantel campeón del Clausura y del Trofeo de Campeones hicieron posteos para despedir el año",
+            "cita": "Algunos integrantes del plantel campeón del Clausura y del Trofeo de Campeones realizaron posteos dedicados al fin de año",
+            "estado": "ok"
+          },
+          {
+            "dice": "Los jugadores compartieron sus saludos por el fin de año",
+            "cita": "realizaron posteos dedicados al fin de año",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "845c3606bbf7c5be1ab05825": {
+      "at": 1798773012,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Enzo Díaz se suma a Racing",
+        "caption": "Enzo Díaz, nuevo jugador de Racing, contó que habló con el técnico Guillermo Barros Schelotto y le gustó lo que le planteó. El lateral izquierdo llega a la Academia después de su paso por San Pablo."
       }
     }
   }
