@@ -2,9 +2,9 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
+      "attempts": 10,
       "success": 8,
-      "failures": 2,
+      "failures": 3,
       "latencies_ms": [
         21827,
         2963,
@@ -28,10 +28,10 @@
       "rejections": 4,
       "last_error": "http_429",
       "checks": 5,
-      "blocked_until_utc": 1798762740
+      "blocked_until_utc": 1798763248
     },
     "gemini": {
-      "attempts": 8,
+      "attempts": 9,
       "success": 3,
       "failures": 0,
       "latencies_ms": [
@@ -44,20 +44,22 @@
         70,
         70
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 6,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 3,
       "latencies_ms": [
         21765,
-        21723
+        21723,
+        737697
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "invalid_output",
@@ -82,7 +84,7 @@
       "blocked_until_utc": 1798762810
     }
   },
-  "last_success": "gemini",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -133,7 +135,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -171,14 +172,14 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -216,15 +217,15 @@
         "ok",
         "ok",
         "ok",
+        "err",
         "err",
         "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798762740
+      "consecutive_errors": 3,
+      "open_until_utc": 1798763248
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -263,6 +264,7 @@
         "ok",
         "err",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -318,34 +320,6 @@
     }
   },
   "cache": {
-    "b9decb8b66b7ff36ccb96148": {
-      "at": 1798589271,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Bayern Munich responde a la exclusión de Harry Kane en los Globe Soccer Awards",
-        "caption": "Harry Kane, reciente ganador del Ballon d'Or, no recibió ningún premio en los Globe Soccer Awards, donde Kylian Mbappe y Lamine Yamal se llevaron trofeos. Mbappe fue coronado como el Mejor Jugador del año calendario 2026 y también ganó el premio al Mejor Delantero del 2026. La votación se realizó a través de la combinación de votos del jurado de los Globe Soccer Awards y millones de hinchas de fútbol de todo el mundo.",
-        "cover": "Globe Soccer Awards",
-        "visual_subject": "Harry Kane",
-        "personas": [
-          "Harry Kane",
-          "Kylian Mbappe",
-          "Lamine Yamal",
-          "Cristiano Ronaldo"
-        ],
-        "clubes": [
-          "Bayern Munich",
-          "Real Madrid"
-        ],
-        "competicion": [
-          "Globe Soccer Awards",
-          "Ballon d'Or"
-        ],
-        "ciudad": [
-          "Dubai"
-        ]
-      }
-    },
     "562b845465a43507a8e0f810": {
       "at": 1798589519,
       "provider": "cloudflare",
@@ -5002,6 +4976,33 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "5502f95603017db862252e24": {
+      "at": 1798763507,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Max Dowman firma contrato con opción que rompe la regla de Fifa",
+        "caption": "Max Dowman firmó su primer contrato profesional con Arsenal hasta junio de 2029. El acuerdo se alcanzó en enero, pero no pudo firmarse hasta que Dowman cumplió 17 años, y la opción para otros dos años está en conflicto con la regla de Fifa de que los menores de 18 no pueden firmar contratos de más de tres años. Dowman dijo que quiere hacer más historia con el club, tras calificar de 'locas' sus actuaciones récord.",
+        "cover": "opción que rompe",
+        "visual_subject": "Max Dowman",
+        "personas": [
+          "Max Dowman",
+          "Mikel Arteta",
+          "Bukayo Saka",
+          "George Male"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Crystal Palace",
+          "Everton"
+        ],
+        "competicion": [
+          "Champions League",
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
