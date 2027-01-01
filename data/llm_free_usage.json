@@ -128,11 +128,10 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 71,
-      "success": 37,
-      "failures": 12,
+      "attempts": 73,
+      "success": 38,
+      "failures": 13,
       "latencies_ms": [
-        735,
         1353,
         615,
         1319,
@@ -161,10 +160,10 @@
         779,
         1248,
         1011,
-        1390
+        1390,
+        1661
       ],
       "quality": [
-        100,
         70,
         100,
         100,
@@ -193,11 +192,12 @@
         100,
         100,
         100,
+        85,
         85
       ],
       "rejections": 22,
       "last_error": "http_429",
-      "blocked_until_utc": 1798843714
+      "blocked_until_utc": 1798845037
     },
     "nvidia": {
       "attempts": 1,
@@ -220,12 +220,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -263,10 +261,12 @@
         "rej",
         "err",
         "rej",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798843714
+      "consecutive_errors": 1,
+      "open_until_utc": 1798845037
     },
     "gemini": {
       "recent": [
@@ -458,37 +458,6 @@
     }
   },
   "cache": {
-    "945bcd2fca599a5a1ce46f93": {
-      "at": 1798670674,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Agustín Marchesín abandona Estudiantes y se va a Independiente",
-        "caption": "El arquero Agustín Marchesín, de 38 años, rompió el preacuerdo con Estudiantes de La Plata y firmó un vínculo de un año con Independiente. El Rojo le garantizó mayor participación en 2027, mientras que en Estudiantes el joven Fabricio Iacovich tendría el arco tras la salida de Muslera.",
-        "cover": "Se va a Independiente",
-        "visual_subject": "Agustín Marchesín",
-        "personas": [
-          "Agustín Marchesín",
-          "Agustín Alayes",
-          "Rodolfo Arruabarrena",
-          "Gustavo Álvarez",
-          "Fabricio Iacovich"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Estudiantes de La Plata",
-          "Independiente",
-          "Lanús",
-          "Gremio"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buenos Aires",
-          "La Plata",
-          "Avellaneda"
-        ]
-      }
-    },
     "733a5b5c8a1bd3534005ee85": {
       "at": 1798670848,
       "provider": "groq",
@@ -5237,6 +5206,33 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "dfc2969031ca94e1b7fb6677": {
+      "at": 1798843780,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
+        "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. talkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida.",
+        "cover": "Salida Villa",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Chelsea",
+          "Roma"
+        ],
+        "competicion": [
+          "Premier League",
+          "Serie A",
+          "Champions League"
+        ],
+        "ciudad": [
+          "Roma"
+        ]
       }
     }
   }
