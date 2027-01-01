@@ -128,11 +128,10 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 65,
-      "success": 36,
+      "attempts": 66,
+      "success": 37,
       "failures": 9,
       "latencies_ms": [
-        730,
         735,
         1353,
         615,
@@ -161,11 +160,11 @@
         952,
         779,
         1248,
-        1011
+        1011,
+        1390
       ],
       "quality": [
         100,
-        100,
         70,
         100,
         100,
@@ -193,7 +192,8 @@
         70,
         100,
         100,
-        100
+        100,
+        85
       ],
       "rejections": 20,
       "last_error": "http_429",
@@ -220,11 +220,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -263,10 +262,11 @@
         "rej",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798838278
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -458,34 +458,6 @@
     }
   },
   "cache": {
-    "baa7cfecd0675a15ccea3fd0": {
-      "at": 1798656187,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Fernando Cavenaghi renunció a la presidencia y dirección deportiva de Racing",
-        "caption": "Fernando Cavenaghi dejó la presidencia y la dirección deportiva de Racing de Montevideo por motivos personales. Al mismo tiempo, el exdelantero anunció la compra de cinco hectáreas en Solanas, Maldonado, para un futuro estadio, y recordó que el Bayern Múnich y Los Angeles FC adquirieron el 85 % de la SAD en 2023.",
-        "cover": "Renuncia Cavenaghi",
-        "visual_subject": "Fernando Cavenaghi",
-        "personas": [
-          "Fernando Cavenaghi"
-        ],
-        "clubes": [
-          "Racing de Montevideo",
-          "Bayern Múnich",
-          "Los Angeles FC"
-        ],
-        "competicion": [
-          "Primera",
-          "Copa Sudamericana",
-          "Torneo Apertura"
-        ],
-        "ciudad": [
-          "Montevideo",
-          "Maldonado"
-        ]
-      }
-    },
     "978432af310a945fa0be824f": {
       "at": 1798659462,
       "provider": "groq",
@@ -5219,6 +5191,41 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "c12d9eb1f30118db7afba41b": {
+      "at": 1798838386,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fallece a los 77 años Ramón “Chango” Peña, ex Boca",
+        "caption": "Ramón “Chango” Peña, ex jugador de Boca Juniors, murió a los 77 años en Clorinda, Formosa. El puntero izquierdo formó parte de los planteles que ganaron el Nacional y la Copa Argentina 1969 y el Nacional 1970. Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos, y en los 90 volvió a su ciudad natal para trabajar con fútbol infantil.",
+        "cover": "Fallece Chango",
+        "visual_subject": "Ramón “Chango” Peña",
+        "personas": [
+          "Ramón “Chango” Peña"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "San Lorenzo",
+          "Estudiantes de La Plata",
+          "Stade de Reims",
+          "Olympiacos",
+          "Rosario Central",
+          "Rouen",
+          "The Strongest",
+          "Alfonso Ugarte",
+          "San José"
+        ],
+        "competicion": [
+          "Nacional 1969",
+          "Copa Argentina 1969",
+          "Nacional 1970"
+        ],
+        "ciudad": [
+          "Clorinda",
+          "Formosa"
+        ]
       }
     }
   }
