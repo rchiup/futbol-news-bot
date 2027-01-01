@@ -126,11 +126,10 @@
       "blocked_until_utc": 1798835384
     },
     "groq": {
-      "attempts": 56,
-      "success": 31,
+      "attempts": 57,
+      "success": 32,
       "failures": 7,
       "latencies_ms": [
-        616,
         1221,
         1066,
         887,
@@ -159,12 +158,12 @@
         1840,
         827,
         557,
-        1533
+        1533,
+        1655
       ],
       "quality": [
         100,
         100,
-        100,
         70,
         70,
         100,
@@ -189,6 +188,7 @@
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -218,12 +218,11 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -261,7 +260,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -456,30 +456,6 @@
     }
   },
   "cache": {
-    "cef78e743fe9319b5c96a7fb": {
-      "at": 1798637024,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Chris Sutton duda de Liverpool y Alexander Isak",
-        "caption": "Chris Sutton no está convencido por Liverpool ni por Alexander Isak, quien no ha marcado en los últimos siete partidos de la Premier League. Sutton predice una victoria 3-1 para Aston Villa. El técnico de Liverpool, Andoni Iraola, analiza las oportunidades perdidas por su equipo y busca mejorar su eficacia ofensiva.",
-        "cover": "Duda de Liverpool",
-        "visual_subject": "Chris Sutton",
-        "personas": [
-          "Chris Sutton",
-          "Alexander Isak",
-          "Andoni Iraola"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Aston Villa"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "a2e57b98457093f9e62da976": {
       "at": 1798637149,
       "provider": "cloudflare",
@@ -5224,6 +5200,27 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "ac16e13f8b1694b363c439ab": {
+      "at": 1798829733,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Cristiano Ronaldo no anota y Al‑Nassr pierde el clásico",
+        "caption": "Cristiano Ronaldo fue el jugador más peligroso de Al‑Nassr, pero no logró convertir en el clásico. Al‑Hilal se impuso gracias a la actuación de Bono, iniciando 2027 con una derrota para los saudíes.",
+        "cover": "Ronaldo no anota",
+        "visual_subject": "Cristiano Ronaldo",
+        "personas": [
+          "Cristiano Ronaldo",
+          "Bono"
+        ],
+        "clubes": [
+          "Al‑Nassr",
+          "Al‑Hilal"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
