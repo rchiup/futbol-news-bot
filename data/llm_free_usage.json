@@ -3,7 +3,7 @@
   "providers": {
     "cloudflare": {
       "attempts": 20,
-      "success": 19,
+      "success": 20,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -24,7 +24,8 @@
         9996,
         5530,
         4278,
-        4457
+        4457,
+        4549
       ],
       "quality": [
         100,
@@ -45,11 +46,12 @@
         100,
         70,
         100,
+        70,
         70
       ],
       "rejections": 7,
       "last_error": "content_rejected",
-      "checks": 12,
+      "checks": 13,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -102,8 +104,8 @@
       "blocked_until_utc": 1798794974
     },
     "groq": {
-      "attempts": 28,
-      "success": 17,
+      "attempts": 30,
+      "success": 19,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -122,7 +124,9 @@
         809,
         1938,
         1996,
-        1345
+        1345,
+        1504,
+        1033
       ],
       "quality": [
         100,
@@ -139,6 +143,8 @@
         100,
         100,
         100,
+        100,
+        85,
         100,
         85,
         100
@@ -168,12 +174,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "ok",
         "err",
         "ok",
@@ -211,7 +215,9 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -271,7 +277,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -303,6 +308,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -406,41 +412,6 @@
     }
   },
   "cache": {
-    "a5d1ba73360f89fe045a60ab": {
-      "at": 1798610211,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "giro": [
-          70,
-          75,
-          30,
-          80,
-          78,
-          85,
-          40,
-          60
-        ]
-      }
-    },
-    "4f943037d1beccd981ee17e2": {
-      "at": 1798615102,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Estudiantes busca depurar su plantel tras la final de la Libertadores",
-        "caption": "Alexander Medina analiza prescindir de cinco futbolistas para rearmar el equipo de Estudiantes. Entre los nombres que podrían salir aparecen Gastón Benedetti, Santiago Arzamendia y Matías Mansilla."
-      }
-    },
-    "6b764004990b1d0b721ced2e": {
-      "at": 1798615549,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Mauro Ferraras lidera fiesta de River, Rafa Di Zeo homenajeado en Boca",
-        "caption": "Los Borrachos del Tablón de River reunieron a 600 barras en Pilar bajo el liderazgo de Mauro Ferraras, exhibiendo banderas rivales, muestras de unidad y un famoso cantante de cumbia. En la celebración de Boca, la barra La Doce rindió tributo a Rafa Di Zeo, su jefe histórico, y prometió seguir impulsando la séptima Libertadores."
-      }
-    },
     "ba123f600cfbfffb2b7562ee": {
       "at": 1798616964,
       "provider": "groq",
@@ -5110,6 +5081,74 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "da2656a94a6338a13806069e": {
+      "at": 1798798288,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Virgil van Dijk decidirá su futuro con Liverpool entre marzo y mayo",
+        "caption": "Virgil van Dijk anunció que definirá si sigue o se va del Liverpool entre marzo y mayo. Según Fabrizio Romano, la relación con el club es excelente y el defensor está muy feliz, pero ya tiene en mente fichar por un club europeo de alto nivel si no le convence la oferta. Barcelona aparece como uno de los equipos vinculados, aunque Van Dijk descartó mudarse a Qatar, MLS o Arabia Saudí.",
+        "cover": "Decisión VVD",
+        "visual_subject": "Virgil van Dijk",
+        "personas": [
+          "Virgil van Dijk",
+          "Fabrizio Romano"
+        ],
+        "clubes": [
+          "Liverpool",
+          "Barcelona"
+        ],
+        "competicion": [],
+        "ciudad": [
+          "Liverpool"
+        ]
+      }
+    },
+    "ffe9ce6b73f408aa90a39235": {
+      "at": 1798798293,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ben White descarta fichar por Manchester United y sigue en Arsenal",
+        "caption": "Ben White confirmó que no se va al Manchester United y permanecerá en Arsenal. El defensor inglés, bajo contrato hasta 2028, descartó cualquier salida en enero pese al interés del Manchester United, Liverpool, Bayern y Barcelona. Arsenal, que lo considera clave, también negó la posibilidad de venderlo en enero."
+      }
+    },
+    "9fa3237a21246150e5bce658": {
+      "at": 1798798298,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Ben White descarta fichar por Manchester United",
+            "cita": "White has no intention of leaving Arsenal",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ben White permanecerá en Arsenal",
+            "cita": "Arsenal have made it clear to White that he remains an integral part of their long-term plans",
+            "estado": "ok"
+          },
+          {
+            "dice": "El defensor inglés descartó cualquier salida en enero",
+            "cita": "A January move, in particular, is completely off the table",
+            "estado": "ok"
+          },
+          {
+            "dice": "Pese al interés del Manchester United, Liverpool, Bayern y Barcelona",
+            "cita": "TEAMtalk understands that Liverpool, Manchester United, Bayern Munich and Barcelona have all been impressed by White’s displays",
+            "estado": "ok"
+          },
+          {
+            "dice": "Arsenal negó la posibilidad de venderlo en enero",
+            "cita": "According to Football Transfers , Arsenal have no plans to sell White",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
