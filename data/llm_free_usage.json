@@ -3,10 +3,9 @@
   "providers": {
     "cloudflare": {
       "attempts": 39,
-      "success": 32,
+      "success": 33,
       "failures": 6,
       "latencies_ms": [
-        5514,
         3847,
         7155,
         3721,
@@ -35,10 +34,10 @@
         4366,
         3769,
         3737,
-        10112
+        10112,
+        2306
       ],
       "quality": [
-        70,
         70,
         100,
         70,
@@ -67,11 +66,12 @@
         70,
         70,
         70,
-        100
+        100,
+        70
       ],
       "rejections": 22,
       "last_error": "content_rejected",
-      "checks": 21,
+      "checks": 22,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -128,9 +128,9 @@
       "blocked_until_utc": 1798851416
     },
     "groq": {
-      "attempts": 68,
+      "attempts": 69,
       "success": 37,
-      "failures": 10,
+      "failures": 11,
       "latencies_ms": [
         735,
         1353,
@@ -196,8 +196,8 @@
         85
       ],
       "rejections": 21,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798839858
+      "last_error": "http_429",
+      "blocked_until_utc": 1798840434
     },
     "nvidia": {
       "attempts": 1,
@@ -220,13 +220,12 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -263,10 +262,11 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798839858
+      "consecutive_errors": 2,
+      "open_until_utc": 1798840434
     },
     "gemini": {
       "recent": [
@@ -316,7 +316,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -355,7 +354,8 @@
         "rej",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -458,33 +458,6 @@
     }
   },
   "cache": {
-    "978432af310a945fa0be824f": {
-      "at": 1798659462,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Agustín Marchesín revierte con Estudiantes y ficha por Independiente",
-        "caption": "El arquero de 38 años, Agustín Marchesín, revocó el acuerdo verbal con Estudiantes y firmó con Independiente. Tras la salida de Boca, el Rojo le ofreció un contrato de un año con opción a renovar, mientras Estudiantes deberá buscar sustituto al retiro de Muslera.",
-        "cover": "Marchesín a Independiente",
-        "visual_subject": "Agustín Marchesín",
-        "personas": [
-          "Agustín Marchesín",
-          "Luciano Nakis",
-          "Damián Albil"
-        ],
-        "clubes": [
-          "Estudiantes de La Plata",
-          "Independiente",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "La Plata",
-          "Avellaneda",
-          "Buenos Aires"
-        ]
-      }
-    },
     "0438cb6f0de840ad5ff3ebf3": {
       "at": 1798660895,
       "provider": "groq",
@@ -5226,6 +5199,32 @@
           "Clorinda",
           "Formosa"
         ]
+      }
+    },
+    "e2883a8dfe411d0beb0d96a4": {
+      "at": 1798840196,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Racing jugaría 31 partidos si pierde siempre",
+            "cita": "31 si pierde siempre",
+            "estado": "ok"
+          },
+          {
+            "dice": "Racing no disputará ni Libertadores ni Sudamericana en 2027",
+            "cita": "No juega Libertadores ni Sudamericana",
+            "estado": "ok"
+          },
+          {
+            "dice": "Aun si llega a todas las finales, jugaría casi lo mismo que en 2026 sin llegar a ninguna",
+            "cita": "Aun si llega a todas las finales, jugaría casi lo mismo que en 2026 sin llegar a ninguna",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
