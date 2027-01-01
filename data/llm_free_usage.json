@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 17,
-      "success": 14,
+      "attempts": 18,
+      "success": 17,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -19,7 +19,10 @@
         2793,
         1633,
         2966,
-        3524
+        3524,
+        6912,
+        9996,
+        5530
       ],
       "quality": [
         100,
@@ -35,11 +38,14 @@
         70,
         100,
         100,
-        100
+        100,
+        70,
+        100,
+        70
       ],
       "rejections": 6,
       "last_error": "content_rejected",
-      "checks": 9,
+      "checks": 11,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -90,8 +96,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 19,
-      "success": 12,
+      "attempts": 22,
+      "success": 14,
       "failures": 4,
       "latencies_ms": [
         1152,
@@ -105,7 +111,9 @@
         1353,
         615,
         1319,
-        2381
+        2381,
+        1363,
+        809
       ],
       "quality": [
         100,
@@ -119,9 +127,11 @@
         70,
         100,
         100,
+        100,
+        100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798773839
     },
@@ -150,9 +160,6 @@
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "ok",
-        "err",
         "ok",
         "err",
         "ok",
@@ -189,7 +196,10 @@
         "err",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -242,9 +252,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "ok",
@@ -278,6 +285,9 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "ok",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -384,116 +394,6 @@
     }
   },
   "cache": {
-    "3e4a97d0ef74943c11a12d53": {
-      "at": 1798593091,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Draymond Green abandona a Curry y se va a Wizards",
-        "caption": "Draymond Green anunció su traspaso a los Washington Wizards, dejando a Stephen Curry sin su compañero defensivo en Golden State Warriors. La salida del interior que marcaba la defensa del equipo rompe la última pieza del “big three” que había impulsado los cuatro títulos entre 2015 y 2022.",
-        "cover": "Abandona a Curry",
-        "visual_subject": "Draymond Green",
-        "personas": [
-          "Draymond Green",
-          "Stephen Curry"
-        ],
-        "clubes": [
-          "Golden State Warriors",
-          "Washington Wizards"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "Washington"
-        ]
-      }
-    },
-    "eaed89d9a0a1f07538c33b7c": {
-      "at": 1798595568,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mohammed Ben Sulayem propone límite salarial para pilotos de F1",
-        "caption": "Mohammed Ben Sulayem, presidente de la FIA, planteó limitar los salarios de los pilotos de Fórmula 1. Durante el World Sports Summit en Dubái advirtió que pronto volverá a ser odiado por la propuesta, que sugiere llamarla “asignación” para suavizar el concepto. Indicó que algunos contratos superan los 110 millones de dólares, aunque no nombró a los pilotos.",
-        "cover": "Límite salarial",
-        "visual_subject": "Mohammed Ben Sulayem",
-        "personas": [
-          "Mohammed Ben Sulayem"
-        ],
-        "clubes": [],
-        "competicion": [
-          "Fórmula 1"
-        ],
-        "ciudad": [
-          "Dubái"
-        ]
-      }
-    },
-    "d3f9db4d1cffaf3eab6904c2": {
-      "at": 1798597062,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River Plate estudia el semestre de los 14 borrados",
-        "caption": [
-          "River Plate apartó a 14 jugadores en el mercado invernal",
-          "Seis meses después, algunos son campeones, otros apenas minutos y uno retorna ahora"
-        ],
-        "cover": "14 borrados",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "f5cfcb7f7eb95aad7229a90c": {
-      "at": 1798597805,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Bayern Munich responde a la exclusión de Harry Kane",
-        "caption": "Harry Kane, reciente ganador del Ballon d'Or, no recibió ningún premio en los Globe Soccer Awards, donde Kylian Mbappe y Lamine Yamal se llevaron los trofeos. Mbappe fue coronado como el Mejor Jugador del año calendario 2026 y también ganó el premio al Mejor Delantero de 2026. La votación se hizo con la combinación de los votos del Globe Soccer Jury y millones de hinchas de fútbol de todo el mundo."
-      }
-    },
-    "429d4502a73aa48bcacbf147": {
-      "at": 1798598826,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Prestianni brilla en el clásico y su pase vale 60 millones",
-        "caption": "Gianluca Prestianni fue la figura del clásico ante Sporting Lisboa con un gol y una asistencia en el 3-1 de Benfica. El ex Vélez suma 16 goles y 9 asistencias en 28 partidos esta temporada y su pase está valuado en 60 millones de euros. El PSG de Luis Enrique lo tiene en carpeta para cubrir las bajas de Désiré Doué y Khvicha Kvaratskhelia, según informó Clarín Deportes.",
-        "cover": "Figura en clásico",
-        "visual_subject": "Gianluca Prestianni",
-        "personas": [
-          "Gianluca Prestianni",
-          "Rodrigo Zalazar",
-          "Vangelis Pavlidis",
-          "Claudio Echeverri",
-          "Dodi Lukébakio",
-          "Lionel Scaloni",
-          "Vinicius Jr.",
-          "Luis Enrique",
-          "Désiré Doué",
-          "Khvicha Kvaratskhelia"
-        ],
-        "clubes": [
-          "Benfica",
-          "Sporting Lisboa",
-          "Vélez Sarsfield",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [
-          "Liga Portugal"
-        ],
-        "ciudad": [
-          "Lisboa"
-        ]
-      }
-    },
     "b6ff77530b3d2356b3ba20f4": {
       "at": 1798599737,
       "provider": "openrouter",
@@ -5015,6 +4915,125 @@
           "Copa Sudamericana"
         ],
         "ciudad": []
+      }
+    },
+    "d8e22ddc4566837821464305": {
+      "at": 1798782930,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lionel Messi celebra su último Mundial y despide la Albiceleste",
+        "caption": "Lionel Messi levantó la Copa del Mundo 2026 en el MetLife Stadium, despidiéndose a los 39 años. El astro dedicó sus tres goles del debut contra Argelia a su padre y emocionó a hinchas de México, Bangladesh y Estados Unidos que viajaron para verlo. Tras la victoria, la hinchada argentina lo ovacionó mientras la selección de España celebraba su propio título."
+      }
+    },
+    "c7400d3825ab7907e992cb34": {
+      "at": 1798782937,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Lionel Messi ganó su último Mundial",
+            "cita": "Lionel Messi ganó su último Mundial",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "Lionel Messi levantó la Copa del Mundo 2026 en el MetLife Stadium",
+            "cita": "",
+            "estado": "no_esta"
+          },
+          {
+            "dice": "Lionel Messi se despidió a los 39 años",
+            "cita": "A los 39 años dejó asombrado al mundo con su actuación en Norteamérica",
+            "estado": "ok"
+          },
+          {
+            "dice": "Lionel Messi dedicó sus tres goles del debut contra Argelia a su padre",
+            "cita": "marcó tres goles en un encuentro de la máxima cita del fútbol por primera vez y se los dedicó a su papá Jorge",
+            "estado": "ok"
+          },
+          {
+            "dice": "La hinchada argentina ovacionó a Lionel Messi mientras la selección de España celebraba su propio título",
+            "cita": "las miradas estaban posadas en él. De espaldas al festejo que encabezó Rodri",
+            "estado": "cambiada"
+          }
+        ],
+        "problema": "El POST afirma que Lionel Messi ganó el Mundial y levantó la Copa, pero la FUENTE solo menciona que la selección de España levantó la Copa del Mundo por segunda vez en su historia"
+      }
+    },
+    "7f7bc897a9bff8d437196b0d": {
+      "at": 1798782948,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Lionel Messi se despide de la Albiceleste",
+        "caption": "Lionel Messi recibió el amor de todo el planeta en su último Mundial. La selección de España levantó la Copa del Mundo por segunda vez en su historia, mientras Messi era el centro de atención por su emoción y dedicación a su padre. A los 39 años, Messi dejó asombrado al mundo con su actuación en Norteamérica.",
+        "cover": "Se va Messi",
+        "visual_subject": "Lionel Messi",
+        "personas": [
+          "Lionel Messi",
+          "Rodri",
+          "Lionel Scaloni"
+        ],
+        "clubes": [
+          "Selección argentina",
+          "Barcelona"
+        ],
+        "competicion": [
+          "Mundial"
+        ],
+        "ciudad": [
+          "Nueva Jersey",
+          "Kansas City",
+          "Dallas",
+          "Chicago"
+        ]
+      }
+    },
+    "0a71f4626f2f5c4d5097d44f": {
+      "at": 1798782949,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lionel Messi se despide de la Albiceleste",
+        "caption": "Lionel Messi recibió el amor de todo el planeta en su último Mundial. La selección de España levantó la Copa del Mundo por segunda vez en su historia, mientras Messi era el centro de atención por su emoción y por su dedicación a su padre. A los 39 años, Messi dejó al mundo asombrado con su actuación en Norteamérica."
+      }
+    },
+    "868041f3f923fda14d132c6b": {
+      "at": 1798782954,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Lionel Messi se despide de la Albiceleste",
+            "cita": "",
+            "estado": "ok"
+          },
+          {
+            "dice": "Lionel Messi recibió el amor de todo el planeta en su último Mundial",
+            "cita": "del amor que recibió de todo el planeta",
+            "estado": "ok"
+          },
+          {
+            "dice": "La selección de España levantó la Copa del Mundo por segunda vez en su historia",
+            "cita": "las miradas estaban posadas en él. De espaldas al festejo que encabezó Rodri, Lionel Messi no podía dejar de mirar a los fanáticos",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "Messi era el centro de atención por su emoción y por su dedicación a su padre",
+            "cita": "en cada instancia decisiva, en cada partido. Como aquel del estreno en Kansas City contra Argelia, en el que marcó tres goles en un encuentro de la máxima cita del fútbol por primera vez y se los dedicó a su papá Jorge",
+            "estado": "ok"
+          },
+          {
+            "dice": "A los 39 años, Messi dejó al mundo asombrado con su actuación en Norteamérica",
+            "cita": "A los 39 años dejó asombrado al mundo con su actuación en Norteamérica",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST no menciona explícitamente que el último Mundial de Messi fue en 2026 y que decidió ponerle fin a su carrera con la Albiceleste ese año"
       }
     }
   }

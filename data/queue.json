@@ -203417,22 +203417,24 @@
     "sport": "FUTBOL",
     "score": 34,
     "queued_at": "2027-01-01T04:53:32.331729+00:00",
-    "status": "draft",
+    "status": "needs_review",
     "article_checked_at": "2027-01-01T04:53:46.972494+00:00",
     "context_mode": "rss_only",
     "visual_subject": "Lionel Messi",
-    "cover_text": "Último Mundial",
+    "cover_text": "",
     "visual_entities": {
       "personas": [
         "Lionel Messi",
-        "Lionel Scaloni",
-        "Rodri"
+        "Rodri",
+        "Lionel Scaloni"
       ],
       "clubes": [
-        "Barcelona",
-        "Argentina"
+        "Selección argentina",
+        "Barcelona"
       ],
-      "competicion": [],
+      "competicion": [
+        "Mundial"
+      ],
       "ciudad": [
         "Nueva Jersey",
         "Kansas City",
@@ -203440,13 +203442,33 @@
         "Chicago"
       ]
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "Lionel Messi celebra su último Mundial y despide la Albiceleste",
-    "caption": "Lionel Messi levantó la Copa del Mundo 2026 en el MetLife Stadium, despidiéndose a los 39 años. El astro dedicó sus tres goles del debut contra Argelia a su padre y emocionó a hinchas de México, Bangladesh y Estados Unidos que viajaron para verlo. Tras la victoria, la hinchada argentina lo ovacionó mientras la selección de España celebraba su propio título.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Lionel Messi se despide de la Albiceleste",
+    "caption": "Lionel Messi recibió el amor de todo el planeta en su último Mundial. La selección de España levantó la Copa del Mundo por segunda vez en su historia, mientras Messi era el centro de atención por su emoción y por su dedicación a su padre. A los 39 años, Messi dejó al mundo asombrado con su actuación en Norteamérica.",
     "ai_generated_at": "2027-01-01T04:53:32.331729+00:00",
     "editor_audience_score": 100,
-    "editor_ready_at": "2027-01-01T04:53:32.331729+00:00"
+    "editor_ready_at": "2027-01-01T04:53:32.331729+00:00",
+    "fact_check": {
+      "reason": "unsupported_claim",
+      "detail": "Sin cita en la fuente: Lionel Messi se despide de la Albiceleste",
+      "by": "cloudflare",
+      "text": "fe21d6170bf4f5a8"
+    },
+    "copy_before_review": {
+      "headline": "Lionel Messi se despide de la Albiceleste",
+      "caption": "Lionel Messi recibió el amor de todo el planeta en su último Mundial. La selección de España levantó la Copa del Mundo por segunda vez en su historia, mientras Messi era el centro de atención por su emoción y dedicación a su padre. A los 39 años, Messi dejó asombrado al mundo con su actuación en Norteamérica."
+    },
+    "copy_review": "fixed:groq",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Lionel Messi celebra su último Mundial y despide la Albiceleste",
+        "caption": "Lionel Messi levantó la Copa del Mundo 2026 en el MetLife Stadium, despidiéndose a los 39 años. El astro dedicó sus tres goles del debut contra Argelia a su padre y emocionó a hinchas de México, Bangladesh y Estados Unidos que viajaron para verlo. Tras la victoria, la hinchada argentina lo ovacionó mientras la selección de España celebraba su propio título."
+      },
+      "why": "El POST afirma que Lionel Messi ganó el Mundial y levantó la Copa, pero la FUENTE solo menciona que la selección de España levantó la Copa del Mundo por segunda vez en su historia"
+    },
+    "quality_hold": "unsupported_claim",
+    "editorial_rechecked": true
   },
   {
     "id": "5ae1c41828011b24a48f",
