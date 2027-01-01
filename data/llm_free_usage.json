@@ -114,8 +114,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 36,
-      "success": 23,
+      "attempts": 37,
+      "success": 24,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -140,7 +140,8 @@
         776,
         2058,
         1733,
-        1852
+        1852,
+        1616
       ],
       "quality": [
         100,
@@ -163,6 +164,7 @@
         85,
         100,
         100,
+        85,
         85,
         85,
         85
@@ -196,7 +198,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -233,6 +234,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -430,15 +432,6 @@
     }
   },
   "cache": {
-    "3b36998587670cfa640326a1": {
-      "at": 1798627200,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Debate en Chelsea: ¿qué volante fichar para reemplazar a Enzo Fernández?",
-        "caption": "Tras la salida de Enzo Fernández en el verano, Chelsea necesita un volante. El mercado de enero ofrece varias opciones, pero no hay nada claro. Esta decisión definirá el once y el juego del equipo."
-      }
-    },
     "359e3eefa83d8991590d5769": {
       "at": 1798627585,
       "provider": "openrouter",
@@ -5154,6 +5147,34 @@
           "ranking mundial de goleadores"
         ],
         "ciudad": []
+      }
+    },
+    "6d1ba6d4aac9a6c821aa51c7": {
+      "at": 1798809269,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Lamine Camara elige al Liverpool y avanza el acuerdo",
+        "caption": "Lamine Camara, mediocampista del Mónaco, ha manifestado su preferencia por el Liverpool y ya existe un acuerdo amplio sobre condiciones personales. Chelsea también estaba en la pelea, pero el club inglés ofreció 55 millones de euros y el jugador busca jugar en la Premier League. Monaco quiere retenerlo hasta fin de temporada y podría cederlo en el próximo mercado, según su entrenador Filipe Luis.",
+        "cover": "Camara a Liverpool",
+        "visual_subject": "Lamine Camara",
+        "personas": [
+          "Lamine Camara",
+          "Filipe Luis"
+        ],
+        "clubes": [
+          "Monaco",
+          "Liverpool",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "Liverpool",
+          "London",
+          "Mónaco"
+        ]
       }
     }
   }
