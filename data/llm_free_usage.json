@@ -74,21 +74,23 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 8,
-      "success": 5,
+      "attempts": 9,
+      "success": 6,
       "failures": 3,
       "latencies_ms": [
         1152,
         616,
         1221,
         1066,
-        887
+        887,
+        1062
       ],
       "quality": [
         100,
         100,
         100,
         100,
+        70,
         70
       ],
       "rejections": 0,
@@ -96,11 +98,10 @@
       "blocked_until_utc": 1798765771
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "err",
@@ -139,10 +140,11 @@
         "err",
         "ok",
         "ok",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798765771
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
@@ -332,27 +334,6 @@
     }
   },
   "cache": {
-    "aa19270d73059d7a522bcf0f": {
-      "at": 1798589705,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Marmoush responde a De Zerbi con gol",
-        "caption": "Omar Marmoush anotó a los 4 minutos contra Brighton, luego falló un gol fácil. Tottenham empató 1-1. De Zerbi había criticado su rendimiento.",
-        "cover": "1-1",
-        "visual_subject": "Omar Marmoush",
-        "personas": [
-          "Omar Marmoush",
-          "Roberto De Zerbi"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Brighton"
-        ],
-        "competicion": "Premier League",
-        "ciudad": ""
-      }
-    },
     "0f896d75d3302143cdfc9581": {
       "at": 1798589715,
       "provider": "gemini",
@@ -5001,6 +4982,33 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "d3a43f5c88389edeb02ee924": {
+      "at": 1798767226,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          60,
+          40,
+          20,
+          75,
+          70,
+          80,
+          30,
+          65
+        ],
+        "titular": [
+          55,
+          35,
+          20,
+          65,
+          60,
+          75,
+          25,
+          60
+        ]
       }
     }
   }
