@@ -82,25 +82,27 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 13,
-      "success": 3,
+      "attempts": 14,
+      "success": 4,
       "failures": 6,
       "latencies_ms": [
         21765,
         21723,
-        737697
+        737697,
+        21993
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 4,
       "last_error": "timeout",
       "blocked_until_utc": 1798794974
     },
     "groq": {
-      "attempts": 27,
+      "attempts": 28,
       "success": 17,
       "failures": 5,
       "latencies_ms": [
@@ -141,7 +143,7 @@
         85,
         100
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -166,11 +168,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "err",
         "ok",
@@ -209,6 +210,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -313,7 +315,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -347,10 +348,11 @@
         "err",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 3,
-      "open_until_utc": 1798794974
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -404,33 +406,6 @@
     }
   },
   "cache": {
-    "4fa2e991da88138ae0718710": {
-      "at": 1798610210,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "dato": [
-          70,
-          80,
-          30,
-          75,
-          70,
-          85,
-          60,
-          55
-        ],
-        "titular": [
-          40,
-          55,
-          20,
-          65,
-          45,
-          80,
-          30,
-          40
-        ]
-      }
-    },
     "a5d1ba73360f89fe045a60ab": {
       "at": 1798610211,
       "provider": "groq",
@@ -5113,6 +5088,28 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "6ba643dc845de884d157b0b9": {
+      "at": 1798795809,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "headline": "Benfica blinda a Pavlidis ante el acecho de Barcelona, United y Tottenham",
+        "caption": "Según ESPN, Barcelona, Manchester United y Tottenham monitorean al delantero de Benfica Vangelis Pavlidis. El club portugués, por ahora, no tiene intención de venderlo.",
+        "cover": "Benfica blinda a Pavlidis",
+        "visual_subject": "Vangelis Pavlidis",
+        "personas": [
+          "Vangelis Pavlidis"
+        ],
+        "clubes": [
+          "Benfica",
+          "Barcelona",
+          "Manchester United",
+          "Tottenham Hotspur"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
