@@ -114,8 +114,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 34,
-      "success": 21,
+      "attempts": 35,
+      "success": 22,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -138,7 +138,8 @@
         1504,
         1033,
         776,
-        2058
+        2058,
+        1733
       ],
       "quality": [
         100,
@@ -161,6 +162,7 @@
         85,
         100,
         100,
+        85,
         85
       ],
       "rejections": 8,
@@ -192,7 +194,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -231,6 +232,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -426,25 +428,6 @@
     }
   },
   "cache": {
-    "0ed041b9d0815ce0bba07b9c": {
-      "at": 1798624262,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Messi predijo su Mundial 2011 mientras su hijo escapaba",
-        "caption": "En 2011, Lionel Messi declaró que \"algo me dice que lo voy a conseguir\" antes de que Argentina ganara el Mundial. La entrevista se volvió viral al mostrarse a Agustín, hijo de la periodista Verónica Brunati, escapando del cochecito detrás del astro.",
-        "cover": "Escapó cochecito",
-        "visual_subject": "Lionel Messi",
-        "personas": [
-          "Lionel Messi",
-          "Verónica Brunati",
-          "Agustín"
-        ],
-        "clubes": [],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "8159c66fa3501d9f75162661": {
       "at": 1798625644,
       "provider": "groq",
@@ -5131,6 +5114,31 @@
           "Premier League",
           "Serie A",
           "Ligue 1"
+        ],
+        "ciudad": []
+      }
+    },
+    "5237ad0101da104e76f2b542": {
+      "at": 1798805609,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Romano asegura que Arsenal pagará más de 100 M€ por Nusa",
+        "caption": "Fabrizio Romano dijo que el Gunners buscará fichar a Antonio Nusa del Leipzig por una cifra superior a 100 millones de euros. El mediocampista noruego, que ha marcado y asistido doble cifra esta temporada, sería la nueva compra más cara del club, superando los 105 M€ pagados por Declan Rice. Leipzig no venderá en enero y dejaría el pase abierto para el verano de 2027, según Sky Germany.",
+        "cover": "100 M€",
+        "visual_subject": "Antonio Nusa",
+        "personas": [
+          "Fabrizio Romano",
+          "Antonio Nusa",
+          "Marcel Schafer"
+        ],
+        "clubes": [
+          "Arsenal",
+          "RB Leipzig"
+        ],
+        "competicion": [
+          "Premier League",
+          "Bundesliga"
         ],
         "ciudad": []
       }
