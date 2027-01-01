@@ -76,8 +76,8 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 11,
-      "success": 8,
+      "attempts": 12,
+      "success": 9,
       "failures": 3,
       "latencies_ms": [
         1152,
@@ -87,7 +87,8 @@
         887,
         1062,
         730,
-        735
+        735,
+        1353
       ],
       "quality": [
         100,
@@ -97,18 +98,18 @@
         70,
         70,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 0,
       "last_error": "http_429",
       "blocked_until_utc": 1798765771
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
-        "err",
         "rej",
         "err",
         "ok",
@@ -145,6 +146,7 @@
         "ok",
         "ok",
         "err",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -340,34 +342,6 @@
     }
   },
   "cache": {
-    "e1d14c40e8921117b6283afa": {
-      "at": 1798589731,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Anthony Davis se va a Golden State",
-        "caption": "Anthony Davis es transferido a los Golden State Warriors. A cambio, Washington recibe a Draymond Green, Moses Moody, Kristaps Porziņģis y una selección de primera ronda en 2032. Davis puede ayudar a los Warriors a aprovechar al máximo lo que queda de la carrera de Steph Curry.",
-        "cover": "Anthony Davis",
-        "visual_subject": "Anthony Davis",
-        "personas": [
-          "Anthony Davis",
-          "Steph Curry",
-          "Draymond Green",
-          "Moses Moody",
-          "Kristaps Porziņģis",
-          "LeBron James",
-          "Charles Barkley"
-        ],
-        "clubes": [
-          "Golden State Warriors",
-          "Washington Wizards",
-          "Los Angeles Lakers",
-          "Dallas Mavericks"
-        ],
-        "competicion": "NBA",
-        "ciudad": ""
-      }
-    },
     "0b200e232cdf24a99bbd32e1": {
       "at": 1798589739,
       "provider": "cloudflare",
@@ -4983,6 +4957,33 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "a383a356fea36a64e1524bb9": {
+      "at": 1798768533,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          70,
+          50,
+          20,
+          80,
+          70,
+          85,
+          10,
+          75
+        ],
+        "titular": [
+          75,
+          55,
+          20,
+          70,
+          60,
+          85,
+          10,
+          70
+        ]
       }
     }
   }
