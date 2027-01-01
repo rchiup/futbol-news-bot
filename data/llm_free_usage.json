@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 33,
-      "success": 28,
+      "attempts": 34,
+      "success": 29,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -33,7 +33,8 @@
         4042,
         3086,
         4306,
-        2844
+        2844,
+        4366
       ],
       "quality": [
         100,
@@ -63,11 +64,12 @@
         70,
         100,
         85,
+        70,
         70
       ],
-      "rejections": 17,
+      "rejections": 18,
       "last_error": "content_rejected",
-      "checks": 18,
+      "checks": 19,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -124,7 +126,7 @@
       "blocked_until_utc": 1798826865
     },
     "groq": {
-      "attempts": 54,
+      "attempts": 55,
       "success": 31,
       "failures": 7,
       "latencies_ms": [
@@ -191,8 +193,8 @@
         100,
         100
       ],
-      "rejections": 16,
-      "last_error": "http_429",
+      "rejections": 17,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798823917
     },
     "nvidia": {
@@ -216,11 +218,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -259,7 +260,8 @@
         "err",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -312,13 +314,11 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "err",
         "err",
         "err",
         "err",
         "err",
-        "err",
         "rej",
         "ok",
         "ok",
@@ -350,6 +350,8 @@
         "rej",
         "ok",
         "rej",
+        "rej",
+        "ok",
         "rej",
         "ok"
       ],
@@ -454,28 +456,6 @@
     }
   },
   "cache": {
-    "8af35f7f255e05a1de7aefc4": {
-      "at": 1798636755,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Osasuna pone condiciones para fichar a Arambarri",
-        "caption": "Mauro Arambarri es el objetivo de Osasuna, pero el equipo de La Liga tiene una postura firme en la negociación. Lo que parecía ser la primera salida del mercado de pases de Núñez tuvo un freno en las últimas horas, según informa Olé Argentina.",
-        "cover": "Pase trabado",
-        "visual_subject": "Mauro Arambarri",
-        "personas": [
-          "Mauro Arambarri"
-        ],
-        "clubes": [
-          "River",
-          "Osasuna"
-        ],
-        "competicion": [
-          "La Liga"
-        ],
-        "ciudad": []
-      }
-    },
     "cef78e743fe9319b5c96a7fb": {
       "at": 1798637024,
       "provider": "cloudflare",
@@ -5198,6 +5178,52 @@
           "Intercontinental"
         ],
         "ciudad": []
+      }
+    },
+    "c2053d1d9a3ab4971279fa17": {
+      "at": 1798826740,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Harry Kane podría regresar antes de lo esperado",
+            "cita": "Kane could make his return back to action from injury sooner than expected",
+            "estado": "ok"
+          },
+          {
+            "dice": "Harry Kane sufrió una lesión en el tobillo en noviembre",
+            "cita": "The Ballon d’Or winner suffered an ankle injury during Bayern Munich ‘s 1-1 draw against FC Koln in November",
+            "estado": "ok"
+          },
+          {
+            "dice": "se pensaba que estaría fuera por varios meses",
+            "cita": "which was expected to keep him sidelined for ‘a few months’",
+            "estado": "ok"
+          },
+          {
+            "dice": "Uli Hoeness destacó que Kane es un ejemplo de profesionalismo",
+            "cita": "“Harry is a very special example of a model professional”",
+            "estado": "ok"
+          },
+          {
+            "dice": "Kane ha pagado con creces el récord de transferencia de 100 millones de libras",
+            "cita": "“He was our most expensive signing of all time, but he has paid back every single euro”",
+            "estado": "ok"
+          },
+          {
+            "dice": "Bayern Munich se encuentra en cuarto lugar en la Bundesliga",
+            "cita": "Bayern find themselves in uncharted territory, currently sitting in fourth place in the league after 14 games",
+            "estado": "ok"
+          },
+          {
+            "dice": "está considerando refuerzos ofensivos para reemplazar a Kane durante su ausencia",
+            "cita": "Bayern are considering attacking reinforcement following Kane’s injury",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
