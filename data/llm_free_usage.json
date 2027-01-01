@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 19,
-      "success": 18,
+      "attempts": 20,
+      "success": 19,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -23,7 +23,8 @@
         6912,
         9996,
         5530,
-        4278
+        4278,
+        4457
       ],
       "quality": [
         100,
@@ -43,11 +44,12 @@
         70,
         100,
         70,
-        100
+        100,
+        70
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
-      "checks": 11,
+      "checks": 12,
       "blocked_until_utc": 1798771419
     },
     "gemini": {
@@ -80,9 +82,9 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 12,
+      "attempts": 13,
       "success": 3,
-      "failures": 5,
+      "failures": 6,
       "latencies_ms": [
         21765,
         21723,
@@ -94,12 +96,12 @@
         85
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 0
+      "last_error": "timeout",
+      "blocked_until_utc": 1798794974
     },
     "groq": {
-      "attempts": 25,
-      "success": 16,
+      "attempts": 27,
+      "success": 17,
       "failures": 5,
       "latencies_ms": [
         1152,
@@ -117,7 +119,8 @@
         1363,
         809,
         1938,
-        1996
+        1996,
+        1345
       ],
       "quality": [
         100,
@@ -135,10 +138,11 @@
         100,
         100,
         100,
-        85
+        85,
+        100
       ],
-      "rejections": 4,
-      "last_error": "http_429",
+      "rejections": 5,
+      "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
     "nvidia": {
@@ -162,12 +166,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "err",
-        "err",
         "ok",
         "err",
         "err",
@@ -205,7 +207,9 @@
         "ok",
         "err",
         "ok",
-        "ok"
+        "ok",
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -258,8 +262,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
-        "ok",
         "ok",
         "ok",
         "ok",
@@ -297,6 +299,8 @@
         "ok",
         "ok",
         "ok",
+        "ok",
+        "rej",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -304,7 +308,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -343,10 +346,11 @@
         "rej",
         "err",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 0
+      "consecutive_errors": 3,
+      "open_until_utc": 1798794974
     },
     "nvidia": {
       "recent": [
@@ -400,48 +404,6 @@
     }
   },
   "cache": {
-    "e925ba206191b971cc581156": {
-      "at": 1798609688,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Mauro Ferraras lidera fiesta River, Rafa Di Zeo homenajeado en Boca",
-        "caption": "Los Borrachos del Tablón de River reunieron a 600 hinchas en Pilar bajo el liderazgo de Mauro Ferraras, exhibiendo banderas rivales y cantos de cumbia. En la celebración de Boca, la barra La Doce rindió tributo a su histórico jefe Rafa Di Zeo y prometió seguir impulsando la séptima Libertadores.",
-        "cover": "Fiesta River",
-        "visual_subject": "Mauro Ferraras",
-        "personas": [
-          "Mauro Ferraras",
-          "Rafa Di Zeo"
-        ],
-        "clubes": [
-          "River Plate",
-          "Boca Juniors"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Pilar"
-        ]
-      }
-    },
-    "782dcef99c7a31ff499e61c7": {
-      "at": 1798610206,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Rayan Cherki podría abandonar el Manchester City",
-        "caption": "Rayan Cherki está vinculado a una posible salida del Manchester City. Según Transfer Talk, el delantero francés evaluaría ofertas, aunque aún no se ha confirmado ningún acuerdo.",
-        "cover": "Cherki salida",
-        "visual_subject": "Rayan Cherki",
-        "personas": [
-          "Rayan Cherki"
-        ],
-        "clubes": [
-          "Manchester City"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "4fa2e991da88138ae0718710": {
       "at": 1798610210,
       "provider": "groq",
@@ -5076,6 +5038,81 @@
           "Liverpool",
           "Dortmund"
         ]
+      }
+    },
+    "bdd467bf1572cf2b67cf124c": {
+      "at": 1798794640,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Ben White descarta fichar por Manchester United y sigue en Arsenal",
+        "caption": "Ben White confirmó que no se va al Manchester United y permanecerá en el Arsenal. El defensor inglés, bajo contrato hasta 2028, descartó cualquier salida en enero pese al interés de United, Liverpool, Bayern y Barcelona. Arsenal, que lo considera clave, también negó la posibilidad de venderlo este verano.",
+        "cover": "No se va",
+        "visual_subject": "Ben White",
+        "personas": [
+          "Ben White"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": [
+          "North London"
+        ]
+      }
+    },
+    "7bb62613ec7189311eb1b4f0": {
+      "at": 1798794681,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Liverpool descarta vender a Jeremie Frimpong",
+            "cita": "Liverpool have no plans to sell Frimpong",
+            "estado": "ok"
+          },
+          {
+            "dice": "pese al interés del Borussia Dortmund",
+            "cita": "There is interest in Frimpong from Borussia Dortmund",
+            "estado": "ok"
+          },
+          {
+            "dice": "el club no tiene planes de vender",
+            "cita": "Liverpool have no plans to sell Frimpong",
+            "estado": "ok"
+          },
+          {
+            "dice": "y que el jugador tampoco quiere irse",
+            "cita": "nor have I been told by sources that the player is agitating to move",
+            "estado": "ok"
+          },
+          {
+            "dice": "Frimpong, quien apenas ha sumado cinco partidos como titular en Premier",
+            "cita": "Frimpong has been able to make only five starts in the Premier League",
+            "estado": "ok"
+          },
+          {
+            "dice": "y dos en Champions",
+            "cita": "just two starts in the UEFA Champions League",
+            "estado": "ok"
+          },
+          {
+            "dice": "llegó al Anfield por £29,5 millones en 2025",
+            "cita": "Liverpool paid German club Bayer £29.5million for Frimpong",
+            "estado": "ok"
+          },
+          {
+            "dice": "y tiene contrato hasta 2030",
+            "cita": "Frimpong, who is under contract at the Merseyside outfit until the summer of 2030",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
