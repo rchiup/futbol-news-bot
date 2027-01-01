@@ -126,11 +126,10 @@
       "blocked_until_utc": 1798835384
     },
     "groq": {
-      "attempts": 57,
-      "success": 32,
+      "attempts": 58,
+      "success": 33,
       "failures": 7,
       "latencies_ms": [
-        1221,
         1066,
         887,
         1062,
@@ -159,11 +158,11 @@
         827,
         557,
         1533,
-        1655
+        1655,
+        952
       ],
       "quality": [
         100,
-        100,
         70,
         70,
         100,
@@ -191,7 +190,8 @@
         100,
         100,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 18,
       "last_error": "content_rejected",
@@ -222,7 +222,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -261,6 +260,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -456,28 +456,6 @@
     }
   },
   "cache": {
-    "a2e57b98457093f9e62da976": {
-      "at": 1798637149,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Julián Quiñones despide a su esposa en Monterrey",
-        "caption": "El goleador de la selección de México, Julián Quiñones, despidió a su esposa Ana Gabriela en Monterrey después de que ella murió inesperadamente. La modelo e influencer sufrió una descompensación y falleció en un centro de salud local. Quiñones estuvo acompañado por sus seres queridos durante los servicios funerarios y la misa religiosa. La pareja había celebrado la Navidad en familia apenas unos días antes de que se conociera la noticia de su muerte.",
-        "cover": "Fallecimiento de Ana Gabriela",
-        "visual_subject": "Julián Quiñones",
-        "personas": [
-          "Julián Quiñones",
-          "Ana Gabriela"
-        ],
-        "clubes": [
-          "Al Qadisiya"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Monterrey"
-        ]
-      }
-    },
     "8370ba68a9f0a3b4bf268293": {
       "at": 1798641847,
       "provider": "groq",
@@ -5221,6 +5199,33 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "fa4828ce4e864186f12b5ca6": {
+      "at": 1798833016,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "dato": [
+          30,
+          35,
+          20,
+          70,
+          40,
+          80,
+          15,
+          30
+        ],
+        "titular": [
+          35,
+          40,
+          20,
+          70,
+          45,
+          80,
+          15,
+          35
+        ]
       }
     }
   }
