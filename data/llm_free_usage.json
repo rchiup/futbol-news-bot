@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 18,
-      "success": 17,
+      "attempts": 19,
+      "success": 18,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -22,7 +22,8 @@
         3524,
         6912,
         9996,
-        5530
+        5530,
+        4278
       ],
       "quality": [
         100,
@@ -41,7 +42,8 @@
         100,
         70,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 6,
       "last_error": "content_rejected",
@@ -96,9 +98,9 @@
       "blocked_until_utc": 0
     },
     "groq": {
-      "attempts": 22,
+      "attempts": 23,
       "success": 14,
-      "failures": 4,
+      "failures": 5,
       "latencies_ms": [
         1152,
         616,
@@ -132,8 +134,8 @@
         100
       ],
       "rejections": 4,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798773839
+      "last_error": "http_429",
+      "blocked_until_utc": 1798783864
     },
     "nvidia": {
       "attempts": 1,
@@ -160,7 +162,6 @@
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "err",
@@ -199,10 +200,11 @@
         "rej",
         "ok",
         "rej",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
-      "open_until_utc": 0
+      "consecutive_errors": 1,
+      "open_until_utc": 1798783864
     },
     "gemini": {
       "recent": [
@@ -253,7 +255,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "ok",
         "ok",
@@ -285,6 +286,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok",
@@ -394,29 +396,6 @@
     }
   },
   "cache": {
-    "b6ff77530b3d2356b3ba20f4": {
-      "at": 1798599737,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Neymar envía 'Aparecé hermano' por la desaparición del arquero de Santos",
-        "caption": "Neymar, crack del Peixe, envió un mensaje a través de las redes por la desaparición del arquero Diógenes. El mensaje fue 'Aparecé hermano', y continúa la búsqueda de Diógenes, quien estuvo en un accidente náutico en Búzios, según Olé Argentina.",
-        "cover": "Aparecé hermano",
-        "visual_subject": "Neymar",
-        "personas": [
-          "Neymar",
-          "Diógenes"
-        ],
-        "clubes": [
-          "Santos",
-          "Peixe"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Búzios"
-        ]
-      }
-    },
     "a2f2be65779481bcec3027cd": {
       "at": 1798604281,
       "provider": "groq",
@@ -5034,6 +5013,32 @@
           }
         ],
         "problema": "El POST no menciona explícitamente que el último Mundial de Messi fue en 2026 y que decidió ponerle fin a su carrera con la Albiceleste ese año"
+      }
+    },
+    "78757ac94e39ddbcac7e649b": {
+      "at": 1798783674,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Myles Lewis-Skelly está frustrado en Arsenal",
+        "caption": "Myles Lewis-Skelly se siente 'enormemente frustrado' en Arsenal y podría dejar el club debido a la falta de minutos. El mediocampista ha sido dejado fuera del equipo en los últimos partidos y podría ser transferido en enero si una oferta es lo suficientemente atractiva. Manchester United, Liverpool, Manchester City y Chelsea están interesados en ficharlo.",
+        "cover": "Frustrado",
+        "visual_subject": "Myles Lewis-Skelly",
+        "personas": [
+          "Myles Lewis-Skelly",
+          "Mikel Arteta"
+        ],
+        "clubes": [
+          "Arsenal",
+          "Manchester United",
+          "Liverpool",
+          "Manchester City",
+          "Chelsea"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
