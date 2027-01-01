@@ -90,22 +90,24 @@
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 16,
-      "success": 5,
+      "attempts": 17,
+      "success": 6,
       "failures": 7,
       "latencies_ms": [
         21765,
         21723,
         737697,
         21993,
-        19695
+        19695,
+        11361
       ],
       "quality": [
         100,
         100,
         85,
         100,
-        100
+        100,
+        70
       ],
       "rejections": 4,
       "last_error": "timeout",
@@ -184,7 +186,7 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "openrouter",
   "health": {
     "groq": {
       "recent": [
@@ -328,7 +330,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -365,6 +366,7 @@
         "err",
         "ok",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -422,26 +424,6 @@
     }
   },
   "cache": {
-    "e5631ceb1c89d4256487ed10": {
-      "at": 1798621331,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Manchester United permite salida de Amad Diallo y PSG se interesa",
-        "caption": "Manchester United permitirá que el extremo Amad Diallo salga en el mercado de enero y el PSG ha intensificado su interés. Según Transfer Talk, el club inglés no cerró una oferta, pero el parisino estaría negociando su fichaje.",
-        "cover": "Salida PSG",
-        "visual_subject": "Amad Diallo",
-        "personas": [
-          "Amad Diallo"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Paris Saint-Germain"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "6cc7722804fb693c68849d8f": {
       "at": 1798623039,
       "provider": "openrouter",
@@ -5126,6 +5108,33 @@
           }
         ],
         "problema": "El POST agrega que los clubes están interesados en el fichaje de Pavlidis, lo que no se menciona en la FUENTE"
+      }
+    },
+    "3e1335fdcbba115f10a87ecb": {
+      "at": 1798801049,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "dato": [
+          95,
+          70,
+          40,
+          95,
+          90,
+          95,
+          85,
+          85
+        ],
+        "debate": [
+          60,
+          75,
+          40,
+          85,
+          75,
+          95,
+          90,
+          60
+        ]
       }
     }
   }
