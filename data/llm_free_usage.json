@@ -31,26 +31,34 @@
       "blocked_until_utc": 1798767262
     },
     "gemini": {
-      "attempts": 11,
-      "success": 3,
+      "attempts": 16,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         748,
         1038,
-        838
+        838,
+        1037,
+        910,
+        564,
+        995
       ],
       "quality": [
         100,
         70,
+        70,
+        70,
+        100,
+        100,
         70
       ],
-      "rejections": 8,
+      "rejections": 9,
       "last_error": "content_rejected"
     },
     "openrouter": {
-      "attempts": 9,
+      "attempts": 11,
       "success": 3,
-      "failures": 3,
+      "failures": 5,
       "latencies_ms": [
         21765,
         21723,
@@ -62,7 +70,7 @@
         85
       ],
       "rejections": 3,
-      "last_error": "content_rejected",
+      "last_error": "timeout",
       "blocked_until_utc": 0
     },
     "groq": {
@@ -88,7 +96,7 @@
       "blocked_until_utc": 1798765771
     }
   },
-  "last_success": "groq",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -138,11 +146,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
-        "rej",
-        "ok",
-        "rej",
         "rej",
         "ok",
         "rej",
@@ -177,7 +180,12 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "rej",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -230,8 +238,6 @@
     },
     "openrouter": {
       "recent": [
-        "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -269,9 +275,11 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "err",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 2,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -324,119 +332,6 @@
     }
   },
   "cache": {
-    "c1c7d1625d99fb613a8328ba": {
-      "at": 1798589531,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "La Premier League se disputa el miércoles",
-        "caption": "Newcastle recibe a Nottingham Forest, mientras que Manchester United enfrenta a Sunderland y Arsenal visita a Fulham. La actividad deportiva también incluye a Chelsea, Liverpool y Aston Villa en acción.",
-        "cover": "Premier League",
-        "visual_subject": "",
-        "personas": [],
-        "clubes": [
-          "Newcastle",
-          "Nottingham Forest",
-          "Manchester United",
-          "Sunderland",
-          "Fulham",
-          "Arsenal",
-          "Chelsea",
-          "Liverpool",
-          "Aston Villa",
-          "Crystal Palace",
-          "Bournemouth",
-          "Coventry",
-          "Brentford",
-          "Ipswich"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
-    "2bc49d229653e25523102f8f": {
-      "at": 1798589536,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Golden State Warriors suma a Anthony Davis",
-        "caption": "Anthony Davis se une a Stephen Curry en Golden State Warriors. El pivote promedia 24,2 puntos y 11,3 rebotes esta temporada. A cambio, los Washington Wizards reciben a Draymond Green, Kristaps Porzingis, Moses Moody y una selección de primera ronda del Draft 2032.",
-        "cover": "Anthony Davis",
-        "visual_subject": "Anthony Davis",
-        "personas": [
-          "Anthony Davis",
-          "Stephen Curry",
-          "Draymond Green",
-          "Kristaps Porzingis",
-          "Moses Moody"
-        ],
-        "clubes": [
-          "Golden State Warriors",
-          "Washington Wizards",
-          "Los Ángeles Lakers"
-        ],
-        "competicion": [
-          "NBA"
-        ],
-        "ciudad": [
-          "San Francisco"
-        ]
-      }
-    },
-    "1f76f7676a044d3ec280bea4": {
-      "at": 1798589540,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Enzo Maresca respalda a Gerónimo Rulli tras su debut en City",
-        "caption": "Gerónimo Rulli mantuvo la valla invicta en el empate 0-0 del Manchester City frente al Everton. El entrenador Enzo Maresca destacó el rendimiento del arquero argentino y confirmó que el plantel confía en sus condiciones bajo los tres palos.",
-        "cover": "Rulli valla invicta",
-        "visual_subject": "Gerónimo Rulli",
-        "personas": [
-          "Enzo Maresca",
-          "Gerónimo Rulli"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Everton"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Manchester"
-      }
-    },
-    "7bed5ece7938093b71ea3d08": {
-      "at": 1798589701,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Tottenham posterga la compra de un delantero para el verano",
-        "caption": "El club londinense analiza esperar hasta junio para buscar un refuerzo de jerarquía tras el flojo rendimiento de Dominic Solanke. Según Ben Jacobs, el Tottenham prefiere no apresurarse en enero ante las altas cláusulas de salida de Samu Omorodion y Vangelis Pavlidis.",
-        "cover": "Tottenham espera",
-        "visual_subject": "Dominic Solanke",
-        "personas": [
-          "Ben Jacobs",
-          "Dominic Solanke",
-          "Omar Marmoush",
-          "Samu Omorodion",
-          "Vangelis Pavlidis",
-          "Eli Junior Kroupi"
-        ],
-        "clubes": [
-          "Tottenham",
-          "Porto",
-          "Benfica",
-          "Bournemouth"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "aa19270d73059d7a522bcf0f": {
       "at": 1798589705,
       "provider": "cloudflare",
@@ -4987,6 +4882,121 @@
           {
             "dice": "El volante central vuelve al Mineiro porque el CARP no ejerció la opción de compra",
             "cita": "vuelve al Mineiro porque el CARP no hizo uso de la opción de compra",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "1f5af47dc69b0f199a089702": {
+      "at": 1798765586,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid firma a JJ Gabriel, Man United pierde defensa",
+            "cita": "Real Madrid sign and seal JJ Gabriel deal",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "JJ Gabriel firmó con el Real Madrid y deja el Manchester United",
+            "cita": "JJ has signed his contract and becomes Real Madrid player from Jan 1st",
+            "estado": "ok"
+          },
+          {
+            "dice": "El club inglés había intentado retener al juvenil",
+            "cita": "United believe they did everything to keep Gabriel",
+            "estado": "ok"
+          },
+          {
+            "dice": "Sus demandas de minutos y la presión de varios gigantes europeos obligaron a la venta",
+            "cita": "Gabriel’s representatives made a number of demands of the club, including playing at least 20 minutes",
+            "estado": "ok"
+          },
+          {
+            "dice": "La venta incluye una 'significant fee' y cláusula de venta futura",
+            "cita": "United to receive significant fee considering circumstances. Sell-on clause also included.",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El titular afirma erróneamente que JJ Gabriel es defensa, dato que no figura en la fuente."
+      }
+    },
+    "4f4f5b75bf96bec1000980b1": {
+      "at": 1798765587,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Real Madrid cierra el fichaje de JJ Gabriel desde Manchester United",
+        "caption": "JJ Gabriel se sumará al Real Madrid el 1 de enero tras un acuerdo definitivo entre clubes. El joven futbolista exigió minutos en cancha y rechazó continuar en Manchester United, que incluyó una cláusula de venta futura en la operación.",
+        "cover": "JJ Gabriel",
+        "visual_subject": "JJ Gabriel",
+        "personas": [
+          "JJ Gabriel",
+          "Fabrizio Romano",
+          "Rob Dawson",
+          "Sir Alex Ferguson"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Real Madrid",
+          "Bayern Munich",
+          "FC Barcelona",
+          "Paris Saint-Germain",
+          "Sabah FK",
+          "Brighton",
+          "Bournemouth"
+        ],
+        "competicion": "Mercado de pases",
+        "ciudad": "Manchester"
+      }
+    },
+    "041890da1947c28c4780cb71": {
+      "at": 1798765588,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Real Madrid cerró el fichaje de JJ Gabriel desde Manchester United",
+        "caption": "JJ Gabriel se sumará al Real Madrid el 1 de enero tras el acuerdo definitivo entre clubes. El juvenil pidió minutos en cancha y decidió irse del Manchester United, que incluyó una cláusula de venta futura en la operación."
+      }
+    },
+    "969d3e1de1af762c831efd0e": {
+      "at": 1798765619,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid cerró el fichaje de JJ Gabriel desde Manchester United",
+            "cita": "Real Madrid sign and seal JJ Gabriel deal, here we go!",
+            "estado": "ok"
+          },
+          {
+            "dice": "JJ Gabriel se sumará al Real Madrid el 1 de enero",
+            "cita": "JJ has signed his contract and becomes Real Madrid player from Jan 1st as planned.",
+            "estado": "ok"
+          },
+          {
+            "dice": "tras el acuerdo definitivo entre clubes",
+            "cita": "Agreement confirmed also club to club with Man United on fee",
+            "estado": "ok"
+          },
+          {
+            "dice": "El juvenil pidió minutos en cancha",
+            "cita": "Gabriel’s representatives made a number of demands of the club, including playing at least 20 minutes in games",
+            "estado": "ok"
+          },
+          {
+            "dice": "y decidió irse del Manchester United",
+            "cita": "Gabriel reportedly formally informed Man Utd of his intention to leave in September",
+            "estado": "ok"
+          },
+          {
+            "dice": "que incluyó una cláusula de venta futura en la operación",
+            "cita": "Sell-on clause also included.",
             "estado": "ok"
           }
         ],
