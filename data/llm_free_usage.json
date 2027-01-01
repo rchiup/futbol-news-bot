@@ -2,8 +2,8 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 27,
-      "success": 25,
+      "attempts": 28,
+      "success": 26,
       "failures": 6,
       "latencies_ms": [
         21827,
@@ -30,7 +30,8 @@
         3322,
         2359,
         5495,
-        4042
+        4042,
+        3086
       ],
       "quality": [
         100,
@@ -57,7 +58,8 @@
         100,
         70,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 13,
       "last_error": "content_rejected",
@@ -118,7 +120,7 @@
       "blocked_until_utc": 1798822284
     },
     "groq": {
-      "attempts": 46,
+      "attempts": 47,
       "success": 28,
       "failures": 5,
       "latencies_ms": [
@@ -181,7 +183,7 @@
         100,
         85
       ],
-      "rejections": 13,
+      "rejections": 14,
       "last_error": "content_rejected",
       "blocked_until_utc": 1798783864
     },
@@ -206,11 +208,10 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "err",
         "ok",
         "ok",
@@ -248,6 +249,7 @@
         "ok",
         "rej",
         "ok",
+        "rej",
         "rej",
         "rej"
       ],
@@ -302,7 +304,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -341,7 +342,8 @@
         "rej",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -444,34 +446,6 @@
     }
   },
   "cache": {
-    "007c76fa7d2b5b5a901327ad": {
-      "at": 1798635068,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Ruben Amorim no duró una semana en Manchester United",
-        "caption": "Ruben Amorim fue despedido de Manchester United apenas cuatro días después de que se publicaran predicciones que decían que duraría todo el año. La prensa inglesa se burla de sus propias predicciones para 2026, que incluían la salida de Mo Salah de Liverpool, la reincorporación de Frank Lampard a Chelsea y la victoria de Arsenal en la Premier League y la Champions League.",
-        "cover": "Despido",
-        "visual_subject": "Ruben Amorim",
-        "personas": [
-          "Ruben Amorim",
-          "Jason Wilcox",
-          "Pep Guardiola"
-        ],
-        "clubes": [
-          "Manchester United",
-          "Arsenal",
-          "Liverpool",
-          "Chelsea",
-          "Leeds"
-        ],
-        "competicion": [
-          "Premier League",
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "852691106f32bbd309ed81f3": {
       "at": 1798635073,
       "provider": "cloudflare",
@@ -5236,6 +5210,23 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "f0a9aad11b8c22ddcbcc1e2a": {
+      "at": 1798820753,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Conmebol define sorteo de Copa Libertadores 2027",
+        "caption": "La Conmebol definió el calendario de la Copa Libertadores 2027 con 47 equipos confirmados y siete argentinos en carrera. El sorteo y los bombos ya están definidos, con algunos cambios clave en el reglamento para la nueva edición.",
+        "cover": "Copa Libertadores",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [],
+        "competicion": [
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
