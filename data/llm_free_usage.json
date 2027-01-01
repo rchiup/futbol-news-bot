@@ -2,11 +2,10 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 39,
-      "success": 34,
+      "attempts": 40,
+      "success": 35,
       "failures": 6,
       "latencies_ms": [
-        7155,
         3721,
         19326,
         2607,
@@ -35,10 +34,10 @@
         3737,
         10112,
         2306,
-        6328
+        6328,
+        4696
       ],
       "quality": [
-        100,
         70,
         100,
         70,
@@ -67,7 +66,8 @@
         70,
         100,
         70,
-        70
+        70,
+        85
       ],
       "rejections": 22,
       "last_error": "content_rejected",
@@ -220,7 +220,7 @@
       "blocked_until_utc": 1798774180
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -323,7 +323,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -354,6 +353,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -458,25 +458,6 @@
     }
   },
   "cache": {
-    "733a5b5c8a1bd3534005ee85": {
-      "at": 1798670848,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Julián Álvarez vuelve al once titular del Atlético de Madrid",
-        "caption": "Julián Álvarez vuelve al once titular del Atlético de Madrid tras recuperarse de una lesión. El delantero se perdió los últimos tres partidos del Atleti por un golpe y ahora está disponible para el próximo compromiso.",
-        "cover": "Titular",
-        "visual_subject": "Julián Álvarez",
-        "personas": [
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Atlético de Madrid"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "a09f83822dfe6cd4dd374b1b": {
       "at": 1798672691,
       "provider": "groq",
@@ -5233,6 +5214,32 @@
         "ciudad": [
           "Roma"
         ]
+      }
+    },
+    "2119df883ec183315e3485d5": {
+      "at": 1798844278,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Real Madrid prefiere a Marcus Rashford sobre Cody Gakpo",
+        "caption": "Real Madrid considera a Marcus Rashford y Cody Gakpo como opciones para reforzar su ataque en enero. Un informante reveló que Rashford es su preferido, ya que una cesión lo daría un impulso inmediato sin compromiso a largo plazo. Rashford ha mejorado su rendimiento en los últimos partidos con Manchester United, anotando dos goles y tres asistencias en los últimos cuatro juegos.",
+        "cover": "Rashford o Gakpo",
+        "visual_subject": "Marcus Rashford",
+        "personas": [
+          "Marcus Rashford",
+          "Cody Gakpo",
+          "Gary Neville",
+          "Roy Keane",
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Real Madrid",
+          "Manchester United",
+          "Liverpool",
+          "Bayern Munich"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
