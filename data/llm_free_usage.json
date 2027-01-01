@@ -2,11 +2,10 @@
   "date_utc": "2027-01-01",
   "providers": {
     "cloudflare": {
-      "attempts": 37,
-      "success": 31,
+      "attempts": 38,
+      "success": 32,
       "failures": 6,
       "latencies_ms": [
-        2963,
         5514,
         3847,
         7155,
@@ -35,10 +34,10 @@
         2844,
         4366,
         3769,
-        3737
+        3737,
+        10112
       ],
       "quality": [
-        100,
         70,
         70,
         100,
@@ -67,7 +66,8 @@
         70,
         70,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 21,
       "last_error": "content_rejected",
@@ -316,7 +316,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -355,7 +354,8 @@
         "ok",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -458,29 +458,6 @@
     }
   },
   "cache": {
-    "1487e6904c65af297b01a4eb": {
-      "at": 1798654323,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Riquelme y Arruabarrena diseñan plan de mercado de pases para Boca 2027",
-        "caption": "Riquelme y Arruabarrena anunciaron que Boca buscará refuerzos en el mercado de pases para 2027. El objetivo es armar un plantel que compita en la Libertadores, la Recopa Sudamericana y los posibles duelos con River.",
-        "cover": "Plan de pases",
-        "visual_subject": "Riquelme",
-        "personas": [
-          "Riquelme",
-          "Arruabarrena"
-        ],
-        "clubes": [
-          "Boca Juniors"
-        ],
-        "competicion": [
-          "Libertadores",
-          "Recopa Sudamericana"
-        ],
-        "ciudad": []
-      }
-    },
     "baa7cfecd0675a15ccea3fd0": {
       "at": 1798656187,
       "provider": "groq",
@@ -5225,6 +5202,23 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "cd5944a7dd57b7cc82f418e5": {
+      "at": 1798836494,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Racing jugaría 31 partidos si pierde siempre",
+        "caption": "Racing no disputará ni Libertadores ni Sudamericana en 2027. Aun si llega a todas las finales, jugaría casi lo mismo que en 2026 sin llegar a ninguna, según Olé Argentina.",
+        "cover": "31 partidos",
+        "visual_subject": "",
+        "personas": [],
+        "clubes": [
+          "Racing"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
