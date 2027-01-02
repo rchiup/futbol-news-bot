@@ -2,7 +2,7 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 10,
+      "attempts": 11,
       "success": 10,
       "failures": 0,
       "latencies_ms": [
@@ -29,25 +29,27 @@
         100,
         85
       ],
-      "rejections": 5,
+      "rejections": 6,
       "last_error": "content_rejected",
       "checks": 5
     },
     "gemini": {
-      "attempts": 7,
-      "success": 5,
+      "attempts": 8,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         607,
         674,
         852,
         874,
-        969
+        969,
+        920
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100
       ],
@@ -89,7 +91,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -139,7 +141,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -178,7 +179,8 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -188,7 +190,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -224,7 +225,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -327,34 +329,6 @@
     }
   },
   "cache": {
-    "ece98852c4b67f10e8cf268d": {
-      "at": 1798677992,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "María Clara Coutinho contradice al comandante por el chaleco salvavidas",
-        "caption": "María Clara Coutinho, esposa del arquero de Santos, dijo que había un solo chaleco salvavidas. La versión contrasta con la del comandante Bruno Arruda, quien afirmó que la embarcación cumplía la normativa y tenía los chalecos correspondientes. Coutinho apuntó contra el conductor Elialdo Paes da Silva, detenido y acusado de homicidio intencional.",
-        "cover": "Un solo chaleco",
-        "visual_subject": "María Clara Coutinho",
-        "personas": [
-          "María Clara Coutinho",
-          "Diógenes Vinícius",
-          "Miguel",
-          "Vilma María da Silva",
-          "Katia Regina Nunes Pereira",
-          "Bruno Arruda",
-          "Elialdo Paes da Silva"
-        ],
-        "clubes": [
-          "Santos"
-        ],
-        "competicion": [],
-        "ciudad": [
-          "Buzios",
-          "Cabo Frío"
-        ]
-      }
-    },
     "12e531c0c6881f8055a2d1d7": {
       "at": 1798678281,
       "provider": "gemini",
@@ -5170,6 +5144,31 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "971b7e6d3ce2c716e7edd855": {
+      "at": 1798882777,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Arruabarrena sube cinco juveniles a la pretemporada de Boca Juniors",
+        "caption": "Ignacio Moroni, Franco Pérez, León Astrada, Mateo Sánchez y Kevin Ferreira se sumarán al plantel profesional bajo las órdenes de Rodolfo Arruabarrena. Con estos nombres, la gestión de Juan Román Riquelme suma 48 debuts de canteranos en el club desde 2020.",
+        "cover": "Cinco juveniles",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena",
+          "Juan Román Riquelme",
+          "Ignacio Moroni",
+          "Franco Pérez",
+          "León Astrada",
+          "Mateo Sánchez",
+          "Kevin Ferreira"
+        ],
+        "clubes": [
+          "Boca Juniors"
+        ],
+        "competicion": "Primera División",
+        "ciudad": "Buenos Aires"
       }
     }
   }
