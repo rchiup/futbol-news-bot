@@ -26,38 +26,42 @@
       "checks": 4
     },
     "gemini": {
-      "attempts": 4,
-      "success": 3,
+      "attempts": 5,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         607,
         674,
-        852
+        852,
+        874
       ],
       "quality": [
         100,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 1,
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 5,
-      "success": 1,
+      "attempts": 6,
+      "success": 2,
       "failures": 2,
       "latencies_ms": [
-        2618
+        2618,
+        1709
       ],
       "quality": [
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "http_429",
       "blocked_until_utc": 1798855264
     },
     "openrouter": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 2,
       "failures": 2,
       "latencies_ms": [
@@ -80,7 +84,6 @@
         "rej",
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -116,14 +119,14 @@
         "ok",
         "err",
         "rej",
-        "err"
+        "err",
+        "ok"
       ],
-      "consecutive_errors": 2,
-      "open_until_utc": 1798855264
+      "consecutive_errors": 0,
+      "open_until_utc": 0
     },
     "gemini": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -162,6 +165,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -5121,13 +5125,13 @@
       }
     },
     "18dae618ff9b8636b47e0d10": {
-      "at": 1798854506,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "at": 1798858714,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
       "data": {
-        "headline": "Raphael Veiga regresa a Palmeiras",
-        "caption": "Raphael Veiga vuelve al equipo dirigido por Abel Ferreira tras su paso por el América de México. El mediocampista se reincorporará al plantel que se prepara para disputar la definición de la Recopa Sudamericana frente a Boca Juniors. Veiga suma 109 goles en 384 partidos y es el máximo anotador de Palmeiras en lo que va del siglo XXI.",
-        "cover": "Regreso de Veiga",
+        "headline": "Palmeiras recupera a Raphael Veiga para la Recopa ante Boca",
+        "caption": "Raphael Veiga vuelve al plantel de Abel Ferreira tras su paso por América de México. El mediocampista es el máximo goleador del club en el siglo XXI con 109 tantos y se suma para la definición continental contra Boca Juniors.",
+        "cover": "Raphael Veiga",
         "visual_subject": "Raphael Veiga",
         "personas": [
           "Raphael Veiga",
@@ -5135,14 +5139,15 @@
         ],
         "clubes": [
           "Palmeiras",
-          "América de México",
-          "Boca Juniors"
+          "Boca Juniors",
+          "América"
         ],
         "competicion": [
-          "Recopa Sudamericana",
-          "Copa Libertadores"
+          "Recopa Sudamericana"
         ],
-        "ciudad": []
+        "ciudad": [
+          "Ciudad de México"
+        ]
       }
     },
     "b9cfca2e047044f5430e11d6": {
