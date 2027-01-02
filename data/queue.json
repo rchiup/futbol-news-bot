@@ -206137,7 +206137,7 @@
     "sport": "FUTBOL",
     "score": 34,
     "queued_at": "2027-01-01T22:23:41.479835+00:00",
-    "status": "draft",
+    "status": "published",
     "article_checked_at": "2027-01-01T22:24:02.382852+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 45,
@@ -206145,42 +206145,124 @@
     "cover_text": "",
     "visual_entities": {
       "personas": [
-        "Alejandro Garnacho"
+        "Alejandro Garnacho",
+        "Unai Emery",
+        "Gian Piero Gasperini",
+        "Andy Brassell"
       ],
       "clubes": [
         "Aston Villa",
-        "Chelsea",
         "Roma",
-        "Barcelona",
-        "Bayern Munich"
+        "Chelsea",
+        "Bayern Munich",
+        "Al Ittihad",
+        "Barcelona"
       ],
       "competicion": [
-        "Premier League",
+        "Champions League",
         "Serie A",
-        "Champions League"
+        "Premier League"
       ],
-      "ciudad": [
-        "Roma"
-      ]
+      "ciudad": []
     },
-    "llm_provider": "groq",
-    "llm_model": "openai/gpt-oss-120b",
-    "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
-    "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en el Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. TalkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida.",
+    "llm_provider": "cloudflare",
+    "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headline": "Alejandro Garnacho negocia con la Roma para dejar Aston Villa",
+    "caption": "Alejandro Garnacho, delantero de 22 años, busca salir de Aston Villa tras no ser titular en ningún partido oficial. La Roma, que ya lo había buscado antes, negocia para llevarlo a la Serie A. Chelsea solo aceptará cortar el préstamo si hay un acuerdo para que el jugador se sume a otro club.",
     "ai_generated_at": "2027-01-01T22:49:17.552994+00:00",
     "editor_ready_at": "2027-01-01T22:49:17.552994+00:00",
     "fact_check": {
-      "reason": "changed_fact",
-      "detail": "El POST dice que Garnacho no ha jugado en la Premier League desde el 31 de octubre, pero la FUENTE dice que su última aparición en la Premier League fue el 31 de octubre, lo que no necesariamente sign",
+      "reason": "",
+      "detail": "",
       "by": "cloudflare",
-      "text": "4d54b08b7200a371"
+      "text": "edfdd5c020141015"
     },
-    "fact_check_retry_at": "2027-01-02T00:00:04.115122+00:00",
     "copy_before_review": {
-      "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
-      "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. TalkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida."
+      "headline": "Alejandro Garnacho negociaría con Roma para salir de Aston Villa",
+      "caption": "Alejandro Garnacho, delantero de 22 años, busca salir de Aston Villa tras no empezar un partido competitivo. Roma, que ya lo había intentado fichar en el pasado, está en negociaciones para llevarlo a la Serie A. Chelsea solo permitirá terminar el préstamo si hay un acuerdo para que Garnacho se una a otro club."
     },
-    "copy_review": "fixed:groq"
+    "copy_review": "fixed:gemini",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
+        "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en el Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. TalkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida."
+      },
+      "why": "El POST cambia 'sin empezar un partido competitivo' por 'sin minutos' y 'suplente no utilizado' por 'suplente'"
+    },
+    "direct_facebook_page_id": "232722234875",
+    "facebook_attempt_at": "2027-01-02T00:00:28.874709+00:00",
+    "facebook_format": "photo",
+    "direct_facebook_status": "published",
+    "direct_facebook_id": "232722234875_1916532537143166",
+    "direct_facebook_url": "https://www.facebook.com/232722234875/posts/1916532537143166",
+    "twitter_attempt_at": "2027-01-02T00:00:28.874709+00:00",
+    "buffer_twitter_status": "check_required",
+    "buffer_twitter_error": "HTTPError",
+    "photo_checked_at": "2027-01-02T00:01:59.133809+00:00",
+    "portrait_info": null,
+    "ai_art_used": false,
+    "photo_used": false,
+    "portrait_used": false,
+    "reference_photo_used": false,
+    "visual_mode": "editorial_typography",
+    "promotion": {
+      "hashtags": [
+        "Chelsea",
+        "AlejandroGarnacho",
+        "AstonVilla",
+        "Roma",
+        "Futbol"
+      ],
+      "mentions": []
+    },
+    "format_reason": "below_target_0.50",
+    "video_style": "instagram",
+    "ig_audio": "voice",
+    "ig_voice_percent": 50,
+    "script_version": "retention-1",
+    "reel_quality": {
+      "version": 7,
+      "duration": 17.8,
+      "mean_db": -18.9,
+      "peak_db": -3.9,
+      "longest_pause_s": 0.0,
+      "in_target_12_25s": true,
+      "platforms": {
+        "instagram": true,
+        "tiktok": true,
+        "youtube_shorts": true
+      },
+      "tts_engine": "edge",
+      "caption_timing": "words",
+      "continuous_voice": true,
+      "audio_mode": "voice",
+      "cover": "Alejandro Garnacho",
+      "scenes": 11,
+      "caption_bounds_s": [
+        0,
+        1.86,
+        3.3,
+        6.18,
+        7.75,
+        9.84,
+        11.57,
+        13.1,
+        13.54,
+        15.53,
+        16.81,
+        17.81
+      ],
+      "background_count": 1,
+      "extra_credits": []
+    },
+    "publish_format": "reel",
+    "format_attempt_at": "2027-01-02T00:00:28.874709+00:00",
+    "video_signature": "c3825f0accf1eea609e059cedb60838f571cf5a4736ade1420ab2773307b06c5",
+    "reel_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798848166/football-news-bot/reels/3dc1617c6d4c44c7e2c1-c3825f0accf1.mp4",
+    "ig_duration": 17.8,
+    "ig_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798848166/football-news-bot/reels/3dc1617c6d4c44c7e2c1-c3825f0accf1.mp4",
+    "posted_at": "2027-01-02T00:00:28.874709+00:00",
+    "instagram_media_id": "18657849649013756"
   },
   {
     "id": "3ab274217e02a4e9d542",
@@ -206220,11 +206302,16 @@
     },
     "llm_provider": "cloudflare",
     "llm_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "headline": "Real Madrid prefiere a Marcus Rashford sobre Cody Gakpo",
-    "caption": "Real Madrid considera a Marcus Rashford y Cody Gakpo como opciones para reforzar su ataque en enero. Un informante reveló que Rashford es su preferido, ya que una cesión lo daría un impulso inmediato sin compromiso a largo plazo. Rashford ha mejorado su rendimiento en los últimos partidos con Manchester United, anotando dos goles y tres asistencias en los últimos cuatro juegos.",
+    "headline": "Real Madrid prefiere a Marcus Rashford por sobre Cody Gakpo",
+    "caption": "El Real Madrid tiene a Marcus Rashford y Cody Gakpo en carpeta para reforzar el ataque en enero. Según un informante, el club prefiere a Rashford, ya que una cesión le daría un impulso inmediato sin un compromiso a largo plazo. El delantero mejoró su nivel en el Manchester United, donde suma dos goles y tres asistencias en los últimos cuatro partidos.",
     "ai_generated_at": "2027-01-01T22:57:34.038154+00:00",
     "editor_ready_at": "2027-01-01T22:57:34.038154+00:00",
-    "fact_check_retry_at": "2027-01-02T00:08:29.626163+00:00"
+    "fact_check_retry_at": "2027-01-02T00:08:29.626163+00:00",
+    "copy_before_review": {
+      "headline": "Real Madrid prefiere a Marcus Rashford sobre Cody Gakpo",
+      "caption": "Real Madrid considera a Marcus Rashford y Cody Gakpo como opciones para reforzar su ataque en enero. Un informante reveló que Rashford es su preferido, ya que una cesión lo daría un impulso inmediato sin compromiso a largo plazo. Rashford ha mejorado su rendimiento en los últimos partidos con Manchester United, anotando dos goles y tres asistencias en los últimos cuatro juegos."
+    },
+    "copy_review": "fixed:gemini"
   },
   {
     "id": "f779cc39a79da93ddbfb",

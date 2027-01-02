@@ -1,226 +1,40 @@
 {
-  "date_utc": "2027-01-01",
+  "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 41,
-      "success": 36,
-      "failures": 6,
-      "latencies_ms": [
-        19326,
-        2607,
-        3522,
-        2514,
-        2793,
-        1633,
-        2966,
-        3524,
-        6912,
-        9996,
-        5530,
-        4278,
-        4457,
-        4549,
-        5777,
-        3322,
-        2359,
-        5495,
-        4042,
-        3086,
-        4306,
-        2844,
-        4366,
-        3769,
-        3737,
-        10112,
-        2306,
-        6328,
-        4696,
-        10459
-      ],
-      "quality": [
-        100,
-        70,
-        70,
-        100,
-        70,
-        100,
-        100,
-        100,
-        70,
-        100,
-        70,
-        100,
-        70,
-        70,
-        70,
-        100,
-        70,
-        70,
-        70,
-        100,
-        85,
-        70,
-        70,
-        70,
-        70,
-        100,
-        70,
-        70,
-        85,
-        70
-      ],
-      "rejections": 23,
-      "last_error": "content_rejected",
-      "checks": 24,
-      "blocked_until_utc": 1798771419
-    },
-    "gemini": {
-      "attempts": 20,
-      "success": 9,
+      "attempts": 2,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
-        748,
-        1038,
-        838,
-        1037,
-        910,
-        564,
-        995,
-        740,
-        592
+        10516,
+        29228,
+        8311
       ],
       "quality": [
-        100,
         70,
-        70,
-        70,
-        100,
-        100,
-        70,
-        70,
-        100
-      ],
-      "rejections": 11,
-      "last_error": "content_rejected"
-    },
-    "openrouter": {
-      "attempts": 25,
-      "success": 6,
-      "failures": 15,
-      "latencies_ms": [
-        21765,
-        21723,
-        737697,
-        21993,
-        19695,
-        11361
-      ],
-      "quality": [
-        100,
-        100,
-        85,
-        100,
         100,
         70
       ],
-      "rejections": 4,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798851416
+      "rejections": 1,
+      "last_error": "content_rejected",
+      "checks": 2
     },
-    "groq": {
-      "attempts": 79,
-      "success": 39,
-      "failures": 16,
+    "gemini": {
+      "attempts": 2,
+      "success": 2,
+      "failures": 0,
       "latencies_ms": [
-        615,
-        1319,
-        2381,
-        1363,
-        809,
-        1938,
-        1996,
-        1345,
-        1504,
-        1033,
-        776,
-        2058,
-        1733,
-        1852,
-        1616,
-        1879,
-        1459,
-        621,
-        1840,
-        827,
-        557,
-        1533,
-        1655,
-        952,
-        779,
-        1248,
-        1011,
-        1390,
-        1661,
-        1004
+        607,
+        674
       ],
       "quality": [
         100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        85,
-        100,
-        85,
-        100,
-        100,
-        85,
-        85,
-        85,
-        85,
-        100,
-        100,
-        100,
-        85,
-        100,
-        100,
-        100,
-        100,
-        70,
-        100,
-        100,
-        100,
-        85,
-        85,
-        85
+        100
       ],
-      "rejections": 24,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798848537
-    },
-    "nvidia": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_410",
-      "blocked_until_utc": 1798795299
-    },
-    "zai": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 1,
-      "latencies_ms": [],
-      "quality": [],
-      "rejections": 0,
-      "last_error": "http_429",
-      "blocked_until_utc": 1798774180
+      "rejections": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -270,8 +84,6 @@
     },
     "gemini": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "rej",
         "ok",
@@ -309,7 +121,9 @@
         "ok",
         "rej",
         "ok",
-        "rej"
+        "rej",
+        "ok",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -317,10 +131,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
-        "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -355,6 +165,10 @@
         "ok",
         "ok",
         "rej",
+        "ok",
+        "rej",
+        "ok",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -458,113 +272,6 @@
     }
   },
   "cache": {
-    "d31c8460f85ca7d694b72da6": {
-      "at": 1798675311,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "River busca a Mateo Retegui pero su salida es muy complicada",
-        "caption": "Mateo Retegui tiene intenciones de volver al fútbol argentino para estar cerca de su familia. Pese al deseo del delantero, en River ven la operación como una traba millonaria difícil de resolver en el mercado de pases.",
-        "cover": "Retegui a River",
-        "visual_subject": "Mateo Retegui",
-        "personas": [
-          "Mateo Retegui"
-        ],
-        "clubes": [
-          "River Plate"
-        ],
-        "competicion": "Mercado de pases",
-        "ciudad": "Buenos Aires"
-      }
-    },
-    "639b4a3e31d538d0eb49108c": {
-      "at": 1798675367,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Marcos Llorente dice que Julián Álvarez es 10 como persona y compañero",
-        "caption": "Marcos Llorente, volante del Atlético, habló sobre el culebrón que rodea a Julián Álvarez y aseguró que el delantero es un 10 como persona y compañero. El argentino volverá al once del Atlético en el partido contra Rayo Vallecano, según el DT.",
-        "cover": "10 como persona",
-        "visual_subject": "Marcos Llorente",
-        "personas": [
-          "Marcos Llorente",
-          "Julián Álvarez"
-        ],
-        "clubes": [
-          "Atlético de Madrid",
-          "Rayo Vallecano"
-        ],
-        "competicion": "Partido",
-        "ciudad": "Madrid"
-      }
-    },
-    "9601d5933e0fdae3c415efb2": {
-      "at": 1798675708,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Al Hilal ofertaría 100 M por Simeone que termina contrato con Atlético",
-        "caption": "Simeone, DT que termina contrato con Atlético tras 15 años. Al Hilal ofertaría 100 M por su cláusula, según La Repubblica",
-        "cover": "",
-        "visual_subject": "Simeone",
-        "personas": [
-          "Simeone",
-          "Inzaghi"
-        ],
-        "clubes": [
-          "Al Hilal",
-          "Atlético de Madrid"
-        ],
-        "competicion": [
-          "Liga Profesional Saudí"
-        ],
-        "ciudad": [
-          "Riad"
-        ]
-      }
-    },
-    "f8c0ad3f0727c38205c4e764": {
-      "at": 1798675857,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "River busca refuerzo para 2027",
-        "caption": "Leonardo Ponzio y la dirigencia del Millonario buscan reforzar el plantel de cara a 2027. Días después de conseguir dos títulos en una semana, River se enfoca en el mercado de pases para reforzar su ataque.",
-        "cover": "Mercado de pases",
-        "visual_subject": "Leonardo Ponzio",
-        "personas": [
-          "Leonardo Ponzio"
-        ],
-        "clubes": [
-          "River"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
-    "fc80508607c15f75ae99b2fd": {
-      "at": 1798675863,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Nico Paz rechaza al Real Madrid y deja a Mourinho en shock",
-        "caption": "Nico Paz llamó por Zoom a José Mourinho y le dijo que prefería quedarse en el Como como titular. El mediocampista argumentó que en el plantel madridista hay demasiada competencia y que quiere jugar 38 partidos, ser el número 10 y liderar al Como en la Champions League, según relató Fabrizio Romano. Mourinho quedó desconcertado por la decisión del joven argentino.",
-        "cover": "Rechazo al Madrid",
-        "visual_subject": "Nico Paz",
-        "personas": [
-          "Nico Paz",
-          "José Mourinho"
-        ],
-        "clubes": [
-          "Real Madrid",
-          "Como"
-        ],
-        "competicion": [
-          "Champions League"
-        ],
-        "ciudad": []
-      }
-    },
     "466f421e6d47e2dc78760a74": {
       "at": 1798675937,
       "provider": "openrouter",
@@ -5255,6 +4962,136 @@
       "data": {
         "headline": "Alejandro Garnacho quiere dejar Villa y Roma lo apunta",
         "caption": "Alejandro Garnacho, el delantero argentino de 22 años, busca salir del préstamo en el Aston Villa tras una temporada sin minutos y la confirmación de Unai Emery de que quiere irse. TalkSPORT informó que Roma está negociando su fichaje, aunque Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club. El argentino no ha jugado en la Premier League desde el 31 de octubre y quedó como suplente en la Champions contra Barcelona el 3 de noviembre, lo que alimenta la urgencia de su salida."
+      }
+    },
+    "7545e27732b96abff924a443": {
+      "at": 1798848049,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Real Madrid prefiere a Marcus Rashford por sobre Cody Gakpo",
+        "caption": "El Real Madrid tiene a Marcus Rashford y Cody Gakpo en carpeta para reforzar el ataque en enero. Según un informante, el club prefiere a Rashford, ya que una cesión le daría un impulso inmediato sin un compromiso a largo plazo. El delantero mejoró su nivel en el Manchester United, donde suma dos goles y tres asistencias en los últimos cuatro partidos."
+      }
+    },
+    "4d03c7f5ead6d68178f74c14": {
+      "at": 1798848061,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Alejandro Garnacho quiere dejar Villa",
+            "cita": "Garnacho’s nightmare spell at Villa has left him seeking a January exit",
+            "estado": "ok"
+          },
+          {
+            "dice": "Roma lo apunta",
+            "cita": "Roma are in talks to sign Alejandro Garnacho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alejandro Garnacho busca salir del préstamo en el Aston Villa tras una temporada sin minutos",
+            "cita": "is still yet to start a competitive game under Unai Emery",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "la confirmación de Unai Emery de que quiere irse",
+            "cita": "Emery recently confirming the loanee wants to leave already",
+            "estado": "ok"
+          },
+          {
+            "dice": "TalkSPORT informó que Roma está negociando su fichaje",
+            "cita": "talkSPORT understands Roma are in talks to sign Alejandro Garnacho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Chelsea solo autorizará la rescisión del préstamo si hay un acuerdo con otro club",
+            "cita": "Chelsea will only allow Garnacho’s Villa loan to be terminated if a deal is in place for him to join another club",
+            "estado": "ok"
+          },
+          {
+            "dice": "El argentino no ha jugado en la Premier League desde el 31 de octubre",
+            "cita": "His last Premier League appearance for the club was on October 31",
+            "estado": "ok"
+          },
+          {
+            "dice": "quedó como suplente en la Champions contra Barcelona el 3 de noviembre",
+            "cita": "was left as an unused substitute in the Champions League against Barcelona on November 3",
+            "estado": "cambiada"
+          }
+        ],
+        "problema": "El POST cambia 'sin empezar un partido competitivo' por 'sin minutos' y 'suplente no utilizado' por 'suplente'"
+      }
+    },
+    "0631aa045b1e71574678d377": {
+      "at": 1798848090,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Alejandro Garnacho negociaría con Roma para salir de Aston Villa",
+        "caption": "Alejandro Garnacho, delantero de 22 años, busca salir de Aston Villa tras no empezar un partido competitivo. Roma, que ya lo había intentado fichar en el pasado, está en negociaciones para llevarlo a la Serie A. Chelsea solo permitirá terminar el préstamo si hay un acuerdo para que Garnacho se una a otro club.",
+        "cover": "Roma",
+        "visual_subject": "Alejandro Garnacho",
+        "personas": [
+          "Alejandro Garnacho",
+          "Unai Emery",
+          "Gian Piero Gasperini",
+          "Andy Brassell"
+        ],
+        "clubes": [
+          "Aston Villa",
+          "Roma",
+          "Chelsea",
+          "Bayern Munich",
+          "Al Ittihad"
+        ],
+        "competicion": [
+          "Champions League",
+          "Serie A",
+          "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "821d91de4e0952c2433b38f8": {
+      "at": 1798848091,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Alejandro Garnacho negocia con la Roma para dejar Aston Villa",
+        "caption": "Alejandro Garnacho, delantero de 22 años, busca salir de Aston Villa tras no ser titular en ningún partido oficial. La Roma, que ya lo había buscado antes, negocia para llevarlo a la Serie A. Chelsea solo aceptará cortar el préstamo si hay un acuerdo para que el jugador se sume a otro club."
+      }
+    },
+    "0fe40de8959b7016183b28fa": {
+      "at": 1798848100,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Alejandro Garnacho negocia con la Roma para dejar Aston Villa",
+            "cita": "Roma are in talks to sign Alejandro Garnacho",
+            "estado": "ok"
+          },
+          {
+            "dice": "Alejandro Garnacho busca salir de Aston Villa tras no ser titular en ningún partido oficial",
+            "cita": "is still yet to start a competitive game under Unai Emery",
+            "estado": "ok"
+          },
+          {
+            "dice": "La Roma, que ya lo había buscado antes, negocia para llevarlo a la Serie A",
+            "cita": "Roma entering into negotiations to bring the winger to Serie A",
+            "estado": "ok"
+          },
+          {
+            "dice": "Chelsea solo aceptará cortar el préstamo si hay un acuerdo para que el jugador se sume a otro club",
+            "cita": "Chelsea will only allow Garnacho’s Villa loan to be terminated if a deal is in place for him to join another club",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
       }
     }
   }
