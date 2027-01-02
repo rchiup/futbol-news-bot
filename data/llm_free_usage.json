@@ -3,21 +3,23 @@
   "providers": {
     "cloudflare": {
       "attempts": 2,
-      "success": 3,
+      "success": 4,
       "failures": 0,
       "latencies_ms": [
         10516,
         29228,
-        8311
+        8311,
+        2969
       ],
       "quality": [
         70,
         100,
+        70,
         70
       ],
       "rejections": 1,
       "last_error": "content_rejected",
-      "checks": 2
+      "checks": 3
     },
     "gemini": {
       "attempts": 2,
@@ -130,7 +132,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -167,6 +168,7 @@
         "rej",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok",
         "ok"
@@ -272,48 +274,6 @@
     }
   },
   "cache": {
-    "466f421e6d47e2dc78760a74": {
-      "at": 1798675937,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Mateo del Blanco jugó 6 partidos en Francia y Boca lo quiere",
-        "caption": "Mateo del Blanco disputó apenas 6 partidos en Francia y Boca lo quiere como refuerzo para el lateral izquierdo. Rodolfo Arruabarrena y Juan Román Riquelme coincidieron en su nombre a mediados de diciembre, aunque Marcelo Gallardo ya lo había buscado para River y Lionel Scaloni lo tuvo en el radar de la selección. El club francés está dispuesto a negociar una cesión con opción de compra, pero Corinthians también lo pretende por sus inicios en Santa Fe. Boca busca poner fin a 19 años sin la Copa Libertadores y necesita variantes detrás de Lautaro Blanco.",
-        "cover": "Boca lo quiere",
-        "visual_subject": "Mateo del Blanco",
-        "personas": [
-          "Mateo del Blanco",
-          "Rodolfo Arruabarrena",
-          "Juan Román Riquelme",
-          "Marcelo Gallardo",
-          "Lionel Scaloni",
-          "Lautaro Blanco",
-          "Malcom Braida",
-          "Valentín Barco",
-          "Kevin Zenón"
-        ],
-        "clubes": [
-          "Boca",
-          "Unión",
-          "Corinthians",
-          "River",
-          "Chelsea",
-          "Racing de Estrasburgo",
-          "Nacional de Montevideo",
-          "Palmeiras"
-        ],
-        "competicion": [
-          "Copa Libertadores",
-          "Copa Argentina",
-          "Supercopa Argentina",
-          "Supercopa Internacional",
-          "Recopa de Campeones",
-          "Recopa Sudamericana",
-          "Copa Río de la Plata"
-        ],
-        "ciudad": []
-      }
-    },
     "18171a0ee9714dfd2a2708ac": {
       "at": 1798675965,
       "provider": "openrouter",
@@ -5088,6 +5048,37 @@
           {
             "dice": "Chelsea solo aceptará cortar el préstamo si hay un acuerdo para que el jugador se sume a otro club",
             "cita": "Chelsea will only allow Garnacho’s Villa loan to be terminated if a deal is in place for him to join another club",
+            "estado": "ok"
+          }
+        ],
+        "problema": ""
+      }
+    },
+    "13572cfcd65d65691d51e9ca": {
+      "at": 1798849581,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Real Madrid prefiere a Marcus Rashford por sobre Cody Gakpo",
+            "cita": "a loan move for Rashford is seen as the ideal solution",
+            "estado": "ok"
+          },
+          {
+            "dice": "El Real Madrid tiene a Marcus Rashford y Cody Gakpo en carpeta para reforzar el ataque en enero",
+            "cita": "Marcus Rashford and Cody Gakpo have both been added to the shortlist",
+            "estado": "ok"
+          },
+          {
+            "dice": "una cesión le daría un impulso inmediato sin un compromiso a largo plazo",
+            "cita": "It would give @realmadrid an immediate boost in attack without a long-term commitment",
+            "estado": "ok"
+          },
+          {
+            "dice": "El delantero mejoró su nivel en el Manchester United, donde suma dos goles y tres asistencias en los últimos cuatro partidos",
+            "cita": "he has two goals and three assists",
             "estado": "ok"
           }
         ],
