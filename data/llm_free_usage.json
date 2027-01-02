@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 5,
-      "success": 6,
+      "attempts": 6,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -11,7 +11,8 @@
         8311,
         2969,
         10677,
-        3547
+        3547,
+        2857
       ],
       "quality": [
         70,
@@ -19,6 +20,7 @@
         70,
         70,
         70,
+        100,
         100
       ],
       "rejections": 3,
@@ -79,7 +81,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -176,7 +178,6 @@
     "cloudflare": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -213,6 +214,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -317,30 +319,6 @@
     }
   },
   "cache": {
-    "9dbdbf542ed2f29717e85344": {
-      "at": 1798676926,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Stephen Warnock destaca la versatilidad táctica del Arsenal esta temporada",
-        "caption": "El analista Stephen Warnock explica en Match of the Day cómo el Arsenal logra adaptarse para ganar partidos complicados. Un ejemplo claro fue el triunfo por 2-1 ante Fulham en Craven Cottage, donde el equipo mostró distintas facetas para sumar de a tres.",
-        "cover": "Versatilidad del Arsenal",
-        "visual_subject": "Stephen Warnock",
-        "personas": [
-          "Stephen Warnock"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Fulham"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Londres"
-        ]
-      }
-    },
     "5abda947f43d3c28e645377d": {
       "at": 1798676927,
       "provider": "gemini",
@@ -5167,6 +5145,26 @@
         ],
         "competicion": [],
         "ciudad": []
+      }
+    },
+    "1d8f83eb84d85d417c5a2d7d": {
+      "at": 1798868240,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "AFA audita a Disney y Warner",
+        "caption": "La AFA exige transparentar la cantidad real de abonados del Pack Fútbol y frenar la piratería. Pide actualizar contratos entre un 300% y un 400%. La dirigencia no descarta rescindir los contratos.",
+        "cover": "Audita a Disney",
+        "visual_subject": "",
+        "personas": [
+          "Tapia",
+          "Toviggino"
+        ],
+        "clubes": [],
+        "competicion": [],
+        "ciudad": [
+          "Ezeiza"
+        ]
       }
     }
   }
