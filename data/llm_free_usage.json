@@ -2,7 +2,7 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 11,
+      "attempts": 12,
       "success": 10,
       "failures": 0,
       "latencies_ms": [
@@ -29,13 +29,13 @@
         100,
         85
       ],
-      "rejections": 6,
+      "rejections": 7,
       "last_error": "content_rejected",
       "checks": 5
     },
     "gemini": {
-      "attempts": 8,
-      "success": 6,
+      "attempts": 9,
+      "success": 7,
       "failures": 0,
       "latencies_ms": [
         607,
@@ -43,12 +43,14 @@
         852,
         874,
         969,
-        920
+        920,
+        872
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100,
         100,
         100
@@ -141,7 +143,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "err",
@@ -180,6 +181,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -189,7 +191,6 @@
       "recent": [
         "rej",
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -226,6 +227,7 @@
         "ok",
         "ok",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -329,41 +331,6 @@
     }
   },
   "cache": {
-    "12e531c0c6881f8055a2d1d7": {
-      "at": 1798678281,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Enzo Maresca margina a Phil Foden y crecen los rumores de salida",
-        "caption": "Phil Foden suma apenas cinco titularidades en la Premier League y fue suplente sin minutos ante Everton. El periodista Alex Crook sugirió que el Bayern Munich de Vincent Kompany podría ser un destino posible ante su falta de rodaje. Por su parte, el comentarista Sam Matterface descartó una salida al considerar que el jugador es un símbolo del club.",
-        "cover": "Foden suplente",
-        "visual_subject": "Phil Foden",
-        "personas": [
-          "Phil Foden",
-          "Enzo Maresca",
-          "Vincent Kompany",
-          "Harry Kane",
-          "Alex Crook",
-          "Sam Matterface",
-          "Rayan Cherki",
-          "Enzo Fernandez",
-          "Thomas Tuchel"
-        ],
-        "clubes": [
-          "Manchester City",
-          "Bayern Munich",
-          "Everton"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Manchester",
-          "Liverpool",
-          "Munich"
-        ]
-      }
-    },
     "f2d7938c0fcd326ec9f1590e": {
       "at": 1798678950,
       "provider": "cloudflare",
@@ -5169,6 +5136,40 @@
         ],
         "competicion": "Primera División",
         "ciudad": "Buenos Aires"
+      }
+    },
+    "f2fd4be7334cb6547af71e36": {
+      "at": 1798886393,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Lamine Yamal está recuperado y disponible para el clásico ante Espanyol",
+        "caption": "Hansi Flick confirmó que Lamine Yamal superó su molestia muscular y podrá jugar el derbi ante Espanyol. El entrenador de Barcelona todavía no definió si el delantero será titular en el RCDE Stadium.",
+        "cover": "Lamine Yamal",
+        "visual_subject": "Lamine Yamal",
+        "personas": [
+          "Lamine Yamal",
+          "Hansi Flick",
+          "Eric García",
+          "Joan García",
+          "Frenkie de Jong",
+          "Andreas Christensen",
+          "Gerard Martín"
+        ],
+        "clubes": [
+          "Barcelona",
+          "Espanyol",
+          "Real Madrid",
+          "Real Sociedad"
+        ],
+        "competicion": [
+          "Liga de España",
+          "Copa del Rey",
+          "Liga de Campeones"
+        ],
+        "ciudad": [
+          "Barcelona"
+        ]
       }
     }
   }
