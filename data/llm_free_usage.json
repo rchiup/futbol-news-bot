@@ -2,22 +2,24 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 4,
-      "success": 5,
+      "attempts": 5,
+      "success": 6,
       "failures": 0,
       "latencies_ms": [
         10516,
         29228,
         8311,
         2969,
-        10677
+        10677,
+        3547
       ],
       "quality": [
         70,
         100,
         70,
         70,
-        70
+        70,
+        100
       ],
       "rejections": 3,
       "last_error": "content_rejected",
@@ -39,9 +41,9 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 4,
+      "attempts": 5,
       "success": 1,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         2618
       ],
@@ -49,13 +51,13 @@
         100
       ],
       "rejections": 2,
-      "last_error": "content_rejected",
-      "blocked_until_utc": 1798852166
+      "last_error": "http_429",
+      "blocked_until_utc": 1798855264
     },
     "openrouter": {
-      "attempts": 3,
+      "attempts": 4,
       "success": 2,
-      "failures": 1,
+      "failures": 2,
       "latencies_ms": [
         181200,
         246904
@@ -65,15 +67,14 @@
         85
       ],
       "rejections": 0,
-      "last_error": "timeout",
+      "last_error": "invalid_output",
       "blocked_until_utc": 0
     }
   },
-  "last_success": "openrouter",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -112,10 +113,11 @@
         "rej",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "err"
       ],
-      "consecutive_errors": 1,
-      "open_until_utc": 1798852166
+      "consecutive_errors": 2,
+      "open_until_utc": 1798855264
     },
     "gemini": {
       "recent": [
@@ -167,7 +169,6 @@
       "recent": [
         "ok",
         "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -204,6 +205,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -211,7 +213,6 @@
     },
     "openrouter": {
       "recent": [
-        "err",
         "ok",
         "err",
         "rej",
@@ -250,9 +251,10 @@
         "err",
         "ok",
         "err",
-        "ok"
+        "ok",
+        "err"
       ],
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "open_until_utc": 0
     },
     "nvidia": {
@@ -307,27 +309,6 @@
     }
   },
   "cache": {
-    "4481854746b62c4243483aff": {
-      "at": 1798676853,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ezequiel González deja Boca Juniors y ficha por el Burgos español",
-        "caption": "Ezequiel González continuará su carrera en el fútbol europeo tras quedar sin lugar en el plantel de Boca Juniors. El juvenil fue fichado por el Burgos y cedido inmediatamente al Recreativo de Huelva para sumar minutos.",
-        "cover": "Ezequiel González",
-        "visual_subject": "Ezequiel González",
-        "personas": [
-          "Ezequiel González"
-        ],
-        "clubes": [
-          "Boca Juniors",
-          "Burgos",
-          "Recreativo de Huelva"
-        ],
-        "competicion": "Fútbol europeo",
-        "ciudad": "Buenos Aires"
-      }
-    },
     "022a6efc437f40008651b0de": {
       "at": 1798676854,
       "provider": "gemini",
@@ -5156,6 +5137,31 @@
           "Córdoba",
           "Mendoza"
         ]
+      }
+    },
+    "18dae618ff9b8636b47e0d10": {
+      "at": 1798854506,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Raphael Veiga regresa a Palmeiras",
+        "caption": "Raphael Veiga vuelve al equipo dirigido por Abel Ferreira tras su paso por el América de México. El mediocampista se reincorporará al plantel que se prepara para disputar la definición de la Recopa Sudamericana frente a Boca Juniors. Veiga suma 109 goles en 384 partidos y es el máximo anotador de Palmeiras en lo que va del siglo XXI.",
+        "cover": "Regreso de Veiga",
+        "visual_subject": "Raphael Veiga",
+        "personas": [
+          "Raphael Veiga",
+          "Abel Ferreira"
+        ],
+        "clubes": [
+          "Palmeiras",
+          "América de México",
+          "Boca Juniors"
+        ],
+        "competicion": [
+          "Recopa Sudamericana",
+          "Copa Libertadores"
+        ],
+        "ciudad": []
       }
     }
   }
