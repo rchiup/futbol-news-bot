@@ -2,7 +2,7 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 15,
+      "attempts": 16,
       "success": 11,
       "failures": 0,
       "latencies_ms": [
@@ -31,7 +31,7 @@
         85,
         100
       ],
-      "rejections": 9,
+      "rejections": 10,
       "last_error": "content_rejected",
       "checks": 5
     },
@@ -63,18 +63,20 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 7,
-      "success": 3,
+      "attempts": 8,
+      "success": 4,
       "failures": 2,
       "latencies_ms": [
         2618,
         1709,
-        2147
+        2147,
+        1361
       ],
       "quality": [
         100,
         85,
-        100
+        100,
+        85
       ],
       "rejections": 2,
       "last_error": "http_429",
@@ -97,12 +99,11 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -139,6 +140,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok",
         "ok"
       ],
@@ -194,7 +196,6 @@
     "cloudflare": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -232,6 +233,7 @@
         "rej",
         "rej",
         "ok",
+        "rej",
         "rej"
       ],
       "consecutive_errors": 0,
@@ -335,15 +337,6 @@
     }
   },
   "cache": {
-    "8dab6b8f24619c2763d11819": {
-      "at": 1798679342,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River busca a Mateo Retegui pero su salida es muy complicada",
-        "caption": "Mateo Retegui tiene intenciones de volver al fútbol argentino para estar cerca de su familia. Pese al deseo del delantero, en River ven la operación como una traba millonaria difícil de resolver en el mercado de pases."
-      }
-    },
     "b5549cdac702582f93096771": {
       "at": 1798679398,
       "provider": "openrouter",
@@ -5163,6 +5156,31 @@
           "Premier League"
         ],
         "ciudad": []
+      }
+    },
+    "e2c2a5366b4b05484d6b65f2": {
+      "at": 1798890595,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Julián Álvarez vuelve al Atlético bajo críticas de la hinchada",
+        "caption": "Julián Álvarez regresa al Atlético de Madrid tras tres partidos fuera por una lesión en el pie derecho. El delantero llega con solo tres goles en 23 encuentros de liga, la peor cifra de su carrera europea, y con la relación con la hinchada tensa tras sus declaraciones de querer irse al Barcelona. Simeone necesita al cordobés para mantener al equipo en la lucha por el título y la clasificación a la Champions.",
+        "cover": "Álvarez vuelve",
+        "visual_subject": "Julián Álvarez",
+        "personas": [
+          "Julián Álvarez",
+          "Diego Simeone"
+        ],
+        "clubes": [
+          "Atlético de Madrid",
+          "Rayo Vallecano"
+        ],
+        "competicion": [
+          "LaLiga"
+        ],
+        "ciudad": [
+          "Madrid"
+        ]
       }
     }
   }
