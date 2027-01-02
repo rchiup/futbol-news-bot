@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 8,
-      "success": 8,
+      "attempts": 9,
+      "success": 9,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -13,7 +13,8 @@
         10677,
         3547,
         2857,
-        4282
+        4282,
+        3583
       ],
       "quality": [
         70,
@@ -23,7 +24,8 @@
         70,
         100,
         100,
-        70
+        70,
+        100
       ],
       "rejections": 5,
       "last_error": "content_rejected",
@@ -181,7 +183,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -220,6 +221,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -323,32 +325,6 @@
     }
   },
   "cache": {
-    "7e48fece1187dc5f0fb1df3e": {
-      "at": 1798677918,
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "data": {
-        "headline": "Moisés Caicedo duplica y deja a Ipswich sin salida",
-        "caption": "Moisés Caicedo anotó dos goles y Chelsea se impuso 4-0 a Ipswich. El equipo visitante sigue sin entrenador definitivo y el caretaker Sone Aluko afronta la derrota bajo la presión de una vacante que arrastra al club a la zona de descenso.",
-        "cover": "Caicedo doble",
-        "visual_subject": "Moisés Caicedo",
-        "personas": [
-          "Moisés Caicedo",
-          "Sone Aluko",
-          "Xabi Alonso"
-        ],
-        "clubes": [
-          "Chelsea",
-          "Ipswich Town"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Ipswich"
-        ]
-      }
-    },
     "17c4ad3cb9ed4d28cd00a687": {
       "at": 1798677919,
       "provider": "gemini",
@@ -5189,6 +5165,29 @@
           }
         ],
         "problema": "El POST cambia el contexto de la predicción de la FUENTE, presentándola como un hecho seguro en lugar de una predicción para 2027"
+      }
+    },
+    "dff58be18bfb80205e1a467e": {
+      "at": 1798877855,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United visita a Brighton",
+        "caption": "Manchester United enfrenta a Brighton en la Premier League. El equipo de Manchester busca mejorar su rendimiento después de un final irregular en 2026. Brighton, por su parte, aspira a clasificar a la Champions League en 2027.",
+        "cover": "Premier League",
+        "visual_subject": "Manchester United",
+        "personas": [
+          "Álvaro Arbeloa"
+        ],
+        "clubes": [
+          "Manchester United",
+          "Brighton",
+          "Fulham"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
