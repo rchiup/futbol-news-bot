@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 13,
-      "success": 10,
+      "attempts": 14,
+      "success": 11,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -15,7 +15,8 @@
         2857,
         4282,
         3583,
-        4243
+        4243,
+        2828
       ],
       "quality": [
         70,
@@ -27,7 +28,8 @@
         100,
         70,
         100,
-        85
+        85,
+        100
       ],
       "rejections": 8,
       "last_error": "content_rejected",
@@ -95,7 +97,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -191,7 +193,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -230,7 +231,8 @@
         "ok",
         "rej",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -333,41 +335,6 @@
     }
   },
   "cache": {
-    "ef3249cba86143e9fe339da4": {
-      "at": 1798679241,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "talkSPORT BET ofrece 9/1 por Arsenal y £40 en apuestas gratis",
-        "caption": "talkSPORT BET ofrece 9/1 por el triunfo de Arsenal ante Fulham y £40 en apuestas gratis. Arsenal, campeón defensor, busca abrir seis puntos de ventaja sobre un Fulham en zona de descenso en la última fecha de la Premier League.",
-        "cover": "9/1 por Arsenal",
-        "visual_subject": "",
-        "personas": [
-          "Kai Havertz",
-          "Antonee Robinson"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Fulham",
-          "Manchester United",
-          "Sunderland",
-          "Newcastle",
-          "Nottingham Forest",
-          "Crystal Palace",
-          "Bournemouth",
-          "Coventry",
-          "Brentford",
-          "Aston Villa",
-          "Liverpool",
-          "Ipswich",
-          "Chelsea"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": []
-      }
-    },
     "8dab6b8f24619c2763d11819": {
       "at": 1798679342,
       "provider": "openrouter",
@@ -5176,6 +5143,26 @@
           "Londres",
           "Madrid"
         ]
+      }
+    },
+    "25cbb7ea9dc6da75b48bd7ff": {
+      "at": 1798890091,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Manchester United visita a Brighton",
+        "caption": "Manchester United juega como visitante ante Brighton en la fecha 19 de la Premier League. El partido se transmite en vivo por talkSPORT.",
+        "cover": "Premier League",
+        "visual_subject": "Manchester United",
+        "personas": [],
+        "clubes": [
+          "Manchester United",
+          "Brighton"
+        ],
+        "competicion": [
+          "Premier League"
+        ],
+        "ciudad": []
       }
     }
   }
