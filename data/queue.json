@@ -204546,6 +204546,17 @@
         "signature": "1db3e4280c4766f3",
         "arm": "test",
         "kind": "original"
+      },
+      "youtube": {
+        "signature": "1db3e4280c4766f3",
+        "arm": "test",
+        "kind": "original",
+        "scores": {
+          "dato": 47.5,
+          "titular": 53.75
+        },
+        "critic": "openrouter",
+        "reason": "below_threshold"
       }
     },
     "tiktok_video_url": "https://res.cloudinary.com/dwnghjkvr/video/upload/v1798816782/football-news-bot/reels/5e19dc3a595cae297b83-tt-e7dc56967f2b.mp4",
@@ -204590,7 +204601,7 @@
     "zernio_tiktok_status": "published",
     "zernio_tiktok_id": "6b37c41161f543b103dd2d82",
     "video_style": "youtube",
-    "narrative_network": "facebook",
+    "narrative_network": "youtube",
     "photo_checked_at": "2027-01-01T15:19:54.341131+00:00",
     "portrait_info": null,
     "ai_art_used": false,
@@ -204638,7 +204649,7 @@
     "direct_facebook_status": "published",
     "direct_facebook_id": "1222492340238580",
     "facebook_attempt_at": "2027-01-01T15:17:24.019562+00:00",
-    "crosspost_attempt_at": "2027-01-01T15:17:24.019562+00:00",
+    "crosspost_attempt_at": "2027-01-02T01:01:55.492500+00:00",
     "twitter_attempt_at": "2027-01-01T15:17:24.019562+00:00",
     "buffer_twitter_status": "check_required",
     "buffer_twitter_error": "HTTPError",
@@ -204660,7 +204671,12 @@
     "direct_facebook_url": "https://www.facebook.com/reel/1222492340238580/",
     "comments_checked_at": "2027-01-01T23:56:38.762670+00:00",
     "zernio_tiktok_checked_at": "2027-01-01T15:49:01.302288+00:00",
-    "zernio_tiktok_url": "https://www.tiktok.com/@chaofelicevich/video/7725859705557421364"
+    "zernio_tiktok_url": "https://www.tiktok.com/@chaofelicevich/video/7725859705557421364",
+    "direct_youtube_status": "processing",
+    "direct_youtube_id": "fuYsL_rcg5c",
+    "direct_youtube_privacy": "public",
+    "direct_youtube_url": "https://www.youtube.com/watch?v=fuYsL_rcg5c",
+    "youtube_attempt_at": "2027-01-02T01:01:55.492500+00:00"
   },
   {
     "id": "5039f26c77c3503c1d4a",
@@ -205984,15 +206000,19 @@
     "sport": "FUTBOL",
     "score": 28,
     "queued_at": "2027-01-01T21:11:53.403878+00:00",
-    "status": "draft",
+    "status": "needs_review",
     "article_checked_at": "2027-01-01T21:12:12.564863+00:00",
     "context_mode": "rss_only",
     "editor_audience_score": 25,
-    "visual_subject": "Ramón “Chango” Peña",
+    "visual_subject": "",
     "cover_text": "",
     "visual_entities": {
       "personas": [
-        "Ramón “Chango” Peña"
+        "El Chango",
+        "Carlos Tevez",
+        "Rodolfo Arruabarrena",
+        "Ramón Ponce",
+        "Norberto Muñeco Madurga"
       ],
       "clubes": [
         "Boca Juniors",
@@ -206005,7 +206025,11 @@
         "The Strongest",
         "Boca"
       ],
-      "competicion": [],
+      "competicion": [
+        "Torneo Nacional",
+        "Copa Argentina",
+        "Campeonato Nacional"
+      ],
       "ciudad": [
         "Clorinda",
         "Formosa"
@@ -206013,18 +206037,26 @@
     },
     "llm_provider": "groq",
     "llm_model": "openai/gpt-oss-120b",
-    "headline": "Fallece a los 77 años Ramón “Chango” Peña, ex Boca",
-    "caption": "Ramón “Chango” Peña, ex jugador de Boca Juniors, murió a los 77 años en Clorinda, Formosa. El puntero izquierdo formó parte de los planteles que ganaron el Nacional y la Copa Argentina 1969 y el Nacional 1970. Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos, y en los 90 volvió a su ciudad natal para trabajar con fútbol infantil.",
+    "headline": "Fallece a los 77 años Ramón ‘Chango’ Peña, ex futbolista de Boca",
+    "caption": "Ramón ‘Chango’ Peña, ex delantero de Boca Juniors, murió a los 77 años en su ciudad natal, Clorinda, Formosa. Integró los planteles que ganaron el Torneo Nacional y la Copa Argentina 1969 y el Nacional 1970. Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, el Stade de Reims, Olympiacos y varios clubes de Bolivia y Perú.",
     "ai_generated_at": "2027-01-01T21:19:21.961780+00:00",
     "editor_ready_at": "2027-01-01T21:19:21.961780+00:00",
-    "copy_review": "kept",
     "fact_check": {
       "reason": "unsupported_claim",
-      "detail": "Sin cita en la fuente: Jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos",
+      "detail": "Sin cita en la fuente: Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, el Stade de Reims, Olympiacos y varios clubes de Bolivia y Perú",
       "by": "cloudflare",
-      "text": "4fd0932fa304b252"
+      "text": "e11f5d459a59b250"
     },
-    "fact_check_retry_at": "2027-01-02T00:06:38.762670+00:00"
+    "copy_review": "kept",
+    "fact_rewrite": {
+      "before": {
+        "headline": "Fallece a los 77 años Ramón “Chango” Peña, ex Boca",
+        "caption": "Ramón “Chango” Peña, ex jugador de Boca Juniors, murió a los 77 años en Clorinda, Formosa. El puntero izquierdo formó parte de los planteles que ganaron el Nacional y la Copa Argentina 1969 y el Nacional 1970. Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos, y en los 90 volvió a su ciudad natal para trabajar con fútbol infantil."
+      },
+      "why": "Sin cita en la fuente: Jugó en San Lorenzo, Estudiantes de La Plata, Stade de Reims, Olympiacos, Rosario Central, Rouen y varios clubes bolivianos"
+    },
+    "quality_hold": "unsupported_claim",
+    "editorial_rechecked": true
   },
   {
     "id": "bb151d05959973e61e40",
@@ -206529,7 +206561,13 @@
     "instagram_media_id": "18026516249976180",
     "zernio_tiktok_checked_at": "2027-01-02T00:57:29.511965+00:00",
     "zernio_tiktok_url": "https://www.tiktok.com/@chaofelicevich/video/7726000396052794644",
-    "comments_checked_at": "2027-01-02T00:59:10.757114+00:00"
+    "comments_checked_at": "2027-01-02T00:59:10.757114+00:00",
+    "direct_facebook_page_id": "232722234875",
+    "facebook_attempt_at": "2027-01-02T01:01:55.492500+00:00",
+    "facebook_format": "photo",
+    "direct_facebook_status": "published",
+    "direct_facebook_id": "232722234875_1916574430472310",
+    "direct_facebook_url": "https://www.facebook.com/232722234875/posts/1916574430472310"
   },
   {
     "id": "f779cc39a79da93ddbfb",

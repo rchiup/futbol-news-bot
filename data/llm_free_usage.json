@@ -2,27 +2,29 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 3,
-      "success": 4,
+      "attempts": 4,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         10516,
         29228,
         8311,
-        2969
+        2969,
+        10677
       ],
       "quality": [
         70,
         100,
         70,
+        70,
         70
       ],
-      "rejections": 2,
+      "rejections": 3,
       "last_error": "content_rejected",
-      "checks": 3
+      "checks": 4
     },
     "gemini": {
-      "attempts": 2,
+      "attempts": 3,
       "success": 2,
       "failures": 0,
       "latencies_ms": [
@@ -33,24 +35,42 @@
         100,
         100
       ],
-      "rejections": 0
-    },
-    "groq": {
-      "attempts": 1,
-      "success": 0,
-      "failures": 0,
-      "latencies_ms": [],
-      "quality": [],
       "rejections": 1,
       "last_error": "content_rejected"
+    },
+    "groq": {
+      "attempts": 3,
+      "success": 1,
+      "failures": 1,
+      "latencies_ms": [
+        2618
+      ],
+      "quality": [
+        100
+      ],
+      "rejections": 1,
+      "last_error": "http_429",
+      "blocked_until_utc": 1798852166
+    },
+    "openrouter": {
+      "attempts": 2,
+      "success": 1,
+      "failures": 1,
+      "latencies_ms": [
+        181200
+      ],
+      "quality": [
+        70
+      ],
+      "rejections": 0,
+      "last_error": "timeout",
+      "blocked_until_utc": 0
     }
   },
   "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -88,15 +108,16 @@
         "err",
         "ok",
         "err",
-        "rej"
+        "rej",
+        "ok",
+        "err"
       ],
       "consecutive_errors": 1,
-      "open_until_utc": 1798848537
+      "open_until_utc": 1798852166
     },
     "gemini": {
       "recent": [
         "rej",
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -134,7 +155,8 @@
         "ok",
         "rej",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -144,8 +166,6 @@
         "ok",
         "ok",
         "ok",
-        "ok",
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -180,15 +200,15 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
     },
     "openrouter": {
       "recent": [
-        "err",
-        "rej",
         "ok",
         "err",
         "ok",
@@ -226,10 +246,12 @@
         "err",
         "err",
         "err",
+        "err",
+        "ok",
         "err"
       ],
-      "consecutive_errors": 8,
-      "open_until_utc": 1798851416
+      "consecutive_errors": 1,
+      "open_until_utc": 0
     },
     "nvidia": {
       "recent": [
@@ -283,80 +305,6 @@
     }
   },
   "cache": {
-    "18171a0ee9714dfd2a2708ac": {
-      "at": 1798675965,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "River negocia el préstamo de Retegui, surgido en Boca, por un año",
-        "caption": "River Plate negocia un préstamo por un año con opción de compra por Mateo Retegui, delantero del Al-Qadsiah surgido en las inferiores de Boca Juniors. El jugador de 27 años dio el sí para regresar a Argentina por motivos familiares —su padre, el Chapa Carlos Retegui, padece cáncer— y prefiere hacerlo en el Millonario. La operación la confirmaron los periodistas Germán García Grova, Hernán Castillo y César Luis Merlo, y consiste en una cesión por doce meses con cláusula de compra, aunque el club saudí pagó 62 millones de euros en julio de 2025 y tiene contrato hasta 2028. Retegui llega con 9 goles y 2 asistencias en 13 partidos de la Liga Saudí 2026-27, lo que lo posiciona como uno de los centrodelanteros más efectivos del momento.",
-        "cover": "Préstamo por Retegui",
-        "visual_subject": "Mateo Retegui",
-        "personas": [
-          "Mateo Retegui",
-          "Germán García Grova",
-          "Hernán Castillo",
-          "César Luis Merlo",
-          "Carlos Retegui"
-        ],
-        "clubes": [
-          "River Plate",
-          "Al-Qadsiah",
-          "Boca Juniors",
-          "Tigre"
-        ],
-        "competicion": [
-          "Liga Profesional Saudí",
-          "Mercado de pases"
-        ],
-        "ciudad": [
-          "San Fernando",
-          "Núñez",
-          "Arabia Saudita"
-        ]
-      }
-    },
-    "6b636c194e66a0e2f78fec4d": {
-      "at": 1798675966,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Ezequiel Gonzalez fue presentado por dos clubes españoles al mismo tiempo",
-        "caption": "Ezequiel Gonzalez firmó con el Burgos CF tras quedar libre de Boca, pero también apareció en la presentación del Atlético Onubense. El jugador se sumará a la cuarta categoría en 2027 tras su paso por el ascenso.",
-        "cover": "Ezequiel Gonzalez",
-        "visual_subject": "Ezequiel Gonzalez",
-        "personas": [
-          "Ezequiel Gonzalez"
-        ],
-        "clubes": [
-          "Boca",
-          "Burgos CF",
-          "Atlético Onubense"
-        ],
-        "competicion": "Segunda División",
-        "ciudad": "España"
-      }
-    },
-    "f78e4ce423ab128a6ba55f31": {
-      "at": 1798676690,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Guillermo Barros Schelotto, Racing o La Academia, tomó las riendas",
-        "caption": "Guillermo Barros Schelotto tuvo su primer día como entrenador, según el titular que lo vincula a Racing. El resumen indica que el CT del Mellizo ya tomó las riendas del plantel profesional de La Academia, no de Racing.",
-        "cover": "La Academia",
-        "visual_subject": "Guillermo Barros Schelotto",
-        "personas": [
-          "Guillermo Barros Schelotto"
-        ],
-        "clubes": [
-          "Racing",
-          "La Academia"
-        ],
-        "competicion": [],
-        "ciudad": []
-      }
-    },
     "2baa369935e6be282861140b": {
       "at": 1798676852,
       "provider": "cloudflare",
@@ -5092,6 +5040,111 @@
           }
         ],
         "problema": ""
+      }
+    },
+    "9f0c31cb8ae5a128c7f7da30": {
+      "at": 1798851919,
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "data": {
+        "dato": [
+          40,
+          65,
+          30,
+          55,
+          70,
+          40,
+          30,
+          50
+        ],
+        "titular": [
+          95,
+          60,
+          30,
+          60,
+          55,
+          40,
+          30,
+          60
+        ]
+      }
+    },
+    "c61ad09364f209f7020fb7b8": {
+      "at": 1798851966,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Fallece a los 77 años Ramón ‘Chango’ Peña, ex futbolista de Boca",
+        "caption": "Ramón ‘Chango’ Peña, ex delantero de Boca Juniors, murió a los 77 años en su ciudad natal, Clorinda, Formosa. Integró los planteles que ganaron el Torneo Nacional y la Copa Argentina 1969 y el Nacional 1970. Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, el Stade de Reims, Olympiacos y varios clubes de Bolivia y Perú.",
+        "cover": "Fallece Chango",
+        "visual_subject": "Ramón Peña",
+        "personas": [
+          "Ramón Peña",
+          "Carlos Tevez",
+          "Rodolfo Arruabarrena",
+          "Ramón Ponce",
+          "Norberto Muñeco Madurga"
+        ],
+        "clubes": [
+          "Boca Juniors",
+          "San Lorenzo",
+          "Estudiantes de La Plata",
+          "Stade de Reims",
+          "Olympiacos",
+          "Rosario Central",
+          "Rouen",
+          "The Strongest",
+          "Alfonso Ugarte",
+          "San José",
+          "Atlanta",
+          "Independiente",
+          "Belgrano"
+        ],
+        "competicion": [
+          "Torneo Nacional",
+          "Copa Argentina",
+          "Campeonato Nacional"
+        ],
+        "ciudad": [
+          "Clorinda",
+          "Formosa"
+        ]
+      }
+    },
+    "befa92e11003e1b1df208dee": {
+      "at": 1798852011,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "noticia",
+        "afirmaciones": [
+          {
+            "dice": "Ramón 'Chango' Peña murió a los 77 años",
+            "cita": "Murió a los 77 años Ramón “Chango” Peña",
+            "estado": "ok"
+          },
+          {
+            "dice": "Falleció en su ciudad natal, Clorinda, Formosa",
+            "cita": "murió este 31 de diciembre en Clorinda, Formosa, su ciudad natal",
+            "estado": "ok"
+          },
+          {
+            "dice": "Integró los planteles que ganaron el Torneo Nacional y la Copa Argentina 1969 y el Nacional 1970",
+            "cita": "integró los planteles que ganaron el Torneo Nacional y la Copa Argentina de 1969 , además del campeonato Nacional de 1970",
+            "estado": "ok"
+          },
+          {
+            "dice": "Tras su paso por Boca, jugó en San Lorenzo, Estudiantes de La Plata, el Stade de Reims, Olympiacos y varios clubes de Bolivia y Perú",
+            "cita": "También jugó en San Lorenzo, Estudiantes de La Plata y el fútbol francés... Tras su salida de Boca, pasó por Estudiantes de La Plata y continuó su carrera en Europa con el Stade de Reims de Francia y Olympiacos de Grecia... En 1980 se incorporó a San Lorenzo y después actuó en The Strongest de Bolivia, Alfonso Ugarte de Perú y San José",
+            "estado": "ok"
+          },
+          {
+            "dice": "Ramón 'Chango' Peña era un ex delantero",
+            "cita": "",
+            "estado": "no_esta"
+          }
+        ],
+        "problema": "El POST afirma que Ramón 'Chango' Peña era un ex delantero, pero la FUENTE no menciona su posición como delantero, sino como puntero izquierdo."
       }
     }
   }
