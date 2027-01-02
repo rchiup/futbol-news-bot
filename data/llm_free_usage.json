@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 7,
-      "success": 7,
+      "attempts": 8,
+      "success": 8,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -12,7 +12,8 @@
         2969,
         10677,
         3547,
-        2857
+        2857,
+        4282
       ],
       "quality": [
         70,
@@ -21,14 +22,15 @@
         70,
         70,
         100,
-        100
+        100,
+        70
       ],
-      "rejections": 4,
+      "rejections": 5,
       "last_error": "content_rejected",
-      "checks": 4
+      "checks": 5
     },
     "gemini": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 5,
       "failures": 0,
       "latencies_ms": [
@@ -45,7 +47,7 @@
         100,
         100
       ],
-      "rejections": 1,
+      "rejections": 2,
       "last_error": "content_rejected"
     },
     "groq": {
@@ -83,7 +85,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -134,7 +136,6 @@
     "gemini": {
       "recent": [
         "ok",
-        "ok",
         "rej",
         "ok",
         "ok",
@@ -172,7 +173,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -182,8 +184,6 @@
         "rej",
         "ok",
         "rej",
-        "ok",
-        "rej",
         "rej",
         "rej",
         "rej",
@@ -218,7 +218,9 @@
         "ok",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -321,32 +323,6 @@
     }
   },
   "cache": {
-    "d92c947e64a07da67c9ca50a": {
-      "at": 1798677748,
-      "provider": "cloudflare",
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "data": {
-        "headline": "Szoboszlai puede marcar en empate entre Aston Villa y Liverpool",
-        "caption": "Aston Villa busca su cuarto triunfo consecutivo, mientras que Liverpool intenta mejorar su irregularidad. El partido se juega el 30 de diciembre en Villa Park. Szoboszlai es una opción para marcar en un posible empate.",
-        "cover": "Empate",
-        "visual_subject": "Dominik Szoboszlai",
-        "personas": [
-          "Unai Emery",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk"
-        ],
-        "clubes": [
-          "Aston Villa",
-          "Liverpool"
-        ],
-        "competicion": [
-          "Premier League"
-        ],
-        "ciudad": [
-          "Birmingham"
-        ]
-      }
-    },
     "7e48fece1187dc5f0fb1df3e": {
       "at": 1798677918,
       "provider": "groq",
@@ -5182,6 +5158,37 @@
         "ciudad": [
           "Inglaterra"
         ]
+      }
+    },
+    "e6f242f96750f1dc7f7e01fe": {
+      "at": 1798877383,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "tipo": "balance",
+        "afirmaciones": [
+          {
+            "dice": "Everton despedirá a David Moyes",
+            "cita": "Everton sack David Moyes",
+            "estado": "ok"
+          },
+          {
+            "dice": "Manchester City perderá la categoría en la Premier League",
+            "cita": "Manchester City will be relegated",
+            "estado": "ok"
+          },
+          {
+            "dice": "El medio Football365 proyectó que Everton despedirá a David Moyes tras una serie de resultados irregulares",
+            "cita": "Our 2026 predictions went so well that we simply had to produce these spoilers for 2027",
+            "estado": "cambiada"
+          },
+          {
+            "dice": "El informe anticipa que el Manchester City perderá la categoría en la Premier League al finalizar la temporada 2027",
+            "cita": "Manchester City will be relegated",
+            "estado": "ok"
+          }
+        ],
+        "problema": "El POST cambia el contexto de la predicción de la FUENTE, presentándola como un hecho seguro en lugar de una predicción para 2027"
       }
     }
   }
