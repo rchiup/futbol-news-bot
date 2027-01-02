@@ -26,16 +26,18 @@
       "checks": 4
     },
     "gemini": {
-      "attempts": 3,
-      "success": 2,
+      "attempts": 4,
+      "success": 3,
       "failures": 0,
       "latencies_ms": [
         607,
-        674
+        674,
+        852
       ],
       "quality": [
         100,
-        100
+        100,
+        85
       ],
       "rejections": 1,
       "last_error": "content_rejected"
@@ -71,7 +73,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -121,7 +123,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "ok",
@@ -160,7 +161,8 @@
         "rej",
         "ok",
         "ok",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -309,27 +311,6 @@
     }
   },
   "cache": {
-    "022a6efc437f40008651b0de": {
-      "at": 1798676854,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Arsenal vence al Fulham y se escapa a seis puntos del City",
-        "caption": "El equipo de Mikel Arteta ganó 2-1 con un golazo de contra iniciado por su arquero. Con este resultado, Arsenal estiró su ventaja en la cima de la Premier League frente al Manchester City.",
-        "cover": "Arsenal líder",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Fulham",
-          "Manchester City"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "a637864eac1b27088904b69a": {
       "at": 1798676925,
       "provider": "openrouter",
@@ -5162,6 +5143,25 @@
           "Copa Libertadores"
         ],
         "ciudad": []
+      }
+    },
+    "b9cfca2e047044f5430e11d6": {
+      "at": 1798857225,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Mauricio Pochettino exige al plantel de Manchester United aceptar las criticas",
+        "caption": "Mauricio Pochettino sostuvo que los jugadores de Manchester United deben convivir con las opiniones de las ex figuras del club. El entrenador argentino remarcó que el plantel tiene que aceptar los cuestionamientos externos como parte de su realidad actual.",
+        "cover": "Pochettino exige",
+        "visual_subject": "Mauricio Pochettino",
+        "personas": [
+          "Mauricio Pochettino"
+        ],
+        "clubes": [
+          "Manchester United"
+        ],
+        "competicion": "Premier League",
+        "ciudad": "Manchester"
       }
     }
   }
