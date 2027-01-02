@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 9,
-      "success": 9,
+      "attempts": 10,
+      "success": 10,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -14,7 +14,8 @@
         3547,
         2857,
         4282,
-        3583
+        3583,
+        4243
       ],
       "quality": [
         70,
@@ -25,7 +26,8 @@
         100,
         100,
         70,
-        100
+        100,
+        85
       ],
       "rejections": 5,
       "last_error": "content_rejected",
@@ -183,7 +185,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "rej",
         "rej",
@@ -221,6 +222,7 @@
         "ok",
         "rej",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -325,50 +327,6 @@
     }
   },
   "cache": {
-    "17c4ad3cb9ed4d28cd00a687": {
-      "at": 1798677919,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "Mikel Arteta define si convoca a Myles Lewis-Skelly ante Fulham",
-        "caption": "El entrenador de Arsenal aclaró que la ausencia del volante en los últimos partidos fue una decisión táctica y no por una lesión. El equipo busca sumar de a tres en Craven Cottage para mantenerse en la cima de la Premier League.",
-        "cover": "Mikel Arteta",
-        "visual_subject": "Mikel Arteta",
-        "personas": [
-          "Mikel Arteta",
-          "Myles Lewis-Skelly",
-          "Bukayo Saka",
-          "Kepa Arrizabalaga",
-          "Noni Madueke",
-          "Max Dowman",
-          "Jurrien Timber",
-          "Ezri Konsa",
-          "Piero Hincapie",
-          "Eberechi Eze",
-          "Viktor Gyokeres",
-          "Shea Charles",
-          "Antonee Robinson",
-          "Harrison Reed",
-          "Timothy Castagne",
-          "Oscar Bobb",
-          "Joshua King",
-          "Ryan Sessegnon",
-          "Benjamin Lecomte"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Fulham",
-          "Crystal Palace",
-          "Manchester City",
-          "Everton",
-          "Brighton",
-          "Manchester United",
-          "Bayern Munich"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "ece98852c4b67f10e8cf268d": {
       "at": 1798677992,
       "provider": "openrouter",
@@ -5186,6 +5144,30 @@
         ],
         "competicion": [
           "Premier League"
+        ],
+        "ciudad": []
+      }
+    },
+    "a544ec82f8d9d6d2e13883d2": {
+      "at": 1798879081,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Boca y River se preparan para la Copa Libertadores",
+        "caption": "Boca y River buscan iniciar un nuevo ciclo de dominio en el fútbol argentino, con la Copa Libertadores como principal objetivo. Ambos equipos tienen planteles afianzados y una billetera más amplia que el resto del fútbol argentino. El DT de Boca, Rodolfo Arruabarrena, y el DT de River, Leonardo Ponzio, están respaldados y buscan refuerzos puntuales para lograr su objetivo.",
+        "cover": "Copa Libertadores",
+        "visual_subject": "Rodolfo Arruabarrena",
+        "personas": [
+          "Rodolfo Arruabarrena",
+          "Leonardo Ponzio",
+          "Juan Román Riquelme"
+        ],
+        "clubes": [
+          "Boca",
+          "River"
+        ],
+        "competicion": [
+          "Copa Libertadores"
         ],
         "ciudad": []
       }
