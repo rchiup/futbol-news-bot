@@ -2,8 +2,8 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 16,
-      "success": 11,
+      "attempts": 17,
+      "success": 12,
       "failures": 0,
       "latencies_ms": [
         10516,
@@ -16,7 +16,8 @@
         4282,
         3583,
         4243,
-        2828
+        2828,
+        3595
       ],
       "quality": [
         70,
@@ -29,6 +30,7 @@
         70,
         100,
         85,
+        100,
         100
       ],
       "rejections": 10,
@@ -99,7 +101,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "groq",
+  "last_success": "cloudflare",
   "health": {
     "groq": {
       "recent": [
@@ -195,7 +197,6 @@
     },
     "cloudflare": {
       "recent": [
-        "rej",
         "ok",
         "rej",
         "rej",
@@ -234,7 +235,8 @@
         "rej",
         "ok",
         "rej",
-        "rej"
+        "rej",
+        "ok"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -337,43 +339,6 @@
     }
   },
   "cache": {
-    "b5549cdac702582f93096771": {
-      "at": 1798679398,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "dato": [
-          65,
-          70,
-          55,
-          90,
-          70,
-          85,
-          60,
-          65
-        ],
-        "debate": [
-          80,
-          80,
-          65,
-          85,
-          80,
-          85,
-          80,
-          75
-        ],
-        "titular": [
-          85,
-          60,
-          50,
-          95,
-          80,
-          90,
-          40,
-          55
-        ]
-      }
-    },
     "d308605ac084935a84ffafd6": {
       "at": 1798679411,
       "provider": "openrouter",
@@ -5180,6 +5145,33 @@
         ],
         "ciudad": [
           "Madrid"
+        ]
+      }
+    },
+    "6b39c76863ee0a5059109367": {
+      "at": 1798891852,
+      "provider": "cloudflare",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "data": {
+        "headline": "Gattuso renunció a Fiorentina por fichaje de Nicolás González",
+        "caption": "Gattuso confesó que se fue de Fiorentina tras 23 días por el fichaje del argentino. El entrenador había acordado participar en la planificación deportiva, pero la llegada de González lo cambió todo. \"Me desperté y me encontré con el fichaje de Nico González sin que me dijeran nada\"",
+        "cover": "23 días",
+        "visual_subject": "Gennaro Gattuso",
+        "personas": [
+          "Gennaro Gattuso",
+          "Nicolás González"
+        ],
+        "clubes": [
+          "Fiorentina",
+          "Lazio",
+          "Juventus",
+          "Stuttgart"
+        ],
+        "competicion": [
+          "Serie A"
+        ],
+        "ciudad": [
+          "Florencia"
         ]
       }
     }
