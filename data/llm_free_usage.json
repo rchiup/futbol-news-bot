@@ -45,16 +45,18 @@
       "last_error": "content_rejected"
     },
     "groq": {
-      "attempts": 6,
-      "success": 2,
+      "attempts": 7,
+      "success": 3,
       "failures": 2,
       "latencies_ms": [
         2618,
-        1709
+        1709,
+        2147
       ],
       "quality": [
         100,
-        85
+        85,
+        100
       ],
       "rejections": 2,
       "last_error": "http_429",
@@ -77,13 +79,12 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "gemini",
+  "last_success": "groq",
   "health": {
     "groq": {
       "recent": [
         "rej",
         "rej",
-        "rej",
         "err",
         "rej",
         "err",
@@ -120,6 +121,7 @@
         "err",
         "rej",
         "err",
+        "ok",
         "ok"
       ],
       "consecutive_errors": 0,
@@ -315,29 +317,6 @@
     }
   },
   "cache": {
-    "a637864eac1b27088904b69a": {
-      "at": 1798676925,
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "data": {
-        "headline": "Liverpool vencen a Aston Villa 5-2 con Alisson e Nyoni",
-        "caption": "Alisson y Nyoni impulsaron al Liverpool para remontar dos goles y ganar 5-2 en Villa Park. Los pundits Joe Hart y Stephen Warnock señalan la mentalidad de 'nunca rendirse' de Alisson y la capacidad de 'aprender en el trabajo' de Nyoni.",
-        "cover": "victoria",
-        "visual_subject": "Alisson Nyoni",
-        "personas": [
-          "Alisson",
-          "Nyoni",
-          "Joe Hart",
-          "Stephen Warnock"
-        ],
-        "clubes": [
-          "Liverpool",
-          "Aston Villa"
-        ],
-        "competicion": "Premier League",
-        "ciudad": []
-      }
-    },
     "9dbdbf542ed2f29717e85344": {
       "at": 1798676926,
       "provider": "gemini",
@@ -5167,6 +5146,27 @@
         ],
         "competicion": "Premier League",
         "ciudad": "Manchester"
+      }
+    },
+    "093e0f9b5258c022d04f2c3d": {
+      "at": 1798860856,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "data": {
+        "headline": "Neymar y Santos despiden a Diógenes en cementerio de Pelé",
+        "caption": "Neymar asistió al funeral de Diógenes, donde Santos lo despidió en el cementerio de Pelé. El futbolista de 25 años había muerto en un accidente náutico cerca de Río de Janeiro, junto a su madre y su hijo de 11 meses, y fue sepultado en el Memorial Necrópole Ecuménica.",
+        "cover": "Despedida Pelé",
+        "visual_subject": "Diógenes",
+        "personas": [
+          "Diógenes",
+          "Neymar",
+          "Pelé"
+        ],
+        "clubes": [
+          "Santos"
+        ],
+        "competicion": [],
+        "ciudad": []
       }
     }
   }
