@@ -2,7 +2,7 @@
   "date_utc": "2027-01-02",
   "providers": {
     "cloudflare": {
-      "attempts": 6,
+      "attempts": 7,
       "success": 7,
       "failures": 0,
       "latencies_ms": [
@@ -23,24 +23,26 @@
         100,
         100
       ],
-      "rejections": 3,
+      "rejections": 4,
       "last_error": "content_rejected",
       "checks": 4
     },
     "gemini": {
-      "attempts": 5,
-      "success": 4,
+      "attempts": 6,
+      "success": 5,
       "failures": 0,
       "latencies_ms": [
         607,
         674,
         852,
-        874
+        874,
+        969
       ],
       "quality": [
         100,
         100,
         85,
+        100,
         100
       ],
       "rejections": 1,
@@ -81,7 +83,7 @@
       "blocked_until_utc": 0
     }
   },
-  "last_success": "cloudflare",
+  "last_success": "gemini",
   "health": {
     "groq": {
       "recent": [
@@ -131,7 +133,6 @@
     },
     "gemini": {
       "recent": [
-        "rej",
         "ok",
         "ok",
         "rej",
@@ -169,6 +170,7 @@
         "ok",
         "ok",
         "rej",
+        "ok",
         "ok",
         "ok"
       ],
@@ -177,7 +179,6 @@
     },
     "cloudflare": {
       "recent": [
-        "ok",
         "rej",
         "ok",
         "rej",
@@ -216,7 +217,8 @@
         "rej",
         "ok",
         "ok",
-        "ok"
+        "ok",
+        "rej"
       ],
       "consecutive_errors": 0,
       "open_until_utc": 0
@@ -319,28 +321,6 @@
     }
   },
   "cache": {
-    "5abda947f43d3c28e645377d": {
-      "at": 1798676927,
-      "provider": "gemini",
-      "model": "gemini-3.1-flash-lite",
-      "data": {
-        "headline": "David Raya inicia el contraataque que le da el triunfo al Arsenal",
-        "caption": "David Raya asistió con un saque de mano rápido para que Tzolis defina el golazo del Arsenal ante Fulham. Esta jugada permitió revertir un partido complicado en Londres y sumar tres puntos clave.",
-        "cover": "David Raya",
-        "visual_subject": "David Raya",
-        "personas": [
-          "David Raya",
-          "Tzolis",
-          "Mikel Arteta"
-        ],
-        "clubes": [
-          "Arsenal",
-          "Fulham"
-        ],
-        "competicion": "Premier League",
-        "ciudad": "Londres"
-      }
-    },
     "d92c947e64a07da67c9ca50a": {
       "at": 1798677748,
       "provider": "cloudflare",
@@ -5164,6 +5144,43 @@
         "competicion": [],
         "ciudad": [
           "Ezeiza"
+        ]
+      }
+    },
+    "5c7ec18db768830e99bdfae1": {
+      "at": 1798873772,
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "data": {
+        "headline": "Pronostican el despido de David Moyes y el descenso del Manchester City",
+        "caption": "El medio Football365 proyectó que Everton despedirá a David Moyes tras una serie de resultados irregulares. Asimismo, el informe anticipa que el Manchester City perderá la categoría en la Premier League al finalizar la temporada 2027.",
+        "cover": "Moyes y City",
+        "visual_subject": "David Moyes",
+        "personas": [
+          "David Moyes",
+          "Mikel Arteta",
+          "Thomas Tuchel",
+          "Kyle Walker",
+          "Dan Burn",
+          "Lionel Messi",
+          "Cristiano Ronaldo"
+        ],
+        "clubes": [
+          "Everton",
+          "Manchester City",
+          "Arsenal",
+          "Manchester United",
+          "Brighton",
+          "Brentford",
+          "Leeds"
+        ],
+        "competicion": [
+          "Premier League",
+          "Champions League",
+          "Nations League"
+        ],
+        "ciudad": [
+          "Inglaterra"
         ]
       }
     }
